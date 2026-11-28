@@ -36,7 +36,7 @@
   "textoBase": "A horta da escola ganhou mudas de alface e coentro. Os alunos cavaram a terra com pazinhas. Regar de manhã mantém as folhas frescas. Logo haverá salada na merenda.",
   "enunciado": "Qual é o melhor título para o texto?",
   "opcoes": [
-   "A merenda da escola.",
+   "A merenda da escola nova.",
    "As pazinhas guardadas.",
    "A horta cuidada pelos alunos."
   ],
@@ -68,7 +68,7 @@
   "textoBase": "Brincar de esconde-esconde reúne a turma no recreio. Quem conta fica de olhos fechados perto do poste. Os amigos procuram um canto bem escondido. Todos dão risada quando são achados.",
   "enunciado": "Do que o texto fala?",
   "opcoes": [
-   "O poste perto do pátio.",
+   "O poste perto do pátio da escola.",
    "A brincadeira de esconde-esconde.",
    "A turma jogando queimada."
   ],
@@ -84,7 +84,7 @@
   "textoBase": "A biblioteca do bairro tem muitos livros infantis. As estantes ficam separadas por assuntos. Crianças podem ler nas mesas ou levar para casa. A bibliotecária ajuda a escolher boas histórias.",
   "enunciado": "Qual é o melhor título para o texto?",
   "opcoes": [
-   "As mesas de estudo.",
+   "As mesas de estudo da sala.",
    "Os livros esquecidos.",
    "A biblioteca e seus livros."
   ],
@@ -149,7 +149,7 @@
   "enunciado": "Qual é o assunto principal?",
   "opcoes": [
    "A importância do café da manhã.",
-   "As frutas da fruteira.",
+   "As frutas da fruteira da casa.",
    "Pular o café da manhã todo dia."
   ],
   "correta": 0,
@@ -180,7 +180,7 @@
   "textoBase": "Separar o lixo ajuda na reciclagem e limpa a cidade. Papel, vidro e plástico vão para lugares certos. O lixo orgânico pode virar adubo. A coleta seletiva facilita esse trabalho.",
   "enunciado": "Qual é o melhor título para o texto?",
   "opcoes": [
-   "O adubo do jardim.",
+   "O adubo para o jardim novo.",
    "A cidade cheia de lixo.",
    "Separar o lixo para reciclar."
   ],
@@ -228,7 +228,7 @@
   "textoBase": "O cuidado com os animais de estimação exige carinho e atenção. Eles precisam de água limpa, comida e vacinas. Passeios também fazem bem para a saúde. Um lar acolhedor traz alegria.",
   "enunciado": "Qual é o melhor título para o texto?",
   "opcoes": [
-   "Os passeios no parque.",
+   "Os passeios no parque da cidade.",
    "Os animais abandonados na rua.",
    "Cuidar bem dos animais de estimação."
   ],
@@ -308,7 +308,7 @@
   "textoBase": "O passeio ao zoológico encantou as crianças do 3º ano. Elas observaram macacos, araras e jacarés. O guia contou curiosidades sobre cada bicho. Todos voltaram cheios de histórias.",
   "enunciado": "Do que o texto fala?",
   "opcoes": [
-   "As araras no viveiro.",
+   "As araras no viveiro grande.",
    "O passeio da turma ao zoológico.",
    "O passeio ao aquário da cidade."
   ],

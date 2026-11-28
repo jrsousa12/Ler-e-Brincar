@@ -20,9 +20,9 @@
   "textoBase": "A gata Mimi dorme na rede. Mimi lambe a patinha. Mimi gosta de ficar no sol.",
   "enunciado": "Sobre o que é o texto?",
   "opcoes": [
-   "Da rede do quarto.",
+   "Da rede dela.",
    "Da gata Mimi.",
-   "Da chuva da tarde."
+   "Da chuva forte."
   ],
   "correta": 1,
   "explicacao": "Todas as frases mostram o que acontece com a gata Mimi. A rede é só onde ela dorme, e a chuva não existe no texto.",
@@ -68,7 +68,7 @@
   "textoBase": "Pedro anda de bicicleta na praça. Pedro toca a campainha. Pedro pedala devagar.",
   "enunciado": "Do que o texto fala?",
   "opcoes": [
-   "Da praça vazia.",
+   "Da praça cheia de gente.",
    "De Pedro andando de bike.",
    "De Pedro dormindo cedo."
   ],
@@ -132,7 +132,7 @@
   "textoBase": "Lucas rega as plantas no quintal. Lucas usa o regador azul. Lucas cuida das flores.",
   "enunciado": "Do que o texto fala?",
   "opcoes": [
-   "Do regador azul.",
+   "Do regador azul do Lucas.",
    "Do quintal sem flores.",
    "De Lucas cuidando de plantas."
   ],
@@ -164,9 +164,9 @@
   "textoBase": "Duda monta blocos coloridos no tapete. Duda faz torres altas. Duda mostra a torre para o irmão.",
   "enunciado": "Do que o texto fala?",
   "opcoes": [
-   "Do tapete da sala.",
+   "Do tapete colorido da sala.",
    "De Duda brincando de montar.",
-   "Do irmão da Duda."
+   "Do irmão mais velho da Duda."
   ],
   "correta": 1,
   "explicacao": "O texto mostra Duda montando torres com blocos. O tapete é só o lugar onde ela brinca.",
@@ -197,7 +197,7 @@
   "enunciado": "Do que o texto fala?",
   "opcoes": [
    "De Caio arrumando a mochila.",
-   "Do estojo quebrado.",
+   "Do estojo quebrado no chão.",
    "De Caio faltando à aula."
   ],
   "correta": 0,
@@ -212,9 +212,9 @@
   "textoBase": "A abelha Zuzu voa pelo jardim. Zuzu pousa nas flores. Zuzu leva pólen com cuidado.",
   "enunciado": "Sobre o que é o texto?",
   "opcoes": [
-   "Das flores do jardim.",
+   "Das flores rosas.",
    "Da abelha Zuzu.",
-   "Da abelha Zuzu dormindo."
+   "Da abelha dormindo."
   ],
   "correta": 1,
   "explicacao": "O texto fala sobre a abelha Zuzu voando e visitando flores. Ela está ativa, não dormindo.",
@@ -246,7 +246,7 @@
   "opcoes": [
    "Do cavalo Trovão.",
    "Da cerca do pasto.",
-   "Do cavalo Trovão deitado."
+   "Do cavalo deitado."
   ],
   "correta": 0,
   "explicacao": "O texto fala do cavalo Trovão correndo e passeando no pasto. Ele corre e para, não está deitado.",
@@ -260,7 +260,7 @@
   "textoBase": "Mari toca chocalho com o bebê. Mari canta uma música calma. Mari sorri para o bebê.",
   "enunciado": "Do que o texto fala?",
   "opcoes": [
-   "Do chocalho na caixa.",
+   "Do chocalho da caixa azul.",
    "De Mari brincando com o bebê.",
    "De Mari brigando com o bebê."
   ],
@@ -308,9 +308,9 @@
   "textoBase": "A coruja Luna abre os olhos à noite. Luna observa a árvore quietinha. Luna gira a cabeça devagar.",
   "enunciado": "Sobre o que é o texto?",
   "opcoes": [
-   "Da árvore do quintal.",
+   "Da árvore alta.",
    "Da coruja Luna.",
-   "Da coruja Luna de dia."
+   "Da coruja de dia."
   ],
   "correta": 1,
   "explicacao": "O texto fala sobre a coruja Luna atenta à noite. O texto diz que ela está à noite, não de dia.",
