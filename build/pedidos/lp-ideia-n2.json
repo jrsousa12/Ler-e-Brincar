@@ -1,0 +1,322 @@
+[
+ {
+  "id": 1,
+  "textoBase": "A feira de sábado enche a rua de cor e cheiro bom. Dona Sônia escolhe mangas bem docinhas. As barracas vendem frutas, verduras e peixe fresco. As pessoas conversam enquanto passam.",
+  "enunciado": "Qual é o assunto principal do texto?",
+  "opcoes": [
+   "O movimento da feira de sábado.",
+   "As mangas docinhas de Dona Sônia.",
+   "A feira de sábado sem barracas."
+  ],
+  "correta": 0,
+  "explicacao": "O texto apresenta a feira de sábado na rua e mostra o que acontece nela. As mangas são apenas um detalhe.",
+  "tiposErradas": [
+   "trecho",
+   "contrario"
+  ]
+ },
+ {
+  "id": 2,
+  "textoBase": "O cuidado com os dentes evita cáries e dor. Escovar depois das refeições ajuda a limpar bem. O fio dental alcança os cantinhos. O dentista orienta sobre a escova macia.",
+  "enunciado": "Do que o texto fala?",
+  "opcoes": [
+   "Da escova macia indicada.",
+   "Do cuidado diário com os dentes.",
+   "De deixar os dentes sem escovar."
+  ],
+  "correta": 1,
+  "explicacao": "O texto trata de cuidar dos dentes com escovação, fio dental e orientação. A escova macia é só um detalhe.",
+  "tiposErradas": [
+   "trecho",
+   "contrario"
+  ]
+ },
+ {
+  "id": 3,
+  "textoBase": "A horta da escola ganhou mudas de alface e coentro. Os alunos cavaram a terra com pazinhas. Regar de manhã mantém as folhas frescas. Logo haverá salada na merenda.",
+  "enunciado": "Qual é o melhor título para o texto?",
+  "opcoes": [
+   "A merenda da escola.",
+   "As pazinhas guardadas.",
+   "A horta cuidada pelos alunos."
+  ],
+  "correta": 2,
+  "explicacao": "O texto gira em torno da horta da escola e do trabalho dos alunos nela. A merenda é só um resultado citado no fim.",
+  "tiposErradas": [
+   "trecho",
+   "inventado"
+  ]
+ },
+ {
+  "id": 4,
+  "textoBase": "A chuva da tarde refrescou o bairro inteiro. As folhas das árvores ficaram brilhantes. Lucas brincou de pular poças com botas de borracha. O calor forte deu uma trégua.",
+  "enunciado": "Qual é o assunto principal?",
+  "opcoes": [
+   "A chuva da tarde e seus efeitos.",
+   "As botas de borracha de Lucas.",
+   "O sol forte durante toda a tarde."
+  ],
+  "correta": 0,
+  "explicacao": "O texto começa falando da chuva da tarde e mostra como ela refrescou o bairro. As botas são apenas um detalhe.",
+  "tiposErradas": [
+   "trecho",
+   "contrario"
+  ]
+ },
+ {
+  "id": 5,
+  "textoBase": "Brincar de esconde-esconde reúne a turma no recreio. Quem conta fica de olhos fechados perto do poste. Os amigos procuram um canto bem escondido. Todos dão risada quando são achados.",
+  "enunciado": "Do que o texto fala?",
+  "opcoes": [
+   "O poste perto do pátio.",
+   "A brincadeira de esconde-esconde.",
+   "A turma jogando queimada."
+  ],
+  "correta": 1,
+  "explicacao": "O texto explica como funciona a brincadeira de esconde-esconde. O poste é só um detalhe do jogo, e não é queimada.",
+  "tiposErradas": [
+   "trecho",
+   "troca"
+  ]
+ },
+ {
+  "id": 6,
+  "textoBase": "A biblioteca do bairro tem muitos livros infantis. As estantes ficam separadas por assuntos. Crianças podem ler nas mesas ou levar para casa. A bibliotecária ajuda a escolher boas histórias.",
+  "enunciado": "Qual é o melhor título para o texto?",
+  "opcoes": [
+   "As mesas de estudo.",
+   "Os livros esquecidos.",
+   "A biblioteca e seus livros."
+  ],
+  "correta": 2,
+  "explicacao": "O texto apresenta a biblioteca do bairro, seus livros e como funciona. As mesas são apenas parte do espaço.",
+  "tiposErradas": [
+   "trecho",
+   "contrario"
+  ]
+ },
+ {
+  "id": 7,
+  "textoBase": "Economizar água ajuda o planeta e evita desperdício. Fechar a torneira ao ensaboar as mãos é simples. Reaproveitar a água da chuva ajuda na limpeza. Cada atitude faz diferença.",
+  "enunciado": "Qual é o assunto principal do texto?",
+  "opcoes": [
+   "Como economizar água no dia a dia.",
+   "A água da chuva no quintal.",
+   "Desperdiçar água sem pensar."
+  ],
+  "correta": 0,
+  "explicacao": "O texto fala sobre economizar água e mostra formas simples de fazer isso. A água da chuva é só um exemplo.",
+  "tiposErradas": [
+   "trecho",
+   "contrario"
+  ]
+ },
+ {
+  "id": 8,
+  "textoBase": "A viagem de barco pelo rio foi calma e bonita. O motor fazia um som suave na água. A família avistou garças voando perto da margem. O vento fresco acompanhava o passeio.",
+  "enunciado": "Do que o texto fala?",
+  "opcoes": [
+   "As garças perto da margem.",
+   "O passeio de barco pelo rio.",
+   "O passeio de ônibus pela cidade."
+  ],
+  "correta": 1,
+  "explicacao": "O texto conta sobre o passeio de barco pelo rio. As garças são apenas um detalhe visto no caminho.",
+  "tiposErradas": [
+   "trecho",
+   "troca"
+  ]
+ },
+ {
+  "id": 9,
+  "textoBase": "O cachorro Bob aprendeu a sentar quando ganha carinho. Ele presta atenção na voz de Clara. Quando acerta, recebe um biscoito pequeno. Bob adora treinar no fim da tarde.",
+  "enunciado": "Qual é o melhor título para o texto?",
+  "opcoes": [
+   "O biscoito de cachorro.",
+   "A voz de Clara na sala.",
+   "Bob aprendendo comandos."
+  ],
+  "correta": 2,
+  "explicacao": "O texto mostra Bob aprendendo a sentar e treinando. O biscoito é apenas um agrado do treino.",
+  "tiposErradas": [
+   "trecho",
+   "inventado"
+  ]
+ },
+ {
+  "id": 10,
+  "textoBase": "O café da manhã dá energia para começar bem o dia. Pão, fruta e leite matam a fome logo cedo. Quem toma café da manhã fica mais atento na aula. É uma refeição importante.",
+  "enunciado": "Qual é o assunto principal?",
+  "opcoes": [
+   "A importância do café da manhã.",
+   "As frutas da fruteira.",
+   "Pular o café da manhã todo dia."
+  ],
+  "correta": 0,
+  "explicacao": "O texto explica por que o café da manhã é importante para o dia. As frutas são apenas um detalhe dos alimentos.",
+  "tiposErradas": [
+   "trecho",
+   "contrario"
+  ]
+ },
+ {
+  "id": 11,
+  "textoBase": "A roda de leitura da turma aconteceu na sombra da mangueira. Cada aluno trouxe um conto curto. Todos ouviram com atenção e comentaram as ideias. Foi um momento tranquilo e divertido.",
+  "enunciado": "Do que o texto fala?",
+  "opcoes": [
+   "A sombra da mangueira.",
+   "A roda de leitura da turma.",
+   "A prova de matemática."
+  ],
+  "correta": 1,
+  "explicacao": "O texto fala sobre a roda de leitura feita pela turma. A mangueira é apenas o local onde sentaram.",
+  "tiposErradas": [
+   "trecho",
+   "troca"
+  ]
+ },
+ {
+  "id": 12,
+  "textoBase": "Separar o lixo ajuda na reciclagem e limpa a cidade. Papel, vidro e plástico vão para lugares certos. O lixo orgânico pode virar adubo. A coleta seletiva facilita esse trabalho.",
+  "enunciado": "Qual é o melhor título para o texto?",
+  "opcoes": [
+   "O adubo do jardim.",
+   "A cidade cheia de lixo.",
+   "Separar o lixo para reciclar."
+  ],
+  "correta": 2,
+  "explicacao": "O texto trata da separação do lixo e da reciclagem. O adubo é apenas um detalhe sobre o lixo orgânico.",
+  "tiposErradas": [
+   "trecho",
+   "contrario"
+  ]
+ },
+ {
+  "id": 13,
+  "textoBase": "O ensaio da peça de teatro deixou a turma animada. Os atores treinavam as falas com expressão. O cenário de papelão ficou bem colorido. No fim, todos aplaudiram o esforço.",
+  "enunciado": "Qual é o assunto principal do texto?",
+  "opcoes": [
+   "O ensaio da peça de teatro.",
+   "O cenário de papelão pintado.",
+   "O cancelamento da peça."
+  ],
+  "correta": 0,
+  "explicacao": "O texto fala do ensaio da peça de teatro pela turma. O cenário é só um detalhe da preparação.",
+  "tiposErradas": [
+   "trecho",
+   "contrario"
+  ]
+ },
+ {
+  "id": 14,
+  "textoBase": "Andar de patins exige equilíbrio e bastante treino. Joelheiras protegem em caso de queda. No começo, o passo é bem devagar. Com a prática, o movimento fica mais firme.",
+  "enunciado": "Do que o texto fala?",
+  "opcoes": [
+   "As joelheiras de proteção.",
+   "Aprender a andar de patins.",
+   "Andar de patins sem cair nunca."
+  ],
+  "correta": 1,
+  "explicacao": "O texto fala sobre aprender e praticar andar de patins. As joelheiras são apenas um detalhe de segurança.",
+  "tiposErradas": [
+   "trecho",
+   "inventado"
+  ]
+ },
+ {
+  "id": 15,
+  "textoBase": "O cuidado com os animais de estimação exige carinho e atenção. Eles precisam de água limpa, comida e vacinas. Passeios também fazem bem para a saúde. Um lar acolhedor traz alegria.",
+  "enunciado": "Qual é o melhor título para o texto?",
+  "opcoes": [
+   "Os passeios no parque.",
+   "Os animais abandonados na rua.",
+   "Cuidar bem dos animais de estimação."
+  ],
+  "correta": 2,
+  "explicacao": "O texto mostra o que é preciso para cuidar bem dos animais de estimação. Os passeios são apenas parte desse cuidado.",
+  "tiposErradas": [
+   "trecho",
+   "troca"
+  ]
+ },
+ {
+  "id": 16,
+  "textoBase": "A festa junina da escola teve música, dança e comidas típicas. As bandeirinhas enfeitavam o pátio inteiro. Canjica e bolo de milho fizeram sucesso. Famílias inteiras participaram da noite.",
+  "enunciado": "Qual é o assunto principal?",
+  "opcoes": [
+   "A festa junina da escola.",
+   "As bandeirinhas coloridas.",
+   "A festa junina sem música."
+  ],
+  "correta": 0,
+  "explicacao": "O texto fala da festa junina da escola e da participação de todos. As bandeirinhas são apenas um detalhe da decoração.",
+  "tiposErradas": [
+   "trecho",
+   "contrario"
+  ]
+ },
+ {
+  "id": 17,
+  "textoBase": "Dormir bem ajuda o corpo a descansar e crescer com saúde. Um quarto escuro e silencioso facilita o sono. Evitar telas antes de deitar ajuda a relaxar. De manhã, o humor melhora.",
+  "enunciado": "Do que o texto fala?",
+  "opcoes": [
+   "O quarto escuro e calmo.",
+   "A importância de dormir bem.",
+   "Dormir pouco para jogar mais."
+  ],
+  "correta": 1,
+  "explicacao": "O texto explica como dormir bem faz bem para o corpo e para o dia seguinte. O quarto escuro é só um detalhe.",
+  "tiposErradas": [
+   "trecho",
+   "contrario"
+  ]
+ },
+ {
+  "id": 18,
+  "textoBase": "O jogo de tabuleiro ensinou a esperar a vez e respeitar regras. Quatro amigos jogavam concentrados na mesa. As peças coloridas avançavam devagar. Cada partida trazia novas surpresas.",
+  "enunciado": "Qual é o melhor título para o texto?",
+  "opcoes": [
+   "As peças coloridas na caixa.",
+   "A briga por causa do jogo.",
+   "O jogo de tabuleiro com amigos."
+  ],
+  "correta": 2,
+  "explicacao": "O texto fala do jogo de tabuleiro entre amigos e do que ele ensina. As peças são apenas um detalhe do jogo.",
+  "tiposErradas": [
+   "trecho",
+   "contrario"
+  ]
+ },
+ {
+  "id": 19,
+  "textoBase": "Plantar árvores deixa o ar mais fresco e dá sombra. As raízes ajudam a segurar a terra. Pássaros costumam fazer ninho nos galhos. Cuidar das árvores é cuidar do ambiente.",
+  "enunciado": "Qual é o assunto principal do texto?",
+  "opcoes": [
+   "Os benefícios de plantar árvores.",
+   "Os ninhos nos galhos altos.",
+   "Cortar todas as árvores da rua."
+  ],
+  "correta": 0,
+  "explicacao": "O texto destaca os benefícios de plantar e cuidar das árvores. Os ninhos são apenas um detalhe.",
+  "tiposErradas": [
+   "trecho",
+   "contrario"
+  ]
+ },
+ {
+  "id": 20,
+  "textoBase": "O passeio ao zoológico encantou as crianças do 3º ano. Elas observaram macacos, araras e jacarés. O guia contou curiosidades sobre cada bicho. Todos voltaram cheios de histórias.",
+  "enunciado": "Do que o texto fala?",
+  "opcoes": [
+   "As araras no viveiro.",
+   "O passeio da turma ao zoológico.",
+   "O passeio ao aquário da cidade."
+  ],
+  "correta": 1,
+  "explicacao": "O texto conta sobre o passeio da turma ao zoológico. As araras são apenas um dos animais citados.",
+  "tiposErradas": [
+   "trecho",
+   "troca"
+  ]
+ }
+]

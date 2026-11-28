@@ -1,0 +1,322 @@
+[
+ {
+  "id": 1,
+  "textoBase": "Tico é um cachorro alegre. Tico gosta de correr no quintal. Tico abana o rabo quando vê Leo.",
+  "enunciado": "Do que o texto fala?",
+  "opcoes": [
+   "Do cachorro Tico.",
+   "Do quintal da casa.",
+   "Do lanche do Leo."
+  ],
+  "correta": 0,
+  "explicacao": "O texto fala o tempo todo do cachorro Tico e do que ele faz. O quintal e o lanche não são o assunto principal.",
+  "tiposErradas": [
+   "trecho",
+   "inventado"
+  ]
+ },
+ {
+  "id": 2,
+  "textoBase": "A gata Mimi dorme na rede. Mimi lambe a patinha. Mimi gosta de ficar no sol.",
+  "enunciado": "Sobre o que é o texto?",
+  "opcoes": [
+   "Da rede do quarto.",
+   "Da gata Mimi.",
+   "Da chuva da tarde."
+  ],
+  "correta": 1,
+  "explicacao": "Todas as frases mostram o que acontece com a gata Mimi. A rede é só onde ela dorme, e a chuva não existe no texto.",
+  "tiposErradas": [
+   "trecho",
+   "inventado"
+  ]
+ },
+ {
+  "id": 3,
+  "textoBase": "Bia pinta desenhos coloridos. Bia usa lápis de cor. Bia guarda os desenhos na pasta.",
+  "enunciado": "Do que o texto fala?",
+  "opcoes": [
+   "Da pasta da escola.",
+   "Da roupa da Bia.",
+   "Dos desenhos da Bia."
+  ],
+  "correta": 2,
+  "explicacao": "O assunto do texto são os desenhos que Bia pinta e guarda. A roupa dela não aparece no texto.",
+  "tiposErradas": [
+   "trecho",
+   "inventado"
+  ]
+ },
+ {
+  "id": 4,
+  "textoBase": "O coelho Pipoca come cenoura. Pipoca pula pela grama. Pipoca tem orelhas grandes.",
+  "enunciado": "Sobre o que é o texto?",
+  "opcoes": [
+   "Do coelho Pipoca.",
+   "Da horta do vovô.",
+   "Do cachorro Pipoca."
+  ],
+  "correta": 0,
+  "explicacao": "O texto fala sobre o coelho Pipoca e suas características e brincadeiras. Ele é um coelho, não um cachorro.",
+  "tiposErradas": [
+   "inventado",
+   "troca"
+  ]
+ },
+ {
+  "id": 5,
+  "textoBase": "Pedro anda de bicicleta na praça. Pedro toca a campainha. Pedro pedala devagar.",
+  "enunciado": "Do que o texto fala?",
+  "opcoes": [
+   "Da praça vazia.",
+   "De Pedro andando de bike.",
+   "De Pedro dormindo cedo."
+  ],
+  "correta": 1,
+  "explicacao": "O texto mostra Pedro andando de bicicleta na praça. Ele não está dormindo no texto.",
+  "tiposErradas": [
+   "trecho",
+   "contrario"
+  ]
+ },
+ {
+  "id": 6,
+  "textoBase": "A tartaruga Lenta anda devagar. Lenta passeia pelo jardim. Lenta gosta de folhas verdes.",
+  "enunciado": "Sobre o que é o texto?",
+  "opcoes": [
+   "Do jardim da casa.",
+   "Do passarinho Lenta.",
+   "Da tartaruga Lenta."
+  ],
+  "correta": 2,
+  "explicacao": "O texto conta sobre a tartaruga Lenta. Ela é uma tartaruga, não um passarinho.",
+  "tiposErradas": [
+   "trecho",
+   "troca"
+  ]
+ },
+ {
+  "id": 7,
+  "textoBase": "Sofia lê histórias antes de dormir. Sofia escolhe livros com figuras. Sofia guarda os livros na estante.",
+  "enunciado": "Do que o texto fala?",
+  "opcoes": [
+   "De Sofia lendo livros.",
+   "Da estante do quarto.",
+   "De Sofia jogando bola."
+  ],
+  "correta": 0,
+  "explicacao": "O foco do texto é Sofia lendo livros e cuidando deles. Jogar bola não aparece no texto.",
+  "tiposErradas": [
+   "trecho",
+   "inventado"
+  ]
+ },
+ {
+  "id": 8,
+  "textoBase": "O pato Zeca nada na lagoa. Zeca bate as asas na água. Zeca faz barulho feliz.",
+  "enunciado": "Sobre o que é o texto?",
+  "opcoes": [
+   "Da água da lagoa.",
+   "Do pato Zeca na lagoa.",
+   "Do pato Zeca seco."
+  ],
+  "correta": 1,
+  "explicacao": "O texto fala do pato Zeca nadando e brincando na lagoa. Como ele está na água, não está seco.",
+  "tiposErradas": [
+   "trecho",
+   "contrario"
+  ]
+ },
+ {
+  "id": 9,
+  "textoBase": "Lucas rega as plantas no quintal. Lucas usa o regador azul. Lucas cuida das flores.",
+  "enunciado": "Do que o texto fala?",
+  "opcoes": [
+   "Do regador azul.",
+   "Do quintal sem flores.",
+   "De Lucas cuidando de plantas."
+  ],
+  "correta": 2,
+  "explicacao": "O texto fala sobre Lucas regando e cuidando das plantas. Há flores no quintal, então não está sem flores.",
+  "tiposErradas": [
+   "trecho",
+   "contrario"
+  ]
+ },
+ {
+  "id": 10,
+  "textoBase": "A galinha Pintadinha cisca no terreiro. Pintadinha bica o milho. Pintadinha chama os pintinhos.",
+  "enunciado": "Sobre o que é o texto?",
+  "opcoes": [
+   "Da galinha Pintadinha.",
+   "Do milho na panela.",
+   "Da vaca Pintadinha."
+  ],
+  "correta": 0,
+  "explicacao": "O texto fala da galinha Pintadinha no terreiro. O bicho citado é uma galinha, não uma vaca.",
+  "tiposErradas": [
+   "inventado",
+   "troca"
+  ]
+ },
+ {
+  "id": 11,
+  "textoBase": "Duda monta blocos coloridos no tapete. Duda faz torres altas. Duda mostra a torre para o irmão.",
+  "enunciado": "Do que o texto fala?",
+  "opcoes": [
+   "Do tapete da sala.",
+   "De Duda brincando de montar.",
+   "Do irmão da Duda."
+  ],
+  "correta": 1,
+  "explicacao": "O texto mostra Duda montando torres com blocos. O tapete é só o lugar onde ela brinca.",
+  "tiposErradas": [
+   "trecho",
+   "troca"
+  ]
+ },
+ {
+  "id": 12,
+  "textoBase": "O peixe Dourado nada no aquário. Dourado abre e fecha a boca. Dourado segue o dedo de Ana.",
+  "enunciado": "Sobre o que é o texto?",
+  "opcoes": [
+   "Do dedo de Ana.",
+   "Do gato Dourado.",
+   "Do peixe Dourado."
+  ],
+  "correta": 2,
+  "explicacao": "O texto fala do peixe Dourado no aquário. Ele é um peixe, não um gato.",
+  "tiposErradas": [
+   "trecho",
+   "troca"
+  ]
+ },
+ {
+  "id": 13,
+  "textoBase": "Caio arruma a mochila para a aula. Caio coloca o caderno e o estojo. Caio fecha o zíper da mochila.",
+  "enunciado": "Do que o texto fala?",
+  "opcoes": [
+   "De Caio arrumando a mochila.",
+   "Do estojo quebrado.",
+   "De Caio faltando à aula."
+  ],
+  "correta": 0,
+  "explicacao": "Todas as frases mostram Caio arrumando a mochila para ir à aula. Não há falta à aula no texto.",
+  "tiposErradas": [
+   "inventado",
+   "contrario"
+  ]
+ },
+ {
+  "id": 14,
+  "textoBase": "A abelha Zuzu voa pelo jardim. Zuzu pousa nas flores. Zuzu leva pólen com cuidado.",
+  "enunciado": "Sobre o que é o texto?",
+  "opcoes": [
+   "Das flores do jardim.",
+   "Da abelha Zuzu.",
+   "Da abelha Zuzu dormindo."
+  ],
+  "correta": 1,
+  "explicacao": "O texto fala sobre a abelha Zuzu voando e visitando flores. Ela está ativa, não dormindo.",
+  "tiposErradas": [
+   "trecho",
+   "contrario"
+  ]
+ },
+ {
+  "id": 15,
+  "textoBase": "Vovó faz bolo de banana na cozinha. Vovó amassa as bananas maduras. Vovó coloca o bolo no forno.",
+  "enunciado": "Do que o texto fala?",
+  "opcoes": [
+   "Da cozinha da casa.",
+   "Do bolo de chocolate.",
+   "Da vovó fazendo bolo."
+  ],
+  "correta": 2,
+  "explicacao": "O texto mostra a vovó preparando um bolo de banana. O bolo é de banana, não de chocolate.",
+  "tiposErradas": [
+   "trecho",
+   "troca"
+  ]
+ },
+ {
+  "id": 16,
+  "textoBase": "O cavalo Trovão corre no pasto. Trovão balança a crina ao vento. Trovão para perto da cerca.",
+  "enunciado": "Sobre o que é o texto?",
+  "opcoes": [
+   "Do cavalo Trovão.",
+   "Da cerca do pasto.",
+   "Do cavalo Trovão deitado."
+  ],
+  "correta": 0,
+  "explicacao": "O texto fala do cavalo Trovão correndo e passeando no pasto. Ele corre e para, não está deitado.",
+  "tiposErradas": [
+   "trecho",
+   "contrario"
+  ]
+ },
+ {
+  "id": 17,
+  "textoBase": "Mari toca chocalho com o bebê. Mari canta uma música calma. Mari sorri para o bebê.",
+  "enunciado": "Do que o texto fala?",
+  "opcoes": [
+   "Do chocalho na caixa.",
+   "De Mari brincando com o bebê.",
+   "De Mari brigando com o bebê."
+  ],
+  "correta": 1,
+  "explicacao": "O texto mostra Mari cantando, brincando e sorrindo com o bebê. Não há briga no texto.",
+  "tiposErradas": [
+   "trecho",
+   "contrario"
+  ]
+ },
+ {
+  "id": 18,
+  "textoBase": "O macaquinho Chico sobe no galho. Chico pega uma fruta madura. Chico balança a cauda.",
+  "enunciado": "Sobre o que é o texto?",
+  "opcoes": [
+   "Da fruta madura.",
+   "Do cachorro Chico.",
+   "Do macaquinho Chico."
+  ],
+  "correta": 2,
+  "explicacao": "O texto fala do macaquinho Chico e seus movimentos. Ele é um macaquinho, não um cachorro.",
+  "tiposErradas": [
+   "trecho",
+   "troca"
+  ]
+ },
+ {
+  "id": 19,
+  "textoBase": "Rafa lava as mãos antes do lanche. Rafa passa sabão com calma. Rafa enxágua e seca na toalha.",
+  "enunciado": "Do que o texto fala?",
+  "opcoes": [
+   "De Rafa lavando as mãos.",
+   "Da toalha molhada.",
+   "De Rafa sujando as mãos."
+  ],
+  "correta": 0,
+  "explicacao": "O texto conta passo a passo Rafa lavando as mãos. Ele limpa as mãos, não suja.",
+  "tiposErradas": [
+   "trecho",
+   "contrario"
+  ]
+ },
+ {
+  "id": 20,
+  "textoBase": "A coruja Luna abre os olhos à noite. Luna observa a árvore quietinha. Luna gira a cabeça devagar.",
+  "enunciado": "Sobre o que é o texto?",
+  "opcoes": [
+   "Da árvore do quintal.",
+   "Da coruja Luna.",
+   "Da coruja Luna de dia."
+  ],
+  "correta": 1,
+  "explicacao": "O texto fala sobre a coruja Luna atenta à noite. O texto diz que ela está à noite, não de dia.",
+  "tiposErradas": [
+   "trecho",
+   "contrario"
+  ]
+ }
+]

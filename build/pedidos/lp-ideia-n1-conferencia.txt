@@ -1,0 +1,32 @@
+Corrija só estas questões, sem mudar as outras, e mande o lote inteiro de novo, em JSON, no mesmo formato:
+
+Questão 2:
+  - errada "Da rede do quarto." com 18 letras (a certa tem 13; peça entre 10 e 16)
+  - errada "Da chuva da tarde." com 18 letras (a certa tem 13; peça entre 10 e 16)
+
+Questão 5:
+  - errada "Da praça vazia." com 15 letras (a certa tem 25; peça entre 19 e 32)
+
+Questão 9:
+  - errada "Do regador azul." com 16 letras (a certa tem 29; peça entre 22 e 37)
+
+Questão 11:
+  - errada "Do tapete da sala." com 18 letras (a certa tem 28; peça entre 21 e 36)
+  - errada "Do irmão da Duda." com 17 letras (a certa tem 28; peça entre 21 e 36)
+
+Questão 13:
+  - errada "Do estojo quebrado." com 19 letras (a certa tem 28; peça entre 21 e 36)
+
+Questão 14:
+  - errada "Das flores do jardim." com 21 letras (a certa tem 15; peça entre 12 e 19)
+  - errada "Da abelha Zuzu dormindo." com 24 letras (a certa tem 15; peça entre 12 e 19)
+
+Questão 16:
+  - errada "Do cavalo Trovão deitado." com 25 letras (a certa tem 17; peça entre 13 e 22)
+
+Questão 17:
+  - errada "Do chocalho na caixa." com 21 letras (a certa tem 29; peça entre 22 e 37)
+
+Questão 20:
+  - errada "Da árvore do quintal." com 21 letras (a certa tem 15; peça entre 12 e 19)
+  - errada "Da coruja Luna de dia." com 22 letras (a certa tem 15; peça entre 12 e 19)
