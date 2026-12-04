@@ -7,6 +7,7 @@ const TAMANHOS = {
   'celular-escuro': { width: 390, height: 844, escuro: true },
   'tablet-deitado': { width: 1280, height: 800 },
   'tablet-em-pe': { width: 800, height: 1280 },
+  'celular-deitado': { width: 844, height: 390 },
 };
 
 // Tamanhos a mais só do antes/depois: cor Creme, letra grande, sem movimento e impressão
