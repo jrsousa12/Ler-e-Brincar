@@ -15,6 +15,9 @@ Regra: ao concluir um item, movê-lo para `HISTORICO.md` (com a data) e tirá-lo
 ### Reestruturação + Fase 10 — plano aprovado pelo dono em 27/11
 Decisões: menu **por matéria**; estilo **o atual, mais caprichado**; expansão **só a Fase 10**. Fazer na ordem (A a D feitas, ver `HISTORICO.md`): nada pendente.
 
+### Ampliação dos temas — aprovada pelo dono em 06/12
+- Somar 25 questões a cada um dos 39 temas (habilidades BNCC), 4 temas por rodada, pela outra IA. Motor `build/ampliar.js` (painel mostra o que falta). Concluir = painel com todos os temas ✔.
+
 ### Depois (ideias, não aprovadas)
 - Ligar o nível por habilidade (`js/nivel.js`) às brincadeiras com níveis próprios (trem, gráfico, formas, relógio).
 - Ver se Pacotes de contas viram formato de LP após o teste em `NOTAS.md`.

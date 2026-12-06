@@ -28,11 +28,14 @@ function contar(lista, campo) {
 }
 
 // lp/mat: o tema da ficha com menos itens no app (só da série pedida, se houver)
+// lingua = temas de Português com roteiro 'lingua' (ortografia, sílabas, gramática); lp = os de leitura de texto
 function tema(tipo, op) {
-  const lista = ficha.temas[tipo].filter(t => !op.serie || t.serie === op.serie);
-  const n = contar(LB()[tipo], 'habilidadeBNCC');
+  const area = tipo === 'lingua' ? 'lp' : tipo;
+  const daqui = t => area !== 'lp' || (t.roteiro === 'lingua') === (tipo === 'lingua');
+  const lista = ficha.temas[area].filter(t => daqui(t) && (!op.serie || t.serie === op.serie));
+  const n = contar(LB()[area], 'habilidadeBNCC');
   if (op.bncc) {
-    const t = ficha.temas[tipo].find(x => x.bncc === op.bncc);
+    const t = ficha.temas[area].find(x => x.bncc === op.bncc && daqui(x));
     if (!t) throw new Error('código ' + op.bncc + ' não está nos temas de ' + tipo + ' (build/fichas/pedir.json)');
     return { ...t, tem: n[t.bncc] || 0 };
   }

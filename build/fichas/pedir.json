@@ -1,5 +1,5 @@
 {
-  "_leia": "Ficha do motor build/pedir.js (pedidos para outra IA). 'temas': para lp e mat, o motor escolhe o tema cujo código BNCC tem MENOS itens no app (calibrar = editar aqui). 'serie': série do tema. 'qtd': quantidade padrão de cada tipo. 'roteiros': arquivo de build/roteiros/ de cada tipo; 'destino': onde salvar a resposta; 'depois': comandos para rodar ({arq} = arquivo salvo, {serie} = série, {nivel} = nível). 'dificuldade': para lp, como deve ser cada nível (vai no lugar de [DIFICULDADE] do roteiro; --nivel escolhe). 'cenas': ideia de cena (número do desenho → frase) para o tipo desenho, quando o título sozinho repetiria outro desenho.",
+  "_leia": "Ficha do motor build/pedir.js (pedidos para outra IA). 'temas': para lp e mat, o motor escolhe o tema cujo código BNCC tem MENOS itens no app (calibrar = editar aqui). 'serie': série do tema. 'qtd': quantidade padrão de cada tipo. 'roteiros': arquivo de build/roteiros/ de cada tipo; 'destino': onde salvar a resposta; 'depois': comandos para rodar ({arq} = arquivo salvo, {serie} = série, {nivel} = nível). 'dificuldade': para lp, como deve ser cada nível (vai no lugar de [DIFICULDADE] do roteiro; --nivel escolhe). 'cenas': ideia de cena (número do desenho → frase) para o tipo desenho, quando o título sozinho repetiria outro desenho. Temas de Português com roteiro 'lingua' (ortografia, sílabas, gramática) usam build/roteiros/lote-lingua.md; os outros (leitura de texto) usam lote-lp.md.",
   "dificuldade": {
     "lp": {
       "1": "Nível 1, o mais fácil (ela está começando): texto de 2 ou 3 frases bem curtas sobre UM só assunto, que aparece logo na primeira frase e se repete nas outras (ex.: o nome do bicho em todas as frases). Pergunta direta, como \"Do que o texto fala?\" ou \"Sobre o que é o texto?\". A certa é bem curta (até 30 letras), ex.: \"Do gato da Bia.\". Uma errada é algo que só aparece de passagem no texto (\"trecho\"); a outra é \"troca\" ou \"inventado\".",
@@ -9,6 +9,7 @@
   },
   "qtd": {
     "lp": 20,
+    "lingua": 20,
     "mat": 20,
     "silabas": 15,
     "ordem": 10,
@@ -47,6 +48,119 @@
         "tema": "para que serve o texto (bilhete, receita, convite, aviso)",
         "bncc": "EF15LP01",
         "serie": 2
+      },
+      {
+        "tema": "som e letra: com que letra ou sílaba começa a palavra",
+        "bncc": "EF01LP08",
+        "serie": 2,
+        "roteiro": "lingua"
+      },
+      {
+        "tema": "ordem alfabética: qual palavra vem primeiro",
+        "bncc": "EF01LP10",
+        "serie": 2,
+        "roteiro": "lingua"
+      },
+      {
+        "tema": "sílabas: separar, contar e trocar sílabas para formar palavras novas",
+        "bncc": "EF02LP02",
+        "serie": 2,
+        "roteiro": "lingua"
+      },
+      {
+        "tema": "escrever certo palavras com sílabas simples e com encontro de consoantes (bra, cla, pre)",
+        "bncc": "EF02LP04",
+        "serie": 2,
+        "roteiro": "lingua"
+      },
+      {
+        "tema": "palavras com til, M e N (mão, campo, canto)",
+        "bncc": "EF02LP05",
+        "serie": 2,
+        "roteiro": "lingua"
+      },
+      {
+        "tema": "separar certo as palavras na frase (sem juntar nem cortar palavras)",
+        "bncc": "EF02LP08",
+        "serie": 2,
+        "roteiro": "lingua"
+      },
+      {
+        "tema": "ponto final, ponto de interrogação e ponto de exclamação",
+        "bncc": "EF02LP09",
+        "serie": 2,
+        "roteiro": "lingua"
+      },
+      {
+        "tema": "sinônimos e antônimos (palavra de mesmo sentido e de sentido contrário)",
+        "bncc": "EF02LP10",
+        "serie": 2,
+        "roteiro": "lingua"
+      },
+      {
+        "tema": "ler e entender textos curtos de histórias, fábulas e poemas",
+        "bncc": "EF02LP26",
+        "serie": 2
+      },
+      {
+        "tema": "escrever certo: C ou QU, G ou GU, R ou RR, S ou SS, final em O ou U, E ou I",
+        "bncc": "EF03LP01",
+        "serie": 3,
+        "roteiro": "lingua"
+      },
+      {
+        "tema": "palavras com LH, NH e CH",
+        "bncc": "EF03LP03",
+        "serie": 3,
+        "roteiro": "lingua"
+      },
+      {
+        "tema": "acento agudo e circunflexo (café, avô, você, pé)",
+        "bncc": "EF03LP04",
+        "serie": 3,
+        "roteiro": "lingua"
+      },
+      {
+        "tema": "contar sílabas: monossílaba, dissílaba, trissílaba e polissílaba",
+        "bncc": "EF03LP05",
+        "serie": 3,
+        "roteiro": "lingua"
+      },
+      {
+        "tema": "sílaba mais forte da palavra (sílaba tônica)",
+        "bncc": "EF03LP06",
+        "serie": 3,
+        "roteiro": "lingua"
+      },
+      {
+        "tema": "substantivo (nome) e verbo (ação) na frase",
+        "bncc": "EF03LP08",
+        "serie": 3,
+        "roteiro": "lingua"
+      },
+      {
+        "tema": "adjetivo: palavra que diz como é a coisa ou a pessoa",
+        "bncc": "EF03LP09",
+        "serie": 3,
+        "roteiro": "lingua"
+      },
+      {
+        "tema": "rimas em cantigas, quadrinhas, parlendas e trava-línguas",
+        "bncc": "EF12LP07",
+        "serie": 2,
+        "roteiro": "lingua"
+      },
+      {
+        "tema": "escrever frases certas: plural, concordância e ortografia",
+        "bncc": "EF35LP07",
+        "serie": 3,
+        "roteiro": "lingua"
+      },
+      {
+        "tema": "palavras de grafia difícil e com H no começo (hoje, homem, hora)",
+        "bncc": "EF35LP13",
+        "serie": 3,
+        "roteiro": "lingua"
       }
     ],
     "mat": [
@@ -109,11 +223,42 @@
         "tema": "compras e troco",
         "bncc": "EF03MA24",
         "serie": 3
+      },
+      {
+        "tema": "fatos básicos de somar e tirar (conta de cabeça até 20)",
+        "bncc": "EF02MA05",
+        "serie": 2
+      },
+      {
+        "tema": "sólidos geométricos: cubo, bloco, pirâmide, cone, cilindro e esfera",
+        "bncc": "EF02MA14",
+        "serie": 2
+      },
+      {
+        "tema": "medir e comparar peso e capacidade (kg, g, litro)",
+        "bncc": "EF02MA17",
+        "serie": 2
+      },
+      {
+        "tema": "calendário: dias da semana, meses e quanto tempo falta",
+        "bncc": "EF02MA18",
+        "serie": 2
+      },
+      {
+        "tema": "fatos básicos de somar e multiplicar (tabuada de cabeça)",
+        "bncc": "EF03MA03",
+        "serie": 3
+      },
+      {
+        "tema": "problemas de juntar, tirar, comparar e completar",
+        "bncc": "EF03MA06",
+        "serie": 3
       }
     ]
   },
   "roteiros": {
     "lp": "lote-lp.md",
+    "lingua": "lote-lingua.md",
     "mat": "lote-mat.md",
     "silabas": "lote-silabas.md",
     "ordem": "lote-ordem.md",
@@ -123,6 +268,7 @@
   },
   "destino": {
     "lp": "lp-{lote}.json",
+    "lingua": "lingua-{lote}.json",
     "mat": "mat-{lote}.json",
     "silabas": "silabas-{lote}.txt",
     "ordem": "ordem-{lote}.txt",
@@ -134,6 +280,10 @@
     "lp": [
       "node build/importar-lp.js {arq} --nivel {nivel} --bncc {bncc}",
       "depois siga o passo \"Lote em JSON do dono\" do CLAUDE.md"
+    ],
+    "lingua": [
+      "node build/importar-lp.js {arq} --lingua --nivel {nivel} --bncc {bncc}",
+      "node build/gerar-lp.js {txt} --gravar"
     ],
     "mat": [
       "node build/importar-mat.js {arq} --serie {serie}",

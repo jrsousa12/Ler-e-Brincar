@@ -43,6 +43,7 @@
     "t_bncc": "testes/t_bncc.js",
     "t_figuras_mat": "testes/t_figuras_mat.js",
     "t_pedir": "testes/t_pedir.js",
+    "t_ampliar": "testes/t_ampliar.js",
     "t_pacote": "testes/t_pacote.js",
     "t_rolagem": "testes/t_rolagem.js",
     "t_ondeparou": "testes/t_ondeparou.js",
@@ -177,7 +178,8 @@
       "catalogo",
       "t_item",
       "t_conferir",
-      "t_catalogo"
+      "t_catalogo",
+      "t_ampliar"
     ],
     "build/escrever.js": [
       "t_item",
@@ -207,7 +209,8 @@
       "t_bncc",
       "t_figuras_mat",
       "t_importar_mat",
-      "t_ajustar_mat"
+      "t_ajustar_mat",
+      "t_ampliar"
     ],
     "build/fichas/mat.json": [
       "t_gerar_mat",
@@ -472,7 +475,8 @@
     "build/gerar-lp.js": [
       "t_gerar_lp",
       "t_ajustar",
-      "t_bncc"
+      "t_bncc",
+      "t_ampliar"
     ],
     "build/fichas/lp.json": [
       "t_gerar_lp"
@@ -519,7 +523,8 @@
       "t_ajustar"
     ],
     "build/importar-lp.js": [
-      "t_ajustar"
+      "t_ajustar",
+      "t_ampliar"
     ],
     "build/fichas/ajustar.json": [
       "t_ajustar"
@@ -565,7 +570,8 @@
       "t_figuras_mat"
     ],
     "build/importar-mat.js": [
-      "t_importar_mat"
+      "t_importar_mat",
+      "t_ampliar"
     ],
     "testes/t_importar_mat.js": [
       "t_importar_mat"
@@ -581,13 +587,16 @@
       "t_ajustar_mat"
     ],
     "build/pedir.js": [
-      "t_pedir"
+      "t_pedir",
+      "t_ampliar"
     ],
     "build/pedir-dados.js": [
-      "t_pedir"
+      "t_pedir",
+      "t_ampliar"
     ],
     "build/fichas/pedir.json": [
-      "t_pedir"
+      "t_pedir",
+      "t_ampliar"
     ],
     "build/roteiros/": [
       "t_pedir"
@@ -791,10 +800,23 @@
     ],
     "js/nomeshab.js": [
       "t_nivel",
-      "t_pacote"
+      "t_pacote",
+      "t_ampliar"
     ],
     "testes/t_nivel.js": [
       "t_nivel"
+    ],
+    "build/ampliar.js": [
+      "t_ampliar"
+    ],
+    "build/ampliar-dados.js": [
+      "t_ampliar"
+    ],
+    "testes/t_ampliar.js": [
+      "t_ampliar"
+    ],
+    "build/roteiros/lote-lingua.md": [
+      "t_ampliar"
     ]
   }
 }

@@ -1,6 +1,7 @@
 // Motor "pedir a outra IA": monta o texto pronto para colar noutra IA, já preenchido, a partir dos roteiros.
 // Uso:
 //   node build/pedir.js lp        [--qtd 20] [--serie 2|3] [--nivel 1|2|3] [--bncc EF35LP04] [--tema "texto"]
+//   node build/pedir.js lingua    [--qtd 20] [--serie 2|3] [--bncc EF03LP04]   (ortografia, sílabas, gramática)
 //   node build/pedir.js mat       [--qtd 20] [--serie 2|3] [--bncc EF02MA08] [--tema "texto"]
 //   node build/pedir.js silabas   [--qtd 15]          (Monte a Palavra)
 //   node build/pedir.js ordem     [--qtd 10]          (Ordem dos Fatos)
@@ -35,7 +36,7 @@ const juntar = partes => partes.length < 2 ? partes.join('') : partes.slice(0, -
 function preencher(tipo, op) {
   const v = { 'QUANTIDADE': op.qtd };
   let resumo = '', serie = op.serie || 2, bncc = '', nivel = 0;
-  if (tipo === 'lp' || tipo === 'mat') {
+  if (tipo === 'lp' || tipo === 'mat' || tipo === 'lingua') {
     if (op.nivel && !op.serie) op.serie = +D.serieDoNivel(op.nivel);
     const t = D.tema(tipo, op);
     serie = op.serie || t.serie;
@@ -122,4 +123,4 @@ function principal(argv) {
 }
 
 if (require.main === module) process.exitCode = principal(process.argv.slice(2));
-module.exports = { principal, trocar, trecho };
+module.exports = { principal, trocar, trecho, preencher };

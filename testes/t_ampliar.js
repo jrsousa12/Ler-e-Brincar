@@ -1,0 +1,88 @@
+// Teste guardado: motor de ampliação dos temas em rodadas (build/ampliar.js + build/ampliar-dados.js).
+// Uso: node testes/t_ampliar.js. Tudo numa cópia (conteúdo, pedidos, registro e sw.js); nada real é gravado.
+'use strict';
+const fs = require('fs');
+const path = require('path');
+const { execFileSync } = require('child_process');
+const copia = require('./_gerador');
+const raiz = path.join(__dirname, '..');
+let falhas = 0;
+const ok = (cond, msg) => { if (!cond) { falhas++; console.log('FALHA: ' + msg); } };
+
+const c = copia('build/ampliar.js');
+const pedidos = path.join(c.pasta, 'pedidos'), sw = path.join(c.pasta, 'sw.js');
+fs.copyFileSync(path.join(raiz, 'sw.js'), sw);
+const env = { ...process.env, CONTEUDO_RAIZ: c.pasta, PEDIDOS_RAIZ: pedidos, AMPLIAR_REGISTRO: path.join(c.pasta, 'ampliar.json'), SW_ARQ: sw, CATALOGO_SAIDA: path.join(c.pasta, 'CATALOGO.md') };
+const rodar = args => {
+  try { return { cod: 0, saida: execFileSync('node', [path.join(raiz, 'build/ampliar.js'), ...args], { env }).toString() }; }
+  catch (e) { return { cod: e.status, saida: e.stdout.toString() }; }
+};
+const versao = () => +fs.readFileSync(sw, 'utf8').match(/lb-v(\d+)/)[1];
+const pasta = path.join(pedidos, 'ampliar-1');
+
+// Painel: fixa o ponto de partida e sugere 4 temas
+let r = rodar([]);
+ok(r.cod === 0 && /\d+ temas, \+25 em cada/.test(r.saida), 'painel roda: ' + r.saida.split('\n')[0]);
+ok(fs.existsSync(env.AMPLIAR_REGISTRO), 'painel grava o registro com o ponto de partida');
+ok(/Próxima rodada: (EF\w+, ){3}EF\w+/.test(r.saida), 'painel sugere 4 temas');
+
+// Pedir: um texto por tema, sem colchete sobrando, com a lista do que já existe
+r = rodar(['pedir', '--temas', 'EF02MA06,EF35LP04,EF03LP04']);
+ok(r.cod === 0, 'pedir roda: ' + r.saida.trim().split('\n').pop());
+const textos = fs.existsSync(pasta) ? fs.readdirSync(pasta).filter(f => f.startsWith('pedido-')) : [];
+ok(textos.length === 3, '3 textos de pedido (achou ' + textos.length + ')');
+const lido = b => fs.readFileSync(path.join(pasta, textos.find(f => f.includes(b))), 'utf8');
+ok(lido('EF03LP04').includes('sobre a língua') && lido('EF35LP04').includes('interpretação de texto'), 'cada tema usa o seu roteiro (língua ou leitura)');
+for (const f of textos) {
+  const t = fs.readFileSync(path.join(pasta, f), 'utf8');
+  ok(!/\[[A-ZÀ-Ú][^\]\n]*\]/.test(t), f + ': sem colchete sobrando');
+  ok(t.includes(' 25 ') && t.includes('Não repita'), f + ': pede 25 e manda o que já existe');
+}
+ok(rodar(['pedir']).cod === 1, 'não abre outra rodada com uma aberta');
+ok(rodar(['pedir', '--temas', 'EF99XX99']).cod === 1, 'tema desconhecido dá erro');
+
+// Gravar sem respostas: avisa e não mexe na versão
+const v0 = versao();
+r = rodar(['gravar']);
+ok(r.cod === 1 && r.saida.includes('falta salvar a resposta'), 'gravar sem resposta avisa');
+ok(versao() === v0, 'sem nada gravado, a versão não muda');
+
+// Resposta de Matemática: grava, sobe a versão, a rodada continua aberta (falta Português)
+fs.writeFileSync(path.join(pasta, 'EF02MA06.json'), JSON.stringify([
+  { id: 1, conta: '13 - 5', resposta: 8, emoji: '🪁', enunciado: 'Rafa tinha 13 pipas no varal. O vento levou 5. Quantas pipas ficaram no varal?', fraseFinal: 'Ficaram 8 pipas.' },
+  { id: 2, conta: '16 + 3', resposta: 19, emoji: '🐞', enunciado: 'No jardim havia 16 joaninhas. Chegaram mais 3. Quantas joaninhas há no jardim agora?', fraseFinal: 'Há 19 joaninhas.' }
+]));
+r = rodar(['gravar']);
+ok(/EF02MA06: 2 gravadas/.test(r.saida), 'Matemática: 2 gravadas · ' + r.saida.split('\n').find(l => l.startsWith('EF02MA06')));
+ok(versao() === v0 + 1, 'gravou: versão do app sobe 1');
+ok(r.cod === 1 && r.saida.includes('pendente'), 'rodada segue aberta enquanto falta um tema');
+
+// Resposta de língua (acento): passa na conferência própria e grava com o título curto do app
+fs.writeFileSync(path.join(pasta, 'EF03LP04.json'), JSON.stringify([
+  { id: 1, enunciado: "Qual palavra está escrita certa na frase 'Meu ___ gosta de pescar.'?", opcoes: ['vovo', 'vovô', 'vóvo'], correta: 1,
+    explicacao: 'Vovô leva acento circunflexo no último O: vo-vô.', tiposErradas: ['falta-letra', 'sinal-errado'] }
+]));
+r = rodar(['gravar']);
+ok(/EF03LP04: 1 gravadas/.test(r.saida), 'língua: 1 gravada · ' + r.saida.split('\n').find(l => l.startsWith('EF03LP04')));
+ok(c.ler('lp.js').includes('Acentos'), 'língua: título curto do app (Acentos)');
+ok(/EF03LP04 \(lp\) (\d+) → (\d+)/.test(rodar([]).saida) && +RegExp.$2 === +RegExp.$1 + 1, 'a questão nova conta no tema pedido (BNCC não muda)');
+
+// Resposta de Português: com --aceitar grava mesmo fora do roteiro e fecha a rodada
+fs.writeFileSync(path.join(pasta, 'EF35LP04.json'), JSON.stringify([
+  { textoBase: 'Lia pegou o guarda-chuva e a capa amarela antes de sair para a escola.', enunciado: 'Como estava o tempo?',
+    opcoes: ['Estava chovendo', 'Estava muito quente', 'Estava de noite'], correta: 0,
+    explicacao: 'Ela levou guarda-chuva e capa, então estava chovendo.', tiposErradas: ['contrario', 'inventado'] }
+]));
+r = rodar(['gravar', '--aceitar']);
+ok(/EF35LP04: 1 gravadas/.test(r.saida), 'Português: 1 gravada · ' + r.saida.split('\n').find(l => l.startsWith('EF35LP04')));
+ok(r.cod === 0 && r.saida.includes('rodada fechada'), 'rodada fecha com os temas gravados');
+ok(c.validar().cod === 0, 'validador aceita o conteúdo gravado');
+const reg = JSON.parse(fs.readFileSync(env.AMPLIAR_REGISTRO, 'utf8'));
+ok(reg.rodadas[0].gravados.EF02MA06 === 2 && reg.rodadas[0].gravados.EF35LP04 === 1 && reg.rodadas[0].gravados.EF03LP04 === 1, 'registro guarda quantas foram gravadas');
+const painel = rodar([]).saida;
+ok(painel.includes('Próxima rodada:'), 'depois de fechar, o painel sugere a próxima');
+ok(/EF35LP04 \(lp\) (\d+) → (\d+)/.test(painel) && +RegExp.$2 === +RegExp.$1 + 1, 'leitura: a questão nova conta no tema pedido');
+
+c.apagar();
+console.log(falhas ? falhas + ' falha(s) em t_ampliar' : 'OK t_ampliar: painel, pedir, gravar, versão e registro');
+process.exit(falhas ? 1 : 0);

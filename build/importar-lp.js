@@ -1,5 +1,5 @@
 // Importador de Português: transforma o lote em JSON enviado pelo dono num pedido do gerar-lp.
-// Uso: node build/importar-lp.js <lote.json> [pedido.txt] [--molde interpretacao] [--titulo "Pistas do texto"] [--nivel 2] [--bncc EF15LP03] [--aceitar]
+// Uso: node build/importar-lp.js <lote.json> [pedido.txt] [--lingua] [--molde interpretacao] [--titulo "Pistas do texto"] [--nivel 2] [--bncc EF15LP03] [--aceitar]
 // Cada item do JSON: { textoBase?, enunciado, opcoes: [3], correta: índice, explicacao, tiposErradas?: [2], categoria? }
 // Na chegada, confere as regras do roteiro (build/roteiros/lote-lp.md) com o motor de ajuste: tamanho da certa,
 // erradas equilibradas, tipos diferentes da série, nada absurdo. Com problema, não grava e escreve
@@ -42,19 +42,34 @@ function conferirItem(item, nivel) {
   return p;
 }
 
+// --lingua (ortografia, sílabas, gramática; roteiro build/roteiros/lote-lingua.md): regras próprias, sem texto
+const TIPOS_LINGUA = ['troca-letra', 'falta-letra', 'sobra-letra', 'junta-separa', 'conta-errada', 'parecida', 'outra-classe', 'sinal-errado'];
+function conferirLingua(item) {
+  const { opcoes, correta, explicacao } = item, p = [];
+  const certa = limpar(opcoes[correta]);
+  if (certa.length > 60) p.push('a certa tem ' + certa.length + ' letras (máximo 60)');
+  if (new Set(opcoes.map(o => limpar(o).toLowerCase())).size !== 3) p.push('as 3 opções precisam ser diferentes');
+  if (limpar(item.enunciado).length > 200) p.push('enunciado comprido demais (máximo 200 letras)');
+  const tipos = item.tiposErradas;
+  if (!Array.isArray(tipos) || tipos.length !== 2) p.push('falta "tiposErradas" com os 2 tipos das erradas');
+  else tipos.filter(t => !TIPOS_LINGUA.includes(t)).forEach(t => p.push('tipo de errada "' + t + '" não existe (' + TIPOS_LINGUA.join(', ') + ')'));
+  if (/"/.test(item.enunciado + explicacao + opcoes.join(''))) p.push('use aspas simples, não aspas duplas');
+  return p;
+}
+
 function principal(argv) {
   const args = [...argv];
-  const aceitar = args.includes('--aceitar');
-  const op = { molde: opcao(args, 'molde') || 'interpretacao', titulo: opcao(args, 'titulo'), nivel: opcao(args, 'nivel'), bncc: opcao(args, 'bncc') };
+  const aceitar = args.includes('--aceitar'), lingua = args.includes('--lingua');
+  const op = { molde: opcao(args, 'molde') || (lingua ? 'escolha' : 'interpretacao'), titulo: opcao(args, 'titulo'), nivel: opcao(args, 'nivel'), bncc: opcao(args, 'bncc') };
   const [entrada, saida = (entrada || '').replace(/\.json$/, '') + '.txt'] = args.filter(a => !a.startsWith('--'));
   if (!entrada) { console.log('Uso: node build/importar-lp.js <lote.json> [pedido.txt] [--molde interpretacao] [--titulo ...] [--nivel 2] [--bncc ...] [--aceitar]'); return 1; }
   return importarLote({
     motor: 'importar-lp.js', entrada, saida, aceitar, notaAceitar: ' (o ajuste corrige depois)',
     linhaDe: (item) => linhaDe(item, op),
-    conferir: (item) => conferirItem(item, op.nivel || item.nivel || 2),
+    conferir: (item) => lingua ? conferirLingua(item) : conferirItem(item, op.nivel || item.nivel || 2),
     depois: 'node build/gerar-lp.js ' + saida + ' --gravar e node build/ajustar-lp.js <ids gravados>',
   });
 }
 
 if (require.main === module) process.exit(principal(process.argv.slice(2)));
-module.exports = { linhaDe, conferirItem };
+module.exports = { linhaDe, conferirItem, conferirLingua };
