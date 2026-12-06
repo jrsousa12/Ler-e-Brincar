@@ -43,5 +43,17 @@
     "EF03MA03": 29,
     "EF03MA06": 2
   },
-  "rodadas": []
+  "rodadas": [
+    {
+      "n": 1,
+      "data": "2026-12-06",
+      "temas": [
+        "EF01LP08",
+        "EF02LP08",
+        "EF02MA07",
+        "EF03LP05"
+      ],
+      "gravados": {}
+    }
+  ]
 }
