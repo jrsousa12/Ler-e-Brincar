@@ -1,0 +1,27 @@
+# Fatos básicos de somar e tirar até 20 (EF02MA05): contas diretas
+8 + 6 | 🍎
+9 + 6 | 🍓
+6 + 6 | 🎈
+7 + 8 | 🍪
+9 + 9 | 🐟
+5 + 9 | 🍬
+4 + 8 | ⭐
+8 + 5 | 🚗
+7 + 7 | 🐸
+6 + 9 | 🌼
+12 − 4 | 🍎
+15 − 7 | 🍓
+13 − 6 | 🎈
+17 − 9 | 🍪
+14 − 8 | 🐟
+16 − 7 | 🍬
+11 − 4 | ⭐
+18 − 9 | 🚗
+20 − 8 | 🐸
+15 − 8 | 🌼
+? 7 + ___ = 15. Qual número falta? | *8 | 7 | 9 | 7 + 8 = 15, então falta 8. | bncc=EF02MA05 | emoji=🔢
+? 9 + ___ = 14. Qual número falta? | *5 | 4 | 6 | 9 + 5 = 14, então falta 5. | bncc=EF02MA05 | emoji=🧮
+? ___ + 6 = 13. Qual número falta? | *7 | 6 | 8 | 7 + 6 = 13, então falta 7. | bncc=EF02MA05 | emoji=➕
+? Qual conta dá 12? | *7 + 5 | 7 + 6 | 6 + 5 | 7 + 5 = 12. | bncc=EF02MA05 | emoji=➖
+? Qual conta dá 8? | *14 − 6 | 14 − 5 | 14 − 7 | 14 − 6 = 8. | bncc=EF02MA05 | emoji=🎯
+? Para chegar a 20 saindo do 12, quanto falta? | *8 | 7 | 9 | 12 + 8 = 20, então faltam 8. | bncc=EF02MA05 | emoji=🧩
