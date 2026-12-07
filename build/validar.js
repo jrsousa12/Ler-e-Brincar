@@ -28,7 +28,8 @@ function checaQuestao(id, q) {
   if (!q.explicacao) erro(id, 'sem explicação');
   if (/\d\s-\s\d/.test(q.enunciado + q.explicacao)) erro(id, 'use − (sinal de menos), não hífen');
   // Conta escrita no enunciado: confere o resultado
-  const m = (q.enunciado || '').match(/(\d+)\s*([+−×÷])\s*(\d+)\?/);
+  // (só conta simples: "2 + 2 + 2 + 2?" é soma encadeada, não "a + b?")
+  const m = (q.enunciado || '').match(/(?<![\d+−×÷]\s*)(\d+)\s*([+−×÷])\s*(\d+)\?/);
   if (m && i >= 0) {
     const a = +m[1], b = +m[3];
     const r = { '+': a + b, '−': a - b, '×': a * b, '÷': a / b }[m[2]];

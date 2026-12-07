@@ -1,0 +1,377 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Com que letra começa a palavra 'cachorro'?",
+    "opcoes": [
+      "C",
+      "K",
+      "Q"
+    ],
+    "correta": 0,
+    "explicacao": "Cachorro começa com a letra C, fazendo o som de CA: ca-chor-ro.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Qual palavra começa com a mesma sílaba de 'banana'?",
+    "opcoes": [
+      "baleia",
+      "boneca",
+      "bicicleta"
+    ],
+    "correta": 0,
+    "explicacao": "Banana e baleia começam com a sílaba BA (ba-na-na, ba-lei-a).",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Com qual sílaba começa o nome do desenho de uma 'girafa'?",
+    "opcoes": [
+      "JI",
+      "GI",
+      "GE"
+    ],
+    "correta": 1,
+    "explicacao": "Girafa se escreve com a sílaba inicial GI: gi-ra-fa.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual palavra começa com a letra F?",
+    "opcoes": [
+      "vaca",
+      "foca",
+      "pato"
+    ],
+    "correta": 1,
+    "explicacao": "Foca começa com a letra F (fo-ca). Vaca começa com V e pato com P.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Complete a frase com uma palavra que começa com M: 'Eu gosto de comer ___.'",
+    "opcoes": [
+      "maçã",
+      "nanica",
+      "pêra"
+    ],
+    "correta": 0,
+    "explicacao": "Maçã começa com a letra M (ma-çã) e combina com a frase.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Com que sílaba começa a palavra 'sapato'?",
+    "opcoes": [
+      "ÇA",
+      "ZA",
+      "SA"
+    ],
+    "correta": 2,
+    "explicacao": "Sapato começa com a sílaba SA: sa-pa-to. Nunca usamos Ç no começo da palavra.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual destas palavras começa com a mesma letra de 'elefante'?",
+    "opcoes": [
+      "escola",
+      "igreja",
+      "abelha"
+    ],
+    "correta": 0,
+    "explicacao": "Elefante e escola começam com a vogal E.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual palavra começa com a sílaba CA?",
+    "opcoes": [
+      "cavalo",
+      "cebola",
+      "cidade"
+    ],
+    "correta": 0,
+    "explicacao": "Cavalo começa com CA (ca-va-lo). Cebola começa com CE e cidade com CI.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Com que letra começa a palavra 'jacaré'?",
+    "opcoes": [
+      "G",
+      "J",
+      "X"
+    ],
+    "correta": 1,
+    "explicacao": "Jacaré começa com a letra J: ja-ca-ré.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual palavra começa com a mesma sílaba de 'pipoca'?",
+    "opcoes": [
+      "panela",
+      "peteca",
+      "pirulito"
+    ],
+    "correta": 2,
+    "explicacao": "Pipoca e pirulito começam com a sílaba PI (pi-po-ca, pi-ru-li-to).",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Qual palavra completa a frase e começa com B? 'O menino chutou a ___.'",
+    "opcoes": [
+      "bola",
+      "mola",
+      "cola"
+    ],
+    "correta": 0,
+    "explicacao": "Bola começa com a letra B (bo-la) e faz sentido na frase.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Com que sílaba começa a palavra 'tartaruga'?",
+    "opcoes": [
+      "TA",
+      "TAR",
+      "TRA"
+    ],
+    "correta": 1,
+    "explicacao": "A primeira sílaba de tartaruga é TAR: tar-ta-ru-ga.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual palavra começa com a letra V?",
+    "opcoes": [
+      "fada",
+      "vela",
+      "bela"
+    ],
+    "correta": 1,
+    "explicacao": "Vela começa com a letra V (ve-la). Fada começa com F e bela com B.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Qual destas palavras começa com a sílaba CO?",
+    "opcoes": [
+      "coelho",
+      "cavalo",
+      "coruja"
+    ],
+    "correta": 0,
+    "explicacao": "Coelho começa com a sílaba CO (co-e-lho).",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Com que letra começa a palavra 'zebra'?",
+    "opcoes": [
+      "S",
+      "C",
+      "Z"
+    ],
+    "correta": 2,
+    "explicacao": "Zebra começa com a letra Z: ze-bra.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Qual palavra começa com a mesma sílaba de 'macaco'?",
+    "opcoes": [
+      "maleta",
+      "menina",
+      "mochila"
+    ],
+    "correta": 0,
+    "explicacao": "Macaco e maleta começam com a sílaba MA (ma-ca-co, ma-le-ta).",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Com que sílaba começa a palavra 'formiga'?",
+    "opcoes": [
+      "FO",
+      "FOR",
+      "FRO"
+    ],
+    "correta": 1,
+    "explicacao": "Formiga começa com a sílaba FOR: for-mi-ga.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Qual palavra começa com a letra D?",
+    "opcoes": [
+      "tatu",
+      "dado",
+      "gato"
+    ],
+    "correta": 1,
+    "explicacao": "Dado começa com a letra D (da-do). Tatu começa com T e gato com G.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Com que letra começa a palavra 'xícara'?",
+    "opcoes": [
+      "X",
+      "CH",
+      "S"
+    ],
+    "correta": 0,
+    "explicacao": "Xícara começa com a letra X: xí-ca-ra.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Qual palavra começa com a mesma sílaba de 'tomate'?",
+    "opcoes": [
+      "tapete",
+      "tigela",
+      "toalha"
+    ],
+    "correta": 2,
+    "explicacao": "Tomate e toalha começam com a sílaba TO (to-ma-te, to-a-lha).",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Complete a frase com uma palavra que começa com L: 'Eu escrevo no caderno com o ___.'",
+    "opcoes": [
+      "lápis",
+      "giz",
+      "pincel"
+    ],
+    "correta": 0,
+    "explicacao": "Lápis começa com a letra L (lá-pis) e completa bem a frase.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Com que sílaba começa a palavra 'borboleta'?",
+    "opcoes": [
+      "BO",
+      "BOR",
+      "BRO"
+    ],
+    "correta": 1,
+    "explicacao": "Borboleta começa com a sílaba BOR: bor-bo-le-ta.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Qual palavra começa com a letra G?",
+    "opcoes": [
+      "galinha",
+      "calinha",
+      "janelinha"
+    ],
+    "correta": 0,
+    "explicacao": "Galinha começa com a letra G: ga-li-nha.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Qual destas palavras começa com a sílaba LE?",
+    "opcoes": [
+      "leão",
+      "lápis",
+      "livro"
+    ],
+    "correta": 0,
+    "explicacao": "Leão começa com a sílaba LE (le-ão). Lápis começa com LÁ e livro com LI.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Com que letra começa a palavra 'hipopótamo', mesmo sem ter som?",
+    "opcoes": [
+      "I",
+      "H",
+      "E"
+    ],
+    "correta": 1,
+    "explicacao": "Hipopótamo começa com a letra H, que é muda no início das palavras.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  }
+]

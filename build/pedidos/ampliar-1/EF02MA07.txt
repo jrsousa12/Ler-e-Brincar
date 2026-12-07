@@ -1,0 +1,26 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-1/EF02MA07.json por build/importar-mat.js (25 itens)
+3 x 4 | 🍎 | Mamãe colocou 4 maçãs em cada uma das 3 cestas. Quantas maçãs há ao todo? | Há 12 maçãs ao todo.
+4 x 2 | 👟 | No quarto há 4 pares de tênis. Sabendo que cada par tem 2 tênis, quantos tênis são? | São 8 tênis ao todo.
+5 x 3 | 🎈 | Para a festa, papai encheu 5 pacotes com 3 balões em cada um. Quantos balões ele encheu? | Ele encheu 15 balões.
+2 x 6 | 🥚 | Vovó comprou 2 caixas com 6 ovos em cada caixa. Quantos ovos ela comprou? | Ela comprou 12 ovos.
+3 x 5 | ✏️ | Na mesa há 3 estojos com 5 lápis em cada um. Quantos lápis há no total? | Há 15 lápis no total.
+? Qual conta representa 4 grupos com 3 figurinhas em cada grupo? | 4 + 3 | *4 x 3 | 3 + 3 | Quando temos 4 grupos iguais de 3 figurinhas, fazemos a multiplicação 4 x 3. | bncc=EF02MA07 | emoji=🃏
+4 x 5 | 🌸 | No jardim há 4 vasos e cada vaso tem 5 flores. Quantas flores há no jardim? | Há 20 flores no jardim.
+2 x 8 | 🍪 | Lucas colocou 8 biscoitos em cada um dos 2 pratos. Quantos biscoitos ele colocou? | Ele colocou 16 biscoitos.
+6 x 2 | 🚲 | No bicicletário da escola há 6 bicicletas. Cada bicicleta tem 2 rodas. Quantas rodas há ao todo? | Há 12 rodas ao todo.
+? Em 3 caixas há 6 bombons em cada uma. Qual soma mostra o total de bombons? | *6 + 6 + 6 | 3 + 6 | 6 + 6 | São 3 grupos de 6 bombons, então somamos o 6 três vezes: 6 + 6 + 6. | bncc=EF02MA07 | emoji=🍬
+3 x 3 | 🐶 | Cada um dos 3 cachorros ganhou 3 ossinhos. Quantos ossinhos eles ganharam juntos? | Eles ganharam 9 ossinhos juntos.
+5 x 2 | 🖐️ | 5 crianças levantaram as 2 mãos na sala. Quantas mãos ficaram levantadas? | Ficaram 10 mãos levantadas.
+4 x 4 | 🚗 | Pedro brincava com 4 carrinhos. Cada carrinho tem 4 rodas. Quantas rodas têm os 4 carrinhos? | Os 4 carrinhos têm 16 rodas.
+2 x 9 | 📚 | Na estante há 2 prateleiras com 9 livros em cada uma. Quantos livros há na estante? | Há 18 livros na estante.
+? Quanto é 5 grupos de 4 bolinhas de gude? | 16 | *20 | 25 | 5 grupos de 4 é 5 x 4 = 20 bolinhas de gude. | bncc=EF02MA07 | emoji=🔮
+3 x 6 | 🧁 | Tia Ana arrumou 3 bandejas com 6 bolinhos em cada bandeja. Quantos bolinhos ela arrumou? | Ela arrumou 18 bolinhos.
+5 x 5 | ⭐ | No caderno de Sofia há 5 páginas com 5 adesivos de estrela em cada página. Quantos adesivos são? | São 25 adesivos de estrela.
+2 x 7 | 📅 | Uma semana tem 7 dias. Quantos dias têm 2 semanas? | Duas semanas têm 14 dias.
+3 x 7 | 🍊 | Papai comprou 3 sacolas com 7 laranjas em cada sacola. Quantas laranjas ele comprou? | Ele comprou 21 laranjas.
+? Qual multiplicação dá o mesmo resultado que 2 + 2 + 2 + 2? | *4 x 2 | 2 + 4 | 3 x 2 | O número 2 aparece 4 vezes na soma, por isso é igual a 4 x 2 = 8. | bncc=EF02MA07 | emoji=🔢
+6 x 3 | 🍓 | Em cada um dos 6 potinhos há 3 morangos. Quantos morangos há ao todo? | Há 18 morangos ao todo.
+4 x 6 | 🖍️ | A professora distribuiu 4 caixas com 6 gizes de cera em cada caixa. Quantos gizes ela distribuiu? | Ela distribuiu 24 gizes de cera.
+5 x 6 | 🪙 | Júlia guardou 5 moedas de 1 real em cada um dos 6 cofrinhos. Quantos reais ela guardou? | Ela guardou 30 reais.
+2 x 10 | 🦶 | Cada pessoa tem 10 dedos nos pés. Quantos dedos nos pés têm 2 crianças juntas? | As 2 crianças têm 20 dedos nos pés.
+3 x 8 | 🐙 | Um polvo tem 8 tentáculos. Quantos tentáculos têm 3 polvos juntos? | Os 3 polvos têm 24 tentáculos.

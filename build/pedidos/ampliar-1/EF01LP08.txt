@@ -1,0 +1,26 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-1/EF01LP08.json por build/importar-lp.js (25 itens)
+escolha | Com que letra começa a palavra 'cachorro'? | *C | K | Q | Cachorro começa com a letra C, fazendo o som de CA: ca-chor-ro. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a mesma sílaba de 'banana'? | *baleia | boneca | bicicleta | Banana e baleia começam com a sílaba BA (ba-na-na, ba-lei-a). | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com qual sílaba começa o nome do desenho de uma 'girafa'? | JI | *GI | GE | Girafa se escreve com a sílaba inicial GI: gi-ra-fa. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a letra F? | vaca | *foca | pato | Foca começa com a letra F (fo-ca). Vaca começa com V e pato com P. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Complete a frase com uma palavra que começa com M: 'Eu gosto de comer ___.' | *maçã | nanica | pêra | Maçã começa com a letra M (ma-çã) e combina com a frase. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que sílaba começa a palavra 'sapato'? | ÇA | ZA | *SA | Sapato começa com a sílaba SA: sa-pa-to. Nunca usamos Ç no começo da palavra. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual destas palavras começa com a mesma letra de 'elefante'? | *escola | igreja | abelha | Elefante e escola começam com a vogal E. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a sílaba CA? | *cavalo | cebola | cidade | Cavalo começa com CA (ca-va-lo). Cebola começa com CE e cidade com CI. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que letra começa a palavra 'jacaré'? | G | *J | X | Jacaré começa com a letra J: ja-ca-ré. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a mesma sílaba de 'pipoca'? | panela | peteca | *pirulito | Pipoca e pirulito começam com a sílaba PI (pi-po-ca, pi-ru-li-to). | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra completa a frase e começa com B? 'O menino chutou a ___.' | *bola | mola | cola | Bola começa com a letra B (bo-la) e faz sentido na frase. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que sílaba começa a palavra 'tartaruga'? | TA | *TAR | TRA | A primeira sílaba de tartaruga é TAR: tar-ta-ru-ga. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a letra V? | fada | *vela | bela | Vela começa com a letra V (ve-la). Fada começa com F e bela com B. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual destas palavras começa com a sílaba CO? | *coelho | cavalo | coruja | Coelho começa com a sílaba CO (co-e-lho). | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que letra começa a palavra 'zebra'? | S | C | *Z | Zebra começa com a letra Z: ze-bra. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a mesma sílaba de 'macaco'? | *maleta | menina | mochila | Macaco e maleta começam com a sílaba MA (ma-ca-co, ma-le-ta). | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que sílaba começa a palavra 'formiga'? | FO | *FOR | FRO | Formiga começa com a sílaba FOR: for-mi-ga. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a letra D? | tatu | *dado | gato | Dado começa com a letra D (da-do). Tatu começa com T e gato com G. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que letra começa a palavra 'xícara'? | *X | CH | S | Xícara começa com a letra X: xí-ca-ra. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a mesma sílaba de 'tomate'? | tapete | tigela | *toalha | Tomate e toalha começam com a sílaba TO (to-ma-te, to-a-lha). | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Complete a frase com uma palavra que começa com L: 'Eu escrevo no caderno com o ___.' | *lápis | giz | pincel | Lápis começa com a letra L (lá-pis) e completa bem a frase. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que sílaba começa a palavra 'borboleta'? | BO | *BOR | BRO | Borboleta começa com a sílaba BOR: bor-bo-le-ta. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a letra G? | *galinha | calinha | janelinha | Galinha começa com a letra G: ga-li-nha. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual destas palavras começa com a sílaba LE? | *leão | lápis | livro | Leão começa com a sílaba LE (le-ão). Lápis começa com LÁ e livro com LI. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que letra começa a palavra 'hipopótamo', mesmo sem ter som? | I | *H | E | Hipopótamo começa com a letra H, que é muda no início das palavras. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08

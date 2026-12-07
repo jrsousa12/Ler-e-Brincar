@@ -1,0 +1,238 @@
+[
+  {
+    "id": 1,
+    "conta": "3 x 4",
+    "resposta": 12,
+    "emoji": "🍎",
+    "enunciado": "Mamãe colocou 4 maçãs em cada uma das 3 cestas. Quantas maçãs há ao todo?",
+    "fraseFinal": "Há 12 maçãs ao todo."
+  },
+  {
+    "id": 2,
+    "conta": "4 x 2",
+    "resposta": 8,
+    "emoji": "👟",
+    "enunciado": "No quarto há 4 pares de tênis. Sabendo que cada par tem 2 tênis, quantos tênis são?",
+    "fraseFinal": "São 8 tênis ao todo."
+  },
+  {
+    "id": 3,
+    "conta": "5 x 3",
+    "resposta": 15,
+    "emoji": "🎈",
+    "enunciado": "Para a festa, papai encheu 5 pacotes com 3 balões em cada um. Quantos balões ele encheu?",
+    "fraseFinal": "Ele encheu 15 balões."
+  },
+  {
+    "id": 4,
+    "conta": "2 x 6",
+    "resposta": 12,
+    "emoji": "🥚",
+    "enunciado": "Vovó comprou 2 caixas com 6 ovos em cada caixa. Quantos ovos ela comprou?",
+    "fraseFinal": "Ela comprou 12 ovos."
+  },
+  {
+    "id": 5,
+    "conta": "3 x 5",
+    "resposta": 15,
+    "emoji": "✏️",
+    "enunciado": "Na mesa há 3 estojos com 5 lápis em cada um. Quantos lápis há no total?",
+    "fraseFinal": "Há 15 lápis no total."
+  },
+  {
+    "id": 6,
+    "enunciado": "Qual conta representa 4 grupos com 3 figurinhas em cada grupo?",
+    "opcoes": [
+      "4 + 3",
+      "4 x 3",
+      "3 + 3"
+    ],
+    "correta": 1,
+    "explicacao": "Quando temos 4 grupos iguais de 3 figurinhas, fazemos a multiplicação 4 x 3.",
+    "bncc": "EF02MA07",
+    "emoji": "🃏",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_menos"
+    ]
+  },
+  {
+    "id": 7,
+    "conta": "4 x 5",
+    "resposta": 20,
+    "emoji": "🌸",
+    "enunciado": "No jardim há 4 vasos e cada vaso tem 5 flores. Quantas flores há no jardim?",
+    "fraseFinal": "Há 20 flores no jardim."
+  },
+  {
+    "id": 8,
+    "conta": "2 x 8",
+    "resposta": 16,
+    "emoji": "🍪",
+    "enunciado": "Lucas colocou 8 biscoitos em cada um dos 2 pratos. Quantos biscoitos ele colocou?",
+    "fraseFinal": "Ele colocou 16 biscoitos."
+  },
+  {
+    "id": 9,
+    "conta": "6 x 2",
+    "resposta": 12,
+    "emoji": "🚲",
+    "enunciado": "No bicicletário da escola há 6 bicicletas. Cada bicicleta tem 2 rodas. Quantas rodas há ao todo?",
+    "fraseFinal": "Há 12 rodas ao todo."
+  },
+  {
+    "id": 10,
+    "enunciado": "Em 3 caixas há 6 bombons em cada uma. Qual soma mostra o total de bombons?",
+    "opcoes": [
+      "6 + 6 + 6",
+      "3 + 6",
+      "6 + 6"
+    ],
+    "correta": 0,
+    "explicacao": "São 3 grupos de 6 bombons, então somamos o 6 três vezes: 6 + 6 + 6.",
+    "bncc": "EF02MA07",
+    "emoji": "🍬",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_menos"
+    ]
+  },
+  {
+    "id": 11,
+    "conta": "3 x 3",
+    "resposta": 9,
+    "emoji": "🐶",
+    "enunciado": "Cada um dos 3 cachorros ganhou 3 ossinhos. Quantos ossinhos eles ganharam juntos?",
+    "fraseFinal": "Eles ganharam 9 ossinhos juntos."
+  },
+  {
+    "id": 12,
+    "conta": "5 x 2",
+    "resposta": 10,
+    "emoji": "🖐️",
+    "enunciado": "5 crianças levantaram as 2 mãos na sala. Quantas mãos ficaram levantadas?",
+    "fraseFinal": "Ficaram 10 mãos levantadas."
+  },
+  {
+    "id": 13,
+    "conta": "4 x 4",
+    "resposta": 16,
+    "emoji": "🚗",
+    "enunciado": "Pedro brincava com 4 carrinhos. Cada carrinho tem 4 rodas. Quantas rodas têm os 4 carrinhos?",
+    "fraseFinal": "Os 4 carrinhos têm 16 rodas."
+  },
+  {
+    "id": 14,
+    "conta": "2 x 9",
+    "resposta": 18,
+    "emoji": "📚",
+    "enunciado": "Na estante há 2 prateleiras com 9 livros em cada uma. Quantos livros há na estante?",
+    "fraseFinal": "Há 18 livros na estante."
+  },
+  {
+    "id": 15,
+    "enunciado": "Quanto é 5 grupos de 4 bolinhas de gude?",
+    "opcoes": [
+      "16",
+      "20",
+      "25"
+    ],
+    "correta": 1,
+    "explicacao": "5 grupos de 4 é 5 x 4 = 20 bolinhas de gude.",
+    "bncc": "EF02MA07",
+    "emoji": "🔮",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "um_grupo_a_mais"
+    ]
+  },
+  {
+    "id": 16,
+    "conta": "3 x 6",
+    "resposta": 18,
+    "emoji": "🧁",
+    "enunciado": "Tia Ana arrumou 3 bandejas com 6 bolinhos em cada bandeja. Quantos bolinhos ela arrumou?",
+    "fraseFinal": "Ela arrumou 18 bolinhos."
+  },
+  {
+    "id": 17,
+    "conta": "5 x 5",
+    "resposta": 25,
+    "emoji": "⭐",
+    "enunciado": "No caderno de Sofia há 5 páginas com 5 adesivos de estrela em cada página. Quantos adesivos são?",
+    "fraseFinal": "São 25 adesivos de estrela."
+  },
+  {
+    "id": 18,
+    "conta": "2 x 7",
+    "resposta": 14,
+    "emoji": "📅",
+    "enunciado": "Uma semana tem 7 dias. Quantos dias têm 2 semanas?",
+    "fraseFinal": "Duas semanas têm 14 dias."
+  },
+  {
+    "id": 19,
+    "conta": "3 x 7",
+    "resposta": 21,
+    "emoji": "🍊",
+    "enunciado": "Papai comprou 3 sacolas com 7 laranjas em cada sacola. Quantas laranjas ele comprou?",
+    "fraseFinal": "Ele comprou 21 laranjas."
+  },
+  {
+    "id": 20,
+    "enunciado": "Qual multiplicação dá o mesmo resultado que 2 + 2 + 2 + 2?",
+    "opcoes": [
+      "4 x 2",
+      "2 + 4",
+      "3 x 2"
+    ],
+    "correta": 0,
+    "explicacao": "O número 2 aparece 4 vezes na soma, por isso é igual a 4 x 2 = 8.",
+    "bncc": "EF02MA07",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_menos"
+    ]
+  },
+  {
+    "id": 21,
+    "conta": "6 x 3",
+    "resposta": 18,
+    "emoji": "🍓",
+    "enunciado": "Em cada um dos 6 potinhos há 3 morangos. Quantos morangos há ao todo?",
+    "fraseFinal": "Há 18 morangos ao todo."
+  },
+  {
+    "id": 22,
+    "conta": "4 x 6",
+    "resposta": 24,
+    "emoji": "🖍️",
+    "enunciado": "A professora distribuiu 4 caixas com 6 gizes de cera em cada caixa. Quantos gizes ela distribuiu?",
+    "fraseFinal": "Ela distribuiu 24 gizes de cera."
+  },
+  {
+    "id": 23,
+    "conta": "5 x 6",
+    "resposta": 30,
+    "emoji": "🪙",
+    "enunciado": "Júlia guardou 5 moedas de 1 real em cada um dos 6 cofrinhos. Quantos reais ela guardou?",
+    "fraseFinal": "Ela guardou 30 reais."
+  },
+  {
+    "id": 24,
+    "conta": "2 x 10",
+    "resposta": 20,
+    "emoji": "🦶",
+    "enunciado": "Cada pessoa tem 10 dedos nos pés. Quantos dedos nos pés têm 2 crianças juntas?",
+    "fraseFinal": "As 2 crianças têm 20 dedos nos pés."
+  },
+  {
+    "id": 25,
+    "conta": "3 x 8",
+    "resposta": 24,
+    "emoji": "🐙",
+    "enunciado": "Um polvo tem 8 tentáculos. Quantos tentáculos têm 3 polvos juntos?",
+    "fraseFinal": "Os 3 polvos têm 24 tentáculos."
+  }
+]

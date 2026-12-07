@@ -1,0 +1,377 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Quantas sílabas tem a palavra 'banana'?",
+    "opcoes": [
+      "2 sílabas",
+      "3 sílabas",
+      "4 sílabas"
+    ],
+    "correta": 1,
+    "explicacao": "Banana tem 3 sílabas: ba-na-na. Por isso ela é trissílaba.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Qual destas palavras é monossílaba, ou seja, tem só 1 sílaba?",
+    "opcoes": [
+      "sol",
+      "lua",
+      "nuvem"
+    ],
+    "correta": 0,
+    "explicacao": "Sol se fala de uma vez só, então tem 1 sílaba e é monossílaba.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Como se classificam as palavras que têm 2 sílabas, como 'bola'?",
+    "opcoes": [
+      "monossílaba",
+      "dissílaba",
+      "trissílaba"
+    ],
+    "correta": 1,
+    "explicacao": "Palavras com 2 sílabas, como bo-la, são chamadas de dissílabas.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual palavra abaixo é polissílaba (tem 4 ou mais sílabas)?",
+    "opcoes": [
+      "sapato",
+      "caderno",
+      "borboleta"
+    ],
+    "correta": 2,
+    "explicacao": "Borboleta tem 4 sílabas: bor-bo-le-ta. Por isso é polissílaba.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual é a separação de sílabas certa da palavra 'cachorro'?",
+    "opcoes": [
+      "ca-cho-rro",
+      "ca-chor-ro",
+      "cach-or-ro"
+    ],
+    "correta": 1,
+    "explicacao": "Na escrita, os dois R ficam em sílabas diferentes: ca-chor-ro (3 sílabas).",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Complete a frase com uma palavra dissílaba: 'O ___ bebeu todo o leite.'",
+    "opcoes": [
+      "gato",
+      "cão",
+      "coelho"
+    ],
+    "correta": 0,
+    "explicacao": "Gato tem 2 sílabas (ga-to) e é dissílaba. Cão tem 1 e coelho tem 3.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Quantas sílabas tem a palavra 'bicicleta'?",
+    "opcoes": [
+      "3 sílabas",
+      "4 sílabas",
+      "5 sílabas"
+    ],
+    "correta": 1,
+    "explicacao": "Bicicleta tem 4 sílabas: bi-ci-cle-ta. Ela é uma palavra polissílaba.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual palavra rima com 'mão' e também é monossílaba?",
+    "opcoes": [
+      "cão",
+      "sabão",
+      "limão"
+    ],
+    "correta": 0,
+    "explicacao": "Cão tem apenas 1 sílaba e rima com mão. Sabão e limão têm 2 sílabas.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Qual das palavras abaixo é trissílaba?",
+    "opcoes": [
+      "pato",
+      "pipoca",
+      "elefante"
+    ],
+    "correta": 1,
+    "explicacao": "Pipoca tem 3 sílabas: pi-po-ca, por isso é trissílaba.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Na frase 'A menina comeu maçã.', qual palavra é dissílaba?",
+    "opcoes": [
+      "menina",
+      "comeu",
+      "maçã"
+    ],
+    "correta": 2,
+    "explicacao": "Maçã tem 2 sílabas: ma-çã. Menina e comeu têm 3 sílabas (me-ni-na, co-meu).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Qual palavra tem a mesma quantidade de sílabas que 'casa'?",
+    "opcoes": [
+      "mesa",
+      "janela",
+      "telhado"
+    ],
+    "correta": 0,
+    "explicacao": "Casa (ca-sa) e mesa (me-sa) têm 2 sílabas cada uma, então são dissílabas.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Como se separa corretamente a palavra 'passarinho'?",
+    "opcoes": [
+      "pas-sa-ri-nho",
+      "pa-ssa-ri-nho",
+      "pas-sa-rin-ho"
+    ],
+    "correta": 0,
+    "explicacao": "Os dois S se separam e o NH fica junto: pas-sa-ri-nho (polissílaba com 4 sílabas).",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual destas palavras NÃO é monossílaba?",
+    "opcoes": [
+      "pé",
+      "flor",
+      "dedo"
+    ],
+    "correta": 2,
+    "explicacao": "Dedo tem 2 sílabas (de-do), então é dissílaba. Pé e flor têm só 1 sílaba.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Complete a frase com uma palavra trissílaba: 'Eu guardei meu lápis no ___.'",
+    "opcoes": [
+      "estojo",
+      "bolso",
+      "mochila"
+    ],
+    "correta": 0,
+    "explicacao": "Estojo tem 3 sílabas (es-to-jo) e combina com a frase. Bolso tem 2 sílabas.",
+    "tiposErradas": [
+      "conta-errada",
+      "parecida"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Quantas sílabas tem a palavra 'tartaruga'?",
+    "opcoes": [
+      "3 sílabas",
+      "4 sílabas",
+      "5 sílabas"
+    ],
+    "correta": 1,
+    "explicacao": "Tartaruga tem 4 sílabas: tar-ta-ru-ga. Por ter 4 sílabas, é polissílaba.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Qual palavra abaixo é escrita corretamente e é dissílaba?",
+    "opcoes": [
+      "chuva",
+      "xuva",
+      "chuuva"
+    ],
+    "correta": 0,
+    "explicacao": "Chuva se escreve com CH e tem 2 sílabas: chu-va (dissílaba).",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "A palavra 'abacaxi' tem quantas sílabas e qual é sua classificação?",
+    "opcoes": [
+      "3 sílabas, trissílaba",
+      "4 sílabas, polissílaba",
+      "4 sílabas, dissílaba"
+    ],
+    "correta": 1,
+    "explicacao": "Abacaxi se separa em a-ba-ca-xi: são 4 sílabas, por isso é polissílaba.",
+    "tiposErradas": [
+      "conta-errada",
+      "parecida"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Na frase 'O trem chegou cedo.', qual palavra é monossílaba?",
+    "opcoes": [
+      "trem",
+      "chegou",
+      "cedo"
+    ],
+    "correta": 0,
+    "explicacao": "Trem tem apenas 1 sílaba e é monossílaba. Chegou (che-gou) e cedo (ce-do) têm 2.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual palavra rima com 'boneca' e também é trissílaba?",
+    "opcoes": [
+      "peteca",
+      "seca",
+      "biblioteca"
+    ],
+    "correta": 0,
+    "explicacao": "Peteca tem 3 sílabas (pe-te-ca) e rima com boneca. Seca tem 2 e biblioteca tem 5.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Qual é a separação de sílabas certa da palavra 'galinha'?",
+    "opcoes": [
+      "ga-li-nha",
+      "ga-lin-ha",
+      "gal-i-nha"
+    ],
+    "correta": 0,
+    "explicacao": "O NH não se separa na divisão silábica: ga-li-nha (3 sílabas, trissílaba).",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual destas palavras da escola é polissílaba?",
+    "opcoes": [
+      "giz",
+      "lousa",
+      "apontador"
+    ],
+    "correta": 2,
+    "explicacao": "Apontador tem 4 sílabas: a-pon-ta-dor, por isso é polissílaba.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Quantas sílabas tem a palavra 'pai'?",
+    "opcoes": [
+      "1 sílaba",
+      "2 sílabas",
+      "3 sílabas"
+    ],
+    "correta": 0,
+    "explicacao": "Pai se pronuncia em um único som, então tem 1 sílaba e é monossílaba.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Complete a frase com uma palavra polissílaba: 'A vovó fez um bolo de ___.'",
+    "opcoes": [
+      "fubá",
+      "milho",
+      "chocolate"
+    ],
+    "correta": 2,
+    "explicacao": "Chocolate tem 4 sílabas (cho-co-la-te) e é polissílaba. Fubá e milho têm 2 sílabas.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Qual palavra é dissílaba e está escrita do jeito certo?",
+    "opcoes": [
+      "peixe",
+      "pexe",
+      "peixei"
+    ],
+    "correta": 0,
+    "explicacao": "Peixe se escreve com EI e X, e tem 2 sílabas: pei-xe (dissílaba).",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual grupo tem apenas palavras trissílabas (com 3 sílabas)?",
+    "opcoes": [
+      "cavalo e macaco",
+      "leão e tigre",
+      "jacaré e hipopótamo"
+    ],
+    "correta": 0,
+    "explicacao": "Cavalo (ca-va-lo) e macaco (ma-ca-co) têm 3 sílabas cada um, então são trissílabas.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  }
+]
