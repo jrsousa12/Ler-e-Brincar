@@ -1,0 +1,377 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual frase está escrita com a concordância certa?",
+    "opcoes": [
+      "Os meninos correram no parque.",
+      "Os menino correu no parque.",
+      "Os meninos correu no parque."
+    ],
+    "correta": 0,
+    "explicacao": "Quando falamos de mais de um menino, o artigo, o nome e a ação vão para o plural: Os meninos correram.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Complete a frase corretamente: 'As ___ estão cheias de flores.'",
+    "opcoes": [
+      "árvore",
+      "árvores",
+      "arvores"
+    ],
+    "correta": 1,
+    "explicacao": "Como a frase começa com 'As' (plural), escrevemos 'árvores' com S e acento no Á.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Qual frase está totalmente correta?",
+    "opcoes": [
+      "A gata branca dormiu no sofá.",
+      "As gata branca dormiu no sofá.",
+      "A gata branco dormiu no sofá."
+    ],
+    "correta": 0,
+    "explicacao": "A palavra 'gata' é feminina e está no singular, combinando com 'A' e 'branca'.",
+    "tiposErradas": [
+      "sobra-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual é o plural certo da frase 'O pão está quente.'?",
+    "opcoes": [
+      "Os pãos estão quentes.",
+      "Os pães estão quentes.",
+      "Os pão estão quente."
+    ],
+    "correta": 1,
+    "explicacao": "O plural de pão é pães, e o verbo e a qualidade também mudam: Os pães estão quentes.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Complete a frase: 'Ontem nós ___ bola na quadra.'",
+    "opcoes": [
+      "jogou",
+      "jogam",
+      "jogamos"
+    ],
+    "correta": 2,
+    "explicacao": "Com a palavra 'nós', usamos 'jogamos'.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Qual frase está escrita do jeito certo?",
+    "opcoes": [
+      "Comprei duas maçãs doces.",
+      "Comprei dois maçãs doces.",
+      "Comprei duas maçã doce."
+    ],
+    "correta": 0,
+    "explicacao": "Maçãs é feminino plural, então combina com 'duas' e 'doces'.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Complete a frase com a ortografia correta: 'Os alunos ___ a lição.'",
+    "opcoes": [
+      "fizeram",
+      "fizerão",
+      "fisero"
+    ],
+    "correta": 0,
+    "explicacao": "No passado, escrevemos 'fizeram' com Z e final AM.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual frase tem a concordância correta?",
+    "opcoes": [
+      "Os cachorro latiu forte.",
+      "Os cachorros latiram forte.",
+      "O cachorros latiram forte."
+    ],
+    "correta": 1,
+    "explicacao": "Todos os termos devem ficar no plural: Os cachorros latiram.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Qual é o plural correto de 'O balão azul voou.'?",
+    "opcoes": [
+      "Os balãos azuis voaram.",
+      "Os balões azul voaram.",
+      "Os balões azuis voaram."
+    ],
+    "correta": 2,
+    "explicacao": "Balão vira balões e azul vira azuis: Os balões azuis voaram.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Complete a frase: 'Minha irmã e eu ___ de bicicleta.'",
+    "opcoes": [
+      "andamos",
+      "andou",
+      "andam"
+    ],
+    "correta": 0,
+    "explicacao": "'Minha irmã e eu' equivale a 'nós', por isso usamos 'andamos'.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Qual frase está escrita sem erros?",
+    "opcoes": [
+      "A gente vamos ao cinema.",
+      "Nós vamos ao cinema.",
+      "Nós vai ao cinema."
+    ],
+    "correta": 1,
+    "explicacao": "Com 'Nós' usamos 'vamos': Nós vamos ao cinema.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Complete a frase: 'As meninas estavam muito ___.'",
+    "opcoes": [
+      "felis",
+      "feliz",
+      "felizes"
+    ],
+    "correta": 2,
+    "explicacao": "No plural, 'feliz' ganha ES e vira 'felizes'.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual frase está escrita corretamente?",
+    "opcoes": [
+      "Os lápis novos estão na caixa.",
+      "Os lápis novo está na caixa.",
+      "O lápis novos estão na caixa."
+    ],
+    "correta": 0,
+    "explicacao": "Lápis não muda no plural, mas os outros termos vão para o plural: Os lápis novos estão.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Complete a frase: 'Amanhã eles ___ cedo para viajar.'",
+    "opcoes": [
+      "acordaram",
+      "acordarão",
+      "acordaro"
+    ],
+    "correta": 1,
+    "explicacao": "Como a ação vai acontecer amanhã (futuro), escrevemos 'acordarão' com ÃO.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Qual frase está correta?",
+    "opcoes": [
+      "Ganhei três livro colorido.",
+      "Ganhei três livros coloridos.",
+      "Ganhei três livros colorido."
+    ],
+    "correta": 1,
+    "explicacao": "Depois de 'três', as palavras ficam no plural: três livros coloridos.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Complete a frase: 'A professora trouxe ___ cadernos para a sala.'",
+    "opcoes": [
+      "bastante",
+      "bastantes",
+      "bastanti"
+    ],
+    "correta": 1,
+    "explicacao": "Quando significa 'muitos', 'bastantes' vai para o plural combinando com 'cadernos'.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Qual é o plural certo de 'O peixe pequeno nadou.'?",
+    "opcoes": [
+      "Os peixes pequenos nadaram.",
+      "Os peixe pequenos nadaram.",
+      "Os peixes pequeno nadou."
+    ],
+    "correta": 0,
+    "explicacao": "Todos os elementos concordam no plural: Os peixes pequenos nadaram.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Complete a frase: 'As roupas limpas ___ no varal.'",
+    "opcoes": [
+      "secou",
+      "secaram",
+      "secarão"
+    ],
+    "correta": 1,
+    "explicacao": "No passado e no plural (as roupas), usamos 'secaram' com AM.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual frase está escrita com a ortografia certa?",
+    "opcoes": [
+      "O jardim tem muitas flores.",
+      "O jardim tem muita flores.",
+      "O jardim tem muitas flor."
+    ],
+    "correta": 0,
+    "explicacao": "Muitas (feminino plural) combina perfeitamente com flores.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Complete a frase: 'Os irmãos ___ o quarto juntos.'",
+    "opcoes": [
+      "arrumou",
+      "arrumaram",
+      "arumarão"
+    ],
+    "correta": 1,
+    "explicacao": "Arrumar tem RR e no passado plural termina em AM: arrumaram.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual frase está correta?",
+    "opcoes": [
+      "As bolacha de chocolate acabou.",
+      "As bolachas de chocolate acabaram.",
+      "A bolachas de chocolate acabaram."
+    ],
+    "correta": 1,
+    "explicacao": "As bolachas (plural) combina com acabaram (plural).",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Complete a frase: 'Eu e você ___ bons amigos.'",
+    "opcoes": [
+      "somos",
+      "é",
+      "são"
+    ],
+    "correta": 0,
+    "explicacao": "'Eu e você' significa 'nós', então usamos 'somos'.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Qual frase está escrita do jeito certo?",
+    "opcoes": [
+      "Comprei um par de tênis novos.",
+      "Comprei um par de tênis novo.",
+      "Comprei uns par de tênis novos."
+    ],
+    "correta": 0,
+    "explicacao": "Tênis novos está no plural combinando com os dois pés do par.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Complete a frase: 'As crianças ___ histórias antes de dormir.'",
+    "opcoes": [
+      "lê",
+      "leem",
+      "lêm"
+    ],
+    "correta": 1,
+    "explicacao": "O plural de 'lê' se escreve 'leem' (com dois E e sem acento).",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual frase está totalmente correta?",
+    "opcoes": [
+      "Os passarinhos cantam na árvore.",
+      "Os passarinho canta na árvore.",
+      "Os passarinhos canta na árvore."
+    ],
+    "correta": 0,
+    "explicacao": "Os passarinhos (plural) combina com cantam (plural).",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  }
+]

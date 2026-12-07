@@ -1,0 +1,147 @@
+[
+  {
+    "id": 1,
+    "conta": "4 x 6",
+    "resposta": 24,
+    "emoji": "🧃",
+    "enunciado": "Mamãe comprou 4 pacotes com 6 caixinhas de suco em cada pacote. Quantas caixinhas de suco ela comprou?",
+    "fraseFinal": "Mamãe comprou 24 caixinhas de suco."
+  },
+  {
+    "id": 2,
+    "conta": "5 x 7",
+    "resposta": 35,
+    "emoji": "🌼",
+    "enunciado": "No jardim há 5 canteiros com 7 margaridas em cada canteiro. Quantas margaridas há no jardim?",
+    "fraseFinal": "Há 35 margaridas no jardim."
+  },
+  {
+    "id": 3,
+    "conta": "3 x 9",
+    "resposta": 27,
+    "emoji": "🖍️",
+    "enunciado": "Sofia tem 3 caixas com 9 giz de cera em cada caixa. Quantos gizes de cera ela tem ao todo?",
+    "fraseFinal": "Sofia tem 27 gizes de cera ao todo."
+  },
+  {
+    "id": 4,
+    "conta": "6 x 5",
+    "resposta": 30,
+    "emoji": "🍪",
+    "enunciado": "Vovó arrumou 6 pratos com 5 biscoitos em cada prato. Quantos biscoitos há nos pratos?",
+    "fraseFinal": "Há 30 biscoitos nos pratos."
+  },
+  {
+    "id": 5,
+    "conta": "7 x 3",
+    "resposta": 21,
+    "emoji": "📚",
+    "enunciado": "Na biblioteca há 7 mesas com 3 livros em cima de cada mesa. Quantos livros estão nas mesas?",
+    "fraseFinal": "Estão 21 livros nas mesas."
+  },
+  {
+    "id": 6,
+    "conta": "8 x 4",
+    "resposta": 32,
+    "emoji": "🐞",
+    "enunciado": "Cada joaninha tem 4 pintinhas nas asas. Quantas pintinhas têm 8 joaninhas juntas?",
+    "fraseFinal": "8 joaninhas juntas têm 32 pintinhas."
+  },
+  {
+    "id": 7,
+    "conta": "9 x 4",
+    "resposta": 36,
+    "emoji": "🍎",
+    "enunciado": "O feirante montou 9 montinhos com 4 maçãs em cada montinho. Quantas maçãs há ao todo?",
+    "fraseFinal": "Há 36 maçãs ao todo."
+  },
+  {
+    "id": 8,
+    "conta": "6 x 8",
+    "resposta": 48,
+    "emoji": "🪑",
+    "enunciado": "No auditório há 6 fileiras com 8 cadeiras em cada fileira. Quantas cadeiras há no auditório?",
+    "fraseFinal": "Há 48 cadeiras no auditório."
+  },
+  {
+    "id": 9,
+    "conta": "7 x 6",
+    "resposta": 42,
+    "emoji": "🧁",
+    "enunciado": "Tia Clara assou 7 formas com 6 bolinhos em cada forma. Quantos bolinhos ela assou ao todo?",
+    "fraseFinal": "Tia Clara assou 42 bolinhos ao todo."
+  },
+  {
+    "id": 10,
+    "conta": "8 x 5",
+    "resposta": 40,
+    "emoji": "⭐",
+    "enunciado": "Lucas colou 8 fileiras com 5 estrelas brilhantes em cada fileira. Quantas estrelas ele colou?",
+    "fraseFinal": "Lucas colou 40 estrelas."
+  },
+  {
+    "id": 11,
+    "conta": "9 x 5",
+    "resposta": 45,
+    "emoji": "🍌",
+    "enunciado": "Na quitanda há 9 pencas com 5 bananas em cada penca. Quantas bananas há ao todo?",
+    "fraseFinal": "Há 45 bananas ao todo."
+  },
+  {
+    "id": 12,
+    "conta": "8 x 7",
+    "resposta": 56,
+    "emoji": "🧱",
+    "enunciado": "Beto construiu 8 muros usando 7 tijolos de brinquedo em cada muro. Quantos tijolos ele usou?",
+    "fraseFinal": "Beto usou 56 tijolos."
+  },
+  {
+    "id": 13,
+    "conta": "9 x 7",
+    "resposta": 63,
+    "emoji": "🍊",
+    "enunciado": "Papai encheu 9 sacolas com 7 tangerinas em cada sacola. Quantas tangerinas ele colheu?",
+    "fraseFinal": "Papai colheu 63 tangerinas."
+  },
+  {
+    "id": 14,
+    "conta": "8 x 8",
+    "resposta": 64,
+    "emoji": "♟️",
+    "enunciado": "Um tabuleiro de xadrez tem 8 fileiras com 8 casas em cada fileira. Quantas casas tem o tabuleiro?",
+    "fraseFinal": "O tabuleiro tem 64 casas."
+  },
+  {
+    "id": 15,
+    "conta": "9 x 8",
+    "resposta": 72,
+    "emoji": "🥚",
+    "enunciado": "Na granja foram arrumadas 9 caixas com 8 ovos em cada caixa. Quantos ovos há nas caixas?",
+    "fraseFinal": "Há 72 ovos nas caixas."
+  },
+  {
+    "id": 16,
+    "conta": "9 x 9",
+    "resposta": 81,
+    "emoji": "🌳",
+    "enunciado": "No pomar foram plantadas 9 fileiras com 9 mudas de árvores em cada fila. Quantas mudas são?",
+    "fraseFinal": "São 81 mudas de árvores."
+  },
+  {
+    "id": 17,
+    "enunciado": "Bia comprou 4 pacotes com 10 adesivos em cada um e ganhou mais 6 soltos. Quantos adesivos ela tem?",
+    "opcoes": [
+      "46",
+      "20",
+      "56"
+    ],
+    "correta": 0,
+    "explicacao": "4 pacotes de 10 adesivos dão 40; somando os 6 soltos (40 + 6), Bia tem 46 adesivos.",
+    "bncc": "EF03MA07",
+    "emoji": "🌟",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_mais"
+    ]
+  }
+]

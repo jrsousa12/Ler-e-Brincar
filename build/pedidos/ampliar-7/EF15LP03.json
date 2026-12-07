@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "textoBase": "No domingo de manhã, Sofia foi com o avô à padaria. Eles compraram pão quente e suco de laranja.",
+    "enunciado": "Quando Sofia foi à padaria?",
+    "opcoes": [
+      "No domingo de manhã.",
+      "No sábado à tarde.",
+      "Na sexta-feira à noite."
+    ],
+    "correta": 0,
+    "explicacao": "O texto diz logo no começo que foi no domingo de manhã.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ]
+  },
+  {
+    "id": 2,
+    "textoBase": "O gato Nino dorme dentro de um cesto azul na cozinha. Ele adora tirar sonecas depois do almoço.",
+    "enunciado": "Onde o gato Nino dorme?",
+    "opcoes": [
+      "Em cima da cama.",
+      "Num cesto azul na cozinha.",
+      "No tapete da sala."
+    ],
+    "correta": 1,
+    "explicacao": "O texto informa que Nino dorme dentro de um cesto azul na cozinha.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ]
+  },
+  {
+    "id": 3,
+    "textoBase": "Pedro guardou a bola colorida dentro do armário do quarto. Depois ele foi lavar as mãos para o jantar.",
+    "enunciado": "Quem guardou a bola colorida?",
+    "opcoes": [
+      "A mãe de Pedro.",
+      "O irmão mais novo.",
+      "O menino Pedro."
+    ],
+    "correta": 2,
+    "explicacao": "Quem guardou a bola no armário foi Pedro.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ]
+  },
+  {
+    "id": 4,
+    "textoBase": "Na terça-feira, a turma do segundo ano visitou o jardim botânico. Todos viram muitas flores e borboletas.",
+    "enunciado": "Onde a turma foi na terça-feira?",
+    "opcoes": [
+      "Ao jardim botânico.",
+      "Ao parque de diversões.",
+      "À biblioteca da escola."
+    ],
+    "correta": 0,
+    "explicacao": "O texto conta que a turma visitou o jardim botânico.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ]
+  },
+  {
+    "id": 5,
+    "textoBase": "Tia Clara trouxe uma caixa de morangos doces do sítio. As crianças comeram tudo na hora do lanche.",
+    "enunciado": "Quem trouxe os morangos do sítio?",
+    "opcoes": [
+      "As crianças da casa.",
+      "A tia Clara.",
+      "A vovó Maria."
+    ],
+    "correta": 1,
+    "explicacao": "A primeira frase mostra que tia Clara trouxe a caixa de morangos.",
+    "tiposErradas": [
+      "trecho",
+      "troca"
+    ]
+  },
+  {
+    "id": 6,
+    "textoBase": "Ontem à tarde, Mateus montou um quebra-cabeça na sala. Ele terminou a montagem antes de escurecer.",
+    "enunciado": "Quando Mateus montou o quebra-cabeça?",
+    "opcoes": [
+      "Hoje bem cedinho.",
+      "Na semana passada.",
+      "Ontem à tarde."
+    ],
+    "correta": 2,
+    "explicacao": "O texto diz que Mateus montou o quebra-cabeça ontem à tarde.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ]
+  },
+  {
+    "id": 7,
+    "textoBase": "O cachorro Totó enterrou seu osso de borracha perto da roseira no quintal. Depois correu para beber água.",
+    "enunciado": "Onde Totó enterrou o osso?",
+    "opcoes": [
+      "Perto da roseira no quintal.",
+      "Debaixo da mesa da sala.",
+      "Longe da roseira do jardim."
+    ],
+    "correta": 0,
+    "explicacao": "O texto diz que o osso ficou enterrado perto da roseira no quintal.",
+    "tiposErradas": [
+      "inventado",
+      "contrario"
+    ]
+  },
+  {
+    "id": 8,
+    "textoBase": "Dona Lúcia rega as plantas da varanda todos os dias bem cedo. Ela usa um regador verde bem leve.",
+    "enunciado": "Quem rega as plantas da varanda?",
+    "opcoes": [
+      "O vizinho da frente.",
+      "Dona Lúcia.",
+      "Ninguém cuida delas."
+    ],
+    "correta": 1,
+    "explicacao": "O texto afirma que Dona Lúcia rega as plantas todos os dias.",
+    "tiposErradas": [
+      "inventado",
+      "contrario"
+    ]
+  },
+  {
+    "id": 9,
+    "textoBase": "Na hora do recreio, Júlia dividiu sua maçã com a amiga Bia. As duas sentaram no banco do pátio.",
+    "enunciado": "Onde Júlia e Bia sentaram?",
+    "opcoes": [
+      "Na cadeira da sala.",
+      "Na grama do campo.",
+      "No banco do pátio."
+    ],
+    "correta": 2,
+    "explicacao": "A segunda frase diz que as duas sentaram no banco do pátio.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ]
+  },
+  {
+    "id": 10,
+    "textoBase": "No sábado, papai levou Lucas para cortar o cabelo no salão da esquina. Na volta, tomaram sorvete de coco.",
+    "enunciado": "Quando Lucas cortou o cabelo?",
+    "opcoes": [
+      "No sábado.",
+      "No domingo.",
+      "Na segunda."
+    ],
+    "correta": 0,
+    "explicacao": "Logo no início o texto informa que foi no sábado.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ]
+  },
+  {
+    "id": 11,
+    "textoBase": "Marina perdeu sua borracha rosa durante a aula de matemática. Ela procurou dentro do estojo e embaixo da carteira. No fim, o colega Davi achou a borracha perto da lixeira.",
+    "enunciado": "Quem encontrou a borracha de Marina?",
+    "opcoes": [
+      "A própria Marina.",
+      "O colega Davi.",
+      "A professora da sala."
+    ],
+    "correta": 1,
+    "explicacao": "A última frase conta que o colega Davi achou a borracha perto da lixeira.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ]
+  },
+  {
+    "id": 12,
+    "textoBase": "Na quarta-feira, a família de Gabriel foi visitar a tia Helena no apartamento novo. Eles levaram um vaso de flores amarelas de presente. Todos tomaram café com bolo de fubá.",
+    "enunciado": "Onde tia Helena mora?",
+    "opcoes": [
+      "Numa casa de campo.",
+      "Num sítio longe dali.",
+      "Num apartamento novo."
+    ],
+    "correta": 2,
+    "explicacao": "O texto informa que eles visitaram tia Helena no apartamento novo.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ]
+  },
+  {
+    "id": 13,
+    "textoBase": "O passarinho azul pousou no telhado da escola logo após o sinal tocar. Ele cantou uma música alegre e bicou algumas migalhas de pão. Depois voou para a árvore da praça.",
+    "enunciado": "Quando o passarinho pousou no telhado?",
+    "opcoes": [
+      "Logo após o sinal tocar.",
+      "Antes de a aula começar.",
+      "Durante a noite escura."
+    ],
+    "correta": 0,
+    "explicacao": "A primeira frase diz que o passarinho pousou logo após o sinal tocar.",
+    "tiposErradas": [
+      "contrario",
+      "inventado"
+    ]
+  },
+  {
+    "id": 14,
+    "textoBase": "Vovô Antônio guardou as ferramentas dentro de uma caixa de madeira na garagem. Ele tinha acabado de consertar a bicicleta de Caio. Mais tarde, os dois foram dar uma volta na rua.",
+    "enunciado": "Onde vovô guardou as ferramentas?",
+    "opcoes": [
+      "No armário da cozinha.",
+      "Numa caixa na garagem.",
+      "Debaixo da escada."
+    ],
+    "correta": 1,
+    "explicacao": "O texto explica que as ferramentas ficaram numa caixa de madeira na garagem.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ]
+  },
+  {
+    "id": 15,
+    "textoBase": "No dia das crianças, a escola organizou uma gincana divertida na quadra. A professora Paula marcou os pontos no quadro branco. Todos os alunos ganharam medalhas de papel colorido.",
+    "enunciado": "Quem marcou os pontos da gincana?",
+    "opcoes": [
+      "Os alunos da turma.",
+      "O diretor da escola.",
+      "A professora Paula."
+    ],
+    "correta": 2,
+    "explicacao": "A segunda frase conta que a professora Paula marcou os pontos no quadro.",
+    "tiposErradas": [
+      "trecho",
+      "inventado"
+    ]
+  },
+  {
+    "id": 16,
+    "textoBase": "Henrique acordou cedo no feriado para ajudar o pai a lavar o carro no quintal. Eles usaram balde, esponja macia e mangueira. O carro ficou brilhando antes do meio-dia.",
+    "enunciado": "Quando Henrique ajudou o pai?",
+    "opcoes": [
+      "Cedo no feriado.",
+      "Depois do meio-dia.",
+      "Na sexta à tarde."
+    ],
+    "correta": 0,
+    "explicacao": "O texto informa que Henrique acordou cedo no feriado para ajudar.",
+    "tiposErradas": [
+      "contrario",
+      "troca"
+    ]
+  },
+  {
+    "id": 17,
+    "textoBase": "A coelha Branca escapou do cercado e correu até a horta da vovó. Lá ela comeu duas folhas frescas de couve. Vovó pegou Branca no colo e a levou de volta.",
+    "enunciado": "Onde a coelha Branca foi comer couve?",
+    "opcoes": [
+      "No jardim da frente.",
+      "Na horta da vovó.",
+      "Dentro do cercado."
+    ],
+    "correta": 1,
+    "explicacao": "O texto diz que Branca correu até a horta da vovó e comeu couve lá.",
+    "tiposErradas": [
+      "troca",
+      "contrario"
+    ]
+  },
+  {
+    "id": 18,
+    "textoBase": "Durante a festa junina do bairro, o tio Marcos cuidou da barraca de pescaria. As crianças tentavam pescar os peixinhos de plástico com varinhas. Quem conseguia ganhava um pião de madeira.",
+    "enunciado": "Quem cuidou da barraca de pescaria?",
+    "opcoes": [
+      "As crianças do bairro.",
+      "O avô de Marcos.",
+      "O tio Marcos."
+    ],
+    "correta": 2,
+    "explicacao": "A primeira frase informa que o tio Marcos cuidou da barraca de pescaria.",
+    "tiposErradas": [
+      "trecho",
+      "troca"
+    ]
+  },
+  {
+    "id": 19,
+    "textoBase": "Lara deixou seu caderno de desenho em cima da mesa da cozinha ontem à noite. Hoje de manhã, ela colocou o caderno na mochila. Na escola, mostrou os desenhos para os colegas.",
+    "enunciado": "Onde o caderno ficou ontem à noite?",
+    "opcoes": [
+      "Na mesa da cozinha.",
+      "Dentro da mochila.",
+      "Na mesa da escola."
+    ],
+    "correta": 0,
+    "explicacao": "Ontem à noite o caderno ficou em cima da mesa da cozinha.",
+    "tiposErradas": [
+      "troca",
+      "trecho"
+    ]
+  },
+  {
+    "id": 20,
+    "textoBase": "Na sexta-feira, a turma plantou girassóis nos vasos perto do muro da escola. O jardineiro Seu João trouxe terra adubada para ajudar. As crianças prometeram regar tudo na segunda-feira.",
+    "enunciado": "Quando a turma plantou os girassóis?",
+    "opcoes": [
+      "Na segunda-feira.",
+      "Na sexta-feira.",
+      "No domingo."
+    ],
+    "correta": 1,
+    "explicacao": "O texto começa dizendo que foi na sexta-feira.",
+    "tiposErradas": [
+      "trecho",
+      "inventado"
+    ]
+  },
+  {
+    "id": 21,
+    "textoBase": "Alice ganhou um livro de histórias no sábado de manhã. Ela começou a ler na rede da varanda depois do almoço. No domingo à tarde, Alice terminou a leitura no sofá da sala e contou o final para a mãe.",
+    "enunciado": "Onde e quando Alice terminou de ler o livro?",
+    "opcoes": [
+      "Na rede no sábado.",
+      "No sofá no domingo.",
+      "No quarto na segunda."
+    ],
+    "correta": 1,
+    "explicacao": "Juntando as pistas da terceira frase, ela terminou no domingo à tarde no sofá da sala.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ]
+  },
+  {
+    "id": 22,
+    "textoBase": "Papai comprou dois ingressos para o circo na quinta-feira. No sábado à noite, ele levou o filho Tiago para assistir ao espetáculo. Tiago riu muito com os palhaços e comeu pipoca doce.",
+    "enunciado": "Quem foi ao circo no sábado à noite?",
+    "opcoes": [
+      "Apenas o papai.",
+      "Papai e Tiago.",
+      "Tiago e a mamãe."
+    ],
+    "correta": 1,
+    "explicacao": "O texto conta que papai levou o filho Tiago para assistir ao circo no sábado.",
+    "tiposErradas": [
+      "contrario",
+      "troca"
+    ]
+  },
+  {
+    "id": 23,
+    "textoBase": "A turma ensaiou uma música na sala de aula durante toda a semana. Na sexta-feira pela manhã, os alunos se apresentaram no pátio para os pais. A diretora Carla elogiou o coral no final.",
+    "enunciado": "Onde os alunos cantaram para os pais?",
+    "opcoes": [
+      "Na sala de aula.",
+      "No pátio da escola.",
+      "Na rua da escola."
+    ],
+    "correta": 1,
+    "explicacao": "Os ensaios foram na sala, mas a apresentação para os pais aconteceu no pátio.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ]
+  },
+  {
+    "id": 24,
+    "textoBase": "Beto guardou suas conchinhas da praia em um pote de vidro no quarto. Na segunda-feira, ele levou o pote para mostrar na aula de ciências. A professora deixou o pote exposto na estante da sala.",
+    "enunciado": "Onde ficou o pote de conchas na segunda-feira?",
+    "opcoes": [
+      "No quarto de Beto.",
+      "Na areia da praia.",
+      "Na estante da sala."
+    ],
+    "correta": 2,
+    "explicacao": "Na segunda-feira Beto levou o pote para a escola e ele ficou na estante da sala.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ]
+  },
+  {
+    "id": 25,
+    "textoBase": "Mamãe preparou suco de maracujá e sanduíches na cozinha. Depois, colocou tudo dentro de uma cesta de palha. No domingo, mamãe, papai e Clara fizeram um piquenique embaixo das árvores do parque.",
+    "enunciado": "Quem participou do piquenique no domingo?",
+    "opcoes": [
+      "Mamãe, papai e Clara.",
+      "Apenas mamãe e Clara.",
+      "Toda a turma da escola."
+    ],
+    "correta": 0,
+    "explicacao": "A última frase diz que mamãe, papai e Clara fizeram o piquenique juntos.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ]
+  }
+]

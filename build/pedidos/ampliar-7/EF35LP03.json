@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "textoBase": "A biblioteca da escola foi reformada neste mês. As paredes ganharam tinta azul clara. As prateleiras baixas facilitam o acesso dos alunos aos livros.",
+    "enunciado": "Qual é o assunto principal do texto?",
+    "opcoes": [
+      "A reforma da biblioteca da escola.",
+      "A cor azul clara das paredes.",
+      "A compra de cadernos novos."
+    ],
+    "correta": 0,
+    "explicacao": "O texto todo fala sobre a reforma da biblioteca; a cor da parede é só um detalhe.",
+    "tiposErradas": [
+      "trecho",
+      "inventado"
+    ]
+  },
+  {
+    "id": 2,
+    "textoBase": "Brincar de pular corda é um exercício divertido para as crianças. Duas pessoas batem a corda enquanto outra salta no meio. Cantar músicas ajuda a manter o ritmo dos pulos.",
+    "enunciado": "Do que o texto fala?",
+    "opcoes": [
+      "De músicas antigas de roda.",
+      "Da brincadeira de pular corda.",
+      "De corridas na quadra da escola."
+    ],
+    "correta": 1,
+    "explicacao": "O assunto central é a brincadeira de pular corda; cantar é apenas um detalhe.",
+    "tiposErradas": [
+      "trecho",
+      "inventado"
+    ]
+  },
+  {
+    "id": 3,
+    "textoBase": "O lanche coletivo animou a tarde da turma. Cada aluno trouxe uma fruta ou um suco natural para dividir. A professora arrumou uma toalha quadriculada na mesa.",
+    "enunciado": "Qual é o melhor título para o texto?",
+    "opcoes": [
+      "A toalha quadriculada da mesa",
+      "Como fazer suco de laranja",
+      "O lanche coletivo da turma"
+    ],
+    "correta": 2,
+    "explicacao": "O texto conta como foi o lanche coletivo; a toalha quadriculada é um detalhe da cena.",
+    "tiposErradas": [
+      "trecho",
+      "inventado"
+    ]
+  },
+  {
+    "id": 4,
+    "textoBase": "Os golfinhos são animais marinhos muito inteligentes. Eles vivem em grupos e se comunicam por meio de assobios. Esses mamíferos também gostam de saltar fora da água.",
+    "enunciado": "Qual é o assunto principal do texto?",
+    "opcoes": [
+      "Como são os golfinhos.",
+      "O som dos assobios no mar.",
+      "A vida dos tubarões brancos."
+    ],
+    "correta": 0,
+    "explicacao": "O texto descreve características dos golfinhos; os assobios são apenas um detalhe.",
+    "tiposErradas": [
+      "trecho",
+      "troca"
+    ]
+  },
+  {
+    "id": 5,
+    "textoBase": "A coleta seletiva ajuda a manter o bairro mais limpo. Papéis e papelões devem ir para a lixeira azul. Já as garrafas plásticas ficam separadas na lixeira vermelha.",
+    "enunciado": "Do que o texto fala?",
+    "opcoes": [
+      "Apenas de garrafas de plástico.",
+      "Da importância da coleta seletiva.",
+      "De como fabricar lixeiras coloridas."
+    ],
+    "correta": 1,
+    "explicacao": "O tema principal é a coleta seletiva; as garrafas na lixeira vermelha são um exemplo.",
+    "tiposErradas": [
+      "trecho",
+      "inventado"
+    ]
+  },
+  {
+    "id": 6,
+    "textoBase": "O passeio de trem pela serra encantou os viajantes. Pela janela era possível ver cachoeiras e árvores altas. O apito da locomotiva ecoava entre as montanhas.",
+    "enunciado": "Qual é o melhor título para o texto?",
+    "opcoes": [
+      "O barulho do apito",
+      "As cachoeiras geladas",
+      "O passeio de trem pela serra"
+    ],
+    "correta": 2,
+    "explicacao": "Todo o texto descreve o passeio de trem; o apito e as cachoeiras são detalhes.",
+    "tiposErradas": [
+      "trecho",
+      "parcial"
+    ]
+  },
+  {
+    "id": 7,
+    "textoBase": "A aula de pintura deixou o ateliê cheio de cores. Os alunos usaram pincéis largos e tinta guache no papel. Ao final, penduraram os quadros no varal para secar.",
+    "enunciado": "Qual é o assunto principal do texto?",
+    "opcoes": [
+      "A aula de pintura dos alunos.",
+      "Como lavar pincéis largos.",
+      "A aula de música da escola."
+    ],
+    "correta": 0,
+    "explicacao": "O texto fala sobre a aula de pintura; os pincéis largos são um detalhe do material usado.",
+    "tiposErradas": [
+      "trecho",
+      "troca"
+    ]
+  },
+  {
+    "id": 8,
+    "textoBase": "Andar de bicicleta no parque exige atenção aos sinais. O ciclista deve usar capacete bem preso na cabeça. Respeitar a faixa de pedestres evita acidentes na pista.",
+    "enunciado": "Do que o texto fala?",
+    "opcoes": [
+      "Do uso do capacete bem preso.",
+      "Dos cuidados ao andar de bicicleta.",
+      "De corridas de carros na pista."
+    ],
+    "correta": 1,
+    "explicacao": "O assunto principal são os cuidados ao pedalar; o capacete é apenas um dos detalhes citados.",
+    "tiposErradas": [
+      "trecho",
+      "troca"
+    ]
+  },
+  {
+    "id": 9,
+    "textoBase": "A visita ao museu de ciências despertou a curiosidade da turma. Havia um esqueleto gigante logo na entrada do salão. As crianças também testaram experimentos com ímãs e luzes.",
+    "enunciado": "Qual é o melhor título para o texto?",
+    "opcoes": [
+      "Brincando com ímãs em casa",
+      "O esqueleto da entrada",
+      "A visita ao museu de ciências"
+    ],
+    "correta": 2,
+    "explicacao": "O texto conta como foi a visita ao museu; o esqueleto é um detalhe da exposição.",
+    "tiposErradas": [
+      "inventado",
+      "trecho"
+    ]
+  },
+  {
+    "id": 10,
+    "textoBase": "As abelhas têm um papel essencial na natureza. Elas voam de flor em flor levando o pólen que ajuda a formar frutos. Dentro da colmeia, também produzem um mel saboroso.",
+    "enunciado": "Qual é o assunto principal do texto?",
+    "opcoes": [
+      "O trabalho importante das abelhas.",
+      "O sabor doce do mel na colmeia.",
+      "Como plantar flores no jardim."
+    ],
+    "correta": 0,
+    "explicacao": "O texto explica o papel das abelhas na natureza; o mel é um detalhe desse trabalho.",
+    "tiposErradas": [
+      "trecho",
+      "inventado"
+    ]
+  },
+  {
+    "id": 11,
+    "textoBase": "O dia de limpeza no quintal reuniu toda a família. Papai podou os galhos secos da mangueira. Mamãe e os filhos varreram as folhas e encheram dois sacos.",
+    "enunciado": "Do que o texto fala?",
+    "opcoes": [
+      "Da poda dos galhos da mangueira.",
+      "Da limpeza do quintal em família.",
+      "De uma festa no quintal de casa."
+    ],
+    "correta": 1,
+    "explicacao": "O tema central é a limpeza do quintal; podar a mangueira é uma das tarefas feitas.",
+    "tiposErradas": [
+      "trecho",
+      "troca"
+    ]
+  },
+  {
+    "id": 12,
+    "textoBase": "Preparar a mochila na noite anterior evita atrasos pela manhã. É bom conferir se o estojo e os cadernos estão lá dentro. Deixar o uniforme separado também facilita a saída.",
+    "enunciado": "Qual é o melhor título para o texto?",
+    "opcoes": [
+      "Como escolher um estojo novo",
+      "O uniforme separado antes",
+      "Organizar o material antes de dormir"
+    ],
+    "correta": 2,
+    "explicacao": "O texto fala sobre preparar tudo na noite anterior; o uniforme é apenas um detalhe.",
+    "tiposErradas": [
+      "inventado",
+      "trecho"
+    ]
+  },
+  {
+    "id": 13,
+    "textoBase": "O campeonato de xadrez da escola teve partidas bem disputadas. Os tabuleiros ficaram arrumados nas mesas do refeitório. Os jogadores pensavam bastante antes de mover cada peça.",
+    "enunciado": "Qual é o assunto principal do texto?",
+    "opcoes": [
+      "O campeonato de xadrez da escola.",
+      "As mesas do refeitório.",
+      "O lanche servido no refeitório."
+    ],
+    "correta": 0,
+    "explicacao": "O assunto é o campeonato de xadrez; o refeitório é apenas o lugar onde ocorreu.",
+    "tiposErradas": [
+      "trecho",
+      "inventado"
+    ]
+  },
+  {
+    "id": 14,
+    "textoBase": "Beber água ao longo do dia mantém o corpo hidratado. Nos dias mais quentes, sentimos ainda mais sede depois de brincar. Levar uma garrafinha para a escola ajuda a lembrar.",
+    "enunciado": "Do que o texto fala?",
+    "opcoes": [
+      "De levar uma garrafinha à escola.",
+      "Da importância de beber água.",
+      "De brincadeiras no calor."
+    ],
+    "correta": 1,
+    "explicacao": "O tema principal é beber água para hidratar o corpo; a garrafinha é uma dica.",
+    "tiposErradas": [
+      "trecho",
+      "parcial"
+    ]
+  },
+  {
+    "id": 15,
+    "textoBase": "A feira de ciências apresentou trabalhos criativos dos alunos. Um grupo montou um vulcão que soltava espuma colorida. Outro grupo mostrou como funciona um filtro de água caseiro.",
+    "enunciado": "Qual é o melhor título para o texto?",
+    "opcoes": [
+      "O vulcão de espuma colorida",
+      "Uma feira de roupas usadas",
+      "Os trabalhos da feira de ciências"
+    ],
+    "correta": 2,
+    "explicacao": "O texto apresenta a feira de ciências; o vulcão e o filtro são exemplos de trabalhos.",
+    "tiposErradas": [
+      "trecho",
+      "inventado"
+    ]
+  },
+  {
+    "id": 16,
+    "textoBase": "Os camaleões são lagartos conhecidos por mudar de cor. Essa habilidade ajuda o animal a se esconder entre folhas e galhos. Eles também têm olhos que se mexem para lados diferentes.",
+    "enunciado": "Qual é o assunto principal do texto?",
+    "opcoes": [
+      "As características dos camaleões.",
+      "Os olhos que giram para os lados.",
+      "As árvores altas da floresta."
+    ],
+    "correta": 0,
+    "explicacao": "O texto fala sobre os camaleões; os olhos são apenas um detalhe citado no final.",
+    "tiposErradas": [
+      "trecho",
+      "inventado"
+    ]
+  },
+  {
+    "id": 17,
+    "textoBase": "O piquenique no jardim botânico foi um passeio muito alegre. A família estendeu uma manta xadrez na sombra de uma árvore. Eles comeram sanduíches naturais, uvas e bolo de cenoura.",
+    "enunciado": "Do que o texto fala?",
+    "opcoes": [
+      "Da manta xadrez na sombra.",
+      "De um piquenique no jardim botânico.",
+      "De uma viagem de avião."
+    ],
+    "correta": 1,
+    "explicacao": "O assunto é o piquenique; a manta e os alimentos são detalhes do passeio.",
+    "tiposErradas": [
+      "trecho",
+      "inventado"
+    ]
+  },
+  {
+    "id": 18,
+    "textoBase": "Aprender a tocar violão exige treino e paciência no começo. Os dedos precisam se acostumar a apertar as cordas com firmeza. Com o tempo, o músico consegue tocar suas músicas favoritas.",
+    "enunciado": "Qual é o melhor título para o texto?",
+    "opcoes": [
+      "Apertar as cordas com firmeza",
+      "Como cantar músicas rápidas",
+      "O aprendizado do violão"
+    ],
+    "correta": 2,
+    "explicacao": "O texto trata do aprendizado do violão; apertar as cordas é um detalhe do treino.",
+    "tiposErradas": [
+      "trecho",
+      "inventado"
+    ]
+  },
+  {
+    "id": 19,
+    "textoBase": "O aquário da sala de espera chamava a atenção de todos. Peixinhos laranjas e azuis nadavam entre pedrinhas brancas. Uma pequena bomba fazia bolhas de ar subirem até a superfície.",
+    "enunciado": "Qual é o assunto principal do texto?",
+    "opcoes": [
+      "O aquário da sala de espera.",
+      "As bolhas de ar na superfície.",
+      "Como pescar peixes no rio."
+    ],
+    "correta": 0,
+    "explicacao": "O texto descreve o aquário; as bolhas de ar são apenas um detalhe dentro dele.",
+    "tiposErradas": [
+      "trecho",
+      "inventado"
+    ]
+  },
+  {
+    "id": 20,
+    "textoBase": "A campanha do agasalho arrecadou muitas roupas neste inverno. Os moradores doaram casacos, meias e cobertores em bom estado. Tudo foi separado em caixas para ajudar famílias da cidade.",
+    "enunciado": "Do que o texto fala?",
+    "opcoes": [
+      "Das caixas com roupas doadas.",
+      "Da arrecadação da campanha do agasalho.",
+      "Do calor forte no verão."
+    ],
+    "correta": 1,
+    "explicacao": "O tema central é a campanha do agasalho; meias e caixas são detalhes da ação.",
+    "tiposErradas": [
+      "trecho",
+      "contrario"
+    ]
+  },
+  {
+    "id": 21,
+    "textoBase": "O voo dos balões coloridos enfeitou o céu da manhã. O ar quente dentro do tecido faz o balão subir devagar. Lá do alto, os passageiros veem os campos bem pequenos.",
+    "enunciado": "Qual é o melhor título para o texto?",
+    "opcoes": [
+      "Os campos vistos do alto",
+      "O vento forte da noite",
+      "O passeio nos balões coloridos"
+    ],
+    "correta": 2,
+    "explicacao": "O texto fala sobre os balões voando; ver os campos é um detalhe do passeio.",
+    "tiposErradas": [
+      "trecho",
+      "contrario"
+    ]
+  },
+  {
+    "id": 22,
+    "textoBase": "Cuidar dos livros da biblioteca é dever de todos os leitores. Não se deve dobrar as pontas das páginas nem riscar as figuras. Usar um marcador de papel ajuda a guardar onde a leitura parou.",
+    "enunciado": "Qual é o assunto principal do texto?",
+    "opcoes": [
+      "Como cuidar bem dos livros.",
+      "Usar um marcador de papel.",
+      "Como escrever histórias infantis."
+    ],
+    "correta": 0,
+    "explicacao": "O tema principal é o cuidado com os livros; o marcador é uma das formas de cuidar.",
+    "tiposErradas": [
+      "trecho",
+      "inventado"
+    ]
+  },
+  {
+    "id": 23,
+    "textoBase": "A oficina de origami ensinou as crianças a fazer dobraduras. Com folhas quadradas de papel colorido, elas criaram barcos e tsurus. Todos levaram suas criações para enfeitar o quarto.",
+    "enunciado": "Do que o texto fala?",
+    "opcoes": [
+      "De barcos e tsurus de papel.",
+      "De uma oficina de dobraduras de papel.",
+      "De pintura em tela branca."
+    ],
+    "correta": 1,
+    "explicacao": "O assunto é a oficina de origami; barcos e tsurus são exemplos do que foi dobrado.",
+    "tiposErradas": [
+      "trecho",
+      "inventado"
+    ]
+  },
+  {
+    "id": 24,
+    "textoBase": "O amanhecer na fazenda começa bem cedo com o canto do galo. Os trabalhadores tiram o leite fresco das vacas no curral. Depois, todos tomam café da manhã na varanda.",
+    "enunciado": "Qual é o melhor título para o texto?",
+    "opcoes": [
+      "O canto alto do galo",
+      "A noite escura na cidade",
+      "O amanhecer na fazenda"
+    ],
+    "correta": 2,
+    "explicacao": "O texto mostra o começo do dia na fazenda; o galo e o café são momentos dessa manhã.",
+    "tiposErradas": [
+      "trecho",
+      "contrario"
+    ]
+  },
+  {
+    "id": 25,
+    "textoBase": "As tartarugas marinhas nadam por longas distâncias nos oceanos. Elas usam suas nadadeiras fortes para se mover com agilidade. Na época certa, as fêmeas voltam à praia para botar ovos na areia.",
+    "enunciado": "Qual é o assunto principal do texto?",
+    "opcoes": [
+      "A vida das tartarugas marinhas.",
+      "Os ovos botados na areia.",
+      "Os peixes coloridos dos recifes."
+    ],
+    "correta": 0,
+    "explicacao": "O texto fala sobre as tartarugas marinhas; botar ovos na areia é um detalhe da vida delas.",
+    "tiposErradas": [
+      "trecho",
+      "inventado"
+    ]
+  }
+]

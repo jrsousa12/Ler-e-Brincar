@@ -1,0 +1,25 @@
+Corrija só estas questões, sem mudar as outras, e mande o lote inteiro de novo, em JSON, no mesmo formato:
+
+Questão 6:
+  - errada "O barulho do apito" com 18 letras (a certa tem 28; peça entre 21 e 36)
+
+Questão 12:
+  - errada "O uniforme separado antes" com 25 letras (a certa tem 36; peça entre 27 e 46)
+
+Questão 13:
+  - errada "As mesas do refeitório." com 23 letras (a certa tem 33; peça entre 25 e 42)
+
+Questão 17:
+  - errada "Da manta xadrez na sombra." com 26 letras (a certa tem 36; peça entre 27 e 46)
+  - errada "De uma viagem de avião." com 23 letras (a certa tem 36; peça entre 27 e 46)
+
+Questão 20:
+  - errada "Das caixas com roupas doadas." com 29 letras (a certa tem 39; peça entre 30 e 50)
+  - errada "Do calor forte no verão." com 24 letras (a certa tem 39; peça entre 30 e 50)
+
+Questão 21:
+  - errada "O vento forte da noite" com 22 letras (a certa tem 30; peça entre 23 e 39)
+
+Questão 23:
+  - errada "De barcos e tsurus de papel." com 28 letras (a certa tem 38; peça entre 29 e 49)
+  - errada "De pintura em tela branca." com 26 letras (a certa tem 38; peça entre 29 e 49)

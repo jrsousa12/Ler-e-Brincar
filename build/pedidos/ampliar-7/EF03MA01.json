@@ -1,0 +1,427 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Como escrevemos com algarismos o número 'trezentos e quarenta e sete'?",
+    "opcoes": [
+      "347",
+      "374",
+      "3047"
+    ],
+    "correta": 0,
+    "explicacao": "Trezentos (300) + quarenta (40) + sete (7) = 347.",
+    "bncc": "EF03MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "perto"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Como se lê o número 508?",
+    "opcoes": [
+      "Cinquenta e oito",
+      "Quinhentos e oito",
+      "Quinhentos e oitenta"
+    ],
+    "correta": 1,
+    "explicacao": "508 tem 5 centenas (quinhentos), 0 dezenas e 8 unidades.",
+    "bncc": "EF03MA01",
+    "emoji": "📖",
+    "tiposErradas": [
+      "trocou_ideia",
+      "inverteu_algarismos"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Qual número é formado por 6 centenas, 2 dezenas e 9 unidades?",
+    "opcoes": [
+      "692",
+      "269",
+      "629"
+    ],
+    "correta": 2,
+    "explicacao": "600 + 20 + 9 = 629.",
+    "bncc": "EF03MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "perto"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual número representa 'setecentos e vinte'?",
+    "opcoes": [
+      "720",
+      "702",
+      "72"
+    ],
+    "correta": 0,
+    "explicacao": "Setecentos são 7 centenas (700) mais 20 = 720.",
+    "bncc": "EF03MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual é o sucessor (o número que vem logo depois) de 399?",
+    "opcoes": [
+      "398",
+      "400",
+      "499"
+    ],
+    "correta": 1,
+    "explicacao": "Depois de 399 vem o 400.",
+    "bncc": "EF03MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Qual é o antecessor (o número que vem logo antes) de 600?",
+    "opcoes": [
+      "601",
+      "590",
+      "599"
+    ],
+    "correta": 2,
+    "explicacao": "Antes de 600 vem o 599.",
+    "bncc": "EF03MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_menos"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Como se escreve por extenso o número 215?",
+    "opcoes": [
+      "Duzentos e quinze",
+      "Duzentos e cinquenta",
+      "Cento e vinte e cinco"
+    ],
+    "correta": 0,
+    "explicacao": "200 (duzentos) + 15 (quinze) = duzentos e quinze.",
+    "bncc": "EF03MA01",
+    "emoji": "📖",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "perto"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual número tem o algarismo 8 na ordem das centenas?",
+    "opcoes": [
+      "482",
+      "815",
+      "328"
+    ],
+    "correta": 1,
+    "explicacao": "Em 815, o 8 está na primeira casa da esquerda, que é a centena (800).",
+    "bncc": "EF03MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "trocou_ideia",
+      "inverteu_algarismos"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Como escrevemos 'novecentos e três' usando algarismos?",
+    "opcoes": [
+      "930",
+      "93",
+      "903"
+    ],
+    "correta": 2,
+    "explicacao": "Novecentos (900) mais 3 unidades se escreve 903.",
+    "bncc": "EF03MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual é a decomposição correta do número 476?",
+    "opcoes": [
+      "400 + 70 + 6",
+      "400 + 60 + 7",
+      "40 + 70 + 6"
+    ],
+    "correta": 0,
+    "explicacao": "4 centenas (400) + 7 dezenas (70) + 6 unidades (6).",
+    "bncc": "EF03MA01",
+    "emoji": "🧩",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Como se lê o número 1000?",
+    "opcoes": [
+      "Cem",
+      "Mil",
+      "Dez mil"
+    ],
+    "correta": 1,
+    "explicacao": "1000 equivale a 10 centenas e se lê mil.",
+    "bncc": "EF03MA01",
+    "emoji": "🏆",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Qual número é igual a 800 + 50 + 1?",
+    "opcoes": [
+      "815",
+      "581",
+      "851"
+    ],
+    "correta": 2,
+    "explicacao": "800 + 50 + 1 forma o número 851.",
+    "bncc": "EF03MA01",
+    "emoji": "➕",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "perto"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Como escrevemos 'quatrocentos e sessenta e quatro' em algarismos?",
+    "opcoes": [
+      "464",
+      "446",
+      "644"
+    ],
+    "correta": 0,
+    "explicacao": "Quatrocentos (400) + sessenta (60) + quatro (4) = 464.",
+    "bncc": "EF03MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "perto"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "No número 739, quanto vale o algarismo 7?",
+    "opcoes": [
+      "70",
+      "700",
+      "7"
+    ],
+    "correta": 1,
+    "explicacao": "O algarismo 7 está na casa das centenas, portanto vale 700.",
+    "bncc": "EF03MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Qual número vem logo antes de 1000?",
+    "opcoes": [
+      "900",
+      "990",
+      "999"
+    ],
+    "correta": 2,
+    "explicacao": "O antecessor de 1000 é o 999.",
+    "bncc": "EF03MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "perto",
+      "dez_a_menos"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Como se lê o número 612?",
+    "opcoes": [
+      "Seiscentos e doze",
+      "Seiscentos e vinte",
+      "Setecentos e doze"
+    ],
+    "correta": 0,
+    "explicacao": "600 (seiscentos) + 12 (doze) = seiscentos e doze.",
+    "bncc": "EF03MA01",
+    "emoji": "📖",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "perto"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Qual número é formado por 2 centenas e 7 unidades (sem dezenas)?",
+    "opcoes": [
+      "270",
+      "207",
+      "27"
+    ],
+    "correta": 1,
+    "explicacao": "2 centenas (200), 0 dezenas e 7 unidades formam 207.",
+    "bncc": "EF03MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Como escrevemos 'cento e noventa e oito'?",
+    "opcoes": [
+      "189",
+      "918",
+      "198"
+    ],
+    "correta": 2,
+    "explicacao": "Cento (100) + noventa (90) + oito (8) = 198.",
+    "bncc": "EF03MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "perto"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual número está entre 498 e 502?",
+    "opcoes": [
+      "500",
+      "496",
+      "505"
+    ],
+    "correta": 0,
+    "explicacao": "Entre 498 e 502 estão 499, 500 e 501.",
+    "bncc": "EF03MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "perto",
+      "um_a_mais"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Como se lê o número 840?",
+    "opcoes": [
+      "Oitocentos e quatro",
+      "Oitocentos e quarenta",
+      "Quatrocentos e oitenta"
+    ],
+    "correta": 1,
+    "explicacao": "800 (oitocentos) + 40 (quarenta) = oitocentos e quarenta.",
+    "bncc": "EF03MA01",
+    "emoji": "📖",
+    "tiposErradas": [
+      "trocou_ideia",
+      "inverteu_algarismos"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual número tem 5 centenas, 5 dezenas e 0 unidades?",
+    "opcoes": [
+      "505",
+      "55",
+      "550"
+    ],
+    "correta": 2,
+    "explicacao": "500 + 50 + 0 = 550.",
+    "bncc": "EF03MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Como escrevemos 'trezentos e onze' com algarismos?",
+    "opcoes": [
+      "311",
+      "301",
+      "113"
+    ],
+    "correta": 0,
+    "explicacao": "Trezentos (300) + onze (11) = 311.",
+    "bncc": "EF03MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "dez_a_menos",
+      "inverteu_algarismos"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Quantas centenas inteiras existem no número 900?",
+    "opcoes": [
+      "90 centenas",
+      "9 centenas",
+      "900 centenas"
+    ],
+    "correta": 1,
+    "explicacao": "Como 1 centena vale 100, 900 equivale a 9 centenas.",
+    "bncc": "EF03MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Como se lê o número 777?",
+    "opcoes": [
+      "Setenta e sete",
+      "Seiscentos e setenta e sete",
+      "Setecentos e setenta e sete"
+    ],
+    "correta": 2,
+    "explicacao": "700 (setecentos) + 70 (setenta) + 7 (sete) = setecentos e setenta e sete.",
+    "bncc": "EF03MA01",
+    "emoji": "📖",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual número vem logo depois de 709?",
+    "opcoes": [
+      "710",
+      "708",
+      "719"
+    ],
+    "correta": 0,
+    "explicacao": "Depois de 709 vem o 710.",
+    "bncc": "EF03MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ]
+  }
+]

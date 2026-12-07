@@ -1,0 +1,427 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual número é o MAIOR entre 47, 74 e 68?",
+    "opcoes": [
+      "74",
+      "68",
+      "47"
+    ],
+    "correta": 0,
+    "explicacao": "Comparando as dezenas, 74 tem 7 dezenas e é maior que 68 e 47.",
+    "bncc": "EF02MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "perto",
+      "inverteu_algarismos"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Qual é o antecessor (o número que vem logo antes) de 40?",
+    "opcoes": [
+      "41",
+      "39",
+      "30"
+    ],
+    "correta": 1,
+    "explicacao": "Antes do 40 vem o 39.",
+    "bncc": "EF02MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_menos"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Qual é o sucessor (o número que vem logo depois) de 69?",
+    "opcoes": [
+      "68",
+      "79",
+      "70"
+    ],
+    "correta": 2,
+    "explicacao": "Depois do 69 vem o 70.",
+    "bncc": "EF02MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual número é MENOR que 35?",
+    "opcoes": [
+      "29",
+      "38",
+      "53"
+    ],
+    "correta": 0,
+    "explicacao": "29 tem 2 dezenas, por isso é menor que 35.",
+    "bncc": "EF02MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "perto",
+      "inverteu_algarismos"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Como escrevemos o número ordinal '3º' por extenso?",
+    "opcoes": [
+      "Três",
+      "Terceiro",
+      "Trigésimo"
+    ],
+    "correta": 1,
+    "explicacao": "O símbolo 3º indica posição e se lê terceiro.",
+    "bncc": "EF02MA01",
+    "emoji": "🏅",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Na fila do lanche, Bia é a sétima. Como escrevemos isso em número ordinal?",
+    "opcoes": [
+      "7",
+      "17º",
+      "7º"
+    ],
+    "correta": 2,
+    "explicacao": "Sétima posição se escreve com o algarismo 7 e o símbolo º: 7º.",
+    "bncc": "EF02MA01",
+    "emoji": "👧",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual número está entre 45 e 52?",
+    "opcoes": [
+      "48",
+      "42",
+      "55"
+    ],
+    "correta": 0,
+    "explicacao": "48 é maior que 45 e menor que 52.",
+    "bncc": "EF02MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual é a ordem do menor para o maior: 81, 18 e 45?",
+    "opcoes": [
+      "81, 45 e 18",
+      "18, 45 e 81",
+      "45, 18 e 81"
+    ],
+    "correta": 1,
+    "explicacao": "Do menor para o maior começamos pelo 18, depois 45 e por último 81.",
+    "bncc": "EF02MA01",
+    "emoji": "📊",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Qual é a ordem do maior para o menor: 37, 92 e 56?",
+    "opcoes": [
+      "37, 56 e 92",
+      "92, 37 e 56",
+      "92, 56 e 37"
+    ],
+    "correta": 2,
+    "explicacao": "Do maior para o menor começamos pelo 92, depois 56 e por último 37.",
+    "bncc": "EF02MA01",
+    "emoji": "📊",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual número tem o algarismo da dezena MAIOR que o da unidade?",
+    "opcoes": [
+      "62",
+      "26",
+      "44"
+    ],
+    "correta": 0,
+    "explicacao": "Em 62, a dezena é 6 e a unidade é 2 (6 é maior que 2).",
+    "bncc": "EF02MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Lucas tem 43 bolinhas, Pedro tem 34 e Davi tem 49. Quem tem MENOS bolinhas?",
+    "opcoes": [
+      "Lucas (43)",
+      "Pedro (34)",
+      "Davi (49)"
+    ],
+    "correta": 1,
+    "explicacao": "34 é menor que 43 e 49, então Pedro tem menos bolinhas.",
+    "bncc": "EF02MA01",
+    "emoji": "🔮",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Qual é o MAIOR número de dois algarismos que podemos formar com 2 e 9?",
+    "opcoes": [
+      "29",
+      "99",
+      "92"
+    ],
+    "correta": 2,
+    "explicacao": "Colocando o 9 na dezena e o 2 na unidade, formamos 92.",
+    "bncc": "EF02MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "perto"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual é o MENOR número de dois algarismos formado por 5 e 1?",
+    "opcoes": [
+      "15",
+      "51",
+      "11"
+    ],
+    "correta": 0,
+    "explicacao": "Colocando o 1 na dezena e o 5 na unidade, formamos 15.",
+    "bncc": "EF02MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "perto"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Qual número é MAIOR que 78 e MENOR que 85?",
+    "opcoes": [
+      "75",
+      "82",
+      "88"
+    ],
+    "correta": 1,
+    "explicacao": "82 fica depois de 78 e antes de 85.",
+    "bncc": "EF02MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Na corrida, Júlia chegou em 2º lugar e Ana chegou logo depois dela. Em que lugar Ana chegou?",
+    "opcoes": [
+      "1º lugar",
+      "4º lugar",
+      "3º lugar"
+    ],
+    "correta": 2,
+    "explicacao": "Depois do 2º lugar vem o 3º lugar.",
+    "bncc": "EF02MA01",
+    "emoji": "🏃‍♀️",
+    "tiposErradas": [
+      "trocou_ideia",
+      "um_a_mais"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Qual é a ordem do menor para o maior: 100, 50 e 75?",
+    "opcoes": [
+      "50, 75 e 100",
+      "100, 75 e 50",
+      "50, 100 e 75"
+    ],
+    "correta": 0,
+    "explicacao": "50 é o menor, 75 fica no meio e 100 é o maior.",
+    "bncc": "EF02MA01",
+    "emoji": "📊",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Qual número vem logo antes de 100?",
+    "opcoes": [
+      "90",
+      "99",
+      "98"
+    ],
+    "correta": 1,
+    "explicacao": "O antecessor de 100 é o 99.",
+    "bncc": "EF02MA01",
+    "emoji": "💯",
+    "tiposErradas": [
+      "dez_a_menos",
+      "um_a_menos"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Qual destes números é o MENOR: 63, 36 ou 60?",
+    "opcoes": [
+      "60",
+      "63",
+      "36"
+    ],
+    "correta": 2,
+    "explicacao": "36 tem apenas 3 dezenas, enquanto 60 e 63 têm 6 dezenas.",
+    "bncc": "EF02MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "perto",
+      "inverteu_algarismos"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual é a ordem do maior para o menor: 41, 14 e 40?",
+    "opcoes": [
+      "41, 40 e 14",
+      "14, 40 e 41",
+      "40, 41 e 14"
+    ],
+    "correta": 0,
+    "explicacao": "41 é maior que 40, e 14 é o menor dos três.",
+    "bncc": "EF02MA01",
+    "emoji": "📊",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Como se lê o número ordinal '10º'?",
+    "opcoes": [
+      "Dez",
+      "Décimo",
+      "Vigésimo"
+    ],
+    "correta": 1,
+    "explicacao": "O ordinal 10º se lê décimo.",
+    "bncc": "EF02MA01",
+    "emoji": "🏆",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual número está exatamente entre 33 e 35?",
+    "opcoes": [
+      "31",
+      "36",
+      "34"
+    ],
+    "correta": 2,
+    "explicacao": "Contando 33, 34, 35, o número do meio é 34.",
+    "bncc": "EF02MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "um_a_menos",
+      "um_a_mais"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Qual é a ordem do menor para o maior: 96, 69 e 89?",
+    "opcoes": [
+      "69, 89 e 96",
+      "96, 89 e 69",
+      "69, 96 e 89"
+    ],
+    "correta": 0,
+    "explicacao": "69 é menor que 89, que é menor que 96.",
+    "bncc": "EF02MA01",
+    "emoji": "📊",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Em uma caixa há 55 lápis. Qual número é MAIOR que 55?",
+    "opcoes": [
+      "49",
+      "61",
+      "52"
+    ],
+    "correta": 1,
+    "explicacao": "61 tem 6 dezenas e é maior que 55.",
+    "bncc": "EF02MA01",
+    "emoji": "✏️",
+    "tiposErradas": [
+      "perto",
+      "um_a_menos"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Qual número vem logo depois de 89?",
+    "opcoes": [
+      "88",
+      "99",
+      "90"
+    ],
+    "correta": 2,
+    "explicacao": "Depois de 89 vem o 90.",
+    "bncc": "EF02MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual é a ordem do maior para o menor: 25, 75 e 50?",
+    "opcoes": [
+      "75, 50 e 25",
+      "25, 50 e 75",
+      "75, 25 e 50"
+    ],
+    "correta": 0,
+    "explicacao": "Do maior para o menor: 75, depois 50 e por último 25.",
+    "bncc": "EF02MA01",
+    "emoji": "📊",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  }
+]

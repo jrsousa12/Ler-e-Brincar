@@ -1,0 +1,38 @@
+Corrija só estas questões, sem mudar as outras, e mande o lote inteiro de novo, em JSON, no mesmo formato:
+
+Questão 4:
+  - a errada 53 está longe demais da certa 29
+
+Questão 8:
+  - a explicação deve dizer a resposta certa (18, 45 e 81)
+
+Questão 9:
+  - a explicação deve dizer a resposta certa (92, 56 e 37)
+
+Questão 10:
+  - a errada 26 está longe demais da certa 62
+
+Questão 11:
+  - a explicação deve dizer a resposta certa (Pedro (34))
+
+Questão 12:
+  - a errada 29 está longe demais da certa 92
+
+Questão 13:
+  - a errada 51 está longe demais da certa 15
+
+Questão 16:
+  - a explicação deve dizer a resposta certa (50, 75 e 100)
+
+Questão 18:
+  - a errada 60 está longe demais da certa 36
+  - a errada 63 está longe demais da certa 36
+
+Questão 19:
+  - a explicação deve dizer a resposta certa (41, 40 e 14)
+
+Questão 22:
+  - a explicação deve dizer a resposta certa (69, 89 e 96)
+
+Questão 25:
+  - a explicação deve dizer a resposta certa (75, 50 e 25)

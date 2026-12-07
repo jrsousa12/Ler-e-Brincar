@@ -1,0 +1,377 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual palavra se escreve com QU no começo?",
+    "opcoes": [
+      "queijo",
+      "ceijo",
+      "qeijo"
+    ],
+    "correta": 0,
+    "explicacao": "Antes de E, usamos QU para fazer o som de K: quei-jo.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Qual é o jeito certo de escrever o nome do bicho que late?",
+    "opcoes": [
+      "cachoro",
+      "cachorro",
+      "caxorro"
+    ],
+    "correta": 1,
+    "explicacao": "Entre vogais, o som forte do R precisa de RR: ca-chor-ro.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Complete a frase com a palavra escrita corretamente: 'O pássaro voou bem ___.'",
+    "opcoes": [
+      "altu",
+      "alttu",
+      "alto"
+    ],
+    "correta": 2,
+    "explicacao": "Alto (altura) termina com a letra O, mesmo tendo som de U no final.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual palavra se escreve com GU?",
+    "opcoes": [
+      "guitarra",
+      "gitarra",
+      "guitara"
+    ],
+    "correta": 0,
+    "explicacao": "Antes de I, usamos GU para manter o som duro do G: gui-tar-ra.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": [
+      "pasaro",
+      "pássaro",
+      "pásaro"
+    ],
+    "correta": 1,
+    "explicacao": "Entre vogais, o som de S forte usa SS: pás-sa-ro.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Complete a frase: 'Tomei um copo de ___ gelado.'",
+    "opcoes": [
+      "leiti",
+      "leitte",
+      "leite"
+    ],
+    "correta": 2,
+    "explicacao": "Leite termina com a letra E: lei-te.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual palavra usa C (e não QU) na primeira sílaba?",
+    "opcoes": [
+      "cavalo",
+      "quavalo",
+      "cavalu"
+    ],
+    "correta": 0,
+    "explicacao": "Antes da vogal A, a letra C já tem som de K: ca-va-lo.",
+    "tiposErradas": [
+      "sobra-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual é o jeito certo de escrever o nome da fruta redonda e doce?",
+    "opcoes": [
+      "pêcego",
+      "pêssego",
+      "pêssegu"
+    ],
+    "correta": 1,
+    "explicacao": "Pêssego se escreve com SS e termina com O: pês-se-go.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Complete a frase: 'O ___ do jardim estava cheio de formigas.'",
+    "opcoes": [
+      "buraco",
+      "buracu",
+      "buracco"
+    ],
+    "correta": 0,
+    "explicacao": "Buraco tem um R brando entre vogais e termina com O: bu-ra-co.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual palavra se escreve com G (sem U)?",
+    "opcoes": [
+      "guato",
+      "gato",
+      "gatu"
+    ],
+    "correta": 1,
+    "explicacao": "Antes da vogal A, o G não precisa de U: ga-to.",
+    "tiposErradas": [
+      "sobra-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": [
+      "abacaxe",
+      "abacaxi",
+      "abaquaxi"
+    ],
+    "correta": 1,
+    "explicacao": "Abacaxi termina com a letra I tônica: a-ba-ca-xi.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Complete a frase: 'A menina ___ a rua na faixa de segurança.'",
+    "opcoes": [
+      "atravessou",
+      "atravesou",
+      "atravessô"
+    ],
+    "correta": 0,
+    "explicacao": "Atravessou se escreve com SS e termina com OU: a-tra-ves-sou.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual palavra precisa de RR para ter som forte?",
+    "opcoes": [
+      "bariga",
+      "barriga",
+      "barigua"
+    ],
+    "correta": 1,
+    "explicacao": "Entre vogais, o som forte de R exige RR: bar-ri-ga.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": [
+      "qaderno",
+      "quaderno",
+      "caderno"
+    ],
+    "correta": 2,
+    "explicacao": "Antes de A usamos C: ca-der-no.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Complete a frase: 'O ___ subiu rápido na árvore.'",
+    "opcoes": [
+      "esquilo",
+      "escilo",
+      "esquilu"
+    ],
+    "correta": 0,
+    "explicacao": "Esquilo usa QU antes do I e termina com O: es-qui-lo.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Qual palavra termina com a letra E?",
+    "opcoes": [
+      "tomati",
+      "tomate",
+      "tomatte"
+    ],
+    "correta": 1,
+    "explicacao": "Tomate termina com E: to-ma-te.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Qual é o jeito certo de escrever o nome do doce de festa?",
+    "opcoes": [
+      "brigadero",
+      "briguadeiro",
+      "brigadeiro"
+    ],
+    "correta": 2,
+    "explicacao": "Brigadeiro usa GA (sem U) e termina com O: bri-ga-dei-ro.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Complete a frase: 'A ___ da escola tocou para o lanche.'",
+    "opcoes": [
+      "campainha",
+      "quampainha",
+      "campaina"
+    ],
+    "correta": 0,
+    "explicacao": "Campainha começa com CA e tem NH: cam-pa-i-nha.",
+    "tiposErradas": [
+      "sobra-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual palavra tem um S só entre vogais (com som de Z)?",
+    "opcoes": [
+      "cassa",
+      "casa",
+      "caza"
+    ],
+    "correta": 1,
+    "explicacao": "Um S sozinho entre vogais tem som de Z: ca-sa.",
+    "tiposErradas": [
+      "sobra-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": [
+      "foguete",
+      "fogete",
+      "fogueti"
+    ],
+    "correta": 0,
+    "explicacao": "Foguete usa GU antes do E e termina com E: fo-gue-te.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Complete a frase: 'O ___ da praia estava bem quente.'",
+    "opcoes": [
+      "coqueiro",
+      "cokeiro",
+      "coqueiru"
+    ],
+    "correta": 0,
+    "explicacao": "Coqueiro usa CO no início, QUEI no meio e O no final: co-quei-ro.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Qual palavra tem apenas um R (som brando)?",
+    "opcoes": [
+      "pirrulito",
+      "pirulito",
+      "pirulitu"
+    ],
+    "correta": 1,
+    "explicacao": "Em pirulito o R treme devagar, por isso usa um R só: pi-ru-li-to.",
+    "tiposErradas": [
+      "sobra-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": [
+      "periquito",
+      "pericito",
+      "periquitu"
+    ],
+    "correta": 0,
+    "explicacao": "Periquito usa QUI e termina com O: pe-ri-qui-to.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Complete a frase: 'Gosto de comer ___ no café da manhã.'",
+    "opcoes": [
+      "biscoitu",
+      "biscoito",
+      "bisqoito"
+    ],
+    "correta": 1,
+    "explicacao": "Biscoito usa COI e termina com O: bis-coi-to.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual palavra se escreve com SS?",
+    "opcoes": [
+      "girasol",
+      "girassol",
+      "jirassol"
+    ],
+    "correta": 1,
+    "explicacao": "Girassol começa com GI e dobra o S no meio: gi-ras-sol.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  }
+]

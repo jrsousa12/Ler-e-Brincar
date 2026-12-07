@@ -1,0 +1,211 @@
+[
+  {
+    "id": 1,
+    "conta": "25 + 14",
+    "resposta": 39,
+    "emoji": "📚",
+    "enunciado": "Na estante havia 25 livros de aventura. A professora colocou mais 14 livros. Quantos livros há agora?",
+    "fraseFinal": "Há 39 livros na estante."
+  },
+  {
+    "id": 2,
+    "conta": "48 - 15",
+    "resposta": 33,
+    "emoji": "🎈",
+    "enunciado": "Havia 48 balões cheios na festa. Durante a brincadeira, 15 balões estouraram. Quantos sobraram?",
+    "fraseFinal": "Sobraram 33 balões."
+  },
+  {
+    "id": 3,
+    "conta": "32 + 26",
+    "resposta": 58,
+    "emoji": "🃏",
+    "enunciado": "Caio tinha 32 figurinhas no álbum e ganhou 26 figurinhas do primo. Com quantas figurinhas ele ficou?",
+    "fraseFinal": "Caio ficou com 58 figurinhas."
+  },
+  {
+    "id": 4,
+    "conta": "65 - 20",
+    "resposta": 45,
+    "emoji": "🍓",
+    "enunciado": "Mamãe comprou 65 morangos e usou 20 para fazer uma vitamina. Quantos morangos restaram?",
+    "fraseFinal": "Restaram 45 morangos."
+  },
+  {
+    "id": 5,
+    "conta": "19 + 21",
+    "resposta": 40,
+    "emoji": "🌸",
+    "enunciado": "No jardim havia 19 rosas vermelhas e 21 margaridas brancas. Quantas flores há no jardim ao todo?",
+    "fraseFinal": "Há 40 flores no jardim ao todo."
+  },
+  {
+    "id": 6,
+    "conta": "54 - 12",
+    "resposta": 42,
+    "emoji": "🚌",
+    "enunciado": "No ônibus escolar viajavam 54 alunos. Na primeira parada desceram 12 alunos. Quantos continuaram no ônibus?",
+    "fraseFinal": "Continuaram 42 alunos no ônibus."
+  },
+  {
+    "id": 7,
+    "conta": "37 + 18",
+    "resposta": 55,
+    "emoji": "🐚",
+    "enunciado": "Sofia juntou 37 conchinhas na manhã de sábado e 18 na manhã de domingo. Quantas conchinhas ela juntou?",
+    "fraseFinal": "Sofia juntou 55 conchinhas."
+  },
+  {
+    "id": 8,
+    "conta": "72 - 30",
+    "resposta": 42,
+    "emoji": "🖍️",
+    "enunciado": "A caixa da escola tinha 72 gizes de cera. A turma usou 30 gizes nos desenhos. Quantos sobraram na caixa?",
+    "fraseFinal": "Sobraram 42 gizes na caixa."
+  },
+  {
+    "id": 9,
+    "conta": "44 + 35",
+    "resposta": 79,
+    "emoji": "🍎",
+    "enunciado": "O feirante vendeu 44 maçãs pela manhã e 35 maçãs à tarde. Quantas maçãs ele vendeu no dia?",
+    "fraseFinal": "Ele vendeu 79 maçãs no dia."
+  },
+  {
+    "id": 10,
+    "conta": "86 - 24",
+    "resposta": 62,
+    "emoji": "📖",
+    "enunciado": "Um livro infantil tem 86 páginas. Pedro já leu 24 páginas. Quantas páginas faltam para ele terminar?",
+    "fraseFinal": "Faltam 62 páginas para Pedro terminar."
+  },
+  {
+    "id": 11,
+    "conta": "28 + 34",
+    "resposta": 62,
+    "emoji": "🧁",
+    "enunciado": "Vovó assou 28 bolinhos de chocolate e 34 bolinhos de baunilha. Quantos bolinhos ela assou ao todo?",
+    "fraseFinal": "Vovó assou 62 bolinhos ao todo."
+  },
+  {
+    "id": 12,
+    "conta": "90 - 45",
+    "resposta": 45,
+    "emoji": "🧱",
+    "enunciado": "Davi tinha 90 blocos de montar e usou 45 para fazer um castelo. Quantos blocos ficaram na caixa?",
+    "fraseFinal": "Ficaram 45 blocos na caixa."
+  },
+  {
+    "id": 13,
+    "conta": "53 + 27",
+    "resposta": 80,
+    "emoji": "🐟",
+    "enunciado": "No lago havia 53 peixes dourados e foram colocados mais 27 peixes. Quantos peixes há no lago agora?",
+    "fraseFinal": "Há 80 peixes no lago agora."
+  },
+  {
+    "id": 14,
+    "conta": "67 - 19",
+    "resposta": 48,
+    "emoji": "🍬",
+    "enunciado": "Júlia tinha 67 balas no pote e deu 19 balas para os colegas. Com quantas balas Júlia ficou?",
+    "fraseFinal": "Júlia ficou com 48 balas."
+  },
+  {
+    "id": 15,
+    "conta": "46 + 46",
+    "resposta": 92,
+    "emoji": "⭐",
+    "enunciado": "No jogo, a equipe azul fez 46 pontos e a equipe verde também fez 46 pontos. Quantos pontos fizeram juntas?",
+    "fraseFinal": "As duas equipes fizeram 92 pontos juntas."
+  },
+  {
+    "id": 16,
+    "conta": "75 - 28",
+    "resposta": 47,
+    "emoji": "🍌",
+    "enunciado": "Havia 75 bananas na cesta da cozinha. Durante a semana comeram 28 bananas. Quantas bananas restaram?",
+    "fraseFinal": "Restaram 47 bananas."
+  },
+  {
+    "id": 17,
+    "conta": "39 + 42",
+    "resposta": 81,
+    "emoji": "🚗",
+    "enunciado": "No estacionamento havia 39 carros e chegaram mais 42 carros. Quantos carros estão estacionados agora?",
+    "fraseFinal": "Estão 81 carros estacionados agora."
+  },
+  {
+    "id": 18,
+    "conta": "95 - 50",
+    "resposta": 45,
+    "emoji": "🌱",
+    "enunciado": "O jardineiro tinha 95 mudas de flores e plantou 50 no canteiro da praça. Quantas mudas sobraram?",
+    "fraseFinal": "Sobraram 45 mudas de flores."
+  },
+  {
+    "id": 19,
+    "conta": "29 + 51",
+    "resposta": 80,
+    "emoji": "🔵",
+    "enunciado": "Léo guardou 29 tampinhas azuis e 51 tampinhas verdes. Quantas tampinhas ele guardou ao todo?",
+    "fraseFinal": "Léo guardou 80 tampinhas ao todo."
+  },
+  {
+    "id": 20,
+    "conta": "61 - 25",
+    "resposta": 36,
+    "emoji": "🍪",
+    "enunciado": "Na lata havia 61 biscoitos caseiros. As crianças comeram 25 no lanche. Quantos biscoitos ficaram na lata?",
+    "fraseFinal": "Ficaram 36 biscoitos na lata."
+  },
+  {
+    "id": 21,
+    "conta": "47 + 36",
+    "resposta": 83,
+    "emoji": "✏️",
+    "enunciado": "A escola tinha 47 lápis pretos e comprou mais 36 lápis. Quantos lápis a escola tem agora?",
+    "fraseFinal": "A escola tem 83 lápis agora."
+  },
+  {
+    "id": 22,
+    "conta": "84 - 39",
+    "resposta": 45,
+    "emoji": "🍊",
+    "enunciado": "O cesto tinha 84 laranjas maduras. Vovô usou 39 laranjas para fazer suco. Quantas laranjas sobraram?",
+    "fraseFinal": "Sobraram 45 laranjas."
+  },
+  {
+    "id": 23,
+    "conta": "58 + 37",
+    "resposta": 95,
+    "emoji": "🎟️",
+    "enunciado": "Para o teatro da escola, venderam 58 ingressos ontem e 37 ingressos hoje. Quantos ingressos foram vendidos?",
+    "fraseFinal": "Foram vendidos 95 ingressos."
+  },
+  {
+    "id": 24,
+    "conta": "100 - 35",
+    "resposta": 65,
+    "emoji": "📄",
+    "enunciado": "O pacote tinha 100 folhas brancas. A professora usou 35 folhas para imprimir atividades. Quantas folhas restaram?",
+    "fraseFinal": "Restaram 65 folhas no pacote."
+  },
+  {
+    "id": 25,
+    "enunciado": "Ana tinha 30 adesivos, ganhou 15 da tia e colou 20 no caderno. Com quantos adesivos ela ficou?",
+    "opcoes": [
+      "25",
+      "45",
+      "65"
+    ],
+    "correta": 0,
+    "explicacao": "30 + 15 = 45 adesivos; tirando os 20 que ela colou (45 - 20), sobraram 25.",
+    "bncc": "EF02MA06",
+    "emoji": "⭐",
+    "tiposErradas": [
+      "trocou_por_subtracao",
+      "trocou_por_soma"
+    ]
+  }
+]

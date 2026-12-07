@@ -1,0 +1,248 @@
+[
+  {
+    "id": 1,
+    "conta": "20 - 12",
+    "resposta": 8,
+    "emoji": "🪙",
+    "enunciado": "Pedro levou uma nota de 20 reais à padaria e gastou 12 reais. Quantos reais ele recebeu de troco?",
+    "fraseFinal": "Pedro recebeu 8 reais de troco."
+  },
+  {
+    "id": 2,
+    "conta": "15 + 10",
+    "resposta": 25,
+    "emoji": "💵",
+    "enunciado": "Clara tinha 15 reais no cofrinho e ganhou uma nota de 10 reais do avô. Quantos reais ela tem agora?",
+    "fraseFinal": "Clara tem 25 reais agora."
+  },
+  {
+    "id": 3,
+    "conta": "30 - 18",
+    "resposta": 12,
+    "emoji": "🪙",
+    "enunciado": "Um carrinho de brinquedo custa 30 reais. Lucas já juntou 18 reais. Quantos reais faltam para comprar o carrinho?",
+    "fraseFinal": "Faltam 12 reais para comprar o carrinho."
+  },
+  {
+    "id": 4,
+    "conta": "24 + 15",
+    "resposta": 39,
+    "emoji": "💵",
+    "enunciado": "Na livraria, uma mochila custa 24 reais e um estojo custa 15 reais. Quanto custam os dois juntos?",
+    "fraseFinal": "Os dois juntos custam 39 reais."
+  },
+  {
+    "id": 5,
+    "conta": "50 - 22",
+    "resposta": 28,
+    "emoji": "🪙",
+    "enunciado": "Mamãe pagou uma compra de 22 reais usando uma nota de 50 reais. Quanto ela recebeu de troco?",
+    "fraseFinal": "Mamãe recebeu 28 reais de troco."
+  },
+  {
+    "id": 6,
+    "conta": "16 + 14",
+    "resposta": 30,
+    "emoji": "💵",
+    "enunciado": "Beto juntou 16 reais em moedas e 14 reais em notas. Quantos reais Beto tem ao todo?",
+    "fraseFinal": "Beto tem 30 reais ao todo."
+  },
+  {
+    "id": 7,
+    "conta": "40 - 25",
+    "resposta": 15,
+    "emoji": "🪙",
+    "enunciado": "Sofia tinha 40 reais e comprou uma boneca de 25 reais. Com quantos reais Sofia ficou?",
+    "fraseFinal": "Sofia ficou com 15 reais."
+  },
+  {
+    "id": 8,
+    "conta": "18 + 17",
+    "resposta": 35,
+    "emoji": "💵",
+    "enunciado": "Um ingresso de cinema custa 18 reais e o combo de pipoca custa 17 reais. Quanto custa tudo junto?",
+    "fraseFinal": "Tudo junto custa 35 reais."
+  },
+  {
+    "id": 9,
+    "conta": "35 - 19",
+    "resposta": 16,
+    "emoji": "🪙",
+    "enunciado": "Mateus tinha 35 reais e gastou 19 reais na feira. Quantos reais sobraram na carteira dele?",
+    "fraseFinal": "Sobraram 16 reais na carteira dele."
+  },
+  {
+    "id": 10,
+    "conta": "27 + 23",
+    "resposta": 50,
+    "emoji": "💵",
+    "enunciado": "Ana economizou 27 reais em maio e 23 reais em junho. Quantos reais ela economizou nos dois meses?",
+    "fraseFinal": "Ana economizou 50 reais nos dois meses."
+  },
+  {
+    "id": 11,
+    "conta": "45 - 30",
+    "resposta": 15,
+    "emoji": "🪙",
+    "enunciado": "Uma bola de futebol custa 45 reais. Tiago tem 30 reais. Quantos reais faltam para ele comprar a bola?",
+    "fraseFinal": "Faltam 15 reais para Tiago comprar a bola."
+  },
+  {
+    "id": 12,
+    "conta": "32 + 18",
+    "resposta": 50,
+    "emoji": "💵",
+    "enunciado": "Papai gastou 32 reais no açougue e 18 reais na quitanda. Quantos reais ele gastou ao todo?",
+    "fraseFinal": "Papai gastou 50 reais ao todo."
+  },
+  {
+    "id": 13,
+    "conta": "60 - 35",
+    "resposta": 25,
+    "emoji": "🪙",
+    "enunciado": "Dona Rosa levou 60 reais ao mercado e gastou 35 reais. Quantos reais ela trouxe de volta?",
+    "fraseFinal": "Dona Rosa trouxe 25 reais de volta."
+  },
+  {
+    "id": 14,
+    "conta": "29 + 11",
+    "resposta": 40,
+    "emoji": "💵",
+    "enunciado": "Uma camiseta custa 29 reais e um boné custa 11 reais. Quanto custam as duas peças juntas?",
+    "fraseFinal": "As duas peças juntas custam 40 reais."
+  },
+  {
+    "id": 15,
+    "conta": "70 - 40",
+    "resposta": 30,
+    "emoji": "🪙",
+    "enunciado": "Vovô tinha 70 reais e deu 40 reais para os netos comprarem lanche. Com quantos reais vovô ficou?",
+    "fraseFinal": "Vovô ficou com 30 reais."
+  },
+  {
+    "id": 16,
+    "conta": "36 + 24",
+    "resposta": 60,
+    "emoji": "💵",
+    "enunciado": "Júlia tinha 36 reais e ganhou 24 reais de presente de aniversário. Quantos reais ela tem agora?",
+    "fraseFinal": "Júlia tem 60 reais agora."
+  },
+  {
+    "id": 17,
+    "conta": "80 - 45",
+    "resposta": 35,
+    "emoji": "🪙",
+    "enunciado": "Um jogo de tabuleiro custa 80 reais. Caio já tem 45 reais. Quantos reais ainda faltam?",
+    "fraseFinal": "Ainda faltam 35 reais."
+  },
+  {
+    "id": 18,
+    "conta": "42 + 28",
+    "resposta": 70,
+    "emoji": "💵",
+    "enunciado": "Na loja, um par de tênis custa 42 reais e uma mochila custa 28 reais. Qual é o valor total?",
+    "fraseFinal": "O valor total é 70 reais."
+  },
+  {
+    "id": 19,
+    "enunciado": "Quantas notas de 5 reais são necessárias para formar 20 reais?",
+    "opcoes": [
+      "4 notas",
+      "2 notas",
+      "5 notas"
+    ],
+    "correta": 0,
+    "explicacao": "Contando de 5 em 5: 5 + 5 + 5 + 5 = 20 reais, ou seja, 4 notas.",
+    "bncc": "EF02MA20",
+    "emoji": "💵",
+    "tiposErradas": [
+      "trocou_ideia",
+      "um_a_mais"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Tia Bia trocou uma nota de 10 reais por moedas de 1 real. Quantas moedas ela recebeu?",
+    "opcoes": [
+      "5 moedas",
+      "10 moedas",
+      "20 moedas"
+    ],
+    "correta": 1,
+    "explicacao": "Como cada moeda vale 1 real, 10 reais equivalem a 10 moedas de 1 real.",
+    "bncc": "EF02MA20",
+    "emoji": "🪙",
+    "tiposErradas": [
+      "perto",
+      "dez_a_mais"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Davi tem 3 notas de 10 reais e 4 moedas de 1 real. Quantos reais ele tem ao todo?",
+    "opcoes": [
+      "43 reais",
+      "7 reais",
+      "34 reais"
+    ],
+    "correta": 2,
+    "explicacao": "3 notas de 10 reais valem 30 reais; somando 4 reais em moedas, temos 34 reais.",
+    "bncc": "EF02MA20",
+    "emoji": "💵",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Qual conjunto de notas forma exatamente 35 reais?",
+    "opcoes": [
+      "1 nota de 20, 1 de 10 e 1 de 5",
+      "2 notas de 20 reais",
+      "3 notas de 10 reais"
+    ],
+    "correta": 0,
+    "explicacao": "Somando as notas: 20 + 10 + 5 = 35 reais.",
+    "bncc": "EF02MA20",
+    "emoji": "💵",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Quantas notas de 2 reais formam 10 reais?",
+    "opcoes": [
+      "2 notas",
+      "5 notas",
+      "10 notas"
+    ],
+    "correta": 1,
+    "explicacao": "Contando de 2 em 2 até 10 (2, 4, 6, 8, 10), usamos 5 notas.",
+    "bncc": "EF02MA20",
+    "emoji": "💵",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Ana pagou um lanche de 13 reais com uma nota de 20 reais e recebeu 2 notas de troco. Quais notas ela recebeu?",
+    "opcoes": [
+      "1 nota de 10 e 1 de 5",
+      "2 notas de 5 reais",
+      "1 nota de 5 e 1 de 2"
+    ],
+    "correta": 2,
+    "explicacao": "O troco é 20 - 13 = 7 reais, que se forma com 1 nota de 5 reais e 1 nota de 2 reais.",
+    "bncc": "EF02MA20",
+    "emoji": "💵",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "perto"
+    ]
+  }
+]
