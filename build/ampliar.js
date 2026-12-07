@@ -56,6 +56,16 @@ function existentes(t) {
   return lista.slice(-40);
 }
 
+// Tema sem regra para contas (a BNCC põe a conta noutro tema): pede só questões de escolha (tipo 2)
+const LINHA_CONTA = '- Use problemas com conta (tipo 1) sempre que der; o tipo 2 só para o que não é uma conta só.';
+function soEscolha(texto, t) {
+  const aviso = '- Neste lote use SOMENTE questões de escolha (tipo 2), nenhuma do tipo 1 (conta): ' +
+    'uma conta seria posta pelo programa em outro tema. Em toda questão: "bncc": "' + t.bncc + '", 3 opções e "tiposErradas".\n' +
+    '- Não escreva os sinais ÷ e ×, nem as palavras reais, moeda, dinheiro, troco, dividir e repartir, nem "cada ... tem" ' +
+    '(o programa leria como outro tema). Use "grupos de", "vezes", "fileiras", "pacotes".';
+  return texto.includes(LINHA_CONTA) ? texto.replace(LINHA_CONTA, aviso) : texto + '\n' + aviso;
+}
+
 function pedir(reg, args) {
   const r = D.aberta(reg);
   if (r) { console.log('Já há uma rodada aberta; termine-a antes de abrir outra.'); return situacao(r), 1; }
@@ -73,7 +83,9 @@ function pedir(reg, args) {
     const extra = ['', 'Atenção: todas as ' + qtd + ' questões são deste tema (BNCC ' + t.bncc + ').' +
       (t.tipo === 'mat' ? ' Nas questões de escolha, use "bncc": "' + t.bncc + '".' : ''),
       'Não repita nem copie estas, que já existem no app:', ...existentes(t)];
-    fs.writeFileSync(path.join(pasta, 'pedido-' + (i + 1) + '-' + t.bncc + '.txt'), P.trocar(P.trecho(t.roteiro), v) + '\n' + extra.join('\n') + '\n');
+    let corpo = P.trocar(P.trecho(t.roteiro), v);
+    if (t.soEscolha) corpo = soEscolha(corpo, t);
+    fs.writeFileSync(path.join(pasta, 'pedido-' + (i + 1) + '-' + t.bncc + '.txt'), corpo + '\n' + extra.join('\n') + '\n');
     console.log('Pedido ' + (i + 1) + ': ' + t.bncc + ' (' + t.tipo + ', ' + qtd + ' questões) · ' + t.tema);
   });
   reg.rodadas.push({ n, data: new Date().toISOString().slice(0, 10), temas: escolha.map(t => t.bncc), gravados: {} });

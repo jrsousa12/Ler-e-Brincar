@@ -1,5 +1,5 @@
 {
-  "_leia": "Ficha do motor build/pedir.js (pedidos para outra IA). 'temas': para lp e mat, o motor escolhe o tema cujo código BNCC tem MENOS itens no app (calibrar = editar aqui). 'serie': série do tema. 'qtd': quantidade padrão de cada tipo. 'roteiros': arquivo de build/roteiros/ de cada tipo; 'destino': onde salvar a resposta; 'depois': comandos para rodar ({arq} = arquivo salvo, {serie} = série, {nivel} = nível). 'dificuldade': para lp, como deve ser cada nível (vai no lugar de [DIFICULDADE] do roteiro; --nivel escolhe). 'cenas': ideia de cena (número do desenho → frase) para o tipo desenho, quando o título sozinho repetiria outro desenho. Temas de Português com roteiro 'lingua' (ortografia, sílabas, gramática) usam build/roteiros/lote-lingua.md; os outros (leitura de texto) usam lote-lp.md.",
+  "_leia": "Ficha do motor build/pedir.js (pedidos para outra IA). 'temas': para lp e mat, o motor escolhe o tema cujo código BNCC tem MENOS itens no app (calibrar = editar aqui). 'serie': série do tema. 'qtd': quantidade padrão de cada tipo. 'roteiros': arquivo de build/roteiros/ de cada tipo; 'destino': onde salvar a resposta; 'depois': comandos para rodar ({arq} = arquivo salvo, {serie} = série, {nivel} = nível). 'dificuldade': para lp, como deve ser cada nível (vai no lugar de [DIFICULDADE] do roteiro; --nivel escolhe). 'cenas': ideia de cena (número do desenho → frase) para o tipo desenho, quando o título sozinho repetiria outro desenho. Temas de Português com roteiro 'lingua' (ortografia, sílabas, gramática) usam build/roteiros/lote-lingua.md; os outros (leitura de texto) usam lote-lp.md. Tema de Matemática com so_escolha: o pedido exige só questões de escolha (tipo 2), porque contas (tipo 1) são postas pela regra da BNCC noutros temas (EF02MA05/06/20, EF03MA03/07/08/24).",
   "dificuldade": {
     "lp": {
       "1": "Nível 1, o mais fácil (ela está começando): texto de 2 ou 3 frases bem curtas sobre UM só assunto, que aparece logo na primeira frase e se repete nas outras (ex.: o nome do bicho em todas as frases). Pergunta direta, como \"Do que o texto fala?\" ou \"Sobre o que é o texto?\". A certa é bem curta (até 30 letras), ex.: \"Do gato da Bia.\". Uma errada é algo que só aparece de passagem no texto (\"trecho\"); a outra é \"troca\" ou \"inventado\".",
@@ -167,12 +167,14 @@
       {
         "tema": "comparar e ordenar números até 100",
         "bncc": "EF02MA01",
-        "serie": 2
+        "serie": 2,
+        "so_escolha": true
       },
       {
         "tema": "compor e decompor números (dezenas e unidades)",
         "bncc": "EF02MA04",
-        "serie": 2
+        "serie": 2,
+        "so_escolha": true
       },
       {
         "tema": "problemas de juntar e tirar",
@@ -182,17 +184,20 @@
       {
         "tema": "multiplicação como grupos iguais",
         "bncc": "EF02MA07",
-        "serie": 2
+        "serie": 2,
+        "so_escolha": true
       },
       {
         "tema": "dobro e metade",
         "bncc": "EF02MA08",
-        "serie": 2
+        "serie": 2,
+        "so_escolha": true
       },
       {
         "tema": "sequências de números (de 2 em 2, de 5 em 5, de 10 em 10)",
         "bncc": "EF02MA09",
-        "serie": 2
+        "serie": 2,
+        "so_escolha": true
       },
       {
         "tema": "dinheiro: moedas e notas",
@@ -202,7 +207,8 @@
       {
         "tema": "ler e escrever números até 1000",
         "bncc": "EF03MA01",
-        "serie": 3
+        "serie": 3,
+        "so_escolha": true
       },
       {
         "tema": "cálculo mental de mais e menos",
@@ -232,17 +238,20 @@
       {
         "tema": "sólidos geométricos: cubo, bloco, pirâmide, cone, cilindro e esfera",
         "bncc": "EF02MA14",
-        "serie": 2
+        "serie": 2,
+        "so_escolha": true
       },
       {
         "tema": "medir e comparar peso e capacidade (kg, g, litro)",
         "bncc": "EF02MA17",
-        "serie": 2
+        "serie": 2,
+        "so_escolha": true
       },
       {
         "tema": "calendário: dias da semana, meses e quanto tempo falta",
         "bncc": "EF02MA18",
-        "serie": 2
+        "serie": 2,
+        "so_escolha": true
       },
       {
         "tema": "fatos básicos de somar e multiplicar (tabuada de cabeça)",
@@ -252,7 +261,8 @@
       {
         "tema": "problemas de juntar, tirar, comparar e completar",
         "bncc": "EF03MA06",
-        "serie": 3
+        "serie": 3,
+        "so_escolha": true
       }
     ]
   },

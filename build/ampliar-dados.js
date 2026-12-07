@@ -46,7 +46,7 @@ function temas(reg) {
     const f = fichaPedir.temas[tipo].find(t => t.bncc === bncc);
     const agora = (c[bncc] || { n: 0 }).n, ganhou = agora - reg.inicio[bncc];
     const roteiro = tipo === 'lp' && f.roteiro === 'lingua' ? 'lingua' : tipo;
-    return { bncc, tipo, roteiro, serie: f.serie, nivel: f.serie === 2 ? 1 : 2, nome: nome(bncc), tema: f.tema, inicio: reg.inicio[bncc], agora, ganhou, falta: Math.max(0, reg.meta - ganhou) };
+    return { bncc, tipo, roteiro, serie: f.serie, nivel: f.serie === 2 ? 1 : 2, nome: nome(bncc), soEscolha: !!f.so_escolha, tema: f.tema, inicio: reg.inicio[bncc], agora, ganhou, falta: Math.max(0, reg.meta - ganhou) };
   });
 }
 
