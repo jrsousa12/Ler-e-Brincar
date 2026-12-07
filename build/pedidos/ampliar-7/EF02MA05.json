@@ -1,0 +1,211 @@
+[
+  {
+    "id": 1,
+    "conta": "8 + 6",
+    "resposta": 14,
+    "emoji": "🍓",
+    "enunciado": "Sofia tinha 8 morangos no prato e ganhou mais 6 morangos da mamãe. Quantos morangos ela tem agora?",
+    "fraseFinal": "Sofia tem 14 morangos agora."
+  },
+  {
+    "id": 2,
+    "conta": "13 - 5",
+    "resposta": 8,
+    "emoji": "🎈",
+    "enunciado": "Havia 13 balões coloridos na sala e 5 voaram pela janela. Quantos balões ficaram na sala?",
+    "fraseFinal": "Ficaram 8 balões na sala."
+  },
+  {
+    "id": 3,
+    "conta": "9 + 7",
+    "resposta": 16,
+    "emoji": "🃏",
+    "enunciado": "Pedro colou 9 figurinhas de manhã e 7 figurinhas à tarde no álbum. Quantas figurinhas ele colou ao todo?",
+    "fraseFinal": "Pedro colou 16 figurinhas ao todo."
+  },
+  {
+    "id": 4,
+    "conta": "16 - 9",
+    "resposta": 7,
+    "emoji": "🍪",
+    "enunciado": "Vovó assou 16 biscoitos e as crianças comeram 9 no lanche. Quantos biscoitos sobraram?",
+    "fraseFinal": "Sobraram 7 biscoitos."
+  },
+  {
+    "id": 5,
+    "conta": "7 + 7",
+    "resposta": 14,
+    "emoji": "🌼",
+    "enunciado": "No vaso azul há 7 margaridas e no vaso verde também há 7 margaridas. Quantas margaridas há nos dois vasos?",
+    "fraseFinal": "Há 14 margaridas nos dois vasos."
+  },
+  {
+    "id": 6,
+    "conta": "14 - 6",
+    "resposta": 8,
+    "emoji": "🖍️",
+    "enunciado": "Clara tinha 14 giz de cera no estojo e emprestou 6 para a amiga. Com quantos gizes Clara ficou?",
+    "fraseFinal": "Clara ficou com 8 gizes de cera."
+  },
+  {
+    "id": 7,
+    "conta": "9 + 9",
+    "resposta": 18,
+    "emoji": "⚽",
+    "enunciado": "O time azul fez 9 gols e o time amarelo também fez 9 gols no torneio. Quantos gols saíram ao todo?",
+    "fraseFinal": "Saíram 18 gols ao todo."
+  },
+  {
+    "id": 8,
+    "conta": "17 - 8",
+    "resposta": 9,
+    "emoji": "🐦",
+    "enunciado": "Havia 17 passarinhos no galho da mangueira e 8 voaram para o telhado. Quantos ficaram no galho?",
+    "fraseFinal": "Ficaram 9 passarinhos no galho."
+  },
+  {
+    "id": 9,
+    "conta": "8 + 8",
+    "resposta": 16,
+    "emoji": "🐚",
+    "enunciado": "Lucas achou 8 conchas perto da pedra e 8 conchas na areia fofa. Quantas conchas ele achou ao todo?",
+    "fraseFinal": "Lucas achou 16 conchas ao todo."
+  },
+  {
+    "id": 10,
+    "conta": "18 - 9",
+    "resposta": 9,
+    "emoji": "🍬",
+    "enunciado": "Bia ganhou 18 balas de hortelã e deu 9 balas para o irmão. Com quantas balas Bia ficou?",
+    "fraseFinal": "Bia ficou com 9 balas."
+  },
+  {
+    "id": 11,
+    "conta": "6 + 7",
+    "resposta": 13,
+    "emoji": "📚",
+    "enunciado": "Na prateleira de cima há 6 livros e na de baixo há 7 livros. Quantos livros há nas duas prateleiras?",
+    "fraseFinal": "Há 13 livros nas duas prateleiras."
+  },
+  {
+    "id": 12,
+    "conta": "11 - 6",
+    "resposta": 5,
+    "emoji": "🍎",
+    "enunciado": "Havia 11 maçãs na fruteira e a família comeu 6 depois do almoço. Quantas maçãs restaram?",
+    "fraseFinal": "Restaram 5 maçãs."
+  },
+  {
+    "id": 13,
+    "conta": "9 + 8",
+    "resposta": 17,
+    "emoji": "⭐",
+    "enunciado": "Davi desenhou 9 estrelas no caderno e depois desenhou mais 8 estrelas. Quantas estrelas ele desenhou?",
+    "fraseFinal": "Davi desenhou 17 estrelas."
+  },
+  {
+    "id": 14,
+    "conta": "15 - 8",
+    "resposta": 7,
+    "emoji": "🚗",
+    "enunciado": "Mateus tinha 15 carrinhos na caixa e guardou 8 na estante. Quantos carrinhos ficaram na caixa?",
+    "fraseFinal": "Ficaram 7 carrinhos na caixa."
+  },
+  {
+    "id": 15,
+    "conta": "7 + 5",
+    "resposta": 12,
+    "emoji": "🐶",
+    "enunciado": "No abrigo havia 7 cachorrinhos pretos e chegaram mais 5 cachorrinhos brancos. Quantos são agora?",
+    "fraseFinal": "São 12 cachorrinhos no abrigo agora."
+  },
+  {
+    "id": 16,
+    "conta": "13 - 7",
+    "resposta": 6,
+    "emoji": "🍌",
+    "enunciado": "O cacho tinha 13 bananas maduras e papai usou 7 para fazer vitamina. Quantas bananas sobraram?",
+    "fraseFinal": "Sobraram 6 bananas."
+  },
+  {
+    "id": 17,
+    "conta": "8 + 5",
+    "resposta": 13,
+    "emoji": "🦋",
+    "enunciado": "Júlia viu 8 borboletas amarelas e 5 borboletas azuis no jardim. Quantas borboletas ela viu?",
+    "fraseFinal": "Júlia viu 13 borboletas."
+  },
+  {
+    "id": 18,
+    "conta": "12 - 8",
+    "resposta": 4,
+    "emoji": "🧁",
+    "enunciado": "Tia Ana fez 12 bolinhos e levou 8 para a escola. Quantos bolinhos ficaram em casa?",
+    "fraseFinal": "Ficaram 4 bolinhos em casa."
+  },
+  {
+    "id": 19,
+    "conta": "9 + 6",
+    "resposta": 15,
+    "emoji": "🔵",
+    "enunciado": "Caio juntou 9 tampinhas verdes e 6 tampinhas vermelhas. Quantas tampinhas ele juntou ao todo?",
+    "fraseFinal": "Caio juntou 15 tampinhas ao todo."
+  },
+  {
+    "id": 20,
+    "conta": "14 - 9",
+    "resposta": 5,
+    "emoji": "✏️",
+    "enunciado": "No pote da sala havia 14 lápis e 9 foram usados pelos alunos. Quantos lápis sobraram no pote?",
+    "fraseFinal": "Sobraram 5 lápis no pote."
+  },
+  {
+    "id": 21,
+    "conta": "6 + 6",
+    "resposta": 12,
+    "emoji": "🥚",
+    "enunciado": "Mamãe comprou 6 ovos brancos e 6 ovos vermelhos na feira. Quantos ovos ela comprou ao todo?",
+    "fraseFinal": "Mamãe comprou 12 ovos ao todo."
+  },
+  {
+    "id": 22,
+    "conta": "17 - 9",
+    "resposta": 8,
+    "emoji": "🍊",
+    "enunciado": "Na cesta havia 17 laranjas e vovô espremeu 9 para o suco. Quantas laranjas restaram na cesta?",
+    "fraseFinal": "Restaram 8 laranjas na cesta."
+  },
+  {
+    "id": 23,
+    "conta": "12 + 8",
+    "resposta": 20,
+    "emoji": "🧱",
+    "enunciado": "Beto empilhou 12 blocos azuis e colocou mais 8 blocos amarelos no topo. Quantos blocos tem a torre?",
+    "fraseFinal": "A torre tem 20 blocos."
+  },
+  {
+    "id": 24,
+    "conta": "20 - 7",
+    "resposta": 13,
+    "emoji": "🌸",
+    "enunciado": "A florista tinha 20 rosas no balde e vendeu 7 pela manhã. Quantas rosas ainda estão no balde?",
+    "fraseFinal": "Ainda estão 13 rosas no balde."
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual conta tem o resultado igual a 15?",
+    "opcoes": [
+      "8 + 7",
+      "8 + 6",
+      "9 + 8"
+    ],
+    "correta": 0,
+    "explicacao": "Somando 8 + 7 obtemos 15 (já 8 + 6 = 14 e 9 + 8 = 17).",
+    "bncc": "EF02MA05",
+    "emoji": "🧠",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ]
+  }
+]

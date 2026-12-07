@@ -1,0 +1,26 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-7/EF02MA05.json por build/importar-mat.js (25 itens)
+8 + 6 | 🍓 | Sofia tinha 8 morangos no prato e ganhou mais 6 morangos da mamãe. Quantos morangos ela tem agora? | Sofia tem 14 morangos agora.
+13 - 5 | 🎈 | Havia 13 balões coloridos na sala e 5 voaram pela janela. Quantos balões ficaram na sala? | Ficaram 8 balões na sala.
+9 + 7 | 🃏 | Pedro colou 9 figurinhas de manhã e 7 figurinhas à tarde no álbum. Quantas figurinhas ele colou ao todo? | Pedro colou 16 figurinhas ao todo.
+16 - 9 | 🍪 | Vovó assou 16 biscoitos e as crianças comeram 9 no lanche. Quantos biscoitos sobraram? | Sobraram 7 biscoitos.
+7 + 7 | 🌼 | No vaso azul há 7 margaridas e no vaso verde também há 7 margaridas. Quantas margaridas há nos dois vasos? | Há 14 margaridas nos dois vasos.
+14 - 6 | 🖍️ | Clara tinha 14 giz de cera no estojo e emprestou 6 para a amiga. Com quantos gizes Clara ficou? | Clara ficou com 8 gizes de cera.
+9 + 9 | ⚽ | O time azul fez 9 gols e o time amarelo também fez 9 gols no torneio. Quantos gols saíram ao todo? | Saíram 18 gols ao todo.
+17 - 8 | 🐦 | Havia 17 passarinhos no galho da mangueira e 8 voaram para o telhado. Quantos ficaram no galho? | Ficaram 9 passarinhos no galho.
+8 + 8 | 🐚 | Lucas achou 8 conchas perto da pedra e 8 conchas na areia fofa. Quantas conchas ele achou ao todo? | Lucas achou 16 conchas ao todo.
+18 - 9 | 🍬 | Bia ganhou 18 balas de hortelã e deu 9 balas para o irmão. Com quantas balas Bia ficou? | Bia ficou com 9 balas.
+6 + 7 | 📚 | Na prateleira de cima há 6 livros e na de baixo há 7 livros. Quantos livros há nas duas prateleiras? | Há 13 livros nas duas prateleiras.
+11 - 6 | 🍎 | Havia 11 maçãs na fruteira e a família comeu 6 depois do almoço. Quantas maçãs restaram? | Restaram 5 maçãs.
+9 + 8 | ⭐ | Davi desenhou 9 estrelas no caderno e depois desenhou mais 8 estrelas. Quantas estrelas ele desenhou? | Davi desenhou 17 estrelas.
+15 - 8 | 🚗 | Mateus tinha 15 carrinhos na caixa e guardou 8 na estante. Quantos carrinhos ficaram na caixa? | Ficaram 7 carrinhos na caixa.
+7 + 5 | 🐶 | No abrigo havia 7 cachorrinhos pretos e chegaram mais 5 cachorrinhos brancos. Quantos são agora? | São 12 cachorrinhos no abrigo agora.
+13 - 7 | 🍌 | O cacho tinha 13 bananas maduras e papai usou 7 para fazer vitamina. Quantas bananas sobraram? | Sobraram 6 bananas.
+8 + 5 | 🦋 | Júlia viu 8 borboletas amarelas e 5 borboletas azuis no jardim. Quantas borboletas ela viu? | Júlia viu 13 borboletas.
+12 - 8 | 🧁 | Tia Ana fez 12 bolinhos e levou 8 para a escola. Quantos bolinhos ficaram em casa? | Ficaram 4 bolinhos em casa.
+9 + 6 | 🔵 | Caio juntou 9 tampinhas verdes e 6 tampinhas vermelhas. Quantas tampinhas ele juntou ao todo? | Caio juntou 15 tampinhas ao todo.
+14 - 9 | ✏️ | No pote da sala havia 14 lápis e 9 foram usados pelos alunos. Quantos lápis sobraram no pote? | Sobraram 5 lápis no pote.
+6 + 6 | 🥚 | Mamãe comprou 6 ovos brancos e 6 ovos vermelhos na feira. Quantos ovos ela comprou ao todo? | Mamãe comprou 12 ovos ao todo.
+17 - 9 | 🍊 | Na cesta havia 17 laranjas e vovô espremeu 9 para o suco. Quantas laranjas restaram na cesta? | Restaram 8 laranjas na cesta.
+12 + 8 | 🧱 | Beto empilhou 12 blocos azuis e colocou mais 8 blocos amarelos no topo. Quantos blocos tem a torre? | A torre tem 20 blocos.
+20 - 7 | 🌸 | A florista tinha 20 rosas no balde e vendeu 7 pela manhã. Quantas rosas ainda estão no balde? | Ainda estão 13 rosas no balde.
+? Qual conta tem o resultado igual a 15? | *8 + 7 | 8 + 6 | 9 + 8 | Somando 8 + 7 obtemos 15 (já 8 + 6 = 14 e 9 + 8 = 17). | bncc=EF02MA05 | emoji=🧠

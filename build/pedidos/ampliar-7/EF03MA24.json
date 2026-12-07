@@ -1,0 +1,292 @@
+[
+  {
+    "id": 1,
+    "conta": "20 - 14",
+    "resposta": 6,
+    "emoji": "🪙",
+    "enunciado": "Lucas comprou um caderno de 14 reais e pagou com uma nota de 20 reais. Quanto ele recebeu de troco?",
+    "fraseFinal": "Lucas recebeu 6 reais de troco."
+  },
+  {
+    "id": 2,
+    "conta": "12 + 9",
+    "resposta": 21,
+    "emoji": "🛒",
+    "enunciado": "Na padaria, Sofia comprou um bolo de 12 reais e uma jarra de suco de 9 reais. Quanto ela gastou?",
+    "fraseFinal": "Sofia gastou 21 reais."
+  },
+  {
+    "id": 3,
+    "conta": "50 - 32",
+    "resposta": 18,
+    "emoji": "🪙",
+    "enunciado": "Mamãe pagou uma conta de 32 reais na farmácia com uma nota de 50 reais. Quanto recebeu de troco?",
+    "fraseFinal": "Mamãe recebeu 18 reais de troco."
+  },
+  {
+    "id": 4,
+    "conta": "16 + 15",
+    "resposta": 31,
+    "emoji": "🛒",
+    "enunciado": "Pedro comprou uma mochila de 16 reais e uma garrafinha de 15 reais. Qual foi o valor total da compra?",
+    "fraseFinal": "O valor total da compra foi 31 reais."
+  },
+  {
+    "id": 5,
+    "conta": "100 - 65",
+    "resposta": 35,
+    "emoji": "🪙",
+    "enunciado": "Papai comprou uma camisa de 65 reais e pagou com uma nota de 100 reais. Quanto ele recebeu de troco?",
+    "fraseFinal": "Papai recebeu 35 reais de troco."
+  },
+  {
+    "id": 6,
+    "conta": "18 + 14",
+    "resposta": 32,
+    "emoji": "🛒",
+    "enunciado": "No mercadinho, um pacote de café custa 18 reais e um pote de mel custa 14 reais. Quanto custam juntos?",
+    "fraseFinal": "Os dois juntos custam 32 reais."
+  },
+  {
+    "id": 7,
+    "conta": "50 - 27",
+    "resposta": 23,
+    "emoji": "🪙",
+    "enunciado": "Bia comprou um jogo de memória por 27 reais e pagou com uma nota de 50 reais. Qual foi o troco?",
+    "fraseFinal": "O troco foi de 23 reais."
+  },
+  {
+    "id": 8,
+    "conta": "24 + 19",
+    "resposta": 43,
+    "emoji": "🛒",
+    "enunciado": "Tia Clara comprou uma toalha de mesa por 24 reais e um jogo de copos por 19 reais. Quanto gastou?",
+    "fraseFinal": "Tia Clara gastou 43 reais."
+  },
+  {
+    "id": 9,
+    "conta": "20 - 11",
+    "resposta": 9,
+    "emoji": "🪙",
+    "enunciado": "Davi gastou 11 reais na banca de revistas e pagou com uma nota de 20 reais. Quanto recebeu de troco?",
+    "fraseFinal": "Davi recebeu 9 reais de troco."
+  },
+  {
+    "id": 10,
+    "conta": "28 + 17",
+    "resposta": 45,
+    "emoji": "🛒",
+    "enunciado": "Vovô comprou um chapéu de 28 reais e um cinto de 17 reais. Quanto ele pagou pelos dois itens?",
+    "fraseFinal": "Vovô pagou 45 reais pelos dois itens."
+  },
+  {
+    "id": 11,
+    "conta": "100 - 48",
+    "resposta": 52,
+    "emoji": "🪙",
+    "enunciado": "Dona Lúcia pagou uma feira de 48 reais usando uma nota de 100 reais. Quanto ela recebeu de troco?",
+    "fraseFinal": "Dona Lúcia recebeu 52 reais de troco."
+  },
+  {
+    "id": 12,
+    "conta": "35 + 25",
+    "resposta": 60,
+    "emoji": "🛒",
+    "enunciado": "Na loja de esportes, uma bola custa 35 reais e um par de meias custa 25 reais. Quanto custam juntos?",
+    "fraseFinal": "Os dois juntos custam 60 reais."
+  },
+  {
+    "id": 13,
+    "conta": "50 - 19",
+    "resposta": 31,
+    "emoji": "🪙",
+    "enunciado": "Caio comprou um livro de histórias por 19 reais e pagou com uma nota de 50 reais. Quanto sobrou de troco?",
+    "fraseFinal": "Sobraram 31 reais de troco."
+  },
+  {
+    "id": 14,
+    "conta": "26 + 18",
+    "resposta": 44,
+    "emoji": "🛒",
+    "enunciado": "Júlia comprou um estojo escolar de 26 reais e uma caixa de lápis de cor de 18 reais. Quanto ela gastou?",
+    "fraseFinal": "Júlia gastou 44 reais."
+  },
+  {
+    "id": 15,
+    "conta": "20 - 13",
+    "resposta": 7,
+    "emoji": "🪙",
+    "enunciado": "Mateus comprou um lanche de 13 reais na cantina e pagou com uma nota de 20 reais. Quanto recebeu de troco?",
+    "fraseFinal": "Mateus recebeu 7 reais de troco."
+  },
+  {
+    "id": 16,
+    "enunciado": "Na lanchonete, o suco custa 4 reais e o sanduíche custa 7 reais. Ana comprou 2 sucos e 1 sanduíche e pagou com 20 reais. Quanto recebeu de troco?",
+    "opcoes": [
+      "5 reais",
+      "9 reais",
+      "15 reais"
+    ],
+    "correta": 0,
+    "explicacao": "2 sucos (8 reais) + 1 sanduíche (7 reais) = 15 reais. Pagando com 20 reais, o troco é 20 - 15 = 5 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🥪",
+    "tiposErradas": [
+      "perto",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Na papelaria, o caderno custa 8 reais e a caneta custa 3 reais. Pedro comprou 1 caderno e 2 canetas. Quanto ele gastou?",
+    "opcoes": [
+      "11 reais",
+      "14 reais",
+      "19 reais"
+    ],
+    "correta": 1,
+    "explicacao": "1 caderno (8 reais) + 2 canetas (6 reais) = 14 reais no total.",
+    "bncc": "EF03MA24",
+    "emoji": "✏️",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Na feira, o quilo da banana custa 5 reais e o da maçã custa 6 reais. Vovó comprou 2 quilos de banana e 1 quilo de maçã. Quanto pagou?",
+    "opcoes": [
+      "11 reais",
+      "17 reais",
+      "16 reais"
+    ],
+    "correta": 2,
+    "explicacao": "2 quilos de banana (10 reais) + 1 quilo de maçã (6 reais) = 16 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🍌",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "um_a_mais"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Um ingresso de cinema custa 12 reais e a pipoca custa 8 reais. Beto comprou 2 ingressos e 1 pipoca. Quanto ele gastou?",
+    "opcoes": [
+      "32 reais",
+      "20 reais",
+      "28 reais"
+    ],
+    "correta": 0,
+    "explicacao": "2 ingressos (24 reais) + 1 pipoca (8 reais) = 32 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🍿",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Na sorveteria, a bola de sorvete custa 4 reais e a cobertura custa 2 reais. Clara comprou 3 bolas com 1 cobertura e pagou com 20 reais. Qual foi o troco?",
+    "opcoes": [
+      "14 reais",
+      "6 reais",
+      "10 reais"
+    ],
+    "correta": 1,
+    "explicacao": "3 bolas (12 reais) + 1 cobertura (2 reais) = 14 reais. O troco é 20 - 14 = 6 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🍨",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Na quitanda, o abacaxi custa 6 reais e o melão custa 5 reais. Mamãe comprou 1 abacaxi e 2 melões e pagou com 20 reais. Quanto recebeu de troco?",
+    "opcoes": [
+      "9 reais",
+      "16 reais",
+      "4 reais"
+    ],
+    "correta": 2,
+    "explicacao": "1 abacaxi (6 reais) + 2 melões (10 reais) = 16 reais. Pagando com 20 reais, sobram 4 reais de troco.",
+    "bncc": "EF03MA24",
+    "emoji": "🍍",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Na loja, um carrinho custa 9 reais e um pião custa 4 reais. Tiago comprou 2 carrinhos e 1 pião. Quanto ele gastou?",
+    "opcoes": [
+      "22 reais",
+      "13 reais",
+      "17 reais"
+    ],
+    "correta": 0,
+    "explicacao": "2 carrinhos (18 reais) + 1 pião (4 reais) = 22 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🪀",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Na padaria, o pão de queijo custa 3 reais e o leite custa 5 reais. Sofia comprou 3 pães de queijo e 1 leite. Quanto pagou?",
+    "opcoes": [
+      "8 reais",
+      "14 reais",
+      "18 reais"
+    ],
+    "correta": 1,
+    "explicacao": "3 pães de queijo (9 reais) + 1 leite (5 reais) = 14 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🧀",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Um gibizinho custa 5 reais e um pacote de figurinhas custa 2 reais. Davi comprou 2 gibis e 3 pacotes de figurinhas. Quanto gastou?",
+    "opcoes": [
+      "7 reais",
+      "13 reais",
+      "16 reais"
+    ],
+    "correta": 2,
+    "explicacao": "2 gibis (10 reais) + 3 pacotes de figurinhas (6 reais) = 16 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "📖",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Na barraca da festa, a pescaria custa 4 reais e a argola custa 3 reais. Lucas jogou 2 vezes na pescaria e 2 vezes na argola. Quanto gastou?",
+    "opcoes": [
+      "14 reais",
+      "7 reais",
+      "11 reais"
+    ],
+    "correta": 0,
+    "explicacao": "2 pescarias (8 reais) + 2 argolas (6 reais) = 14 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🎣",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ]
+  }
+]

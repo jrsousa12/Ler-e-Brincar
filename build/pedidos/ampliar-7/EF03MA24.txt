@@ -1,0 +1,26 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-7/EF03MA24.json por build/importar-mat.js (25 itens)
+20 - 14 | 🪙 | Lucas comprou um caderno de 14 reais e pagou com uma nota de 20 reais. Quanto ele recebeu de troco? | Lucas recebeu 6 reais de troco.
+12 + 9 | 🛒 | Na padaria, Sofia comprou um bolo de 12 reais e uma jarra de suco de 9 reais. Quanto ela gastou? | Sofia gastou 21 reais.
+50 - 32 | 🪙 | Mamãe pagou uma conta de 32 reais na farmácia com uma nota de 50 reais. Quanto recebeu de troco? | Mamãe recebeu 18 reais de troco.
+16 + 15 | 🛒 | Pedro comprou uma mochila de 16 reais e uma garrafinha de 15 reais. Qual foi o valor total da compra? | O valor total da compra foi 31 reais.
+100 - 65 | 🪙 | Papai comprou uma camisa de 65 reais e pagou com uma nota de 100 reais. Quanto ele recebeu de troco? | Papai recebeu 35 reais de troco.
+18 + 14 | 🛒 | No mercadinho, um pacote de café custa 18 reais e um pote de mel custa 14 reais. Quanto custam juntos? | Os dois juntos custam 32 reais.
+50 - 27 | 🪙 | Bia comprou um jogo de memória por 27 reais e pagou com uma nota de 50 reais. Qual foi o troco? | O troco foi de 23 reais.
+24 + 19 | 🛒 | Tia Clara comprou uma toalha de mesa por 24 reais e um jogo de copos por 19 reais. Quanto gastou? | Tia Clara gastou 43 reais.
+20 - 11 | 🪙 | Davi gastou 11 reais na banca de revistas e pagou com uma nota de 20 reais. Quanto recebeu de troco? | Davi recebeu 9 reais de troco.
+28 + 17 | 🛒 | Vovô comprou um chapéu de 28 reais e um cinto de 17 reais. Quanto ele pagou pelos dois itens? | Vovô pagou 45 reais pelos dois itens.
+100 - 48 | 🪙 | Dona Lúcia pagou uma feira de 48 reais usando uma nota de 100 reais. Quanto ela recebeu de troco? | Dona Lúcia recebeu 52 reais de troco.
+35 + 25 | 🛒 | Na loja de esportes, uma bola custa 35 reais e um par de meias custa 25 reais. Quanto custam juntos? | Os dois juntos custam 60 reais.
+50 - 19 | 🪙 | Caio comprou um livro de histórias por 19 reais e pagou com uma nota de 50 reais. Quanto sobrou de troco? | Sobraram 31 reais de troco.
+26 + 18 | 🛒 | Júlia comprou um estojo escolar de 26 reais e uma caixa de lápis de cor de 18 reais. Quanto ela gastou? | Júlia gastou 44 reais.
+20 - 13 | 🪙 | Mateus comprou um lanche de 13 reais na cantina e pagou com uma nota de 20 reais. Quanto recebeu de troco? | Mateus recebeu 7 reais de troco.
+? Na lanchonete, o suco custa 4 reais e o sanduíche custa 7 reais. Ana comprou 2 sucos e 1 sanduíche e pagou com 20 reais. Quanto recebeu de troco? | *5 reais | 9 reais | 15 reais | 2 sucos (8 reais) + 1 sanduíche (7 reais) = 15 reais. Pagando com 20 reais, o troco é 20 - 15 = 5 reais. | bncc=EF03MA24 | emoji=🥪
+? Na papelaria, o caderno custa 8 reais e a caneta custa 3 reais. Pedro comprou 1 caderno e 2 canetas. Quanto ele gastou? | 11 reais | *14 reais | 19 reais | 1 caderno (8 reais) + 2 canetas (6 reais) = 14 reais no total. | bncc=EF03MA24 | emoji=✏️
+? Na feira, o quilo da banana custa 5 reais e o da maçã custa 6 reais. Vovó comprou 2 quilos de banana e 1 quilo de maçã. Quanto pagou? | 11 reais | 17 reais | *16 reais | 2 quilos de banana (10 reais) + 1 quilo de maçã (6 reais) = 16 reais. | bncc=EF03MA24 | emoji=🍌
+? Um ingresso de cinema custa 12 reais e a pipoca custa 8 reais. Beto comprou 2 ingressos e 1 pipoca. Quanto ele gastou? | *32 reais | 20 reais | 28 reais | 2 ingressos (24 reais) + 1 pipoca (8 reais) = 32 reais. | bncc=EF03MA24 | emoji=🍿
+? Na sorveteria, a bola de sorvete custa 4 reais e a cobertura custa 2 reais. Clara comprou 3 bolas com 1 cobertura e pagou com 20 reais. Qual foi o troco? | 14 reais | *6 reais | 10 reais | 3 bolas (12 reais) + 1 cobertura (2 reais) = 14 reais. O troco é 20 - 14 = 6 reais. | bncc=EF03MA24 | emoji=🍨
+? Na quitanda, o abacaxi custa 6 reais e o melão custa 5 reais. Mamãe comprou 1 abacaxi e 2 melões e pagou com 20 reais. Quanto recebeu de troco? | 9 reais | 16 reais | *4 reais | 1 abacaxi (6 reais) + 2 melões (10 reais) = 16 reais. Pagando com 20 reais, sobram 4 reais de troco. | bncc=EF03MA24 | emoji=🍍
+? Na loja, um carrinho custa 9 reais e um pião custa 4 reais. Tiago comprou 2 carrinhos e 1 pião. Quanto ele gastou? | *22 reais | 13 reais | 17 reais | 2 carrinhos (18 reais) + 1 pião (4 reais) = 22 reais. | bncc=EF03MA24 | emoji=🪀
+? Na padaria, o pão de queijo custa 3 reais e o leite custa 5 reais. Sofia comprou 3 pães de queijo e 1 leite. Quanto pagou? | 8 reais | *14 reais | 18 reais | 3 pães de queijo (9 reais) + 1 leite (5 reais) = 14 reais. | bncc=EF03MA24 | emoji=🧀
+? Um gibizinho custa 5 reais e um pacote de figurinhas custa 2 reais. Davi comprou 2 gibis e 3 pacotes de figurinhas. Quanto gastou? | 7 reais | 13 reais | *16 reais | 2 gibis (10 reais) + 3 pacotes de figurinhas (6 reais) = 16 reais. | bncc=EF03MA24 | emoji=📖
+? Na barraca da festa, a pescaria custa 4 reais e a argola custa 3 reais. Lucas jogou 2 vezes na pescaria e 2 vezes na argola. Quanto gastou? | *14 reais | 7 reais | 11 reais | 2 pescarias (8 reais) + 2 argolas (6 reais) = 14 reais. | bncc=EF03MA24 | emoji=🎣
