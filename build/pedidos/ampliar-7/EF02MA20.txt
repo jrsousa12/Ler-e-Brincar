@@ -1,0 +1,25 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-7/EF02MA20.json por build/importar-mat.js (24 itens)
+20 - 12 | 🪙 | Pedro levou uma nota de 20 reais à padaria e gastou 12 reais. Quantos reais ele recebeu de troco? | Pedro recebeu 8 reais de troco.
+15 + 10 | 💵 | Clara tinha 15 reais no cofrinho e ganhou uma nota de 10 reais do avô. Quantos reais ela tem agora? | Clara tem 25 reais agora.
+30 - 18 | 🪙 | Um carrinho de brinquedo custa 30 reais. Lucas já juntou 18 reais. Quantos reais faltam para comprar o carrinho? | Faltam 12 reais para comprar o carrinho.
+24 + 15 | 💵 | Na livraria, uma mochila custa 24 reais e um estojo custa 15 reais. Quanto custam os dois juntos? | Os dois juntos custam 39 reais.
+50 - 22 | 🪙 | Mamãe pagou uma compra de 22 reais usando uma nota de 50 reais. Quanto ela recebeu de troco? | Mamãe recebeu 28 reais de troco.
+16 + 14 | 💵 | Beto juntou 16 reais em moedas e 14 reais em notas. Quantos reais Beto tem ao todo? | Beto tem 30 reais ao todo.
+40 - 25 | 🪙 | Sofia tinha 40 reais e comprou uma boneca de 25 reais. Com quantos reais Sofia ficou? | Sofia ficou com 15 reais.
+18 + 17 | 💵 | Um ingresso de cinema custa 18 reais e o combo de pipoca custa 17 reais. Quanto custa tudo junto? | Tudo junto custa 35 reais.
+35 - 19 | 🪙 | Mateus tinha 35 reais e gastou 19 reais na feira. Quantos reais sobraram na carteira dele? | Sobraram 16 reais na carteira dele.
+27 + 23 | 💵 | Ana economizou 27 reais em maio e 23 reais em junho. Quantos reais ela economizou nos dois meses? | Ana economizou 50 reais nos dois meses.
+45 - 30 | 🪙 | Uma bola de futebol custa 45 reais. Tiago tem 30 reais. Quantos reais faltam para ele comprar a bola? | Faltam 15 reais para Tiago comprar a bola.
+32 + 18 | 💵 | Papai gastou 32 reais no açougue e 18 reais na quitanda. Quantos reais ele gastou ao todo? | Papai gastou 50 reais ao todo.
+60 - 35 | 🪙 | Dona Rosa levou 60 reais ao mercado e gastou 35 reais. Quantos reais ela trouxe de volta? | Dona Rosa trouxe 25 reais de volta.
+29 + 11 | 💵 | Uma camiseta custa 29 reais e um boné custa 11 reais. Quanto custam as duas peças juntas? | As duas peças juntas custam 40 reais.
+70 - 40 | 🪙 | Vovô tinha 70 reais e deu 40 reais para os netos comprarem lanche. Com quantos reais vovô ficou? | Vovô ficou com 30 reais.
+36 + 24 | 💵 | Júlia tinha 36 reais e ganhou 24 reais de presente de aniversário. Quantos reais ela tem agora? | Júlia tem 60 reais agora.
+80 - 45 | 🪙 | Um jogo de tabuleiro custa 80 reais. Caio já tem 45 reais. Quantos reais ainda faltam? | Ainda faltam 35 reais.
+42 + 28 | 💵 | Na loja, um par de tênis custa 42 reais e uma mochila custa 28 reais. Qual é o valor total? | O valor total é 70 reais.
+? Quantas notas de 5 reais são necessárias para formar 20 reais? | *4 notas | 2 notas | 5 notas | Contando de 5 em 5: 5 + 5 + 5 + 5 = 20 reais, ou seja, 4 notas. | bncc=EF02MA20 | emoji=💵
+? Tia Bia trocou uma nota de 10 reais por moedas de 1 real. Quantas moedas ela recebeu? | 5 moedas | *10 moedas | 20 moedas | Como cada moeda vale 1 real, 10 reais equivalem a 10 moedas de 1 real. | bncc=EF02MA20 | emoji=🪙
+? Davi tem 3 notas de 10 reais e 4 moedas de 1 real. Quantos reais ele tem ao todo? | 43 reais | 7 reais | *34 reais | 3 notas de 10 reais valem 30 reais; somando 4 reais em moedas, temos 34 reais. | bncc=EF02MA20 | emoji=💵
+? Qual conjunto de notas forma exatamente 35 reais? | *1 nota de 20, 1 de 10 e 1 de 5 | 2 notas de 20 reais | 3 notas de 10 reais | A resposta certa é 1 nota de 20, 1 de 10 e 1 de 5: 20 + 10 + 5 = 35 reais. | bncc=EF02MA20 | emoji=💵
+? Quantas notas de 2 reais formam 10 reais? | 2 notas | *5 notas | 10 notas | Contando de 2 em 2 até 10 (2, 4, 6, 8, 10), usamos 5 notas. | bncc=EF02MA20 | emoji=💵
+? Ana pagou um lanche de 13 reais com uma nota de 20 reais e recebeu 2 notas de troco. Quais notas ela recebeu? | 1 nota de 10 e 1 de 5 | 2 notas de 5 reais | *1 nota de 5 e 1 de 2 | O troco é 20 - 13 = 7 reais. A resposta certa é 1 nota de 5 e 1 de 2: 5 + 2 = 7 reais. | bncc=EF02MA20 | emoji=💵

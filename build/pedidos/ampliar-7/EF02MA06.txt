@@ -1,0 +1,26 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-7/EF02MA06.json por build/importar-mat.js (25 itens)
+25 + 14 | 📚 | Na estante havia 25 livros de aventura. A professora colocou mais 14 livros. Quantos livros há agora? | Há 39 livros na estante.
+48 - 15 | 🎈 | Havia 48 balões cheios na festa. Durante a brincadeira, 15 balões estouraram. Quantos sobraram? | Sobraram 33 balões.
+32 + 26 | 🃏 | Caio tinha 32 figurinhas no álbum e ganhou 26 figurinhas do primo. Com quantas figurinhas ele ficou? | Caio ficou com 58 figurinhas.
+65 - 20 | 🍓 | Mamãe comprou 65 morangos e usou 20 para fazer uma vitamina. Quantos morangos restaram? | Restaram 45 morangos.
+19 + 21 | 🌸 | No jardim havia 19 rosas vermelhas e 21 margaridas brancas. Quantas flores há no jardim ao todo? | Há 40 flores no jardim ao todo.
+54 - 12 | 🚌 | No ônibus escolar viajavam 54 alunos. Na primeira parada desceram 12 alunos. Quantos continuaram no ônibus? | Continuaram 42 alunos no ônibus.
+37 + 18 | 🐚 | Sofia juntou 37 conchinhas na manhã de sábado e 18 na manhã de domingo. Quantas conchinhas ela juntou? | Sofia juntou 55 conchinhas.
+72 - 30 | 🖍️ | A caixa da escola tinha 72 gizes de cera. A turma usou 30 gizes nos desenhos. Quantos sobraram na caixa? | Sobraram 42 gizes na caixa.
+44 + 35 | 🍎 | O feirante vendeu 44 maçãs pela manhã e 35 maçãs à tarde. Quantas maçãs ele vendeu no dia? | Ele vendeu 79 maçãs no dia.
+86 - 24 | 📖 | Um livro infantil tem 86 páginas. Pedro já leu 24 páginas. Quantas páginas faltam para ele terminar? | Faltam 62 páginas para Pedro terminar.
+28 + 34 | 🧁 | Vovó assou 28 bolinhos de chocolate e 34 bolinhos de baunilha. Quantos bolinhos ela assou ao todo? | Vovó assou 62 bolinhos ao todo.
+90 - 45 | 🧱 | Davi tinha 90 blocos de montar e usou 45 para fazer um castelo. Quantos blocos ficaram na caixa? | Ficaram 45 blocos na caixa.
+53 + 27 | 🐟 | No lago havia 53 peixes dourados e foram colocados mais 27 peixes. Quantos peixes há no lago agora? | Há 80 peixes no lago agora.
+67 - 19 | 🍬 | Júlia tinha 67 balas no pote e deu 19 balas para os colegas. Com quantas balas Júlia ficou? | Júlia ficou com 48 balas.
+46 + 46 | ⭐ | No jogo, a equipe azul fez 46 pontos e a equipe verde também fez 46 pontos. Quantos pontos fizeram juntas? | As duas equipes fizeram 92 pontos juntas.
+75 - 28 | 🍌 | Havia 75 bananas na cesta da cozinha. Durante a semana comeram 28 bananas. Quantas bananas restaram? | Restaram 47 bananas.
+39 + 42 | 🚗 | No estacionamento havia 39 carros e chegaram mais 42 carros. Quantos carros estão estacionados agora? | Estão 81 carros estacionados agora.
+95 - 50 | 🌱 | O jardineiro tinha 95 mudas de flores e plantou 50 no canteiro da praça. Quantas mudas sobraram? | Sobraram 45 mudas de flores.
+29 + 51 | 🔵 | Léo guardou 29 tampinhas azuis e 51 tampinhas verdes. Quantas tampinhas ele guardou ao todo? | Léo guardou 80 tampinhas ao todo.
+61 - 25 | 🍪 | Na lata havia 61 biscoitos caseiros. As crianças comeram 25 no lanche. Quantos biscoitos ficaram na lata? | Ficaram 36 biscoitos na lata.
+47 + 36 | ✏️ | A escola tinha 47 lápis pretos e comprou mais 36 lápis. Quantos lápis a escola tem agora? | A escola tem 83 lápis agora.
+84 - 39 | 🍊 | O cesto tinha 84 laranjas maduras. Vovô usou 39 laranjas para fazer suco. Quantas laranjas sobraram? | Sobraram 45 laranjas.
+58 + 37 | 🎟️ | Para o teatro da escola, venderam 58 ingressos ontem e 37 ingressos hoje. Quantos ingressos foram vendidos? | Foram vendidos 95 ingressos.
+100 - 35 | 📄 | O pacote tinha 100 folhas brancas. A professora usou 35 folhas para imprimir atividades. Quantas folhas restaram? | Restaram 65 folhas no pacote.
+? Ana tinha 30 adesivos, ganhou 15 da tia e colou 20 no caderno. Com quantos adesivos ela ficou? | *25 | 35 | 30 | 30 + 15 = 45 adesivos; tirando os 20 que ela colou (45 - 20), sobraram 25. | bncc=EF02MA06 | emoji=⭐

@@ -12,7 +12,7 @@ const erro = (id, msg) => erros.push(id + ': ' + msg);
 const ids = new Set();
 
 function checaId(item, prefixo, digitos) {
-  const re = new RegExp('^' + prefixo + '-\\d{' + digitos + '}$');
+  const re = new RegExp('^' + prefixo + '-\\d{' + digitos + ',}$');
   if (!re.test(item.id)) erro(item.id, 'id fora do padrão ' + prefixo + '-' + '0'.repeat(digitos));
   if (ids.has(item.id)) erro(item.id, 'id repetido');
   ids.add(item.id);

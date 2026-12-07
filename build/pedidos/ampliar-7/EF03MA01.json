@@ -5,7 +5,7 @@
     "opcoes": [
       "347",
       "374",
-      "3047"
+      "437"
     ],
     "correta": 0,
     "explicacao": "Trezentos (300) + quarenta (40) + sete (7) = 347.",
@@ -25,7 +25,7 @@
       "Quinhentos e oitenta"
     ],
     "correta": 1,
-    "explicacao": "508 tem 5 centenas (quinhentos), 0 dezenas e 8 unidades.",
+    "explicacao": "A resposta certa é Quinhentos e oito: 5 centenas, 0 dezenas e 8 unidades.",
     "bncc": "EF03MA01",
     "emoji": "📖",
     "tiposErradas": [
@@ -38,7 +38,7 @@
     "enunciado": "Qual número é formado por 6 centenas, 2 dezenas e 9 unidades?",
     "opcoes": [
       "692",
-      "269",
+      "632",
       "629"
     ],
     "correta": 2,
@@ -56,7 +56,7 @@
     "opcoes": [
       "720",
       "702",
-      "72"
+      "730"
     ],
     "correta": 0,
     "explicacao": "Setecentos são 7 centenas (700) mais 20 = 720.",
@@ -122,9 +122,9 @@
     "id": 8,
     "enunciado": "Qual número tem o algarismo 8 na ordem das centenas?",
     "opcoes": [
-      "482",
+      "785",
       "815",
-      "328"
+      "978"
     ],
     "correta": 1,
     "explicacao": "Em 815, o 8 está na primeira casa da esquerda, que é a centena (800).",
@@ -140,7 +140,7 @@
     "enunciado": "Como escrevemos 'novecentos e três' usando algarismos?",
     "opcoes": [
       "930",
-      "93",
+      "909",
       "903"
     ],
     "correta": 2,
@@ -161,7 +161,7 @@
       "40 + 70 + 6"
     ],
     "correta": 0,
-    "explicacao": "4 centenas (400) + 7 dezenas (70) + 6 unidades (6).",
+    "explicacao": "A resposta certa é 400 + 70 + 6: 4 centenas (400) + 7 dezenas (70) + 6 unidades (6).",
     "bncc": "EF03MA01",
     "emoji": "🧩",
     "tiposErradas": [
@@ -224,9 +224,9 @@
     "id": 14,
     "enunciado": "No número 739, quanto vale o algarismo 7?",
     "opcoes": [
-      "70",
+      "650",
       "700",
-      "7"
+      "730"
     ],
     "correta": 1,
     "explicacao": "O algarismo 7 está na casa das centenas, portanto vale 700.",
@@ -277,7 +277,7 @@
     "opcoes": [
       "270",
       "207",
-      "27"
+      "217"
     ],
     "correta": 1,
     "explicacao": "2 centenas (200), 0 dezenas e 7 unidades formam 207.",
@@ -293,7 +293,7 @@
     "enunciado": "Como escrevemos 'cento e noventa e oito'?",
     "opcoes": [
       "189",
-      "918",
+      "180",
       "198"
     ],
     "correta": 2,
@@ -344,7 +344,7 @@
     "enunciado": "Qual número tem 5 centenas, 5 dezenas e 0 unidades?",
     "opcoes": [
       "505",
-      "55",
+      "555",
       "550"
     ],
     "correta": 2,
@@ -362,7 +362,7 @@
     "opcoes": [
       "311",
       "301",
-      "113"
+      "331"
     ],
     "correta": 0,
     "explicacao": "Trezentos (300) + onze (11) = 311.",

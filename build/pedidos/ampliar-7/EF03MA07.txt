@@ -1,0 +1,18 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-7/EF03MA07.json por build/importar-mat.js (17 itens)
+4 x 6 | 🧃 | Mamãe comprou 4 pacotes com 6 caixinhas de suco em cada pacote. Quantas caixinhas de suco ela comprou? | Mamãe comprou 24 caixinhas de suco.
+5 x 7 | 🌼 | No jardim há 5 canteiros com 7 margaridas em cada canteiro. Quantas margaridas há no jardim? | Há 35 margaridas no jardim.
+3 x 9 | 🖍️ | Sofia tem 3 caixas com 9 giz de cera em cada caixa. Quantos gizes de cera ela tem ao todo? | Sofia tem 27 gizes de cera ao todo.
+6 x 5 | 🍪 | Vovó arrumou 6 pratos com 5 biscoitos em cada prato. Quantos biscoitos há nos pratos? | Há 30 biscoitos nos pratos.
+7 x 3 | 📚 | Na biblioteca há 7 mesas com 3 livros em cima de cada mesa. Quantos livros estão nas mesas? | Estão 21 livros nas mesas.
+8 x 4 | 🐞 | Cada joaninha tem 4 pintinhas nas asas. Quantas pintinhas têm 8 joaninhas juntas? | 8 joaninhas juntas têm 32 pintinhas.
+9 x 4 | 🍎 | O feirante montou 9 montinhos com 4 maçãs em cada montinho. Quantas maçãs há ao todo? | Há 36 maçãs ao todo.
+6 x 8 | 🪑 | No auditório há 6 fileiras com 8 cadeiras em cada fileira. Quantas cadeiras há no auditório? | Há 48 cadeiras no auditório.
+7 x 6 | 🧁 | Tia Clara assou 7 formas com 6 bolinhos em cada forma. Quantos bolinhos ela assou ao todo? | Tia Clara assou 42 bolinhos ao todo.
+8 x 5 | ⭐ | Lucas colou 8 fileiras com 5 estrelas brilhantes em cada fileira. Quantas estrelas ele colou? | Lucas colou 40 estrelas.
+9 x 5 | 🍌 | Na quitanda há 9 pencas com 5 bananas em cada penca. Quantas bananas há ao todo? | Há 45 bananas ao todo.
+8 x 7 | 🧱 | Beto construiu 8 muros usando 7 tijolos de brinquedo em cada muro. Quantos tijolos ele usou? | Beto usou 56 tijolos.
+9 x 7 | 🍊 | Papai encheu 9 sacolas com 7 tangerinas em cada sacola. Quantas tangerinas ele colheu? | Papai colheu 63 tangerinas.
+8 x 8 | ♟️ | Um tabuleiro de xadrez tem 8 fileiras com 8 casas em cada fileira. Quantas casas tem o tabuleiro? | O tabuleiro tem 64 casas.
+9 x 8 | 🥚 | Na granja foram arrumadas 9 caixas com 8 ovos em cada caixa. Quantos ovos há nas caixas? | Há 72 ovos nas caixas.
+9 x 9 | 🌳 | No pomar foram plantadas 9 fileiras com 9 mudas de árvores em cada fila. Quantas mudas são? | São 81 mudas de árvores.
+? Bia comprou 4 pacotes com 10 adesivos em cada um e ganhou mais 6 soltos. Quantos adesivos ela tem? | *46 | 40 | 56 | 4 pacotes de 10 adesivos dão 40; somando os 6 soltos (40 + 6), Bia tem 46 adesivos. | bncc=EF03MA07 | emoji=🌟

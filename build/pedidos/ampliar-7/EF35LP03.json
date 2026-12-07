@@ -84,7 +84,7 @@
     "textoBase": "O passeio de trem pela serra encantou os viajantes. Pela janela era possível ver cachoeiras e árvores altas. O apito da locomotiva ecoava entre as montanhas.",
     "enunciado": "Qual é o melhor título para o texto?",
     "opcoes": [
-      "O barulho do apito",
+      "O som forte do apito do trem",
       "As cachoeiras geladas",
       "O passeio de trem pela serra"
     ],
@@ -181,7 +181,7 @@
     "enunciado": "Qual é o melhor título para o texto?",
     "opcoes": [
       "Como escolher um estojo novo",
-      "O uniforme separado antes",
+      "O uniforme limpo e separado",
       "Organizar o material antes de dormir"
     ],
     "correta": 2,
@@ -197,7 +197,7 @@
     "enunciado": "Qual é o assunto principal do texto?",
     "opcoes": [
       "O campeonato de xadrez da escola.",
-      "As mesas do refeitório.",
+      "As mesas do refeitório da escola.",
       "O lanche servido no refeitório."
     ],
     "correta": 0,
@@ -260,9 +260,9 @@
     "textoBase": "O piquenique no jardim botânico foi um passeio muito alegre. A família estendeu uma manta xadrez na sombra de uma árvore. Eles comeram sanduíches naturais, uvas e bolo de cenoura.",
     "enunciado": "Do que o texto fala?",
     "opcoes": [
-      "Da manta xadrez na sombra.",
+      "Da manta xadrez que ficou à sombra.",
       "De um piquenique no jardim botânico.",
-      "De uma viagem de avião."
+      "De uma viagem longa de avião."
     ],
     "correta": 1,
     "explicacao": "O assunto é o piquenique; a manta e os alimentos são detalhes do passeio.",
@@ -308,9 +308,9 @@
     "textoBase": "A campanha do agasalho arrecadou muitas roupas neste inverno. Os moradores doaram casacos, meias e cobertores em bom estado. Tudo foi separado em caixas para ajudar famílias da cidade.",
     "enunciado": "Do que o texto fala?",
     "opcoes": [
-      "Das caixas com roupas doadas.",
+      "Das caixas com roupas que foram doadas.",
       "Da arrecadação da campanha do agasalho.",
-      "Do calor forte no verão."
+      "Do calor forte que faz no verão."
     ],
     "correta": 1,
     "explicacao": "O tema central é a campanha do agasalho; meias e caixas são detalhes da ação.",
@@ -325,7 +325,7 @@
     "enunciado": "Qual é o melhor título para o texto?",
     "opcoes": [
       "Os campos vistos do alto",
-      "O vento forte da noite",
+      "O vento forte que vem da noite",
       "O passeio nos balões coloridos"
     ],
     "correta": 2,
@@ -356,9 +356,9 @@
     "textoBase": "A oficina de origami ensinou as crianças a fazer dobraduras. Com folhas quadradas de papel colorido, elas criaram barcos e tsurus. Todos levaram suas criações para enfeitar o quarto.",
     "enunciado": "Do que o texto fala?",
     "opcoes": [
-      "De barcos e tsurus de papel.",
+      "De barcos e tsurus feitos de papel.",
       "De uma oficina de dobraduras de papel.",
-      "De pintura em tela branca."
+      "De pintura com tinta em tela branca."
     ],
     "correta": 1,
     "explicacao": "O assunto é a oficina de origami; barcos e tsurus são exemplos do que foi dobrado.",

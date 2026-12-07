@@ -1,39 +1,11 @@
 Corrija só estas questões, sem mudar as outras, e mande o lote inteiro de novo, em JSON, no mesmo formato:
 
-Questão 1:
-  - a errada 3047 está longe demais da certa 347
-  - o número 3047 passa de 1000 (limite do 3º ano)
-
-Questão 2:
-  - a explicação deve dizer a resposta certa (Quinhentos e oito)
-
-Questão 3:
-  - a errada 269 está longe demais da certa 629
-
-Questão 4:
-  - a errada 72 está longe demais da certa 720
-
 Questão 8:
-  - a errada 328 está longe demais da certa 815
-
-Questão 9:
-  - a errada 93 está longe demais da certa 903
-
-Questão 10:
-  - a explicação deve dizer a resposta certa (400 + 70 + 6)
+  - a errada 185 está longe demais da certa 815
+  - a errada 158 está longe demais da certa 815
 
 Questão 14:
-  - a errada 70 está longe demais da certa 700
-  - a errada 7 está longe demais da certa 700
-
-Questão 17:
-  - a errada 27 está longe demais da certa 207
-
-Questão 18:
-  - a errada 918 está longe demais da certa 198
-
-Questão 21:
-  - a errada 55 está longe demais da certa 550
+  - a certa 700 fica no meio, à mesma distância das erradas: dá para acertar sem pensar
 
 Questão 22:
-  - a errada 113 está longe demais da certa 311
+  - a certa 311 fica no meio, à mesma distância das erradas: dá para acertar sem pensar

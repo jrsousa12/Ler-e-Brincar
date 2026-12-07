@@ -203,7 +203,7 @@
       "3 notas de 10 reais"
     ],
     "correta": 0,
-    "explicacao": "Somando as notas: 20 + 10 + 5 = 35 reais.",
+    "explicacao": "A resposta certa é 1 nota de 20, 1 de 10 e 1 de 5: 20 + 10 + 5 = 35 reais.",
     "bncc": "EF02MA20",
     "emoji": "💵",
     "tiposErradas": [
@@ -237,7 +237,7 @@
       "1 nota de 5 e 1 de 2"
     ],
     "correta": 2,
-    "explicacao": "O troco é 20 - 13 = 7 reais, que se forma com 1 nota de 5 reais e 1 nota de 2 reais.",
+    "explicacao": "O troco é 20 - 13 = 7 reais. A resposta certa é 1 nota de 5 e 1 de 2: 5 + 2 = 7 reais.",
     "bncc": "EF02MA20",
     "emoji": "💵",
     "tiposErradas": [

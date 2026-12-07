@@ -1,0 +1,26 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-7/EF02MA04.json por build/importar-mat.js (25 itens)
+? Qual número é formado por 4 dezenas e 6 unidades? | *46 | 64 | 40 | 4 dezenas são 40, mais 6 unidades formam o número 46. | bncc=EF02MA04 | emoji=🔢
+? Como podemos decompor o número 53 em dezenas e unidades? | 3 dezenas e 5 unidades | *5 dezenas e 3 unidades | 50 dezenas e 3 unidades | A resposta certa é 5 dezenas e 3 unidades: o 5 vale 50 e o 3 vale 3. | bncc=EF02MA04 | emoji=🧩
+? Quanto é 60 + 8? | 86 | 60 | *68 | Juntando 60 (6 dezenas) com 8 unidades temos 68. | bncc=EF02MA04 | emoji=➕
+? Quantas dezenas inteiras há no número 70? | *7 dezenas | 70 dezenas | 17 dezenas | Como 1 dezena vale 10, 70 unidades formam 7 dezenas. | bncc=EF02MA04 | emoji=🔟
+? Qual número tem 8 dezenas e 2 unidades? | 80 | *82 | 92 | 8 dezenas (80) mais 2 unidades formam o 82. | bncc=EF02MA04 | emoji=🔢
+? No número 39, qual é o valor do algarismo 3? | 39 | 20 | *30 | Como o 3 está na casa das dezenas, ele vale 30 unidades. | bncc=EF02MA04 | emoji=🔢
+? Qual soma representa o número 94? | *90 + 4 | 40 + 9 | 9 + 4 | A resposta certa é 90 + 4: 90 (9 dezenas) mais 4 unidades formam 94. | bncc=EF02MA04 | emoji=🧩
+? Quantas unidades valem 5 dezenas? | 5 unidades | *50 unidades | 15 unidades | 1 dezena vale 10 unidades, então 5 dezenas valem 50 unidades. | bncc=EF02MA04 | emoji=🔟
+? Qual número é formado por 1 dezena e 7 unidades? | 18 | 10 | *17 | 1 dezena (10) mais 7 unidades formam o número 17. | bncc=EF02MA04 | emoji=🔢
+? No número 65, qual algarismo ocupa a casa das unidades? | *5 | 6 | 7 | Em 65, o 6 é a dezena e o 5 é a unidade. | bncc=EF02MA04 | emoji=🔢
+? Qual número é igual a 20 + 9? | 19 | *29 | 20 | 20 mais 9 é igual a 29. | bncc=EF02MA04 | emoji=➕
+? Se juntarmos 3 dezenas com 3 dezenas, qual número formamos? | 33 | 50 | *60 | 3 dezenas (30) + 3 dezenas (30) = 6 dezenas, que é 60. | bncc=EF02MA04 | emoji=🔟
+? Como decompomos o número 84? | *80 + 4 | 8 + 4 | 40 + 8 | 84 tem 8 dezenas (80) e 4 unidades: 80 + 4. | bncc=EF02MA04 | emoji=🧩
+? Qual número tem 9 dezenas e 0 unidades? | 80 | *90 | 99 | 9 dezenas e nenhuma unidade solta formam o número 90. | bncc=EF02MA04 | emoji=🔟
+? Pedro juntou 40 palitos em amarrados de 10. Quantos amarrados de 10 ele fez? | 40 amarrados | 14 amarrados | *4 amarrados | 40 unidades formam 4 dezenas, ou seja, 4 amarrados de 10. | bncc=EF02MA04 | emoji=🥢
+? Qual número é formado por 7 dezenas e 8 unidades? | *78 | 87 | 70 | 7 dezenas (70) + 8 unidades = 78. | bncc=EF02MA04 | emoji=🔢
+? Quanto falta para 30 + ___ dar 37? | 8 | *7 | 17 | 37 é formado por 30 mais 7 unidades. | bncc=EF02MA04 | emoji=🧩
+? Quantas dezenas e unidades tem o número 24? | 4 dezenas e 2 unidades | 20 dezenas e 4 unidades | *2 dezenas e 4 unidades | A resposta certa é 2 dezenas e 4 unidades: 2 dezenas (20) e 4 unidades. | bncc=EF02MA04 | emoji=🔢
+? Qual número equivale a 10 + 10 + 10 + 5? | *35 | 45 | 40 | Três dezenas (10 + 10 + 10 = 30) mais 5 unidades dão 35. | bncc=EF02MA04 | emoji=➕
+? Se tirarmos 2 dezenas do número 65, qual número sobra? | 63 | *45 | 55 | 2 dezenas valem 20; tirando 20 de 65 (65 - 20), sobram 45. | bncc=EF02MA04 | emoji=➖
+? Qual número tem 6 dezenas e 1 unidade? | 51 | 60 | *61 | 6 dezenas (60) mais 1 unidade formam 61. | bncc=EF02MA04 | emoji=🔢
+? Quantas unidades há ao todo em 10 dezenas? | *100 unidades | 10 unidades | 50 unidades | 10 dezenas formam 1 centena, que equivale a 100 unidades. | bncc=EF02MA04 | emoji=💯
+? Bia contou 48 tampinhas. Quantos grupos de 10 tampinhas ela consegue formar? | 8 grupos | *4 grupos | 48 grupos | Em 48 há 4 dezenas, então ela forma 4 grupos de 10 e sobram 8. | bncc=EF02MA04 | emoji=🔵
+? Qual número é formado por 50 + 9? | 49 | 50 | *59 | 50 (5 dezenas) mais 9 unidades formam 59. | bncc=EF02MA04 | emoji=➕
+? Se somarmos 1 dezena ao número 74, qual número obtemos? | *84 | 75 | 64 | Somar 1 dezena é somar 10: 74 + 10 = 84. | bncc=EF02MA04 | emoji=🔟

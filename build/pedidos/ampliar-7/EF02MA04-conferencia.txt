@@ -1,48 +1,11 @@
 Corrija só estas questões, sem mudar as outras, e mande o lote inteiro de novo, em JSON, no mesmo formato:
 
-Questão 2:
-  - a explicação deve dizer a resposta certa (5 dezenas e 3 unidades)
-
-Questão 5:
-  - a errada 28 está longe demais da certa 82
-
 Questão 6:
-  - a errada 3 está longe demais da certa 30
-  - a errada 90 está longe demais da certa 30
-
-Questão 7:
-  - a explicação deve dizer a resposta certa (90 + 4)
-
-Questão 9:
-  - a errada 71 está longe demais da certa 17
+  - a explicação deve dizer a resposta certa (20)
+  - a errada 39 está longe demais da certa 20
 
 Questão 10:
-  - a errada 60 está longe demais da certa 5
-
-Questão 11:
-  - a errada 92 está longe demais da certa 29
-
-Questão 12:
-  - a errada 6 está longe demais da certa 60
-
-Questão 14:
-  - a errada 9 está longe demais da certa 90
-  - a errada 19 está longe demais da certa 90
-
-Questão 17:
-  - a errada 70 está longe demais da certa 7
-
-Questão 18:
-  - a explicação deve dizer a resposta certa (2 dezenas e 4 unidades)
+  - a certa 5 fica no meio, à mesma distância das erradas: dá para acertar sem pensar
 
 Questão 19:
-  - a errada 53 está longe demais da certa 35
-
-Questão 20:
-  - a errada 85 está longe demais da certa 45
-
-Questão 21:
-  - a errada 16 está longe demais da certa 61
-
-Questão 24:
-  - a errada 95 está longe demais da certa 59
+  - a certa 35 fica no meio, à mesma distância das erradas: dá para acertar sem pensar

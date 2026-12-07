@@ -25,7 +25,7 @@
       "50 dezenas e 3 unidades"
     ],
     "correta": 1,
-    "explicacao": "O algarismo 5 vale 5 dezenas (50) e o 3 vale 3 unidades.",
+    "explicacao": "A resposta certa é 5 dezenas e 3 unidades: o 5 vale 50 e o 3 vale 3.",
     "bncc": "EF02MA04",
     "emoji": "🧩",
     "tiposErradas": [
@@ -71,9 +71,9 @@
     "id": 5,
     "enunciado": "Qual número tem 8 dezenas e 2 unidades?",
     "opcoes": [
-      "28",
+      "80",
       "82",
-      "80"
+      "92"
     ],
     "correta": 1,
     "explicacao": "8 dezenas (80) mais 2 unidades formam o 82.",
@@ -88,8 +88,8 @@
     "id": 6,
     "enunciado": "No número 39, qual é o valor do algarismo 3?",
     "opcoes": [
-      "3",
-      "90",
+      "39",
+      "20",
       "30"
     ],
     "correta": 2,
@@ -110,7 +110,7 @@
       "9 + 4"
     ],
     "correta": 0,
-    "explicacao": "94 é formado por 90 (9 dezenas) mais 4 unidades.",
+    "explicacao": "A resposta certa é 90 + 4: 90 (9 dezenas) mais 4 unidades formam 94.",
     "bncc": "EF02MA04",
     "emoji": "🧩",
     "tiposErradas": [
@@ -139,7 +139,7 @@
     "id": 9,
     "enunciado": "Qual número é formado por 1 dezena e 7 unidades?",
     "opcoes": [
-      "71",
+      "18",
       "10",
       "17"
     ],
@@ -158,7 +158,7 @@
     "opcoes": [
       "5",
       "6",
-      "60"
+      "7"
     ],
     "correta": 0,
     "explicacao": "Em 65, o 6 é a dezena e o 5 é a unidade.",
@@ -173,7 +173,7 @@
     "id": 11,
     "enunciado": "Qual número é igual a 20 + 9?",
     "opcoes": [
-      "92",
+      "19",
       "29",
       "20"
     ],
@@ -191,7 +191,7 @@
     "enunciado": "Se juntarmos 3 dezenas com 3 dezenas, qual número formamos?",
     "opcoes": [
       "33",
-      "6",
+      "50",
       "60"
     ],
     "correta": 2,
@@ -224,9 +224,9 @@
     "id": 14,
     "enunciado": "Qual número tem 9 dezenas e 0 unidades?",
     "opcoes": [
-      "9",
+      "80",
       "90",
-      "19"
+      "99"
     ],
     "correta": 1,
     "explicacao": "9 dezenas e nenhuma unidade solta formam o número 90.",
@@ -275,7 +275,7 @@
     "id": 17,
     "enunciado": "Quanto falta para 30 + ___ dar 37?",
     "opcoes": [
-      "70",
+      "8",
       "7",
       "17"
     ],
@@ -297,7 +297,7 @@
       "2 dezenas e 4 unidades"
     ],
     "correta": 2,
-    "explicacao": "O número 24 possui 2 dezenas (20) e 4 unidades.",
+    "explicacao": "A resposta certa é 2 dezenas e 4 unidades: 2 dezenas (20) e 4 unidades.",
     "bncc": "EF02MA04",
     "emoji": "🔢",
     "tiposErradas": [
@@ -310,8 +310,8 @@
     "enunciado": "Qual número equivale a 10 + 10 + 10 + 5?",
     "opcoes": [
       "35",
-      "53",
-      "25"
+      "45",
+      "40"
     ],
     "correta": 0,
     "explicacao": "Três dezenas (10 + 10 + 10 = 30) mais 5 unidades dão 35.",
@@ -328,7 +328,7 @@
     "opcoes": [
       "63",
       "45",
-      "85"
+      "55"
     ],
     "correta": 1,
     "explicacao": "2 dezenas valem 20; tirando 20 de 65 (65 - 20), sobram 45.",
@@ -343,7 +343,7 @@
     "id": 21,
     "enunciado": "Qual número tem 6 dezenas e 1 unidade?",
     "opcoes": [
-      "16",
+      "51",
       "60",
       "61"
     ],
@@ -394,7 +394,7 @@
     "id": 24,
     "enunciado": "Qual número é formado por 50 + 9?",
     "opcoes": [
-      "95",
+      "49",
       "50",
       "59"
     ],

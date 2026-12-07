@@ -196,8 +196,8 @@
     "enunciado": "Ana tinha 30 adesivos, ganhou 15 da tia e colou 20 no caderno. Com quantos adesivos ela ficou?",
     "opcoes": [
       "25",
-      "45",
-      "65"
+      "35",
+      "30"
     ],
     "correta": 0,
     "explicacao": "30 + 15 = 45 adesivos; tirando os 20 que ela colou (45 - 20), sobraram 25.",

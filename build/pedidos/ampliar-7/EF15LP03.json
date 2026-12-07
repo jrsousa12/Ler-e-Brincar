@@ -20,9 +20,9 @@
     "textoBase": "O gato Nino dorme dentro de um cesto azul na cozinha. Ele adora tirar sonecas depois do almoço.",
     "enunciado": "Onde o gato Nino dorme?",
     "opcoes": [
-      "Em cima da cama.",
+      "Dentro da caixa de brinquedos.",
       "Num cesto azul na cozinha.",
-      "No tapete da sala."
+      "Debaixo da mesa da sala."
     ],
     "correta": 1,
     "explicacao": "O texto informa que Nino dorme dentro de um cesto azul na cozinha.",
@@ -68,7 +68,7 @@
     "textoBase": "Tia Clara trouxe uma caixa de morangos doces do sítio. As crianças comeram tudo na hora do lanche.",
     "enunciado": "Quem trouxe os morangos do sítio?",
     "opcoes": [
-      "As crianças da casa.",
+      "As crianças.",
       "A tia Clara.",
       "A vovó Maria."
     ],
@@ -116,9 +116,9 @@
     "textoBase": "Dona Lúcia rega as plantas da varanda todos os dias bem cedo. Ela usa um regador verde bem leve.",
     "enunciado": "Quem rega as plantas da varanda?",
     "opcoes": [
-      "O vizinho da frente.",
+      "O vizinho.",
       "Dona Lúcia.",
-      "Ninguém cuida delas."
+      "Ninguém rega."
     ],
     "correta": 1,
     "explicacao": "O texto afirma que Dona Lúcia rega as plantas todos os dias.",
@@ -166,7 +166,7 @@
     "opcoes": [
       "A própria Marina.",
       "O colega Davi.",
-      "A professora da sala."
+      "A professora Rita."
     ],
     "correta": 1,
     "explicacao": "A última frase conta que o colega Davi achou a borracha perto da lixeira.",
@@ -276,7 +276,7 @@
     "textoBase": "Durante a festa junina do bairro, o tio Marcos cuidou da barraca de pescaria. As crianças tentavam pescar os peixinhos de plástico com varinhas. Quem conseguia ganhava um pião de madeira.",
     "enunciado": "Quem cuidou da barraca de pescaria?",
     "opcoes": [
-      "As crianças do bairro.",
+      "As crianças.",
       "O avô de Marcos.",
       "O tio Marcos."
     ],
@@ -310,7 +310,7 @@
     "opcoes": [
       "Na segunda-feira.",
       "Na sexta-feira.",
-      "No domingo."
+      "No sábado de manhã."
     ],
     "correta": 1,
     "explicacao": "O texto começa dizendo que foi na sexta-feira.",

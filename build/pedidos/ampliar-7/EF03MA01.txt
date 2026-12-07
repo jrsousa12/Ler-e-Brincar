@@ -1,0 +1,26 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-7/EF03MA01.json por build/importar-mat.js (25 itens)
+? Como escrevemos com algarismos o número 'trezentos e quarenta e sete'? | *347 | 374 | 437 | Trezentos (300) + quarenta (40) + sete (7) = 347. | bncc=EF03MA01 | emoji=🔢
+? Como se lê o número 508? | Cinquenta e oito | *Quinhentos e oito | Quinhentos e oitenta | A resposta certa é Quinhentos e oito: 5 centenas, 0 dezenas e 8 unidades. | bncc=EF03MA01 | emoji=📖
+? Qual número é formado por 6 centenas, 2 dezenas e 9 unidades? | 692 | 632 | *629 | 600 + 20 + 9 = 629. | bncc=EF03MA01 | emoji=🔢
+? Qual número representa 'setecentos e vinte'? | *720 | 702 | 730 | Setecentos são 7 centenas (700) mais 20 = 720. | bncc=EF03MA01 | emoji=🔢
+? Qual é o sucessor (o número que vem logo depois) de 399? | 398 | *400 | 499 | Depois de 399 vem o 400. | bncc=EF03MA01 | emoji=🔢
+? Qual é o antecessor (o número que vem logo antes) de 600? | 601 | 590 | *599 | Antes de 600 vem o 599. | bncc=EF03MA01 | emoji=🔢
+? Como se escreve por extenso o número 215? | *Duzentos e quinze | Duzentos e cinquenta | Cento e vinte e cinco | 200 (duzentos) + 15 (quinze) = duzentos e quinze. | bncc=EF03MA01 | emoji=📖
+? Qual número tem o algarismo 8 na ordem das centenas? | 785 | *815 | 978 | Em 815, o 8 está na primeira casa da esquerda, que é a centena (800). | bncc=EF03MA01 | emoji=🔢
+? Como escrevemos 'novecentos e três' usando algarismos? | 930 | 909 | *903 | Novecentos (900) mais 3 unidades se escreve 903. | bncc=EF03MA01 | emoji=🔢
+? Qual é a decomposição correta do número 476? | *400 + 70 + 6 | 400 + 60 + 7 | 40 + 70 + 6 | A resposta certa é 400 + 70 + 6: 4 centenas (400) + 7 dezenas (70) + 6 unidades (6). | bncc=EF03MA01 | emoji=🧩
+? Como se lê o número 1000? | Cem | *Mil | Dez mil | 1000 equivale a 10 centenas e se lê mil. | bncc=EF03MA01 | emoji=🏆
+? Qual número é igual a 800 + 50 + 1? | 815 | 581 | *851 | 800 + 50 + 1 forma o número 851. | bncc=EF03MA01 | emoji=➕
+? Como escrevemos 'quatrocentos e sessenta e quatro' em algarismos? | *464 | 446 | 644 | Quatrocentos (400) + sessenta (60) + quatro (4) = 464. | bncc=EF03MA01 | emoji=🔢
+? No número 739, quanto vale o algarismo 7? | 650 | *700 | 730 | O algarismo 7 está na casa das centenas, portanto vale 700. | bncc=EF03MA01 | emoji=🔢
+? Qual número vem logo antes de 1000? | 900 | 990 | *999 | O antecessor de 1000 é o 999. | bncc=EF03MA01 | emoji=🔢
+? Como se lê o número 612? | *Seiscentos e doze | Seiscentos e vinte | Setecentos e doze | 600 (seiscentos) + 12 (doze) = seiscentos e doze. | bncc=EF03MA01 | emoji=📖
+? Qual número é formado por 2 centenas e 7 unidades (sem dezenas)? | 270 | *207 | 217 | 2 centenas (200), 0 dezenas e 7 unidades formam 207. | bncc=EF03MA01 | emoji=🔢
+? Como escrevemos 'cento e noventa e oito'? | 189 | 180 | *198 | Cento (100) + noventa (90) + oito (8) = 198. | bncc=EF03MA01 | emoji=🔢
+? Qual número está entre 498 e 502? | *500 | 496 | 505 | Entre 498 e 502 estão 499, 500 e 501. | bncc=EF03MA01 | emoji=🔢
+? Como se lê o número 840? | Oitocentos e quatro | *Oitocentos e quarenta | Quatrocentos e oitenta | 800 (oitocentos) + 40 (quarenta) = oitocentos e quarenta. | bncc=EF03MA01 | emoji=📖
+? Qual número tem 5 centenas, 5 dezenas e 0 unidades? | 505 | 555 | *550 | 500 + 50 + 0 = 550. | bncc=EF03MA01 | emoji=🔢
+? Como escrevemos 'trezentos e onze' com algarismos? | *311 | 301 | 331 | Trezentos (300) + onze (11) = 311. | bncc=EF03MA01 | emoji=🔢
+? Quantas centenas inteiras existem no número 900? | 90 centenas | *9 centenas | 900 centenas | Como 1 centena vale 100, 900 equivale a 9 centenas. | bncc=EF03MA01 | emoji=🔢
+? Como se lê o número 777? | Setenta e sete | Seiscentos e setenta e sete | *Setecentos e setenta e sete | 700 (setecentos) + 70 (setenta) + 7 (sete) = setecentos e setenta e sete. | bncc=EF03MA01 | emoji=📖
+? Qual número vem logo depois de 709? | *710 | 708 | 719 | Depois de 709 vem o 710. | bncc=EF03MA01 | emoji=🔢

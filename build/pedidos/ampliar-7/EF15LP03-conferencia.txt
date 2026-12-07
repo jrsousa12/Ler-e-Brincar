@@ -1,21 +1,4 @@
 Corrija só estas questões, sem mudar as outras, e mande o lote inteiro de novo, em JSON, no mesmo formato:
 
-Questão 2:
-  - errada "Em cima da cama." com 16 letras (a certa tem 26; peça entre 20 e 33)
-  - errada "No tapete da sala." com 18 letras (a certa tem 26; peça entre 20 e 33)
-
-Questão 5:
-  - errada "As crianças da casa." com 20 letras (a certa tem 12; peça entre 9 e 15)
-
 Questão 8:
-  - errada "O vizinho da frente." com 20 letras (a certa tem 11; peça entre 9 e 14)
   - errada "Ninguém cuida delas." com 20 letras (a certa tem 11; peça entre 9 e 14)
-
-Questão 11:
-  - errada "A professora da sala." com 21 letras (a certa tem 14; peça entre 11 e 18)
-
-Questão 18:
-  - errada "As crianças do bairro." com 22 letras (a certa tem 13; peça entre 10 e 16)
-
-Questão 20:
-  - errada "No domingo." com 11 letras (a certa tem 15; peça entre 12 e 19)
