@@ -1,0 +1,194 @@
+[
+  {
+    "id": 1,
+    "conta": "7 + 6",
+    "resposta": 13,
+    "emoji": "🍓",
+    "enunciado": "Ana colocou 7 morangos na tigela e depois colocou mais 6 morangos. Quantos morangos ficaram na tigela?",
+    "fraseFinal": "Ficaram 13 morangos na tigela."
+  },
+  {
+    "id": 2,
+    "conta": "14 - 5",
+    "resposta": 9,
+    "emoji": "🎈",
+    "enunciado": "Havia 14 balões amarelos na festa e 5 estouraram durante a brincadeira. Quantos balões sobraram?",
+    "fraseFinal": "Sobraram 9 balões."
+  },
+  {
+    "id": 3,
+    "conta": "8 + 9",
+    "resposta": 17,
+    "emoji": "🃏",
+    "enunciado": "Tiago ganhou 8 figurinhas do primo e 9 figurinhas da tia. Quantas figurinhas ele ganhou ao todo?",
+    "fraseFinal": "Tiago ganhou 17 figurinhas ao todo."
+  },
+  {
+    "id": 4,
+    "conta": "15 - 7",
+    "resposta": 8,
+    "emoji": "🍪",
+    "enunciado": "No pote havia 15 biscoitos de polvilho e Dudu comeu 7 no lanche da tarde. Quantos biscoitos restaram?",
+    "fraseFinal": "Restaram 8 biscoitos no pote."
+  },
+  {
+    "id": 5,
+    "conta": "6 + 8",
+    "resposta": 14,
+    "emoji": "🌼",
+    "enunciado": "No canteiro da frente nasceram 6 girassóis e no do fundo nasceram 8 girassóis. Quantos nasceram ao todo?",
+    "fraseFinal": "Nasceram 14 girassóis ao todo."
+  },
+  {
+    "id": 6,
+    "conta": "13 - 6",
+    "resposta": 7,
+    "emoji": "🖍️",
+    "enunciado": "Lia tinha 13 lápis de cor na mesa e guardou 6 dentro da mochila. Quantos lápis ficaram na mesa?",
+    "fraseFinal": "Ficaram 7 lápis na mesa."
+  },
+  {
+    "id": 7,
+    "conta": "7 + 9",
+    "resposta": 16,
+    "emoji": "⚽",
+    "enunciado": "No recreio, 7 meninas e 9 meninos entraram no jogo de queimada. Quantas crianças jogaram juntas?",
+    "fraseFinal": "Jogaram 16 crianças juntas."
+  },
+  {
+    "id": 8,
+    "conta": "16 - 7",
+    "resposta": 9,
+    "emoji": "🐦",
+    "enunciado": "Havia 16 pombos na praça e 7 voaram quando o cachorro latiu. Quantos pombos ficaram na praça?",
+    "fraseFinal": "Ficaram 9 pombos na praça."
+  },
+  {
+    "id": 9,
+    "conta": "5 + 8",
+    "resposta": 13,
+    "emoji": "🐚",
+    "enunciado": "Bia pegou 5 conchinhas pequenas e 8 conchinhas grandes na praia. Quantas conchinhas ela pegou?",
+    "fraseFinal": "Bia pegou 13 conchinhas."
+  },
+  {
+    "id": 10,
+    "conta": "14 - 8",
+    "resposta": 6,
+    "emoji": "🍬",
+    "enunciado": "No saquinho havia 14 balas de morango e Pedro chupou 8 durante a semana. Quantas balas sobraram?",
+    "fraseFinal": "Sobraram 6 balas no saquinho."
+  },
+  {
+    "id": 11,
+    "conta": "6 + 9",
+    "resposta": 15,
+    "emoji": "📚",
+    "enunciado": "Clara leu 6 páginas do livro ontem e 9 páginas hoje antes de dormir. Quantas páginas ela leu ao todo?",
+    "fraseFinal": "Clara leu 15 páginas ao todo."
+  },
+  {
+    "id": 12,
+    "conta": "12 - 7",
+    "resposta": 5,
+    "emoji": "🍎",
+    "enunciado": "Mamãe lavou 12 maçãs e usou 7 para fazer uma torta doce. Quantas maçãs sobraram na travessa?",
+    "fraseFinal": "Sobraram 5 maçãs na travessa."
+  },
+  {
+    "id": 13,
+    "conta": "5 + 9",
+    "resposta": 14,
+    "emoji": "⭐",
+    "enunciado": "No mural da escola havia 5 estrelas douradas e a professora colou mais 9. Quantas estrelas há agora?",
+    "fraseFinal": "Há 14 estrelas no mural agora."
+  },
+  {
+    "id": 14,
+    "conta": "15 - 9",
+    "resposta": 6,
+    "emoji": "🚗",
+    "enunciado": "Davi tinha 15 carrinhos na pista e emprestou 9 para o amigo brincar. Com quantos carrinhos Davi ficou?",
+    "fraseFinal": "Davi ficou com 6 carrinhos."
+  },
+  {
+    "id": 15,
+    "conta": "5 + 7",
+    "resposta": 12,
+    "emoji": "🐶",
+    "enunciado": "Na pracinha passeavam 5 cachorros grandes e 7 cachorros pequenos. Quantos cachorros passeavam ao todo?",
+    "fraseFinal": "Passeavam 12 cachorros ao todo."
+  },
+  {
+    "id": 16,
+    "conta": "13 - 8",
+    "resposta": 5,
+    "emoji": "🍌",
+    "enunciado": "Havia 13 bananas na fruteira e os macacos do sítio comeram 8. Quantas bananas restaram na fruteira?",
+    "fraseFinal": "Restaram 5 bananas na fruteira."
+  },
+  {
+    "id": 17,
+    "conta": "7 + 8",
+    "resposta": 15,
+    "emoji": "🦋",
+    "enunciado": "Caio viu 7 joaninhas na folha e 8 joaninhas no tronco da árvore. Quantas joaninhas ele viu ao todo?",
+    "fraseFinal": "Caio viu 15 joaninhas ao todo."
+  },
+  {
+    "id": 18,
+    "conta": "11 - 7",
+    "resposta": 4,
+    "emoji": "🧁",
+    "enunciado": "Vovó fez 11 queijadinhas e mandou 7 na lancheira das crianças. Quantas queijadinhas ficaram em casa?",
+    "fraseFinal": "Ficaram 4 queijadinhas em casa."
+  },
+  {
+    "id": 19,
+    "conta": "11 + 8",
+    "resposta": 19,
+    "emoji": "🔵",
+    "enunciado": "Lucas tinha 11 bolinhas de gude no bolso e ganhou mais 8 no recreio. Quantas bolinhas ele tem agora?",
+    "fraseFinal": "Lucas tem 19 bolinhas de gude agora."
+  },
+  {
+    "id": 20,
+    "conta": "16 - 8",
+    "resposta": 8,
+    "emoji": "✏️",
+    "enunciado": "Havia 16 borrachas na caixa da sala e 8 foram entregues aos alunos. Quantas borrachas ficaram na caixa?",
+    "fraseFinal": "Ficaram 8 borrachas na caixa."
+  },
+  {
+    "id": 21,
+    "conta": "11 + 9",
+    "resposta": 20,
+    "emoji": "🥚",
+    "enunciado": "No galinheiro havia 11 ovos no ninho e as galinhas botaram mais 9 hoje. Quantos ovos há ao todo?",
+    "fraseFinal": "Há 20 ovos no galinheiro ao todo."
+  },
+  {
+    "id": 22,
+    "conta": "19 - 8",
+    "resposta": 11,
+    "emoji": "🍊",
+    "enunciado": "Papai colheu 19 tangerinas do pé e deu 8 para a vizinha. Com quantas tangerinas papai ficou?",
+    "fraseFinal": "Papai ficou com 11 tangerinas."
+  },
+  {
+    "id": 23,
+    "conta": "13 + 6",
+    "resposta": 19,
+    "emoji": "🧱",
+    "enunciado": "Sofia montou uma ponte com 13 peças verdes e usou mais 6 peças brancas. Quantas peças ela usou?",
+    "fraseFinal": "Sofia usou 19 peças ao todo."
+  },
+  {
+    "id": 24,
+    "conta": "20 - 9",
+    "resposta": 11,
+    "emoji": "🌸",
+    "enunciado": "Na floricultura havia 20 vasos de violetas e 9 foram vendidos de manhã. Quantos vasos sobraram?",
+    "fraseFinal": "Sobraram 11 vasos de violetas."
+  }
+]

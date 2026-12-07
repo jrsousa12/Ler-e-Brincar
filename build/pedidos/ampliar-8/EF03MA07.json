@@ -1,0 +1,132 @@
+[
+  {
+    "id": 1,
+    "conta": "6 x 4",
+    "resposta": 24,
+    "emoji": "🥚",
+    "enunciado": "Mamãe comprou 6 bandejas com 4 ovos em cada uma para fazer bolos. Quantos ovos ela comprou ao todo?",
+    "fraseFinal": "Mamãe comprou 24 ovos ao todo."
+  },
+  {
+    "id": 2,
+    "conta": "3 x 8",
+    "resposta": 24,
+    "emoji": "📚",
+    "enunciado": "Na biblioteca há 3 estantes e cada estante tem 8 livros de aventuras. Quantos livros há ao todo?",
+    "fraseFinal": "Há 24 livros de aventuras ao todo."
+  },
+  {
+    "id": 3,
+    "conta": "7 x 5",
+    "resposta": 35,
+    "emoji": "🍪",
+    "enunciado": "Vovó preparou 7 pratos com 5 biscoitos caseiros em cada prato. Quantos biscoitos ela preparou?",
+    "fraseFinal": "Vovó preparou 35 biscoitos."
+  },
+  {
+    "id": 4,
+    "conta": "4 x 7",
+    "resposta": 28,
+    "emoji": "📅",
+    "enunciado": "Uma semana tem 7 dias. Quantos dias têm 4 semanas completas juntas?",
+    "fraseFinal": "4 semanas completas têm 28 dias."
+  },
+  {
+    "id": 5,
+    "conta": "6 x 6",
+    "resposta": 36,
+    "emoji": "🧁",
+    "enunciado": "Tia Clara arrumou 6 caixas com 6 bolinhos de chocolate em cada caixa. Quantos bolinhos ela arrumou?",
+    "fraseFinal": "Tia Clara arrumou 36 bolinhos."
+  },
+  {
+    "id": 6,
+    "conta": "8 x 5",
+    "resposta": 40,
+    "emoji": "🖍️",
+    "enunciado": "Na sala de aula há 8 mesas e cada mesa tem 5 giz de cera coloridos. Quantos giz de cera há ao todo?",
+    "fraseFinal": "Há 40 giz de cera ao todo."
+  },
+  {
+    "id": 7,
+    "conta": "9 x 4",
+    "resposta": 36,
+    "emoji": "🪑",
+    "enunciado": "No refeitório há 9 mesas e em volta de cada mesa cabem 4 cadeiras. Quantas cadeiras há ao todo?",
+    "fraseFinal": "Há 36 cadeiras ao todo."
+  },
+  {
+    "id": 8,
+    "conta": "7 x 6",
+    "resposta": 42,
+    "emoji": "🍓",
+    "enunciado": "Pedro colheu 7 cestinhas com 6 morangos maduros em cada uma. Quantos morangos ele colheu?",
+    "fraseFinal": "Pedro colheu 42 morangos."
+  },
+  {
+    "id": 9,
+    "conta": "8 x 8",
+    "resposta": 64,
+    "emoji": "♟️",
+    "enunciado": "Um tabuleiro de xadrez tem 8 fileiras com 8 quadradinhos em cada fileira. Quantos quadradinhos ele tem?",
+    "fraseFinal": "O tabuleiro tem 64 quadradinhos."
+  },
+  {
+    "id": 10,
+    "conta": "9 x 6",
+    "resposta": 54,
+    "emoji": "🎈",
+    "enunciado": "Para a gincana, 9 equipes levaram 6 balões coloridos cada uma. Quantos balões as equipes levaram?",
+    "fraseFinal": "As equipes levaram 54 balões."
+  },
+  {
+    "id": 11,
+    "conta": "7 x 8",
+    "resposta": 56,
+    "emoji": "🐟",
+    "enunciado": "No sítio do vovô há 7 tanques e cada tanque tem 8 peixes pequenos. Quantos peixes há nos tanques?",
+    "fraseFinal": "Há 56 peixes nos tanques."
+  },
+  {
+    "id": 12,
+    "conta": "9 x 9",
+    "resposta": 81,
+    "emoji": "🃏",
+    "enunciado": "Sofia organizou suas figurinhas em 9 montes com 9 figurinhas em cada monte. Quantas figurinhas ela tem?",
+    "fraseFinal": "Sofia tem 81 figurinhas."
+  },
+  {
+    "id": 13,
+    "enunciado": "Na horta da escola há 5 canteiros com 10 pés de alface em cada um e mais 4 pés num vaso. Quantos pés de alface há ao todo?",
+    "opcoes": [
+      "54",
+      "44",
+      "59"
+    ],
+    "correta": 0,
+    "explicacao": "Em 5 canteiros de 10 pés há 50 pés de alface. Juntando mais 4 pés do vaso, temos 50 + 4 = 54 pés.",
+    "bncc": "EF03MA07",
+    "emoji": "🥬",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Lucas guardou 6 pacotes com 10 bolinhas de gude em cada um e deixou 8 bolinhas na sacola. Quantas bolinhas ele tem?",
+    "opcoes": [
+      "58",
+      "68",
+      "64"
+    ],
+    "correta": 1,
+    "explicacao": "6 pacotes de 10 dão 60 bolinhas. Somando as 8 bolinhas da sacola, Lucas tem 60 + 8 = 68 bolinhas.",
+    "bncc": "EF03MA07",
+    "emoji": "🔮",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ]
+  }
+]

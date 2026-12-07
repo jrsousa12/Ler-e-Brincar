@@ -1,0 +1,127 @@
+[
+  {
+    "id": 1,
+    "conta": "50 - 36",
+    "resposta": 14,
+    "emoji": "🪙",
+    "enunciado": "Tia Lúcia comprou um pacote de fraldas por 36 reais e pagou com uma nota de 50 reais. Quanto recebeu de troco?",
+    "fraseFinal": "Tia Lúcia recebeu 14 reais de troco."
+  },
+  {
+    "id": 2,
+    "conta": "100 - 72",
+    "resposta": 28,
+    "emoji": "🪙",
+    "enunciado": "Papai comprou um par de tênis por 72 reais e pagou com uma nota de 100 reais. Qual foi o troco?",
+    "fraseFinal": "O troco foi de 28 reais."
+  },
+  {
+    "id": 3,
+    "conta": "20 - 16",
+    "resposta": 4,
+    "emoji": "🪙",
+    "enunciado": "Rafael gastou 16 reais na lanchonete e pagou com uma nota de 20 reais. Quanto ele recebeu de troco?",
+    "fraseFinal": "Rafael recebeu 4 reais de troco."
+  },
+  {
+    "id": 4,
+    "conta": "27 + 15",
+    "resposta": 42,
+    "emoji": "🛒",
+    "enunciado": "Na feira, vovô gastou 27 reais com frutas e 15 reais com verduras. Quanto ele gastou ao todo?",
+    "fraseFinal": "Vovô gastou 42 reais ao todo."
+  },
+  {
+    "id": 5,
+    "conta": "50 - 24",
+    "resposta": 26,
+    "emoji": "🪙",
+    "enunciado": "Clara comprou uma boneca de pano por 24 reais e pagou com uma nota de 50 reais. Quanto sobrou de troco?",
+    "fraseFinal": "Sobraram 26 reais de troco."
+  },
+  {
+    "id": 6,
+    "enunciado": "Na padaria, o pão doce custa 3 reais e o achocolatado custa 4 reais. Bia comprou 2 pães doces e 2 achocolatados. Quanto ela gastou?",
+    "opcoes": [
+      "7 reais",
+      "14 reais",
+      "11 reais"
+    ],
+    "correta": 1,
+    "explicacao": "2 pães doces (6 reais) + 2 achocolatados (8 reais) = 14 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🥐",
+    "tiposErradas": [
+      "trocou_ideia",
+      "um_grupo_a_menos"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Na papelaria, o caderno custa 11 reais e o apontador custa 3 reais. Pedro comprou 1 caderno e 2 apontadores e pagou com 20 reais. Quanto recebeu de troco?",
+    "opcoes": [
+      "17 reais",
+      "6 reais",
+      "3 reais"
+    ],
+    "correta": 2,
+    "explicacao": "1 caderno (11 reais) + 2 apontadores (6 reais) = 17 reais. Pagando com 20 reais, o troco é 20 - 17 = 3 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "📓",
+    "tiposErradas": [
+      "trocou_ideia",
+      "um_grupo_a_menos"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Na sorveteria, o picolé de fruta custa 3 reais e o picolé de chocolate custa 5 reais. Tiago comprou 3 picolés de fruta e 1 de chocolate. Quanto pagou?",
+    "opcoes": [
+      "14 reais",
+      "8 reais",
+      "18 reais"
+    ],
+    "correta": 0,
+    "explicacao": "3 picolés de fruta (9 reais) + 1 de chocolate (5 reais) = 14 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🍦",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Na feira, a bandeja de morango custa 7 reais e o cacho de banana custa 4 reais. Mamãe comprou 2 bandejas de morango e 1 cacho de banana. Quanto gastou?",
+    "opcoes": [
+      "11 reais",
+      "18 reais",
+      "15 reais"
+    ],
+    "correta": 1,
+    "explicacao": "2 bandejas de morango (14 reais) + 1 cacho de banana (4 reais) = 18 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🍓",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "um_grupo_a_mais"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Na barraca, o ingresso da cama elástica custa 6 reais e o da pescaria custa 4 reais. Caio foi 2 vezes na cama elástica e 1 vez na pescaria. Quanto gastou?",
+    "opcoes": [
+      "10 reais",
+      "14 reais",
+      "16 reais"
+    ],
+    "correta": 2,
+    "explicacao": "2 vezes na cama elástica (12 reais) + 1 vez na pescaria (4 reais) = 16 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🎪",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ]
+  }
+]
