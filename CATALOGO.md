@@ -284,7 +284,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `build/ajustar-mat.js` | 105 | Motor de ajuste de Matemática: acha opções fracas (certa no meio à mesma distância das erradas, |
 | `build/ajustar-regras.js` | 74 | Regras do motor de ajuste (build/ajustar-lp.js), sem ler nem gravar arquivos. |
 | `build/ampliar-dados.js` | 63 | Dados do motor build/ampliar.js: quantas questões cada tema tem, o registro das rodadas e a escolha dos temas. |
-| `build/ampliar.js` | 154 | Motor "ampliar os temas": soma 25 questões a cada tema (habilidade da BNCC), em rodadas de 4 temas, pedindo à outra IA. |
+| `build/ampliar.js` | 154 | Motor "ampliar os temas": soma 25 questões a cada tema (habilidade da BNCC), em rodadas de 6 temas, pedindo à outra IA. |
 | `build/antes-depois-pagina.js` | 62 | Peças do motor antes/depois (build/antes-depois.js) que rodam dentro da página ou no navegador. |
 | `build/antes-depois.js` | 163 | Motor antes/depois (Etapa A, 27/11): prova que uma mudança no CSS não mudou nada na tela. |
 | `build/apagar-item.js` | 15 | Apaga itens inteiros de um banco de conteúdo pelo id (sem imprimir o conteúdo). |
