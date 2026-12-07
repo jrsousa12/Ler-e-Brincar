@@ -1,0 +1,84 @@
+Você vai criar 25 questões de leitura e interpretação de texto em português do Brasil
+para uma criança de 8 anos (BNCC, 3º ano do Ensino Fundamental).
+Tema do lote: pistas do texto: descobrir o que não está escrito.
+Dificuldade: Misture: umas 10 questões fáceis (texto de 2 ou 3 frases curtas, resposta escrita no texto), umas 10 médias (3 ou 4 frases) e umas 5 um pouco mais difíceis (4 ou 5 frases, juntando duas informações).
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Cada questão é um objeto assim:
+
+[
+  {
+    "id": 1,
+    "textoBase": "Lia acordou cedo. Calçou as botas e pegou o guarda-chuva antes de sair.",
+    "enunciado": "Qual pista do texto mostra que estava chovendo?",
+    "opcoes": [
+      "Ela pegou o guarda-chuva.",
+      "Ela acordou bem cedo.",
+      "Ela saiu sem as botas."
+    ],
+    "correta": 0,
+    "explicacao": "Quem pega guarda-chuva espera chuva. Acordar cedo não tem a ver com o tempo.",
+    "tiposErradas": ["trecho", "contrario"]
+  }
+]
+
+- "id": número de 1 em diante.
+- "textoBase": texto curto (2 a 5 frases) que a criança lê. Pode faltar só se o enunciado já trouxer tudo.
+- "enunciado": a pergunta, curta e clara.
+- "opcoes": exatamente 3 opções.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira). Varie a posição.
+- "explicacao": 1 ou 2 frases simples dizendo por que a certa está certa.
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem (lista abaixo).
+
+## Regras da resposta certa
+
+- Curta: no máximo 45 letras no 2º ano e 60 no 3º ano.
+- Quando a pergunta fala em "pista" ou "segundo o texto", a certa usa palavras do próprio texto
+  (no máximo 1 palavra nova).
+- Só uma opção pode estar certa.
+
+## Regras das respostas erradas
+
+- Cada errada tem quase o mesmo tamanho da certa (nem muito menor, nem muito maior).
+- Mesmo jeito de frase da certa: se a certa começa com "Porque" ou "Para", as erradas também.
+- A errada nunca pode ser verdade pelo texto.
+- Nada de opção absurda que a criança descarta sem ler (lua, neve, dinossauro, foguete, mágica...).
+- As duas erradas de uma questão são de tipos DIFERENTES. Tipos aceitos:
+  - 2º e 3º ano:
+    - "trecho": outra informação verdadeira do texto, mas que não responde à pergunta.
+    - "contrario": diz o contrário do que o texto conta.
+    - "troca": troca o personagem, o objeto, o lugar ou o momento.
+    - "inventado": coisa possível no dia a dia, mas que o texto não conta.
+  - Só no 3º ano, também:
+    - "parcial": só uma parte da resposta, ou uma parte certa junto com uma errada.
+    - "exagero": generaliza ou exagera (sempre, nunca, todos, nenhum).
+
+## Cuidados de escrita
+
+- Português do Brasil, frases curtas, palavras do dia a dia de uma criança.
+- Não use o caractere "|" em nenhum lugar.
+- Nenhuma opção ou explicação pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Situações de casa, escola, família, bichos e brincadeiras; nada assustador ou triste demais.
+
+Atenção: todas as 25 questões são deste tema (BNCC EF35LP04).
+Não repita nem copie estas, que já existem no app:
+- João pegou o guarda-chuva antes de sair. O que provavelmente vai acontecer? → Vai chover
+- Marina vestiu casaco e gorro. Está fazendo o quê? → Frio
+- Bia vestiu biquíni e pegou a canga. Onde ela vai? → Para a praia
+- Pedro pegou o livro e se sentou na poltrona. O que ele vai fazer? → Ler
+- Mariana colocou o casaco e o gorro para sair. Como está o tempo? → Está frio
+- Pedro escovou os dentes e vestiu o pijama. O que ele vai fazer agora? → Dormir
+- A vovó pegou a farinha, os ovos e o açúcar. O que ela vai fazer? → Um bolo
+- O cachorro balançava o rabo e pulava quando viu o dono. Como ele estava? → Feliz
+- Ana chorou muito porque o balão estourou. Como Ana ficou? → Triste
+- As ruas estavam molhadas e cheias de poças. O que aconteceu antes? → Choveu
+- Joana bocejou, esfregou os olhos e se espreguiçou. O que ela acabou de fazer? → Acordou
+- Tito sentou à mesa e pegou o garfo e a faca. O que ele vai fazer? → Comer
+- O sino tocou e os alunos saíram correndo da sala. O que aconteceu? → Acabou a aula
+- Rui pegou a pá e o balde e foi para a areia. O que ele vai fazer? → Fazer um castelo de areia
+- Leia: "Os dois sentaram na varanda com um lanche quentinho." A palavra "quentinho" dá a id → conforto e carinho
+- Leia: "Rafael viu um pacote de pão rasgado e avisou Seu Antônio." Qual pista mostra a atit → Avisou Seu Antônio sobre o pacote rasgad
+- Leia: "O sol deixou o pátio quente. O grupo foi para as mangueiras, onde havia sombra." Qu → Porque o pátio estava quente e lá havia 
+- Leia: "Acabou a luz da casa. Sofia abriu as janelas e chamou a irmã para ler histórias." Q → Abriu as janelas e leu histórias com a i
