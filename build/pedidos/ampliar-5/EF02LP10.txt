@@ -1,0 +1,26 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-5/EF02LP10.json por build/importar-lp.js (25 itens)
+escolha | Qual palavra tem o mesmo sentido (sinônimo) de 'começar'? | *iniciar | terminar | parar | Iniciar significa o mesmo que começar. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário (antônimo) de 'molhado'? | úmido | *seco | gelado | O contrário de estar molhado é estar seco. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra tem o mesmo sentido de 'enorme'? | minúsculo | curto | *gigante | Gigante e enorme significam algo muito grande. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'abrir'? | *fechar | destrancar | puxar | Fechar é o antônimo (sentido contrário) de abrir. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Na frase 'O cachorro é muito valente.', qual palavra pode substituir 'valente' sem mudar o sentido? | medroso | *corajoso | preguiçoso | Valente e corajoso são sinônimos. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'leve'? | fino | macio | *pesado | O contrário de algo leve é algo pesado. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra significa o mesmo que 'achar'? | *encontrar | perder | esconder | Achar e encontrar têm o mesmo sentido. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'acordar'? | levantar | *dormir | pular | Dormir é o contrário de acordar. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra tem o mesmo sentido de 'calmo'? | agitado | bravo | *tranquilo | Calmo e tranquilo são palavras sinônimas. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'longe'? | *perto | distante | lá | O contrário de estar longe é estar perto. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Na frase 'A menina ajudou a amiga.', qual palavra tem o mesmo sentido de 'ajudou'? | atrapalhou | *auxiliou | deixou | Auxiliar significa o mesmo que ajudar. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'duro'? | firme | forte | *mole | Mole é o antônimo (contrário) de duro. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra tem o mesmo sentido de 'cheiroso'? | *perfumado | fedido | sujo | Cheiroso e perfumado têm o mesmo significado. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'subir'? | escalar | *descer | voar | Descer é o contrário de subir. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra significa o mesmo que 'pular'? | sentar | andar | *saltar | Pular e saltar são sinônimos. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'novo'? | *velho | limpo | moderno | O contrário de novo é velho (ou antigo). | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Na frase 'O quarto está limpo.', qual palavra tem o mesmo sentido de 'limpo'? | bagunçado | *asseado | sujo | Asseado significa limpo, bem cuidado. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'forte'? | valente | duro | *fraco | Fraco é o contrário de forte. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra tem o mesmo sentido de 'escutar'? | *ouvir | falar | gritar | Escutar e ouvir têm o mesmo sentido. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'ganhar'? | vencer | *perder | receber | Perder é o contrário de ganhar. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra tem o mesmo sentido de 'saboroso'? | azedo | ruim | *gostoso | Saboroso e gostoso são sinônimos. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'cedo'? | *tarde | logo | agora | Tarde é o contrário de cedo. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual par de palavras mostra dois antônimos (sentidos contrários)? | alegre e feliz | *rir e chorar | pular e saltar | Rir e chorar têm sentidos contrários, por isso são antônimos. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra tem o mesmo sentido de 'enxergar'? | fechar | esconder | *ver | Enxergar e ver têm o mesmo significado. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'entrar'? | *sair | chegar | ficar | Sair é o antônimo (contrário) de entrar. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10

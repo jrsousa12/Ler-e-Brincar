@@ -1,0 +1,427 @@
+[
+ {
+  "id": 1,
+  "enunciado": "Qual é o dobro de 3?",
+  "opcoes": [
+   "6",
+   "5",
+   "9"
+  ],
+  "correta": 0,
+  "explicacao": "O dobro é duas vezes o número: 3 + 3 = 6.",
+  "bncc": "EF02MA08",
+  "emoji": "✌️",
+  "tiposErradas": [
+   "um_a_menos",
+   "trocou_ideia"
+  ]
+ },
+ {
+  "id": 2,
+  "enunciado": "Qual é a metade de 10?",
+  "opcoes": [
+   "10",
+   "5",
+   "4"
+  ],
+  "correta": 1,
+  "explicacao": "A metade de 10 é 5, pois 5 + 5 = 10.",
+  "bncc": "EF02MA08",
+  "emoji": "🖐️",
+  "tiposErradas": [
+   "trocou_ideia",
+   "um_a_menos"
+  ]
+ },
+ {
+  "id": 3,
+  "enunciado": "Lucas tem 7 figurinhas e seu irmão tem o dobro. Quantas figurinhas o irmão tem?",
+  "opcoes": [
+   "9",
+   "12",
+   "14"
+  ],
+  "correta": 2,
+  "explicacao": "O dobro de 7 é 7 + 7 = 14 figurinhas.",
+  "bncc": "EF02MA08",
+  "emoji": "🃏",
+  "tiposErradas": [
+   "trocou_por_soma",
+   "perto"
+  ]
+ },
+ {
+  "id": 4,
+  "enunciado": "Vovó fez 12 biscoitos e guardou a metade no pote. Quantos biscoitos ela guardou?",
+  "opcoes": [
+   "6",
+   "12",
+   "4"
+  ],
+  "correta": 0,
+  "explicacao": "A metade de 12 é 6, pois 6 + 6 = 12.",
+  "bncc": "EF02MA08",
+  "emoji": "🍪",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 5,
+  "enunciado": "Qual é o dobro de 9?",
+  "opcoes": [
+   "11",
+   "18",
+   "16"
+  ],
+  "correta": 1,
+  "explicacao": "O dobro de 9 é 9 + 9 = 18.",
+  "bncc": "EF02MA08",
+  "emoji": "🔢",
+  "tiposErradas": [
+   "trocou_por_soma",
+   "perto"
+  ]
+ },
+ {
+  "id": 6,
+  "enunciado": "Qual é a metade de 6?",
+  "opcoes": [
+   "12",
+   "2",
+   "3"
+  ],
+  "correta": 2,
+  "explicacao": "A metade de 6 é 3, porque 3 + 3 = 6.",
+  "bncc": "EF02MA08",
+  "emoji": "🍎",
+  "tiposErradas": [
+   "trocou_ideia",
+   "um_a_menos"
+  ]
+ },
+ {
+  "id": 7,
+  "enunciado": "Ana colheu 10 flores e Bia colheu o dobro. Quantas flores Bia colheu?",
+  "opcoes": [
+   "20",
+   "10",
+   "12"
+  ],
+  "correta": 0,
+  "explicacao": "O dobro de 10 é 10 + 10 = 20 flores.",
+  "bncc": "EF02MA08",
+  "emoji": "🌸",
+  "tiposErradas": [
+   "trocou_ideia",
+   "trocou_por_soma"
+  ]
+ },
+ {
+  "id": 8,
+  "enunciado": "Em uma caixa havia 16 lápis. Pedro usou a metade. Quantos lápis ele usou?",
+  "opcoes": [
+   "16",
+   "8",
+   "6"
+  ],
+  "correta": 1,
+  "explicacao": "A metade de 16 é 8, pois 8 + 8 = 16.",
+  "bncc": "EF02MA08",
+  "emoji": "✏️",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 9,
+  "enunciado": "Qual é o dobro de 8?",
+  "opcoes": [
+   "8",
+   "10",
+   "16"
+  ],
+  "correta": 2,
+  "explicacao": "O dobro de 8 é 8 + 8 = 16.",
+  "bncc": "EF02MA08",
+  "emoji": "🎲",
+  "tiposErradas": [
+   "trocou_ideia",
+   "trocou_por_soma"
+  ]
+ },
+ {
+  "id": 10,
+  "enunciado": "Qual é a metade de 20?",
+  "opcoes": [
+   "10",
+   "20",
+   "15"
+  ],
+  "correta": 0,
+  "explicacao": "A metade de 20 é 10, pois 10 + 10 = 20.",
+  "bncc": "EF02MA08",
+  "emoji": "🔟",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 11,
+  "enunciado": "Um cesto tem 14 laranjas. A metade delas está madura. Quantas laranjas estão maduras?",
+  "opcoes": [
+   "14",
+   "7",
+   "5"
+  ],
+  "correta": 1,
+  "explicacao": "A metade de 14 é 7, pois 7 + 7 = 14.",
+  "bncc": "EF02MA08",
+  "emoji": "🍊",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 12,
+  "enunciado": "Qual é o dobro de 11?",
+  "opcoes": [
+   "13",
+   "20",
+   "22"
+  ],
+  "correta": 2,
+  "explicacao": "O dobro de 11 é 11 + 11 = 22.",
+  "bncc": "EF02MA08",
+  "emoji": "🎈",
+  "tiposErradas": [
+   "trocou_por_soma",
+   "perto"
+  ]
+ },
+ {
+  "id": 13,
+  "enunciado": "Qual é a metade de 4?",
+  "opcoes": [
+   "2",
+   "8",
+   "1"
+  ],
+  "correta": 0,
+  "explicacao": "A metade de 4 é 2, pois 2 + 2 = 4.",
+  "bncc": "EF02MA08",
+  "emoji": "🍓",
+  "tiposErradas": [
+   "trocou_ideia",
+   "um_a_menos"
+  ]
+ },
+ {
+  "id": 14,
+  "enunciado": "Caio tem 15 anos e seu primo tem o dobro da idade dele. Quantos anos o primo tem?",
+  "opcoes": [
+   "17",
+   "30",
+   "25"
+  ],
+  "correta": 1,
+  "explicacao": "O dobro de 15 é 15 + 15 = 30 anos.",
+  "bncc": "EF02MA08",
+  "emoji": "🎂",
+  "tiposErradas": [
+   "trocou_por_soma",
+   "perto"
+  ]
+ },
+ {
+  "id": 15,
+  "enunciado": "Qual é a metade de 18?",
+  "opcoes": [
+   "18",
+   "8",
+   "9"
+  ],
+  "correta": 2,
+  "explicacao": "A metade de 18 é 9, pois 9 + 9 = 18.",
+  "bncc": "EF02MA08",
+  "emoji": "🌟",
+  "tiposErradas": [
+   "trocou_ideia",
+   "um_a_menos"
+  ]
+ },
+ {
+  "id": 16,
+  "enunciado": "Qual é o dobro de 12?",
+  "opcoes": [
+   "24",
+   "14",
+   "26"
+  ],
+  "correta": 0,
+  "explicacao": "O dobro de 12 é 12 + 12 = 24.",
+  "bncc": "EF02MA08",
+  "emoji": "🚗",
+  "tiposErradas": [
+   "trocou_por_soma",
+   "perto"
+  ]
+ },
+ {
+  "id": 17,
+  "enunciado": "Na sala há 30 cadeiras. A metade delas está ocupada. Quantas cadeiras estão ocupadas?",
+  "opcoes": [
+   "16",
+   "15",
+   "20"
+  ],
+  "correta": 1,
+  "explicacao": "A metade de 30 é 15, pois 15 + 15 = 30.",
+  "bncc": "EF02MA08",
+  "emoji": "🪑",
+  "tiposErradas": [
+   "um_a_mais",
+   "perto"
+  ]
+ },
+ {
+  "id": 18,
+  "enunciado": "Qual é o dobro de 20?",
+  "opcoes": [
+   "30",
+   "36",
+   "40"
+  ],
+  "correta": 2,
+  "explicacao": "O dobro de 20 é 20 + 20 = 40.",
+  "bncc": "EF02MA08",
+  "emoji": "📚",
+  "tiposErradas": [
+   "dez_a_menos",
+   "perto"
+  ]
+ },
+ {
+  "id": 19,
+  "enunciado": "Qual é a metade de 2?",
+  "opcoes": [
+   "1",
+   "4",
+   "0"
+  ],
+  "correta": 0,
+  "explicacao": "A metade de 2 é 1, pois 1 + 1 = 2.",
+  "bncc": "EF02MA08",
+  "emoji": "🍒",
+  "tiposErradas": [
+   "trocou_ideia",
+   "um_a_menos"
+  ]
+ },
+ {
+  "id": 20,
+  "enunciado": "Julia fez 25 pontos no jogo e Mariana fez o dobro. Quantos pontos Mariana fez?",
+  "opcoes": [
+   "27",
+   "50",
+   "40"
+  ],
+  "correta": 1,
+  "explicacao": "O dobro de 25 é 25 + 25 = 50 pontos.",
+  "bncc": "EF02MA08",
+  "emoji": "🏆",
+  "tiposErradas": [
+   "trocou_por_soma",
+   "dez_a_menos"
+  ]
+ },
+ {
+  "id": 21,
+  "enunciado": "Qual é a metade de 40?",
+  "opcoes": [
+   "30",
+   "18",
+   "20"
+  ],
+  "correta": 2,
+  "explicacao": "A metade de 40 é 20, pois 20 + 20 = 40.",
+  "bncc": "EF02MA08",
+  "emoji": "⚽",
+  "tiposErradas": [
+   "dez_a_mais",
+   "perto"
+  ]
+ },
+ {
+  "id": 22,
+  "enunciado": "Qual é o dobro de 30?",
+  "opcoes": [
+   "60",
+   "50",
+   "62"
+  ],
+  "correta": 0,
+  "explicacao": "O dobro de 30 é 30 + 30 = 60.",
+  "bncc": "EF02MA08",
+  "emoji": "🐢",
+  "tiposErradas": [
+   "dez_a_menos",
+   "perto"
+  ]
+ },
+ {
+  "id": 23,
+  "enunciado": "Qual é a metade de 24?",
+  "opcoes": [
+   "13",
+   "12",
+   "10"
+  ],
+  "correta": 1,
+  "explicacao": "A metade de 24 é 12, pois 12 + 12 = 24.",
+  "bncc": "EF02MA08",
+  "emoji": "🧁",
+  "tiposErradas": [
+   "um_a_mais",
+   "perto"
+  ]
+ },
+ {
+  "id": 24,
+  "enunciado": "Para achar o dobro de um número, o que devemos fazer?",
+  "opcoes": [
+   "Tirar 2 dele",
+   "Somar 2 a ele",
+   "Somar o número com ele mesmo"
+  ],
+  "correta": 2,
+  "explicacao": "Somar o número com ele mesmo é o jeito de achar o dobro: é repetir o número duas vezes.",
+  "bncc": "EF02MA08",
+  "emoji": "💡",
+  "tiposErradas": [
+   "trocou_por_subtracao",
+   "trocou_por_soma"
+  ]
+ },
+ {
+  "id": 25,
+  "enunciado": "Qual é o dobro de 50?",
+  "opcoes": [
+   "100",
+   "90",
+   "98"
+  ],
+  "correta": 0,
+  "explicacao": "O dobro de 50 é 50 + 50 = 100.",
+  "bncc": "EF02MA08",
+  "emoji": "💯",
+  "tiposErradas": [
+   "dez_a_menos",
+   "perto"
+  ]
+ }
+]

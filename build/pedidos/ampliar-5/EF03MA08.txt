@@ -1,0 +1,26 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-5/EF03MA08.json por build/importar-mat.js (25 itens)
+16 / 2 | 🍎 | Mamãe repartiu 16 maçãs igualmente entre 2 cestas. Quantas maçãs ficaram em cada cesta? | Ficaram 8 maçãs em cada cesta.
+21 / 3 | ✏️ | A professora dividiu 21 lápis igualmente entre 3 alunos. Quantos lápis cada aluno ganhou? | Cada aluno ganhou 7 lápis.
+24 / 4 | 🍪 | Vovó repartiu 24 biscoitos em 4 pratos iguais. Quantos biscoitos ela colocou em cada prato? | Ela colocou 6 biscoitos em cada prato.
+25 / 5 | 🃏 | Pedro dividiu 25 figurinhas igualmente entre 5 amigos. Quantas figurinhas cada amigo recebeu? | Cada amigo recebeu 5 figurinhas.
+18 / 2 | 🍓 | Lucas repartiu 18 morangos igualmente em 2 tigelas. Quantos morangos ficaram em cada tigela? | Ficaram 9 morangos em cada tigela.
+24 / 3 | 🚗 | Caio guardou 24 carrinhos divididos igualmente em 3 caixas. Quantos carrinhos ficaram em cada caixa? | Ficaram 8 carrinhos em cada caixa.
+28 / 4 | 🌸 | Ana repartiu 28 flores igualmente entre 4 vasos. Quantas flores foram colocadas em cada vaso? | Foram colocadas 7 flores em cada vaso.
+30 / 5 | 🎈 | Na festa havia 30 balões divididos igualmente em 5 mesas. Quantos balões ficaram em cada mesa? | Ficaram 6 balões em cada mesa.
+18 / 6 | 🥚 | Tia Clara repartiu 18 ovos igualmente entre 6 receitas de bolo. Quantos ovos usou em cada receita? | Ela usou 3 ovos em cada receita.
+20 / 2 | 📚 | Bia organizou 20 livros igualmente em 2 prateleiras. Quantos livros ficaram em cada prateleira? | Ficaram 10 livros em cada prateleira.
+27 / 3 | 🍊 | O feirante dividiu 27 laranjas igualmente em 3 sacolas. Quantas laranjas colocou em cada sacola? | Ele colocou 9 laranjas em cada sacola.
+32 / 4 | 🧱 | Davi repartiu 32 blocos de montar igualmente entre 4 crianças. Quantos blocos cada criança recebeu? | Cada criança recebeu 8 blocos.
+35 / 5 | ⭐ | Sofia colou 35 adesivos divididos igualmente em 5 páginas do caderno. Quantos colou em cada página? | Ela colou 7 adesivos em cada página.
+24 / 6 | 🧁 | Papai repartiu 24 bolinhos igualmente entre 6 bandejas. Quantos bolinhos ficaram em cada bandeja? | Ficaram 4 bolinhos em cada bandeja.
+21 / 7 | 🐟 | O dono da loja dividiu 21 peixinhos igualmente em 7 aquários. Quantos peixinhos ficaram em cada um? | Ficaram 3 peixinhos em cada aquário.
+30 / 3 | 🍬 | Júlia repartiu 30 balas igualmente entre 3 amigas. Quantas balas cada amiga ganhou? | Cada amiga ganhou 10 balas.
+36 / 4 | 🖍️ | A escola dividiu 36 giz de cera igualmente em 4 estojos. Quantos giz ficaram em cada estojo? | Ficaram 9 giz de cera em cada estojo.
+40 / 5 | ⚽ | O professor repartiu 40 bolas igualmente entre 5 turmas. Quantas bolas cada turma recebeu? | Cada turma recebeu 8 bolas.
+30 / 6 | 🍌 | O macaco dividiu 30 bananas igualmente em 6 cachos. Quantas bananas ficaram em cada cacho? | Ficaram 5 bananas em cada cacho.
+28 / 7 | 🐚 | Mariana repartiu 28 conchinhas igualmente entre 7 potinhos. Quantas conchinhas colocou em cada um? | Ela colocou 4 conchinhas em cada potinho.
+24 / 8 | 🥕 | O fazendeiro dividiu 24 cenouras igualmente entre 8 coelhos. Quantas cenouras cada coelho ganhou? | Cada coelho ganhou 3 cenouras.
+45 / 5 | 🌳 | No parque foram plantadas 45 mudas divididas igualmente em 5 fileiras. Quantas mudas há em cada fila? | Há 9 mudas em cada fileira.
+36 / 6 | 🎲 | Havia 36 jogadores divididos igualmente em 6 times. Quantos jogadores ficaram em cada time? | Ficaram 6 jogadores em cada time.
+50 / 5 | 🔵 | Beto repartiu 50 tampinhas igualmente em 5 saquinhos. Quantas tampinhas colocou em cada saquinho? | Ele colocou 10 tampinhas em cada saquinho.
+? O que significa dividir uma quantidade em partes iguais? | *Repartir para que todos recebam a mesma quantidade | Juntar tudo em um único monte maior | Dar tudo para apenas uma pessoa | Dividir em partes iguais é repartir para que todos recebam a mesma quantidade: cada grupo fica com o mesmo tanto. | bncc=EF03MA08 | emoji=➗

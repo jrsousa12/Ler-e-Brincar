@@ -1,0 +1,25 @@
+Corrija só estas questões, sem mudar as outras, e mande o lote inteiro de novo, em JSON, no mesmo formato:
+
+Questão 1:
+  - a explicação deve dizer a resposta certa (Quilograma (kg))
+
+Questão 3:
+  - a explicação deve dizer a resposta certa (Um passarinho)
+
+Questão 5:
+  - a explicação deve dizer a resposta certa (Uma caixa-d'água)
+
+Questão 8:
+  - a explicação deve dizer a resposta certa (10 gramas)
+
+Questão 10:
+  - a explicação deve dizer a resposta certa (Uma geladeira)
+
+Questão 12:
+  - a explicação deve dizer a resposta certa (Os dois têm o mesmo peso)
+
+Questão 15:
+  - a explicação deve dizer a resposta certa (Uma tampa de garrafa)
+
+Questão 16:
+  - a explicação deve dizer a resposta certa (Um pacote de 5 quilos)

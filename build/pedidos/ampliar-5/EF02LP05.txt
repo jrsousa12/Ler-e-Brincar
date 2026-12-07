@@ -1,0 +1,26 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-5/EF02LP05.json por build/importar-lp.js (25 itens)
+escolha | Qual palavra está escrita do jeito certo? | *tampa | tanpa | tapa | Antes da letra P usamos M: tam-pa. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'O ca___po de futebol está verdinho.' | n | *m | nh | Antes de P e B escrevemos sempre M: cam-po. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual é o jeito certo de escrever a fruta que tem caroço grande? | mamga | maga | *manga | Antes da letra G usamos N: man-ga. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual palavra precisa de til (~) para ficar certa? | *coração | coracao | coracaõ | O til (~) fica em cima da vogal A: co-ra-ção. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a frase com a palavra escrita corretamente: 'A ___ ajuda a apagar o erro.' | borracha | *bambolê | banbolê | Bambolê tem M antes do B: bam-bo-lê. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual é o jeito certo de escrever o nome do bicho grandão com tromba? | elefamte | elefate | *elefante | Antes da letra T usamos N: e-le-fan-te. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual palavra está escrita corretamente? | *pomba | ponba | poba | Antes de B usamos M: pom-ba. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a frase: 'Mamãe fez ___ doce para o café da manhã.' | pao | *pão | paõ | Pão leva til (~) em cima da letra A. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual é o jeito certo de escrever? | demte | dete | *dente | Antes da letra T usamos N: den-te. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual palavra usa M antes de P? | *limpo | lindo | lenço | Limpo tem M antes do P (lim-po). Lindo e lenço usam N. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a palavra: 'O ___ subiu bem alto no céu da festa.' | balao | *balão | balaõ | Balão leva til (~) em cima do A: ba-lão. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual é o jeito certo de escrever o nome do brinquedo que roda? | piao | piaõ | *pião | Pião se escreve com til (~) no A: pi-ão. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual palavra está escrita corretamente? | *tambor | tanbor | tabor | Antes da letra B usamos M: tam-bor. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a frase: 'A formiga carregou uma ___ bem pesada.' | fôlha | *semente | semete | Semente usa N antes do T: se-men-te. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual é o jeito certo de escrever o nome da fruta redonda e doce? | melamcia | melacia | *melancia | Antes da letra C usamos N: me-lan-ci-a. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual palavra tem o til (~) no lugar certo? | *maçã | maça | mãça | Maçã tem cedilha no C e til (~) no último A: ma-çã. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete com a palavra escrita corretamente: 'O ___ do carro apitou na rua.' | canpainha | *caminhão | caminhao | Caminhão tem NH e til (~) no A: ca-mi-nhão. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual é o jeito certo de escrever? | *nuvem | nuven | nuvei | Nuvem termina com a letra M: nu-vem. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'Eu gosto de brincar no ca___to da sala.' | m | *n | nh | Antes da letra T usamos N: can-to. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual palavra está escrita do jeito certo? | enpada | epada | *empada | Antes da letra P usamos M: em-pa-da. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual palavra precisa de N antes da letra D? | *mundo | mumdo | mudo | Mundo se escreve com N antes do D: mun-do. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a frase: 'Minha ___ mora naquela casa azul.' | irma | *irmã | irmãn | Irmã leva til (~) no A final e não tem N depois: ir-mã. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual é o jeito certo de escrever? | *sombra | sonbra | sobra | Antes da letra B usamos M: som-bra. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual palavra está escrita corretamente? | limao | *limão | limaõ | Limão leva til (~) em cima do A: li-mão. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a frase: 'O ___ está muito forte hoje.' | vemto | veto | *vento | Antes da letra T usamos N: ven-to. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05

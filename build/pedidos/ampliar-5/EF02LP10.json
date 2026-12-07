@@ -1,0 +1,377 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual palavra tem o mesmo sentido (sinônimo) de 'começar'?",
+    "opcoes": [
+      "iniciar",
+      "terminar",
+      "parar"
+    ],
+    "correta": 0,
+    "explicacao": "Iniciar significa o mesmo que começar.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Qual é o contrário (antônimo) de 'molhado'?",
+    "opcoes": [
+      "úmido",
+      "seco",
+      "gelado"
+    ],
+    "correta": 1,
+    "explicacao": "O contrário de estar molhado é estar seco.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Qual palavra tem o mesmo sentido de 'enorme'?",
+    "opcoes": [
+      "minúsculo",
+      "curto",
+      "gigante"
+    ],
+    "correta": 2,
+    "explicacao": "Gigante e enorme significam algo muito grande.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual é o contrário de 'abrir'?",
+    "opcoes": [
+      "fechar",
+      "destrancar",
+      "puxar"
+    ],
+    "correta": 0,
+    "explicacao": "Fechar é o antônimo (sentido contrário) de abrir.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Na frase 'O cachorro é muito valente.', qual palavra pode substituir 'valente' sem mudar o sentido?",
+    "opcoes": [
+      "medroso",
+      "corajoso",
+      "preguiçoso"
+    ],
+    "correta": 1,
+    "explicacao": "Valente e corajoso são sinônimos.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Qual é o contrário de 'leve'?",
+    "opcoes": [
+      "fino",
+      "macio",
+      "pesado"
+    ],
+    "correta": 2,
+    "explicacao": "O contrário de algo leve é algo pesado.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual palavra significa o mesmo que 'achar'?",
+    "opcoes": [
+      "encontrar",
+      "perder",
+      "esconder"
+    ],
+    "correta": 0,
+    "explicacao": "Achar e encontrar têm o mesmo sentido.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual é o contrário de 'acordar'?",
+    "opcoes": [
+      "levantar",
+      "dormir",
+      "pular"
+    ],
+    "correta": 1,
+    "explicacao": "Dormir é o contrário de acordar.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Qual palavra tem o mesmo sentido de 'calmo'?",
+    "opcoes": [
+      "agitado",
+      "bravo",
+      "tranquilo"
+    ],
+    "correta": 2,
+    "explicacao": "Calmo e tranquilo são palavras sinônimas.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual é o contrário de 'longe'?",
+    "opcoes": [
+      "perto",
+      "distante",
+      "lá"
+    ],
+    "correta": 0,
+    "explicacao": "O contrário de estar longe é estar perto.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Na frase 'A menina ajudou a amiga.', qual palavra tem o mesmo sentido de 'ajudou'?",
+    "opcoes": [
+      "atrapalhou",
+      "auxiliou",
+      "deixou"
+    ],
+    "correta": 1,
+    "explicacao": "Auxiliar significa o mesmo que ajudar.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Qual é o contrário de 'duro'?",
+    "opcoes": [
+      "firme",
+      "forte",
+      "mole"
+    ],
+    "correta": 2,
+    "explicacao": "Mole é o antônimo (contrário) de duro.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual palavra tem o mesmo sentido de 'cheiroso'?",
+    "opcoes": [
+      "perfumado",
+      "fedido",
+      "sujo"
+    ],
+    "correta": 0,
+    "explicacao": "Cheiroso e perfumado têm o mesmo significado.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Qual é o contrário de 'subir'?",
+    "opcoes": [
+      "escalar",
+      "descer",
+      "voar"
+    ],
+    "correta": 1,
+    "explicacao": "Descer é o contrário de subir.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Qual palavra significa o mesmo que 'pular'?",
+    "opcoes": [
+      "sentar",
+      "andar",
+      "saltar"
+    ],
+    "correta": 2,
+    "explicacao": "Pular e saltar são sinônimos.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Qual é o contrário de 'novo'?",
+    "opcoes": [
+      "velho",
+      "limpo",
+      "moderno"
+    ],
+    "correta": 0,
+    "explicacao": "O contrário de novo é velho (ou antigo).",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Na frase 'O quarto está limpo.', qual palavra tem o mesmo sentido de 'limpo'?",
+    "opcoes": [
+      "bagunçado",
+      "asseado",
+      "sujo"
+    ],
+    "correta": 1,
+    "explicacao": "Asseado significa limpo, bem cuidado.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Qual é o contrário de 'forte'?",
+    "opcoes": [
+      "valente",
+      "duro",
+      "fraco"
+    ],
+    "correta": 2,
+    "explicacao": "Fraco é o contrário de forte.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual palavra tem o mesmo sentido de 'escutar'?",
+    "opcoes": [
+      "ouvir",
+      "falar",
+      "gritar"
+    ],
+    "correta": 0,
+    "explicacao": "Escutar e ouvir têm o mesmo sentido.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Qual é o contrário de 'ganhar'?",
+    "opcoes": [
+      "vencer",
+      "perder",
+      "receber"
+    ],
+    "correta": 1,
+    "explicacao": "Perder é o contrário de ganhar.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual palavra tem o mesmo sentido de 'saboroso'?",
+    "opcoes": [
+      "azedo",
+      "ruim",
+      "gostoso"
+    ],
+    "correta": 2,
+    "explicacao": "Saboroso e gostoso são sinônimos.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Qual é o contrário de 'cedo'?",
+    "opcoes": [
+      "tarde",
+      "logo",
+      "agora"
+    ],
+    "correta": 0,
+    "explicacao": "Tarde é o contrário de cedo.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Qual par de palavras mostra dois antônimos (sentidos contrários)?",
+    "opcoes": [
+      "alegre e feliz",
+      "rir e chorar",
+      "pular e saltar"
+    ],
+    "correta": 1,
+    "explicacao": "Rir e chorar têm sentidos contrários, por isso são antônimos.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Qual palavra tem o mesmo sentido de 'enxergar'?",
+    "opcoes": [
+      "fechar",
+      "esconder",
+      "ver"
+    ],
+    "correta": 2,
+    "explicacao": "Enxergar e ver têm o mesmo significado.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual é o contrário de 'entrar'?",
+    "opcoes": [
+      "sair",
+      "chegar",
+      "ficar"
+    ],
+    "correta": 0,
+    "explicacao": "Sair é o antônimo (contrário) de entrar.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  }
+]

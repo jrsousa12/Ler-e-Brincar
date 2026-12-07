@@ -1,0 +1,377 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual palavra começa com a letra H, mesmo sem ter som?",
+    "opcoes": [
+      "hoje",
+      "ontem",
+      "agora"
+    ],
+    "correta": 0,
+    "explicacao": "Hoje se escreve com H no começo: ho-je.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Qual é o jeito certo de escrever a palavra?",
+    "opcoes": [
+      "omem",
+      "homem",
+      "homemh"
+    ],
+    "correta": 1,
+    "explicacao": "Homem começa com H e termina com M: ho-mem.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Complete a frase com a palavra escrita corretamente: 'Que ___ vai começar a aula?'",
+    "opcoes": [
+      "ora",
+      "horra",
+      "hora"
+    ],
+    "correta": 2,
+    "explicacao": "Hora (do relógio) se escreve com H inicial e um R só.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual bicho tem o nome escrito com H no início?",
+    "opcoes": [
+      "hipopótamo",
+      "elefante",
+      "girafa"
+    ],
+    "correta": 0,
+    "explicacao": "Hipopótamo começa com a letra H: hi-po-pó-ta-mo.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual é o jeito certo de escrever o lugar onde cuidam dos doentes?",
+    "opcoes": [
+      "ospital",
+      "hospital",
+      "hospitau"
+    ],
+    "correta": 1,
+    "explicacao": "Hospital começa com H e termina com L: hos-pi-tal.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Complete a frase: 'Vovô plantou alface e tomate na ___.'",
+    "opcoes": [
+      "orta",
+      "hôrta",
+      "horta"
+    ],
+    "correta": 2,
+    "explicacao": "Horta começa com H e não tem acento: hor-ta.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual palavra está escrita do jeito certo?",
+    "opcoes": [
+      "história",
+      "istória",
+      "histórea"
+    ],
+    "correta": 0,
+    "explicacao": "História começa com H e termina com IA: his-tó-ria.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual palavra completa a frase: 'O ___ salvou o gatinho na árvore.'?",
+    "opcoes": [
+      "erói",
+      "herói",
+      "heroí"
+    ],
+    "correta": 1,
+    "explicacao": "Herói começa com H e tem acento agudo no Ó: he-rói.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Qual destas palavras NÃO começa com a letra H?",
+    "opcoes": [
+      "hélice",
+      "hotel",
+      "escola"
+    ],
+    "correta": 2,
+    "explicacao": "Escola começa com E; hélice e hotel começam com H.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual é o jeito certo de escrever o nome da ave parecida com a águia?",
+    "opcoes": [
+      "harpia",
+      "arpia",
+      "harpía"
+    ],
+    "correta": 0,
+    "explicacao": "Harpia começa com H e não leva acento no I.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Complete a frase com a ortografia correta: 'Lavar as mãos faz parte da ___.'",
+    "opcoes": [
+      "igiene",
+      "higiene",
+      "higiêne"
+    ],
+    "correta": 1,
+    "explicacao": "Higiene começa com H e não tem acento: hi-gi-e-ne.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Qual palavra de grafia difícil está escrita corretamente?",
+    "opcoes": [
+      "passarinho",
+      "passariho",
+      "paçarinho"
+    ],
+    "correta": 0,
+    "explicacao": "Passarinho se escreve com SS e NH: pas-sa-ri-nho.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Escolha a forma certa da palavra com CH:",
+    "opcoes": [
+      "xocolate",
+      "chocolate",
+      "chocolati"
+    ],
+    "correta": 1,
+    "explicacao": "Chocolate se escreve com CH no início e termina com E.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": [
+      "abisurdo",
+      "absurdu",
+      "absurdo"
+    ],
+    "correta": 2,
+    "explicacao": "Absurdo tem B mudo (ab-sur-do) e termina com O.",
+    "tiposErradas": [
+      "sobra-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Complete a frase: 'O ___ do avião gira bem rápido.'",
+    "opcoes": [
+      "hélice",
+      "élice",
+      "helice"
+    ],
+    "correta": 0,
+    "explicacao": "Hélice começa com H e leva acento agudo no É: hé-li-ce.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Qual palavra está escrita corretamente?",
+    "opcoes": [
+      "palhaso",
+      "palhaço",
+      "paliasso"
+    ],
+    "correta": 1,
+    "explicacao": "Palhaço se escreve com LH e Ç: pa-lha-ço.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Qual é o jeito certo de escrever o dia de hoje quando falamos do dia seguinte?",
+    "opcoes": [
+      "amanha",
+      "amanhãn",
+      "amanhã"
+    ],
+    "correta": 2,
+    "explicacao": "Amanhã se escreve com NH e til (~) no último A.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Complete a frase: 'Nós ficamos hospedados em um ___ na praia.'",
+    "opcoes": [
+      "hotel",
+      "otel",
+      "hoteu"
+    ],
+    "correta": 0,
+    "explicacao": "Hotel começa com H e termina com L: ho-tel.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual palavra está escrita do jeito certo?",
+    "opcoes": [
+      "bisicleta",
+      "bicicleta",
+      "bicicreta"
+    ],
+    "correta": 1,
+    "explicacao": "Bicicleta se escreve com C antes do I e CL no final: bi-ci-cle-ta.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Qual é o jeito certo de escrever o nome do inseto que faz mel?",
+    "opcoes": [
+      "abela",
+      "abelia",
+      "abelha"
+    ],
+    "correta": 2,
+    "explicacao": "Abelha se escreve com LH: a-be-lha.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Complete a frase: 'Meu tio toca ___ muito bem.'",
+    "opcoes": [
+      "violão",
+      "violao",
+      "violaõ"
+    ],
+    "correta": 0,
+    "explicacao": "Violão recebe til (~) em cima do A: vi-o-lão.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Qual palavra começa com H e significa ter bom humor?",
+    "opcoes": [
+      "umor",
+      "humor",
+      "humôr"
+    ],
+    "correta": 1,
+    "explicacao": "Humor começa com H e não tem acento: hu-mor.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Qual é o jeito certo de escrever a palavra com X?",
+    "opcoes": [
+      "abacachi",
+      "abacaxí",
+      "abacaxi"
+    ],
+    "correta": 2,
+    "explicacao": "Abacaxi se escreve com X e não leva acento no final.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Escolha a palavra escrita corretamente:",
+    "opcoes": [
+      "tartaruga",
+      "tataruga",
+      "tartarruga"
+    ],
+    "correta": 0,
+    "explicacao": "Tartaruga tem R depois do A (tar) e um R só em ru: tar-ta-ru-ga.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Complete a frase: 'Preciso olhar o ___ das aulas de segunda-feira.'",
+    "opcoes": [
+      "orário",
+      "horário",
+      "horareo"
+    ],
+    "correta": 1,
+    "explicacao": "Horário vem de hora, por isso também começa com H: ho-rá-rio.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  }
+]

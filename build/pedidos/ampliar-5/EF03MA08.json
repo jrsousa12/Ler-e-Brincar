@@ -1,0 +1,211 @@
+[
+ {
+  "id": 1,
+  "conta": "16 / 2",
+  "resposta": 8,
+  "emoji": "🍎",
+  "enunciado": "Mamãe repartiu 16 maçãs igualmente entre 2 cestas. Quantas maçãs ficaram em cada cesta?",
+  "fraseFinal": "Ficaram 8 maçãs em cada cesta."
+ },
+ {
+  "id": 2,
+  "conta": "21 / 3",
+  "resposta": 7,
+  "emoji": "✏️",
+  "enunciado": "A professora dividiu 21 lápis igualmente entre 3 alunos. Quantos lápis cada aluno ganhou?",
+  "fraseFinal": "Cada aluno ganhou 7 lápis."
+ },
+ {
+  "id": 3,
+  "conta": "24 / 4",
+  "resposta": 6,
+  "emoji": "🍪",
+  "enunciado": "Vovó repartiu 24 biscoitos em 4 pratos iguais. Quantos biscoitos ela colocou em cada prato?",
+  "fraseFinal": "Ela colocou 6 biscoitos em cada prato."
+ },
+ {
+  "id": 4,
+  "conta": "25 / 5",
+  "resposta": 5,
+  "emoji": "🃏",
+  "enunciado": "Pedro dividiu 25 figurinhas igualmente entre 5 amigos. Quantas figurinhas cada amigo recebeu?",
+  "fraseFinal": "Cada amigo recebeu 5 figurinhas."
+ },
+ {
+  "id": 5,
+  "conta": "18 / 2",
+  "resposta": 9,
+  "emoji": "🍓",
+  "enunciado": "Lucas repartiu 18 morangos igualmente em 2 tigelas. Quantos morangos ficaram em cada tigela?",
+  "fraseFinal": "Ficaram 9 morangos em cada tigela."
+ },
+ {
+  "id": 6,
+  "conta": "24 / 3",
+  "resposta": 8,
+  "emoji": "🚗",
+  "enunciado": "Caio guardou 24 carrinhos divididos igualmente em 3 caixas. Quantos carrinhos ficaram em cada caixa?",
+  "fraseFinal": "Ficaram 8 carrinhos em cada caixa."
+ },
+ {
+  "id": 7,
+  "conta": "28 / 4",
+  "resposta": 7,
+  "emoji": "🌸",
+  "enunciado": "Ana repartiu 28 flores igualmente entre 4 vasos. Quantas flores foram colocadas em cada vaso?",
+  "fraseFinal": "Foram colocadas 7 flores em cada vaso."
+ },
+ {
+  "id": 8,
+  "conta": "30 / 5",
+  "resposta": 6,
+  "emoji": "🎈",
+  "enunciado": "Na festa havia 30 balões divididos igualmente em 5 mesas. Quantos balões ficaram em cada mesa?",
+  "fraseFinal": "Ficaram 6 balões em cada mesa."
+ },
+ {
+  "id": 9,
+  "conta": "18 / 6",
+  "resposta": 3,
+  "emoji": "🥚",
+  "enunciado": "Tia Clara repartiu 18 ovos igualmente entre 6 receitas de bolo. Quantos ovos usou em cada receita?",
+  "fraseFinal": "Ela usou 3 ovos em cada receita."
+ },
+ {
+  "id": 10,
+  "conta": "20 / 2",
+  "resposta": 10,
+  "emoji": "📚",
+  "enunciado": "Bia organizou 20 livros igualmente em 2 prateleiras. Quantos livros ficaram em cada prateleira?",
+  "fraseFinal": "Ficaram 10 livros em cada prateleira."
+ },
+ {
+  "id": 11,
+  "conta": "27 / 3",
+  "resposta": 9,
+  "emoji": "🍊",
+  "enunciado": "O feirante dividiu 27 laranjas igualmente em 3 sacolas. Quantas laranjas colocou em cada sacola?",
+  "fraseFinal": "Ele colocou 9 laranjas em cada sacola."
+ },
+ {
+  "id": 12,
+  "conta": "32 / 4",
+  "resposta": 8,
+  "emoji": "🧱",
+  "enunciado": "Davi repartiu 32 blocos de montar igualmente entre 4 crianças. Quantos blocos cada criança recebeu?",
+  "fraseFinal": "Cada criança recebeu 8 blocos."
+ },
+ {
+  "id": 13,
+  "conta": "35 / 5",
+  "resposta": 7,
+  "emoji": "⭐",
+  "enunciado": "Sofia colou 35 adesivos divididos igualmente em 5 páginas do caderno. Quantos colou em cada página?",
+  "fraseFinal": "Ela colou 7 adesivos em cada página."
+ },
+ {
+  "id": 14,
+  "conta": "24 / 6",
+  "resposta": 4,
+  "emoji": "🧁",
+  "enunciado": "Papai repartiu 24 bolinhos igualmente entre 6 bandejas. Quantos bolinhos ficaram em cada bandeja?",
+  "fraseFinal": "Ficaram 4 bolinhos em cada bandeja."
+ },
+ {
+  "id": 15,
+  "conta": "21 / 7",
+  "resposta": 3,
+  "emoji": "🐟",
+  "enunciado": "O dono da loja dividiu 21 peixinhos igualmente em 7 aquários. Quantos peixinhos ficaram em cada um?",
+  "fraseFinal": "Ficaram 3 peixinhos em cada aquário."
+ },
+ {
+  "id": 16,
+  "conta": "30 / 3",
+  "resposta": 10,
+  "emoji": "🍬",
+  "enunciado": "Júlia repartiu 30 balas igualmente entre 3 amigas. Quantas balas cada amiga ganhou?",
+  "fraseFinal": "Cada amiga ganhou 10 balas."
+ },
+ {
+  "id": 17,
+  "conta": "36 / 4",
+  "resposta": 9,
+  "emoji": "🖍️",
+  "enunciado": "A escola dividiu 36 giz de cera igualmente em 4 estojos. Quantos giz ficaram em cada estojo?",
+  "fraseFinal": "Ficaram 9 giz de cera em cada estojo."
+ },
+ {
+  "id": 18,
+  "conta": "40 / 5",
+  "resposta": 8,
+  "emoji": "⚽",
+  "enunciado": "O professor repartiu 40 bolas igualmente entre 5 turmas. Quantas bolas cada turma recebeu?",
+  "fraseFinal": "Cada turma recebeu 8 bolas."
+ },
+ {
+  "id": 19,
+  "conta": "30 / 6",
+  "resposta": 5,
+  "emoji": "🍌",
+  "enunciado": "O macaco dividiu 30 bananas igualmente em 6 cachos. Quantas bananas ficaram em cada cacho?",
+  "fraseFinal": "Ficaram 5 bananas em cada cacho."
+ },
+ {
+  "id": 20,
+  "conta": "28 / 7",
+  "resposta": 4,
+  "emoji": "🐚",
+  "enunciado": "Mariana repartiu 28 conchinhas igualmente entre 7 potinhos. Quantas conchinhas colocou em cada um?",
+  "fraseFinal": "Ela colocou 4 conchinhas em cada potinho."
+ },
+ {
+  "id": 21,
+  "conta": "24 / 8",
+  "resposta": 3,
+  "emoji": "🥕",
+  "enunciado": "O fazendeiro dividiu 24 cenouras igualmente entre 8 coelhos. Quantas cenouras cada coelho ganhou?",
+  "fraseFinal": "Cada coelho ganhou 3 cenouras."
+ },
+ {
+  "id": 22,
+  "conta": "45 / 5",
+  "resposta": 9,
+  "emoji": "🌳",
+  "enunciado": "No parque foram plantadas 45 mudas divididas igualmente em 5 fileiras. Quantas mudas há em cada fila?",
+  "fraseFinal": "Há 9 mudas em cada fileira."
+ },
+ {
+  "id": 23,
+  "conta": "36 / 6",
+  "resposta": 6,
+  "emoji": "🎲",
+  "enunciado": "Havia 36 jogadores divididos igualmente em 6 times. Quantos jogadores ficaram em cada time?",
+  "fraseFinal": "Ficaram 6 jogadores em cada time."
+ },
+ {
+  "id": 24,
+  "conta": "50 / 5",
+  "resposta": 10,
+  "emoji": "🔵",
+  "enunciado": "Beto repartiu 50 tampinhas igualmente em 5 saquinhos. Quantas tampinhas colocou em cada saquinho?",
+  "fraseFinal": "Ele colocou 10 tampinhas em cada saquinho."
+ },
+ {
+  "id": 25,
+  "enunciado": "O que significa dividir uma quantidade em partes iguais?",
+  "opcoes": [
+   "Repartir para que todos recebam a mesma quantidade",
+   "Juntar tudo em um único monte maior",
+   "Dar tudo para apenas uma pessoa"
+  ],
+  "correta": 0,
+  "explicacao": "Dividir em partes iguais é repartir para que todos recebam a mesma quantidade: cada grupo fica com o mesmo tanto.",
+  "bncc": "EF03MA08",
+  "emoji": "➗",
+  "tiposErradas": [
+   "trocou_por_soma",
+   "contrario"
+  ]
+ }
+]

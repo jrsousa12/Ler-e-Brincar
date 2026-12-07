@@ -1,0 +1,427 @@
+[
+ {
+  "id": 1,
+  "enunciado": "Qual unidade usamos para medir o peso de uma pessoa?",
+  "opcoes": [
+   "Quilograma (kg)",
+   "Litro (L)",
+   "Metro (m)"
+  ],
+  "correta": 0,
+  "explicacao": "O peso das pessoas é medido em Quilograma (kg).",
+  "bncc": "EF02MA17",
+  "emoji": "⚖️",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 2,
+  "enunciado": "Qual destes produtos compramos por litro no mercado?",
+  "opcoes": [
+   "Feijão",
+   "Suco de laranja",
+   "Banana"
+  ],
+  "correta": 1,
+  "explicacao": "Líquidos como o suco de laranja são medidos em litros.",
+  "bncc": "EF02MA17",
+  "emoji": "🧃",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 3,
+  "enunciado": "Qual destes animais é o mais leve?",
+  "opcoes": [
+   "Um cavalo",
+   "Um cachorro grande",
+   "Um passarinho"
+  ],
+  "correta": 2,
+  "explicacao": "Um passarinho é o mais leve: ele pesa muito menos que um cavalo ou um cachorro grande.",
+  "bncc": "EF02MA17",
+  "emoji": "🐦",
+  "tiposErradas": [
+   "contrario",
+   "trocou_ideia"
+  ]
+ },
+ {
+  "id": 4,
+  "enunciado": "Quantos gramas tem meio quilo (a metade de 1 quilo)?",
+  "opcoes": [
+   "500 gramas",
+   "100 gramas",
+   "200 gramas"
+  ],
+  "correta": 0,
+  "explicacao": "Como 1 quilo tem 1000 gramas, meio quilo tem a metade: 500 gramas.",
+  "bncc": "EF02MA17",
+  "emoji": "⚖️",
+  "tiposErradas": [
+   "perto",
+   "trocou_ideia"
+  ]
+ },
+ {
+  "id": 5,
+  "enunciado": "Qual recipiente cabe mais líquido?",
+  "opcoes": [
+   "Uma xícara de café",
+   "Uma caixa-d'água",
+   "Um copo de suco"
+  ],
+  "correta": 1,
+  "explicacao": "Uma caixa-d'água guarda centenas de litros, cabendo muito mais que um copo ou uma xícara.",
+  "bncc": "EF02MA17",
+  "emoji": "💧",
+  "tiposErradas": [
+   "contrario",
+   "trocou_ideia"
+  ]
+ },
+ {
+  "id": 6,
+  "enunciado": "Papai comprou 2 pacotes de açúcar de 5 quilos. Quantos quilos de açúcar ele comprou?",
+  "opcoes": [
+   "7 quilos",
+   "5 quilos",
+   "10 quilos"
+  ],
+  "correta": 2,
+  "explicacao": "Dois pacotes de 5 quilos somam 5 + 5 = 10 quilos.",
+  "bncc": "EF02MA17",
+  "emoji": "🛍️",
+  "tiposErradas": [
+   "trocou_por_soma",
+   "um_grupo_a_menos"
+  ]
+ },
+ {
+  "id": 7,
+  "enunciado": "Qual instrumento usamos para saber quanto pesa uma sacola de frutas?",
+  "opcoes": [
+   "Balança",
+   "Régua",
+   "Relógio"
+  ],
+  "correta": 0,
+  "explicacao": "A balança serve para medir a massa (peso) dos alimentos e objetos.",
+  "bncc": "EF02MA17",
+  "emoji": "⚖️",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 8,
+  "enunciado": "Qual medida combina melhor com o peso de um apontador de lápis?",
+  "opcoes": [
+   "10 quilos",
+   "10 gramas",
+   "10 litros"
+  ],
+  "correta": 1,
+  "explicacao": "10 gramas: o apontador é bem levinho, por isso seu peso é medido em gramas.",
+  "bncc": "EF02MA17",
+  "emoji": "✏️",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 9,
+  "enunciado": "Uma garrafa tem 2 litros de refrigerante. Quantos litros há em 4 garrafas iguais?",
+  "opcoes": [
+   "6 litros",
+   "10 litros",
+   "8 litros"
+  ],
+  "correta": 2,
+  "explicacao": "Quatro garrafas de 2 litros somam 2 + 2 + 2 + 2 = 8 litros.",
+  "bncc": "EF02MA17",
+  "emoji": "🥤",
+  "tiposErradas": [
+   "trocou_por_soma",
+   "um_grupo_a_mais"
+  ]
+ },
+ {
+  "id": 10,
+  "enunciado": "Qual destes objetos é o mais pesado?",
+  "opcoes": [
+   "Uma geladeira",
+   "Um travesseiro",
+   "Uma meia"
+  ],
+  "correta": 0,
+  "explicacao": "Uma geladeira é muito mais pesada que um travesseiro ou uma meia.",
+  "bncc": "EF02MA17",
+  "emoji": "🧊",
+  "tiposErradas": [
+   "contrario",
+   "trocou_ideia"
+  ]
+ },
+ {
+  "id": 11,
+  "enunciado": "Para fazer um bolo, mamãe usou 1 litro de leite pela manhã e 2 litros à tarde. Quantos litros usou ao todo?",
+  "opcoes": [
+   "1 litro",
+   "3 litros",
+   "5 litros"
+  ],
+  "correta": 1,
+  "explicacao": "Somando 1 litro + 2 litros, mamãe usou 3 litros de leite.",
+  "bncc": "EF02MA17",
+  "emoji": "🥛",
+  "tiposErradas": [
+   "trocou_por_subtracao",
+   "perto"
+  ]
+ },
+ {
+  "id": 12,
+  "enunciado": "O que pesa mais: 1 quilo de algodão ou 1 quilo de ferro?",
+  "opcoes": [
+   "O ferro pesa mais",
+   "O algodão pesa mais",
+   "Os dois têm o mesmo peso"
+  ],
+  "correta": 2,
+  "explicacao": "Os dois têm o mesmo peso: ambos pesam 1 quilo! O algodão ocupa mais espaço, mas o peso é igual.",
+  "bncc": "EF02MA17",
+  "emoji": "⚖️",
+  "tiposErradas": [
+   "trocou_ideia",
+   "contrario"
+  ]
+ },
+ {
+  "id": 13,
+  "enunciado": "Qual destes itens NÃO é vendido por litro?",
+  "opcoes": [
+   "Pão francês",
+   "Gasolina",
+   "Óleo de cozinha"
+  ],
+  "correta": 0,
+  "explicacao": "O pão francês é sólido e vendido por peso (quilo/grama), não por litro.",
+  "bncc": "EF02MA17",
+  "emoji": "🥖",
+  "tiposErradas": [
+   "trocou_ideia",
+   "contrario"
+  ]
+ },
+ {
+  "id": 14,
+  "enunciado": "Um cachorro pesa 12 quilos e um gato pesa 4 quilos. Quantos quilos o cachorro pesa a mais?",
+  "opcoes": [
+   "16 quilos",
+   "8 quilos",
+   "6 quilos"
+  ],
+  "correta": 1,
+  "explicacao": "Comparando os pesos: 12 - 4 = 8 quilos a mais.",
+  "bncc": "EF02MA17",
+  "emoji": "🐕",
+  "tiposErradas": [
+   "trocou_por_soma",
+   "perto"
+  ]
+ },
+ {
+  "id": 15,
+  "enunciado": "Qual recipiente cabe menos líquido?",
+  "opcoes": [
+   "Uma piscina",
+   "Uma garrafa de 2 litros",
+   "Uma tampa de garrafa"
+  ],
+  "correta": 2,
+  "explicacao": "Uma tampa de garrafa guarda só algumas gotas, bem menos que a garrafa ou a piscina.",
+  "bncc": "EF02MA17",
+  "emoji": "💧",
+  "tiposErradas": [
+   "contrario",
+   "trocou_ideia"
+  ]
+ },
+ {
+  "id": 16,
+  "enunciado": "Qual pacote pesa mais?",
+  "opcoes": [
+   "Um pacote de 5 quilos",
+   "Um pacote de 500 gramas",
+   "Um pacote de 1 quilo"
+  ],
+  "correta": 0,
+  "explicacao": "Um pacote de 5 quilos (5000 gramas) pesa mais que o de 1 quilo e que o de 500 gramas.",
+  "bncc": "EF02MA17",
+  "emoji": "📦",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 17,
+  "enunciado": "Em um garrafão havia 10 litros de água. Foram bebidos 3 litros. Quantos litros sobraram?",
+  "opcoes": [
+   "13 litros",
+   "7 litros",
+   "5 litros"
+  ],
+  "correta": 1,
+  "explicacao": "Tirando 3 litros de 10 litros (10 - 3), sobraram 7 litros.",
+  "bncc": "EF02MA17",
+  "emoji": "🚰",
+  "tiposErradas": [
+   "trocou_por_soma",
+   "perto"
+  ]
+ },
+ {
+  "id": 18,
+  "enunciado": "Qual unidade usamos para medir coisas bem leves, como um pacote de tempero?",
+  "opcoes": [
+   "Quilômetro (km)",
+   "Litro (L)",
+   "Grama (g)"
+  ],
+  "correta": 2,
+  "explicacao": "Para pesos pequenos menores que 1 quilo, usamos o grama (g).",
+  "bncc": "EF02MA17",
+  "emoji": "🧂",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 19,
+  "enunciado": "Lucas pesa 28 quilos e sua irmã mais nova pesa 15 quilos. Qual é o peso dos dois juntos?",
+  "opcoes": [
+   "43 quilos",
+   "33 quilos",
+   "13 quilos"
+  ],
+  "correta": 0,
+  "explicacao": "Somando os dois pesos: 28 + 15 = 43 quilos.",
+  "bncc": "EF02MA17",
+  "emoji": "👧",
+  "tiposErradas": [
+   "esqueceu_vai_um",
+   "trocou_por_subtracao"
+  ]
+ },
+ {
+  "id": 20,
+  "enunciado": "Uma jarra cheia tem 3 litros de água. Quantos litros há em 3 jarras cheias?",
+  "opcoes": [
+   "6 litros",
+   "9 litros",
+   "12 litros"
+  ],
+  "correta": 1,
+  "explicacao": "Três jarras de 3 litros somam 3 + 3 + 3 = 9 litros.",
+  "bncc": "EF02MA17",
+  "emoji": "🫗",
+  "tiposErradas": [
+   "trocou_por_soma",
+   "um_grupo_a_mais"
+  ]
+ },
+ {
+  "id": 21,
+  "enunciado": "Qual destas frutas costumamos comprar por quilo na feira?",
+  "opcoes": [
+   "Suco de uva",
+   "Água de coco na garrafa",
+   "Batata e banana"
+  ],
+  "correta": 2,
+  "explicacao": "Alimentos sólidos como batata e banana são pesados na balança em quilos.",
+  "bncc": "EF02MA17",
+  "emoji": "🍌",
+  "tiposErradas": [
+   "trocou_ideia",
+   "contrario"
+  ]
+ },
+ {
+  "id": 22,
+  "enunciado": "Bia comprou 2 pacotes de café de 500 gramas. Juntos, eles pesam quanto?",
+  "opcoes": [
+   "1 quilo",
+   "100 gramas",
+   "5 quilos"
+  ],
+  "correta": 0,
+  "explicacao": "500 gramas + 500 gramas = 1000 gramas, que é igual a 1 quilo.",
+  "bncc": "EF02MA17",
+  "emoji": "☕",
+  "tiposErradas": [
+   "perto",
+   "trocou_ideia"
+  ]
+ },
+ {
+  "id": 23,
+  "enunciado": "Um balde tem 8 litros de água e outro balde tem 6 litros. Quantos litros há nos dois juntos?",
+  "opcoes": [
+   "2 litros",
+   "14 litros",
+   "12 litros"
+  ],
+  "correta": 1,
+  "explicacao": "Juntando os dois baldes: 8 + 6 = 14 litros de água.",
+  "bncc": "EF02MA17",
+  "emoji": "🪣",
+  "tiposErradas": [
+   "trocou_por_subtracao",
+   "perto"
+  ]
+ },
+ {
+  "id": 24,
+  "enunciado": "Qual destas coisas tem menos de 1 quilo?",
+  "opcoes": [
+   "Uma bicicleta",
+   "Um sofá",
+   "Uma maçã"
+  ],
+  "correta": 2,
+  "explicacao": "Uma maçã pesa cerca de 150 gramas, bem menos que 1 quilo.",
+  "bncc": "EF02MA17",
+  "emoji": "🍎",
+  "tiposErradas": [
+   "contrario",
+   "trocou_ideia"
+  ]
+ },
+ {
+  "id": 25,
+  "enunciado": "Vovô encheu 6 garrafas de 1 litro com suco de caju. Quantos litros de suco ele guardou?",
+  "opcoes": [
+   "6 litros",
+   "7 litros",
+   "12 litros"
+  ],
+  "correta": 0,
+  "explicacao": "Seis garrafas de 1 litro formam 6 litros de suco.",
+  "bncc": "EF02MA17",
+  "emoji": "🧃",
+  "tiposErradas": [
+   "trocou_por_soma",
+   "trocou_ideia"
+  ]
+ }
+]

@@ -1,0 +1,26 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-5/EF35LP13.json por build/importar-lp.js (25 itens)
+escolha | Qual palavra começa com a letra H, mesmo sem ter som? | *hoje | ontem | agora | Hoje se escreve com H no começo: ho-je. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Qual é o jeito certo de escrever a palavra? | omem | *homem | homemh | Homem começa com H e termina com M: ho-mem. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Complete a frase com a palavra escrita corretamente: 'Que ___ vai começar a aula?' | ora | horra | *hora | Hora (do relógio) se escreve com H inicial e um R só. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Qual bicho tem o nome escrito com H no início? | *hipopótamo | elefante | girafa | Hipopótamo começa com a letra H: hi-po-pó-ta-mo. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Qual é o jeito certo de escrever o lugar onde cuidam dos doentes? | ospital | *hospital | hospitau | Hospital começa com H e termina com L: hos-pi-tal. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Complete a frase: 'Vovô plantou alface e tomate na ___.' | orta | hôrta | *horta | Horta começa com H e não tem acento: hor-ta. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Qual palavra está escrita do jeito certo? | *história | istória | histórea | História começa com H e termina com IA: his-tó-ria. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Qual palavra completa a frase: 'O ___ salvou o gatinho na árvore.'? | erói | *herói | heroí | Herói começa com H e tem acento agudo no Ó: he-rói. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Qual destas palavras NÃO começa com a letra H? | hélice | hotel | *escola | Escola começa com E; hélice e hotel começam com H. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Qual é o jeito certo de escrever o nome da ave parecida com a águia? | *harpia | arpia | harpía | Harpia começa com H e não leva acento no I. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Complete a frase com a ortografia correta: 'Lavar as mãos faz parte da ___.' | igiene | *higiene | higiêne | Higiene começa com H e não tem acento: hi-gi-e-ne. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Qual palavra de grafia difícil está escrita corretamente? | *passarinho | passariho | paçarinho | Passarinho se escreve com SS e NH: pas-sa-ri-nho. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Escolha a forma certa da palavra com CH: | xocolate | *chocolate | chocolati | Chocolate se escreve com CH no início e termina com E. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Qual é o jeito certo de escrever? | abisurdo | absurdu | *absurdo | Absurdo tem B mudo (ab-sur-do) e termina com O. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Complete a frase: 'O ___ do avião gira bem rápido.' | *hélice | élice | helice | Hélice começa com H e leva acento agudo no É: hé-li-ce. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Qual palavra está escrita corretamente? | palhaso | *palhaço | paliasso | Palhaço se escreve com LH e Ç: pa-lha-ço. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Qual é o jeito certo de escrever o dia de hoje quando falamos do dia seguinte? | amanha | amanhãn | *amanhã | Amanhã se escreve com NH e til (~) no último A. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Complete a frase: 'Nós ficamos hospedados em um ___ na praia.' | *hotel | otel | hoteu | Hotel começa com H e termina com L: ho-tel. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Qual palavra está escrita do jeito certo? | bisicleta | *bicicleta | bicicreta | Bicicleta se escreve com C antes do I e CL no final: bi-ci-cle-ta. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Qual é o jeito certo de escrever o nome do inseto que faz mel? | abela | abelia | *abelha | Abelha se escreve com LH: a-be-lha. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Complete a frase: 'Meu tio toca ___ muito bem.' | *violão | violao | violaõ | Violão recebe til (~) em cima do A: vi-o-lão. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Qual palavra começa com H e significa ter bom humor? | umor | *humor | humôr | Humor começa com H e não tem acento: hu-mor. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Qual é o jeito certo de escrever a palavra com X? | abacachi | abacaxí | *abacaxi | Abacaxi se escreve com X e não leva acento no final. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Escolha a palavra escrita corretamente: | *tartaruga | tataruga | tartarruga | Tartaruga tem R depois do A (tar) e um R só em ru: tar-ta-ru-ga. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Complete a frase: 'Preciso olhar o ___ das aulas de segunda-feira.' | orário | *horário | horareo | Horário vem de hora, por isso também começa com H: ho-rá-rio. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13

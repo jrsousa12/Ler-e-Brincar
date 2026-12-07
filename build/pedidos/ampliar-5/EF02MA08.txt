@@ -1,0 +1,26 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-5/EF02MA08.json por build/importar-mat.js (25 itens)
+? Qual é o dobro de 3? | *6 | 5 | 9 | O dobro é duas vezes o número: 3 + 3 = 6. | bncc=EF02MA08 | emoji=✌️
+? Qual é a metade de 10? | 10 | *5 | 4 | A metade de 10 é 5, pois 5 + 5 = 10. | bncc=EF02MA08 | emoji=🖐️
+? Lucas tem 7 figurinhas e seu irmão tem o dobro. Quantas figurinhas o irmão tem? | 9 | 12 | *14 | O dobro de 7 é 7 + 7 = 14 figurinhas. | bncc=EF02MA08 | emoji=🃏
+? Vovó fez 12 biscoitos e guardou a metade no pote. Quantos biscoitos ela guardou? | *6 | 12 | 4 | A metade de 12 é 6, pois 6 + 6 = 12. | bncc=EF02MA08 | emoji=🍪
+? Qual é o dobro de 9? | 11 | *18 | 16 | O dobro de 9 é 9 + 9 = 18. | bncc=EF02MA08 | emoji=🔢
+? Qual é a metade de 6? | 12 | 2 | *3 | A metade de 6 é 3, porque 3 + 3 = 6. | bncc=EF02MA08 | emoji=🍎
+? Ana colheu 10 flores e Bia colheu o dobro. Quantas flores Bia colheu? | *20 | 10 | 12 | O dobro de 10 é 10 + 10 = 20 flores. | bncc=EF02MA08 | emoji=🌸
+? Em uma caixa havia 16 lápis. Pedro usou a metade. Quantos lápis ele usou? | 16 | *8 | 6 | A metade de 16 é 8, pois 8 + 8 = 16. | bncc=EF02MA08 | emoji=✏️
+? Qual é o dobro de 8? | 8 | 10 | *16 | O dobro de 8 é 8 + 8 = 16. | bncc=EF02MA08 | emoji=🎲
+? Qual é a metade de 20? | *10 | 20 | 15 | A metade de 20 é 10, pois 10 + 10 = 20. | bncc=EF02MA08 | emoji=🔟
+? Um cesto tem 14 laranjas. A metade delas está madura. Quantas laranjas estão maduras? | 14 | *7 | 5 | A metade de 14 é 7, pois 7 + 7 = 14. | bncc=EF02MA08 | emoji=🍊
+? Qual é o dobro de 11? | 13 | 20 | *22 | O dobro de 11 é 11 + 11 = 22. | bncc=EF02MA08 | emoji=🎈
+? Qual é a metade de 4? | *2 | 8 | 1 | A metade de 4 é 2, pois 2 + 2 = 4. | bncc=EF02MA08 | emoji=🍓
+? Caio tem 15 anos e seu primo tem o dobro da idade dele. Quantos anos o primo tem? | 17 | *30 | 25 | O dobro de 15 é 15 + 15 = 30 anos. | bncc=EF02MA08 | emoji=🎂
+? Qual é a metade de 18? | 18 | 8 | *9 | A metade de 18 é 9, pois 9 + 9 = 18. | bncc=EF02MA08 | emoji=🌟
+? Qual é o dobro de 12? | *24 | 14 | 26 | O dobro de 12 é 12 + 12 = 24. | bncc=EF02MA08 | emoji=🚗
+? Na sala há 30 cadeiras. A metade delas está ocupada. Quantas cadeiras estão ocupadas? | 16 | *15 | 20 | A metade de 30 é 15, pois 15 + 15 = 30. | bncc=EF02MA08 | emoji=🪑
+? Qual é o dobro de 20? | 30 | 36 | *40 | O dobro de 20 é 20 + 20 = 40. | bncc=EF02MA08 | emoji=📚
+? Qual é a metade de 2? | *1 | 4 | 0 | A metade de 2 é 1, pois 1 + 1 = 2. | bncc=EF02MA08 | emoji=🍒
+? Julia fez 25 pontos no jogo e Mariana fez o dobro. Quantos pontos Mariana fez? | 27 | *50 | 40 | O dobro de 25 é 25 + 25 = 50 pontos. | bncc=EF02MA08 | emoji=🏆
+? Qual é a metade de 40? | 30 | 18 | *20 | A metade de 40 é 20, pois 20 + 20 = 40. | bncc=EF02MA08 | emoji=⚽
+? Qual é o dobro de 30? | *60 | 50 | 62 | O dobro de 30 é 30 + 30 = 60. | bncc=EF02MA08 | emoji=🐢
+? Qual é a metade de 24? | 13 | *12 | 10 | A metade de 24 é 12, pois 12 + 12 = 24. | bncc=EF02MA08 | emoji=🧁
+? Para achar o dobro de um número, o que devemos fazer? | Tirar 2 dele | Somar 2 a ele | *Somar o número com ele mesmo | Somar o número com ele mesmo é o jeito de achar o dobro: é repetir o número duas vezes. | bncc=EF02MA08 | emoji=💡
+? Qual é o dobro de 50? | *100 | 90 | 98 | O dobro de 50 é 50 + 50 = 100. | bncc=EF02MA08 | emoji=💯

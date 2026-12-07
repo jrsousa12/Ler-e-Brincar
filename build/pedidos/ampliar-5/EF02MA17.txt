@@ -1,0 +1,26 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-5/EF02MA17.json por build/importar-mat.js (25 itens)
+? Qual unidade usamos para medir o peso de uma pessoa? | *Quilograma (kg) | Litro (L) | Metro (m) | O peso das pessoas é medido em Quilograma (kg). | bncc=EF02MA17 | emoji=⚖️
+? Qual destes produtos compramos por litro no mercado? | Feijão | *Suco de laranja | Banana | Líquidos como o suco de laranja são medidos em litros. | bncc=EF02MA17 | emoji=🧃
+? Qual destes animais é o mais leve? | Um cavalo | Um cachorro grande | *Um passarinho | Um passarinho é o mais leve: ele pesa muito menos que um cavalo ou um cachorro grande. | bncc=EF02MA17 | emoji=🐦
+? Quantos gramas tem meio quilo (a metade de 1 quilo)? | *500 gramas | 100 gramas | 200 gramas | Como 1 quilo tem 1000 gramas, meio quilo tem a metade: 500 gramas. | bncc=EF02MA17 | emoji=⚖️
+? Qual recipiente cabe mais líquido? | Uma xícara de café | *Uma caixa-d'água | Um copo de suco | Uma caixa-d'água guarda centenas de litros, cabendo muito mais que um copo ou uma xícara. | bncc=EF02MA17 | emoji=💧
+? Papai comprou 2 pacotes de açúcar de 5 quilos. Quantos quilos de açúcar ele comprou? | 7 quilos | 5 quilos | *10 quilos | Dois pacotes de 5 quilos somam 5 + 5 = 10 quilos. | bncc=EF02MA17 | emoji=🛍️
+? Qual instrumento usamos para saber quanto pesa uma sacola de frutas? | *Balança | Régua | Relógio | A balança serve para medir a massa (peso) dos alimentos e objetos. | bncc=EF02MA17 | emoji=⚖️
+? Qual medida combina melhor com o peso de um apontador de lápis? | 10 quilos | *10 gramas | 10 litros | 10 gramas: o apontador é bem levinho, por isso seu peso é medido em gramas. | bncc=EF02MA17 | emoji=✏️
+? Uma garrafa tem 2 litros de refrigerante. Quantos litros há em 4 garrafas iguais? | 6 litros | 10 litros | *8 litros | Quatro garrafas de 2 litros somam 2 + 2 + 2 + 2 = 8 litros. | bncc=EF02MA17 | emoji=🥤
+? Qual destes objetos é o mais pesado? | *Uma geladeira | Um travesseiro | Uma meia | Uma geladeira é muito mais pesada que um travesseiro ou uma meia. | bncc=EF02MA17 | emoji=🧊
+? Para fazer um bolo, mamãe usou 1 litro de leite pela manhã e 2 litros à tarde. Quantos litros usou ao todo? | 1 litro | *3 litros | 5 litros | Somando 1 litro + 2 litros, mamãe usou 3 litros de leite. | bncc=EF02MA17 | emoji=🥛
+? O que pesa mais: 1 quilo de algodão ou 1 quilo de ferro? | O ferro pesa mais | O algodão pesa mais | *Os dois têm o mesmo peso | Os dois têm o mesmo peso: ambos pesam 1 quilo! O algodão ocupa mais espaço, mas o peso é igual. | bncc=EF02MA17 | emoji=⚖️
+? Qual destes itens NÃO é vendido por litro? | *Pão francês | Gasolina | Óleo de cozinha | O pão francês é sólido e vendido por peso (quilo/grama), não por litro. | bncc=EF02MA17 | emoji=🥖
+? Um cachorro pesa 12 quilos e um gato pesa 4 quilos. Quantos quilos o cachorro pesa a mais? | 16 quilos | *8 quilos | 6 quilos | Comparando os pesos: 12 - 4 = 8 quilos a mais. | bncc=EF02MA17 | emoji=🐕
+? Qual recipiente cabe menos líquido? | Uma piscina | Uma garrafa de 2 litros | *Uma tampa de garrafa | Uma tampa de garrafa guarda só algumas gotas, bem menos que a garrafa ou a piscina. | bncc=EF02MA17 | emoji=💧
+? Qual pacote pesa mais? | *Um pacote de 5 quilos | Um pacote de 500 gramas | Um pacote de 1 quilo | Um pacote de 5 quilos (5000 gramas) pesa mais que o de 1 quilo e que o de 500 gramas. | bncc=EF02MA17 | emoji=📦
+? Em um garrafão havia 10 litros de água. Foram bebidos 3 litros. Quantos litros sobraram? | 13 litros | *7 litros | 5 litros | Tirando 3 litros de 10 litros (10 - 3), sobraram 7 litros. | bncc=EF02MA17 | emoji=🚰
+? Qual unidade usamos para medir coisas bem leves, como um pacote de tempero? | Quilômetro (km) | Litro (L) | *Grama (g) | Para pesos pequenos menores que 1 quilo, usamos o grama (g). | bncc=EF02MA17 | emoji=🧂
+? Lucas pesa 28 quilos e sua irmã mais nova pesa 15 quilos. Qual é o peso dos dois juntos? | *43 quilos | 33 quilos | 13 quilos | Somando os dois pesos: 28 + 15 = 43 quilos. | bncc=EF02MA17 | emoji=👧
+? Uma jarra cheia tem 3 litros de água. Quantos litros há em 3 jarras cheias? | 6 litros | *9 litros | 12 litros | Três jarras de 3 litros somam 3 + 3 + 3 = 9 litros. | bncc=EF02MA17 | emoji=🫗
+? Qual destas frutas costumamos comprar por quilo na feira? | Suco de uva | Água de coco na garrafa | *Batata e banana | Alimentos sólidos como batata e banana são pesados na balança em quilos. | bncc=EF02MA17 | emoji=🍌
+? Bia comprou 2 pacotes de café de 500 gramas. Juntos, eles pesam quanto? | *1 quilo | 100 gramas | 5 quilos | 500 gramas + 500 gramas = 1000 gramas, que é igual a 1 quilo. | bncc=EF02MA17 | emoji=☕
+? Um balde tem 8 litros de água e outro balde tem 6 litros. Quantos litros há nos dois juntos? | 2 litros | *14 litros | 12 litros | Juntando os dois baldes: 8 + 6 = 14 litros de água. | bncc=EF02MA17 | emoji=🪣
+? Qual destas coisas tem menos de 1 quilo? | Uma bicicleta | Um sofá | *Uma maçã | Uma maçã pesa cerca de 150 gramas, bem menos que 1 quilo. | bncc=EF02MA17 | emoji=🍎
+? Vovô encheu 6 garrafas de 1 litro com suco de caju. Quantos litros de suco ele guardou? | *6 litros | 7 litros | 12 litros | Seis garrafas de 1 litro formam 6 litros de suco. | bncc=EF02MA17 | emoji=🧃
