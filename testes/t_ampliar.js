@@ -83,6 +83,12 @@ const painel = rodar([]).saida;
 ok(painel.includes('Próxima rodada:'), 'depois de fechar, o painel sugere a próxima');
 ok(/EF35LP04 \(lp\) (\d+) → (\d+)/.test(painel) && +RegExp.$2 === +RegExp.$1 + 1, 'leitura: a questão nova conta no tema pedido');
 
+// Tema só de escolha (EF02MA07): o pedido proíbe conta e manda o código do tema
+r = rodar(['pedir', '--temas', 'EF02MA07']);
+const tx = fs.readFileSync(path.join(pedidos, 'ampliar-2', fs.readdirSync(path.join(pedidos, 'ampliar-2')).find(f => f.startsWith('pedido-'))), 'utf8');
+ok(r.cod === 0 && tx.includes('SOMENTE questões de escolha') && !tx.includes('sempre que der'), 'EF02MA07: o pedido exige só questões de escolha');
+ok(tx.includes('"bncc": "EF02MA07"') && /Não escreva os sinais/.test(tx), 'EF02MA07: manda o código e as palavras a evitar');
+
 c.apagar();
 console.log(falhas ? falhas + ' falha(s) em t_ampliar' : 'OK t_ampliar: painel, pedir, gravar, versão e registro');
 process.exit(falhas ? 1 : 0);
