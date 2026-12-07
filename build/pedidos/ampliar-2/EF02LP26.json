@@ -1,402 +1,402 @@
 [
-  {
-    "id": 1,
-    "textoBase": "Bia ganhou um gatinho branco da vovó. O bichinho gosta de dormir no sofá da sala.",
-    "enunciado": "Onde o gatinho gosta de dormir?",
-    "opcoes": [
-      "No sofá da sala.",
-      "Na cama da vovó.",
-      "No tapete do quarto."
-    ],
-    "correta": 0,
-    "explicacao": "O texto diz que o bichinho gosta de dormir no sofá da sala.",
-    "tiposErradas": [
-      "troca",
-      "inventado"
-    ]
-  },
-  {
-    "id": 2,
-    "textoBase": "Pedro levou uma banana e um suco de uva para o lanche da escola. Ele comeu tudo no recreio.",
-    "enunciado": "O que Pedro bebeu no recreio?",
-    "opcoes": [
-      "Um copo de leite.",
-      "Um suco de uva.",
-      "Um suco de laranja."
-    ],
-    "correta": 1,
-    "explicacao": "Segundo o texto, Pedro levou um suco de uva para o lanche.",
-    "tiposErradas": [
-      "inventado",
-      "troca"
-    ]
-  },
-  {
-    "id": 3,
-    "textoBase": "O cachorro Totó correu atrás da bola vermelha no quintal. Depois, ele bebeu bastante água.",
-    "enunciado": "De que cor era a bola de Totó?",
-    "opcoes": [
-      "A bola era azul.",
-      "A bola era verde.",
-      "A bola era vermelha."
-    ],
-    "correta": 2,
-    "explicacao": "O texto conta que Totó correu atrás da bola vermelha.",
-    "tiposErradas": [
-      "inventado",
-      "troca"
-    ]
-  },
-  {
-    "id": 4,
-    "textoBase": "No domingo, papai fez panquecas de mel para o café da manhã. Toda a família adorou.",
-    "enunciado": "Quando o papai fez as panquecas?",
-    "opcoes": [
-      "No domingo.",
-      "No sábado.",
-      "Na sexta-feira."
-    ],
-    "correta": 0,
-    "explicacao": "A primeira frase mostra que papai fez panquecas no domingo.",
-    "tiposErradas": [
-      "troca",
-      "inventado"
-    ]
-  },
-  {
-    "id": 5,
-    "textoBase": "A tartaruga Lili anda bem devagar pelo jardim. Ela procura folhas verdes para comer.",
-    "enunciado": "O que Lili procura no jardim?",
-    "opcoes": [
-      "Flores amarelas.",
-      "Folhas verdes.",
-      "Frutas doces."
-    ],
-    "correta": 1,
-    "explicacao": "O texto diz que Lili procura folhas verdes para comer.",
-    "tiposErradas": [
-      "inventado",
-      "troca"
-    ]
-  },
-  {
-    "id": 6,
-    "textoBase": "Lucas guardou seus lápis de cor dentro do estojo azul. Depois colocou o estojo na mochila.",
-    "enunciado": "Onde Lucas colocou o estojo azul?",
-    "opcoes": [
-      "Em cima da mesa.",
-      "Dentro da gaveta.",
-      "Na mochila."
-    ],
-    "correta": 2,
-    "explicacao": "Na segunda frase, Lucas colocou o estojo na mochila.",
-    "tiposErradas": [
-      "inventado",
-      "troca"
-    ]
-  },
-  {
-    "id": 7,
-    "textoBase": "O passarinho amarelo fez um ninho no galho da goiabeira. De manhã ele canta bem alto.",
-    "enunciado": "Onde o passarinho fez o ninho?",
-    "opcoes": [
-      "No galho da goiabeira.",
-      "No telhado da casa.",
-      "No muro do quintal."
-    ],
-    "correta": 0,
-    "explicacao": "O texto explica que o ninho foi feito no galho da goiabeira.",
-    "tiposErradas": [
-      "inventado",
-      "troca"
-    ]
-  },
-  {
-    "id": 8,
-    "textoBase": "Clara lavou as mãos antes do almoço. Ela comeu arroz, feijão e salada de tomate.",
-    "enunciado": "O que Clara fez antes do almoço?",
-    "opcoes": [
-      "Comeu salada.",
-      "Lavou as mãos.",
-      "Escovou os dentes."
-    ],
-    "correta": 1,
-    "explicacao": "A primeira frase conta que Clara lavou as mãos antes do almoço.",
-    "tiposErradas": [
-      "trecho",
-      "inventado"
-    ]
-  },
-  {
-    "id": 9,
-    "textoBase": "O coelho Nino tem orelhas compridas e pelo macio. Ele adora pular perto da cerca.",
-    "enunciado": "Como são as orelhas do coelho Nino?",
-    "opcoes": [
-      "São bem curtas.",
-      "São bem sujas.",
-      "São compridas."
-    ],
-    "correta": 2,
-    "explicacao": "O texto descreve que Nino tem orelhas compridas.",
-    "tiposErradas": [
-      "contrario",
-      "inventado"
-    ]
-  },
-  {
-    "id": 10,
-    "textoBase": "Na aula de artes, Júlia pintou uma casa com telhado laranja. A professora elogiou o desenho.",
-    "enunciado": "O que Júlia pintou na aula de artes?",
-    "opcoes": [
-      "Uma casa.",
-      "Um carro.",
-      "Uma árvore."
-    ],
-    "correta": 0,
-    "explicacao": "Júlia pintou uma casa com telhado laranja.",
-    "tiposErradas": [
-      "inventado",
-      "troca"
-    ]
-  },
-  {
-    "id": 11,
-    "textoBase": "O patinho Zeca nadava na lagoa com seus irmãos. De repente, começou a ventar forte. A mamãe pata chamou todos para debaixo de suas asas.",
-    "enunciado": "Por que a mamãe pata chamou os filhotes?",
-    "opcoes": [
-      "Porque eles estavam nadando.",
-      "Porque começou a ventar forte.",
-      "Porque estava na hora de comer."
-    ],
-    "correta": 1,
-    "explicacao": "A mamãe pata chamou os filhotes logo depois que começou a ventar forte.",
-    "tiposErradas": [
-      "trecho",
-      "inventado"
-    ]
-  },
-  {
-    "id": 12,
-    "textoBase": "Mateus queria empinar pipa no parque. Ele olhou pela janela e viu o céu escuro. O menino decidiu ficar em casa montando um quebra-cabeça.",
-    "enunciado": "Qual pista do texto mostra que podia chover?",
-    "opcoes": [
-      "Mateus queria empinar pipa.",
-      "O vento derrubou uma árvore.",
-      "Ele viu o céu escuro."
-    ],
-    "correta": 2,
-    "explicacao": "O céu escuro é a pista de que o tempo ia fechar para chover.",
-    "tiposErradas": [
-      "trecho",
-      "inventado"
-    ]
-  },
-  {
-    "id": 13,
-    "textoBase": "A formiguinha carregava uma migalha de pão bem pesada. A cigarra viu o esforço da amiga e resolveu ajudar. Juntas, levaram a comida até o formigueiro.",
-    "enunciado": "Como a cigarra ajudou a formiguinha?",
-    "opcoes": [
-      "Levou a comida junta até o formigueiro.",
-      "Comeu toda a migalha de pão sozinha.",
-      "Deixou a formiga trabalhando sozinha."
-    ],
-    "correta": 0,
-    "explicacao": "O texto conta que juntas elas levaram a comida até o formigueiro.",
-    "tiposErradas": [
-      "inventado",
-      "contrario"
-    ]
-  },
-  {
-    "id": 14,
-    "textoBase": "Vovô colheu tomates maduros na horta. Vovó cortou os tomates e colocou azeite e sal. Todos comeram a salada fresquinha no jantar.",
-    "enunciado": "Quem cortou os tomates para a salada?",
-    "opcoes": [
-      "O vovô cortou.",
-      "A vovó cortou.",
-      "As crianças cortaram."
-    ],
-    "correta": 1,
-    "explicacao": "Vovô colheu os tomates, mas foi a vovó quem cortou e temperou.",
-    "tiposErradas": [
-      "troca",
-      "inventado"
-    ]
-  },
-  {
-    "id": 15,
-    "textoBase": "O sapo Bento pulava alegre perto do rio. Ele viu uma mosca voando baixo. Com um salto rápido, tentou pegar o inseto, mas a mosca fugiu.",
-    "enunciado": "O que aconteceu no final da história?",
-    "opcoes": [
-      "O sapo comeu a mosca.",
-      "O sapo caiu dentro do rio.",
-      "A mosca fugiu do sapo."
-    ],
-    "correta": 2,
-    "explicacao": "A última frase diz que o sapo tentou pegar, mas a mosca fugiu.",
-    "tiposErradas": [
-      "contrario",
-      "inventado"
-    ]
-  },
-  {
-    "id": 16,
-    "textoBase": "No poema da escola:\n'O gato sobe no muro,\nolha a rua sem parar.\nQuando ouve um barulhinho,\ncorre logo para se esconder.'",
-    "enunciado": "Segundo o texto, quando o gato se esconde?",
-    "opcoes": [
-      "Quando ouve um barulhinho.",
-      "Quando sobe no muro.",
-      "Quando começa a chover."
-    ],
-    "correta": 0,
-    "explicacao": "O poema diz que quando o gato ouve um barulhinho, ele corre para se esconder.",
-    "tiposErradas": [
-      "trecho",
-      "inventado"
-    ]
-  },
-  {
-    "id": 17,
-    "textoBase": "Sofia esqueceu sua garrafa de água na sala de aula. Na hora da saída, ela voltou correndo para buscar. Ainda bem que a garrafa estava embaixo da carteira.",
-    "enunciado": "Onde Sofia encontrou a garrafa?",
-    "opcoes": [
-      "No pátio da escola.",
-      "Embaixo da carteira.",
-      "Dentro da mochila."
-    ],
-    "correta": 1,
-    "explicacao": "O texto informa que a garrafa estava embaixo da carteira.",
-    "tiposErradas": [
-      "inventado",
-      "troca"
-    ]
-  },
-  {
-    "id": 18,
-    "textoBase": "O leão dormia tranquilo à sombra da árvore. Um ratinho passou correndo e pisou na pata dele. O leão acordou bravo, mas deixou o ratinho ir embora.",
-    "enunciado": "Por que o leão acordou bravo?",
-    "opcoes": [
-      "Porque o ratinho fugiu rápido.",
-      "Porque estava muito calor ali.",
-      "Porque o ratinho pisou na pata dele."
-    ],
-    "correta": 2,
-    "explicacao": "O leão acordou bravo porque o ratinho pisou na pata dele.",
-    "tiposErradas": [
-      "trecho",
-      "inventado"
-    ]
-  },
-  {
-    "id": 19,
-    "textoBase": "Tia Helena fez um bolo de cenoura com calda de chocolate. Ela esperou o bolo esfriar antes de cortar. Depois, chamou os sobrinhos para lanchar.",
-    "enunciado": "O que tia Helena fez antes de cortar o bolo?",
-    "opcoes": [
-      "Esperou o bolo esfriar.",
-      "Chamou os sobrinhos.",
-      "Colocou a calda quente."
-    ],
-    "correta": 0,
-    "explicacao": "A segunda frase diz que ela esperou o bolo esfriar antes de cortar.",
-    "tiposErradas": [
-      "trecho",
-      "inventado"
-    ]
-  },
-  {
-    "id": 20,
-    "textoBase": "O trenzinho de brinquedo de Davi parou de andar no meio da sala. Davi olhou embaixo do brinquedo e viu que estava sem pilhas. Papai colocou pilhas novas e o trem voltou a apitar.",
-    "enunciado": "Por que o trenzinho parou de andar?",
-    "opcoes": [
-      "Porque voltou a apitar alto.",
-      "Porque estava sem pilhas.",
-      "Porque quebrou uma roda."
-    ],
-    "correta": 1,
-    "explicacao": "Davi descobriu que o brinquedo parou porque estava sem pilhas.",
-    "tiposErradas": [
-      "trecho",
-      "inventado"
-    ]
-  },
-  {
-    "id": 21,
-    "textoBase": "Léo ganhou uma bicicleta azul no sábado. No domingo cedo, ele foi andar na praça com o pai. Como ainda estava aprendendo, Léo usou capacete e joelheiras. Ele deu três voltas sem cair e ficou muito feliz.",
-    "enunciado": "Por que Léo usou capacete e joelheiras na praça?",
-    "opcoes": [
-      "Porque ganhou a bicicleta no sábado.",
-      "Porque ainda estava aprendendo a andar.",
-      "Porque caiu três vezes na praça."
-    ],
-    "correta": 1,
-    "explicacao": "Juntando as pistas, ele andava de bicicleta e usou proteção porque ainda estava aprendendo.",
-    "tiposErradas": [
-      "trecho",
-      "contrario"
-    ]
-  },
-  {
-    "id": 22,
-    "textoBase": "A raposa viu um cacho de uvas bem alto na parreira. Ela pulou uma, duas, três vezes, mas não alcançou. Cansada, a raposa foi embora dizendo que as uvas estavam verdes. Na verdade, elas estavam bem docinhas.",
-    "enunciado": "Por que a raposa foi embora sem comer as uvas?",
-    "opcoes": [
-      "Porque ela não alcançou as uvas.",
-      "Porque as uvas estavam muito azedas.",
-      "Porque ela não gostava de frutas."
-    ],
-    "correta": 0,
-    "explicacao": "Ela disse que estavam verdes só como desculpa, mas saiu porque não alcançou o cacho.",
-    "tiposErradas": [
-      "contrario",
-      "inventado"
-    ]
-  },
-  {
-    "id": 23,
-    "textoBase": "Nina e Caio foram ajudar a arrumar o quarto. Nina guardou todos os livros na estante. Caio juntou os carrinhos e colocou dentro do baú azul. Quando mamãe entrou, o chão estava limpinho e os brinquedos organizados.",
-    "enunciado": "Onde ficaram guardados os carrinhos depois da arrumação?",
-    "opcoes": [
-      "Na estante com os livros.",
-      "Espalhados pelo chão.",
-      "Dentro do baú azul."
-    ],
-    "correta": 2,
-    "explicacao": "O texto mostra que Nina guardou os livros na estante e Caio pôs os carrinhos no baú azul.",
-    "tiposErradas": [
-      "troca",
-      "contrario"
-    ]
-  },
-  {
-    "id": 24,
-    "textoBase": "Todo dia, o galo Carijó canta antes de o sol nascer. Hoje, porém, Carijó ficou rouco por causa do sereno da noite. Sem o canto do galo, os bichos do sítio dormiram até mais tarde. Só acordaram quando a fazendeira abriu a porteira.",
-    "enunciado": "Por que os bichos do sítio dormiram até mais tarde hoje?",
-    "opcoes": [
-      "Porque a porteira ficou fechada.",
-      "Porque o galo ficou rouco e não cantou.",
-      "Porque o sol não nasceu naquele dia."
-    ],
-    "correta": 1,
-    "explicacao": "Como o galo Carijó ficou rouco, faltou o canto dele para acordar os bichos cedo.",
-    "tiposErradas": [
-      "trecho",
-      "contrario"
-    ]
-  },
-  {
-    "id": 25,
-    "textoBase": "No poema da cozinha:\n'A panela no fogão\nfaz barulho de chiado.\nSobe um cheiro bem gostoso\nde feijão bem temperado.\nLogo a mesa está posta\npara o almoço animado.'",
-    "enunciado": "O que estava sendo cozinhado na panela do poema?",
-    "opcoes": [
-      "Um feijão bem temperado.",
-      "Um almoço bem animado.",
-      "Um bolo bem cheiroso."
-    ],
-    "correta": 0,
-    "explicacao": "Os versos falam do cheiro gostoso de feijão bem temperado que vinha da panela.",
-    "tiposErradas": [
-      "trecho",
-      "inventado"
-    ]
-  }
+ {
+  "id": 1,
+  "textoBase": "Bia ganhou um gatinho branco da vovó. O bichinho gosta de dormir no sofá da sala.",
+  "enunciado": "Onde o gatinho gosta de dormir?",
+  "opcoes": [
+   "No sofá da sala.",
+   "Na cama da vovó.",
+   "No tapete do quarto."
+  ],
+  "correta": 0,
+  "explicacao": "O texto diz que o bichinho gosta de dormir no sofá da sala.",
+  "tiposErradas": [
+   "troca",
+   "inventado"
+  ]
+ },
+ {
+  "id": 2,
+  "textoBase": "Pedro levou uma banana e um suco de uva para o lanche da escola. Ele comeu tudo no recreio.",
+  "enunciado": "O que Pedro bebeu no recreio?",
+  "opcoes": [
+   "Um copo de leite.",
+   "Um suco de uva.",
+   "Um suco de laranja."
+  ],
+  "correta": 1,
+  "explicacao": "Segundo o texto, Pedro levou um suco de uva para o lanche.",
+  "tiposErradas": [
+   "inventado",
+   "troca"
+  ]
+ },
+ {
+  "id": 3,
+  "textoBase": "O cachorro Totó correu atrás da bola vermelha no quintal. Depois, ele bebeu bastante água.",
+  "enunciado": "De que cor era a bola de Totó?",
+  "opcoes": [
+   "A bola era azul.",
+   "A bola era verde.",
+   "A bola era vermelha."
+  ],
+  "correta": 2,
+  "explicacao": "O texto conta que Totó correu atrás da bola vermelha.",
+  "tiposErradas": [
+   "inventado",
+   "troca"
+  ]
+ },
+ {
+  "id": 4,
+  "textoBase": "No domingo, papai fez panquecas de mel para o café da manhã. Toda a família adorou.",
+  "enunciado": "Quando o papai fez as panquecas?",
+  "opcoes": [
+   "No domingo.",
+   "No sábado.",
+   "Na sexta."
+  ],
+  "correta": 0,
+  "explicacao": "A primeira frase mostra que papai fez panquecas no domingo.",
+  "tiposErradas": [
+   "troca",
+   "inventado"
+  ]
+ },
+ {
+  "id": 5,
+  "textoBase": "A tartaruga Lili anda bem devagar pelo jardim. Ela procura folhas verdes para comer.",
+  "enunciado": "O que Lili procura no jardim?",
+  "opcoes": [
+   "Flores amarelas.",
+   "Folhas verdes.",
+   "Frutas doces."
+  ],
+  "correta": 1,
+  "explicacao": "O texto diz que Lili procura folhas verdes para comer.",
+  "tiposErradas": [
+   "inventado",
+   "troca"
+  ]
+ },
+ {
+  "id": 6,
+  "textoBase": "Lucas guardou seus lápis de cor dentro do estojo azul. Depois colocou o estojo na mochila.",
+  "enunciado": "Onde Lucas colocou o estojo azul?",
+  "opcoes": [
+   "Na cozinha.",
+   "Na gaveta.",
+   "Na mochila."
+  ],
+  "correta": 2,
+  "explicacao": "Na segunda frase, Lucas colocou o estojo na mochila.",
+  "tiposErradas": [
+   "inventado",
+   "troca"
+  ]
+ },
+ {
+  "id": 7,
+  "textoBase": "O passarinho amarelo fez um ninho no galho da goiabeira. De manhã ele canta bem alto.",
+  "enunciado": "Onde o passarinho fez o ninho?",
+  "opcoes": [
+   "No galho da goiabeira.",
+   "No telhado da casa.",
+   "No muro do quintal."
+  ],
+  "correta": 0,
+  "explicacao": "O texto explica que o ninho foi feito no galho da goiabeira.",
+  "tiposErradas": [
+   "inventado",
+   "troca"
+  ]
+ },
+ {
+  "id": 8,
+  "textoBase": "Clara lavou as mãos antes do almoço. Ela comeu arroz, feijão e salada de tomate.",
+  "enunciado": "O que Clara fez antes do almoço?",
+  "opcoes": [
+   "Comeu salada.",
+   "Lavou as mãos.",
+   "Escovou os dentes."
+  ],
+  "correta": 1,
+  "explicacao": "A primeira frase conta que Clara lavou as mãos antes do almoço.",
+  "tiposErradas": [
+   "trecho",
+   "inventado"
+  ]
+ },
+ {
+  "id": 9,
+  "textoBase": "O coelho Nino tem orelhas compridas e pelo macio. Ele adora pular perto da cerca.",
+  "enunciado": "Como são as orelhas do coelho Nino?",
+  "opcoes": [
+   "São bem curtas.",
+   "São bem sujas.",
+   "São compridas."
+  ],
+  "correta": 2,
+  "explicacao": "O texto descreve que Nino tem orelhas compridas.",
+  "tiposErradas": [
+   "contrario",
+   "inventado"
+  ]
+ },
+ {
+  "id": 10,
+  "textoBase": "Na aula de artes, Júlia pintou uma casa com telhado laranja. A professora elogiou o desenho.",
+  "enunciado": "O que Júlia pintou na aula de artes?",
+  "opcoes": [
+   "Uma casa.",
+   "Um carro.",
+   "Uma árvore."
+  ],
+  "correta": 0,
+  "explicacao": "Júlia pintou uma casa com telhado laranja.",
+  "tiposErradas": [
+   "inventado",
+   "troca"
+  ]
+ },
+ {
+  "id": 11,
+  "textoBase": "O patinho Zeca nadava na lagoa com seus irmãos. De repente, começou a ventar forte. A mamãe pata chamou todos para debaixo de suas asas.",
+  "enunciado": "Por que a mamãe pata chamou os filhotes?",
+  "opcoes": [
+   "Porque eles estavam nadando.",
+   "Porque começou a ventar forte.",
+   "Porque estava na hora de comer."
+  ],
+  "correta": 1,
+  "explicacao": "A mamãe pata chamou os filhotes logo depois que começou a ventar forte.",
+  "tiposErradas": [
+   "trecho",
+   "inventado"
+  ]
+ },
+ {
+  "id": 12,
+  "textoBase": "Mateus queria empinar pipa no parque. Ele olhou pela janela e viu o céu escuro. O menino decidiu ficar em casa montando um quebra-cabeça.",
+  "enunciado": "Qual pista do texto mostra que podia chover?",
+  "opcoes": [
+   "Mateus queria empinar pipa.",
+   "O vento derrubou a pipa.",
+   "Ele viu o céu escuro."
+  ],
+  "correta": 2,
+  "explicacao": "O céu escuro é a pista de que o tempo ia fechar para chover.",
+  "tiposErradas": [
+   "trecho",
+   "inventado"
+  ]
+ },
+ {
+  "id": 13,
+  "textoBase": "A formiguinha carregava uma migalha de pão bem pesada. A cigarra viu o esforço da amiga e resolveu ajudar. Juntas, levaram a comida até o formigueiro.",
+  "enunciado": "Como a cigarra ajudou a formiguinha?",
+  "opcoes": [
+   "Levou a comida junta até o formigueiro.",
+   "Comeu toda a migalha de pão sozinha.",
+   "Deixou a formiga trabalhando sozinha."
+  ],
+  "correta": 0,
+  "explicacao": "O texto conta que juntas elas levaram a comida até o formigueiro.",
+  "tiposErradas": [
+   "inventado",
+   "contrario"
+  ]
+ },
+ {
+  "id": 14,
+  "textoBase": "Vovô colheu tomates maduros na horta. Vovó cortou os tomates e colocou azeite e sal. Todos comeram a salada fresquinha no jantar.",
+  "enunciado": "Quem cortou os tomates para a salada?",
+  "opcoes": [
+   "O vovô cortou.",
+   "A vovó cortou.",
+   "Os netos cortaram."
+  ],
+  "correta": 1,
+  "explicacao": "Vovô colheu os tomates, mas foi a vovó quem cortou e temperou.",
+  "tiposErradas": [
+   "troca",
+   "inventado"
+  ]
+ },
+ {
+  "id": 15,
+  "textoBase": "O sapo Bento pulava alegre perto do rio. Ele viu uma mosca voando baixo. Com um salto rápido, tentou pegar o inseto, mas a mosca fugiu.",
+  "enunciado": "O que aconteceu no final da história?",
+  "opcoes": [
+   "O sapo comeu a mosca.",
+   "O sapo caiu dentro do rio.",
+   "A mosca fugiu do sapo."
+  ],
+  "correta": 2,
+  "explicacao": "A última frase diz que o sapo tentou pegar, mas a mosca fugiu.",
+  "tiposErradas": [
+   "contrario",
+   "inventado"
+  ]
+ },
+ {
+  "id": 16,
+  "textoBase": "No poema da escola:\n'O gato sobe no muro,\nolha a rua sem parar.\nQuando ouve um barulhinho,\ncorre logo para se esconder.'",
+  "enunciado": "Segundo o texto, quando o gato se esconde?",
+  "opcoes": [
+   "Quando ouve um barulhinho.",
+   "Quando sobe no muro.",
+   "Quando começa a chover."
+  ],
+  "correta": 0,
+  "explicacao": "O poema diz que quando o gato ouve um barulhinho, ele corre para se esconder.",
+  "tiposErradas": [
+   "trecho",
+   "inventado"
+  ]
+ },
+ {
+  "id": 17,
+  "textoBase": "Sofia esqueceu sua garrafa de água na sala de aula. Na hora da saída, ela voltou correndo para buscar. Ainda bem que a garrafa estava embaixo da carteira.",
+  "enunciado": "Onde Sofia encontrou a garrafa?",
+  "opcoes": [
+   "No pátio da escola.",
+   "Embaixo da carteira.",
+   "Dentro da mochila."
+  ],
+  "correta": 1,
+  "explicacao": "O texto informa que a garrafa estava embaixo da carteira.",
+  "tiposErradas": [
+   "inventado",
+   "troca"
+  ]
+ },
+ {
+  "id": 18,
+  "textoBase": "O leão dormia tranquilo à sombra da árvore. Um ratinho passou correndo e pisou na pata dele. O leão acordou bravo, mas deixou o ratinho ir embora.",
+  "enunciado": "Por que o leão acordou bravo?",
+  "opcoes": [
+   "Porque o ratinho fugiu rápido.",
+   "Porque estava muito calor ali.",
+   "Porque o ratinho pisou na pata dele."
+  ],
+  "correta": 2,
+  "explicacao": "O leão acordou bravo porque o ratinho pisou na pata dele.",
+  "tiposErradas": [
+   "trecho",
+   "inventado"
+  ]
+ },
+ {
+  "id": 19,
+  "textoBase": "Tia Helena fez um bolo de cenoura com calda de chocolate. Ela esperou o bolo esfriar antes de cortar. Depois, chamou os sobrinhos para lanchar.",
+  "enunciado": "O que tia Helena fez antes de cortar o bolo?",
+  "opcoes": [
+   "Esperou o bolo esfriar.",
+   "Chamou os sobrinhos.",
+   "Colocou a calda quente."
+  ],
+  "correta": 0,
+  "explicacao": "A segunda frase diz que ela esperou o bolo esfriar antes de cortar.",
+  "tiposErradas": [
+   "trecho",
+   "inventado"
+  ]
+ },
+ {
+  "id": 20,
+  "textoBase": "O trenzinho de brinquedo de Davi parou de andar no meio da sala. Davi olhou embaixo do brinquedo e viu que estava sem pilhas. Papai colocou pilhas novas e o trem voltou a apitar.",
+  "enunciado": "Por que o trenzinho parou de andar?",
+  "opcoes": [
+   "Porque voltou a apitar alto.",
+   "Porque estava sem pilhas.",
+   "Porque quebrou uma roda."
+  ],
+  "correta": 1,
+  "explicacao": "Davi descobriu que o brinquedo parou porque estava sem pilhas.",
+  "tiposErradas": [
+   "trecho",
+   "inventado"
+  ]
+ },
+ {
+  "id": 21,
+  "textoBase": "Léo ganhou uma bicicleta azul no sábado. No domingo cedo, ele foi andar na praça com o pai. Como ainda estava aprendendo, Léo usou capacete e joelheiras. Ele deu três voltas sem cair e ficou muito feliz.",
+  "enunciado": "Por que Léo usou capacete e joelheiras na praça?",
+  "opcoes": [
+   "Porque ganhou a bicicleta no sábado.",
+   "Porque ainda estava aprendendo a andar.",
+   "Porque caiu três vezes na praça."
+  ],
+  "correta": 1,
+  "explicacao": "Juntando as pistas, ele andava de bicicleta e usou proteção porque ainda estava aprendendo.",
+  "tiposErradas": [
+   "trecho",
+   "contrario"
+  ]
+ },
+ {
+  "id": 22,
+  "textoBase": "A raposa viu um cacho de uvas bem alto na parreira. Ela pulou uma, duas, três vezes, mas não alcançou. Cansada, a raposa foi embora dizendo que as uvas estavam verdes. Na verdade, elas estavam bem docinhas.",
+  "enunciado": "Por que a raposa foi embora sem comer as uvas?",
+  "opcoes": [
+   "Porque ela não alcançou as uvas.",
+   "Porque as uvas estavam muito azedas.",
+   "Porque ela não gostava de frutas."
+  ],
+  "correta": 0,
+  "explicacao": "Ela disse que estavam verdes só como desculpa, mas saiu porque não alcançou o cacho.",
+  "tiposErradas": [
+   "contrario",
+   "inventado"
+  ]
+ },
+ {
+  "id": 23,
+  "textoBase": "Nina e Caio foram ajudar a arrumar o quarto. Nina guardou todos os livros na estante. Caio juntou os carrinhos e colocou dentro do baú azul. Quando mamãe entrou, o chão estava limpinho e os brinquedos organizados.",
+  "enunciado": "Onde ficaram guardados os carrinhos depois da arrumação?",
+  "opcoes": [
+   "Na estante dos livros.",
+   "Espalhados pelo chão.",
+   "Dentro do baú azul."
+  ],
+  "correta": 2,
+  "explicacao": "O texto mostra que Nina guardou os livros na estante e Caio pôs os carrinhos no baú azul.",
+  "tiposErradas": [
+   "troca",
+   "contrario"
+  ]
+ },
+ {
+  "id": 24,
+  "textoBase": "Todo dia, o galo Carijó canta antes de o sol nascer. Hoje, porém, Carijó ficou rouco por causa do sereno da noite. Sem o canto do galo, os bichos do sítio dormiram até mais tarde. Só acordaram quando a fazendeira abriu a porteira.",
+  "enunciado": "Por que os bichos do sítio dormiram até mais tarde hoje?",
+  "opcoes": [
+   "Porque a porteira ficou fechada.",
+   "Porque o galo ficou rouco e não cantou.",
+   "Porque o sol não nasceu naquele dia."
+  ],
+  "correta": 1,
+  "explicacao": "Como o galo Carijó ficou rouco, faltou o canto dele para acordar os bichos cedo.",
+  "tiposErradas": [
+   "trecho",
+   "contrario"
+  ]
+ },
+ {
+  "id": 25,
+  "textoBase": "No poema da cozinha:\n'A panela no fogão\nfaz barulho de chiado.\nSobe um cheiro bem gostoso\nde feijão bem temperado.\nLogo a mesa está posta\npara o almoço animado.'",
+  "enunciado": "O que estava sendo cozinhado na panela do poema?",
+  "opcoes": [
+   "Um feijão bem temperado.",
+   "Um almoço bem animado.",
+   "Um bolo bem cheiroso."
+  ],
+  "correta": 0,
+  "explicacao": "Os versos falam do cheiro gostoso de feijão bem temperado que vinha da panela.",
+  "tiposErradas": [
+   "trecho",
+   "inventado"
+  ]
+ }
 ]

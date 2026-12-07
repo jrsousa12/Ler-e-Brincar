@@ -1,427 +1,427 @@
 [
-  {
-    "id": 1,
-    "enunciado": "Na biblioteca havia 145 livros. Chegaram 38 livros novos. Quantos livros há agora?",
-    "opcoes": [
-      "183",
-      "173",
-      "107"
-    ],
-    "correta": 0,
-    "explicacao": "Juntando 145 + 38 = 183 livros no total.",
-    "bncc": "EF03MA06",
-    "emoji": "📚",
-    "tiposErradas": [
-      "esqueceu_vai_um",
-      "trocou_por_subtracao"
-    ]
-  },
-  {
-    "id": 2,
-    "enunciado": "Pedro tinha 82 figurinhas e deu 27 para seu primo. Com quantas figurinhas ele ficou?",
-    "opcoes": [
-      "65",
-      "55",
-      "109"
-    ],
-    "correta": 1,
-    "explicacao": "Tirando 27 de 82, fazemos 82 - 27 = 55 figurinhas.",
-    "bncc": "EF03MA06",
-    "emoji": "🃏",
-    "tiposErradas": [
-      "subtraiu_ao_contrario",
-      "trocou_por_soma"
-    ]
-  },
-  {
-    "id": 3,
-    "enunciado": "Ana colheu 64 laranjas e Bia colheu 49. Quantas laranjas Ana colheu a mais que Bia?",
-    "opcoes": [
-      "25",
-      "113",
-      "15"
-    ],
-    "correta": 2,
-    "explicacao": "Comparando as quantidades: 64 - 49 = 15 laranjas a mais.",
-    "bncc": "EF03MA06",
-    "emoji": "🍊",
-    "tiposErradas": [
-      "subtraiu_ao_contrario",
-      "trocou_por_soma"
-    ]
-  },
-  {
-    "id": 4,
-    "enunciado": "Lucas precisa de 100 pontos para ganhar o jogo. Ele já fez 68. Quantos pontos faltam?",
-    "opcoes": [
-      "32",
-      "42",
-      "168"
-    ],
-    "correta": 0,
-    "explicacao": "Para completar 100 a partir de 68, fazemos 100 - 68 = 32 pontos.",
-    "bncc": "EF03MA06",
-    "emoji": "🎮",
-    "tiposErradas": [
-      "dez_a_mais",
-      "trocou_por_soma"
-    ]
-  },
-  {
-    "id": 5,
-    "enunciado": "Na escola estudam 230 meninas e 215 meninos. Quantos alunos estudam na escola ao todo?",
-    "opcoes": [
-      "15",
-      "445",
-      "455"
-    ],
-    "correta": 1,
-    "explicacao": "Somando meninas e meninos: 230 + 215 = 445 alunos.",
-    "bncc": "EF03MA06",
-    "emoji": "🏫",
-    "tiposErradas": [
-      "trocou_por_subtracao",
-      "dez_a_mais"
-    ]
-  },
-  {
-    "id": 6,
-    "enunciado": "Em um ônibus viajavam 46 pessoas. Na parada desceram 19. Quantas pessoas continuaram no ônibus?",
-    "opcoes": [
-      "33",
-      "65",
-      "27"
-    ],
-    "correta": 2,
-    "explicacao": "Tirando as 19 pessoas que desceram: 46 - 19 = 27 pessoas.",
-    "bncc": "EF03MA06",
-    "emoji": "🚌",
-    "tiposErradas": [
-      "subtraiu_ao_contrario",
-      "trocou_por_soma"
-    ]
-  },
-  {
-    "id": 7,
-    "enunciado": "O álbum de Sofia cabe 150 adesivos. Ela já colou 95. Quantos adesivos faltam para completar?",
-    "opcoes": [
-      "55",
-      "65",
-      "245"
-    ],
-    "correta": 0,
-    "explicacao": "Para chegar a 150, fazemos 150 - 95 = 55 adesivos.",
-    "bncc": "EF03MA06",
-    "emoji": "⭐",
-    "tiposErradas": [
-      "dez_a_mais",
-      "trocou_por_soma"
-    ]
-  },
-  {
-    "id": 8,
-    "enunciado": "Caio tem 73 bolinhas e Davi tem 58. Quantas bolinhas Davi tem a menos que Caio?",
-    "opcoes": [
-      "25",
-      "15",
-      "131"
-    ],
-    "correta": 1,
-    "explicacao": "A diferença entre 73 e 58 é 73 - 58 = 15 bolinhas.",
-    "bncc": "EF03MA06",
-    "emoji": "🔮",
-    "tiposErradas": [
-      "subtraiu_ao_contrario",
-      "trocou_por_soma"
-    ]
-  },
-  {
-    "id": 9,
-    "enunciado": "Na padaria foram feitos 128 pães de manhã e 145 à tarde. Quantos pães foram feitos no dia?",
-    "opcoes": [
-      "263",
-      "17",
-      "273"
-    ],
-    "correta": 2,
-    "explicacao": "Juntando os dois períodos: 128 + 145 = 273 pães.",
-    "bncc": "EF03MA06",
-    "emoji": "🥖",
-    "tiposErradas": [
-      "esqueceu_vai_um",
-      "trocou_por_subtracao"
-    ]
-  },
-  {
-    "id": 10,
-    "enunciado": "Vovó assou 90 biscoitos e as crianças comeram 34. Quantos biscoitos sobraram?",
-    "opcoes": [
-      "56",
-      "64",
-      "124"
-    ],
-    "correta": 0,
-    "explicacao": "Tirando os 34 biscoitos comidos: 90 - 34 = 56 biscoitos.",
-    "bncc": "EF03MA06",
-    "emoji": "🍪",
-    "tiposErradas": [
-      "subtraiu_ao_contrario",
-      "trocou_por_soma"
-    ]
-  },
-  {
-    "id": 11,
-    "enunciado": "Para uma excursão vão 120 alunos, mas só 85 entregaram o bilhete. Quantos alunos ainda faltam?",
-    "opcoes": [
-      "45",
-      "35",
-      "205"
-    ],
-    "correta": 1,
-    "explicacao": "Faltam 120 - 85 = 35 alunos entregarem o bilhete.",
-    "bncc": "EF03MA06",
-    "emoji": "🎒",
-    "tiposErradas": [
-      "dez_a_mais",
-      "trocou_por_soma"
-    ]
-  },
-  {
-    "id": 12,
-    "enunciado": "No sítio há 134 galinhas e 89 patos. Quantas galinhas há a mais que patos?",
-    "opcoes": [
-      "55",
-      "223",
-      "45"
-    ],
-    "correta": 2,
-    "explicacao": "Comparando os dois grupos: 134 - 89 = 45 galinhas a mais.",
-    "bncc": "EF03MA06",
-    "emoji": "🐔",
-    "tiposErradas": [
-      "dez_a_mais",
-      "trocou_por_soma"
-    ]
-  },
-  {
-    "id": 13,
-    "enunciado": "Júlia tinha 57 lápis de cor e ganhou uma caixa com 24 lápis. Com quantos ficou?",
-    "opcoes": [
-      "81",
-      "71",
-      "33"
-    ],
-    "correta": 0,
-    "explicacao": "Juntando os lápis: 57 + 24 = 81 lápis de cor.",
-    "bncc": "EF03MA06",
-    "emoji": "🖍️",
-    "tiposErradas": [
-      "esqueceu_vai_um",
-      "trocou_por_subtracao"
-    ]
-  },
-  {
-    "id": 14,
-    "enunciado": "Um livro tem 210 páginas. Mateus já leu 135 páginas. Quantas páginas faltam para terminar?",
-    "opcoes": [
-      "85",
-      "75",
-      "345"
-    ],
-    "correta": 1,
-    "explicacao": "Para completar a leitura: 210 - 135 = 75 páginas.",
-    "bncc": "EF03MA06",
-    "emoji": "📖",
-    "tiposErradas": [
-      "dez_a_mais",
-      "trocou_por_soma"
-    ]
-  },
-  {
-    "id": 15,
-    "enunciado": "Na horta havia 340 pés de alface. Foram colhidos 125. Quantos pés ficaram na horta?",
-    "opcoes": [
-      "225",
-      "465",
-      "215"
-    ],
-    "correta": 2,
-    "explicacao": "Tirando os colhidos: 340 - 125 = 215 pés de alface.",
-    "bncc": "EF03MA06",
-    "emoji": "🥬",
-    "tiposErradas": [
-      "subtraiu_ao_contrario",
-      "trocou_por_soma"
-    ]
-  },
-  {
-    "id": 16,
-    "enunciado": "O time azul fez 165 pontos e o time verde fez 148. Quantos pontos o time azul fez a mais?",
-    "opcoes": [
-      "17",
-      "23",
-      "313"
-    ],
-    "correta": 0,
-    "explicacao": "A diferença entre os pontos é 165 - 148 = 17 pontos.",
-    "bncc": "EF03MA06",
-    "emoji": "🏆",
-    "tiposErradas": [
-      "subtraiu_ao_contrario",
-      "trocou_por_soma"
-    ]
-  },
-  {
-    "id": 17,
-    "enunciado": "Em uma caixa havia 75 blocos. Clara colocou mais 48 blocos dentro. Quantos blocos há agora?",
-    "opcoes": [
-      "113",
-      "123",
-      "27"
-    ],
-    "correta": 1,
-    "explicacao": "Somando os blocos: 75 + 48 = 123 blocos.",
-    "bncc": "EF03MA06",
-    "emoji": "🧱",
-    "tiposErradas": [
-      "esqueceu_vai_um",
-      "trocou_por_subtracao"
-    ]
-  },
-  {
-    "id": 18,
-    "enunciado": "Papai plantou 180 mudas de flores, mas 45 secaram. Quantas mudas sobreviveram?",
-    "opcoes": [
-      "145",
-      "225",
-      "135"
-    ],
-    "correta": 2,
-    "explicacao": "Tirando as 45 mudas que secaram: 180 - 45 = 135 mudas.",
-    "bncc": "EF03MA06",
-    "emoji": "🌻",
-    "tiposErradas": [
-      "subtraiu_ao_contrario",
-      "trocou_por_soma"
-    ]
-  },
-  {
-    "id": 19,
-    "enunciado": "Beto quer juntar 200 tampinhas. Ele já tem 142. Quantas tampinhas ainda faltam?",
-    "opcoes": [
-      "58",
-      "68",
-      "342"
-    ],
-    "correta": 0,
-    "explicacao": "Para completar 200 tampinhas: 200 - 142 = 58 tampinhas.",
-    "bncc": "EF03MA06",
-    "emoji": "🥤",
-    "tiposErradas": [
-      "dez_a_mais",
-      "trocou_por_soma"
-    ]
-  },
-  {
-    "id": 20,
-    "enunciado": "Na gincana, a turma A arrecadou 315 brinquedos e a turma B arrecadou 280. Quantos arrecadaram juntas?",
-    "opcoes": [
-      "35",
-      "595",
-      "585"
-    ],
-    "correta": 1,
-    "explicacao": "Juntando as duas turmas: 315 + 280 = 595 brinquedos.",
-    "bncc": "EF03MA06",
-    "emoji": "🧸",
-    "tiposErradas": [
-      "trocou_por_subtracao",
-      "dez_a_menos"
-    ]
-  },
-  {
-    "id": 21,
-    "enunciado": "Havia 420 ingressos para o teatro e 375 foram vendidos. Quantos ingressos sobraram?",
-    "opcoes": [
-      "55",
-      "795",
-      "45"
-    ],
-    "correta": 2,
-    "explicacao": "Tirando os ingressos vendidos: 420 - 375 = 45 ingressos.",
-    "bncc": "EF03MA06",
-    "emoji": "🎟️",
-    "tiposErradas": [
-      "dez_a_mais",
-      "trocou_por_soma"
-    ]
-  },
-  {
-    "id": 22,
-    "enunciado": "Mariana tem 94 anos de história em sua coleção de selos e seu irmão tem 67. Quantos selos ela tem a mais?",
-    "opcoes": [
-      "27",
-      "33",
-      "161"
-    ],
-    "correta": 0,
-    "explicacao": "Comparando os selos: 94 - 67 = 27 selos a mais.",
-    "bncc": "EF03MA06",
-    "emoji": "✉️",
-    "tiposErradas": [
-      "subtraiu_ao_contrario",
-      "trocou_por_soma"
-    ]
-  },
-  {
-    "id": 23,
-    "enunciado": "No caminhão havia 250 pacotes de farinha. Foram entregues 130 na loja. Quantos pacotes restaram?",
-    "opcoes": [
-      "380",
-      "120",
-      "130"
-    ],
-    "correta": 1,
-    "explicacao": "Tirando os 130 pacotes entregues: 250 - 130 = 120 pacotes.",
-    "bncc": "EF03MA06",
-    "emoji": "🚚",
-    "tiposErradas": [
-      "trocou_por_soma",
-      "dez_a_mais"
-    ]
-  },
-  {
-    "id": 24,
-    "enunciado": "Tio João colheu 176 mangas pela manhã e 158 à tarde. Quantas mangas ele colheu ao todo?",
-    "opcoes": [
-      "324",
-      "18",
-      "334"
-    ],
-    "correta": 2,
-    "explicacao": "Somando as duas colheitas: 176 + 158 = 334 mangas.",
-    "bncc": "EF03MA06",
-    "emoji": "🥭",
-    "tiposErradas": [
-      "esqueceu_vai_um",
-      "trocou_por_subtracao"
-    ]
-  },
-  {
-    "id": 25,
-    "enunciado": "Uma caixa comporta 500 bolinhas. Já foram colocadas 360. Quantas bolinhas faltam para encher?",
-    "opcoes": [
-      "140",
-      "240",
-      "860"
-    ],
-    "correta": 0,
-    "explicacao": "Para completar 500 bolinhas: 500 - 360 = 140 bolinhas.",
-    "bncc": "EF03MA06",
-    "emoji": "⚽",
-    "tiposErradas": [
-      "dez_a_mais",
-      "trocou_por_soma"
-    ]
-  }
+ {
+  "id": 1,
+  "enunciado": "Na biblioteca havia 145 livros. Chegaram 38 livros novos. Quantos livros há agora?",
+  "opcoes": [
+   "183",
+   "173",
+   "107"
+  ],
+  "correta": 0,
+  "explicacao": "Juntando 145 + 38 = 183 livros no total.",
+  "bncc": "EF03MA06",
+  "emoji": "📚",
+  "tiposErradas": [
+   "esqueceu_vai_um",
+   "trocou_por_subtracao"
+  ]
+ },
+ {
+  "id": 2,
+  "enunciado": "Pedro tinha 82 figurinhas e deu 27 para seu primo. Com quantas figurinhas ele ficou?",
+  "opcoes": [
+   "56",
+   "55",
+   "45"
+  ],
+  "correta": 1,
+  "explicacao": "Tirando 27 de 82, fazemos 82 - 27 = 55 figurinhas.",
+  "bncc": "EF03MA06",
+  "emoji": "🃏",
+  "tiposErradas": [
+   "um_a_mais",
+   "dez_a_menos"
+  ]
+ },
+ {
+  "id": 3,
+  "enunciado": "Ana colheu 64 laranjas e Bia colheu 49. Quantas laranjas Ana colheu a mais que Bia?",
+  "opcoes": [
+   "25",
+   "14",
+   "15"
+  ],
+  "correta": 2,
+  "explicacao": "Comparando as quantidades: 64 - 49 = 15 laranjas a mais.",
+  "bncc": "EF03MA06",
+  "emoji": "🍊",
+  "tiposErradas": [
+   "dez_a_mais",
+   "um_a_menos"
+  ]
+ },
+ {
+  "id": 4,
+  "enunciado": "Lucas precisa de 100 pontos para ganhar o jogo. Ele já fez 68. Quantos pontos faltam?",
+  "opcoes": [
+   "32",
+   "33",
+   "22"
+  ],
+  "correta": 0,
+  "explicacao": "Para completar 100 a partir de 68, fazemos 100 - 68 = 32 pontos.",
+  "bncc": "EF03MA06",
+  "emoji": "🎮",
+  "tiposErradas": [
+   "um_a_mais",
+   "dez_a_menos"
+  ]
+ },
+ {
+  "id": 5,
+  "enunciado": "Na escola estudam 230 meninas e 215 meninos. Quantos alunos estudam na escola ao todo?",
+  "opcoes": [
+   "455",
+   "445",
+   "444"
+  ],
+  "correta": 1,
+  "explicacao": "Somando meninas e meninos: 230 + 215 = 445 alunos.",
+  "bncc": "EF03MA06",
+  "emoji": "🏫",
+  "tiposErradas": [
+   "dez_a_mais",
+   "um_a_menos"
+  ]
+ },
+ {
+  "id": 6,
+  "enunciado": "Em um ônibus viajavam 46 pessoas. Na parada desceram 19. Quantas pessoas continuaram no ônibus?",
+  "opcoes": [
+   "28",
+   "17",
+   "27"
+  ],
+  "correta": 2,
+  "explicacao": "Tirando as 19 pessoas que desceram: 46 - 19 = 27 pessoas.",
+  "bncc": "EF03MA06",
+  "emoji": "🚌",
+  "tiposErradas": [
+   "um_a_mais",
+   "dez_a_menos"
+  ]
+ },
+ {
+  "id": 7,
+  "enunciado": "O álbum de Sofia cabe 150 adesivos. Ela já colou 95. Quantos adesivos faltam para completar?",
+  "opcoes": [
+   "55",
+   "65",
+   "54"
+  ],
+  "correta": 0,
+  "explicacao": "Para chegar a 150, fazemos 150 - 95 = 55 adesivos.",
+  "bncc": "EF03MA06",
+  "emoji": "⭐",
+  "tiposErradas": [
+   "dez_a_mais",
+   "um_a_menos"
+  ]
+ },
+ {
+  "id": 8,
+  "enunciado": "Caio tem 73 bolinhas e Davi tem 58. Quantas bolinhas Davi tem a menos que Caio?",
+  "opcoes": [
+   "16",
+   "15",
+   "5"
+  ],
+  "correta": 1,
+  "explicacao": "A diferença entre 73 e 58 é 73 - 58 = 15 bolinhas.",
+  "bncc": "EF03MA06",
+  "emoji": "🔮",
+  "tiposErradas": [
+   "um_a_mais",
+   "dez_a_menos"
+  ]
+ },
+ {
+  "id": 9,
+  "enunciado": "Na padaria foram feitos 128 pães de manhã e 145 à tarde. Quantos pães foram feitos no dia?",
+  "opcoes": [
+   "283",
+   "272",
+   "273"
+  ],
+  "correta": 2,
+  "explicacao": "Juntando os dois períodos: 128 + 145 = 273 pães.",
+  "bncc": "EF03MA06",
+  "emoji": "🥖",
+  "tiposErradas": [
+   "dez_a_mais",
+   "um_a_menos"
+  ]
+ },
+ {
+  "id": 10,
+  "enunciado": "Vovó assou 90 biscoitos e as crianças comeram 34. Quantos biscoitos sobraram?",
+  "opcoes": [
+   "56",
+   "57",
+   "46"
+  ],
+  "correta": 0,
+  "explicacao": "Tirando os 34 biscoitos comidos: 90 - 34 = 56 biscoitos.",
+  "bncc": "EF03MA06",
+  "emoji": "🍪",
+  "tiposErradas": [
+   "um_a_mais",
+   "dez_a_menos"
+  ]
+ },
+ {
+  "id": 11,
+  "enunciado": "Para uma excursão vão 120 alunos, mas só 85 entregaram o bilhete. Quantos alunos ainda faltam?",
+  "opcoes": [
+   "45",
+   "35",
+   "34"
+  ],
+  "correta": 1,
+  "explicacao": "Faltam 120 - 85 = 35 alunos entregarem o bilhete.",
+  "bncc": "EF03MA06",
+  "emoji": "🎒",
+  "tiposErradas": [
+   "dez_a_mais",
+   "um_a_menos"
+  ]
+ },
+ {
+  "id": 12,
+  "enunciado": "No sítio há 134 galinhas e 89 patos. Quantas galinhas há a mais que patos?",
+  "opcoes": [
+   "46",
+   "35",
+   "45"
+  ],
+  "correta": 2,
+  "explicacao": "Comparando os dois grupos: 134 - 89 = 45 galinhas a mais.",
+  "bncc": "EF03MA06",
+  "emoji": "🐔",
+  "tiposErradas": [
+   "um_a_mais",
+   "dez_a_menos"
+  ]
+ },
+ {
+  "id": 13,
+  "enunciado": "Júlia tinha 57 lápis de cor e ganhou uma caixa com 24 lápis. Com quantos ficou?",
+  "opcoes": [
+   "81",
+   "91",
+   "80"
+  ],
+  "correta": 0,
+  "explicacao": "Juntando os lápis: 57 + 24 = 81 lápis de cor.",
+  "bncc": "EF03MA06",
+  "emoji": "🖍️",
+  "tiposErradas": [
+   "dez_a_mais",
+   "um_a_menos"
+  ]
+ },
+ {
+  "id": 14,
+  "enunciado": "Um livro tem 210 páginas. Mateus já leu 135 páginas. Quantas páginas faltam para terminar?",
+  "opcoes": [
+   "76",
+   "75",
+   "65"
+  ],
+  "correta": 1,
+  "explicacao": "Para completar a leitura: 210 - 135 = 75 páginas.",
+  "bncc": "EF03MA06",
+  "emoji": "📖",
+  "tiposErradas": [
+   "um_a_mais",
+   "dez_a_menos"
+  ]
+ },
+ {
+  "id": 15,
+  "enunciado": "Na horta havia 340 pés de alface. Foram colhidos 125. Quantos pés ficaram na horta?",
+  "opcoes": [
+   "225",
+   "214",
+   "215"
+  ],
+  "correta": 2,
+  "explicacao": "Tirando os colhidos: 340 - 125 = 215 pés de alface.",
+  "bncc": "EF03MA06",
+  "emoji": "🥬",
+  "tiposErradas": [
+   "dez_a_mais",
+   "um_a_menos"
+  ]
+ },
+ {
+  "id": 16,
+  "enunciado": "O time azul fez 165 pontos e o time verde fez 148. Quantos pontos o time azul fez a mais?",
+  "opcoes": [
+   "17",
+   "18",
+   "7"
+  ],
+  "correta": 0,
+  "explicacao": "A diferença entre os pontos é 165 - 148 = 17 pontos.",
+  "bncc": "EF03MA06",
+  "emoji": "🏆",
+  "tiposErradas": [
+   "um_a_mais",
+   "dez_a_menos"
+  ]
+ },
+ {
+  "id": 17,
+  "enunciado": "Em uma caixa havia 75 blocos. Clara colocou mais 48 blocos dentro. Quantos blocos há agora?",
+  "opcoes": [
+   "133",
+   "123",
+   "122"
+  ],
+  "correta": 1,
+  "explicacao": "Somando os blocos: 75 + 48 = 123 blocos.",
+  "bncc": "EF03MA06",
+  "emoji": "🧱",
+  "tiposErradas": [
+   "dez_a_mais",
+   "um_a_menos"
+  ]
+ },
+ {
+  "id": 18,
+  "enunciado": "Papai plantou 180 mudas de flores, mas 45 secaram. Quantas mudas sobreviveram?",
+  "opcoes": [
+   "136",
+   "125",
+   "135"
+  ],
+  "correta": 2,
+  "explicacao": "Tirando as 45 mudas que secaram: 180 - 45 = 135 mudas.",
+  "bncc": "EF03MA06",
+  "emoji": "🌻",
+  "tiposErradas": [
+   "um_a_mais",
+   "dez_a_menos"
+  ]
+ },
+ {
+  "id": 19,
+  "enunciado": "Beto quer juntar 200 tampinhas. Ele já tem 142. Quantas tampinhas ainda faltam?",
+  "opcoes": [
+   "58",
+   "68",
+   "57"
+  ],
+  "correta": 0,
+  "explicacao": "Para completar 200 tampinhas: 200 - 142 = 58 tampinhas.",
+  "bncc": "EF03MA06",
+  "emoji": "🥤",
+  "tiposErradas": [
+   "dez_a_mais",
+   "um_a_menos"
+  ]
+ },
+ {
+  "id": 20,
+  "enunciado": "Na gincana, a turma A arrecadou 315 brinquedos e a turma B arrecadou 280. Quantos arrecadaram juntas?",
+  "opcoes": [
+   "596",
+   "595",
+   "585"
+  ],
+  "correta": 1,
+  "explicacao": "Juntando as duas turmas: 315 + 280 = 595 brinquedos.",
+  "bncc": "EF03MA06",
+  "emoji": "🧸",
+  "tiposErradas": [
+   "um_a_mais",
+   "dez_a_menos"
+  ]
+ },
+ {
+  "id": 21,
+  "enunciado": "Havia 420 ingressos para o teatro e 375 foram vendidos. Quantos ingressos sobraram?",
+  "opcoes": [
+   "55",
+   "44",
+   "45"
+  ],
+  "correta": 2,
+  "explicacao": "Tirando os ingressos vendidos: 420 - 375 = 45 ingressos.",
+  "bncc": "EF03MA06",
+  "emoji": "🎟️",
+  "tiposErradas": [
+   "dez_a_mais",
+   "um_a_menos"
+  ]
+ },
+ {
+  "id": 22,
+  "enunciado": "Mariana tem 94 selos na coleção e seu irmão tem 67. Quantos selos ela tem a mais?",
+  "opcoes": [
+   "27",
+   "28",
+   "17"
+  ],
+  "correta": 0,
+  "explicacao": "Comparando os selos: 94 - 67 = 27 selos a mais.",
+  "bncc": "EF03MA06",
+  "emoji": "✉️",
+  "tiposErradas": [
+   "um_a_mais",
+   "dez_a_menos"
+  ]
+ },
+ {
+  "id": 23,
+  "enunciado": "No caminhão havia 250 pacotes de farinha. Foram entregues 130 na loja. Quantos pacotes restaram?",
+  "opcoes": [
+   "130",
+   "120",
+   "119"
+  ],
+  "correta": 1,
+  "explicacao": "Tirando os 130 pacotes entregues: 250 - 130 = 120 pacotes.",
+  "bncc": "EF03MA06",
+  "emoji": "🚚",
+  "tiposErradas": [
+   "dez_a_mais",
+   "um_a_menos"
+  ]
+ },
+ {
+  "id": 24,
+  "enunciado": "Tio João colheu 176 mangas pela manhã e 158 à tarde. Quantas mangas ele colheu ao todo?",
+  "opcoes": [
+   "335",
+   "324",
+   "334"
+  ],
+  "correta": 2,
+  "explicacao": "Somando as duas colheitas: 176 + 158 = 334 mangas.",
+  "bncc": "EF03MA06",
+  "emoji": "🥭",
+  "tiposErradas": [
+   "um_a_mais",
+   "dez_a_menos"
+  ]
+ },
+ {
+  "id": 25,
+  "enunciado": "Uma caixa comporta 500 bolinhas. Já foram colocadas 360. Quantas bolinhas faltam para encher?",
+  "opcoes": [
+   "140",
+   "150",
+   "139"
+  ],
+  "correta": 0,
+  "explicacao": "Para completar 500 bolinhas: 500 - 360 = 140 bolinhas.",
+  "bncc": "EF03MA06",
+  "emoji": "⚽",
+  "tiposErradas": [
+   "dez_a_mais",
+   "um_a_menos"
+  ]
+ }
 ]

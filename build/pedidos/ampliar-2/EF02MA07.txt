@@ -1,0 +1,22 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-2/EF02MA07.json por build/importar-mat.js (21 itens)
+? Qual conta representa 5 grupos de 2 lápis? | 5 + 2 | *5 x 2 | 4 x 2 | Cinco grupos iguais de 2 lápis formam a multiplicação 5 x 2. | bncc=EF02MA07 | emoji=✏️
+? Na sala há 3 fileiras com 5 cadeiras em cada fileira. Quantas cadeiras são ao todo? | 10 | *15 | 8 | São 3 fileiras de 5 cadeiras: 5 + 5 + 5 = 15 cadeiras. | bncc=EF02MA07 | emoji=🪑
+? Vovô comprou 4 pacotes com 3 biscoitos dentro. Quantos biscoitos ele comprou? | *12 | 7 | 15 | Quatro pacotes de 3 biscoitos dão 4 x 3 = 12 biscoitos. | bncc=EF02MA07 | emoji=🍪
+? Qual soma mostra o mesmo que 3 vezes o número 4? | 3 + 4 | *4 + 4 + 4 | 4 + 4 | Três vezes o 4 significa somar o 4 três vezes: 4 + 4 + 4. | bncc=EF02MA07 | emoji=🔢
+? Mamãe arrumou 2 pratos com 6 morangos em cima. Quantos morangos há nos pratos? | 8 | *12 | 18 | Dois grupos de 6 morangos formam 6 + 6 = 12 morangos. | bncc=EF02MA07 | emoji=🍓
+? Quanto é 6 grupos de 2 figurinhas? | *12 | 8 | 10 | Seis grupos de 2 figurinhas dão 6 x 2 = 12 figurinhas. | bncc=EF02MA07 | emoji=🃏
+? No jardim há 4 vasos com 4 flores plantadas. Quantas flores há no total? | 8 | 12 | *16 | Quatro vasos de 4 flores somam 4 + 4 + 4 + 4 = 16 flores. | bncc=EF02MA07 | emoji=🌸
+? Qual multiplicação dá o mesmo resultado que 5 + 5 + 5 + 5? | *4 x 5 | 5 + 4 | 3 x 5 | O número 5 aparece 4 vezes na soma, por isso é 4 x 5 = 20. | bncc=EF02MA07 | emoji=⭐
+? Lucas guardou 3 pacotes com 6 carrinhos dentro. Quantos carrinhos ele guardou? | 9 | *18 | 12 | Três grupos de 6 carrinhos dão 3 x 6 = 18 carrinhos. | bncc=EF02MA07 | emoji=🚗
+? Na festa havia 5 mesas com 4 balões presos. Quantos balões havia ao todo? | *20 | 18 | 24 | Cinco grupos de 4 balões formam 5 x 4 = 20 balões. | bncc=EF02MA07 | emoji=🎈
+? Qual conta mostra 2 grupos de 7 maçãs? | 2 + 7 | 3 x 7 | *2 x 7 | Dois grupos iguais de 7 maçãs são representados por 2 x 7. | bncc=EF02MA07 | emoji=🍎
+? Tia Ana fez 3 fileiras de 7 vasos na varanda. Quantos vasos ela colocou? | 14 | *21 | 24 | Três fileiras de 7 vasos somam 7 + 7 + 7 = 21 vasos. | bncc=EF02MA07 | emoji=🪴
+? Quanto é 4 vezes o número 6? | *24 | 22 | 18 | Quatro grupos de 6 dão 6 + 6 + 6 + 6 = 24. | bncc=EF02MA07 | emoji=🎲
+? Pedro juntou 5 grupos de 3 bolinhas de gude. Quantas bolinhas ele juntou? | 8 | 12 | *15 | Cinco grupos de 3 bolinhas formam 5 x 3 = 15 bolinhas. | bncc=EF02MA07 | emoji=🔮
+? Qual soma é igual a 2 vezes o número 8? | *8 + 8 | 2 + 8 | 8 + 8 + 8 | Duas vezes o 8 significa somar 8 + 8, que dá 16. | bncc=EF02MA07 | emoji=🍒
+? Na estante há 3 fileiras com 8 livros arrumados. Quantos livros são ao todo? | 16 | *24 | 26 | Três fileiras de 8 livros dão 3 x 8 = 24 livros. | bncc=EF02MA07 | emoji=📚
+? Papai comprou 6 pacotes com 3 pães dentro. Quantos pães ele comprou? | *18 | 9 | 15 | Seis pacotes de 3 pães formam 6 x 3 = 18 pães. | bncc=EF02MA07 | emoji=🥖
+? Quanto é 2 grupos de 9 adesivos? | 11 | 27 | *18 | Dois grupos de 9 adesivos dão 9 + 9 = 18 adesivos. | bncc=EF02MA07 | emoji=🌟
+? Qual multiplicação representa 6 + 6 + 6 + 6 + 6? | 6 + 5 | *5 x 6 | 4 x 6 | O 6 foi somado 5 vezes, então a conta é 5 x 6 = 30. | bncc=EF02MA07 | emoji=🧁
+? No pomar há 4 fileiras com 7 árvores plantadas. Quantas árvores há no pomar? | *28 | 30 | 21 | Quatro fileiras de 7 árvores dão 4 x 7 = 28 árvores. | bncc=EF02MA07 | emoji=🌳
+? Sofia fez 3 grupos de 9 conchinhas na praia. Quantas conchinhas ela juntou? | 18 | 29 | *27 | Três grupos de 9 conchinhas somam 9 + 9 + 9 = 27 conchinhas. | bncc=EF02MA07 | emoji=🐚

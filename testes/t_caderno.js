@@ -60,11 +60,11 @@ const fraca = habs[0];
 let pesada = K.vazio();
 for (let i = 0; i < 10; i++) pesada = K.anotar(pesada, { id: 'f' + i, materia: 'z', habilidadeBNCC: fraca }, false, 'd');
 pesada.itens = {};
-// Simula 200 dias (troca a data de "hoje") e conta quantas vezes a habilidade fraca cai na missão.
+// Simula 800 dias (troca a data de "hoje") e conta quantas vezes a habilidade fraca cai na missão.
 const contar = (cadx, conta = p => p.tipo === 'mat' && LB.mat.find(x => x.id === p.id).habilidadeBNCC === fraca) => {
   const Real = Date;
   let n = 0;
-  for (let d = 1; d <= 200; d++) {
+  for (let d = 1; d <= 800; d++) {
     const t = criar(cadx);
     globalThis.Date = class extends Real { constructor(...x) { super(...(x.length ? x : [Real.UTC(2026, 0, d, 12)])); } };
     t.m.garantir();

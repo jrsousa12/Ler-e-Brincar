@@ -26,3 +26,6 @@ Exemplos:
 ## Decisões tomadas (para não perguntar de novo)
 - 24/11: a voz do aparelho fala em português do Brasil (conferido pelo dono).
 - 24/11: a impressão dos desenhos funciona no tablet e no celular (conferido pelo dono).
+
+## 07/12 — Protocolo de correção da ampliação
+Decisão do dono: lotes barrados pelo `gravar` são corrigidos pelo Claude na própria sessão (não voltam ao Gemini). Detalhes em `build/CLAUDE.md`.
