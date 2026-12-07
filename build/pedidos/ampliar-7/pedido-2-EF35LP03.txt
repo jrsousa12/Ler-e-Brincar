@@ -1,0 +1,106 @@
+Você vai criar 25 questões de leitura e interpretação de texto em português do Brasil
+para uma criança de 8 anos (BNCC, 3º ano do Ensino Fundamental).
+Tema do lote: ideia principal do texto (do que o texto fala).
+Dificuldade: Nível 2, médio: texto de 3 ou 4 frases curtas com um assunto principal e um ou dois detalhes; o assunto aparece no começo, mas não em todas as frases. Perguntas como "Do que o texto fala?", "Qual é o assunto principal?" ou "Qual é o melhor título para o texto?". Uma errada é sempre um detalhe verdadeiro do texto ("trecho"), para ela aprender a separar detalhe de assunto. Sem "exagero".
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Cada questão é um objeto assim:
+
+[
+  {
+    "id": 1,
+    "textoBase": "Lia acordou cedo. Calçou as botas e pegou o guarda-chuva antes de sair.",
+    "enunciado": "Qual pista do texto mostra que estava chovendo?",
+    "opcoes": [
+      "Ela pegou o guarda-chuva.",
+      "Ela acordou bem cedo.",
+      "Ela saiu sem as botas."
+    ],
+    "correta": 0,
+    "explicacao": "Quem pega guarda-chuva espera chuva. Acordar cedo não tem a ver com o tempo.",
+    "tiposErradas": ["trecho", "contrario"]
+  }
+]
+
+- "id": número de 1 em diante.
+- "textoBase": texto curto (2 a 5 frases) que a criança lê. Pode faltar só se o enunciado já trouxer tudo.
+- "enunciado": a pergunta, curta e clara.
+- "opcoes": exatamente 3 opções.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira). Varie a posição.
+- "explicacao": 1 ou 2 frases simples dizendo por que a certa está certa.
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem (lista abaixo).
+
+## Regras da resposta certa
+
+- Curta: no máximo 45 letras no 2º ano e 60 no 3º ano.
+- Quando a pergunta fala em "pista" ou "segundo o texto", a certa usa palavras do próprio texto
+  (no máximo 1 palavra nova).
+- Só uma opção pode estar certa.
+
+## Regras das respostas erradas
+
+- Cada errada tem quase o mesmo tamanho da certa (nem muito menor, nem muito maior).
+- Mesmo jeito de frase da certa: se a certa começa com "Porque" ou "Para", as erradas também.
+- A errada nunca pode ser verdade pelo texto.
+- Nada de opção absurda que a criança descarta sem ler (lua, neve, dinossauro, foguete, mágica...).
+- As duas erradas de uma questão são de tipos DIFERENTES. Tipos aceitos:
+  - 2º e 3º ano:
+    - "trecho": outra informação verdadeira do texto, mas que não responde à pergunta.
+    - "contrario": diz o contrário do que o texto conta.
+    - "troca": troca o personagem, o objeto, o lugar ou o momento.
+    - "inventado": coisa possível no dia a dia, mas que o texto não conta.
+  - Só no 3º ano, também:
+    - "parcial": só uma parte da resposta, ou uma parte certa junto com uma errada.
+    - "exagero": generaliza ou exagera (sempre, nunca, todos, nenhum).
+
+## Cuidados de escrita
+
+- Português do Brasil, frases curtas, palavras do dia a dia de uma criança.
+- Não use o caractere "|" em nenhum lugar.
+- Nenhuma opção ou explicação pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Situações de casa, escola, família, bichos e brincadeiras; nada assustador ou triste demais.
+
+Atenção: todas as 25 questões são deste tema (BNCC EF35LP03).
+Não repita nem copie estas, que já existem no app:
+- Leia: "Tico é um cachorro alegre. Tico gosta de correr no quintal. Tico abana o rabo quand → Do cachorro Tico.
+- Leia: "A gata Mimi dorme na rede. Mimi lambe a patinha. Mimi gosta de ficar no sol." Sobre → Da gata Mimi.
+- Leia: "Bia pinta desenhos coloridos. Bia usa lápis de cor. Bia guarda os desenhos na pasta → Dos desenhos da Bia.
+- Leia: "O coelho Pipoca come cenoura. Pipoca pula pela grama. Pipoca tem orelhas grandes."  → Do coelho Pipoca.
+- Leia: "Pedro anda de bicicleta na praça. Pedro toca a campainha. Pedro pedala devagar." Do → De Pedro andando de bike.
+- Leia: "A tartaruga Lenta anda devagar. Lenta passeia pelo jardim. Lenta gosta de folhas ve → Da tartaruga Lenta.
+- Leia: "Sofia lê histórias antes de dormir. Sofia escolhe livros com figuras. Sofia guarda  → De Sofia lendo livros.
+- Leia: "O pato Zeca nada na lagoa. Zeca bate as asas na água. Zeca faz barulho feliz." Sobr → Do pato Zeca na lagoa.
+- Leia: "Lucas rega as plantas no quintal. Lucas usa o regador azul. Lucas cuida das flores. → De Lucas cuidando de plantas.
+- Leia: "A galinha Pintadinha cisca no terreiro. Pintadinha bica o milho. Pintadinha chama o → Da galinha Pintadinha.
+- Leia: "Duda monta blocos coloridos no tapete. Duda faz torres altas. Duda mostra a torre p → De Duda brincando de montar.
+- Leia: "O peixe Dourado nada no aquário. Dourado abre e fecha a boca. Dourado segue o dedo  → Do peixe Dourado.
+- Leia: "Caio arruma a mochila para a aula. Caio coloca o caderno e o estojo. Caio fecha o z → De Caio arrumando a mochila.
+- Leia: "A abelha Zuzu voa pelo jardim. Zuzu pousa nas flores. Zuzu leva pólen com cuidado." → Da abelha Zuzu.
+- Leia: "Vovó faz bolo de banana na cozinha. Vovó amassa as bananas maduras. Vovó coloca o b → Da vovó fazendo bolo.
+- Leia: "O cavalo Trovão corre no pasto. Trovão balança a crina ao vento. Trovão para perto  → Do cavalo Trovão.
+- Leia: "Mari toca chocalho com o bebê. Mari canta uma música calma. Mari sorri para o bebê. → De Mari brincando com o bebê.
+- Leia: "O macaquinho Chico sobe no galho. Chico pega uma fruta madura. Chico balança a caud → Do macaquinho Chico.
+- Leia: "Rafa lava as mãos antes do lanche. Rafa passa sabão com calma. Rafa enxágua e seca  → De Rafa lavando as mãos.
+- Leia: "A coruja Luna abre os olhos à noite. Luna observa a árvore quietinha. Luna gira a c → Da coruja Luna.
+- Leia: "A feira de sábado enche a rua de cor e cheiro bom. Dona Sônia escolhe mangas bem do → O movimento da feira de sábado.
+- Leia: "O cuidado com os dentes evita cáries e dor. Escovar depois das refeições ajuda a li → Do cuidado diário com os dentes.
+- Leia: "A horta da escola ganhou mudas de alface e coentro. Os alunos cavaram a terra com p → A horta cuidada pelos alunos.
+- Leia: "A chuva da tarde refrescou o bairro inteiro. As folhas das árvores ficaram brilhant → A chuva da tarde e seus efeitos.
+- Leia: "Brincar de esconde-esconde reúne a turma no recreio. Quem conta fica de olhos fecha → A brincadeira de esconde-esconde.
+- Leia: "A biblioteca do bairro tem muitos livros infantis. As estantes ficam separadas por  → A biblioteca e seus livros.
+- Leia: "Economizar água ajuda o planeta e evita desperdício. Fechar a torneira ao ensaboar  → Como economizar água no dia a dia.
+- Leia: "A viagem de barco pelo rio foi calma e bonita. O motor fazia um som suave na água.  → O passeio de barco pelo rio.
+- Leia: "O cachorro Bob aprendeu a sentar quando ganha carinho. Ele presta atenção na voz de → Bob aprendendo comandos.
+- Leia: "O café da manhã dá energia para começar bem o dia. Pão, fruta e leite matam a fome  → A importância do café da manhã.
+- Leia: "A roda de leitura da turma aconteceu na sombra da mangueira. Cada aluno trouxe um c → A roda de leitura da turma.
+- Leia: "Separar o lixo ajuda na reciclagem e limpa a cidade. Papel, vidro e plástico vão pa → Separar o lixo para reciclar.
+- Leia: "O ensaio da peça de teatro deixou a turma animada. Os atores treinavam as falas com → O ensaio da peça de teatro.
+- Leia: "Andar de patins exige equilíbrio e bastante treino. Joelheiras protegem em caso de  → Aprender a andar de patins.
+- Leia: "O cuidado com os animais de estimação exige carinho e atenção. Eles precisam de águ → Cuidar bem dos animais de estimação.
+- Leia: "A festa junina da escola teve música, dança e comidas típicas. As bandeirinhas enfe → A festa junina da escola.
+- Leia: "Dormir bem ajuda o corpo a descansar e crescer com saúde. Um quarto escuro e silenc → A importância de dormir bem.
+- Leia: "O jogo de tabuleiro ensinou a esperar a vez e respeitar regras. Quatro amigos jogav → O jogo de tabuleiro com amigos.
+- Leia: "Plantar árvores deixa o ar mais fresco e dá sombra. As raízes ajudam a segurar a te → Os benefícios de plantar árvores.
+- Leia: "O passeio ao zoológico encantou as crianças do 3º ano. Elas observaram macacos, ara → O passeio da turma ao zoológico.

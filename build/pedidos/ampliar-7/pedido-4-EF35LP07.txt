@@ -1,0 +1,97 @@
+Você vai criar 25 questões de Língua Portuguesa em português do Brasil
+para uma criança de 8 anos (BNCC, 3º ano do Ensino Fundamental) que tem dificuldade na matéria.
+Tema do lote: escrever frases certas: plural, concordância e ortografia.
+São questões curtas sobre a língua (escrita, sons, sílabas, frases), não de leitura de texto.
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Cada questão é um objeto assim:
+
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": ["galinha", "galina", "galiha"],
+    "correta": 0,
+    "explicacao": "Galinha se escreve com NH: ga-li-nha.",
+    "tiposErradas": ["falta-letra", "troca-letra"]
+  }
+]
+
+- "id": número de 1 em diante.
+- "enunciado": a pergunta, curta e clara (no máximo 2 frases). Pode trazer uma frase ou palavras para a criança olhar,
+  entre aspas simples. Ex.: "Qual palavra completa a frase 'O ___ late muito.'?"
+- "opcoes": exatamente 3 opções, curtas (de preferência uma palavra ou uma frase pequena), todas diferentes.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira). Varie a posição ao longo do lote.
+- "explicacao": 1 ou 2 frases simples que dizem a resposta certa e por quê (ex.: a regra ou a separação em sílabas).
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem (lista abaixo).
+
+## Regras
+
+- Só uma opção pode estar certa. A certa tem no máximo 60 letras.
+- As erradas são erros que uma criança de 8 anos de verdade cometeria, nunca bobagens.
+- Varie o jeito da pergunta: escolher a escrita certa, completar a frase, contar ou separar sílabas,
+  achar a palavra que rima, escolher o sinal de pontuação, achar o nome ou a ação na frase, conforme o tema.
+- Palavras do dia a dia de uma criança: casa, escola, família, bichos, comida, brincadeiras.
+
+## Tipos de errada
+
+- "troca-letra": troca uma letra ou sílaba por outra parecida no som (ss/ç, x/ch, lh/li, m/n, g/j, r/rr).
+- "falta-letra": esquece uma letra, um acento ou o til.
+- "sobra-letra": põe letra, acento ou sinal a mais.
+- "junta-separa": junta palavras que são separadas ou separa uma palavra que é junta (ou erra a separação das sílabas).
+- "conta-errada": um a mais ou um a menos (sílabas, letras, palavras).
+- "parecida": palavra de verdade, parecida na escrita ou no som, mas que não serve na pergunta.
+- "outra-classe": palavra de outro tipo (um verbo quando se pede um nome, um nome quando se pede uma qualidade...).
+- "sinal-errado": outro sinal de pontuação ou outro acento.
+
+## Cuidados de escrita
+
+- Português do Brasil, com a ortografia oficial (a certa precisa estar 100% certa).
+- Não use o caractere "|" em nenhum lugar, nem aspas duplas dentro dos textos (use aspas simples).
+- Nenhuma opção ou explicação pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Nada assustador ou triste demais.
+
+Atenção: todas as 25 questões são deste tema (BNCC EF35LP07).
+Não repita nem copie estas, que já existem no app:
+- Complete: "A chuva fina molhou a calçada, ___ não impediu o passeio na varanda." → mas
+- Complete: "Cada aluno trouxe ___ lápis apontado e uma borracha para a aula." → um
+- Complete: "Na feira da manhã, encontramos ___ manga bem madura e cheirosa." → uma
+- Complete: "Os colegas revisaram o texto juntos ___ colar tudo na cartolina." → antes de
+- Complete: "A turma comemorou ___ a caixa de recicláveis ficou cheia." → quando
+- Complete: "O avô chamou o neto ___ a varanda para uma partida de dominó." → para
+- Complete: "As plantas precisam de água na medida certa, ___ água demais pode fazer mal." → pois
+- Complete: "Pedro espremeu as laranjas e provou o suco ___ colocar açúcar." → sem
+- Complete: "Na escola, há ___ de cem livros na estante de leitura." → mais
+- Complete: "O pai desligou a energia da casa ___ trocar a lâmpada do corredor." → antes de
+- Complete: "Os amigos riram bastante ___ a partida de tabuleiro terminou." → quando
+- Complete: "A menina guardou o lápis e a borracha ___ do estojo." → dentro
+- Complete: "O sol estava forte no pátio, ___ o grupo preferiu ficar na sombra." → por isso
+- Complete: "Davi conferiu duas vezes a conta ___ ter certeza do resultado." → para
+- Complete: "As folhas secas caíram no quintal e o vento as levou ___ o canto." → para
+- Complete: "Ana leu a pergunta com atenção, ___ ainda pediu ajuda para entender." → mas
+- Complete: "O passeio à horta aconteceu ___ sexta-feira pela manhã." → na
+- Complete: "O jogo de futebol começou ___ três horas da tarde na quadra." → às
+- Complete: "A criança ficou ___ feliz quando ganhou o livro de histórias." → muito
+- Complete: "Na caixa havia ___ tampinhas coloridas separadas pela turma." → muitas
+- Complete: "O caderno estava limpo por fora, ___ tinha algumas páginas rasgadas." → porém
+- Complete: "Lucas ajudou a avó na feira e ___ ajudou a arrumar a cozinha depois." → também
+- Complete: "Não havia ninguém na praça ___ a chuva começou a cair." → quando
+- Complete: "A professora pediu que todos falassem ___ para serem entendidos." → devagar
+- Complete: "Os alunos chegaram ___ na escola, antes de o portão abrir." → cedo
+- Complete: "O bolo ficou pronto no fim da tarde ___ serviram com suco gelado." → e
+- Complete: "Marina não saiu para a rua ___ estava chovendo forte." → porque
+- Complete: "___ você deixou o guarda-chuva hoje?" → Onde
+- Complete: "A bicicleta estava com o pneu murcho, ___ Mateus encheu antes de sair." → por isso
+- Complete: "Na receita do bolo, usaram duas xícaras de farinha e ___ de açúcar." → uma
+- Complete: "O cachorro abanou o rabo assim que viu o dono chegar ___ casa." → em
+- Complete: "Os colegas ajudaram uns aos outros ___ o trabalho ficasse pronto no prazo." → para que
+- Complete: "A janela do quarto ficou aberta ___ a brisa fresca entrar." → para
+- Complete: "Tiago contou os pontos com atenção, ___ errou uma jogada." → mas
+- Complete: "O livro estava guardado ___ da mochila, protegido da chuva." → dentro
+- Complete: "A turma plantou mudas na horta e ___ cuidou de regar todos os dias." → também
+- Complete: "O menino não quis comer doce ___ do almoço para não perder a fome." → antes
+- Complete: "As crianças brincaram na sombra das árvores ___ o sinal tocou." → até que
+- Complete: "___ você guardou a chave de fenda que Seu Jorge pediu emprestada?"
+- Complete: "Quero ___ um pedaço de bolo, por favor."

@@ -1,0 +1,106 @@
+Você vai criar 25 questões de leitura e interpretação de texto em português do Brasil
+para uma criança de 8 anos (BNCC, 2º ano do Ensino Fundamental).
+Tema do lote: localizar informações escritas no texto (quem, onde, quando).
+Dificuldade: Misture: umas 10 questões fáceis (texto de 2 ou 3 frases curtas, resposta escrita no texto), umas 10 médias (3 ou 4 frases) e umas 5 um pouco mais difíceis (4 ou 5 frases, juntando duas informações).
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Cada questão é um objeto assim:
+
+[
+  {
+    "id": 1,
+    "textoBase": "Lia acordou cedo. Calçou as botas e pegou o guarda-chuva antes de sair.",
+    "enunciado": "Qual pista do texto mostra que estava chovendo?",
+    "opcoes": [
+      "Ela pegou o guarda-chuva.",
+      "Ela acordou bem cedo.",
+      "Ela saiu sem as botas."
+    ],
+    "correta": 0,
+    "explicacao": "Quem pega guarda-chuva espera chuva. Acordar cedo não tem a ver com o tempo.",
+    "tiposErradas": ["trecho", "contrario"]
+  }
+]
+
+- "id": número de 1 em diante.
+- "textoBase": texto curto (2 a 5 frases) que a criança lê. Pode faltar só se o enunciado já trouxer tudo.
+- "enunciado": a pergunta, curta e clara.
+- "opcoes": exatamente 3 opções.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira). Varie a posição.
+- "explicacao": 1 ou 2 frases simples dizendo por que a certa está certa.
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem (lista abaixo).
+
+## Regras da resposta certa
+
+- Curta: no máximo 45 letras no 2º ano e 60 no 3º ano.
+- Quando a pergunta fala em "pista" ou "segundo o texto", a certa usa palavras do próprio texto
+  (no máximo 1 palavra nova).
+- Só uma opção pode estar certa.
+
+## Regras das respostas erradas
+
+- Cada errada tem quase o mesmo tamanho da certa (nem muito menor, nem muito maior).
+- Mesmo jeito de frase da certa: se a certa começa com "Porque" ou "Para", as erradas também.
+- A errada nunca pode ser verdade pelo texto.
+- Nada de opção absurda que a criança descarta sem ler (lua, neve, dinossauro, foguete, mágica...).
+- As duas erradas de uma questão são de tipos DIFERENTES. Tipos aceitos:
+  - 2º e 3º ano:
+    - "trecho": outra informação verdadeira do texto, mas que não responde à pergunta.
+    - "contrario": diz o contrário do que o texto conta.
+    - "troca": troca o personagem, o objeto, o lugar ou o momento.
+    - "inventado": coisa possível no dia a dia, mas que o texto não conta.
+  - Só no 3º ano, também:
+    - "parcial": só uma parte da resposta, ou uma parte certa junto com uma errada.
+    - "exagero": generaliza ou exagera (sempre, nunca, todos, nenhum).
+
+## Cuidados de escrita
+
+- Português do Brasil, frases curtas, palavras do dia a dia de uma criança.
+- Não use o caractere "|" em nenhum lugar.
+- Nenhuma opção ou explicação pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Situações de casa, escola, família, bichos e brincadeiras; nada assustador ou triste demais.
+
+Atenção: todas as 25 questões são deste tema (BNCC EF15LP03).
+Não repita nem copie estas, que já existem no app:
+- Leia: "No ensaio de teatro, alguns alunos ficavam nervosos, falavam rápido demais e errava → Ficar nervosos, falar rápido demais e er
+- Leia: "A professora pediu que respirassem fundo e falassem devagar. Repetiram duas vezes e → O ritmo melhorou depois de repetirem dua
+- Leia: "Os alunos juntaram tampinhas e garrafas limpas numa caixa para separar o reciclável → O texto menciona 'garrafas limpas'.
+- Leia: "Toda sexta-feira, dois voluntários contavam e separavam as tampinhas por cor." Qual → Toda sexta, contavam e separavam as tamp
+- Leia: "Cauê escreveu uma carta caprichada para o primo, em vez de mandar uma mensagem apre → Escreveu uma carta caprichada, sem press
+- Leia: "Cauê contou sobre o campeonato, releu tudo para ver se fazia sentido e guardou num  → Ele releu tudo para ver se fazia sentido
+- Leia: "A lâmpada do corredor piscava há dois dias. O pai disse que ia trocá-la." Qual pist → A lâmpada do corredor piscava há dois di
+- Leia: "Larissa ajudou alcançando a lâmpada nova com as duas mãos, segurando pelo vidro com → Segurou pelo vidro com cuidado usando as
+- Leia: "Num dia de chuva, quatro amigos jogaram na sala. Antes de começar, leram juntos as  → Leram juntos as regras rápidas antes de 
+- Leia: "Mesmo quando a partida ficou disputada, o clima continuou amigável e todos guardara → O clima ficou amigável e todos guardaram
+- Leia: "Ao acordar, Mariana viu pela janela as ruas molhadas pela chuva da madrugada." Qual → As ruas estavam molhadas pela chuva da m
+- Leia: "Na feira, Dona Rosa escolheu mangas firmes e cheirosas, deixando de lado as que est → Estar firmes e cheirosas, evitando as am
+- Leia: "João anotou na agenda o dia da entrega do trabalho para não esquecer o prazo combin → Para não esquecer o prazo do trabalho.
+- Leia: "A turma preparou um mural com fotos da limpeza da praça e frases sobre manter o bai → Fotos da limpeza da praça
+- Leia: "Durante o treino na quadra, os alunos fizeram alongamento antes de correr para prep → Preparar o corpo antes de correr.
+- Leia: "Ao voltar da escola, Paulo lavou as mãos com água e sabão antes de pegar uma fruta. → Lavou as mãos com sabão
+- Leia: "Camila leu a pergunta duas vezes e sublinhou as palavras principais antes de respon → Leu duas vezes e sublinhou as palavras p
+- Leia: "O cachorro abanava o rabo e pulava perto da porta ao ouvir os passos do dono." Qual → Abanava o rabo e pulava perto da porta a
+- Leia: "A biblioteca estava silenciosa e iluminada, com mesas livres para estudar ou ler."  → Estar silenciosa e iluminada, com mesas 
+- Leia: "Faltando dez minutos para o fim da aula, o professor pediu que todos guardassem os  → Faltavam dez minutos para o fim da aula.
+- Leia: "Em vez de jogar papel no chão, André guardou o papelzinho no bolso até achar uma li → Guardou o papel no bolso até achar uma l
+- Leia: "O sol estava forte no meio-dia, então os moradores caminhavam devagar e usavam boné → Usavam bonés ou guarda-sóis e caminhavam
+- Leia: "Na caixa de som pequena, o volume estava baixo para não incomodar quem estudava na  → Para não incomodar quem estudava na sala
+- Leia: "A muda de planta recebeu água todos os dias no começo da manhã e cresceu com folhas → Recebeu água todos os dias no começo da 
+- Leia: "Quando o sinal do recreio tocou, os alunos formaram fila organizada na porta da sal → Formaram fila organizada
+- Leia: "Lucas separou as moedas de um real e de cinquenta centavos em dois montinhos para f → Para facilitar a contagem.
+- Leia: "O livro tinha ilustrações coloridas e letras grandes, o que facilitou a leitura dos → Ilustrações coloridas e letras grandes.
+- Leia: "Antes de sair, Marta conferiu se a torneira do quintal estava bem fechada para não  → Conferiu se a torneira estava bem fechad
+- Leia: "Na apresentação, Felipe explicou o raciocínio passo a passo usando desenhos no quad → Explicou passo a passo usando desenhos n
+- Leia: "A chuva acalmou no fim da tarde e um arco-íris apareceu no céu." Qual pista mostra  → A chuva acalmou no fim da tarde.
+- Leia: "Os colegas ajudaram o aluno novo a encontrar a sala de aula e apresentaram a turma  → Ajudaram a achar a sala e apresentaram a
+- Leia: "A panela com água já estava fervendo e borbulhando quando a mãe colocou os legumes  → Estava fervendo e borbulhando.
+- Leia: "Tiago guardou os lápis de cor no estojo e fechou o zíper assim que terminou de pint → Assim que terminou de pintar o desenho.
+- Leia: "Na feira livre, havia barracas de frutas, legumes e temperos frescos organizados la → Havia barracas de frutas, legumes e temp
+- Leia: "Clara marcou a página do livro com um marcador de papel para lembrar onde tinha par → Para lembrar onde tinha parado a leitura
+- Leia: "O vento forte soprou durante a noite e derrubou várias folhas secas no quintal." Qu → O vento forte derrubou as folhas à noite
+- Leia: "Os jogadores cumprimentaram uns aos outros no fim da partida, independentemente de  → Cumprimentaram uns aos outros no fim da 
+- Leia: "A garrafa térmica manteve o café quentinho por várias horas durante a manhã fria."  → manteve o café quentinho
+- Leia: "Bruno conferiu o horário do ônibus antes de sair para não ficar esperando muito na  → Para não ficar esperando muito na parada
+- Leia: "No fim da aula, os alunos recolheram os pincéis, lavaram os copinhos e deixaram a s → Recolheram os pincéis e deixaram a sala 

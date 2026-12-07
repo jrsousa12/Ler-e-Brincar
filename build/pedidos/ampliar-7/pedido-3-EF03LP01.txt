@@ -1,0 +1,97 @@
+Você vai criar 25 questões de Língua Portuguesa em português do Brasil
+para uma criança de 8 anos (BNCC, 3º ano do Ensino Fundamental) que tem dificuldade na matéria.
+Tema do lote: escrever certo: C ou QU, G ou GU, R ou RR, S ou SS, final em O ou U, E ou I.
+São questões curtas sobre a língua (escrita, sons, sílabas, frases), não de leitura de texto.
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Cada questão é um objeto assim:
+
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": ["galinha", "galina", "galiha"],
+    "correta": 0,
+    "explicacao": "Galinha se escreve com NH: ga-li-nha.",
+    "tiposErradas": ["falta-letra", "troca-letra"]
+  }
+]
+
+- "id": número de 1 em diante.
+- "enunciado": a pergunta, curta e clara (no máximo 2 frases). Pode trazer uma frase ou palavras para a criança olhar,
+  entre aspas simples. Ex.: "Qual palavra completa a frase 'O ___ late muito.'?"
+- "opcoes": exatamente 3 opções, curtas (de preferência uma palavra ou uma frase pequena), todas diferentes.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira). Varie a posição ao longo do lote.
+- "explicacao": 1 ou 2 frases simples que dizem a resposta certa e por quê (ex.: a regra ou a separação em sílabas).
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem (lista abaixo).
+
+## Regras
+
+- Só uma opção pode estar certa. A certa tem no máximo 60 letras.
+- As erradas são erros que uma criança de 8 anos de verdade cometeria, nunca bobagens.
+- Varie o jeito da pergunta: escolher a escrita certa, completar a frase, contar ou separar sílabas,
+  achar a palavra que rima, escolher o sinal de pontuação, achar o nome ou a ação na frase, conforme o tema.
+- Palavras do dia a dia de uma criança: casa, escola, família, bichos, comida, brincadeiras.
+
+## Tipos de errada
+
+- "troca-letra": troca uma letra ou sílaba por outra parecida no som (ss/ç, x/ch, lh/li, m/n, g/j, r/rr).
+- "falta-letra": esquece uma letra, um acento ou o til.
+- "sobra-letra": põe letra, acento ou sinal a mais.
+- "junta-separa": junta palavras que são separadas ou separa uma palavra que é junta (ou erra a separação das sílabas).
+- "conta-errada": um a mais ou um a menos (sílabas, letras, palavras).
+- "parecida": palavra de verdade, parecida na escrita ou no som, mas que não serve na pergunta.
+- "outra-classe": palavra de outro tipo (um verbo quando se pede um nome, um nome quando se pede uma qualidade...).
+- "sinal-errado": outro sinal de pontuação ou outro acento.
+
+## Cuidados de escrita
+
+- Português do Brasil, com a ortografia oficial (a certa precisa estar 100% certa).
+- Não use o caractere "|" em nenhum lugar, nem aspas duplas dentro dos textos (use aspas simples).
+- Nenhuma opção ou explicação pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Nada assustador ou triste demais.
+
+Atenção: todas as 25 questões são deste tema (BNCC EF03LP01).
+Não repita nem copie estas, que já existem no app:
+- Complete: "pá___aro" → pássaro
+- O ___ andou rápido na estrada.
+- A ___ estava na festa.
+- O ___ estava no mato.
+- Complete: "te___a" (o chão onde plantamos) → terra
+- Complete: "cora___ão" → coração
+- Leia: "O cachorro do vizinho correu pelo corredor até encontrar a bolinha." Qual palavra d → ca-chor-ro
+- Leia: "No fim da tarde, os dois sentaram na varanda com um lanche quentinho." Qual palavra → quen-ti-nho
+- Leia: "Gabriel guardou a guitarra na capa antes de sair para a escola." Qual palavra do te → gui-tar-ra
+- Leia: "O carro vermelho parou diante da faixa de pedestres." Qual palavra do texto tem dua → car-ro
+- Leia: "A menina passou o pano seco na mesa e organizou os cadernos." Qual palavra do texto → pas-sou
+- Leia: "O vento forte balançou os galhos da mangueira no quintal." Qual palavra do texto po → man-guei-ra
+- Leia: "Aquele pacote de biscoitos estava fechado dentro do armário." Qual palavra do texto → a-que-le
+- Leia: "A barraca foi montada no quintal para a brincadeira das crianças." Qual palavra do  → bar-ra-ca
+- Leia: "O foguete de papel voou alto sobre a mesa da sala." Qual palavra do texto possui o  → fo-gue-te
+- Leia: "O periquito verde cantava alegre no galho da árvore." Qual palavra do texto tem qua → pe-ri-qui-to
+- Leia: "A garrafa de água gelada estava dentro da geladeira." Qual palavra do texto tem trê → gar-ra-fa
+- Leia: "O osso de brinquedo ficou escondido embaixo do sofá." Qual palavra do texto tem dua → os-so
+- Leia: "O caranguejo andava devagar pela areia úmida da praia." Qual palavra do texto tem q → ca-ran-gue-jo
+- Leia: "O coqueiro alto balançava com a brisa do mar." Qual palavra do texto tem três sílab → co-quei-ro
+- Leia: "A torre do relógio marcava exatamente meio-dia." Qual palavra do texto tem duas síl → tor-re
+- Leia: "A corrida na quadra animou todos os alunos da turma." Qual palavra do texto tem trê → cor-ri-da
+- Leia: "O travesseiro macio estava sobre a cama arrumada." Qual palavra do texto possui "ss → tra-ves-sei-ro
+- Leia: "O guerreiro da história atravessou a ponte de madeira." Qual palavra do texto possu → guer-rei-ro
+- Leia: "O esquilo subiu rápido pelo tronco da árvore." Qual palavra do texto tem três sílab → es-qui-lo
+- Leia: "O serrote estava guardado na caixa de ferramentas." Qual palavra do texto tem três  → ser-ro-te
+- Leia: "A vassoura ficou encostada atrás da porta da cozinha." Qual palavra do texto tem tr → vas-sou-ra
+- Complete: "O ___ do papai é azul."
+- Complete: "A ___ está molhada de chuva."
+- Complete: "O ___ comeu o queijo."
+- Complete: "Eu ganhei uma ___ de brinquedo."
+- Complete: "A ___ está cheia de água."
+- Complete: "O ___ late no quintal."
+- Complete: "O ___ estava gostoso."
+- Complete: "Minha ___ mora perto de casa."
+- Complete: "Vou ___ no parque hoje."
+- Complete: "O ___ é do cachorro."
+- Complete: "Mamãe fez um ___ de laranja."
+- Complete: "A ___ está atrás da porta."
+- Complete: "Vovó faz um ___ de papel."
