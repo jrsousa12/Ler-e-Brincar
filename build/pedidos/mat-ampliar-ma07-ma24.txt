@@ -1,0 +1,18 @@
+# EF03MA07: problemas de multiplicação (grupos iguais)
+4 × 6 | 🍪 | Mamãe fez 4 pacotes de biscoito e cada pacote tem 6 biscoitos. Quantos biscoitos há ao todo? | Há 24 biscoitos ao todo.
+5 × 3 | 🍎 | Em 5 cestas, cada cesta tem 3 maçãs. Quantas maçãs há ao todo? | Há 15 maçãs ao todo.
+6 × 2 | 🥚 | Na geladeira há 6 caixas e cada caixa tem 2 ovos. Quantos ovos há ao todo? | Há 12 ovos ao todo.
+3 × 8 | 🖍️ | A professora deu 3 estojos e cada estojo tem 8 lápis. Quantos lápis são ao todo? | São 24 lápis ao todo.
+7 × 4 | 🌼 | No jardim há 7 vasos e cada vaso tem 4 flores. Quantas flores há ao todo? | Há 28 flores ao todo.
+2 × 9 | 🍬 | Bruno ganhou 2 sacos e cada saco tem 9 balas. Quantas balas ele ganhou? | Ele ganhou 18 balas.
+8 × 3 | 🐞 | Em 8 folhas, cada folha tem 3 joaninhas. Quantas joaninhas há ao todo? | Há 24 joaninhas ao todo.
+5 × 5 | ⭐ | Na parede há 5 cartelas e cada cartela tem 5 estrelas. Quantas estrelas há ao todo? | Há 25 estrelas ao todo.
+4 × 7 | 🚌 | Na excursão foram 4 vans e cada van tem 7 crianças. Quantas crianças foram? | Foram 28 crianças.
+6 × 4 | 📚 | Na biblioteca há 6 prateleiras e cada prateleira tem 4 livros. Quantos livros há ao todo? | Há 24 livros ao todo.
+# EF03MA24: compras e troco
+10 − 6 | 🪙 | Léo comprou um lápis de 6 reais e pagou com 10 reais. Quanto recebeu de troco? | O troco foi de 4 reais.
+20 − 15 | 🛍️ | Bia gastou 15 reais nas compras e pagou com uma nota de 20 reais. Qual foi o troco? | O troco foi de 5 reais.
+50 − 35 | 💵 | Pedro pagou 35 reais de compras com uma nota de 50 reais. Quanto recebeu de troco? | O troco foi de 15 reais.
+100 − 70 | 🛒 | Vovó fez compras de 70 reais e pagou com uma nota de 100 reais. Quanto recebeu de troco? | O troco foi de 30 reais.
+5 − 3 | 🧽 | Lia comprou uma borracha de 3 reais e pagou com 5 reais. Quanto recebeu de troco? | O troco foi de 2 reais.
+10 − 7 | 🍦 | Teo comprou um sorvete de 7 reais e pagou com 10 reais. Quanto recebeu de troco? | O troco foi de 3 reais.
