@@ -1,0 +1,26 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-4/EF02MA14.json por build/importar-mat.js (25 itens)
+? Qual objeto do dia a dia tem a forma de um bloco retangular (paralelepípedo)? | *Caixa de sapato | Chapéu de festa | Bola de gude | A caixa de sapato tem faces retangulares como um bloco retangular. | bncc=EF02MA14 | emoji=📦
+? Qual destes objetos lembra o formato de um cone? | Caixa de leite | *Chapéu de aniversário | Cubo mágico | O chapéu de aniversário tem base redonda e afina até uma ponta, como o cone. | bncc=EF02MA14 | emoji=🥳
+? Qual sólido geométrico tem apenas uma ponta (vértice) e a base redonda? | Cubo | Cilindro | *Cone | O cone tem uma base circular e termina em uma ponta no topo. | bncc=EF02MA14 | emoji=🔺
+? Qual destes objetos tem a forma parecida com uma esfera? | *Laranja | Lápis | Tijolo | A laranja é toda arredondada, lembrando uma esfera. | bncc=EF02MA14 | emoji=🍊
+? O cubo mágico usado para brincar tem a forma de qual sólido geométrico? | Pirâmide | *Cubo | Cilindro | O cubo mágico tem 6 lados quadrados iguais, por isso é um cubo. | bncc=EF02MA14 | emoji=🧩
+? Qual objeto da escola tem a forma parecida com um cilindro? | Borracha quadrada | Esquadro | *Cola em bastão | O tubo de cola em bastão é comprido e tem duas pontas redondas, como um cilindro. | bncc=EF02MA14 | emoji=🖍️
+? Qual sólido geométrico tem os lados triangulares que se encontram em uma ponta no alto? | *Pirâmide | Esfera | Cilindro | A pirâmide tem faces laterais em forma de triângulo que sobem até um ponto. | bncc=EF02MA14 | emoji=🏜️
+? Qual destes sólidos NÃO rola quando colocado na mesa? | Esfera | *Cubo | Cilindro | O cubo tem faces planas e pontas, por isso fica parado e não rola. | bncc=EF02MA14 | emoji=🧊
+? Um tijolo de construção lembra qual sólido geométrico? | Cone | Esfera | *Bloco retangular | O tijolo tem formato alongado com faces retangulares, como um bloco retangular. | bncc=EF02MA14 | emoji=🧱
+? Qual objeto da cozinha tem a forma de um cilindro? | *Rolo de abrir massa | Caixa de cereal | Funil | O rolo de abrir massa tem corpo arredondado e bases circulares, como um cilindro. | bncc=EF02MA14 | emoji=🥐
+? Qual é a diferença entre o cubo e o bloco retangular? | O cubo rola e o bloco não | *O cubo tem todos os lados quadrados iguais | O cubo tem base redonda | O cubo tem todos os lados quadrados iguais: suas 6 faces são quadrados do mesmo tamanho. No bloco há faces retangulares. | bncc=EF02MA14 | emoji=📐
+? Um funil usado para colocar líquido na garrafa lembra qual sólido? | Cubo | Bloco | *Cone | O funil tem boca redonda e vai afinando como um cone. | bncc=EF02MA14 | emoji=🧪
+? Qual destes objetos tem a forma de esfera? | *Globo terrestre | Caixa de presente | Copo de água | O globo terrestre é redondo como uma bola, tendo a forma de esfera. | bncc=EF02MA14 | emoji=🌍
+? Quantas pontas (vértices) tem uma pirâmide de base quadrada? | 4 | *5 | 8 | A pirâmide de base quadrada tem 4 pontas embaixo e 1 ponta no topo, somando 5. | bncc=EF02MA14 | emoji=🔺
+? Uma pilha de lanterna tem a forma de qual sólido geométrico? | Pirâmide | Esfera | *Cilindro | A pilha é redonda nas pontas e alongada no meio, igual a um cilindro. | bncc=EF02MA14 | emoji=🔋
+? Qual sólido geométrico tem 8 pontas (vértices) e 6 faces retangulares? | *Bloco retangular | Cone | Esfera | O bloco retangular (paralelepípedo) possui 6 faces e 8 pontas. | bncc=EF02MA14 | emoji=📦
+? Uma barraca de acampamento com lados triangulares lembra qual sólido? | Cilindro | *Pirâmide | Esfera | A barraca que sobe em triângulos até uma ponta lembra uma pirâmide. | bncc=EF02MA14 | emoji=⛺
+? Qual destes objetos lembra um cone usado no trânsito? | Placa redonda | Faixa de pedestre | *Cone de sinalização | O cone de sinalização tem base circular e ponta no alto, exatamente como o sólido cone. | bncc=EF02MA14 | emoji=🚧
+? Qual sólido geométrico NÃO tem nenhuma face plana e nenhuma ponta? | *Esfera | Pirâmide | Cubo | A esfera é toda curva, sem lados retos nem pontas. | bncc=EF02MA14 | emoji=⚽
+? Um livro fechado tem a forma parecida com qual sólido? | Cone | *Bloco retangular | Esfera | O livro fechado tem capa e páginas formando um bloco retangular. | bncc=EF02MA14 | emoji=📕
+? Qual sólido pode rolar se ficar deitado, mas fica parado se apoiado na base redonda? | Cubo | Pirâmide | *Cilindro | O cilindro fica em pé sobre a base redonda, mas rola se for deitado. | bncc=EF02MA14 | emoji=🥫
+? Uma pedra de gelo quadradinha lembra qual sólido geométrico? | *Cubo | Cone | Esfera | O gelo quadradinho tem 6 faces quadradas como um cubo. | bncc=EF02MA14 | emoji=🧊
+? Qual grupo tem apenas sólidos que rolam com facilidade? | Cubo e pirâmide | *Esfera, cone e cilindro | Bloco e cubo | Esfera, cone e cilindro têm partes arredondadas, por isso conseguem rolar. | bncc=EF02MA14 | emoji=🔄
+? Uma caixa de creme dental fechada lembra qual sólido? | Esfera | Cone | *Bloco retangular | A caixa de creme dental tem faces retangulares como um bloco retangular. | bncc=EF02MA14 | emoji=🪥
+? Quantas faces planas tem um bloco retangular? | *6 | 4 | 12 | Assim como o cubo, o bloco retangular tem 6 faces (em cima, embaixo e 4 lados). | bncc=EF02MA14 | emoji=📦

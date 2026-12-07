@@ -1,0 +1,427 @@
+[
+ {
+  "id": 1,
+  "enunciado": "Qual objeto do dia a dia tem a forma de um bloco retangular (paralelepípedo)?",
+  "opcoes": [
+   "Caixa de sapato",
+   "Chapéu de festa",
+   "Bola de gude"
+  ],
+  "correta": 0,
+  "explicacao": "A caixa de sapato tem faces retangulares como um bloco retangular.",
+  "bncc": "EF02MA14",
+  "emoji": "📦",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 2,
+  "enunciado": "Qual destes objetos lembra o formato de um cone?",
+  "opcoes": [
+   "Caixa de leite",
+   "Chapéu de aniversário",
+   "Cubo mágico"
+  ],
+  "correta": 1,
+  "explicacao": "O chapéu de aniversário tem base redonda e afina até uma ponta, como o cone.",
+  "bncc": "EF02MA14",
+  "emoji": "🥳",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 3,
+  "enunciado": "Qual sólido geométrico tem apenas uma ponta (vértice) e a base redonda?",
+  "opcoes": [
+   "Cubo",
+   "Cilindro",
+   "Cone"
+  ],
+  "correta": 2,
+  "explicacao": "O cone tem uma base circular e termina em uma ponta no topo.",
+  "bncc": "EF02MA14",
+  "emoji": "🔺",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 4,
+  "enunciado": "Qual destes objetos tem a forma parecida com uma esfera?",
+  "opcoes": [
+   "Laranja",
+   "Lápis",
+   "Tijolo"
+  ],
+  "correta": 0,
+  "explicacao": "A laranja é toda arredondada, lembrando uma esfera.",
+  "bncc": "EF02MA14",
+  "emoji": "🍊",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 5,
+  "enunciado": "O cubo mágico usado para brincar tem a forma de qual sólido geométrico?",
+  "opcoes": [
+   "Pirâmide",
+   "Cubo",
+   "Cilindro"
+  ],
+  "correta": 1,
+  "explicacao": "O cubo mágico tem 6 lados quadrados iguais, por isso é um cubo.",
+  "bncc": "EF02MA14",
+  "emoji": "🧩",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 6,
+  "enunciado": "Qual objeto da escola tem a forma parecida com um cilindro?",
+  "opcoes": [
+   "Borracha quadrada",
+   "Esquadro",
+   "Cola em bastão"
+  ],
+  "correta": 2,
+  "explicacao": "O tubo de cola em bastão é comprido e tem duas pontas redondas, como um cilindro.",
+  "bncc": "EF02MA14",
+  "emoji": "🖍️",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 7,
+  "enunciado": "Qual sólido geométrico tem os lados triangulares que se encontram em uma ponta no alto?",
+  "opcoes": [
+   "Pirâmide",
+   "Esfera",
+   "Cilindro"
+  ],
+  "correta": 0,
+  "explicacao": "A pirâmide tem faces laterais em forma de triângulo que sobem até um ponto.",
+  "bncc": "EF02MA14",
+  "emoji": "🏜️",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 8,
+  "enunciado": "Qual destes sólidos NÃO rola quando colocado na mesa?",
+  "opcoes": [
+   "Esfera",
+   "Cubo",
+   "Cilindro"
+  ],
+  "correta": 1,
+  "explicacao": "O cubo tem faces planas e pontas, por isso fica parado e não rola.",
+  "bncc": "EF02MA14",
+  "emoji": "🧊",
+  "tiposErradas": [
+   "trocou_ideia",
+   "contrario"
+  ]
+ },
+ {
+  "id": 9,
+  "enunciado": "Um tijolo de construção lembra qual sólido geométrico?",
+  "opcoes": [
+   "Cone",
+   "Esfera",
+   "Bloco retangular"
+  ],
+  "correta": 2,
+  "explicacao": "O tijolo tem formato alongado com faces retangulares, como um bloco retangular.",
+  "bncc": "EF02MA14",
+  "emoji": "🧱",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 10,
+  "enunciado": "Qual objeto da cozinha tem a forma de um cilindro?",
+  "opcoes": [
+   "Rolo de abrir massa",
+   "Caixa de cereal",
+   "Funil"
+  ],
+  "correta": 0,
+  "explicacao": "O rolo de abrir massa tem corpo arredondado e bases circulares, como um cilindro.",
+  "bncc": "EF02MA14",
+  "emoji": "🥐",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 11,
+  "enunciado": "Qual é a diferença entre o cubo e o bloco retangular?",
+  "opcoes": [
+   "O cubo rola e o bloco não",
+   "O cubo tem todos os lados quadrados iguais",
+   "O cubo tem base redonda"
+  ],
+  "correta": 1,
+  "explicacao": "O cubo tem todos os lados quadrados iguais: suas 6 faces são quadrados do mesmo tamanho. No bloco há faces retangulares.",
+  "bncc": "EF02MA14",
+  "emoji": "📐",
+  "tiposErradas": [
+   "contrario",
+   "trocou_ideia"
+  ]
+ },
+ {
+  "id": 12,
+  "enunciado": "Um funil usado para colocar líquido na garrafa lembra qual sólido?",
+  "opcoes": [
+   "Cubo",
+   "Bloco",
+   "Cone"
+  ],
+  "correta": 2,
+  "explicacao": "O funil tem boca redonda e vai afinando como um cone.",
+  "bncc": "EF02MA14",
+  "emoji": "🧪",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 13,
+  "enunciado": "Qual destes objetos tem a forma de esfera?",
+  "opcoes": [
+   "Globo terrestre",
+   "Caixa de presente",
+   "Copo de água"
+  ],
+  "correta": 0,
+  "explicacao": "O globo terrestre é redondo como uma bola, tendo a forma de esfera.",
+  "bncc": "EF02MA14",
+  "emoji": "🌍",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 14,
+  "enunciado": "Quantas pontas (vértices) tem uma pirâmide de base quadrada?",
+  "opcoes": [
+   "4",
+   "5",
+   "8"
+  ],
+  "correta": 1,
+  "explicacao": "A pirâmide de base quadrada tem 4 pontas embaixo e 1 ponta no topo, somando 5.",
+  "bncc": "EF02MA14",
+  "emoji": "🔺",
+  "tiposErradas": [
+   "um_a_menos",
+   "perto"
+  ]
+ },
+ {
+  "id": 15,
+  "enunciado": "Uma pilha de lanterna tem a forma de qual sólido geométrico?",
+  "opcoes": [
+   "Pirâmide",
+   "Esfera",
+   "Cilindro"
+  ],
+  "correta": 2,
+  "explicacao": "A pilha é redonda nas pontas e alongada no meio, igual a um cilindro.",
+  "bncc": "EF02MA14",
+  "emoji": "🔋",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 16,
+  "enunciado": "Qual sólido geométrico tem 8 pontas (vértices) e 6 faces retangulares?",
+  "opcoes": [
+   "Bloco retangular",
+   "Cone",
+   "Esfera"
+  ],
+  "correta": 0,
+  "explicacao": "O bloco retangular (paralelepípedo) possui 6 faces e 8 pontas.",
+  "bncc": "EF02MA14",
+  "emoji": "📦",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 17,
+  "enunciado": "Uma barraca de acampamento com lados triangulares lembra qual sólido?",
+  "opcoes": [
+   "Cilindro",
+   "Pirâmide",
+   "Esfera"
+  ],
+  "correta": 1,
+  "explicacao": "A barraca que sobe em triângulos até uma ponta lembra uma pirâmide.",
+  "bncc": "EF02MA14",
+  "emoji": "⛺",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 18,
+  "enunciado": "Qual destes objetos lembra um cone usado no trânsito?",
+  "opcoes": [
+   "Placa redonda",
+   "Faixa de pedestre",
+   "Cone de sinalização"
+  ],
+  "correta": 2,
+  "explicacao": "O cone de sinalização tem base circular e ponta no alto, exatamente como o sólido cone.",
+  "bncc": "EF02MA14",
+  "emoji": "🚧",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 19,
+  "enunciado": "Qual sólido geométrico NÃO tem nenhuma face plana e nenhuma ponta?",
+  "opcoes": [
+   "Esfera",
+   "Pirâmide",
+   "Cubo"
+  ],
+  "correta": 0,
+  "explicacao": "A esfera é toda curva, sem lados retos nem pontas.",
+  "bncc": "EF02MA14",
+  "emoji": "⚽",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 20,
+  "enunciado": "Um livro fechado tem a forma parecida com qual sólido?",
+  "opcoes": [
+   "Cone",
+   "Bloco retangular",
+   "Esfera"
+  ],
+  "correta": 1,
+  "explicacao": "O livro fechado tem capa e páginas formando um bloco retangular.",
+  "bncc": "EF02MA14",
+  "emoji": "📕",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 21,
+  "enunciado": "Qual sólido pode rolar se ficar deitado, mas fica parado se apoiado na base redonda?",
+  "opcoes": [
+   "Cubo",
+   "Pirâmide",
+   "Cilindro"
+  ],
+  "correta": 2,
+  "explicacao": "O cilindro fica em pé sobre a base redonda, mas rola se for deitado.",
+  "bncc": "EF02MA14",
+  "emoji": "🥫",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 22,
+  "enunciado": "Uma pedra de gelo quadradinha lembra qual sólido geométrico?",
+  "opcoes": [
+   "Cubo",
+   "Cone",
+   "Esfera"
+  ],
+  "correta": 0,
+  "explicacao": "O gelo quadradinho tem 6 faces quadradas como um cubo.",
+  "bncc": "EF02MA14",
+  "emoji": "🧊",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 23,
+  "enunciado": "Qual grupo tem apenas sólidos que rolam com facilidade?",
+  "opcoes": [
+   "Cubo e pirâmide",
+   "Esfera, cone e cilindro",
+   "Bloco e cubo"
+  ],
+  "correta": 1,
+  "explicacao": "Esfera, cone e cilindro têm partes arredondadas, por isso conseguem rolar.",
+  "bncc": "EF02MA14",
+  "emoji": "🔄",
+  "tiposErradas": [
+   "trocou_ideia",
+   "contrario"
+  ]
+ },
+ {
+  "id": 24,
+  "enunciado": "Uma caixa de creme dental fechada lembra qual sólido?",
+  "opcoes": [
+   "Esfera",
+   "Cone",
+   "Bloco retangular"
+  ],
+  "correta": 2,
+  "explicacao": "A caixa de creme dental tem faces retangulares como um bloco retangular.",
+  "bncc": "EF02MA14",
+  "emoji": "🪥",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 25,
+  "enunciado": "Quantas faces planas tem um bloco retangular?",
+  "opcoes": [
+   "6",
+   "4",
+   "12"
+  ],
+  "correta": 0,
+  "explicacao": "Assim como o cubo, o bloco retangular tem 6 faces (em cima, embaixo e 4 lados).",
+  "bncc": "EF02MA14",
+  "emoji": "📦",
+  "tiposErradas": [
+   "perto",
+   "trocou_ideia"
+  ]
+ }
+]

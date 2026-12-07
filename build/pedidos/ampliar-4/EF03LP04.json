@@ -1,0 +1,377 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual palavra é escrita com acento circunflexo (^)?",
+    "opcoes": [
+      "você",
+      "café",
+      "sofá"
+    ],
+    "correta": 0,
+    "explicacao": "Você tem som fechado no Ê, por isso usa acento circunflexo: você.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Qual é o jeito certo de escrever o nome da mãe do papai?",
+    "opcoes": [
+      "avô",
+      "avó",
+      "avo"
+    ],
+    "correta": 1,
+    "explicacao": "Avó tem som aberto no Ó, então recebe acento agudo (´).",
+    "tiposErradas": [
+      "sinal-errado",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Complete a frase com a palavra escrita corretamente: 'O ___ chegou na hora certa.'",
+    "opcoes": [
+      "onibus",
+      "ónibus",
+      "ônibus"
+    ],
+    "correta": 2,
+    "explicacao": "Ônibus tem som fechado no Ô e leva acento circunflexo: ônibus.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual palavra usa acento agudo (´) porque tem o som aberto?",
+    "opcoes": [
+      "lápis",
+      "tênis",
+      "pêssego"
+    ],
+    "correta": 0,
+    "explicacao": "Lápis tem som aberto no Á, por isso usa acento agudo.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual é o jeito certo de escrever o calçado que usamos para correr?",
+    "opcoes": [
+      "ténis",
+      "tênis",
+      "tenis"
+    ],
+    "correta": 1,
+    "explicacao": "Tênis tem som fechado no Ê e se escreve com acento circunflexo.",
+    "tiposErradas": [
+      "sinal-errado",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Complete a frase: 'O ___ canta bem alto de manhã.'",
+    "opcoes": [
+      "sabia",
+      "sabiâ",
+      "sabiá"
+    ],
+    "correta": 2,
+    "explicacao": "Sabiá (o passarinho) tem acento agudo no Á final.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual palavra está acentuada corretamente?",
+    "opcoes": [
+      "árvore",
+      "ârvore",
+      "arvore"
+    ],
+    "correta": 0,
+    "explicacao": "Árvore tem som aberto na primeira sílaba e leva acento agudo.",
+    "tiposErradas": [
+      "sinal-errado",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Na frase 'O robô anda pela sala.', qual acento está na palavra 'robô'?",
+    "opcoes": [
+      "acento agudo",
+      "acento circunflexo",
+      "til"
+    ],
+    "correta": 1,
+    "explicacao": "O sinal (^) em cima do O de robô é o acento circunflexo.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Qual é o jeito certo de escrever a fruta roxa ou verde bem docinha?",
+    "opcoes": [
+      "pessego",
+      "péssego",
+      "pêssego"
+    ],
+    "correta": 2,
+    "explicacao": "Pêssego tem som fechado no Ê, por isso usa acento circunflexo.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Complete a frase: 'Eu tomei suco de ___ no almoço.'",
+    "opcoes": [
+      "maracujá",
+      "maracuja",
+      "maracujâ"
+    ],
+    "correta": 0,
+    "explicacao": "Maracujá termina com Á forte e aberto, levando acento agudo.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Qual palavra tem acento circunflexo (^)?",
+    "opcoes": [
+      "chapéu",
+      "lâmpada",
+      "jacaré"
+    ],
+    "correta": 1,
+    "explicacao": "Lâmpada tem som fechado no Â e usa acento circunflexo.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Qual é o jeito certo de escrever o objeto que ilumina o quarto?",
+    "opcoes": [
+      "lampada",
+      "lámpada",
+      "lâmpada"
+    ],
+    "correta": 2,
+    "explicacao": "Lâmpada se escreve com acento circunflexo no Â: lâm-pa-da.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Complete a frase: 'O ___ vive no rio e tem dentes fortes.'",
+    "opcoes": [
+      "jacaré",
+      "jacarê",
+      "jacare"
+    ],
+    "correta": 0,
+    "explicacao": "Jacaré tem som aberto no É final, por isso leva acento agudo.",
+    "tiposErradas": [
+      "sinal-errado",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Qual palavra está escrita com o acento errado?",
+    "opcoes": [
+      "música",
+      "bêbe",
+      "pássaro"
+    ],
+    "correta": 1,
+    "explicacao": "O certo é bebê, com o acento circunflexo no último E: bebê.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": [
+      "chapeu",
+      "chapêu",
+      "chapéu"
+    ],
+    "correta": 2,
+    "explicacao": "Chapéu tem som aberto no É e recebe acento agudo.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Complete a frase: 'Gosto de ouvir ___ alegre.'",
+    "opcoes": [
+      "música",
+      "musica",
+      "mûsica"
+    ],
+    "correta": 0,
+    "explicacao": "Música leva acento agudo no Ú: mú-si-ca.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Qual palavra usa acento circunflexo (^)?",
+    "opcoes": [
+      "água",
+      "três",
+      "régua"
+    ],
+    "correta": 1,
+    "explicacao": "Três tem som fechado no Ê, por isso usa acento circunflexo.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Qual é o jeito certo de escrever o nome do número 3?",
+    "opcoes": [
+      "tres",
+      "trés",
+      "três"
+    ],
+    "correta": 2,
+    "explicacao": "Três se escreve com acento circunflexo no Ê.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Complete a frase: 'Usei a ___ para fazer uma linha reta.'",
+    "opcoes": [
+      "régua",
+      "regua",
+      "rêgua"
+    ],
+    "correta": 0,
+    "explicacao": "Régua tem som aberto no É e leva acento agudo.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Qual palavra tem acento agudo (´)?",
+    "opcoes": [
+      "estômago",
+      "óculos",
+      "pêssego"
+    ],
+    "correta": 1,
+    "explicacao": "Óculos tem som aberto no Ó inicial e usa acento agudo.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual é o jeito certo de escrever a fruta amarela de fazer suco?",
+    "opcoes": [
+      "abacaxí",
+      "abacaxî",
+      "abacaxi"
+    ],
+    "correta": 2,
+    "explicacao": "Abacaxi não tem acento! Palavras terminadas em I forte não levam acento.",
+    "tiposErradas": [
+      "sobra-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Complete a frase: 'O ___ da escola é muito legal.'",
+    "opcoes": [
+      "pátio",
+      "patio",
+      "pâtio"
+    ],
+    "correta": 0,
+    "explicacao": "Pátio tem acento agudo no Á: pá-tio.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Qual palavra está escrita corretamente?",
+    "opcoes": [
+      "câmera",
+      "cámera",
+      "camera"
+    ],
+    "correta": 0,
+    "explicacao": "Câmera tem som fechado no Â e leva acento circunflexo.",
+    "tiposErradas": [
+      "sinal-errado",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Na frase 'Bebi um copo de água gelada.', qual acento há em 'água'?",
+    "opcoes": [
+      "acento circunflexo",
+      "acento agudo",
+      "cedilha"
+    ],
+    "correta": 1,
+    "explicacao": "O sinal (´) em cima do A de água é o acento agudo.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual par de palavras tem um acento agudo e um acento circunflexo?",
+    "opcoes": [
+      "café e vovó",
+      "você e robô",
+      "pé e avô"
+    ],
+    "correta": 2,
+    "explicacao": "Pé tem acento agudo (´) e avô tem acento circunflexo (^).",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  }
+]

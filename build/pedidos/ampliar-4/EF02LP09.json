@@ -1,0 +1,377 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual sinal de pontuação completa a frase: 'Qual é o seu nome___'",
+    "opcoes": [
+      "?",
+      ".",
+      "!"
+    ],
+    "correta": 0,
+    "explicacao": "Como a frase faz uma pergunta, usamos o ponto de interrogação (?).",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Qual frase termina com ponto final (.)?",
+    "opcoes": [
+      "Que susto enorme!",
+      "O gato bebeu o leite.",
+      "Você já almoçou?"
+    ],
+    "correta": 1,
+    "explicacao": "'O gato bebeu o leite.' apenas conta um fato, por isso termina com ponto final.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Qual sinal completa a frase de surpresa: 'Parabéns pelo seu aniversário___'",
+    "opcoes": [
+      ".",
+      "?",
+      "!"
+    ],
+    "correta": 2,
+    "explicacao": "Frases de alegria, comemoração ou admiração usam ponto de exclamação (!).",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Escolha a frase que está com a pontuação correta:",
+    "opcoes": [
+      "Que horas são?",
+      "Que horas são.",
+      "Que horas são!"
+    ],
+    "correta": 0,
+    "explicacao": "'Que horas são?' é uma pergunta, então precisa do ponto de interrogação.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual sinal devemos colocar no fim de 'Hoje eu fui para a escola___'?",
+    "opcoes": [
+      "?",
+      ".",
+      "!"
+    ],
+    "correta": 1,
+    "explicacao": "A frase afirma algo que aconteceu, por isso leva ponto final (.).",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Qual frase expressa admiração e precisa do ponto de exclamação (!)?",
+    "opcoes": [
+      "O caderno está na mesa",
+      "Quem pegou meu lápis",
+      "Como esse bolo está gostoso"
+    ],
+    "correta": 2,
+    "explicacao": "'Como esse bolo está gostoso!' mostra admiração e recebe ponto de exclamação.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Complete com o sinal certo: 'Você quer brincar de bola___'",
+    "opcoes": [
+      "?",
+      ".",
+      "!"
+    ],
+    "correta": 0,
+    "explicacao": "É um convite em forma de pergunta, então usamos ponto de interrogação (?).",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual frase está pontuada do jeito certo?",
+    "opcoes": [
+      "A pipa voou alto?",
+      "A pipa voou alto.",
+      "A pipa voou alto,"
+    ],
+    "correta": 1,
+    "explicacao": "'A pipa voou alto.' é uma afirmação simples e termina com ponto final.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Qual sinal completa o grito de aviso: 'Cuidado com o degrau___'",
+    "opcoes": [
+      ".",
+      "?",
+      "!"
+    ],
+    "correta": 2,
+    "explicacao": "Avisos falados com força levam ponto de exclamação (!).",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual destas frases é uma pergunta?",
+    "opcoes": [
+      "Quem bateu na porta?",
+      "Alguém bateu na porta.",
+      "Bateram forte na porta!"
+    ],
+    "correta": 0,
+    "explicacao": "'Quem bateu na porta?' pede uma resposta e termina com ponto de interrogação.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Complete a frase: 'Vovó fez suco de laranja___'",
+    "opcoes": [
+      "?",
+      ".",
+      "!"
+    ],
+    "correta": 1,
+    "explicacao": "Como a frase apenas informa o que vovó fez, usamos ponto final (.).",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Qual sinal vai no fim de 'Nossa, que cachorro grande___'?",
+    "opcoes": [
+      ".",
+      "?",
+      "!"
+    ],
+    "correta": 2,
+    "explicacao": "A palavra 'Nossa' mostra espanto, por isso a frase termina com exclamação (!).",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Escolha a frase escrita com o sinal de pontuação correto:",
+    "opcoes": [
+      "Por que o bebê chorou?",
+      "Por que o bebê chorou.",
+      "Por que o bebê chorou!"
+    ],
+    "correta": 0,
+    "explicacao": "Frases que começam com 'Por que' fazendo pergunta usam ponto de interrogação.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Qual sinal completa 'O passarinho cantou na janela___'?",
+    "opcoes": [
+      "?",
+      ".",
+      "!"
+    ],
+    "correta": 1,
+    "explicacao": "É uma frase declarativa (afirma algo), então termina com ponto final (.).",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Qual frase precisa de ponto de exclamação (!)?",
+    "opcoes": [
+      "Onde está o meu tênis",
+      "Eu guardei o tênis",
+      "Viva, ganhamos o jogo"
+    ],
+    "correta": 2,
+    "explicacao": "'Viva, ganhamos o jogo!' expressa muita alegria e leva ponto de exclamação.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Complete a pergunta da professora: 'Todos trouxeram o caderno___'",
+    "opcoes": [
+      "?",
+      ".",
+      "!"
+    ],
+    "correta": 0,
+    "explicacao": "A professora está fazendo uma pergunta à turma, então usa interrogação (?).",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Qual frase está com a pontuação correta?",
+    "opcoes": [
+      "Meu irmão gosta de futebol?",
+      "Meu irmão gosta de futebol.",
+      "Meu irmão gosta de futebol,"
+    ],
+    "correta": 1,
+    "explicacao": "A frase conta um gosto do irmão, por isso termina com ponto final.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Qual sinal completa a frase: 'Ai, que dor no dedo___'",
+    "opcoes": [
+      ".",
+      "?",
+      "!"
+    ],
+    "correta": 2,
+    "explicacao": "Expressões de dor como 'Ai!' usam ponto de exclamação (!).",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual sinal usamos no fim de 'Quantos anos você tem___'?",
+    "opcoes": [
+      "?",
+      ".",
+      "!"
+    ],
+    "correta": 0,
+    "explicacao": "Como queremos saber a idade de alguém, usamos ponto de interrogação (?).",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Complete com o sinal certo: 'A tartaruga anda bem devagar___'",
+    "opcoes": [
+      "?",
+      ".",
+      "!"
+    ],
+    "correta": 1,
+    "explicacao": "A frase apenas informa como a tartaruga anda, levando ponto final (.).",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual frase mostra surpresa e está pontuada corretamente?",
+    "opcoes": [
+      "Que presente maravilhoso.",
+      "Que presente maravilhoso?",
+      "Que presente maravilhoso!"
+    ],
+    "correta": 2,
+    "explicacao": "'Que presente maravilhoso!' mostra alegria e surpresa, usando exclamação.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Qual sinal falta na pergunta: 'De quem é esta mochila azul___'",
+    "opcoes": [
+      "?",
+      ".",
+      "!"
+    ],
+    "correta": 0,
+    "explicacao": "'De quem é...' é uma pergunta, por isso termina com interrogação (?).",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Escolha a frase que termina corretamente com ponto final:",
+    "opcoes": [
+      "O sol brilha no céu!",
+      "O sol brilha no céu.",
+      "O sol brilha no céu?"
+    ],
+    "correta": 1,
+    "explicacao": "'O sol brilha no céu.' é uma afirmação e usa ponto final.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Qual sinal completa a frase: 'Socorro, o gato subiu na árvore___'",
+    "opcoes": [
+      ".",
+      "?",
+      "!"
+    ],
+    "correta": 2,
+    "explicacao": "Pedidos de ajuda e susto usam ponto de exclamação (!).",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual frase está pontuada do jeito certo?",
+    "opcoes": [
+      "Qual é a sua cor favorita?",
+      "Qual é a sua cor favorita.",
+      "Qual é a sua cor favorita!"
+    ],
+    "correta": 0,
+    "explicacao": "'Qual é a sua cor favorita?' é uma pergunta e leva ponto de interrogação.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  }
+]

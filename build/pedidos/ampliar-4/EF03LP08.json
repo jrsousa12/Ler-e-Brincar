@@ -1,0 +1,377 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Na frase 'O gato bebeu o leite.', qual palavra é um verbo (indica uma ação)?",
+    "opcoes": [
+      "bebeu",
+      "gato",
+      "leite"
+    ],
+    "correta": 0,
+    "explicacao": "Bebeu indica a ação que o gato fez, por isso é um verbo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Em 'A professora escreveu no quadro.', qual palavra é um substantivo?",
+    "opcoes": [
+      "escreveu",
+      "professora",
+      "no"
+    ],
+    "correta": 1,
+    "explicacao": "Professora dá nome a uma pessoa, por isso é um substantivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Qual palavra indica uma ação (verbo) na frase 'Os alunos estudam na sala.'?",
+    "opcoes": [
+      "alunos",
+      "sala",
+      "estudam"
+    ],
+    "correta": 2,
+    "explicacao": "Estudam mostra o que os alunos fazem, sendo o verbo da frase.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual destas palavras é um substantivo (nome de coisa ou lugar)?",
+    "opcoes": [
+      "escola",
+      "pular",
+      "cantar"
+    ],
+    "correta": 0,
+    "explicacao": "Escola é o nome de um lugar (substantivo). Pular e cantar são verbos.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Complete a frase com um verbo: 'O sapo ___ na lagoa.'",
+    "opcoes": [
+      "verde",
+      "pulou",
+      "pedra"
+    ],
+    "correta": 1,
+    "explicacao": "Pulou indica a ação do sapo e funciona como verbo na frase.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Na frase 'Vovô plantou flores no jardim.', quais palavras são substantivos?",
+    "opcoes": [
+      "plantou e flores",
+      "vovô e plantou",
+      "vovô, flores e jardim"
+    ],
+    "correta": 2,
+    "explicacao": "Vovô, flores e jardim dão nome a pessoa, planta e lugar, sendo substantivos.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual palavra é o verbo em 'Lucas desenhou um castelo.'?",
+    "opcoes": [
+      "desenhou",
+      "Lucas",
+      "castelo"
+    ],
+    "correta": 0,
+    "explicacao": "Desenhou mostra a ação feita por Lucas, por isso é o verbo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual destas palavras é um substantivo próprio (nome de pessoa)?",
+    "opcoes": [
+      "menina",
+      "Mariana",
+      "brincar"
+    ],
+    "correta": 1,
+    "explicacao": "Mariana é nome próprio de pessoa e começa com letra maiúscula.",
+    "tiposErradas": [
+      "parecida",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Em 'A chuva molhou o telhado.', qual palavra é o verbo?",
+    "opcoes": [
+      "chuva",
+      "telhado",
+      "molhou"
+    ],
+    "correta": 2,
+    "explicacao": "Molhou indica o que a chuva fez, por isso é o verbo da frase.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Complete a frase com um substantivo: 'A ___ voou até a flor.'",
+    "opcoes": [
+      "borboleta",
+      "voar",
+      "colorida"
+    ],
+    "correta": 0,
+    "explicacao": "Borboleta é o nome de um bicho (substantivo).",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Qual palavra NÃO é um verbo?",
+    "opcoes": [
+      "correr",
+      "caderno",
+      "dormir"
+    ],
+    "correta": 1,
+    "explicacao": "Caderno é o nome de um objeto (substantivo). Correr e dormir são ações.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Na frase 'Pedro chutou a bola para o gol.', qual palavra é o verbo?",
+    "opcoes": [
+      "Pedro",
+      "bola",
+      "chutou"
+    ],
+    "correta": 2,
+    "explicacao": "Chutou indica a ação praticada por Pedro, sendo o verbo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Em 'O coelho comeu a cenoura.', quais são os dois substantivos?",
+    "opcoes": [
+      "coelho e cenoura",
+      "coelho e comeu",
+      "comeu e cenoura"
+    ],
+    "correta": 0,
+    "explicacao": "Coelho e cenoura são nomes (substantivos); comeu é o verbo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Complete com um verbo: 'Nós ___ bastante na festa.'",
+    "opcoes": [
+      "alegres",
+      "dançamos",
+      "música"
+    ],
+    "correta": 1,
+    "explicacao": "Dançamos indica a ação realizada na festa (verbo).",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Qual palavra é um substantivo na frase 'O vento soprou forte.'?",
+    "opcoes": [
+      "soprou",
+      "forte",
+      "vento"
+    ],
+    "correta": 2,
+    "explicacao": "Vento dá nome ao fenômeno do ar, por isso é um substantivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Qual grupo tem apenas verbos (palavras que indicam ação)?",
+    "opcoes": [
+      "pular, nadar e sorrir",
+      "mesa, cadeira e cama",
+      "gato, cachorro e pato"
+    ],
+    "correta": 0,
+    "explicacao": "Pular, nadar e sorrir são ações, por isso todos são verbos.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Na frase 'Mamãe preparou um bolo gostoso.', qual palavra é o verbo?",
+    "opcoes": [
+      "mamãe",
+      "preparou",
+      "bolo"
+    ],
+    "correta": 1,
+    "explicacao": "Preparou mostra a ação que a mamãe fez, sendo o verbo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Qual palavra é um substantivo comum (nome de objeto)?",
+    "opcoes": [
+      "escrever",
+      "apagar",
+      "borracha"
+    ],
+    "correta": 2,
+    "explicacao": "Borracha dá nome a um material escolar, por isso é um substantivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Em 'Os peixes nadam no rio.', qual palavra indica a ação?",
+    "opcoes": [
+      "nadam",
+      "peixes",
+      "rio"
+    ],
+    "correta": 0,
+    "explicacao": "Nadam é o verbo porque mostra o que os peixes fazem.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Complete a frase com um substantivo: 'O ___ latiu para o carteiro.'",
+    "opcoes": [
+      "latiu",
+      "cachorro",
+      "bravo"
+    ],
+    "correta": 1,
+    "explicacao": "Cachorro é o nome do animal (substantivo) que combina com a frase.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Na frase 'Bia abriu a janela do quarto.', qual palavra é o verbo?",
+    "opcoes": [
+      "Bia",
+      "janela",
+      "abriu"
+    ],
+    "correta": 2,
+    "explicacao": "Abriu indica a ação feita por Bia, por isso é o verbo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Qual destas palavras é um substantivo (nome de fruta)?",
+    "opcoes": [
+      "melancia",
+      "comer",
+      "descascar"
+    ],
+    "correta": 0,
+    "explicacao": "Melancia dá nome a uma fruta (substantivo). Comer e descascar são verbos.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Em 'O bebê dormiu no berço.', qual palavra é o verbo?",
+    "opcoes": [
+      "bebê",
+      "dormiu",
+      "berço"
+    ],
+    "correta": 1,
+    "explicacao": "Dormiu mostra a ação do bebê, sendo o verbo da frase.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Qual palavra é um substantivo próprio (nome de cidade ou país)?",
+    "opcoes": [
+      "cidade",
+      "viajar",
+      "Belém"
+    ],
+    "correta": 2,
+    "explicacao": "Belém é o nome próprio de uma cidade e se escreve com inicial maiúscula.",
+    "tiposErradas": [
+      "parecida",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Na frase 'As crianças brincam no parquinho.', qual é o verbo e qual é um substantivo?",
+    "opcoes": [
+      "brincam (verbo) e crianças (substantivo)",
+      "crianças (verbo) e brincam (substantivo)",
+      "parquinho (verbo) e crianças (substantivo)"
+    ],
+    "correta": 0,
+    "explicacao": "Brincam indica a ação (verbo) e crianças dá nome às pessoas (substantivo).",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  }
+]

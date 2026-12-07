@@ -101,7 +101,12 @@
         "EF03LP04",
         "EF03LP08"
       ],
-      "gravados": {}
+      "gravados": {
+        "EF02LP09": 25,
+        "EF03LP04": 25,
+        "EF03LP08": 25,
+        "EF02MA14": 25
+      }
     }
   ]
 }

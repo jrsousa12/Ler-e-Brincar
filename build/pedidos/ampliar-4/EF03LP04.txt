@@ -1,0 +1,26 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-4/EF03LP04.json por build/importar-lp.js (25 itens)
+escolha | Qual palavra é escrita com acento circunflexo (^)? | *você | café | sofá | Você tem som fechado no Ê, por isso usa acento circunflexo: você. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual é o jeito certo de escrever o nome da mãe do papai? | avô | *avó | avo | Avó tem som aberto no Ó, então recebe acento agudo (´). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase com a palavra escrita corretamente: 'O ___ chegou na hora certa.' | onibus | ónibus | *ônibus | Ônibus tem som fechado no Ô e leva acento circunflexo: ônibus. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual palavra usa acento agudo (´) porque tem o som aberto? | *lápis | tênis | pêssego | Lápis tem som aberto no Á, por isso usa acento agudo. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual é o jeito certo de escrever o calçado que usamos para correr? | ténis | *tênis | tenis | Tênis tem som fechado no Ê e se escreve com acento circunflexo. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase: 'O ___ canta bem alto de manhã.' | sabia | sabiâ | *sabiá | Sabiá (o passarinho) tem acento agudo no Á final. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual palavra está acentuada corretamente? | *árvore | ârvore | arvore | Árvore tem som aberto na primeira sílaba e leva acento agudo. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Na frase 'O robô anda pela sala.', qual acento está na palavra 'robô'? | acento agudo | *acento circunflexo | til | O sinal (^) em cima do O de robô é o acento circunflexo. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual é o jeito certo de escrever a fruta roxa ou verde bem docinha? | pessego | péssego | *pêssego | Pêssego tem som fechado no Ê, por isso usa acento circunflexo. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase: 'Eu tomei suco de ___ no almoço.' | *maracujá | maracuja | maracujâ | Maracujá termina com Á forte e aberto, levando acento agudo. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual palavra tem acento circunflexo (^)? | chapéu | *lâmpada | jacaré | Lâmpada tem som fechado no Â e usa acento circunflexo. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual é o jeito certo de escrever o objeto que ilumina o quarto? | lampada | lámpada | *lâmpada | Lâmpada se escreve com acento circunflexo no Â: lâm-pa-da. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase: 'O ___ vive no rio e tem dentes fortes.' | *jacaré | jacarê | jacare | Jacaré tem som aberto no É final, por isso leva acento agudo. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual palavra está escrita com o acento errado? | música | *bêbe | pássaro | O certo é bebê, com o acento circunflexo no último E: bebê. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual é o jeito certo de escrever? | chapeu | chapêu | *chapéu | Chapéu tem som aberto no É e recebe acento agudo. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase: 'Gosto de ouvir ___ alegre.' | *música | musica | mûsica | Música leva acento agudo no Ú: mú-si-ca. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual palavra usa acento circunflexo (^)? | água | *três | régua | Três tem som fechado no Ê, por isso usa acento circunflexo. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual é o jeito certo de escrever o nome do número 3? | tres | trés | *três | Três se escreve com acento circunflexo no Ê. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase: 'Usei a ___ para fazer uma linha reta.' | *régua | regua | rêgua | Régua tem som aberto no É e leva acento agudo. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual palavra tem acento agudo (´)? | estômago | *óculos | pêssego | Óculos tem som aberto no Ó inicial e usa acento agudo. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual é o jeito certo de escrever a fruta amarela de fazer suco? | abacaxí | abacaxî | *abacaxi | Abacaxi não tem acento! Palavras terminadas em I forte não levam acento. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase: 'O ___ da escola é muito legal.' | *pátio | patio | pâtio | Pátio tem acento agudo no Á: pá-tio. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual palavra está escrita corretamente? | *câmera | cámera | camera | Câmera tem som fechado no Â e leva acento circunflexo. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Na frase 'Bebi um copo de água gelada.', qual acento há em 'água'? | acento circunflexo | *acento agudo | cedilha | O sinal (´) em cima do A de água é o acento agudo. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual par de palavras tem um acento agudo e um acento circunflexo? | café e vovó | você e robô | *pé e avô | Pé tem acento agudo (´) e avô tem acento circunflexo (^). | titulo=Acentos | nivel=2 | bncc=EF03LP04
