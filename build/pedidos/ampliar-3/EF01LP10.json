@@ -1,0 +1,377 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Na ordem alfabética, qual palavra vem primeiro?",
+    "opcoes": [
+      "abelha",
+      "macaco",
+      "zebra"
+    ],
+    "correta": 0,
+    "explicacao": "Abelha começa com A, que é a primeira letra do alfabeto.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Qual letra vem logo depois da letra 'C' no alfabeto?",
+    "opcoes": [
+      "B",
+      "D",
+      "E"
+    ],
+    "correta": 1,
+    "explicacao": "A sequência do alfabeto é A, B, C, D, E. Depois do C vem o D.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Olhando a primeira letra, qual palavra vem antes no dicionário?",
+    "opcoes": [
+      "sapo",
+      "foca",
+      "dado"
+    ],
+    "correta": 2,
+    "explicacao": "A letra D vem antes de F e S no alfabeto, por isso 'dado' vem primeiro.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Escolha a lista que está na ordem alfabética certa:",
+    "opcoes": [
+      "elefante, leão, tigre",
+      "tigre, leão, elefante",
+      "leão, elefante, tigre"
+    ],
+    "correta": 0,
+    "explicacao": "No alfabeto, E vem antes de L, e L vem antes de T.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual palavra vem primeiro na lista de chamada: 'Lucas', 'Ana' ou 'Pedro'?",
+    "opcoes": [
+      "Lucas",
+      "Ana",
+      "Pedro"
+    ],
+    "correta": 1,
+    "explicacao": "Ana começa com A, que vem antes de L e P no alfabeto.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Qual letra vem antes da letra 'P' no alfabeto?",
+    "opcoes": [
+      "Q",
+      "R",
+      "O"
+    ],
+    "correta": 2,
+    "explicacao": "Na ordem alfabética temos M, N, O, P, Q. Antes do P vem a letra O.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Entre 'cavalo', 'girafa' e 'urso', qual palavra vem primeiro?",
+    "opcoes": [
+      "cavalo",
+      "girafa",
+      "urso"
+    ],
+    "correta": 0,
+    "explicacao": "Cavalo começa com C, que aparece antes de G e U no alfabeto.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "As palavras 'bala' e 'boca' começam com B. Qual vem primeiro?",
+    "opcoes": [
+      "boca",
+      "bala",
+      "tanto faz"
+    ],
+    "correta": 1,
+    "explicacao": "Quando a primeira letra é igual, olhamos a segunda: A vem antes de O, então 'bala' vem primeiro.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Qual destas palavras fica por último na ordem alfabética?",
+    "opcoes": [
+      "janela",
+      "lápis",
+      "xícara"
+    ],
+    "correta": 2,
+    "explicacao": "Xícara começa com X, que fica bem no final do alfabeto, depois de J e L.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual lista de frutas está em ordem alfabética?",
+    "opcoes": [
+      "banana, laranja, uva",
+      "uva, banana, laranja",
+      "laranja, banana, uva"
+    ],
+    "correta": 0,
+    "explicacao": "A ordem das letras iniciais é B, L e U: banana, laranja, uva.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Qual palavra vem primeiro na ordem alfabética?",
+    "opcoes": [
+      "nuvem",
+      "igreja",
+      "pipoca"
+    ],
+    "correta": 1,
+    "explicacao": "Igreja começa com I, que vem antes de N e P no alfabeto.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Entre 'pato' e 'peixe', qual palavra aparece primeiro no dicionário?",
+    "opcoes": [
+      "peixe",
+      "pato",
+      "nenhuma"
+    ],
+    "correta": 1,
+    "explicacao": "As duas começam com P, mas na segunda letra o A de 'pato' vem antes do E de 'peixe'.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual letra completa a sequência do alfabeto: 'R, S, __, U'?",
+    "opcoes": [
+      "V",
+      "Q",
+      "T"
+    ],
+    "correta": 2,
+    "explicacao": "A sequência correta do alfabeto é R, S, T, U.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Qual nome de criança vem primeiro na ordem alfabética?",
+    "opcoes": [
+      "Beatriz",
+      "Carlos",
+      "Daniel"
+    ],
+    "correta": 0,
+    "explicacao": "Beatriz começa com B, que vem antes de C e D.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Entre 'mala' e 'mesa', qual palavra vem primeiro?",
+    "opcoes": [
+      "mesa",
+      "mala",
+      "são iguais"
+    ],
+    "correta": 1,
+    "explicacao": "Olhando a segunda letra, A (mala) vem antes de E (mesa).",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Qual grupo de objetos escolares está em ordem alfabética?",
+    "opcoes": [
+      "lápis, apontador, caderno",
+      "caderno, apontador, lápis",
+      "apontador, caderno, lápis"
+    ],
+    "correta": 2,
+    "explicacao": "As letras iniciais seguem a ordem A, C, L: apontador, caderno, lápis.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Qual palavra vem primeiro: 'queijo', 'rato' ou 'ovelha'?",
+    "opcoes": [
+      "ovelha",
+      "queijo",
+      "rato"
+    ],
+    "correta": 0,
+    "explicacao": "No alfabeto temos O, P, Q, R. Por isso 'ovelha' vem antes de 'queijo' e 'rato'.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Entre 'faca' e 'foca', qual palavra vem primeiro?",
+    "opcoes": [
+      "foca",
+      "faca",
+      "faca e foca"
+    ],
+    "correta": 1,
+    "explicacao": "Ambas começam com F; na segunda letra, A (faca) vem antes de O (foca).",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual palavra vem antes de 'navio' na ordem alfabética?",
+    "opcoes": [
+      "pipa",
+      "sapato",
+      "macaco"
+    ],
+    "correta": 2,
+    "explicacao": "Macaco começa com M, que vem logo antes do N de navio.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Qual lista de bichos está na ordem alfabética certa?",
+    "opcoes": [
+      "coelho, jacaré, macaco",
+      "jacaré, coelho, macaco",
+      "macaco, jacaré, coelho"
+    ],
+    "correta": 0,
+    "explicacao": "As letras iniciais C, J e M estão na ordem do alfabeto.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Entre 'dado' e 'dedo', qual palavra vem primeiro?",
+    "opcoes": [
+      "dedo",
+      "dado",
+      "as duas"
+    ],
+    "correta": 1,
+    "explicacao": "Na segunda letra, A (dado) vem antes de E (dedo).",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Qual letra vem logo depois do 'H' no alfabeto?",
+    "opcoes": [
+      "G",
+      "J",
+      "I"
+    ],
+    "correta": 2,
+    "explicacao": "A ordem das letras é G, H, I, J. Depois do H vem o I.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Qual palavra vem primeiro na ordem alfabética?",
+    "opcoes": [
+      "tartaruga",
+      "vaca",
+      "zebra"
+    ],
+    "correta": 0,
+    "explicacao": "Tartaruga começa com T, que vem antes de V e Z no alfabeto.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Entre 'copo' e 'cama', qual palavra vem primeiro?",
+    "opcoes": [
+      "copo",
+      "cama",
+      "nenhuma"
+    ],
+    "correta": 1,
+    "explicacao": "Olhando a segunda letra, A (cama) vem antes de O (copo).",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual destas palavras vem por último no dicionário?",
+    "opcoes": [
+      "amigo",
+      "escola",
+      "zoológico"
+    ],
+    "correta": 2,
+    "explicacao": "Zoológico começa com Z, a última letra do alfabeto.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  }
+]

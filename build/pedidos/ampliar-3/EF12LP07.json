@@ -1,0 +1,377 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Na cantiga 'Atirei o pau no gato', qual palavra rima com 'gato'?",
+    "opcoes": [
+      "pato",
+      "cachorro",
+      "peixe"
+    ],
+    "correta": 0,
+    "explicacao": "Gato e pato terminam com o mesmo som ATO, por isso rimam.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Complete a quadrinha com a palavra que rima: 'Batatinha quando nasce, espalha a rama pelo ___.'",
+    "opcoes": [
+      "teto",
+      "chão",
+      "muro"
+    ],
+    "correta": 1,
+    "explicacao": "Chão completa a quadrinha tradicional e rima com a continuação 'põe a mão no coração'.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Qual palavra rima com 'janela' na parlenda da panela?",
+    "opcoes": [
+      "porta",
+      "telhado",
+      "panela"
+    ],
+    "correta": 2,
+    "explicacao": "Janela e panela terminam com ELA, formando uma rima.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "No trava-língua 'O rato roeu a roupa do rei de Roma', qual palavra rima com 'rato'?",
+    "opcoes": [
+      "sapato",
+      "rei",
+      "roupa"
+    ],
+    "correta": 0,
+    "explicacao": "Rato e sapato terminam com o som ATO e rimam.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual palavra rima com 'mão' na parlenda 'Dedo mindinho, seu vizinho...'?",
+    "opcoes": [
+      "dedo",
+      "feijão",
+      "unha"
+    ],
+    "correta": 1,
+    "explicacao": "Feijão termina com ÃO e rima com mão, pão e cão.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Complete a parlenda: 'Um, dois, feijão com arroz; três, quatro, feijão no ___.'",
+    "opcoes": [
+      "copo",
+      "garfo",
+      "prato"
+    ],
+    "correta": 2,
+    "explicacao": "Prato rima com quatro, pois ambos terminam com ATO.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Na cantiga 'Ciranda, cirandinha', qual palavra rima com 'cirandinha'?",
+    "opcoes": [
+      "amiguinha",
+      "roda",
+      "música"
+    ],
+    "correta": 0,
+    "explicacao": "Cirandinha e amiguinha terminam com INHA, formando rima.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual palavra rima com 'sapo' na cantiga 'O sapo não lava o pé'?",
+    "opcoes": [
+      "lagoa",
+      "guardanapo",
+      "água"
+    ],
+    "correta": 1,
+    "explicacao": "Sapo e guardanapo terminam com o mesmo som APO.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Complete a quadrinha: 'Sou pequenininha do tamanho de um botão, carrego papai no bolso e mamãe no ___.'",
+    "opcoes": [
+      "abraço",
+      "chapéu",
+      "coração"
+    ],
+    "correta": 2,
+    "explicacao": "Coração rima com botão, pois os dois terminam em ÃO.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual palavra rima com 'abelha'?",
+    "opcoes": [
+      "ovelha",
+      "formiga",
+      "borboleta"
+    ],
+    "correta": 0,
+    "explicacao": "Abelha e ovelha terminam com ELHA, por isso rimam.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Na parlenda 'Hoje é domingo, pede cachimbo', qual palavra rima com 'domingo'?",
+    "opcoes": [
+      "sábado",
+      "flamingo",
+      "feira"
+    ],
+    "correta": 1,
+    "explicacao": "Domingo e flamingo terminam com INGO, fazendo rima.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Complete o verso da parlenda: 'Cinco, seis, falar em ___.'",
+    "opcoes": [
+      "português",
+      "espanhol",
+      "francês"
+    ],
+    "correta": 2,
+    "explicacao": "Francês (ou inglês) rima com seis, terminando com o som ÊS.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual palavra rima com 'menina'?",
+    "opcoes": [
+      "bailarina",
+      "garoto",
+      "escola"
+    ],
+    "correta": 0,
+    "explicacao": "Menina e bailarina terminam com INA, formando uma rima.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Na cantiga 'A barata diz que tem sete saias de filó', qual palavra rima com 'barata'?",
+    "opcoes": [
+      "sapato",
+      "gravata",
+      "anel"
+    ],
+    "correta": 1,
+    "explicacao": "Barata e gravata terminam com ATA, por isso rimam.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Complete a parlenda: 'Sete, oito, comer ___.'",
+    "opcoes": [
+      "bolo",
+      "pão",
+      "biscoito"
+    ],
+    "correta": 2,
+    "explicacao": "Biscoito rima com oito, pois os dois terminam em OITO.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Qual par de palavras forma uma rima?",
+    "opcoes": [
+      "pipoca e minhoca",
+      "pipoca e panela",
+      "pipoca e sorvete"
+    ],
+    "correta": 0,
+    "explicacao": "Pipoca e minhoca terminam com OCA, então rimam.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Na cantiga 'Borboletinha tá na cozinha', qual palavra rima com 'cozinha'?",
+    "opcoes": [
+      "chocolate",
+      "madrinha",
+      "perna"
+    ],
+    "correta": 1,
+    "explicacao": "Cozinha e madrinha terminam com INHA, formando rima na cantiga.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Complete a parlenda: 'Nove, dez, comer ___.'",
+    "opcoes": [
+      "doces",
+      "frutas",
+      "pastéis"
+    ],
+    "correta": 2,
+    "explicacao": "Pastéis rima com dez, pois terminam com som parecido ÉIS / EZ.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual palavra rima com 'chão' na parlenda 'Corre cutia, na casa da tia'?",
+    "opcoes": [
+      "balão",
+      "cutia",
+      "lenço"
+    ],
+    "correta": 0,
+    "explicacao": "Chão e balão terminam com ÃO, fazendo rima.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "No trava-língua 'O sabiá não sabia que o sábio sabia assobiar', qual palavra rima com 'sabiá'?",
+    "opcoes": [
+      "sábio",
+      "maracujá",
+      "sabia"
+    ],
+    "correta": 1,
+    "explicacao": "Sabiá e maracujá terminam com Á forte no final, por isso rimam.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual palavra rima com 'leão'?",
+    "opcoes": [
+      "tigre",
+      "macaco",
+      "tubarão"
+    ],
+    "correta": 2,
+    "explicacao": "Leão e tubarão terminam com ÃO, formando rima.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Complete a quadrinha: 'Lá em cima do piano tem um copo de veneno, quem bebeu morreu, o azar foi ___.'",
+    "opcoes": [
+      "seu",
+      "meu",
+      "nosso"
+    ],
+    "correta": 0,
+    "explicacao": "Seu rima com bebeu e morreu, pois terminam com EU.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Qual palavra NÃO rima com 'pente'?",
+    "opcoes": [
+      "dente",
+      "boca",
+      "quente"
+    ],
+    "correta": 1,
+    "explicacao": "Dente e quente terminam com ENTE como pente; boca termina com OCA.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Na cantiga 'Cai, cai, balão', qual palavra rima com 'sabão'?",
+    "opcoes": [
+      "rua",
+      "muro",
+      "mão"
+    ],
+    "correta": 2,
+    "explicacao": "Sabão e mão terminam com ÃO, formando rima.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual palavra rima com 'estrela'?",
+    "opcoes": [
+      "amarela",
+      "nuvem",
+      "lua"
+    ],
+    "correta": 0,
+    "explicacao": "Estrela e amarela terminam com ELA, por isso rimam.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  }
+]

@@ -1,0 +1,40 @@
+Corrija só estas questões, sem mudar as outras, e mande o lote inteiro de novo, em JSON, no mesmo formato:
+
+Questão 1:
+  - o enunciado deve terminar com a pergunta (com "?")
+
+Questão 2:
+  - o enunciado deve terminar com a pergunta (com "?")
+
+Questão 3:
+  - o enunciado deve terminar com a pergunta (com "?")
+
+Questão 5:
+  - o enunciado deve terminar com a pergunta (com "?")
+
+Questão 8:
+  - o enunciado deve terminar com a pergunta (com "?")
+
+Questão 11:
+  - o enunciado deve terminar com a pergunta (com "?")
+
+Questão 14:
+  - o enunciado deve terminar com a pergunta (com "?")
+
+Questão 17:
+  - o enunciado deve terminar com a pergunta (com "?")
+
+Questão 19:
+  - o enunciado deve terminar com a pergunta (com "?")
+
+Questão 21:
+  - o enunciado deve terminar com a pergunta (com "?")
+
+Questão 23:
+  - a explicação deve dizer a resposta certa (25, 35, 45, 55)
+
+Questão 24:
+  - o enunciado deve terminar com a pergunta (com "?")
+
+Questão 25:
+  - o enunciado deve terminar com a pergunta (com "?")

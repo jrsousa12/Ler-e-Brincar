@@ -1,0 +1,377 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é a sílaba mais forte (tônica) da palavra 'ca-va-lo'?",
+    "opcoes": [
+      "ca",
+      "va",
+      "lo"
+    ],
+    "correta": 1,
+    "explicacao": "Ao chamar a palavra cavalo, a sílaba VA soa mais forte: ca-VA-lo.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Na palavra 'ca-fé', qual é a sílaba tônica?",
+    "opcoes": [
+      "ca",
+      "fé",
+      "as duas"
+    ],
+    "correta": 1,
+    "explicacao": "A sílaba FÉ tem acento agudo e é a mais forte: ca-FÉ.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Qual palavra tem a última sílaba como a mais forte (oxítona)?",
+    "opcoes": [
+      "sofá",
+      "mesa",
+      "cadeira"
+    ],
+    "correta": 0,
+    "explicacao": "Em so-FÁ, a última sílaba é a tônica, por isso ela é oxítona.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual é a sílaba mais forte da palavra 'ár-vo-re'?",
+    "opcoes": [
+      "re",
+      "vo",
+      "ár"
+    ],
+    "correta": 2,
+    "explicacao": "Árvore tem acento na primeira sílaba ÁR (ÁR-vo-re), por isso é proparoxítona.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Na palavra 'bo-ne-ca', qual sílaba falamos com mais força?",
+    "opcoes": [
+      "ne",
+      "bo",
+      "ca"
+    ],
+    "correta": 0,
+    "explicacao": "Em bo-NE-ca, a sílaba mais forte é NE (penúltima sílaba).",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Qual destas palavras é proparoxítona (tem a antepenúltima sílaba mais forte)?",
+    "opcoes": [
+      "médico",
+      "sapato",
+      "jacaré"
+    ],
+    "correta": 0,
+    "explicacao": "MÉ-di-co tem a antepenúltima sílaba mais forte; todas as proparoxítonas têm acento.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual é a sílaba tônica da palavra 'a-ba-ca-xi'?",
+    "opcoes": [
+      "ba",
+      "ca",
+      "xi"
+    ],
+    "correta": 2,
+    "explicacao": "Em a-ba-ca-XI, a última sílaba XI é a mais forte.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Na palavra 'lá-pis', qual é a sílaba mais forte?",
+    "opcoes": [
+      "pis",
+      "lá",
+      "nenhuma"
+    ],
+    "correta": 1,
+    "explicacao": "LÁ tem acento agudo e é a sílaba tônica de LÁ-pis.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Qual palavra tem a sílaba mais forte no meio (paroxítona)?",
+    "opcoes": [
+      "janela",
+      "balão",
+      "ônibus"
+    ],
+    "correta": 0,
+    "explicacao": "Em ja-NE-la, a sílaba tônica é NE (penúltima), por isso é paroxítona.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual é a sílaba tônica da palavra 'ô-ni-bus'?",
+    "opcoes": [
+      "bus",
+      "ni",
+      "ô"
+    ],
+    "correta": 2,
+    "explicacao": "Em Ô-ni-bus, a sílaba mais forte é Ô, que recebe o acento circunflexo.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Na palavra 'me-ni-no', qual é a sílaba mais forte?",
+    "opcoes": [
+      "ni",
+      "me",
+      "no"
+    ],
+    "correta": 0,
+    "explicacao": "Ao pronunciar me-NI-no, a sílaba NI é a mais forte.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Qual destas palavras é oxítona (última sílaba mais forte)?",
+    "opcoes": [
+      "caderno",
+      "nariz",
+      "lâmpada"
+    ],
+    "correta": 1,
+    "explicacao": "Em na-RIZ, a última sílaba RIZ é a tônica, por isso é oxítona.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual é a sílaba tônica da palavra 'lâm-pa-da'?",
+    "opcoes": [
+      "da",
+      "pa",
+      "lâm"
+    ],
+    "correta": 2,
+    "explicacao": "Em LÂM-pa-da, a sílaba LÂM é a mais forte (antepenúltima sílaba).",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Na palavra 'ja-ca-ré', qual é a sílaba mais forte?",
+    "opcoes": [
+      "ré",
+      "ca",
+      "ja"
+    ],
+    "correta": 0,
+    "explicacao": "Em ja-ca-RÉ, a última sílaba RÉ é a tônica.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Qual palavra tem a mesma posição de sílaba tônica que 'pi-po-ca'?",
+    "opcoes": [
+      "banana",
+      "dominó",
+      "música"
+    ],
+    "correta": 0,
+    "explicacao": "Pi-PO-ca e ba-NA-na têm a penúltima sílaba como a mais forte (paroxítonas).",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Qual é a sílaba mais forte da palavra 'mú-si-ca'?",
+    "opcoes": [
+      "ca",
+      "mú",
+      "si"
+    ],
+    "correta": 1,
+    "explicacao": "Em MÚ-si-ca, a primeira sílaba MÚ é a tônica e leva acento agudo.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Na palavra 'a-zul', qual é a sílaba tônica?",
+    "opcoes": [
+      "a",
+      "zul",
+      "az"
+    ],
+    "correta": 1,
+    "explicacao": "Em a-ZUL, a última sílaba ZUL é pronunciada com mais força.",
+    "tiposErradas": [
+      "parecida",
+      "junta-separa"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Qual destas palavras é paroxítona (penúltima sílaba mais forte)?",
+    "opcoes": [
+      "sorvete",
+      "abacaxi",
+      "relâmpago"
+    ],
+    "correta": 0,
+    "explicacao": "Em sor-VE-te, a penúltima sílaba VE é a tônica, por isso é paroxítona.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual é a sílaba tônica da palavra 'ma-ra-cu-já'?",
+    "opcoes": [
+      "ma",
+      "cu",
+      "já"
+    ],
+    "correta": 2,
+    "explicacao": "Em ma-ra-cu-JÁ, a última sílaba JÁ é a mais forte.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Na palavra 'es-co-la', qual sílaba é a mais forte?",
+    "opcoes": [
+      "co",
+      "es",
+      "la"
+    ],
+    "correta": 0,
+    "explicacao": "Em es-CO-la, a sílaba CO é a tônica (penúltima sílaba).",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual destas palavras é proparoxítona?",
+    "opcoes": [
+      "pirâmide",
+      "tartaruga",
+      "computador"
+    ],
+    "correta": 0,
+    "explicacao": "Pi-RÂ-mi-de tem a antepenúltima sílaba RÂ mais forte, por isso é proparoxítona.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Qual é a sílaba mais forte da palavra 'co-ra-ção'?",
+    "opcoes": [
+      "co",
+      "ção",
+      "ra"
+    ],
+    "correta": 1,
+    "explicacao": "Em co-ra-ÇÃO, a última sílaba ÇÃO é a tônica.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Na palavra 'ca-der-no', qual é a sílaba tônica?",
+    "opcoes": [
+      "ca",
+      "no",
+      "der"
+    ],
+    "correta": 2,
+    "explicacao": "Em ca-DER-no, a sílaba DER é a mais forte.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Qual palavra tem a última sílaba tônica (oxítona)?",
+    "opcoes": [
+      "tambor",
+      "tapete",
+      "pássaro"
+    ],
+    "correta": 0,
+    "explicacao": "Em tam-BOR, a última sílaba BOR é a mais forte.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual é a sílaba mais forte da palavra 'a-mi-go'?",
+    "opcoes": [
+      "a",
+      "mi",
+      "go"
+    ],
+    "correta": 1,
+    "explicacao": "Em a-MI-go, a sílaba MI é pronunciada com mais intensidade.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  }
+]

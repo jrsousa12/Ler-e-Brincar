@@ -1,0 +1,427 @@
+[
+ {
+  "id": 1,
+  "enunciado": "Qual número completa a sequência contando de 2 em 2: 12, 14, 16, __, 20?",
+  "opcoes": [
+   "17",
+   "18",
+   "22"
+  ],
+  "correta": 1,
+  "explicacao": "Contando de 2 em 2 depois do 16, somamos 16 + 2 = 18.",
+  "bncc": "EF02MA09",
+  "emoji": "🔢",
+  "tiposErradas": [
+   "um_a_menos",
+   "perto"
+  ]
+ },
+ {
+  "id": 2,
+  "enunciado": "Qual número completa a sequência de 5 em 5: 20, 25, 30, __?",
+  "opcoes": [
+   "35",
+   "31",
+   "40"
+  ],
+  "correta": 0,
+  "explicacao": "A sequência aumenta de 5 em 5, então depois do 30 vem 30 + 5 = 35.",
+  "bncc": "EF02MA09",
+  "emoji": "🖐️",
+  "tiposErradas": [
+   "um_a_mais",
+   "perto"
+  ]
+ },
+ {
+  "id": 3,
+  "enunciado": "Qual número completa a sequência contando de 10 em 10: 40, 50, 60, __?",
+  "opcoes": [
+   "61",
+   "80",
+   "70"
+  ],
+  "correta": 2,
+  "explicacao": "Contando de 10 em 10, depois do 60 somamos 10 e chegamos ao 70.",
+  "bncc": "EF02MA09",
+  "emoji": "🔟",
+  "tiposErradas": [
+   "um_a_mais",
+   "dez_a_mais"
+  ]
+ },
+ {
+  "id": 4,
+  "enunciado": "Na trilha do jogo os números pulam de 2 em 2: 6, 8, 10, __. Qual é o próximo?",
+  "opcoes": [
+   "11",
+   "12",
+   "15"
+  ],
+  "correta": 1,
+  "explicacao": "Pulando de 2 em 2 a partir do 10, temos 10 + 2 = 12.",
+  "bncc": "EF02MA09",
+  "emoji": "🎲",
+  "tiposErradas": [
+   "um_a_menos",
+   "perto"
+  ]
+ },
+ {
+  "id": 5,
+  "enunciado": "Qual número completa a sequência de 5 em 5: 5, 10, 15, 20, __?",
+  "opcoes": [
+   "25",
+   "21",
+   "30"
+  ],
+  "correta": 0,
+  "explicacao": "De 5 em 5 depois do 20 vem 20 + 5 = 25.",
+  "bncc": "EF02MA09",
+  "emoji": "⭐",
+  "tiposErradas": [
+   "um_a_mais",
+   "perto"
+  ]
+ },
+ {
+  "id": 6,
+  "enunciado": "Qual número está faltando na sequência de 10 em 10: 10, 20, __, 40, 50?",
+  "opcoes": [
+   "21",
+   "35",
+   "30"
+  ],
+  "correta": 2,
+  "explicacao": "Entre 20 e 40, contando de 10 em 10, fica o número 30.",
+  "bncc": "EF02MA09",
+  "emoji": "🚂",
+  "tiposErradas": [
+   "um_a_mais",
+   "perto"
+  ]
+ },
+ {
+  "id": 7,
+  "enunciado": "Lucas contou suas figurinhas de 2 em 2: 22, 24, 26, __. Qual número vem agora?",
+  "opcoes": [
+   "27",
+   "28",
+   "32"
+  ],
+  "correta": 1,
+  "explicacao": "Somando 2 ao 26, o próximo número da sequência é 28.",
+  "bncc": "EF02MA09",
+  "emoji": "🃏",
+  "tiposErradas": [
+   "um_a_menos",
+   "perto"
+  ]
+ },
+ {
+  "id": 8,
+  "enunciado": "Qual número completa a sequência de 5 em 5: 45, 50, 55, __?",
+  "opcoes": [
+   "60",
+   "56",
+   "65"
+  ],
+  "correta": 0,
+  "explicacao": "De 5 em 5 depois do 55 temos 55 + 5 = 60.",
+  "bncc": "EF02MA09",
+  "emoji": "🎈",
+  "tiposErradas": [
+   "um_a_mais",
+   "perto"
+  ]
+ },
+ {
+  "id": 9,
+  "enunciado": "Qual número vem antes do 30 na sequência de 10 em 10: __, 30, 40, 50?",
+  "opcoes": [
+   "29",
+   "10",
+   "20"
+  ],
+  "correta": 2,
+  "explicacao": "Voltando 10 a partir do 30, encontramos o 20.",
+  "bncc": "EF02MA09",
+  "emoji": "🔙",
+  "tiposErradas": [
+   "um_a_menos",
+   "dez_a_menos"
+  ]
+ },
+ {
+  "id": 10,
+  "enunciado": "As casas da rua têm números de 2 em 2: 30, 32, __, 36. Qual falta?",
+  "opcoes": [
+   "33",
+   "34",
+   "38"
+  ],
+  "correta": 1,
+  "explicacao": "Entre 32 e 36, pulando de 2 em 2, está a casa 34.",
+  "bncc": "EF02MA09",
+  "emoji": "🏠",
+  "tiposErradas": [
+   "um_a_menos",
+   "perto"
+  ]
+ },
+ {
+  "id": 11,
+  "enunciado": "Qual número completa a sequência de 5 em 5: 70, 75, 80, __?",
+  "opcoes": [
+   "85",
+   "81",
+   "90"
+  ],
+  "correta": 0,
+  "explicacao": "Somando 5 ao 80, chegamos ao número 85.",
+  "bncc": "EF02MA09",
+  "emoji": "🍎",
+  "tiposErradas": [
+   "um_a_mais",
+   "perto"
+  ]
+ },
+ {
+  "id": 12,
+  "enunciado": "Contando de 10 em 10 para frente: 60, 70, 80, __. Qual é o próximo?",
+  "opcoes": [
+   "81",
+   "100",
+   "90"
+  ],
+  "correta": 2,
+  "explicacao": "Depois do 80, somando 10, vem o número 90.",
+  "bncc": "EF02MA09",
+  "emoji": "🚀",
+  "tiposErradas": [
+   "um_a_mais",
+   "dez_a_mais"
+  ]
+ },
+ {
+  "id": 13,
+  "enunciado": "Qual sequência está contando de 2 em 2 corretamente?",
+  "opcoes": [
+   "4, 5, 6, 7",
+   "4, 6, 8, 10",
+   "4, 8, 12, 16"
+  ],
+  "correta": 1,
+  "explicacao": "Em 4, 6, 8, 10 os números aumentam sempre de 2 em 2.",
+  "bncc": "EF02MA09",
+  "emoji": "✅",
+  "tiposErradas": [
+   "um_a_menos",
+   "trocou_ideia"
+  ]
+ },
+ {
+  "id": 14,
+  "enunciado": "Qual número completa a sequência regressiva de 2 em 2: 20, 18, 16, __?",
+  "opcoes": [
+   "14",
+   "15",
+   "10"
+  ],
+  "correta": 0,
+  "explicacao": "Diminuindo de 2 em 2 a partir do 16, temos 16 - 2 = 14.",
+  "bncc": "EF02MA09",
+  "emoji": "⬇️",
+  "tiposErradas": [
+   "um_a_mais",
+   "perto"
+  ]
+ },
+ {
+  "id": 15,
+  "enunciado": "Qual número falta na sequência de 5 em 5: 15, 20, __, 30, 35?",
+  "opcoes": [
+   "21",
+   "35",
+   "25"
+  ],
+  "correta": 2,
+  "explicacao": "De 5 em 5 depois do 20 vem 20 + 5 = 25.",
+  "bncc": "EF02MA09",
+  "emoji": "🐸",
+  "tiposErradas": [
+   "um_a_mais",
+   "dez_a_mais"
+  ]
+ },
+ {
+  "id": 16,
+  "enunciado": "Contando de 10 em 10 para trás: 90, 80, 70, __. Qual número vem agora?",
+  "opcoes": [
+   "69",
+   "60",
+   "50"
+  ],
+  "correta": 1,
+  "explicacao": "Tirando 10 de 70, o próximo número da sequência é 60.",
+  "bncc": "EF02MA09",
+  "emoji": "📉",
+  "tiposErradas": [
+   "um_a_menos",
+   "dez_a_menos"
+  ]
+ },
+ {
+  "id": 17,
+  "enunciado": "Qual número completa a sequência de 2 em 2: 42, 44, 46, __?",
+  "opcoes": [
+   "48",
+   "47",
+   "52"
+  ],
+  "correta": 0,
+  "explicacao": "Somando 2 ao 46, o número seguinte é 48.",
+  "bncc": "EF02MA09",
+  "emoji": "👟",
+  "tiposErradas": [
+   "um_a_menos",
+   "perto"
+  ]
+ },
+ {
+  "id": 18,
+  "enunciado": "Qual sequência está contando de 5 em 5?",
+  "opcoes": [
+   "10, 12, 14, 16",
+   "10, 20, 30, 40",
+   "10, 15, 20, 25"
+  ],
+  "correta": 2,
+  "explicacao": "Em 10, 15, 20, 25 somamos 5 a cada passo.",
+  "bncc": "EF02MA09",
+  "emoji": "🖐️",
+  "tiposErradas": [
+   "trocou_ideia",
+   "dez_a_mais"
+  ]
+ },
+ {
+  "id": 19,
+  "enunciado": "Qual número completa a sequência de 10 em 10: 70, 80, 90, __?",
+  "opcoes": [
+   "91",
+   "100",
+   "95"
+  ],
+  "correta": 1,
+  "explicacao": "Somando 10 ao 90, chegamos ao número 100.",
+  "bncc": "EF02MA09",
+  "emoji": "💯",
+  "tiposErradas": [
+   "um_a_mais",
+   "perto"
+  ]
+ },
+ {
+  "id": 20,
+  "enunciado": "Bia pulou amarelinha nos números de 2 em 2: 1, 3, 5, __. Onde ela pisou agora?",
+  "opcoes": [
+   "7",
+   "6",
+   "10"
+  ],
+  "correta": 0,
+  "explicacao": "Somando 2 ao 5 (5 + 2), o próximo número é 7.",
+  "bncc": "EF02MA09",
+  "emoji": "👧",
+  "tiposErradas": [
+   "um_a_menos",
+   "perto"
+  ]
+ },
+ {
+  "id": 21,
+  "enunciado": "Qual número completa a sequência regressiva de 5 em 5: 50, 45, 40, __?",
+  "opcoes": [
+   "39",
+   "30",
+   "35"
+  ],
+  "correta": 2,
+  "explicacao": "Diminuindo de 5 em 5 a partir do 40, temos 40 - 5 = 35.",
+  "bncc": "EF02MA09",
+  "emoji": "🐝",
+  "tiposErradas": [
+   "um_a_menos",
+   "perto"
+  ]
+ },
+ {
+  "id": 22,
+  "enunciado": "Qual número falta na sequência de 2 em 2: 50, 52, __, 56, 58?",
+  "opcoes": [
+   "53",
+   "54",
+   "60"
+  ],
+  "correta": 1,
+  "explicacao": "Entre 52 e 56, contando de 2 em 2, fica o 54.",
+  "bncc": "EF02MA09",
+  "emoji": "🚲",
+  "tiposErradas": [
+   "um_a_menos",
+   "perto"
+  ]
+ },
+ {
+  "id": 23,
+  "enunciado": "Qual sequência está contando de 10 em 10?",
+  "opcoes": [
+   "25, 35, 45, 55",
+   "25, 30, 35, 40",
+   "25, 27, 29, 31"
+  ],
+  "correta": 0,
+  "explicacao": "A sequência certa é 25, 35, 45, 55: de 25 para 35, de 35 para 45 e de 45 para 55 aumentamos sempre 10.",
+  "bncc": "EF02MA09",
+  "emoji": "🧩",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 24,
+  "enunciado": "Qual número completa a sequência de 5 em 5: 80, 85, 90, __?",
+  "opcoes": [
+   "91",
+   "100",
+   "95"
+  ],
+  "correta": 2,
+  "explicacao": "Somando 5 ao 90, encontramos 95.",
+  "bncc": "EF02MA09",
+  "emoji": "🌟",
+  "tiposErradas": [
+   "um_a_mais",
+   "perto"
+  ]
+ },
+ {
+  "id": 25,
+  "enunciado": "Qual número completa a sequência de 2 em 2: 64, 66, 68, __?",
+  "opcoes": [
+   "70",
+   "69",
+   "74"
+  ],
+  "correta": 0,
+  "explicacao": "Contando de 2 em 2 depois do 68, somamos 68 + 2 = 70.",
+  "bncc": "EF02MA09",
+  "emoji": "🎯",
+  "tiposErradas": [
+   "um_a_menos",
+   "perto"
+  ]
+ }
+]
