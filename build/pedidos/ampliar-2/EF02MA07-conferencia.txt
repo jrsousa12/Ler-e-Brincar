@@ -1,0 +1,19 @@
+Corrija só estas questões, sem mudar as outras, e mande o lote inteiro de novo, em JSON, no mesmo formato:
+
+Questão 10:
+  - a errada 9 está longe demais da certa 20
+
+Questão 12:
+  - a errada 10 está longe demais da certa 21
+
+Questão 13:
+  - a errada 10 está longe demais da certa 24
+
+Questão 16:
+  - a errada 11 está longe demais da certa 24
+
+Questão 20:
+  - a errada 11 está longe demais da certa 28
+
+Questão 21:
+  - a errada 12 está longe demais da certa 27

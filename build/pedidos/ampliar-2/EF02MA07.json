@@ -1,0 +1,359 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual conta representa 5 grupos de 2 lápis?",
+    "opcoes": [
+      "5 + 2",
+      "5 x 2",
+      "4 x 2"
+    ],
+    "correta": 1,
+    "explicacao": "Cinco grupos iguais de 2 lápis formam a multiplicação 5 x 2.",
+    "bncc": "EF02MA07",
+    "emoji": "✏️",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_menos"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Na sala há 3 fileiras com 5 cadeiras em cada fileira. Quantas cadeiras são ao todo?",
+    "opcoes": [
+      "10",
+      "15",
+      "8"
+    ],
+    "correta": 1,
+    "explicacao": "São 3 fileiras de 5 cadeiras: 5 + 5 + 5 = 15 cadeiras.",
+    "bncc": "EF02MA07",
+    "emoji": "🪑",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "trocou_por_soma"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Vovô comprou 4 pacotes com 3 biscoitos dentro. Quantos biscoitos ele comprou?",
+    "opcoes": [
+      "12",
+      "7",
+      "15"
+    ],
+    "correta": 0,
+    "explicacao": "Quatro pacotes de 3 biscoitos dão 4 x 3 = 12 biscoitos.",
+    "bncc": "EF02MA07",
+    "emoji": "🍪",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_mais"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual soma mostra o mesmo que 3 vezes o número 4?",
+    "opcoes": [
+      "3 + 4",
+      "4 + 4 + 4",
+      "4 + 4"
+    ],
+    "correta": 1,
+    "explicacao": "Três vezes o 4 significa somar o 4 três vezes: 4 + 4 + 4.",
+    "bncc": "EF02MA07",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_menos"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Mamãe arrumou 2 pratos com 6 morangos em cima. Quantos morangos há nos pratos?",
+    "opcoes": [
+      "8",
+      "12",
+      "18"
+    ],
+    "correta": 1,
+    "explicacao": "Dois grupos de 6 morangos formam 6 + 6 = 12 morangos.",
+    "bncc": "EF02MA07",
+    "emoji": "🍓",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_mais"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Quanto é 6 grupos de 2 figurinhas?",
+    "opcoes": [
+      "12",
+      "8",
+      "10"
+    ],
+    "correta": 0,
+    "explicacao": "Seis grupos de 2 figurinhas dão 6 x 2 = 12 figurinhas.",
+    "bncc": "EF02MA07",
+    "emoji": "🃏",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_menos"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "No jardim há 4 vasos com 4 flores plantadas. Quantas flores há no total?",
+    "opcoes": [
+      "8",
+      "12",
+      "16"
+    ],
+    "correta": 2,
+    "explicacao": "Quatro vasos de 4 flores somam 4 + 4 + 4 + 4 = 16 flores.",
+    "bncc": "EF02MA07",
+    "emoji": "🌸",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_menos"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual multiplicação dá o mesmo resultado que 5 + 5 + 5 + 5?",
+    "opcoes": [
+      "4 x 5",
+      "5 + 4",
+      "3 x 5"
+    ],
+    "correta": 0,
+    "explicacao": "O número 5 aparece 4 vezes na soma, por isso é 4 x 5 = 20.",
+    "bncc": "EF02MA07",
+    "emoji": "⭐",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_menos"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Lucas guardou 3 pacotes com 6 carrinhos dentro. Quantos carrinhos ele guardou?",
+    "opcoes": [
+      "9",
+      "18",
+      "12"
+    ],
+    "correta": 1,
+    "explicacao": "Três grupos de 6 carrinhos dão 3 x 6 = 18 carrinhos.",
+    "bncc": "EF02MA07",
+    "emoji": "🚗",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_menos"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Na festa havia 5 mesas com 4 balões presos. Quantos balões havia ao todo?",
+    "opcoes": [
+      "20",
+      "9",
+      "24"
+    ],
+    "correta": 0,
+    "explicacao": "Cinco grupos de 4 balões formam 5 x 4 = 20 balões.",
+    "bncc": "EF02MA07",
+    "emoji": "🎈",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_mais"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Qual conta mostra 2 grupos de 7 maçãs?",
+    "opcoes": [
+      "2 + 7",
+      "3 x 7",
+      "2 x 7"
+    ],
+    "correta": 2,
+    "explicacao": "Dois grupos iguais de 7 maçãs são representados por 2 x 7.",
+    "bncc": "EF02MA07",
+    "emoji": "🍎",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_mais"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Tia Ana fez 3 fileiras de 7 vasos na varanda. Quantos vasos ela colocou?",
+    "opcoes": [
+      "10",
+      "21",
+      "14"
+    ],
+    "correta": 1,
+    "explicacao": "Três fileiras de 7 vasos somam 7 + 7 + 7 = 21 vasos.",
+    "bncc": "EF02MA07",
+    "emoji": "🪴",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_menos"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Quanto é 4 vezes o número 6?",
+    "opcoes": [
+      "24",
+      "10",
+      "18"
+    ],
+    "correta": 0,
+    "explicacao": "Quatro grupos de 6 dão 6 + 6 + 6 + 6 = 24.",
+    "bncc": "EF02MA07",
+    "emoji": "🎲",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_menos"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Pedro juntou 5 grupos de 3 bolinhas de gude. Quantas bolinhas ele juntou?",
+    "opcoes": [
+      "8",
+      "12",
+      "15"
+    ],
+    "correta": 2,
+    "explicacao": "Cinco grupos de 3 bolinhas formam 5 x 3 = 15 bolinhas.",
+    "bncc": "EF02MA07",
+    "emoji": "🔮",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_menos"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Qual soma é igual a 2 vezes o número 8?",
+    "opcoes": [
+      "8 + 8",
+      "2 + 8",
+      "8 + 8 + 8"
+    ],
+    "correta": 0,
+    "explicacao": "Duas vezes o 8 significa somar 8 + 8, que dá 16.",
+    "bncc": "EF02MA07",
+    "emoji": "🍒",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_mais"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Na estante há 3 fileiras com 8 livros arrumados. Quantos livros são ao todo?",
+    "opcoes": [
+      "11",
+      "24",
+      "16"
+    ],
+    "correta": 1,
+    "explicacao": "Três fileiras de 8 livros dão 3 x 8 = 24 livros.",
+    "bncc": "EF02MA07",
+    "emoji": "📚",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_menos"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Papai comprou 6 pacotes com 3 pães dentro. Quantos pães ele comprou?",
+    "opcoes": [
+      "18",
+      "9",
+      "15"
+    ],
+    "correta": 0,
+    "explicacao": "Seis pacotes de 3 pães formam 6 x 3 = 18 pães.",
+    "bncc": "EF02MA07",
+    "emoji": "🥖",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_menos"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Quanto é 2 grupos de 9 adesivos?",
+    "opcoes": [
+      "11",
+      "27",
+      "18"
+    ],
+    "correta": 2,
+    "explicacao": "Dois grupos de 9 adesivos dão 9 + 9 = 18 adesivos.",
+    "bncc": "EF02MA07",
+    "emoji": "🌟",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_mais"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual multiplicação representa 6 + 6 + 6 + 6 + 6?",
+    "opcoes": [
+      "6 + 5",
+      "5 x 6",
+      "4 x 6"
+    ],
+    "correta": 1,
+    "explicacao": "O 6 foi somado 5 vezes, então a conta é 5 x 6 = 30.",
+    "bncc": "EF02MA07",
+    "emoji": "🧁",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_menos"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "No pomar há 4 fileiras com 7 árvores plantadas. Quantas árvores há no pomar?",
+    "opcoes": [
+      "28",
+      "11",
+      "21"
+    ],
+    "correta": 0,
+    "explicacao": "Quatro fileiras de 7 árvores dão 4 x 7 = 28 árvores.",
+    "bncc": "EF02MA07",
+    "emoji": "🌳",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_menos"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Sofia fez 3 grupos de 9 conchinhas na praia. Quantas conchinhas ela juntou?",
+    "opcoes": [
+      "12",
+      "18",
+      "27"
+    ],
+    "correta": 2,
+    "explicacao": "Três grupos de 9 conchinhas somam 9 + 9 + 9 = 27 conchinhas.",
+    "bncc": "EF02MA07",
+    "emoji": "🐚",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_menos"
+    ]
+  }
+]

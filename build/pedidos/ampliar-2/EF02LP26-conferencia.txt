@@ -1,0 +1,17 @@
+Corrija só estas questões, sem mudar as outras, e mande o lote inteiro de novo, em JSON, no mesmo formato:
+
+Questão 4:
+  - errada "Na sexta-feira." com 15 letras (a certa tem 11; peça entre 9 e 14)
+
+Questão 6:
+  - errada "Em cima da mesa." com 16 letras (a certa tem 11; peça entre 9 e 14)
+  - errada "Dentro da gaveta." com 17 letras (a certa tem 11; peça entre 9 e 14)
+
+Questão 12:
+  - errada "O vento derrubou uma árvore." com 28 letras (a certa tem 21; peça entre 16 e 27)
+
+Questão 14:
+  - errada "As crianças cortaram." com 21 letras (a certa tem 14; peça entre 11 e 18)
+
+Questão 23:
+  - errada "Na estante com os livros." com 25 letras (a certa tem 19; peça entre 15 e 24)

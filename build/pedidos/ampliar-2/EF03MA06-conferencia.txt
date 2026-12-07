@@ -1,0 +1,74 @@
+Corrija só estas questões, sem mudar as outras, e mande o lote inteiro de novo, em JSON, no mesmo formato:
+
+Questão 2:
+  - a errada 109 está longe demais da certa 55
+
+Questão 3:
+  - a errada 113 está longe demais da certa 15
+
+Questão 4:
+  - a errada 168 está longe demais da certa 32
+
+Questão 5:
+  - a errada 15 está longe demais da certa 445
+
+Questão 6:
+  - a errada 65 está longe demais da certa 27
+
+Questão 7:
+  - a errada 245 está longe demais da certa 55
+
+Questão 8:
+  - a errada 131 está longe demais da certa 15
+
+Questão 9:
+  - a errada 17 está longe demais da certa 273
+
+Questão 10:
+  - a errada 124 está longe demais da certa 56
+
+Questão 11:
+  - a errada 205 está longe demais da certa 35
+
+Questão 12:
+  - a errada 223 está longe demais da certa 45
+
+Questão 13:
+  - a errada 33 está longe demais da certa 81
+
+Questão 14:
+  - a errada 345 está longe demais da certa 75
+
+Questão 15:
+  - a errada 465 está longe demais da certa 215
+
+Questão 16:
+  - a errada 313 está longe demais da certa 17
+
+Questão 17:
+  - a errada 27 está longe demais da certa 123
+
+Questão 18:
+  - a errada 225 está longe demais da certa 135
+
+Questão 19:
+  - a errada 342 está longe demais da certa 58
+
+Questão 20:
+  - a errada 35 está longe demais da certa 595
+
+Questão 21:
+  - a errada 795 está longe demais da certa 45
+
+Questão 22:
+  - a errada 161 está longe demais da certa 27
+
+Questão 23:
+  - a errada 380 está longe demais da certa 120
+
+Questão 24:
+  - a errada 18 está longe demais da certa 334
+
+Questão 25:
+  - a errada 240 está longe demais da certa 140
+  - a errada 860 está longe demais da certa 140

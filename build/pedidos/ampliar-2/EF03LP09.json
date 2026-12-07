@@ -1,0 +1,377 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Na frase 'O cachorro bravo latiu no portão.', qual palavra é o adjetivo?",
+    "opcoes": [
+      "cachorro",
+      "bravo",
+      "latiu"
+    ],
+    "correta": 1,
+    "explicacao": "Bravo é o adjetivo porque diz como o cachorro é.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Qual palavra diz como é o bolo em 'A vovó fez um bolo gostoso.'?",
+    "opcoes": [
+      "gostoso",
+      "bolo",
+      "vovó"
+    ],
+    "correta": 0,
+    "explicacao": "Gostoso é o adjetivo que mostra a qualidade do bolo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Complete a frase com um adjetivo: 'A girafa tem um pescoço muito ___.'",
+    "opcoes": [
+      "correr",
+      "comprido",
+      "folha"
+    ],
+    "correta": 1,
+    "explicacao": "Comprido diz como é o pescoço da girafa, por isso é um adjetivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Em 'O dia ensolarado deixou todos alegres.', quais são os dois adjetivos?",
+    "opcoes": [
+      "dia e todos",
+      "ensolarado e alegres",
+      "deixou e todos"
+    ],
+    "correta": 1,
+    "explicacao": "Ensolarado diz como está o dia e alegres diz como ficaram as pessoas.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual destas palavras é um adjetivo que pode falar de uma casa?",
+    "opcoes": [
+      "arrumada",
+      "morar",
+      "telhado"
+    ],
+    "correta": 0,
+    "explicacao": "Arrumada mostra como a casa está. Morar é ação e telhado é parte da casa.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Na frase 'Meu caderno novo caiu no chão.', qual palavra é o adjetivo?",
+    "opcoes": [
+      "caderno",
+      "caiu",
+      "novo"
+    ],
+    "correta": 2,
+    "explicacao": "Novo diz como o caderno é, então novo é o adjetivo da frase.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual adjetivo está escrito do jeito certo na frase 'A princesa era muito ___.'?",
+    "opcoes": [
+      "corajosa",
+      "corajoza",
+      "corajossa"
+    ],
+    "correta": 0,
+    "explicacao": "Corajosa é o adjetivo que diz como a princesa era e se escreve com S.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Em 'O suco azedo fez Pedro fazer careta.', qual palavra é o adjetivo?",
+    "opcoes": [
+      "suco",
+      "azedo",
+      "careta"
+    ],
+    "correta": 1,
+    "explicacao": "Azedo mostra como estava o gosto do suco, por isso é o adjetivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Complete a frase com um adjetivo: 'O coelho tem o pelo bem ___.'",
+    "opcoes": [
+      "pular",
+      "cenoura",
+      "macio"
+    ],
+    "correta": 2,
+    "explicacao": "Macio diz como é o pelo do coelho, funcionando como adjetivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual palavra NÃO é um adjetivo?",
+    "opcoes": [
+      "bonito",
+      "brincar",
+      "rápido"
+    ],
+    "correta": 1,
+    "explicacao": "Brincar é uma ação (verbo). Bonito e rápido são adjetivos.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Na frase 'A mochila pesada cansou o menino.', qual palavra diz como é a mochila?",
+    "opcoes": [
+      "pesada",
+      "cansou",
+      "menino"
+    ],
+    "correta": 0,
+    "explicacao": "Pesada é o adjetivo porque dá uma característica da mochila.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Qual adjetivo completa melhor a frase: 'O leão é um animal muito ___.'?",
+    "opcoes": [
+      "forte",
+      "selva",
+      "rugir"
+    ],
+    "correta": 0,
+    "explicacao": "Forte diz como o leão é, por isso é o adjetivo adequado.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Em 'A maçã vermelha estava doce.', quais palavras são adjetivos?",
+    "opcoes": [
+      "maçã e estava",
+      "vermelha e doce",
+      "maçã e doce"
+    ],
+    "correta": 1,
+    "explicacao": "Vermelha e doce dizem como a maçã é, por isso os dois são adjetivos.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Qual palavra é o adjetivo em 'O travesseiro fofinho ajuda a dormir.'?",
+    "opcoes": [
+      "travesseiro",
+      "dormir",
+      "fofinho"
+    ],
+    "correta": 2,
+    "explicacao": "Fofinho diz como é o travesseiro, sendo o adjetivo da frase.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Escolha o adjetivo escrito corretamente: 'O quarto ficou bem ___.'",
+    "opcoes": [
+      "cheiroso",
+      "xeiroso",
+      "cheirozo"
+    ],
+    "correta": 0,
+    "explicacao": "Cheiroso se escreve com CH e S, e diz como o quarto ficou.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Na frase 'A tartaruga lenta venceu a corrida.', qual é o adjetivo?",
+    "opcoes": [
+      "tartaruga",
+      "lenta",
+      "corrida"
+    ],
+    "correta": 1,
+    "explicacao": "Lenta diz como é a tartaruga, por isso é o adjetivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Qual destas palavras é um adjetivo que combina com 'sopa'?",
+    "opcoes": [
+      "colher",
+      "quente",
+      "cozinhar"
+    ],
+    "correta": 1,
+    "explicacao": "Quente diz como a sopa está. Colher é objeto e cozinhar é ação.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Em 'O palhaço engraçado fez todos rirem.', qual palavra é o adjetivo?",
+    "opcoes": [
+      "palhaço",
+      "rirem",
+      "engraçado"
+    ],
+    "correta": 2,
+    "explicacao": "Engraçado diz como o palhaço é, então é o adjetivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Complete com um adjetivo: 'A rua estava ___ depois da chuva.'",
+    "opcoes": [
+      "molhada",
+      "chover",
+      "calçada"
+    ],
+    "correta": 0,
+    "explicacao": "Molhada mostra como a rua ficou, funcionando como adjetivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Na frase 'Bia ganhou um vestido amarelo.', qual palavra é o adjetivo?",
+    "opcoes": [
+      "vestido",
+      "amarelo",
+      "ganhou"
+    ],
+    "correta": 1,
+    "explicacao": "As cores funcionam como adjetivos: amarelo diz como é o vestido.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual palavra é o adjetivo em 'O caminho estreito levava ao rio.'?",
+    "opcoes": [
+      "caminho",
+      "rio",
+      "estreito"
+    ],
+    "correta": 2,
+    "explicacao": "Estreito diz como é o caminho, por isso é o adjetivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Qual grupo tem apenas adjetivos?",
+    "opcoes": [
+      "alegre e estudioso",
+      "escola e livro",
+      "correr e pular"
+    ],
+    "correta": 0,
+    "explicacao": "Alegre e estudioso dizem como uma pessoa é, então ambos são adjetivos.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Em 'O café amargo acordou o papai.', qual palavra diz como é o café?",
+    "opcoes": [
+      "papai",
+      "amargo",
+      "acordou"
+    ],
+    "correta": 1,
+    "explicacao": "Amargo dá uma característica ao café, sendo o adjetivo da frase.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Complete a frase com um adjetivo: 'O gigante da história era muito ___.'",
+    "opcoes": [
+      "castelo",
+      "andar",
+      "alto"
+    ],
+    "correta": 2,
+    "explicacao": "Alto diz como o gigante era, por isso é um adjetivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Na frase 'As nuvens escuras anunciam chuva.', qual palavra é o adjetivo?",
+    "opcoes": [
+      "escuras",
+      "nuvens",
+      "chuva"
+    ],
+    "correta": 0,
+    "explicacao": "Escuras diz como estão as nuvens, por isso é o adjetivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  }
+]
