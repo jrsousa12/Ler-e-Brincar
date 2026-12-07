@@ -20,11 +20,11 @@ const rodar = args => {
 const versao = () => +fs.readFileSync(sw, 'utf8').match(/lb-v(\d+)/)[1];
 const pasta = path.join(pedidos, 'ampliar-1');
 
-// Painel: fixa o ponto de partida e sugere 4 temas
+// Painel: fixa o ponto de partida e sugere 6 temas
 let r = rodar([]);
 ok(r.cod === 0 && /\d+ temas, \+25 em cada/.test(r.saida), 'painel roda: ' + r.saida.split('\n')[0]);
 ok(fs.existsSync(env.AMPLIAR_REGISTRO), 'painel grava o registro com o ponto de partida');
-ok(/Próxima rodada: (EF\w+, ){3}EF\w+/.test(r.saida), 'painel sugere 4 temas');
+ok(/Próxima rodada: (EF\w+, ){5}EF\w+/.test(r.saida), 'painel sugere 6 temas');
 
 // Pedir: um texto por tema, sem colchete sobrando, com a lista do que já existe
 r = rodar(['pedir', '--temas', 'EF02MA06,EF35LP04,EF03LP04']);

@@ -1,4 +1,4 @@
-// Motor "ampliar os temas": soma 25 questões a cada tema (habilidade da BNCC), em rodadas de 4 temas, pedindo à outra IA.
+// Motor "ampliar os temas": soma 25 questões a cada tema (habilidade da BNCC), em rodadas de 6 temas, pedindo à outra IA.
 // Uso:
 //   node build/ampliar.js                    painel: cada tema com início, agora, quanto falta; rodada aberta; próximos 4
 //   node build/ampliar.js pedir [--temas A,B] abre a rodada: 4 textos em build/pedidos/ampliar-N/pedido-*.txt

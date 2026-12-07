@@ -27,7 +27,7 @@ function registro() {
   if (fs.existsSync(arqRegistro())) return JSON.parse(fs.readFileSync(arqRegistro(), 'utf8'));
   const c = contagem(), inicio = {};
   for (const tipo of ['lp', 'mat']) for (const t of fichaPedir.temas[tipo]) if (c[t.bncc]) inicio[t.bncc] = c[t.bncc].n;
-  return { _leia: LEIA, meta: 25, porRodada: 4, inicio, rodadas: [] };
+  return { _leia: LEIA, meta: 25, porRodada: 6, inicio, rodadas: [] };
 }
 const salvar = reg => fs.writeFileSync(arqRegistro(), JSON.stringify(reg, null, 2) + '\n');
 

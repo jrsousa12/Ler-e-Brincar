@@ -1,7 +1,7 @@
 {
   "_leia": "Motor build/ampliar.js (gerado; não editar à mão). inicio: questões de cada tema quando a ampliação começou; meta: quantas somar a cada tema; porRodada: temas por rodada; rodadas: temas pedidos e quantas foram gravadas de cada.",
   "meta": 25,
-  "porRodada": 4,
+  "porRodada": 6,
   "inicio": {
     "EF15LP03": 80,
     "EF35LP04": 18,
@@ -107,6 +107,19 @@
         "EF03LP08": 25,
         "EF02MA14": 25
       }
+    },
+    {
+      "n": 5,
+      "data": "2026-12-07",
+      "temas": [
+        "EF35LP13",
+        "EF02LP05",
+        "EF02MA08",
+        "EF03MA08",
+        "EF02LP10",
+        "EF02MA17"
+      ],
+      "gravados": {}
     }
   ]
 }
