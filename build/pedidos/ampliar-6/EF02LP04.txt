@@ -1,0 +1,26 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-6/EF02LP04.json por build/importar-lp.js (25 itens)
+escolha | Qual é o jeito certo de escrever o nome do objeto que abre a porta? | *chave | xave | chavi | Chave se escreve com CH no início e E no final: cha-ve. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual palavra com encontro de consoantes está escrita corretamente? | brco | *braço | basso | Braço tem o encontro BR na primeira sílaba e Ç na segunda: bra-ço. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase com a palavra escrita do jeito certo: 'O ___ da sala estava limpo.' | quado | qadro | *quadro | Quadro termina com a sílaba DRO (encontro DR): qua-dro. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual é o jeito certo de escrever o nome da cor da neve e do leite? | *branco | banco | bramco | Branco começa com BR e usa N antes do C: bran-co. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual palavra está escrita corretamente? | pato | *prato | parato | Prato (onde colocamos comida) tem o encontro PR: pra-to. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase: 'A professora escreveu com giz na ___.' | loussa | loza | *lousa | Lousa tem OU e um S só com som de Z: lou-sa. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual é o jeito certo de escrever? | *tigre | tige | tigri | Tigre termina com a sílaba GRE (encontro GR): ti-gre. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Escolha a forma certa da palavra com CL: | caro | *claro | craro | Claro começa com CL: cla-ro. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual palavra completa a frase corretamente: 'Ganhei um ___ de aniversário.'? | pesente | prezente | *presente | Presente começa com PRE e usa S entre vogais: pre-sen-te. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual é o jeito certo de escrever o nome do lugar onde compramos remédios? | *farmácia | famácia | farmásea | Farmácia tem R depois do A (far) e acento agudo no Á: far-má-cia. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual palavra está escrita corretamente? | fôr | *flor | for | Flor começa com o encontro FL: flor. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase: 'O ___ do barco é feito de madeira.' | baco | barcco | *barco | Barco tem R na primeira sílaba (bar) e um C só: bar-co. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual é o jeito certo de escrever? | *livro | livo | livru | Livro termina com a sílaba VRO (encontro VR): li-vro. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Escolha a palavra escrita do jeito certo: | ciança | *criança | criansa | Criança começa com CRI e se escreve com Ç: cri-an-ça. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual é o jeito certo de escrever o nome do bicho que anda devagar e tem casco? | jaboti | jabutih | *jabuti | Jabuti se escreve com J no início e termina com I sem acento: ja-bu-ti. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase: 'A ___ de futebol estava cheia de crianças.' | *quadra | quada | qadra | Quadra tem QUA e termina com DRA: qua-dra. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual palavra com PL está escrita corretamente? | paneta | *planeta | praneta | Planeta começa com PL: pla-ne-ta. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual é o jeito certo de escrever? | fita | fritta | *frita | Frita (como batata frita) começa com FR: fri-ta. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Escolha a palavra escrita corretamente: | *zebra | zeba | sebra | Zebra começa com Z e termina com BRA: ze-bra. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase: 'Vovô comprou um ___ novo para a sala.' | tapeti | *tapete | tappete | Tapete tem sílabas simples e termina com E: ta-pe-te. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual é o jeito certo de escrever? | gande | grandi | *grande | Grande começa com GR e termina com DE: gran-de. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual palavra está escrita do jeito certo? | *preto | peto | pretu | Preto começa com o encontro PRE e termina com O: pre-to. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase: 'O ___ da escola tocou na hora do recreio.' | cino | *sino | sinu | Sino se escreve com S no início e O no final: si-no. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual é o jeito certo de escrever o nome do doce feito de fruta? | gelea | jeleia | *geleia | Geleia começa com GE e não tem acento: ge-lei-a. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Escolha a forma certa da palavra com TR: | *trabalho | tabalho | trabalio | Trabalho começa com TRA e tem LH no final: tra-ba-lho. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04

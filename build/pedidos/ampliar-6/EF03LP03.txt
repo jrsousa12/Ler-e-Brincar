@@ -1,0 +1,26 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-6/EF03LP03.json por build/importar-lp.js (25 itens)
+escolha | Qual é o jeito certo de escrever o nome do alimento feito de milho? | *pamonha | pamona | pamoia | Pamonha se escreve com NH na última sílaba: pa-mo-nha. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Qual palavra se escreve com CH no começo? | xícara | *chapéu | xarope | Chapéu começa com CH (cha-péu). Xícara e xarope começam com X. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Complete a frase com a palavra escrita corretamente: 'O bebê dormiu no ___ macio.' | traveseiro | travessero | *travesseiro | Travesseiro tem SS e EI: tra-ves-sei-ro. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Qual palavra tem LH na escrita? | *ovelha | ovela | oveia | Ovelha se escreve com LH: o-ve-lha. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Qual é o jeito certo de escrever o nome da bebida quente feita com cacau? | xocolate | *chocolate | chocolati | Chocolate começa com CH e termina com E: cho-co-la-te. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Complete a frase: 'O ___ vive no mar e tem oito tentáculos.' | povo | porvo | *polvo | Polvo tem L depois do O (pol-vo). | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Qual palavra com NH está escrita corretamente? | *aranha | arana | araia | Aranha se escreve com NH: a-ra-nha. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Qual é o jeito certo de escrever o objeto usado para tomar sopa? | coler | *colher | colier | Colher se escreve com LH: co-lher. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Complete a frase: 'O ___ do trem apitou bem alto.' | maquinista | caminhao | *caminhão | Caminhão tem NH e til (~) no A: ca-mi-nhão. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Qual palavra se escreve com CH? | *cachorro | caxorro | cachoro | Cachorro se escreve com CH e RR: ca-chor-ro. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Qual é o jeito certo de escrever o nome do filhote do cachorro? | filote | *filhote | filiote | Filhote se escreve com LH: fi-lho-te. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Complete a frase: 'Gosto de comer arroz com ___ no almoço.' | fejao | feijaõ | *feijão | Feijão tem J e til (~) no A: fei-jão. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Qual palavra está escrita corretamente? | *cozinha | cozina | cosinha | Cozinha se escreve com Z e NH: co-zi-nha. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Qual é o jeito certo de escrever o nome do inseto que anda em fila? | fomiga | *formiga | formigua | Formiga tem R depois do O e termina com GA: for-mi-ga. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Complete a frase: 'A ___ de milho verde estava deliciosa.' | espiga | *palha | paia | Palha se escreve com LH: pa-lha. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Qual palavra tem CH no meio? | *bolacha | bolaxa | bulacha | Bolacha se escreve com CH e começa com BO: bo-la-cha. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Qual é o jeito certo de escrever o nome do dedo menor da mão? | mindino | *mindinho | mindiho | Mindinho se escreve com NH: min-di-nho. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Complete a frase: 'O ___ da árvore estava cheio de passarinhos.' | galo | galio | *galho | Galho (ramo da árvore) se escreve com LH: ga-lho. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Qual palavra se escreve com CH? | *chupeta | xupeta | chupêta | Chupeta começa com CH e não tem acento: chu-pe-ta. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Qual é o jeito certo de escrever? | raina | *rainha | raiha | Rainha se escreve com NH: ra-i-nha. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Complete a frase: 'Meu ___ mais velho me ajudou na lição.' | irmão | *filho | filio | Filho se escreve com LH: fi-lho. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Qual palavra tem CH na primeira sílaba? | *cheiro | xeiro | cheiru | Cheiro começa com CH e termina com O: chei-ro. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Qual é o jeito certo de escrever? | *unha | una | uia | Unha se escreve com NH: u-nha. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Complete a frase: 'Vovó guardou os botões dentro da ___.' | *caixinha | caixina | caixia | Caixinha tem X e NH: cai-xi-nha. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Qual palavra tem LH na escrita? | *joelho | joelo | joeio | Joelho se escreve com LH: jo-e-lho. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03

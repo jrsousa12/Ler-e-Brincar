@@ -1,0 +1,377 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é o jeito certo de escrever o nome do objeto que abre a porta?",
+    "opcoes": [
+      "chave",
+      "xave",
+      "chavi"
+    ],
+    "correta": 0,
+    "explicacao": "Chave se escreve com CH no início e E no final: cha-ve.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Qual palavra com encontro de consoantes está escrita corretamente?",
+    "opcoes": [
+      "brco",
+      "braço",
+      "basso"
+    ],
+    "correta": 1,
+    "explicacao": "Braço tem o encontro BR na primeira sílaba e Ç na segunda: bra-ço.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Complete a frase com a palavra escrita do jeito certo: 'O ___ da sala estava limpo.'",
+    "opcoes": [
+      "quado",
+      "qadro",
+      "quadro"
+    ],
+    "correta": 2,
+    "explicacao": "Quadro termina com a sílaba DRO (encontro DR): qua-dro.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual é o jeito certo de escrever o nome da cor da neve e do leite?",
+    "opcoes": [
+      "branco",
+      "banco",
+      "bramco"
+    ],
+    "correta": 0,
+    "explicacao": "Branco começa com BR e usa N antes do C: bran-co.",
+    "tiposErradas": [
+      "parecida",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual palavra está escrita corretamente?",
+    "opcoes": [
+      "pato",
+      "prato",
+      "parato"
+    ],
+    "correta": 1,
+    "explicacao": "Prato (onde colocamos comida) tem o encontro PR: pra-to.",
+    "tiposErradas": [
+      "parecida",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Complete a frase: 'A professora escreveu com giz na ___.'",
+    "opcoes": [
+      "loussa",
+      "loza",
+      "lousa"
+    ],
+    "correta": 2,
+    "explicacao": "Lousa tem OU e um S só com som de Z: lou-sa.",
+    "tiposErradas": [
+      "sobra-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": [
+      "tigre",
+      "tige",
+      "tigri"
+    ],
+    "correta": 0,
+    "explicacao": "Tigre termina com a sílaba GRE (encontro GR): ti-gre.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Escolha a forma certa da palavra com CL:",
+    "opcoes": [
+      "caro",
+      "claro",
+      "craro"
+    ],
+    "correta": 1,
+    "explicacao": "Claro começa com CL: cla-ro.",
+    "tiposErradas": [
+      "parecida",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Qual palavra completa a frase corretamente: 'Ganhei um ___ de aniversário.'?",
+    "opcoes": [
+      "pesente",
+      "prezente",
+      "presente"
+    ],
+    "correta": 2,
+    "explicacao": "Presente começa com PRE e usa S entre vogais: pre-sen-te.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual é o jeito certo de escrever o nome do lugar onde compramos remédios?",
+    "opcoes": [
+      "farmácia",
+      "famácia",
+      "farmásea"
+    ],
+    "correta": 0,
+    "explicacao": "Farmácia tem R depois do A (far) e acento agudo no Á: far-má-cia.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Qual palavra está escrita corretamente?",
+    "opcoes": [
+      "fôr",
+      "flor",
+      "for"
+    ],
+    "correta": 1,
+    "explicacao": "Flor começa com o encontro FL: flor.",
+    "tiposErradas": [
+      "sinal-errado",
+      "parecida"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Complete a frase: 'O ___ do barco é feito de madeira.'",
+    "opcoes": [
+      "baco",
+      "barcco",
+      "barco"
+    ],
+    "correta": 2,
+    "explicacao": "Barco tem R na primeira sílaba (bar) e um C só: bar-co.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": [
+      "livro",
+      "livo",
+      "livru"
+    ],
+    "correta": 0,
+    "explicacao": "Livro termina com a sílaba VRO (encontro VR): li-vro.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Escolha a palavra escrita do jeito certo:",
+    "opcoes": [
+      "ciança",
+      "criança",
+      "criansa"
+    ],
+    "correta": 1,
+    "explicacao": "Criança começa com CRI e se escreve com Ç: cri-an-ça.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Qual é o jeito certo de escrever o nome do bicho que anda devagar e tem casco?",
+    "opcoes": [
+      "jaboti",
+      "jabutih",
+      "jabuti"
+    ],
+    "correta": 2,
+    "explicacao": "Jabuti se escreve com J no início e termina com I sem acento: ja-bu-ti.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Complete a frase: 'A ___ de futebol estava cheia de crianças.'",
+    "opcoes": [
+      "quadra",
+      "quada",
+      "qadra"
+    ],
+    "correta": 0,
+    "explicacao": "Quadra tem QUA e termina com DRA: qua-dra.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Qual palavra com PL está escrita corretamente?",
+    "opcoes": [
+      "paneta",
+      "planeta",
+      "praneta"
+    ],
+    "correta": 1,
+    "explicacao": "Planeta começa com PL: pla-ne-ta.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": [
+      "fita",
+      "fritta",
+      "frita"
+    ],
+    "correta": 2,
+    "explicacao": "Frita (como batata frita) começa com FR: fri-ta.",
+    "tiposErradas": [
+      "parecida",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Escolha a palavra escrita corretamente:",
+    "opcoes": [
+      "zebra",
+      "zeba",
+      "sebra"
+    ],
+    "correta": 0,
+    "explicacao": "Zebra começa com Z e termina com BRA: ze-bra.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Complete a frase: 'Vovô comprou um ___ novo para a sala.'",
+    "opcoes": [
+      "tapeti",
+      "tapete",
+      "tappete"
+    ],
+    "correta": 1,
+    "explicacao": "Tapete tem sílabas simples e termina com E: ta-pe-te.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": [
+      "gande",
+      "grandi",
+      "grande"
+    ],
+    "correta": 2,
+    "explicacao": "Grande começa com GR e termina com DE: gran-de.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Qual palavra está escrita do jeito certo?",
+    "opcoes": [
+      "preto",
+      "peto",
+      "pretu"
+    ],
+    "correta": 0,
+    "explicacao": "Preto começa com o encontro PRE e termina com O: pre-to.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Complete a frase: 'O ___ da escola tocou na hora do recreio.'",
+    "opcoes": [
+      "cino",
+      "sino",
+      "sinu"
+    ],
+    "correta": 1,
+    "explicacao": "Sino se escreve com S no início e O no final: si-no.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Qual é o jeito certo de escrever o nome do doce feito de fruta?",
+    "opcoes": [
+      "gelea",
+      "jeleia",
+      "geleia"
+    ],
+    "correta": 2,
+    "explicacao": "Geleia começa com GE e não tem acento: ge-lei-a.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Escolha a forma certa da palavra com TR:",
+    "opcoes": [
+      "trabalho",
+      "tabalho",
+      "trabalio"
+    ],
+    "correta": 0,
+    "explicacao": "Trabalho começa com TRA e tem LH no final: tra-ba-lho.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  }
+]

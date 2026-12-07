@@ -1,0 +1,377 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é o jeito certo de escrever o nome do alimento feito de milho?",
+    "opcoes": [
+      "pamonha",
+      "pamona",
+      "pamoia"
+    ],
+    "correta": 0,
+    "explicacao": "Pamonha se escreve com NH na última sílaba: pa-mo-nha.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Qual palavra se escreve com CH no começo?",
+    "opcoes": [
+      "xícara",
+      "chapéu",
+      "xarope"
+    ],
+    "correta": 1,
+    "explicacao": "Chapéu começa com CH (cha-péu). Xícara e xarope começam com X.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Complete a frase com a palavra escrita corretamente: 'O bebê dormiu no ___ macio.'",
+    "opcoes": [
+      "traveseiro",
+      "travessero",
+      "travesseiro"
+    ],
+    "correta": 2,
+    "explicacao": "Travesseiro tem SS e EI: tra-ves-sei-ro.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual palavra tem LH na escrita?",
+    "opcoes": [
+      "ovelha",
+      "ovela",
+      "oveia"
+    ],
+    "correta": 0,
+    "explicacao": "Ovelha se escreve com LH: o-ve-lha.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual é o jeito certo de escrever o nome da bebida quente feita com cacau?",
+    "opcoes": [
+      "xocolate",
+      "chocolate",
+      "chocolati"
+    ],
+    "correta": 1,
+    "explicacao": "Chocolate começa com CH e termina com E: cho-co-la-te.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Complete a frase: 'O ___ vive no mar e tem oito tentáculos.'",
+    "opcoes": [
+      "povo",
+      "porvo",
+      "polvo"
+    ],
+    "correta": 2,
+    "explicacao": "Polvo tem L depois do O (pol-vo).",
+    "tiposErradas": [
+      "parecida",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual palavra com NH está escrita corretamente?",
+    "opcoes": [
+      "aranha",
+      "arana",
+      "araia"
+    ],
+    "correta": 0,
+    "explicacao": "Aranha se escreve com NH: a-ra-nha.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual é o jeito certo de escrever o objeto usado para tomar sopa?",
+    "opcoes": [
+      "coler",
+      "colher",
+      "colier"
+    ],
+    "correta": 1,
+    "explicacao": "Colher se escreve com LH: co-lher.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Complete a frase: 'O ___ do trem apitou bem alto.'",
+    "opcoes": [
+      "maquinista",
+      "caminhao",
+      "caminhão"
+    ],
+    "correta": 2,
+    "explicacao": "Caminhão tem NH e til (~) no A: ca-mi-nhão.",
+    "tiposErradas": [
+      "outra-classe",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual palavra se escreve com CH?",
+    "opcoes": [
+      "cachorro",
+      "caxorro",
+      "cachoro"
+    ],
+    "correta": 0,
+    "explicacao": "Cachorro se escreve com CH e RR: ca-chor-ro.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Qual é o jeito certo de escrever o nome do filhote do cachorro?",
+    "opcoes": [
+      "filote",
+      "filhote",
+      "filiote"
+    ],
+    "correta": 1,
+    "explicacao": "Filhote se escreve com LH: fi-lho-te.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Complete a frase: 'Gosto de comer arroz com ___ no almoço.'",
+    "opcoes": [
+      "fejao",
+      "feijaõ",
+      "feijão"
+    ],
+    "correta": 2,
+    "explicacao": "Feijão tem J e til (~) no A: fei-jão.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual palavra está escrita corretamente?",
+    "opcoes": [
+      "cozinha",
+      "cozina",
+      "cosinha"
+    ],
+    "correta": 0,
+    "explicacao": "Cozinha se escreve com Z e NH: co-zi-nha.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Qual é o jeito certo de escrever o nome do inseto que anda em fila?",
+    "opcoes": [
+      "fomiga",
+      "formiga",
+      "formigua"
+    ],
+    "correta": 1,
+    "explicacao": "Formiga tem R depois do O e termina com GA: for-mi-ga.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Complete a frase: 'A ___ de milho verde estava deliciosa.'",
+    "opcoes": [
+      "espiga",
+      "palha",
+      "paia"
+    ],
+    "correta": 1,
+    "explicacao": "Palha se escreve com LH: pa-lha.",
+    "tiposErradas": [
+      "outra-classe",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Qual palavra tem CH no meio?",
+    "opcoes": [
+      "bolacha",
+      "bolaxa",
+      "bulacha"
+    ],
+    "correta": 0,
+    "explicacao": "Bolacha se escreve com CH e começa com BO: bo-la-cha.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Qual é o jeito certo de escrever o nome do dedo menor da mão?",
+    "opcoes": [
+      "mindino",
+      "mindinho",
+      "mindiho"
+    ],
+    "correta": 1,
+    "explicacao": "Mindinho se escreve com NH: min-di-nho.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Complete a frase: 'O ___ da árvore estava cheio de passarinhos.'",
+    "opcoes": [
+      "galo",
+      "galio",
+      "galho"
+    ],
+    "correta": 2,
+    "explicacao": "Galho (ramo da árvore) se escreve com LH: ga-lho.",
+    "tiposErradas": [
+      "parecida",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual palavra se escreve com CH?",
+    "opcoes": [
+      "chupeta",
+      "xupeta",
+      "chupêta"
+    ],
+    "correta": 0,
+    "explicacao": "Chupeta começa com CH e não tem acento: chu-pe-ta.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": [
+      "raina",
+      "rainha",
+      "raiha"
+    ],
+    "correta": 1,
+    "explicacao": "Rainha se escreve com NH: ra-i-nha.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Complete a frase: 'Meu ___ mais velho me ajudou na lição.'",
+    "opcoes": [
+      "irmão",
+      "filho",
+      "filio"
+    ],
+    "correta": 1,
+    "explicacao": "Filho se escreve com LH: fi-lho.",
+    "tiposErradas": [
+      "outra-classe",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Qual palavra tem CH na primeira sílaba?",
+    "opcoes": [
+      "cheiro",
+      "xeiro",
+      "cheiru"
+    ],
+    "correta": 0,
+    "explicacao": "Cheiro começa com CH e termina com O: chei-ro.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": [
+      "unha",
+      "una",
+      "uia"
+    ],
+    "correta": 0,
+    "explicacao": "Unha se escreve com NH: u-nha.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Complete a frase: 'Vovó guardou os botões dentro da ___.'",
+    "opcoes": [
+      "caixinha",
+      "caixina",
+      "caixia"
+    ],
+    "correta": 0,
+    "explicacao": "Caixinha tem X e NH: cai-xi-nha.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual palavra tem LH na escrita?",
+    "opcoes": [
+      "joelho",
+      "joelo",
+      "joeio"
+    ],
+    "correta": 0,
+    "explicacao": "Joelho se escreve com LH: jo-e-lho.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  }
+]

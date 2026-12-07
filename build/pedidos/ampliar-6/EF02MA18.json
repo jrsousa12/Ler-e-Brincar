@@ -1,0 +1,427 @@
+[
+ {
+  "id": 1,
+  "enunciado": "Que dia da semana vem logo depois da quarta-feira?",
+  "opcoes": [
+   "Quinta-feira",
+   "Terça-feira",
+   "Sexta-feira"
+  ],
+  "correta": 0,
+  "explicacao": "Na ordem da semana temos quarta-feira e depois quinta-feira.",
+  "bncc": "EF02MA18",
+  "emoji": "📅",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 2,
+  "enunciado": "Qual mês vem logo depois de janeiro?",
+  "opcoes": [
+   "Março",
+   "Fevereiro",
+   "Dezembro"
+  ],
+  "correta": 1,
+  "explicacao": "Janeiro é o primeiro mês do ano e fevereiro é o segundo.",
+  "bncc": "EF02MA18",
+  "emoji": "🗓️",
+  "tiposErradas": [
+   "perto",
+   "trocou_ideia"
+  ]
+ },
+ {
+  "id": 3,
+  "enunciado": "Hoje é terça-feira. Que dia da semana foi ontem?",
+  "opcoes": [
+   "Quarta-feira",
+   "Domingo",
+   "Segunda-feira"
+  ],
+  "correta": 2,
+  "explicacao": "O dia que vem antes da terça-feira é a segunda-feira.",
+  "bncc": "EF02MA18",
+  "emoji": "📆",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 4,
+  "enunciado": "Quais são os dois dias da semana que formam o fim de semana?",
+  "opcoes": [
+   "Sábado e domingo",
+   "Segunda e terça",
+   "Sexta e sábado"
+  ],
+  "correta": 0,
+  "explicacao": "Sábado e domingo formam o fim de semana: são os dois últimos dias da semana.",
+  "bncc": "EF02MA18",
+  "emoji": "🌞",
+  "tiposErradas": [
+   "perto",
+   "trocou_ideia"
+  ]
+ },
+ {
+  "id": 5,
+  "enunciado": "Qual mês fica entre julho e setembro?",
+  "opcoes": [
+   "Junho",
+   "Agosto",
+   "Outubro"
+  ],
+  "correta": 1,
+  "explicacao": "A ordem dos meses é julho, agosto e setembro.",
+  "bncc": "EF02MA18",
+  "emoji": "📅",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 6,
+  "enunciado": "O aniversário de Bia é dia 18 e hoje é dia 11. Quantos dias faltam?",
+  "opcoes": [
+   "9 dias",
+   "5 dias",
+   "7 dias"
+  ],
+  "correta": 2,
+  "explicacao": "De 11 até 18 faltam 18 - 11 = 7 dias.",
+  "bncc": "EF02MA18",
+  "emoji": "🎂",
+  "tiposErradas": [
+   "perto",
+   "um_a_menos"
+  ]
+ },
+ {
+  "id": 7,
+  "enunciado": "Qual é o sétimo mês do ano?",
+  "opcoes": [
+   "Julho",
+   "Junho",
+   "Agosto"
+  ],
+  "correta": 0,
+  "explicacao": "Contando janeiro (1) até julho (7), julho é o sétimo mês.",
+  "bncc": "EF02MA18",
+  "emoji": "🗓️",
+  "tiposErradas": [
+   "um_a_menos",
+   "um_a_mais"
+  ]
+ },
+ {
+  "id": 8,
+  "enunciado": "Hoje é quarta-feira. Que dia da semana será daqui a 3 dias?",
+  "opcoes": [
+   "Sexta-feira",
+   "Sábado",
+   "Domingo"
+  ],
+  "correta": 1,
+  "explicacao": "Contando 3 dias depois de quarta: quinta (1), sexta (2), sábado (3).",
+  "bncc": "EF02MA18",
+  "emoji": "📆",
+  "tiposErradas": [
+   "um_a_menos",
+   "um_a_mais"
+  ]
+ },
+ {
+  "id": 9,
+  "enunciado": "Qual mês do ano costuma ter 28 ou 29 dias?",
+  "opcoes": [
+   "Janeiro",
+   "Dezembro",
+   "Fevereiro"
+  ],
+  "correta": 2,
+  "explicacao": "Fevereiro é o mês mais curto do calendário, com 28 ou 29 dias.",
+  "bncc": "EF02MA18",
+  "emoji": "📅",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 10,
+  "enunciado": "O passeio da escola será dia 25. Hoje é dia 20. Quantos dias faltam para o passeio?",
+  "opcoes": [
+   "5 dias",
+   "4 dias",
+   "10 dias"
+  ],
+  "correta": 0,
+  "explicacao": "De dia 20 até dia 25 faltam 25 - 20 = 5 dias.",
+  "bncc": "EF02MA18",
+  "emoji": "🚌",
+  "tiposErradas": [
+   "um_a_menos",
+   "perto"
+  ]
+ },
+ {
+  "id": 11,
+  "enunciado": "Que dia da semana vem antes da segunda-feira?",
+  "opcoes": [
+   "Terça-feira",
+   "Domingo",
+   "Sábado"
+  ],
+  "correta": 1,
+  "explicacao": "Domingo é o dia que vem logo antes da segunda-feira.",
+  "bncc": "EF02MA18",
+  "emoji": "🗓️",
+  "tiposErradas": [
+   "trocou_ideia",
+   "um_a_menos"
+  ]
+ },
+ {
+  "id": 12,
+  "enunciado": "Em qual mês comemoramos o Natal?",
+  "opcoes": [
+   "Outubro",
+   "Novembro",
+   "Dezembro"
+  ],
+  "correta": 2,
+  "explicacao": "O Natal é comemorado no dia 25 de dezembro.",
+  "bncc": "EF02MA18",
+  "emoji": "🎄",
+  "tiposErradas": [
+   "perto",
+   "um_a_menos"
+  ]
+ },
+ {
+  "id": 13,
+  "enunciado": "Lucas viajou por 14 dias. Quantas semanas ele ficou viajando?",
+  "opcoes": [
+   "2 semanas",
+   "1 semana",
+   "4 semanas"
+  ],
+  "correta": 0,
+  "explicacao": "Como 1 semana tem 7 dias, 14 dias são 2 semanas (7 + 7 = 14).",
+  "bncc": "EF02MA18",
+  "emoji": "🧳",
+  "tiposErradas": [
+   "um_grupo_a_menos",
+   "perto"
+  ]
+ },
+ {
+  "id": 14,
+  "enunciado": "Que mês vem logo antes de novembro?",
+  "opcoes": [
+   "Dezembro",
+   "Outubro",
+   "Setembro"
+  ],
+  "correta": 1,
+  "explicacao": "Na sequência do ano, outubro vem antes de novembro.",
+  "bncc": "EF02MA18",
+  "emoji": "📅",
+  "tiposErradas": [
+   "trocou_ideia",
+   "um_a_menos"
+  ]
+ },
+ {
+  "id": 15,
+  "enunciado": "Hoje é dia 8 de abril. Que dia será daqui a 1 semana (7 dias)?",
+  "opcoes": [
+   "Dia 14",
+   "Dia 16",
+   "Dia 15"
+  ],
+  "correta": 2,
+  "explicacao": "Somando 7 dias ao dia 8 (8 + 7), chegamos ao dia 15 de abril.",
+  "bncc": "EF02MA18",
+  "emoji": "📆",
+  "tiposErradas": [
+   "um_a_menos",
+   "um_a_mais"
+  ]
+ },
+ {
+  "id": 16,
+  "enunciado": "Qual é o quinto dia útil da semana escolar, logo antes do sábado?",
+  "opcoes": [
+   "Sexta-feira",
+   "Quinta-feira",
+   "Quarta-feira"
+  ],
+  "correta": 0,
+  "explicacao": "Sexta-feira é o dia que vem antes do sábado.",
+  "bncc": "EF02MA18",
+  "emoji": "🎒",
+  "tiposErradas": [
+   "um_a_menos",
+   "perto"
+  ]
+ },
+ {
+  "id": 17,
+  "enunciado": "Se hoje é domingo, que dia da semana foi ontem?",
+  "opcoes": [
+   "Segunda-feira",
+   "Sábado",
+   "Sexta-feira"
+  ],
+  "correta": 1,
+  "explicacao": "Antes do domingo vem o sábado.",
+  "bncc": "EF02MA18",
+  "emoji": "🗓️",
+  "tiposErradas": [
+   "trocou_ideia",
+   "um_a_menos"
+  ]
+ },
+ {
+  "id": 18,
+  "enunciado": "Um semestre tem 6 meses. Quantos semestres formam 1 ano inteiro (12 meses)?",
+  "opcoes": [
+   "3 semestres",
+   "4 semestres",
+   "2 semestres"
+  ],
+  "correta": 2,
+  "explicacao": "Como 6 + 6 = 12 meses, 2 semestres formam 1 ano.",
+  "bncc": "EF02MA18",
+  "emoji": "📅",
+  "tiposErradas": [
+   "um_a_mais",
+   "perto"
+  ]
+ },
+ {
+  "id": 19,
+  "enunciado": "Em qual mês comemoramos o Dia das Crianças no Brasil?",
+  "opcoes": [
+   "Outubro",
+   "Maio",
+   "Agosto"
+  ],
+  "correta": 0,
+  "explicacao": "O Dia das Crianças é comemorado em 12 de outubro.",
+  "bncc": "EF02MA18",
+  "emoji": "🧸",
+  "tiposErradas": [
+   "perto",
+   "trocou_ideia"
+  ]
+ },
+ {
+  "id": 20,
+  "enunciado": "Hoje é dia 30 de maio e o mês de maio tem 31 dias. Que dia será amanhã?",
+  "opcoes": [
+   "Dia 1 de junho",
+   "Dia 31 de maio",
+   "Dia 29 de maio"
+  ],
+  "correta": 1,
+  "explicacao": "Como maio vai até o dia 31, depois do dia 30 vem o dia 31 de maio.",
+  "bncc": "EF02MA18",
+  "emoji": "📆",
+  "tiposErradas": [
+   "um_a_mais",
+   "trocou_ideia"
+  ]
+ },
+ {
+  "id": 21,
+  "enunciado": "Qual mês vem logo depois de abril?",
+  "opcoes": [
+   "Março",
+   "Junho",
+   "Maio"
+  ],
+  "correta": 2,
+  "explicacao": "Na ordem dos meses: março, abril, maio.",
+  "bncc": "EF02MA18",
+  "emoji": "🗓️",
+  "tiposErradas": [
+   "trocou_ideia",
+   "um_a_mais"
+  ]
+ },
+ {
+  "id": 22,
+  "enunciado": "Pedro tem consulta no dentista dia 19. Hoje é dia 14. Quantos dias faltam?",
+  "opcoes": [
+   "5 dias",
+   "4 dias",
+   "6 dias"
+  ],
+  "correta": 0,
+  "explicacao": "De 14 até 19 faltam 19 - 14 = 5 dias.",
+  "bncc": "EF02MA18",
+  "emoji": "🦷",
+  "tiposErradas": [
+   "um_a_menos",
+   "um_a_mais"
+  ]
+ },
+ {
+  "id": 23,
+  "enunciado": "Quantos dias há na semana em que você vai para a escola (de segunda a sexta-feira)?",
+  "opcoes": [
+   "7 dias",
+   "5 dias",
+   "6 dias"
+  ],
+  "correta": 1,
+  "explicacao": "De segunda-feira até sexta-feira são 5 dias de aula.",
+  "bncc": "EF02MA18",
+  "emoji": "🏫",
+  "tiposErradas": [
+   "trocou_ideia",
+   "um_a_mais"
+  ]
+ },
+ {
+  "id": 24,
+  "enunciado": "Que dia da semana fica bem no meio entre terça-feira e quinta-feira?",
+  "opcoes": [
+   "Segunda-feira",
+   "Sexta-feira",
+   "Quarta-feira"
+  ],
+  "correta": 2,
+  "explicacao": "A sequência é terça-feira, quarta-feira e quinta-feira.",
+  "bncc": "EF02MA18",
+  "emoji": "📅",
+  "tiposErradas": [
+   "um_a_menos",
+   "um_a_mais"
+  ]
+ },
+ {
+  "id": 25,
+  "enunciado": "Se hoje é dia 2 e a feira acontece toda semana (de 7 em 7 dias), qual será o dia da próxima feira?",
+  "opcoes": [
+   "Dia 9",
+   "Dia 8",
+   "Dia 10"
+  ],
+  "correta": 0,
+  "explicacao": "Somando 7 dias ao dia 2 (2 + 7), a próxima feira será dia 9.",
+  "bncc": "EF02MA18",
+  "emoji": "🍎",
+  "tiposErradas": [
+   "um_a_menos",
+   "um_a_mais"
+  ]
+ }
+]

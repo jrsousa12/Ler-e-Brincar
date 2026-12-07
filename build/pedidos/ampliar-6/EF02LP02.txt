@@ -1,0 +1,26 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-6/EF02LP02.json por build/importar-lp.js (25 itens)
+escolha | Qual é a separação de sílabas correta da palavra 'pipoca'? | *pi-po-ca | pip-o-ca | pi-poc-a | A palavra pipoca tem três sílabas: pi-po-ca. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Quantas sílabas tem a palavra 'tartaruga'? | 3 | *4 | 5 | Separando em pedaços: tar-ta-ru-ga. Ela tem 4 sílabas. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Se trocarmos a primeira sílaba de 'mato' por 'pa', qual palavra formamos? | gato | rato | *pato | Trocando MA por PA em ma-to, formamos a palavra pa-to. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual palavra tem apenas 2 sílabas? | *sapo | macaco | elefante | Sapo se divide em sa-po (2 sílabas). Macaco tem 3 e elefante tem 4. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual é a separação correta das sílabas de 'passarinho'? | pa-ssa-ri-nho | *pas-sa-ri-nho | pas-sa-rin-ho | Na separação de sílabas, os dois S ficam separados: pas-sa-ri-nho. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Juntando as sílabas 'bo' + 'ne' + 'ca', que palavra aparece? | caneca | peteca | *boneca | Unindo bo + ne + ca formamos a palavra boneca. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Se tirarmos a sílaba 'sa' do começo de 'sapato', qual palavra sobra? | *pato | sapo | mato | Tirando SA de sa-pa-to, sobram as sílabas pa-to (pato). | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Quantas sílabas tem a palavra 'bicicleta'? | 3 | *4 | 5 | Separando: bi-ci-cle-ta. A palavra tem 4 sílabas. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual palavra está separada corretamente? | ca-rro | car-o | *car-ro | Os dois R nunca ficam juntos na mesma sílaba: car-ro. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Trocando a sílaba 'bo' de 'boca' por 'va', qual palavra nova nasce? | *vaca | faca | maca | Trocando BO por VA em bo-ca, formamos va-ca. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual destas palavras tem 1 sílaba só (monossílaba)? | casa | *pé | dedo | Pé é falada de uma vez só (1 sílaba). Casa e dedo têm 2 sílabas. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual é a última sílaba da palavra 'abacaxi'? | ba | ca | *xi | Separando a-ba-ca-xi, a última sílaba é xi. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Se colocarmos 'lu' no lugar de 'ma' em 'mala', qual palavra formamos? | *lula | sala | bala | Trocando MA por LU em ma-la, temos lu-la. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Quantas sílabas tem a palavra 'melancia'? | 3 | *4 | 5 | Separando: me-lan-ci-a. São 4 sílabas ao todo. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual é a separação de sílabas certa de 'galinha'? | ga-lin-ha | gal-i-nha | *ga-li-nha | O NH não se separa: ga-li-nha. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual palavra tem 3 sílabas? | *menino | pão | livro | Me-ni-no tem 3 sílabas. Pão tem 1 e livro tem 2. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Trocando a sílaba final de 'pato' por 'no', que palavra formamos? | pote | *pano | pena | Trocando TO por NO em pa-to, formamos pa-no. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual é a primeira sílaba de 'chocolate'? | co | xo | *cho | Separando cho-co-la-te, a primeira sílaba é cho. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Se tirarmos 'ca' do início de 'camelo', qual palavra fica? | *melo | cama | calo | Tirando CA de ca-me-lo, sobram as sílabas me-lo. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual separação de sílabas está correta? | fo-lh-a | *fo-lha | fol-ha | O LH fica junto na mesma sílaba: fo-lha. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Quantas sílabas tem a palavra 'girafa'? | 2 | 4 | *3 | Separando gi-ra-fa, contamos 3 sílabas. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Juntando 'ca' + 'ne' + 'ta', formamos qual objeto escolar? | *caneta | caderno | borracha | Unindo ca + ne + ta formamos a palavra caneta. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Trocando 'co' por 'la' na palavra 'copo', qual palavra aparece? | topo | *lapo | sopa | Trocando CO por LA em co-po, formamos la-po. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual destas palavras tem 4 sílabas? | gato | jacaré | *telefone | Te-le-fo-ne tem 4 sílabas. Gato tem 2 e jacaré tem 3. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual é a sílaba do meio da palavra 'banana'? | *na | ba | ma | Separando ba-na-na, a sílaba do meio é na. | titulo=Sílabas | nivel=1 | bncc=EF02LP02

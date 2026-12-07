@@ -1,0 +1,41 @@
+Corrija só estas questões, sem mudar as outras, e mande o lote inteiro de novo, em JSON, no mesmo formato:
+
+Questão 2:
+  - errada "Um gatinho branco." com 18 letras (a certa tem 12; peça entre 9 e 15)
+
+Questão 3:
+  - errada "Porque o sol estava muito forte." com 32 letras (a certa tem 24; peça entre 18 e 31)
+  - errada "Porque ela acabou de lavar tudo." com 32 letras (a certa tem 24; peça entre 18 e 31)
+
+Questão 4:
+  - errada "Todos os anos." com 14 letras (a certa tem 10; peça entre 8 e 13)
+
+Questão 5:
+  - errada "Espalhando folhas pelo chão." com 28 letras (a certa tem 19; peça entre 15 e 24)
+
+Questão 6:
+  - errada "Ele vai sair correndo." com 22 letras (a certa tem 15; peça entre 12 e 19)
+  - errada "Ele vai pedir comida." com 21 letras (a certa tem 15; peça entre 12 e 19)
+
+Questão 7:
+  - errada "De esconde-esconde." com 19 letras (a certa tem 11; peça entre 9 e 14)
+  - errada "De nunca mais sair." com 19 letras (a certa tem 11; peça entre 9 e 14)
+
+Questão 8:
+  - errada "O padeiro da esquina." com 21 letras (a certa tem 11; peça entre 9 e 14)
+  - errada "Ninguém da sala." com 16 letras (a certa tem 11; peça entre 9 e 14)
+
+Questão 11:
+  - errada "Um pão de queijo." com 17 letras (a certa tem 33; peça entre 25 e 42)
+  - errada "Uma torta de maçã." com 18 letras (a certa tem 33; peça entre 25 e 42)
+
+Questão 14:
+  - errada com "granizo" (absurda: a criança descarta sem ler)
+
+Questão 15:
+  - errada "Lavar as mãos antes de comer." com 29 letras (a certa tem 18; peça entre 14 e 23)
+  - errada "Pentear os cabelos compridos." com 29 letras (a certa tem 18; peça entre 14 e 23)
+
+Questão 20:
+  - errada "As pessoas vão sair da sala." com 28 letras (a certa tem 20; peça entre 15 e 26)
+  - errada "As luzes vão acender forte." com 27 letras (a certa tem 20; peça entre 15 e 26)

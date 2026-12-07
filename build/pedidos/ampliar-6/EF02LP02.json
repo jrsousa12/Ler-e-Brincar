@@ -1,0 +1,377 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é a separação de sílabas correta da palavra 'pipoca'?",
+    "opcoes": [
+      "pi-po-ca",
+      "pip-o-ca",
+      "pi-poc-a"
+    ],
+    "correta": 0,
+    "explicacao": "A palavra pipoca tem três sílabas: pi-po-ca.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Quantas sílabas tem a palavra 'tartaruga'?",
+    "opcoes": [
+      "3",
+      "4",
+      "5"
+    ],
+    "correta": 1,
+    "explicacao": "Separando em pedaços: tar-ta-ru-ga. Ela tem 4 sílabas.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Se trocarmos a primeira sílaba de 'mato' por 'pa', qual palavra formamos?",
+    "opcoes": [
+      "gato",
+      "rato",
+      "pato"
+    ],
+    "correta": 2,
+    "explicacao": "Trocando MA por PA em ma-to, formamos a palavra pa-to.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual palavra tem apenas 2 sílabas?",
+    "opcoes": [
+      "sapo",
+      "macaco",
+      "elefante"
+    ],
+    "correta": 0,
+    "explicacao": "Sapo se divide em sa-po (2 sílabas). Macaco tem 3 e elefante tem 4.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual é a separação correta das sílabas de 'passarinho'?",
+    "opcoes": [
+      "pa-ssa-ri-nho",
+      "pas-sa-ri-nho",
+      "pas-sa-rin-ho"
+    ],
+    "correta": 1,
+    "explicacao": "Na separação de sílabas, os dois S ficam separados: pas-sa-ri-nho.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Juntando as sílabas 'bo' + 'ne' + 'ca', que palavra aparece?",
+    "opcoes": [
+      "caneca",
+      "peteca",
+      "boneca"
+    ],
+    "correta": 2,
+    "explicacao": "Unindo bo + ne + ca formamos a palavra boneca.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Se tirarmos a sílaba 'sa' do começo de 'sapato', qual palavra sobra?",
+    "opcoes": [
+      "pato",
+      "sapo",
+      "mato"
+    ],
+    "correta": 0,
+    "explicacao": "Tirando SA de sa-pa-to, sobram as sílabas pa-to (pato).",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Quantas sílabas tem a palavra 'bicicleta'?",
+    "opcoes": [
+      "3",
+      "4",
+      "5"
+    ],
+    "correta": 1,
+    "explicacao": "Separando: bi-ci-cle-ta. A palavra tem 4 sílabas.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Qual palavra está separada corretamente?",
+    "opcoes": [
+      "ca-rro",
+      "car-o",
+      "car-ro"
+    ],
+    "correta": 2,
+    "explicacao": "Os dois R nunca ficam juntos na mesma sílaba: car-ro.",
+    "tiposErradas": [
+      "junta-separa",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Trocando a sílaba 'bo' de 'boca' por 'va', qual palavra nova nasce?",
+    "opcoes": [
+      "vaca",
+      "faca",
+      "maca"
+    ],
+    "correta": 0,
+    "explicacao": "Trocando BO por VA em bo-ca, formamos va-ca.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Qual destas palavras tem 1 sílaba só (monossílaba)?",
+    "opcoes": [
+      "casa",
+      "pé",
+      "dedo"
+    ],
+    "correta": 1,
+    "explicacao": "Pé é falada de uma vez só (1 sílaba). Casa e dedo têm 2 sílabas.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Qual é a última sílaba da palavra 'abacaxi'?",
+    "opcoes": [
+      "ba",
+      "ca",
+      "xi"
+    ],
+    "correta": 2,
+    "explicacao": "Separando a-ba-ca-xi, a última sílaba é xi.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Se colocarmos 'lu' no lugar de 'ma' em 'mala', qual palavra formamos?",
+    "opcoes": [
+      "lula",
+      "sala",
+      "bala"
+    ],
+    "correta": 0,
+    "explicacao": "Trocando MA por LU em ma-la, temos lu-la.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Quantas sílabas tem a palavra 'melancia'?",
+    "opcoes": [
+      "3",
+      "4",
+      "5"
+    ],
+    "correta": 1,
+    "explicacao": "Separando: me-lan-ci-a. São 4 sílabas ao todo.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Qual é a separação de sílabas certa de 'galinha'?",
+    "opcoes": [
+      "ga-lin-ha",
+      "gal-i-nha",
+      "ga-li-nha"
+    ],
+    "correta": 2,
+    "explicacao": "O NH não se separa: ga-li-nha.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Qual palavra tem 3 sílabas?",
+    "opcoes": [
+      "menino",
+      "pão",
+      "livro"
+    ],
+    "correta": 0,
+    "explicacao": "Me-ni-no tem 3 sílabas. Pão tem 1 e livro tem 2.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Trocando a sílaba final de 'pato' por 'no', que palavra formamos?",
+    "opcoes": [
+      "pote",
+      "pano",
+      "pena"
+    ],
+    "correta": 1,
+    "explicacao": "Trocando TO por NO em pa-to, formamos pa-no.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Qual é a primeira sílaba de 'chocolate'?",
+    "opcoes": [
+      "co",
+      "xo",
+      "cho"
+    ],
+    "correta": 2,
+    "explicacao": "Separando cho-co-la-te, a primeira sílaba é cho.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Se tirarmos 'ca' do início de 'camelo', qual palavra fica?",
+    "opcoes": [
+      "melo",
+      "cama",
+      "calo"
+    ],
+    "correta": 0,
+    "explicacao": "Tirando CA de ca-me-lo, sobram as sílabas me-lo.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Qual separação de sílabas está correta?",
+    "opcoes": [
+      "fo-lh-a",
+      "fo-lha",
+      "fol-ha"
+    ],
+    "correta": 1,
+    "explicacao": "O LH fica junto na mesma sílaba: fo-lha.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Quantas sílabas tem a palavra 'girafa'?",
+    "opcoes": [
+      "2",
+      "4",
+      "3"
+    ],
+    "correta": 2,
+    "explicacao": "Separando gi-ra-fa, contamos 3 sílabas.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Juntando 'ca' + 'ne' + 'ta', formamos qual objeto escolar?",
+    "opcoes": [
+      "caneta",
+      "caderno",
+      "borracha"
+    ],
+    "correta": 0,
+    "explicacao": "Unindo ca + ne + ta formamos a palavra caneta.",
+    "tiposErradas": [
+      "parecida",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Trocando 'co' por 'la' na palavra 'copo', qual palavra aparece?",
+    "opcoes": [
+      "topo",
+      "lapo",
+      "sopa"
+    ],
+    "correta": 1,
+    "explicacao": "Trocando CO por LA em co-po, formamos la-po.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Qual destas palavras tem 4 sílabas?",
+    "opcoes": [
+      "gato",
+      "jacaré",
+      "telefone"
+    ],
+    "correta": 2,
+    "explicacao": "Te-le-fo-ne tem 4 sílabas. Gato tem 2 e jacaré tem 3.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual é a sílaba do meio da palavra 'banana'?",
+    "opcoes": [
+      "na",
+      "ba",
+      "ma"
+    ],
+    "correta": 0,
+    "explicacao": "Separando ba-na-na, a sílaba do meio é na.",
+    "tiposErradas": [
+      "parecida",
+      "troca-letra"
+    ]
+  }
+]

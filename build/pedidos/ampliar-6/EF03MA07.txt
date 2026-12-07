@@ -1,0 +1,20 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-6/EF03MA07.json por build/importar-mat.js (19 itens)
+3 x 6 | 🍪 | Mamãe arrumou 3 pratos com 6 biscoitos em cada prato. Quantos biscoitos há ao todo? | Há 18 biscoitos ao todo.
+4 x 7 | 🃏 | Lucas comprou 4 pacotes com 7 figurinhas em cada pacote. Quantas figurinhas ele comprou? | Lucas comprou 28 figurinhas.
+5 x 6 | 🖍️ | Na mesa há 5 estojos e cada estojo guarda 6 lápis de cor. Quantos lápis há no total? | Há 30 lápis de cor no total.
+6 x 4 | 🧁 | Vovó assou 6 bandejas com 4 bolinhos em cada bandeja. Quantos bolinhos ela assou? | Vovó assou 24 bolinhos.
+3 x 8 | 📚 | Na estante há 3 prateleiras com 8 livros em cada uma. Quantos livros estão na estante? | Estão 24 livros na estante.
+7 x 5 | ⭐ | Ana colou 7 fileiras com 5 adesivos em cada fileira. Quantos adesivos ela colou? | Ana colou 35 adesivos.
+4 x 8 | 🍎 | O feirante encheu 4 cestas com 8 maçãs em cada cesta. Quantas maçãs há nas cestas? | Há 32 maçãs nas cestas.
+6 x 6 | 🥚 | Papai comprou 6 caixas com 6 ovos em cada caixa. Quantos ovos ele comprou ao todo? | Papai comprou 36 ovos ao todo.
+5 x 9 | 🎈 | Para a festa, tia Bia encheu 5 sacos com 9 balões em cada saco. Quantos balões ela encheu? | Tia Bia encheu 45 balões.
+8 x 3 | 🪑 | Na sala de aula há 8 fileiras com 3 carteiras em cada fila. Quantas carteiras há na sala? | Há 24 carteiras na sala.
+4 x 9 | 🍓 | Pedro colheu 4 potes com 9 morangos em cada pote. Quantos morangos ele colheu? | Pedro colheu 36 morangos.
+7 x 4 | 🐢 | Uma semana tem 7 dias. Quantos dias têm 4 semanas juntas? | 4 semanas juntas têm 28 dias.
+6 x 7 | 🌸 | No jardim foram plantadas 6 fileiras com 7 mudas de flores em cada uma. Quantas mudas são? | São 42 mudas de flores.
+5 x 8 | 🧱 | Davi montou 5 torres usando 8 blocos em cada torre. Quantos blocos ele usou no total? | Davi usou 40 blocos no total.
+9 x 3 | 🍊 | Mariana organizou 9 saquinhos com 3 laranjas em cada saquinho. Quantas laranjas são ao todo? | São 27 laranjas ao todo.
+8 x 6 | 🍬 | Júlia ganhou 8 pacotes com 6 balas em cada pacote. Quantas balas ela ganhou? | Júlia ganhou 48 balas.
+7 x 7 | 🐚 | Beto guardou 7 caixinhas com 7 conchinhas em cada uma. Quantas conchinhas ele guardou? | Beto guardou 49 conchinhas.
+9 x 6 | 🌳 | No sítio há 9 fileiras com 6 pés de manga em cada fileira. Quantos pés de manga há no sítio? | Há 54 pés de manga no sítio.
+? Caio tem 3 caixas com 10 carrinhos em cada uma e mais 5 carrinhos soltos. Quantos carrinhos ele tem? | *35 | 18 | 45 | 3 caixas de 10 carrinhos dão 30 carrinhos; somando os 5 soltos, temos 30 + 5 = 35. | bncc=EF03MA07 | emoji=🚗

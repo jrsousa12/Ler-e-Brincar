@@ -1,0 +1,402 @@
+[
+ {
+  "id": 1,
+  "textoBase": "Lucas colocou a mochila nas costas, pegou a lancheira e deu tchau para a mamãe no portão da escola.",
+  "enunciado": "O que Lucas vai fazer agora?",
+  "opcoes": [
+   "Ele vai estudar na escola.",
+   "Ele vai voltar para casa.",
+   "Ele vai dormir no quarto."
+  ],
+  "correta": 0,
+  "explicacao": "Mochila, lancheira e portão da escola mostram que ele vai assistir à aula.",
+  "tiposErradas": [
+   "contrario",
+   "inventado"
+  ]
+ },
+ {
+  "id": 2,
+  "textoBase": "Sofia abriu o pacote de ração e encheu a tigela no quintal. Logo veio um bichinho latindo e abanando o rabo.",
+  "enunciado": "Qual animal veio comer na tigela?",
+  "opcoes": [
+   "Um gatinho.",
+   "Um cachorro.",
+   "Um passarinho."
+  ],
+  "correta": 1,
+  "explicacao": "O texto diz que o bichinho veio latindo e abanando o rabo, pistas de um cachorro.",
+  "tiposErradas": [
+   "troca",
+   "inventado"
+  ]
+ },
+ {
+  "id": 3,
+  "textoBase": "O céu ficou escuro e começaram a cair pingos grossos no telhado. Mamãe correu para tirar as roupas do varal.",
+  "enunciado": "Por que mamãe tirou as roupas do varal?",
+  "opcoes": [
+   "Porque o sol estava forte.",
+   "Porque ela lavou tudo.",
+   "Porque começou a chover."
+  ],
+  "correta": 2,
+  "explicacao": "Céu escuro e pingos grossos caindo indicam chuva, que molharia as roupas.",
+  "tiposErradas": [
+   "contrario",
+   "inventado"
+  ]
+ },
+ {
+  "id": 4,
+  "textoBase": "Pedro assoprou as oito velinhas do bolo enquanto os amigos batiam palmas.",
+  "enunciado": "Quantos anos Pedro está fazendo?",
+  "opcoes": [
+   "Oito anos.",
+   "Sete anos.",
+   "Todo ano."
+  ],
+  "correta": 0,
+  "explicacao": "Cada velinha no bolo de aniversário representa um ano de idade.",
+  "tiposErradas": [
+   "troca",
+   "exagero"
+  ]
+ },
+ {
+  "id": 5,
+  "textoBase": "Dona Marta pegou a vassoura e a pá e começou a juntar as folhas secas espalhadas pelo quintal.",
+  "enunciado": "O que Dona Marta está fazendo?",
+  "opcoes": [
+   "Espalhando as folhas.",
+   "Varrendo o quintal.",
+   "Pintando o muro."
+  ],
+  "correta": 1,
+  "explicacao": "Usar vassoura e pá para juntar folhas secas mostra que ela está varrendo.",
+  "tiposErradas": [
+   "contrario",
+   "inventado"
+  ]
+ },
+ {
+  "id": 6,
+  "textoBase": "O gatinho Mingau subiu no sofá, fechou os olhinhos e começou a ronronar bem baixinho.",
+  "enunciado": "O que vai acontecer com Mingau em seguida?",
+  "opcoes": [
+   "Ele vai correr.",
+   "Ele vai comer.",
+   "Ele vai dormir."
+  ],
+  "correta": 2,
+  "explicacao": "Fechar os olhos no sofá e ronronar baixinho são sinais de que o gato está pegando no sono.",
+  "tiposErradas": [
+   "contrario",
+   "inventado"
+  ]
+ },
+ {
+  "id": 7,
+  "textoBase": "Caio pegou a bola, calçou as chuteiras e chamou os amigos para o campinho.",
+  "enunciado": "Do que os meninos vão brincar?",
+  "opcoes": [
+   "De futebol.",
+   "De pique.",
+   "Só de pular."
+  ],
+  "correta": 0,
+  "explicacao": "Bola, chuteiras e campinho são pistas claras de uma partida de futebol.",
+  "tiposErradas": [
+   "inventado",
+   "exagero"
+  ]
+ },
+ {
+  "id": 8,
+  "textoBase": "Bia sentou-se na cadeira do consultório e abriu bem a boca para o doutor olhar seus dentes.",
+  "enunciado": "Quem está atendendo Bia?",
+  "opcoes": [
+   "O padeiro.",
+   "O dentista.",
+   "Ninguém ali."
+  ],
+  "correta": 1,
+  "explicacao": "O profissional que examina os dentes no consultório é o dentista.",
+  "tiposErradas": [
+   "troca",
+   "exagero"
+  ]
+ },
+ {
+  "id": 9,
+  "textoBase": "O sorvete de chocolate de Júlia ficou esquecido em cima da mesa sob o sol quente. Quando ela voltou, só havia uma poça marrom no prato.",
+  "enunciado": "O que aconteceu com o sorvete?",
+  "opcoes": [
+   "O cachorro comeu tudo.",
+   "Ele continuou bem duro.",
+   "Ele derreteu no calor."
+  ],
+  "correta": 2,
+  "explicacao": "Deixar sorvete no sol quente faz com que ele derreta e vire uma poça líquida.",
+  "tiposErradas": [
+   "inventado",
+   "contrario"
+  ]
+ },
+ {
+  "id": 10,
+  "textoBase": "Papai estacionou o carro perto da bomba, abriu a tampa do tanque e o frentista colocou combustível.",
+  "enunciado": "Onde o papai parou o carro?",
+  "opcoes": [
+   "No posto de gasolina.",
+   "Na garagem de casa.",
+   "Na porta da padaria."
+  ],
+  "correta": 0,
+  "explicacao": "Bomba, tanque e frentista colocando combustível mostram que eles estão no posto.",
+  "tiposErradas": [
+   "troca",
+   "inventado"
+  ]
+ },
+ {
+  "id": 11,
+  "textoBase": "Ana entrou na cozinha e sentiu um cheiro gostoso vindo do forno. Em cima da pia havia cascas de cenoura e uma forma suja de chocolate. Logo mamãe abriu o forno com luvas térmicas.",
+  "enunciado": "O que mamãe estava assando no forno?",
+  "opcoes": [
+   "Um pão de queijo com milho.",
+   "Um bolo de cenoura com chocolate.",
+   "Uma torta de maçã com canela."
+  ],
+  "correta": 1,
+  "explicacao": "Cascas de cenoura, chocolate e forno quente indicam um bolo de cenoura com chocolate.",
+  "tiposErradas": [
+   "inventado",
+   "troca"
+  ]
+ },
+ {
+  "id": 12,
+  "textoBase": "Mateus acordou com o nariz entupido e espirrando muito. Mamãe colocou a mão na testa dele e sentiu que estava bem quente. Ela pegou o termômetro na gaveta.",
+  "enunciado": "Por que mamãe pegou o termômetro?",
+  "opcoes": [
+   "Porque a testa dele estava gelada.",
+   "Para medir o tamanho da cama.",
+   "Para ver se ele estava com febre."
+  ],
+  "correta": 2,
+  "explicacao": "A testa quente e os espirros mostram que Mateus podia estar doente e com febre.",
+  "tiposErradas": [
+   "contrario",
+   "inventado"
+  ]
+ },
+ {
+  "id": 13,
+  "textoBase": "A galinha Carijó ciscava o chão do quintal seguida por cinco bolinhas amarelas que piavam sem parar. Sempre que um gato passava perto, ela abria as asas para protegê-los.",
+  "enunciado": "Quem são as cinco bolinhas amarelas do texto?",
+  "opcoes": [
+   "Os pintinhos da galinha.",
+   "Os gatos do vizinho.",
+   "Cinco bolas de tênis."
+  ],
+  "correta": 0,
+  "explicacao": "Bolinhas amarelas que piam e seguem a galinha são os pintinhos dela.",
+  "tiposErradas": [
+   "troca",
+   "inventado"
+  ]
+ },
+ {
+  "id": 14,
+  "textoBase": "Davi olhou pela janela e viu as árvores balançando forte. As folhas secas voavam pelo ar e sua pipa quase escapou da mão.",
+  "enunciado": "Como estava o tempo naquele momento?",
+  "opcoes": [
+   "Estava chovendo forte.",
+   "Estava ventando muito.",
+   "Estava tudo parado."
+  ],
+  "correta": 1,
+  "explicacao": "Árvores balançando, folhas voando e pipa puxando forte são pistas de muito vento.",
+  "tiposErradas": [
+   "inventado",
+   "contrario"
+  ]
+ },
+ {
+  "id": 15,
+  "textoBase": "Clara pegou a escova, colocou pasta com sabor de morango e foi até a pia do banheiro. Ela tinha acabado de jantar.",
+  "enunciado": "O que Clara vai fazer no banheiro?",
+  "opcoes": [
+   "Lavar as mãos.",
+   "Pentear o cabelo.",
+   "Escovar os dentes."
+  ],
+  "correta": 2,
+  "explicacao": "Escova, pasta e horário logo após o jantar mostram que ela vai escovar os dentes.",
+  "tiposErradas": [
+   "contrario",
+   "inventado"
+  ]
+ },
+ {
+  "id": 16,
+  "textoBase": "Na sala de aula, a professora apagou a luz e ligou o projetor na parede branca. Os alunos pegaram seus cadernos para anotar o que aparecia na tela.",
+  "enunciado": "Por que a professora apagou a luz da sala?",
+  "opcoes": [
+   "Para todos enxergarem melhor a tela.",
+   "Porque a aula já tinha acabado.",
+   "Porque era hora de dormir na sala."
+  ],
+  "correta": 0,
+  "explicacao": "No escuro fica mais fácil ver a imagem do projetor na parede.",
+  "tiposErradas": [
+   "contrario",
+   "inventado"
+  ]
+ },
+ {
+  "id": 17,
+  "textoBase": "O sapo Pulga deu um salto enorme e caiu bem no meio do prato de sopa do rei. Todos os convidados deram um grito e correram da mesa.",
+  "enunciado": "Como os convidados se sentiram com o pulo do sapo?",
+  "opcoes": [
+   "Ficaram com muita fome.",
+   "Levaram um grande susto.",
+   "Cairam no prato de sopa."
+  ],
+  "correta": 1,
+  "explicacao": "Gritar e correr da mesa mostra que os convidados levaram um grande susto.",
+  "tiposErradas": [
+   "inventado",
+   "troca"
+  ]
+ },
+ {
+  "id": 18,
+  "textoBase": "Vovô colocou o chapéu de palha, pegou a enxada e o regador e foi para o fundo do quintal onde havia canteiros de alface.",
+  "enunciado": "Onde vovô foi trabalhar?",
+  "opcoes": [
+   "Na oficina de carros.",
+   "Na cozinha da casa.",
+   "Na horta do quintal."
+  ],
+  "correta": 2,
+  "explicacao": "Enxada, regador e canteiros de alface mostram que ele foi cuidar da horta.",
+  "tiposErradas": [
+   "inventado",
+   "troca"
+  ]
+ },
+ {
+  "id": 19,
+  "textoBase": "Tiago tentou abrir o pote de vidro de doce, mas a tampa não mexia. Ele pediu ajuda ao pai, que girou com força e conseguiu abrir.",
+  "enunciado": "Por que Tiago pediu ajuda ao pai?",
+  "opcoes": [
+   "Porque a tampa estava muito apertada.",
+   "Porque o pote já estava aberto.",
+   "Porque ele não gostava de doce."
+  ],
+  "correta": 0,
+  "explicacao": "A tampa não mexia e o pai precisou girar com força, mostrando que estava bem apertada.",
+  "tiposErradas": [
+   "contrario",
+   "inventado"
+  ]
+ },
+ {
+  "id": 20,
+  "textoBase": "No cinema, as luzes foram diminuindo devagar e uma música alta começou a tocar na tela gigante. Júlia pegou seu balde de pipoca.",
+  "enunciado": "O que vai acontecer naquele instante?",
+  "opcoes": [
+   "As pessoas vão sair.",
+   "O filme vai começar.",
+   "As luzes vão acender."
+  ],
+  "correta": 1,
+  "explicacao": "Quando as luzes do cinema se apagam e a música começa, o filme está iniciando.",
+  "tiposErradas": [
+   "contrario",
+   "inventado"
+  ]
+ },
+ {
+  "id": 21,
+  "textoBase": "Bia ganhou um par de patins novos no domingo. Na segunda-feira de manhã, ela quis testar os patins na calçada da rua. Antes de sair, colocou capacete, joelheiras e cotoveleiras. Sua mãe ficou olhando da janela com um sorriso tranquilo.",
+  "enunciado": "Por que a mãe de Bia ficou tranquila olhando pela janela?",
+  "opcoes": [
+   "Porque Bia estava usando proteção.",
+   "Porque Bia guardou os patins novos.",
+   "Porque a rua estava cheia de carros."
+  ],
+  "correta": 0,
+  "explicacao": "Juntando as pistas, Bia ia andar de patins pela primeira vez, mas estava protegida com capacete e joelheiras.",
+  "tiposErradas": [
+   "contrario",
+   "inventado"
+  ]
+ },
+ {
+  "id": 22,
+  "textoBase": "O cachorro Bob adorava passear na praça todo fim de tarde. Hoje, porém, a chuva caiu sem parar desde o almoço. Quando papai pegou a coleira para guardar no armário, Bob abaixou as orelhas e deitou no tapete.",
+  "enunciado": "Por que Bob ficou triste quando papai guardou a coleira?",
+  "opcoes": [
+   "Porque ele tinha medo de coleira.",
+   "Porque percebeu que não iria passear.",
+   "Porque o sol estava muito forte."
+  ],
+  "correta": 1,
+  "explicacao": "Como chovia e a coleira foi guardada, Bob entendeu que não haveria passeio na praça.",
+  "tiposErradas": [
+   "inventado",
+   "contrario"
+  ]
+ },
+ {
+  "id": 23,
+  "textoBase": "Na feira, dona Rosa escolheu seis bananas bem amarelas e macias. Depois, pediu ao feirante duas laranjas bem doces. Em casa, ela descascou as frutas, picou tudo em uma tigela e jogou mel por cima para o lanche das crianças.",
+  "enunciado": "O que dona Rosa preparou para o lanche?",
+  "opcoes": [
+   "Apenas bananas amassadas.",
+   "Um bolo assado de banana.",
+   "Uma salada de frutas com mel."
+  ],
+  "correta": 2,
+  "explicacao": "Picar várias frutas juntas em uma tigela e colocar mel forma uma salada de frutas.",
+  "tiposErradas": [
+   "parcial",
+   "inventado"
+  ]
+ },
+ {
+  "id": 24,
+  "textoBase": "Pedro acordou atrasado para a escola e vestiu o uniforme às pressas. Saiu correndo de casa sem olhar dentro da mochila. Na hora do recreio, abriu o zíper e viu que só havia cadernos e o estojo, ficando com a barriga roncando.",
+  "enunciado": "O que Pedro esqueceu de colocar na mochila?",
+  "opcoes": [
+   "O lanche do recreio.",
+   "O caderno de tarefas.",
+   "Todos os seus brinquedos."
+  ],
+  "correta": 0,
+  "explicacao": "Abrir a mochila no recreio, achar só cadernos e estojo e ficar com fome mostra que ele esqueceu o lanche.",
+  "tiposErradas": [
+   "contrario",
+   "exagero"
+  ]
+ },
+ {
+  "id": 25,
+  "textoBase": "No jardim da vovó havia um pé de goiaba carregado. Todo dia sumia uma goiaba madura bem no alto dos galhos. Certa manhã, Léo viu um passarinho bicando uma fruta lá em cima e depois voando feliz.",
+  "enunciado": "Quem estava pegando as goiabas maduras do pé?",
+  "opcoes": [
+   "O próprio Léo escondido.",
+   "Um passarinho do jardim.",
+   "O cachorro da vizinha."
+  ],
+  "correta": 1,
+  "explicacao": "Juntando o sumiço das goiabas no alto com a cena do passarinho bicando a fruta, descobrimos quem as comia.",
+  "tiposErradas": [
+   "troca",
+   "inventado"
+  ]
+ }
+]

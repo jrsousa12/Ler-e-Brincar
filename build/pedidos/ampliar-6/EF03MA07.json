@@ -1,0 +1,163 @@
+[
+  {
+    "id": 1,
+    "conta": "3 x 6",
+    "resposta": 18,
+    "emoji": "🍪",
+    "enunciado": "Mamãe arrumou 3 pratos com 6 biscoitos em cada prato. Quantos biscoitos há ao todo?",
+    "fraseFinal": "Há 18 biscoitos ao todo."
+  },
+  {
+    "id": 2,
+    "conta": "4 x 7",
+    "resposta": 28,
+    "emoji": "🃏",
+    "enunciado": "Lucas comprou 4 pacotes com 7 figurinhas em cada pacote. Quantas figurinhas ele comprou?",
+    "fraseFinal": "Lucas comprou 28 figurinhas."
+  },
+  {
+    "id": 3,
+    "conta": "5 x 6",
+    "resposta": 30,
+    "emoji": "🖍️",
+    "enunciado": "Na mesa há 5 estojos e cada estojo guarda 6 lápis de cor. Quantos lápis há no total?",
+    "fraseFinal": "Há 30 lápis de cor no total."
+  },
+  {
+    "id": 4,
+    "conta": "6 x 4",
+    "resposta": 24,
+    "emoji": "🧁",
+    "enunciado": "Vovó assou 6 bandejas com 4 bolinhos em cada bandeja. Quantos bolinhos ela assou?",
+    "fraseFinal": "Vovó assou 24 bolinhos."
+  },
+  {
+    "id": 5,
+    "conta": "3 x 8",
+    "resposta": 24,
+    "emoji": "📚",
+    "enunciado": "Na estante há 3 prateleiras com 8 livros em cada uma. Quantos livros estão na estante?",
+    "fraseFinal": "Estão 24 livros na estante."
+  },
+  {
+    "id": 6,
+    "conta": "7 x 5",
+    "resposta": 35,
+    "emoji": "⭐",
+    "enunciado": "Ana colou 7 fileiras com 5 adesivos em cada fileira. Quantos adesivos ela colou?",
+    "fraseFinal": "Ana colou 35 adesivos."
+  },
+  {
+    "id": 7,
+    "conta": "4 x 8",
+    "resposta": 32,
+    "emoji": "🍎",
+    "enunciado": "O feirante encheu 4 cestas com 8 maçãs em cada cesta. Quantas maçãs há nas cestas?",
+    "fraseFinal": "Há 32 maçãs nas cestas."
+  },
+  {
+    "id": 8,
+    "conta": "6 x 6",
+    "resposta": 36,
+    "emoji": "🥚",
+    "enunciado": "Papai comprou 6 caixas com 6 ovos em cada caixa. Quantos ovos ele comprou ao todo?",
+    "fraseFinal": "Papai comprou 36 ovos ao todo."
+  },
+  {
+    "id": 9,
+    "conta": "5 x 9",
+    "resposta": 45,
+    "emoji": "🎈",
+    "enunciado": "Para a festa, tia Bia encheu 5 sacos com 9 balões em cada saco. Quantos balões ela encheu?",
+    "fraseFinal": "Tia Bia encheu 45 balões."
+  },
+  {
+    "id": 10,
+    "conta": "8 x 3",
+    "resposta": 24,
+    "emoji": "🪑",
+    "enunciado": "Na sala de aula há 8 fileiras com 3 carteiras em cada fila. Quantas carteiras há na sala?",
+    "fraseFinal": "Há 24 carteiras na sala."
+  },
+  {
+    "id": 11,
+    "conta": "4 x 9",
+    "resposta": 36,
+    "emoji": "🍓",
+    "enunciado": "Pedro colheu 4 potes com 9 morangos em cada pote. Quantos morangos ele colheu?",
+    "fraseFinal": "Pedro colheu 36 morangos."
+  },
+  {
+    "id": 12,
+    "conta": "7 x 4",
+    "resposta": 28,
+    "emoji": "🐢",
+    "enunciado": "Uma semana tem 7 dias. Quantos dias têm 4 semanas juntas?",
+    "fraseFinal": "4 semanas juntas têm 28 dias."
+  },
+  {
+    "id": 13,
+    "conta": "6 x 7",
+    "resposta": 42,
+    "emoji": "🌸",
+    "enunciado": "No jardim foram plantadas 6 fileiras com 7 mudas de flores em cada uma. Quantas mudas são?",
+    "fraseFinal": "São 42 mudas de flores."
+  },
+  {
+    "id": 14,
+    "conta": "5 x 8",
+    "resposta": 40,
+    "emoji": "🧱",
+    "enunciado": "Davi montou 5 torres usando 8 blocos em cada torre. Quantos blocos ele usou no total?",
+    "fraseFinal": "Davi usou 40 blocos no total."
+  },
+  {
+    "id": 15,
+    "conta": "9 x 3",
+    "resposta": 27,
+    "emoji": "🍊",
+    "enunciado": "Mariana organizou 9 saquinhos com 3 laranjas em cada saquinho. Quantas laranjas são ao todo?",
+    "fraseFinal": "São 27 laranjas ao todo."
+  },
+  {
+    "id": 16,
+    "conta": "8 x 6",
+    "resposta": 48,
+    "emoji": "🍬",
+    "enunciado": "Júlia ganhou 8 pacotes com 6 balas em cada pacote. Quantas balas ela ganhou?",
+    "fraseFinal": "Júlia ganhou 48 balas."
+  },
+  {
+    "id": 17,
+    "conta": "7 x 7",
+    "resposta": 49,
+    "emoji": "🐚",
+    "enunciado": "Beto guardou 7 caixinhas com 7 conchinhas em cada uma. Quantas conchinhas ele guardou?",
+    "fraseFinal": "Beto guardou 49 conchinhas."
+  },
+  {
+    "id": 18,
+    "conta": "9 x 6",
+    "resposta": 54,
+    "emoji": "🌳",
+    "enunciado": "No sítio há 9 fileiras com 6 pés de manga em cada fileira. Quantos pés de manga há no sítio?",
+    "fraseFinal": "Há 54 pés de manga no sítio."
+  },
+  {
+    "id": 19,
+    "enunciado": "Caio tem 3 caixas com 10 carrinhos em cada uma e mais 5 carrinhos soltos. Quantos carrinhos ele tem?",
+    "opcoes": [
+      "35",
+      "18",
+      "45"
+    ],
+    "correta": 0,
+    "explicacao": "3 caixas de 10 carrinhos dão 30 carrinhos; somando os 5 soltos, temos 30 + 5 = 35.",
+    "bncc": "EF03MA07",
+    "emoji": "🚗",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_mais"
+    ]
+  }
+]
