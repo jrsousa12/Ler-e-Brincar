@@ -1,0 +1,9 @@
+/* Brincadeira "Escrever certo" (js/moldes/ortografia.js). Cores de base.css. */
+.figura-ortografia{text-align:center;cursor:pointer;margin:6px 0 4px}
+.figura-ortografia p{margin:2px 0 0;font-weight:700;color:var(--cor-texto)}
+.emoji-ortografia{font-size:4.2rem;line-height:1.1}
+.palavra-ortografia{text-align:center;font-size:2.3rem;font-weight:800;letter-spacing:.06em;margin:10px 0 18px;color:var(--cor-texto);word-break:break-word}
+.buraco-ortografia{display:inline-block;min-width:1.6em;margin:0 .1em;padding:0 .15em;border-bottom:4px dashed currentColor;border-radius:6px;color:var(--cor-ler)}
+.buraco-ortografia.cheio{border-bottom-style:solid;background:var(--cor-sucesso-bg)}
+.opcoes-ortografia{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.opcoes-ortografia .bloco-silaba{min-width:84px;font-size:1.8rem}

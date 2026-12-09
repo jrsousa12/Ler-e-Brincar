@@ -20,3 +20,4 @@
 - `node testes/t_ampliar.js` (motor de ampliação dos temas: painel, pedir, gravar, VERSAO e registro, tudo numa cópia)
 - `node testes/t_exportar_clau.js` (exportador para o app "Estude com a Clau": conversão dos tipos, certa em 1º, assuntos por habilidade de 10 a 60, sem erro de formato)
 - `node testes/t_estilos.js` (organização do CSS: todo arquivo no `index.html` e no `sw.js`, peças antes das telas, cada seletor com um só dono; lista de telas do motor antes/depois)
+- `node testes/t_ortografia.js` (Escrever certo: R/RR, S/SS, M/N, C/QU e G/GU com dica da regra; palavras em `js/ortografiaregras.js`)

@@ -36,6 +36,9 @@ LB.moldes.materias = `
         <button type="button" class="bloco-brincadeira ler" @click="abrirLetraFalta">
           <span class="bloco-emoji" aria-hidden="true">🔤</span>Letra que falta<span v-if="concluidos['letrafalta']" class="selo-feito">✓</span>
         </button>
+        <button type="button" class="bloco-brincadeira ler" @click="abrirOrtografia">
+          <span class="bloco-emoji" aria-hidden="true">✏️</span>Escrever certo<span v-if="concluidos['ortografia']" class="selo-feito">✓</span>
+        </button>
       </div>
     </div>
 

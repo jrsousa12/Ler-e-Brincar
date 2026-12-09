@@ -56,7 +56,8 @@
     "t_grafico": "testes/t_grafico.js",
     "t_ditado": "testes/t_ditado.js",
     "t_letrafalta": "testes/t_letrafalta.js",
-    "t_exportar_clau": "testes/t_exportar_clau.js"
+    "t_exportar_clau": "testes/t_exportar_clau.js",
+    "t_ortografia": "testes/t_ortografia.js"
   },
   "navegador": [
     "t_avisoerro",
@@ -79,7 +80,8 @@
     "t_formas",
     "t_grafico",
     "t_ditado",
-    "t_letrafalta"
+    "t_letrafalta",
+    "t_ortografia"
   ],
   "limite_linhas": 300,
   "mapa": {
@@ -429,7 +431,8 @@
       "t_formas",
       "t_grafico",
       "t_ditado",
-      "t_letrafalta"
+      "t_letrafalta",
+      "t_ortografia"
     ],
     "testes/t_rodada.js": [
       "t_rodada"
@@ -662,7 +665,8 @@
       "t_formas",
       "t_grafico",
       "t_ditado",
-      "t_letrafalta"
+      "t_letrafalta",
+      "t_ortografia"
     ],
     "js/telas/materias.js": [
       "t_materias",
@@ -673,7 +677,8 @@
       "t_formas",
       "t_grafico",
       "t_ditado",
-      "t_letrafalta"
+      "t_letrafalta",
+      "t_ortografia"
     ],
     "testes/t_materias.js": [
       "t_materias"
@@ -824,6 +829,21 @@
     ],
     "build/exportar-clau.js": [
       "t_exportar_clau"
+    ],
+    "js/ortografiaregras.js": [
+      "t_ortografia"
+    ],
+    "js/telas/ortografia.js": [
+      "t_ortografia"
+    ],
+    "js/moldes/ortografia.js": [
+      "t_ortografia"
+    ],
+    "css/telas/ortografia.css": [
+      "t_ortografia"
+    ],
+    "testes/t_ortografia.js": [
+      "t_ortografia"
     ]
   }
 }
