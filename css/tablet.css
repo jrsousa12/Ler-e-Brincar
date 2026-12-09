@@ -37,3 +37,40 @@
   .tela-colorir .linha-botoes{flex-direction:column}
   .svg-colorir svg{max-height:calc(100vh - 240px);width:auto}
 }
+
+/* Celular deitado (pouca altura): menu vira coluna à esquerda e o topo
+   fica baixo e não preso, para sobrar espaço às atividades */
+@media (orientation:landscape) and (max-height:540px){
+  body{padding-bottom:16px;padding-left:calc(92px + env(safe-area-inset-left,0px))}
+  .cabecalho-app{position:static;padding:8px 18px 10px}
+  .cabecalho-app h1{font-size:1.2em}
+  .contador-estrelas{padding:5px 12px}
+  .nav-inferior{top:0;right:auto;width:calc(92px + env(safe-area-inset-left,0px));
+    flex-direction:column;justify-content:center;gap:4px;
+    padding:8px 6px 8px calc(6px + env(safe-area-inset-left,0px));
+    border-top:0;border-right:2px solid var(--cor-borda);border-radius:0 26px 26px 0}
+  .nav-inferior a{flex:0 0 auto;padding:4px 2px}
+  .nav-inferior a.ativo{transform:none}
+  .container{max-width:1000px;padding-top:12px}
+
+  .tela-inicio{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:stretch}
+  .tela-inicio .mascote-saudacao{grid-column:1 / -1;margin-bottom:0}
+  .tela-inicio .card-missao{margin:0;display:flex;flex-direction:column;justify-content:center}
+
+  .historia-capa{font-size:3em;padding:10px}
+  .grade-memoria{grid-template-columns:repeat(4,1fr)}
+  .grade-figuras{grid-template-columns:repeat(3,1fr)}
+
+  .tela-colorir{display:grid;grid-template-columns:200px 1fr;column-gap:18px;align-items:start}
+  .tela-colorir > *:not(.svg-colorir){grid-column:1}
+  .tela-colorir > .svg-colorir{grid-column:2;grid-row:1 / span 6}
+  .tela-colorir .btn-voltar{justify-self:start}
+  .tela-colorir .paleta{justify-content:flex-start}
+  .tela-colorir .linha-botoes{flex-direction:column}
+  .svg-colorir svg{max-height:calc(100vh - 40px);width:auto}
+}
+
+/* PC e notebook com tela bem larga */
+@media (min-width:1400px){
+  .container{max-width:1200px}
+}
