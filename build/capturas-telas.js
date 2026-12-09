@@ -12,6 +12,7 @@ const TAMANHOS = {
 // Tamanhos a mais só do antes/depois: cor Creme, letra grande, sem movimento e impressão
 const EXTRAS = {
   'celular-creme': { width: 390, height: 844, classes: 'tema-creme' },
+  'celular-clau': { width: 390, height: 844, classes: 'tema-clau' },
   'celular-letra': { width: 390, height: 844, classes: 'tamanho-grande fonte-dislexia reduzir-movimento' },
   'celular-calmo': { width: 390, height: 844, calmo: true },
   impressao: { width: 794, height: 1123, impressao: true },

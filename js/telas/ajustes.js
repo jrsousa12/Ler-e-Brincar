@@ -62,8 +62,9 @@ LB.usarAjustes = function (ctx) {
     html.classList.add('tamanho-' + v.tamanho);
     html.classList.toggle('reduzir-movimento', !!v.reduzirMovimento);
     html.classList.toggle('tema-creme', v.tema === 'creme');
+    html.classList.toggle('tema-clau', v.tema === 'clau');
     const meta = document.querySelector('meta[name=theme-color]');
-    if (meta) meta.content = v.tema === 'creme' ? '#7C3AED' : '#2B8BE6';
+    if (meta) meta.content = { creme: '#7C3AED', clau: '#2C3B6E' }[v.tema] || '#2B8BE6';
     LB.festa.config = { vibrar: v.vibrar !== false, reduzirMovimento: !!v.reduzirMovimento };
   }, { deep: true, immediate: true });
 

@@ -32,7 +32,7 @@ const pos = (f) => ligados.indexOf(f);
 ok(ligados.filter(f => f.startsWith('css/pecas/')).every(f => pos(f) < pos('css/telas/inicio.css')), 'peças vêm antes das telas');
 
 // Seletores fora de @media: cada um num só arquivo (os de ajuste por cima podem repetir)
-const POR_CIMA = ['css/tema-creme.css', 'css/escuro.css', 'css/tablet.css', 'css/movimento.css', 'css/impressao.css'];
+const POR_CIMA = ['css/tema-creme.css', 'css/tema-clau.css', 'css/escuro.css', 'css/tablet.css', 'css/movimento.css', 'css/impressao.css'];
 const dono = {};
 for (const f of todos.filter(f => !POR_CIMA.includes(f))) {
   let t = fs.readFileSync(path.join(raiz, f), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');

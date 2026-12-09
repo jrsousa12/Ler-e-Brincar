@@ -21,6 +21,7 @@ jobs:
           mkdir -p vendor/fontes
           for p in 600 700 800; do baixa fontes/baloo-2-$p.woff2 https://cdn.jsdelivr.net/npm/@fontsource/baloo-2@5/files/baloo-2-latin-$p-normal.woff2; done
           for p in 400 600 700; do baixa fontes/lexend-$p.woff2 https://cdn.jsdelivr.net/npm/@fontsource/lexend@5/files/lexend-latin-$p-normal.woff2; done
+          for p in 400 700 800; do baixa fontes/nunito-$p.woff2 https://cdn.jsdelivr.net/npm/@fontsource/nunito@5/files/nunito-latin-$p-normal.woff2; done
           if [ -n "$(git status --porcelain vendor)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898299+github-actions[bot]@users.noreply.github.com"

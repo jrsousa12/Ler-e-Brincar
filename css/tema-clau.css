@@ -1,0 +1,52 @@
+/* Cor "Clau" (opção em Ajustes, 09/12): visual do app irmão "Estude com a Clau" (repositório Projeto-5-ano),
+   para os dois apps poderem ser juntados depois. Fundo creme com pauta de caderno, cabeçalho azul-noite,
+   cartões brancos com faixa colorida à esquerda, botões 3D chapados, letra Nunito.
+   Cores de matéria iguais às de lá: Português roxo, Matemática azul. O mascote continua a capivara.
+   Ligada pela classe html.tema-clau (js/telas/ajustes.js). Vale no modo claro; no escuro fica o escuro. */
+@media (prefers-color-scheme: light){
+  html.tema-clau{
+    --font-family:"Nunito",ui-rounded,"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;
+    --font-display:"Nunito",ui-rounded,"Segoe UI",system-ui,sans-serif;
+    --radius-sm:14px; --radius:18px; --radius-lg:18px;
+    --cor-primaria:#2C3B6E; --cor-primaria-2:#5B6BB5; --cor-primaria-escura:#2C3B6E; --cor-primaria-suave:#EEF0FA;
+    --cor-acento:#F6C343; --cor-secundaria:#E8743B; --cor-secundaria-3d:#B9561F;
+    --cor-destaque-leitura:#FFF0A8;
+    --cor-fundo:#FBF6EC; --cor-card:#FFFFFF; --cor-overlay:rgba(251,246,236,.96); --cor-nav-fundo:#FFFFFF;
+    --cor-texto:#2A2A3A; --cor-texto-suave:#6B6B80;
+    --cor-borda:#E7DCC7; --cor-borda-forte:#D8CBB0;
+    --cor-sucesso:#2E9E62; --cor-sucesso-bg:#E5F6EC; --cor-sucesso-texto:#1F7547; --cor-sucesso-3d:#21774A;
+    --cor-alerta-bg:#FFF7D6; --cor-alerta-texto:#8A6D00;
+    --sombra-1:0 3px 0 rgba(44,59,110,.12),0 6px 18px rgba(44,59,110,.08);
+    --sombra-2:0 4px 0 rgba(44,59,110,.14),0 10px 24px rgba(44,59,110,.12);
+    --sombra-primaria:0 4px 0 rgba(0,0,0,.18);
+    --cor-ler:#7A5CC0; --cor-ler-3d:#5B4199; --cor-ler-suave:#F3F0FB;
+    --cor-brincar:#2F80D1; --cor-brincar-3d:#1F62A8; --cor-brincar-suave:#E6F0FB;
+    --cor-colorir:#E8743B; --cor-colorir-3d:#B9561F; --cor-colorir-suave:#FDEEE4;
+    --cor-selos:#F6C343; --cor-selos-3d:#C99A1C; --cor-selos-suave:#FFF7D6;
+  }
+  /* "Fonte para dislexia" (Ajustes) continua valendo com este tema */
+  html.tema-clau.fonte-dislexia{--font-family:"Lexend",system-ui,sans-serif;--font-display:"Lexend",system-ui,sans-serif}
+  /* Fundo de caderno: linhas azuis bem clarinhas a cada 28px */
+  html.tema-clau body{
+    background-image:linear-gradient(rgba(47,128,209,.06) 1px,transparent 1px);
+    background-size:100% 28px;background-position:0 0;
+  }
+  html.tema-clau .cabecalho-app{background:#2C3B6E;border-bottom:0;border-radius:0 0 18px 18px;box-shadow:var(--sombra-1)}
+  html.tema-clau .cabecalho-app h1{text-shadow:none}
+  /* Cartão branco com faixa grossa colorida à esquerda */
+  html.tema-clau .card{border:0;border-left:8px solid var(--cor-primaria);box-shadow:var(--sombra-1)}
+  html.tema-clau .card:active,html.tema-clau .card.sem-clique:active{box-shadow:var(--sombra-1)}
+  html.tema-clau .card-missao{background:#fff;border-left-color:var(--cor-selos)}
+  /* Blocos das matérias e das brincadeiras: cor chapada e sombra 3D escura */
+  html.tema-clau .bloco-menu,html.tema-clau .bloco-brincadeira{text-shadow:none}
+  html.tema-clau .bloco-menu.ler,html.tema-clau .bloco-brincadeira.ler{background:var(--cor-ler);box-shadow:0 5px 0 var(--cor-ler-3d)}
+  html.tema-clau .bloco-menu.brincar,html.tema-clau .bloco-brincadeira.brincar{background:var(--cor-brincar);box-shadow:0 5px 0 var(--cor-brincar-3d)}
+  html.tema-clau .bloco-menu.colorir,html.tema-clau .bloco-brincadeira.colorir{background:var(--cor-colorir);box-shadow:0 5px 0 var(--cor-colorir-3d)}
+  html.tema-clau .bloco-menu.selos{background:var(--cor-selos);color:#2C3B6E;box-shadow:0 5px 0 var(--cor-selos-3d)}
+  /* Barra de baixo branca e reta; o item escolhido ganha fundo azul-claro, sem pular */
+  html.tema-clau .nav-inferior{border-radius:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+  html.tema-clau .nav-inferior a.ativo{transform:none;box-shadow:none}
+  /* Balão da capivara: branco, sem contorno, com sombra macia */
+  html.tema-clau .balao-mascote{border:0;box-shadow:var(--sombra-1)}
+  html.tema-clau .balao-mascote::before{border-right-color:#fff}
+}

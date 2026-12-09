@@ -49,8 +49,9 @@ LB.moldes.ajustes = `
       <div class="card sem-clique">
         <div class="card-titulo">🎨 Cor do app</div>
         <div class="filtros" style="margin-top:10px;margin-bottom:0">
-          <button class="filtro" :class="{ativo: ajustes.tema !== 'creme'}" @click="ajustes.tema = 'azul'">🔵 Azul</button>
+          <button class="filtro" :class="{ativo: ajustes.tema !== 'creme' && ajustes.tema !== 'clau'}" @click="ajustes.tema = 'azul'">🔵 Azul</button>
           <button class="filtro" :class="{ativo: ajustes.tema === 'creme'}" @click="ajustes.tema = 'creme'">🍦 Creme</button>
+          <button class="filtro" :class="{ativo: ajustes.tema === 'clau'}" @click="ajustes.tema = 'clau'">🦉 Clau</button>
         </div>
       </div>
       <div class="card sem-clique">

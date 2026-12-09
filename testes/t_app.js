@@ -138,8 +138,13 @@ const pasta = process.env.CAPTURAS || '';   // se definido, salva capturas de te
   ok(await p.evaluate(() => document.documentElement.classList.contains('tema-creme') && LB.app.ajustes.tema === 'creme'
     && getComputedStyle(document.body).backgroundColor === 'rgb(255, 248, 238)'), 'cor Creme troca o fundo');
   await foto('8-creme');
+  // Cor Clau (visual do app irmão "Estude com a Clau"): fundo creme de caderno e cabeçalho azul-noite
+  await p.click('button.filtro:has-text("Clau")');
+  ok(await p.evaluate(() => document.documentElement.classList.contains('tema-clau') && !document.documentElement.classList.contains('tema-creme')
+    && getComputedStyle(document.body).backgroundColor === 'rgb(251, 246, 236)'), 'cor Clau troca o fundo');
+  await foto('8-clau');
   await p.click('button.filtro:has-text("Azul")');
-  ok(await p.evaluate(() => !document.documentElement.classList.contains('tema-creme')), 'cor Azul volta');
+  ok(await p.evaluate(() => !document.documentElement.classList.contains('tema-creme') && !document.documentElement.classList.contains('tema-clau')), 'cor Azul volta');
   await p.evaluate(() => window.dispatchEvent(new Event('lb-versao-nova')));
   ok(await p.locator('.aviso-versao').isVisible(), 'aviso de versão nova aparece');
 
