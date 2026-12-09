@@ -24,7 +24,7 @@ const pasta = process.env.CAPTURAS || '';   // se definido, salva capturas de te
   await foto('1-inicio');
 
   // Abre uma história e responde a 1ª pergunta certo
-  await p.click('nav >> text=Português');
+  await p.click('nav >> text=Brincar');
   await p.click('.bloco-brincadeira:has-text("Histórias")');
   await p.locator('.card').first().click();
   await foto('2-historia');

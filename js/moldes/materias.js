@@ -1,10 +1,16 @@
-// Molde (HTML do Vue): telas "Português", "Matemática" e "Prêmios" (comportamento em js/telas/materias.js).
+// Molde (HTML do Vue): telas "Brincar" (Português + Matemática juntas), "Português", "Matemática" e "Prêmios" (comportamento em js/telas/materias.js).
 // Botão de brincadeira nova entra antes do fim da grade da matéria (build/nova-brincadeira.js).
 LB.moldes = LB.moldes || {};
 LB.moldes.materias = `
-    <!-- PORTUGUÊS -->
-    <div v-if="tela === 'portugues'">
+    <!-- BRINCAR (09/12, layout Clau): Português e Matemática juntos na mesma tela; os dois grupos abaixo são os mesmos das telas de cada matéria -->
+    <div v-if="tela === 'brincar'">
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="irPara('home')">← Voltar</button></teleport>
+    </div>
+
+    <!-- PORTUGUÊS -->
+    <div v-if="tela === 'portugues' || tela === 'brincar'">
+      <teleport to="#slot-voltar" v-if="tela === 'portugues'"><button class="btn-voltar" @click="irPara('home')">← Voltar</button></teleport>
+      <h2 class="titulo-secao ler" v-if="tela === 'brincar'">📝 Português</h2>
       <div class="grade-brincadeiras grade-portugues">
         <button type="button" class="bloco-brincadeira ler" @click="irPara('ler')">
           <span class="bloco-emoji" aria-hidden="true">📖</span>Histórias
@@ -34,8 +40,9 @@ LB.moldes.materias = `
     </div>
 
     <!-- MATEMÁTICA -->
-    <div v-if="tela === 'matematica'">
-      <teleport to="#slot-voltar"><button class="btn-voltar" @click="irPara('home')">← Voltar</button></teleport>
+    <div v-if="tela === 'matematica' || tela === 'brincar'" :class="{ 'secao-seguinte': tela === 'brincar' }">
+      <teleport to="#slot-voltar" v-if="tela === 'matematica'"><button class="btn-voltar" @click="irPara('home')">← Voltar</button></teleport>
+      <h2 class="titulo-secao brincar" v-if="tela === 'brincar'">🧮 Matemática</h2>
       <div class="grade-brincadeiras grade-matematica">
         <button type="button" class="bloco-brincadeira brincar" @click="abrirQuestoes('matematica')">
           <span class="bloco-emoji" aria-hidden="true">➕</span>Contas

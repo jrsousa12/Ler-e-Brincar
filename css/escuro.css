@@ -38,8 +38,7 @@
   .btn-ouvir-palavra{color:var(--cor-primaria-2)}
   /* Barra de baixo: item ativo legível */
   .nav-inferior a:nth-child(2).ativo{color:#93C5FD}
-  .nav-inferior a:nth-child(3).ativo{color:#FDBA74}
-  .nav-inferior a:nth-child(4).ativo{color:#FCD34D}
+  .nav-inferior a:nth-child(3).ativo{color:#FCD34D}
   /* Selos ainda bloqueados: apagados, mas visíveis */
   .selo{opacity:.7}
 }

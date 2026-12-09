@@ -12,13 +12,11 @@ LB.materiaDe = {
   letrafalta: 'portugues'
 };
 
-// Telas de cada aba do menu de baixo (para acender a aba certa)
+// Telas de cada aba do menu de baixo (Início, Brincar, Prêmios) (para acender a aba certa)
 LB.areaDaTela = function (tela, filtroMateria) {
   'use strict';
-  if (LB.materiaDe[tela]) return LB.materiaDe[tela];
-  if (['portugues', 'ler', 'historia'].includes(tela)) return 'portugues';
-  if (tela === 'matematica') return 'matematica';
-  if (['atividades', 'atividade'].includes(tela)) return filtroMateria === 'matematica' ? 'matematica' : 'portugues';
+  // Português e Matemática não têm aba própria: tudo isso acende "Brincar" (layout Clau, 09/12)
+  if (LB.materiaDe[tela] || ['brincar', 'portugues', 'matematica', 'ler', 'historia', 'atividades', 'atividade'].includes(tela)) return 'brincar';
   if (['premios', 'recompensas', 'colorir', 'colorir-item'].includes(tela)) return 'premios';
   return 'home';
 };

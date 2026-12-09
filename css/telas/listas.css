@@ -29,5 +29,11 @@
 .bloco-brincadeira:active{transform:translateY(5px);box-shadow:0 1px 0 rgba(0,0,0,.25)}
 .bloco-brincadeira.mercado{background:linear-gradient(180deg,#4FD18B,var(--cor-sucesso));box-shadow:0 6px 0 var(--cor-sucesso-3d)}
 
+/* Tela Brincar (layout Clau): título colorido de cada matéria e espaço entre os grupos */
+.titulo-secao{margin:4px 2px 10px;font-size:1.2em;font-weight:800}
+.titulo-secao.ler{color:var(--cor-ler)}
+.titulo-secao.brincar{color:var(--cor-brincar)}
+.secao-seguinte{margin-top:22px}
+
 /* Telas das matérias (Etapa B, 27/11): Matemática e Prêmios em 2 colunas (4 e 2 botões) */
 .grade-matematica,.grade-premios{grid-template-columns:repeat(2,1fr)}

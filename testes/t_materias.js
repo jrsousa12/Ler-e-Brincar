@@ -14,10 +14,10 @@ const { novaPagina, abrirApp } = require('./_navegador');
   const textos = sel => p.locator(sel).allInnerTexts();
   const aba = () => p.locator('.nav-inferior a.ativo').innerText();
 
-  // Início: 3 botões grandes e menu de baixo com as 4 abas
+  // Início: 3 botões grandes e menu de baixo
   const menu = (await textos('.grade-menu .bloco-menu')).join('|');
   ok(/Português/.test(menu) && /Matemática/.test(menu) && /Prêmios/.test(menu) && (await textos('.grade-menu .bloco-menu')).length === 3, 'início com Português, Matemática e Prêmios: ' + menu);
-  ok((await textos('.nav-inferior a')).map(t => t.replace(/\s+/g, ' ').trim()).join('|').replace(/[^\wÀ-ú|]/g, '') === 'Início|Português|Matemática|Prêmios|Ajustes', 'menu de baixo com as 5 abas (Ajustes abre a trava dos adultos)');
+  ok((await textos('.nav-inferior a')).map(t => t.replace(/\s+/g, ' ').trim()).join('|').replace(/[^\wÀ-ú|]/g, '') === 'Início|Brincar|Prêmios|Ajustes', 'menu de baixo com 4 abas (Ajustes abre a trava dos adultos)');
   ok(await p.locator('.card-missao').count() === 1, 'missão do dia continua no início');
 
   // Cada tela da matéria: botões na ordem combinada
@@ -30,8 +30,19 @@ const { novaPagina, abrirApp } = require('./_navegador');
     await p.evaluate(x => LB.app.irPara(x), t); await espera(150);
     const achou = (await textos('.container .bloco-brincadeira')).map(s => s.replace(/[✓\n]/g, ' ').trim());
     ok(nomes.every((n, i) => (achou[i] || '').includes(n)) && achou.length === nomes.length, t + ': ' + achou.join(', '));
-    ok((await aba()).includes(nomes === esperado.premios ? 'Prêmios' : t === 'portugues' ? 'Português' : 'Matemática'), t + ': aba de baixo acesa');
+    ok((await aba()).includes(nomes === esperado.premios ? 'Prêmios' : 'Brincar'), t + ': aba de baixo acesa');
   }
+
+  // Tela Brincar (layout Clau): os dois grupos juntos, com título colorido, e Português/Matemática continuam à parte
+  await p.evaluate(() => LB.app.irPara('brincar')); await espera(150);
+  const juntas = (await textos('.container .bloco-brincadeira')).map(s => s.replace(/[✓\n]/g, ' ').trim());
+  ok(juntas.length === esperado.portugues.length + esperado.matematica.length && [...esperado.portugues, ...esperado.matematica].every((n, i) => (juntas[i] || '').includes(n)), 'Brincar: Português e depois Matemática: ' + juntas.join(', '));
+  ok((await textos('.titulo-secao')).join('|').replace(/[^\wÀ-ú|]/g, '') === 'Português|Matemática', 'Brincar: títulos das duas matérias');
+  ok((await aba()).includes('Brincar') && await p.locator('.cabecalho-app .btn-voltar').count() === 1, 'Brincar: aba acesa e um só Voltar');
+  await p.click('.bloco-brincadeira:has-text("Pacotes de contas")'); await espera(150);
+  ok(await tela() === 'pacote', 'Brincar: abre a brincadeira');
+  await p.evaluate(() => LB.app.irPara('portugues')); await espera(150);
+  ok(await p.locator('.titulo-secao').count() === 0, 'tela Português sozinha não tem os títulos de seção');
 
   // Questões e Contas: lista só da matéria; Voltar leva à tela da matéria
   for (const [t, mat, botao] of [['portugues', 'lingua-portuguesa', 'Questões'], ['matematica', 'matematica', 'Contas']]) {
@@ -47,7 +58,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
   // Atividade aberta de fora (missão, onde parou): Voltar leva à lista da matéria dela
   await p.evaluate(() => { LB.app.irPara('home'); LB.app.abrirAtividade(LB.CONTEUDO.activities.find(a => a.materia === 'matematica')); });
   await espera(150);
-  ok((await aba()).includes('Matemática'), 'conta aberta acende a aba Matemática');
+  ok((await aba()).includes('Brincar'), 'conta aberta acende a aba Brincar');
   await p.click('.cabecalho-app .btn-voltar'); await espera(150);
   ok(await tela() === 'atividades' && await p.evaluate(() => LB.app.filtroMateria) === 'matematica', 'Voltar da conta leva à lista de Contas');
 

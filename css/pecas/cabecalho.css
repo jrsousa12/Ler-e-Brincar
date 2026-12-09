@@ -39,6 +39,5 @@
 @media (hover:hover){
   .nav-inferior a:hover{color:var(--cor-primaria);background:var(--cor-primaria-suave)}
 }
-.nav-inferior a:nth-child(2).ativo{color:var(--cor-ler-3d);background:var(--cor-ler-suave)}
-.nav-inferior a:nth-child(3).ativo{color:var(--cor-brincar-3d);background:var(--cor-brincar-suave)}
-.nav-inferior a:nth-child(4).ativo{color:var(--cor-selos-3d);background:var(--cor-selos-suave)}
+.nav-inferior a:nth-child(2).ativo{color:var(--cor-brincar-3d);background:var(--cor-brincar-suave)}
+.nav-inferior a:nth-child(3).ativo{color:var(--cor-selos-3d);background:var(--cor-selos-suave)}
