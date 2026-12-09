@@ -57,7 +57,8 @@
     "t_ditado": "testes/t_ditado.js",
     "t_letrafalta": "testes/t_letrafalta.js",
     "t_exportar_clau": "testes/t_exportar_clau.js",
-    "t_ortografia": "testes/t_ortografia.js"
+    "t_ortografia": "testes/t_ortografia.js",
+    "t_frase": "testes/t_frase.js"
   },
   "navegador": [
     "t_avisoerro",
@@ -81,7 +82,8 @@
     "t_grafico",
     "t_ditado",
     "t_letrafalta",
-    "t_ortografia"
+    "t_ortografia",
+    "t_frase"
   ],
   "limite_linhas": 300,
   "mapa": {
@@ -432,7 +434,8 @@
       "t_grafico",
       "t_ditado",
       "t_letrafalta",
-      "t_ortografia"
+      "t_ortografia",
+      "t_frase"
     ],
     "testes/t_rodada.js": [
       "t_rodada"
@@ -666,7 +669,8 @@
       "t_grafico",
       "t_ditado",
       "t_letrafalta",
-      "t_ortografia"
+      "t_ortografia",
+      "t_frase"
     ],
     "js/telas/materias.js": [
       "t_materias",
@@ -678,7 +682,8 @@
       "t_grafico",
       "t_ditado",
       "t_letrafalta",
-      "t_ortografia"
+      "t_ortografia",
+      "t_frase"
     ],
     "testes/t_materias.js": [
       "t_materias"
@@ -844,6 +849,21 @@
     ],
     "testes/t_ortografia.js": [
       "t_ortografia"
+    ],
+    "js/fraseregras.js": [
+      "t_frase"
+    ],
+    "js/telas/frase.js": [
+      "t_frase"
+    ],
+    "js/moldes/frase.js": [
+      "t_frase"
+    ],
+    "css/telas/frase.css": [
+      "t_frase"
+    ],
+    "testes/t_frase.js": [
+      "t_frase"
     ]
   }
 }

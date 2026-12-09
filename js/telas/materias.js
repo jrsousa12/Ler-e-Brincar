@@ -10,7 +10,8 @@ LB.materiaDe = {
   grafico: 'matematica',
   ditado: 'portugues',
   letrafalta: 'portugues',
-  ortografia: 'portugues'
+  ortografia: 'portugues',
+  frase: 'portugues'
 };
 
 // Telas de cada aba do menu de baixo (Início, Brincar, Prêmios) (para acender a aba certa)

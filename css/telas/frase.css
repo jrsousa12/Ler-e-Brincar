@@ -1,0 +1,10 @@
+/* Brincadeira "Monte a frase" (js/moldes/frase.js). Cores de base.css. */
+.figura-frase{text-align:center;cursor:pointer;margin:6px 0 4px}
+.figura-frase p{margin:2px 0 0;font-weight:700;color:var(--cor-texto)}
+.emoji-frase{font-size:4.2rem;line-height:1.1}
+.casas-frase{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:12px 0 18px}
+.casa-frase{min-width:64px;min-height:52px;padding:6px 12px;border:3px dashed var(--cor-borda-forte);border-radius:14px;background:var(--cor-card);color:var(--cor-texto-suave);font:inherit;font-size:1.4rem;font-weight:800;cursor:pointer}
+.casa-frase.cheia{border-style:solid;border-color:var(--cor-ler);color:var(--cor-texto)}
+.casas-frase.correto .casa-frase{border-color:var(--cor-sucesso);background:var(--cor-sucesso-bg)}
+.pecas-frase{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.pecas-frase .bloco-silaba{font-size:1.4rem;min-width:64px}
