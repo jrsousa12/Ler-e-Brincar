@@ -84,7 +84,14 @@ const { novaPagina, abrirApp } = require('./_navegador');
   ok(await estrelas() === e0 + 3, 'um pacote completo = 1 estrela; rodada = 3 estrelas: ' + (await estrelas() - e0));
   ok(await noCaderno() === c0 + 1, 'acertos de primeira não põem questão no caderno');
   ok(await p.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), 'sem rolagem para o lado no celular');
-  await p.click('.btn-proximo:has-text("Concluir")');
+  // Selo novo ou subida de nível abrem uma janela de festa ~900 ms depois do último acerto e cobrem o botão:
+  // tenta Concluir; se algo cobrir, fecha a janela (Oba!) e tenta de novo.
+  for (let t = 0; t < 8; t++) {
+    const fechou = await p.click('.btn-proximo:has-text("Concluir")', { timeout: 1500 }).then(() => true, () => false);
+    if (fechou) break;
+    if (await p.locator('.caixa-selo').count()) await p.click('.caixa-selo >> text=Oba!');
+    await p.waitForTimeout(400);
+  }
   ok(await p.evaluate(() => LB.app.tela === 'matematica' && LB.app.concluidos['pacote'] === true), 'concluir volta e marca feito');
 
   // Filtros da lista
