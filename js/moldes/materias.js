@@ -42,6 +42,9 @@ LB.moldes.materias = `
         <button type="button" class="bloco-brincadeira ler" @click="abrirFrase">
           <span class="bloco-emoji" aria-hidden="true">💬</span>Monte a frase<span v-if="concluidos['frase']" class="selo-feito">✓</span>
         </button>
+        <button type="button" class="bloco-brincadeira ler" @click="abrirRimas">
+          <span class="bloco-emoji" aria-hidden="true">🎵</span>Caça-rimas<span v-if="concluidos['rimas']" class="selo-feito">✓</span>
+        </button>
       </div>
     </div>
 

@@ -1,0 +1,9 @@
+/* Brincadeira "Caça-rimas" (js/moldes/rimas.js). Cores de base.css. */
+.alvo-rimas{text-align:center;cursor:pointer;margin:6px 0 14px}
+.alvo-rimas p{margin:2px 0 0;font-weight:700;color:var(--cor-texto)}
+.emoji-rimas{font-size:4.2rem;line-height:1.1}
+.alvo-rimas .palavra-rimas{font-size:2rem;font-weight:800;letter-spacing:.05em}
+.opcoes-rimas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:520px;margin:0 auto}
+.opcoes-rimas.quatro{grid-template-columns:repeat(2,minmax(0,1fr));max-width:360px}
+.opcoes-rimas .opcao-rimas{min-width:0;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:1.1rem;padding:10px 6px}
+.emoji-opcao-rimas{font-size:2.6rem;line-height:1.1}

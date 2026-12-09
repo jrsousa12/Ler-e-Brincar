@@ -11,7 +11,8 @@ LB.materiaDe = {
   ditado: 'portugues',
   letrafalta: 'portugues',
   ortografia: 'portugues',
-  frase: 'portugues'
+  frase: 'portugues',
+  rimas: 'portugues'
 };
 
 // Telas de cada aba do menu de baixo (Início, Brincar, Prêmios) (para acender a aba certa)

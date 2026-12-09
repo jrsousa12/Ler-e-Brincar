@@ -58,7 +58,8 @@
     "t_letrafalta": "testes/t_letrafalta.js",
     "t_exportar_clau": "testes/t_exportar_clau.js",
     "t_ortografia": "testes/t_ortografia.js",
-    "t_frase": "testes/t_frase.js"
+    "t_frase": "testes/t_frase.js",
+    "t_rimas": "testes/t_rimas.js"
   },
   "navegador": [
     "t_avisoerro",
@@ -83,7 +84,8 @@
     "t_ditado",
     "t_letrafalta",
     "t_ortografia",
-    "t_frase"
+    "t_frase",
+    "t_rimas"
   ],
   "limite_linhas": 300,
   "mapa": {
@@ -435,7 +437,8 @@
       "t_ditado",
       "t_letrafalta",
       "t_ortografia",
-      "t_frase"
+      "t_frase",
+      "t_rimas"
     ],
     "testes/t_rodada.js": [
       "t_rodada"
@@ -670,7 +673,8 @@
       "t_ditado",
       "t_letrafalta",
       "t_ortografia",
-      "t_frase"
+      "t_frase",
+      "t_rimas"
     ],
     "js/telas/materias.js": [
       "t_materias",
@@ -683,7 +687,8 @@
       "t_ditado",
       "t_letrafalta",
       "t_ortografia",
-      "t_frase"
+      "t_frase",
+      "t_rimas"
     ],
     "testes/t_materias.js": [
       "t_materias"
@@ -864,6 +869,21 @@
     ],
     "testes/t_frase.js": [
       "t_frase"
+    ],
+    "js/rimasregras.js": [
+      "t_rimas"
+    ],
+    "js/telas/rimas.js": [
+      "t_rimas"
+    ],
+    "js/moldes/rimas.js": [
+      "t_rimas"
+    ],
+    "css/telas/rimas.css": [
+      "t_rimas"
+    ],
+    "testes/t_rimas.js": [
+      "t_rimas"
     ]
   }
 }

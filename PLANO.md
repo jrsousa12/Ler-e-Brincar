@@ -18,7 +18,6 @@ Decisões: menu **por matéria**; estilo **o atual, mais caprichado**; expansão
 ### Fase 14 — Novas brincadeiras e motivação (escolhido pelo dono em 09/12)
 Regra: uma etapa por conversa, na ordem; cada brincadeira nasce pelo `build/nova-brincadeira.js` (kit de rodada, `niveis`, `LB.materiaDe`, teste próprio). Modelo: Sonnet, salvo onde diz Opus.
 - **Português** (prioridade: o que mais trava no 3º ano):
-  3. Caça-rimas: ouve uma palavra (voz) e toca nas figuras que rimam.
   4. Pontuação da frase: escolher `.` `?` `!` ouvindo a frase com entonação.
 - **Matemática**:
   5. Material dourado: montar o número com cubinhos, barras e placas (unidade, dezena, centena).
