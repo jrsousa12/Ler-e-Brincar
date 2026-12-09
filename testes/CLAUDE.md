@@ -24,3 +24,4 @@
 - `node testes/t_frase.js` (Monte a frase: palavras na ordem certa, as certas ficam; frases em `js/fraseregras.js`)
 - `node testes/t_rimas.js` (Caça-rimas: uma só opção rima, todas com figura; palavras em `js/rimasregras.js`)
 - `node testes/t_pontuacao.js` (Pontuação: . ? ! no fim da frase, opções por nível; frases em `js/pontuacaoregras.js`)
+- `node testes/t_dourado.js` (Material dourado: montar com placas, barras e cubinhos, 10 viram 1, ler os blocos; contas em `js/douradoregras.js`)

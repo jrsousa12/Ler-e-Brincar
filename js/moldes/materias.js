@@ -80,6 +80,9 @@ LB.moldes.materias = `
         <button type="button" class="bloco-brincadeira mercado" @click="abrirGrafico">
           <span class="bloco-emoji" aria-hidden="true">📊</span>Gráfico de barras<span v-if="concluidos['grafico']" class="selo-feito">✓</span>
         </button>
+        <button type="button" class="bloco-brincadeira mercado" @click="abrirDourado">
+          <span class="bloco-emoji" aria-hidden="true">🧱</span>Material dourado<span v-if="concluidos['dourado']" class="selo-feito">✓</span>
+        </button>
       </div>
     </div>
 

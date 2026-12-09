@@ -60,7 +60,8 @@
     "t_ortografia": "testes/t_ortografia.js",
     "t_frase": "testes/t_frase.js",
     "t_rimas": "testes/t_rimas.js",
-    "t_pontuacao": "testes/t_pontuacao.js"
+    "t_pontuacao": "testes/t_pontuacao.js",
+    "t_dourado": "testes/t_dourado.js"
   },
   "navegador": [
     "t_avisoerro",
@@ -87,7 +88,8 @@
     "t_ortografia",
     "t_frase",
     "t_rimas",
-    "t_pontuacao"
+    "t_pontuacao",
+    "t_dourado"
   ],
   "limite_linhas": 300,
   "mapa": {
@@ -441,7 +443,8 @@
       "t_ortografia",
       "t_frase",
       "t_rimas",
-      "t_pontuacao"
+      "t_pontuacao",
+      "t_dourado"
     ],
     "testes/t_rodada.js": [
       "t_rodada"
@@ -678,7 +681,8 @@
       "t_ortografia",
       "t_frase",
       "t_rimas",
-      "t_pontuacao"
+      "t_pontuacao",
+      "t_dourado"
     ],
     "js/telas/materias.js": [
       "t_materias",
@@ -693,7 +697,8 @@
       "t_ortografia",
       "t_frase",
       "t_rimas",
-      "t_pontuacao"
+      "t_pontuacao",
+      "t_dourado"
     ],
     "testes/t_materias.js": [
       "t_materias"
@@ -904,6 +909,21 @@
     ],
     "testes/t_pontuacao.js": [
       "t_pontuacao"
+    ],
+    "js/douradoregras.js": [
+      "t_dourado"
+    ],
+    "js/telas/dourado.js": [
+      "t_dourado"
+    ],
+    "js/moldes/dourado.js": [
+      "t_dourado"
+    ],
+    "css/telas/dourado.css": [
+      "t_dourado"
+    ],
+    "testes/t_dourado.js": [
+      "t_dourado"
     ]
   }
 }

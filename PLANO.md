@@ -18,7 +18,6 @@ Decisões: menu **por matéria**; estilo **o atual, mais caprichado**; expansão
 ### Fase 14 — Novas brincadeiras e motivação (escolhido pelo dono em 09/12)
 Regra: uma etapa por conversa, na ordem; cada brincadeira nasce pelo `build/nova-brincadeira.js` (kit de rodada, `niveis`, `LB.materiaDe`, teste próprio). Modelo: Sonnet, salvo onde diz Opus.
 - **Matemática**:
-  5. Material dourado: montar o número com cubinhos, barras e placas (unidade, dezena, centena).
   6. Metade e terço (pizza/chocolate): repartir em partes iguais, primeira ideia de fração (EF03MA09).
   7. Reta numérica: antes/depois e pulos na reta (completa o Trem, sem repetir; ver `trem.js`).
   8. Par ou ímpar: formar pares com objetos e ver se sobra um.
