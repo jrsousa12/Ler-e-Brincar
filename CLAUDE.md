@@ -10,6 +10,7 @@ Este projeto prioriza a economia de contexto e tokens. Estas diretrizes são de 
 - **Stack**: PWA estático com Vue 3 + Dexie (IndexedDB), cópia local em `vendor/`, sem npm, sem backend/login/anúncios. Publicado no GitHub Pages.
 - **Usuária**: uma criança de 8 anos, em casa, com dificuldade em LP e Matemática (BNCC 2º/3º ano).
 - **Comandos úteis** (detalhes dos motores: `build/CLAUDE.md`; lista dos testes: `testes/CLAUDE.md`):
+  - **Publicar** (dono, 09/12): ao terminar e com testes OK, sempre mesclar no `main` e enviar, sem perguntar.
   - **Antes de cada commit**: `node build/tudo.js` (`--mudados` só o ligado ao que mudou; `--rapido` sem navegador).
   - Conteúdo: `node build/validar.js` sempre que mexer em `conteudo/`; avisos `node build/conferir.js`; ver ou alterar um item `node build/item.js lp-037` (nunca ler nem dar `grep` em `conteudo/`); catálogo `node build/catalogo.js` (consultar antes de criar; nunca editar à mão).
   - Criar conteúdo (nunca à mão): pedir a outra IA `build/pedir.js` → importar `build/importar-lp.js`/`importar-mat.js` → gerar `build/gerar-<mat|lp|historia|ordem|silabas>.js` → ajustar `build/ajustar-<lp|mat|historia|enunciado>.js`.
