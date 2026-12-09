@@ -250,20 +250,20 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/moldes/ajustes.js` | 71 | Molde (HTML do Vue): Ajustes (aparece embaixo da Área do responsável). |
 | `js/moldes/atividades.js` | 36 | Molde (HTML do Vue): Telas "Atividades" (lista de Questões ou Contas, conforme filtroMateria) e "Atividade" (resolver). |
 | `js/moldes/backup.js` | 25 | Molde (HTML do Vue): Cópia de segurança e instalação (embaixo dos Ajustes, na Área do responsável). |
-| `js/moldes/cabecalho.js` | 14 | Molde (HTML do Vue): Cabeçalho do topo — "← Voltar" (levado para cá pelas telas) + título da tela, estrelas e ⚙️ dos adultos. |
+| `js/moldes/cabecalho.js` | 10 | Molde (HTML do Vue): Cabeçalho do topo — "← Voltar" (levado para cá pelas telas) + título da tela (estrelas na Missão; Ajustes na barra de baixo). |
 | `js/moldes/colorir.js` | 38 | Molde (HTML do Vue): Telas "Colorir" (lista) e desenho para pintar. |
 | `js/moldes/confirmar.js` | 14 | Molde (HTML do Vue): caixa de confirmação própria (js/telas/confirmar.js). |
 | `js/moldes/ditado.js` | 36 | Molde (HTML do Vue): Brincadeira "Ditado" (ouvir a palavra e montar com letras). |
 | `js/moldes/formas.js` | 32 | Molde (HTML do Vue): Brincadeira "Formas". Criado por build/nova-brincadeira.js. |
 | `js/moldes/grafico.js` | 29 | Molde (HTML do Vue): Brincadeira "Gráfico de barras". Criado por build/nova-brincadeira.js. |
 | `js/moldes/historias.js` | 45 | Molde (HTML do Vue): Telas "Ler" (lista) e "História" (leitura e perguntas). |
-| `js/moldes/inicio.js` | 24 | Molde (HTML do Vue): Tela inicial — mascote com balão, missão do dia em destaque e 3 botões grandes (Português, Matemática, Prêmios). |
+| `js/moldes/inicio.js` | 30 | Molde (HTML do Vue): Tela inicial — mascote com balão, missão do dia em destaque e 3 botões grandes (Português, Matemática, Prêmios). |
 | `js/moldes/letrafalta.js` | 35 | Molde (HTML do Vue): Brincadeira "Letra que falta" (escolher a letra que completa a palavra). |
 | `js/moldes/materias.js` | 80 | Molde (HTML do Vue): telas "Português", "Matemática" e "Prêmios" (comportamento em js/telas/materias.js). |
 | `js/moldes/memoria.js` | 26 | Molde (HTML do Vue): Brincadeira "Memória" (par figura + palavra). |
 | `js/moldes/mercado.js` | 54 | Molde (HTML do Vue): Brincadeira "Mercadinho" (pagar certinho e calcular o troco). |
 | `js/moldes/missao.js` | 25 | Molde (HTML do Vue): Missão do dia — trilha de 8 passos e o próximo passo. |
-| `js/moldes/navegacao.js` | 11 | Molde (HTML do Vue): Barra de navegação de baixo. |
+| `js/moldes/navegacao.js` | 12 | Molde (HTML do Vue): Barra de navegação de baixo. |
 | `js/moldes/ordem.js` | 41 | Molde (HTML do Vue): Brincadeira "Ordem dos Fatos" (comportamento em js/telas/ordem.js). |
 | `js/moldes/pacote.js` | 33 | Molde (HTML do Vue): Brincadeira "Pacotes de contas". Criado por build/nova-brincadeira.js. |
 | `js/moldes/portao.js` | 16 | Molde (HTML do Vue): Trava dos adultos — uma conta de multiplicar. |

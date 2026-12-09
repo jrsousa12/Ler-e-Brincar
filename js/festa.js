@@ -46,9 +46,9 @@
     setTimeout(() => caixa.remove(), 2600);
   }
 
-  // Estrelinha sai do botão tocado (ou do meio da tela) e voa até o contador do topo.
+  // Estrelinha sai do botão tocado (ou do meio da tela) e voa até o contador de estrelas (Início) ou o ícone dos Prêmios.
   function estrelaVoando() {
-    const alvo = document.querySelector('.contador-estrelas');
+    const alvo = document.querySelector('.contador-estrelas') || document.querySelector('.nav-inferior a:nth-child(4) .icone');
     if (LB.festa.config.reduzirMovimento || !alvo || !document.body.animate) return;
     const foco = document.activeElement && document.activeElement.closest && document.activeElement.closest('.opcao');
     const a = foco ? foco.getBoundingClientRect() : { left: innerWidth / 2, top: innerHeight / 2, width: 0, height: 0 };

@@ -8,12 +8,18 @@ LB.moldes.inicio = `
         <div class="balao-mascote">{{ fraseMascote }}</div>
       </div>
       <div class="card card-missao" @click="abrirMissao" tabindex="0">
-        <div class="missao-icone">{{ missaoCompleta ? '🏅' : '🚀' }}</div>
-        <div class="card-titulo">{{ missaoCompleta ? 'Missão completa!' : 'Missão do dia' }}</div>
+        <div class="card-titulo">{{ missaoCompleta ? '🏅 Missão completa!' : '🎯 Missão do dia' }}</div>
         <div class="mini-trilha">
           <span v-for="(p, i) in passosMissao" :key="i" :class="{feito: p.feito}">{{ p.feito ? '✓' : p.emoji }}</span>
         </div>
-        <div class="btn-primario btn-gigante" v-if="!missaoCompleta">{{ passosFeitos ? '▶ Continuar' : '▶ Começar' }}</div>
+        <div class="meta-dia"><span>Meta do dia: <b>{{ passosFeitos }} de {{ passosMissao.length }}</b> passos</span>
+          <span class="contador-estrelas">⭐ {{ estrelas }}</span></div>
+        <div class="barra-meta" aria-hidden="true"><i :style="{ width: (passosMissao.length ? passosFeitos / passosMissao.length * 100 : 0) + '%' }"></i></div>
+        <div class="btn-primario btn-comecar" v-if="!missaoCompleta">{{ passosFeitos ? '▶ Continuar' : '▶ Começar' }}</div>
+      </div>
+      <div class="card card-caderno" v-if="noCaderno > 0" @click="abrirMissao" tabindex="0">
+        <div class="card-titulo">📒 Revisão dos erros</div>
+        <p>{{ noCaderno === 1 ? '1 questão' : noCaderno + ' questões' }} para rever. Elas voltam na missão até você acertar 2 vezes seguidas.</p>
       </div>
       <div class="grade-menu">
         <button class="bloco-menu ler" @click="irPara('portugues')"><span>📝</span>Português</button>

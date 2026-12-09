@@ -17,7 +17,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
   // Início: 3 botões grandes e menu de baixo com as 4 abas
   const menu = (await textos('.grade-menu .bloco-menu')).join('|');
   ok(/Português/.test(menu) && /Matemática/.test(menu) && /Prêmios/.test(menu) && (await textos('.grade-menu .bloco-menu')).length === 3, 'início com Português, Matemática e Prêmios: ' + menu);
-  ok((await textos('.nav-inferior a')).map(t => t.replace(/\s+/g, ' ').trim()).join('|').replace(/[^\wÀ-ú|]/g, '') === 'Início|Português|Matemática|Prêmios', 'menu de baixo com as 4 abas');
+  ok((await textos('.nav-inferior a')).map(t => t.replace(/\s+/g, ' ').trim()).join('|').replace(/[^\wÀ-ú|]/g, '') === 'Início|Português|Matemática|Prêmios|Ajustes', 'menu de baixo com as 5 abas (Ajustes abre a trava dos adultos)');
   ok(await p.locator('.card-missao').count() === 1, 'missão do dia continua no início');
 
   // Cada tela da matéria: botões na ordem combinada

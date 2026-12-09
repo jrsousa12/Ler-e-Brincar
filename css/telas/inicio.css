@@ -1,10 +1,20 @@
-/* Tela Início: cartão da missão em destaque e os 4 blocos coloridos (Ler, Brincar, Colorir, Selos). */
+/* Tela Início: cartão da missão (meta do dia, estrelas), cartão do caderno e os blocos coloridos (Ler, Brincar, Colorir, Selos). */
 .card-missao{
   text-align:center;
   background:linear-gradient(135deg,#FFFBEB 0%,#FEF3C7 100%);
   color:#1E2D3D;   /* borda e sombra: as do cartão comum (a amarela antiga nunca aparecia) */
 }
-.card-missao .card-titulo{font-size:1.5em;font-weight:800;color:var(--cor-primaria-escura)}
+.card-missao .card-titulo{font-size:1.25em;font-weight:800;color:var(--cor-primaria-escura)}
+.card-missao{text-align:left}
+.card-missao .mini-trilha{justify-content:flex-start}
+.meta-dia{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:.95em;margin:4px 0 6px}
+.barra-meta{height:12px;border-radius:99px;background:var(--cor-primaria-suave);overflow:hidden;margin-bottom:12px}
+.barra-meta i{display:block;height:100%;background:var(--cor-sucesso);border-radius:99px;transition:width .4s ease}
+.btn-comecar{display:block;text-align:center;padding:12px;font-size:1.1em;border-radius:var(--radius-pill);margin-top:4px}
+.contador-estrelas{display:inline-flex;align-items:center;gap:4px;background:#FFF7D6;color:#8A5A00;border-radius:var(--radius-pill);padding:3px 10px;font-weight:800;white-space:nowrap}
+.card-caderno{background:#FFF7D6;border-left-color:#F2D675;cursor:pointer}
+.card-caderno .card-titulo{font-weight:800}
+.card-caderno p{margin:4px 0 0;color:#8A6D00}
 .mini-trilha{display:flex;justify-content:center;gap:4px;flex-wrap:wrap;margin:10px 0}
 .mini-trilha span{
   width:36px;height:36px;border-radius:50%;background:#fff;display:inline-flex;

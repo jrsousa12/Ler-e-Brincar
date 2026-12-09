@@ -23,6 +23,9 @@
   .tela-inicio{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:stretch}
   .tela-inicio .mascote-saudacao{grid-column:1 / -1;margin-bottom:0}
   .tela-inicio .card-missao{margin:0;display:flex;flex-direction:column;justify-content:center}
+  .tela-inicio .card-missao{grid-column:1}
+  .tela-inicio .card-caderno{grid-column:1;margin:0}
+  .tela-inicio .grade-menu{grid-column:2;grid-row:2 / span 2}
   .tela-inicio .grade-menu{align-content:stretch}
 
   /* História: figura mais baixa, para o texto aparecer logo */
@@ -44,7 +47,6 @@
   body{padding-bottom:16px;padding-left:calc(92px + env(safe-area-inset-left,0px))}
   .cabecalho-app{position:static;padding:8px 18px 10px}
   .cabecalho-app h1{font-size:1.2em}
-  .contador-estrelas{padding:5px 12px}
   .nav-inferior{top:0;right:auto;width:calc(92px + env(safe-area-inset-left,0px));
     flex-direction:column;justify-content:center;gap:4px;
     padding:8px 6px 8px calc(6px + env(safe-area-inset-left,0px));

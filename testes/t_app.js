@@ -92,7 +92,7 @@ const pasta = process.env.CAPTURAS || '';   // se definido, salva capturas de te
   await p.click('.bloco-brincadeira:has-text("Meus selos")');
   ok((await p.locator('.selo').count()) > 0, 'tela de conquistas mostra os selos');
   // Portão dos adultos abre pelo ⚙️
-  await p.click('button[title=Ajustes]');
+  await p.click('.nav-ajustes');
   ok(await p.locator('.portao-parental').isVisible(), 'portão dos adultos abre');
   await p.fill('.campo-portao', '1');
   await p.click('.portao-parental .btn-primario');
