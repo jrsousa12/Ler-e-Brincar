@@ -133,7 +133,8 @@ const pasta = process.env.CAPTURAS || '';   // se definido, salva capturas de te
   ok(await p.evaluate(() => document.documentElement.classList.contains('reduzir-movimento') && LB.festa.config.reduzirMovimento), 'reduzir movimento liga a classe e tira o confete');
   await p.evaluate(() => { document.querySelectorAll('.confete').forEach(c => c.remove()); LB.festa.acerto(false); });
   ok(await p.locator('.confete').count() === 0, 'sem confete com movimento reduzido');
-  // Cor do app: Creme troca o fundo e fica guardada; Azul volta
+  // Cor do app: Clau é a padrão (09/12); Creme troca o fundo e fica guardada; Azul volta
+  ok(await p.evaluate(() => document.documentElement.classList.contains('tema-clau') && LB.app.ajustes.tema === 'clau'), 'cor Clau é a padrão');
   await p.click('button.filtro:has-text("Creme")');
   ok(await p.evaluate(() => document.documentElement.classList.contains('tema-creme') && LB.app.ajustes.tema === 'creme'
     && getComputedStyle(document.body).backgroundColor === 'rgb(255, 248, 238)'), 'cor Creme troca o fundo');
