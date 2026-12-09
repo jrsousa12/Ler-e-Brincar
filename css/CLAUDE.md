@@ -13,4 +13,4 @@
 - Fontes ficam em `vendor/fontes/` (robô do GitHub baixa); nunca usar Google Fonts pela internet.
 - Arquivo CSS novo: incluir no `index.html` e no `sw.js` (`ARQUIVOS`) e subir `VERSAO`. Brincadeira nova (`build/nova-brincadeira.js`) já cria `css/telas/<id>.css` e liga tudo.
 - Tablet: ajustes de tela larga só em `css/tablet.css`; conferir com `node build/capturas.js tablet` (fotos em `build/previas/`).
-- Modo escuro: ajustes em `css/escuro.css`. Fundo claro fixo (`#fff`, `-suave` novo) ou texto em cor `-3d` precisa do par lá; conferir com `node build/capturas.js escuro`.
+- Modo escuro: classe `html.escuro` (Ajustes: Automático/Claro/Escuro; nunca `@media prefers-color-scheme`); ajustes em `css/escuro.css`, temas usam `:not(.escuro)`. Fundo claro fixo (`#fff`, `-suave` novo) ou texto em cor `-3d` precisa do par lá; conferir com `node build/capturas.js escuro`.

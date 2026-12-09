@@ -54,8 +54,19 @@ LB.usarAjustes = function (ctx) {
     ctx.irPara('home');
   }
 
+  // Modo claro/escuro: 'auto' segue o aparelho (e acompanha se ele trocar), ou fixo 'claro'/'escuro'
+  const midiaEscura = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+  function aplicarModoCor() {
+    const modo = ctx.ajustes.value.modoCor || 'auto';
+    const escuro = modo === 'escuro' || (modo === 'auto' && !!(midiaEscura && midiaEscura.matches));
+    document.documentElement.classList.toggle('escuro', escuro);
+    return escuro;
+  }
+  if (midiaEscura && midiaEscura.addEventListener) midiaEscura.addEventListener('change', aplicarModoCor);
+
   // Aplica os ajustes na página inteira
   watch(ctx.ajustes, (v) => {
+    const escuro = aplicarModoCor();
     const html = document.documentElement;
     html.classList.toggle('fonte-dislexia', v.dislexia);
     html.classList.remove('tamanho-pequeno', 'tamanho-medio', 'tamanho-grande');
@@ -64,7 +75,7 @@ LB.usarAjustes = function (ctx) {
     html.classList.toggle('tema-creme', v.tema === 'creme');
     html.classList.toggle('tema-clau', v.tema === 'clau');
     const meta = document.querySelector('meta[name=theme-color]');
-    if (meta) meta.content = { creme: '#7C3AED', clau: '#2C3B6E' }[v.tema] || '#2B8BE6';   // sem tema escolhido: Clau (padrão desde 09/12) vem do AJUSTES_PADRAO
+    if (meta) meta.content = escuro ? '#121B26' : { creme: '#7C3AED', clau: '#2C3B6E' }[v.tema] || '#2B8BE6';   // sem tema escolhido: Clau (padrão desde 09/12) vem do AJUSTES_PADRAO
     LB.festa.config = { vibrar: v.vibrar !== false, reduzirMovimento: !!v.reduzirMovimento };
   }, { deep: true, immediate: true });
 

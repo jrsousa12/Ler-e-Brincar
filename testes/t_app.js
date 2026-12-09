@@ -146,6 +146,16 @@ const pasta = process.env.CAPTURAS || '';   // se definido, salva capturas de te
   await foto('8-clau');
   await p.click('button.filtro:has-text("Azul")');
   ok(await p.evaluate(() => !document.documentElement.classList.contains('tema-creme') && !document.documentElement.classList.contains('tema-clau')), 'cor Azul volta');
+  // Claro ou escuro (09/12): Escuro liga html.escuro mesmo com o aparelho claro; Claro desliga; Automático segue o aparelho
+  await p.click('button.filtro:has-text("Clau")');
+  await p.click('button.filtro:has-text("Escuro")');
+  ok(await p.evaluate(() => document.documentElement.classList.contains('escuro') && LB.app.ajustes.modoCor === 'escuro'
+    && getComputedStyle(document.body).backgroundColor === 'rgb(18, 27, 38)'), 'modo Escuro escurece o fundo (cor Clau fica por baixo)');
+  await p.click('button.filtro:has-text("Claro")');
+  ok(await p.evaluate(() => !document.documentElement.classList.contains('escuro')
+    && getComputedStyle(document.body).backgroundColor === 'rgb(251, 246, 236)'), 'modo Claro volta a cor Clau');
+  await p.click('button.filtro:has-text("Automático")');
+  ok(await p.evaluate(() => LB.app.ajustes.modoCor === 'auto' && document.documentElement.classList.contains('escuro') === matchMedia('(prefers-color-scheme: dark)').matches), 'Automático segue o aparelho');
   await p.evaluate(() => window.dispatchEvent(new Event('lb-versao-nova')));
   ok(await p.locator('.aviso-versao').isVisible(), 'aviso de versão nova aparece');
 

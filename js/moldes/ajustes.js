@@ -55,6 +55,15 @@ LB.moldes.ajustes = `
         </div>
       </div>
       <div class="card sem-clique">
+        <div class="card-titulo">🌗 Claro ou escuro</div>
+        <div class="filtros" style="margin-top:10px;margin-bottom:0">
+          <button class="filtro" :class="{ativo: (ajustes.modoCor || 'auto') === 'auto'}" @click="ajustes.modoCor = 'auto'">📱 Automático</button>
+          <button class="filtro" :class="{ativo: ajustes.modoCor === 'claro'}" @click="ajustes.modoCor = 'claro'">☀️ Claro</button>
+          <button class="filtro" :class="{ativo: ajustes.modoCor === 'escuro'}" @click="ajustes.modoCor = 'escuro'">🌙 Escuro</button>
+        </div>
+        <div class="card-meta" style="margin-top:8px">Automático segue o aparelho. A cor do app vale no modo claro.</div>
+      </div>
+      <div class="card sem-clique">
         <div class="card-titulo">Tamanho do texto</div>
         <div class="filtros" style="margin-top:10px;margin-bottom:0">
           <button class="filtro" :class="{ativo: ajustes.tamanho === 'pequeno'}" @click="mudarTamanho('pequeno')">Pequeno</button>
