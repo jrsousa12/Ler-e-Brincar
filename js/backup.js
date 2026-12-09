@@ -6,11 +6,27 @@
   const VERSAO = 1;
   const CAMPOS = ['estrelas', 'concluidos', 'ajustes', 'missao', 'diasMissao', 'caderno', 'selosVistos'];
 
+  // Resumo por habilidade BNCC (para levar o histórico ao app unido com o "Estude com a Clau"; ver FUSAO.md).
+  // { EF02MA05: { respostas, primeiras, acertosPrimeira, nivel } }; só informativo: ler() não usa.
+  function resumoBNCC(estado, tentativas) {
+    const r = {};
+    const de = h => (r[h] = r[h] || { respostas: 0, primeiras: 0, acertosPrimeira: 0, nivel: null });
+    (tentativas || []).forEach(t => {
+      if (!t || !/^EF\d{2}[A-Z]{2}\d{2}$/.test(t.habilidade || '')) return;
+      const h = de(t.habilidade);
+      h.respostas++;
+      if ((t.tentativa || 1) === 1) { h.primeiras++; if (t.acertou) h.acertosPrimeira++; }
+    });
+    const niv = (estado && estado.caderno && estado.caderno.niv) || {};
+    Object.keys(niv).forEach(k => { if (/^EF\d{2}[A-Z]{2}\d{2}$/.test(k) && niv[k]) de(k).nivel = niv[k].n || 1; });
+    return r;
+  }
+
   function gerar(estado, tentativas, agora) {
     const est = {};
     CAMPOS.forEach(c => { if (estado[c] !== undefined) est[c] = estado[c]; });
     return JSON.stringify({ app: MARCA, versao: VERSAO, data: agora || new Date().toISOString(),
-      estado: est, tentativas: tentativas || [] });
+      estado: est, tentativas: tentativas || [], resumoBNCC: resumoBNCC(estado, tentativas) });
   }
 
   // Devolve { ok, estado, tentativas, data } ou { ok: false, erro } com a frase para o adulto.
@@ -41,5 +57,5 @@
 
   const nomeArquivo = (agora) => 'ler-e-brincar-copia-' + (agora || new Date().toISOString()).slice(0, 10) + '.json';
 
-  LB.backup = { gerar, ler, lembrete, nomeArquivo, CAMPOS };
+  LB.backup = { gerar, ler, lembrete, nomeArquivo, resumoBNCC, CAMPOS };
 })();

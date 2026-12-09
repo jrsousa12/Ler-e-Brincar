@@ -17,4 +17,4 @@ Decisões: menu **por matéria**; estilo **o atual, mais caprichado**; expansão
 
 ### Depois (ideias, não aprovadas)
 - Ver se Pacotes de contas viram formato de LP após o teste em `NOTAS.md`.
-- Juntar com o app irmão "Estude com a Clau" (repositório Projeto-5-ano): **adiado pelo dono em 09/12**; não sugerir até ele pedir.
+- Juntar com o app irmão "Estude com a Clau" (repositório Projeto-5-ano): **adiado pelo dono em 09/12**; não sugerir até ele pedir. Preparação feita: mapa em `FUSAO.md`.

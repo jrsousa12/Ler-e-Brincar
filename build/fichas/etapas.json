@@ -55,7 +55,8 @@
     "t_formas": "testes/t_formas.js",
     "t_grafico": "testes/t_grafico.js",
     "t_ditado": "testes/t_ditado.js",
-    "t_letrafalta": "testes/t_letrafalta.js"
+    "t_letrafalta": "testes/t_letrafalta.js",
+    "t_exportar_clau": "testes/t_exportar_clau.js"
   },
   "navegador": [
     "t_avisoerro",
@@ -124,12 +125,14 @@
       "t_sorteio",
       "t_app",
       "t_silabas",
-      "t_gerar_silabas"
+      "t_gerar_silabas",
+      "t_exportar_clau"
     ],
     "js/respostas.js": [
       "t_conteudo",
       "t_app",
-      "t_ajustar_mat"
+      "t_ajustar_mat",
+      "t_exportar_clau"
     ],
     "js/sorteio.js": [
       "t_sorteio",
@@ -801,7 +804,8 @@
     "js/nomeshab.js": [
       "t_nivel",
       "t_pacote",
-      "t_ampliar"
+      "t_ampliar",
+      "t_exportar_clau"
     ],
     "testes/t_nivel.js": [
       "t_nivel"
@@ -817,6 +821,9 @@
     ],
     "build/roteiros/lote-lingua.md": [
       "t_ampliar"
+    ],
+    "build/exportar-clau.js": [
+      "t_exportar_clau"
     ]
   }
 }

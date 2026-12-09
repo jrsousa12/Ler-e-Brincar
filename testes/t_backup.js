@@ -18,6 +18,13 @@ ok(r.ok, 'cópia gerada é lida de volta');
 ok(r.estado.estrelas === 12 && r.estado.concluidos['lp-001'] && r.estado.diasMissao[0] === '2026-11-19', 'estado volta igual');
 ok(r.estado.lixo === undefined, 'campo estranho fica de fora');
 ok(r.tentativas.length === 1 && r.tentativas[0].id === 'lp-001', 'respostas voltam');
+// Resumo por habilidade BNCC (para a fusão com o "Estude com a Clau"): conta respostas e acertos de 1ª, com o nível
+const res = B.resumoBNCC({ caderno: { niv: { EF02MA05: { n: 3, u: 'CC' }, 'jogo:trem': { n: 2 } } } }, [
+  { habilidade: 'EF02MA05', acertou: true, tentativa: 1 }, { habilidade: 'EF02MA05', acertou: false, tentativa: 1 },
+  { habilidade: 'EF02MA05', acertou: true, tentativa: 2 }, { habilidade: 'EF03LP04', acertou: true }, { id: 'sem-hab' }]);
+ok(res.EF02MA05.respostas === 3 && res.EF02MA05.primeiras === 2 && res.EF02MA05.acertosPrimeira === 1 && res.EF02MA05.nivel === 3, 'resumo BNCC conta certo');
+ok(res.EF03LP04.acertosPrimeira === 1 && res.EF03LP04.nivel === null && !res['jogo:trem'] && Object.keys(res).length === 2, 'resumo BNCC só com códigos da BNCC');
+ok(JSON.parse(texto).resumoBNCC && B.ler(B.gerar(estado, tent)).ok, 'cópia leva o resumo e continua sendo lida');
 ok(r.data === '2026-11-19T12:00:00Z', 'data da cópia');
 ok(B.nomeArquivo('2026-11-19T12:00:00Z') === 'ler-e-brincar-copia-2026-11-19.json', 'nome do arquivo com a data');
 
