@@ -37,12 +37,21 @@
   html.tema-clau .card{border:0;border-left:8px solid var(--cor-primaria);box-shadow:var(--sombra-1)}
   html.tema-clau .card:active,html.tema-clau .card.sem-clique:active{box-shadow:var(--sombra-1)}
   html.tema-clau .card-missao{background:#fff;border-left-color:var(--cor-selos)}
-  /* Blocos das matérias e das brincadeiras: cor chapada e sombra 3D escura */
-  html.tema-clau .bloco-menu,html.tema-clau .bloco-brincadeira{text-shadow:none}
-  html.tema-clau .bloco-menu.ler,html.tema-clau .bloco-brincadeira.ler{background:var(--cor-ler);box-shadow:0 5px 0 var(--cor-ler-3d)}
-  html.tema-clau .bloco-menu.brincar,html.tema-clau .bloco-brincadeira.brincar{background:var(--cor-brincar);box-shadow:0 5px 0 var(--cor-brincar-3d)}
-  html.tema-clau .bloco-menu.colorir,html.tema-clau .bloco-brincadeira.colorir{background:var(--cor-colorir);box-shadow:0 5px 0 var(--cor-colorir-3d)}
-  html.tema-clau .bloco-menu.selos{background:var(--cor-selos);color:#2C3B6E;box-shadow:0 5px 0 var(--cor-selos-3d)}
+  /* Etapa 1 do layout Clau (09/12): blocos compactos e chapados, emoji pequeno ao lado do texto, sem círculo branco e sem degradê */
+  html.tema-clau .grade-brincadeiras{grid-template-columns:repeat(2,1fr);gap:10px}
+  html.tema-clau .bloco-menu,html.tema-clau .bloco-brincadeira{
+    display:block;padding:20px 10px;border-radius:14px;font-size:1.05em;line-height:1.25;text-align:center;
+  }
+  html.tema-clau .bloco-menu span,html.tema-clau .bloco-emoji{
+    display:inline;width:auto;height:auto;border-radius:0;background:none;box-shadow:none;font-size:1.25em;margin-right:6px;
+  }
+  html.tema-clau .bloco-menu.ler,html.tema-clau .bloco-brincadeira.ler{background:var(--cor-ler);box-shadow:0 4px 0 var(--cor-ler-3d)}
+  html.tema-clau .bloco-menu.brincar,html.tema-clau .bloco-brincadeira.brincar{background:var(--cor-brincar);box-shadow:0 4px 0 var(--cor-brincar-3d)}
+  html.tema-clau .bloco-menu.colorir,html.tema-clau .bloco-brincadeira.colorir{background:var(--cor-colorir);box-shadow:0 4px 0 var(--cor-colorir-3d)}
+  html.tema-clau .bloco-menu.selos{background:var(--cor-selos);color:#2C3B6E;box-shadow:0 4px 0 var(--cor-selos-3d)}
+  html.tema-clau .bloco-brincadeira.mercado{background:var(--cor-sucesso);box-shadow:0 4px 0 var(--cor-sucesso-3d)}
+  html.tema-clau .bloco-menu:active,html.tema-clau .bloco-brincadeira:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.25)}
+  html.tema-clau .selo-feito{top:6px;right:6px;width:22px;height:22px;font-size:.75rem}
   /* Barra de baixo branca e reta; o item escolhido ganha fundo azul-claro, sem pular */
   html.tema-clau .nav-inferior{border-radius:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
   html.tema-clau .nav-inferior a.ativo{transform:none;box-shadow:none}
