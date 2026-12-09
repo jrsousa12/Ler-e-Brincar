@@ -1,0 +1,11 @@
+/* Brincadeira "Metade e terço" (js/moldes/metade.js; desenho em js/metadedesenho.js). Cores de base.css. */
+.enunciado-metade{text-align:center;font-size:1.4rem;font-weight:800;line-height:1.3;margin:8px 0 12px;color:var(--cor-texto)}
+.opcoes-metade{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:12px}
+.opcoes-metade .bloco-silaba{min-width:84px;font-size:1.5rem}
+.figuras-metade .opcao-figura-metade{min-width:0;width:30%;max-width:150px;padding:6px}
+.svg-metade{display:block;width:100%;height:auto}
+.figura-metade{width:min(220px,60vw);margin:0 auto}
+.objetos-metade{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;font-size:2.2rem;max-width:420px;margin:0 auto}
+.grupos-metade{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.grupo-metade{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1px;font-size:1.35rem;padding:4px 8px;border:2px dashed var(--cor-borda-forte);border-radius:14px;background:var(--cor-card);max-width:118px}
+.amigo-metade{width:100%;text-align:center;font-size:1.6rem}
