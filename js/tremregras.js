@@ -33,10 +33,11 @@ LB.tremRegras = (function () {
   const nivel3 = () => trem(3, 10, [sortearEntre(0, VAGOES - 1)]);
   const nivel4 = passo => trem(4, passo || unico([2, 5, 10]), unico(PARES_VAZIOS));
 
-  // Rodada de 5 trens, do fácil ao difícil: níveis 1, 2, 3 e dois do nível 4 (com passos diferentes).
-  function sortearRodada() {
-    const [a, b] = embaralhar([2, 5, 10]);
-    return [nivel1(), nivel2(), nivel3(), nivel4(a), nivel4(b)];
+  // Rodada de 5 trens nos níveis dados (js/nivel.js; sem níveis: 1, 2, 3, 4, 4). Os do nível 4 têm passos diferentes.
+  function sortearRodada(niveis = [1, 2, 3, 4, 4]) {
+    const passos = embaralhar([2, 5, 10]);
+    let k = 0;
+    return niveis.map(n => n === 1 ? nivel1() : n === 2 ? nivel2() : n === 3 ? nivel3() : nivel4(passos[k++ % 3]));
   }
 
   return { sortearRodada, nivel1, nivel2, nivel3, nivel4, opcoes };

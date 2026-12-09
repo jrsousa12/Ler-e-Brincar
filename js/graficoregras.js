@@ -69,10 +69,11 @@ LB.graficoRegras = (function () {
   const PERGUNTAS = [null, qualTemMais, quantosTem, quantoAMais];
   const desafio = (nivel, g) => PERGUNTAS[nivel](g || novoGrafico());
 
-  // Rodada de 5 desafios, do fácil ao difícil: o primeiro gráfico com 3 perguntas, o segundo com 2.
-  function sortearRodada() {
+  // Rodada de 5 desafios nos níveis dados (js/nivel.js; sem níveis, do fácil ao difícil):
+  // o primeiro gráfico com 3 perguntas, o segundo com 2. Só há 3 níveis (3 tipos de pergunta).
+  function sortearRodada(niveis = [1, 2, 3, 2, 3]) {
     const a = novoGrafico(), b = novoGrafico();
-    return [desafio(1, a), desafio(2, a), desafio(3, a), desafio(2, b), desafio(3, b)];
+    return niveis.map((n, i) => desafio(Math.min(n, 3), i < 3 ? a : b));
   }
 
   return { sortearRodada, desafio, opcoes };

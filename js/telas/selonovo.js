@@ -21,7 +21,7 @@ LB.usarSeloNovo = function (ctx, selos) {
   }
 
   ctx.festejarNivel = (habilidade) => {
-    fila.push({ id: 'nivel:' + habilidade, nivel: true, emoji: '🚀', titulo: 'Você subiu de nível!', nome: LB.nomeHabilidade(habilidade) });
+    fila.push({ id: 'nivel:' + habilidade, nivel: true, emoji: '🚀', titulo: 'Você subiu de nível!', nome: LB.nivel.nome(habilidade) });
     setTimeout(mostrar, 900);
   };
 

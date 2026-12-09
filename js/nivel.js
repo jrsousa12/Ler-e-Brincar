@@ -2,13 +2,21 @@
 // Olha as últimas 5 respostas de primeira: 4 acertos sobe um nível; 2 erros seguidos desce um.
 // Os níveis possíveis de cada habilidade são os que existem no conteúdo (LB.CONTEUDO.activities).
 // Estado (no caderno, campo niv): { habilidade: { n: nível, u: 'CCE' } } (u = últimas; C = certa, E = errada).
+// Brincadeiras com níveis próprios (trem, relógio...) se apresentam com definir('jogo:trem', 4, 'Trem dos números')
+// e sorteiam a rodada com rodada(niv, 'jogo:trem'): 1 do nível abaixo, 3 do atual, 1 do de cima.
 // Funções puras: recebem o estado e devolvem um novo.
 (function () {
   'use strict';
   const JANELA = 5, SOBE_COM = 4, DESCE_COM = 2;
   let faixas = null; // { habilidade: [níveis que existem, em ordem] }
+  const jogos = {};  // { 'jogo:trem': { faixa: [1, 2, 3, 4], nome } }
+
+  function definir(chave, maior, nome) {
+    jogos[chave] = { faixa: Array.from({ length: maior }, (_, i) => i + 1), nome };
+  }
 
   function faixa(h) {
+    if (jogos[h]) return jogos[h].faixa;
     if (!faixas) {
       if (!LB.CONTEUDO) return null; // conteúdo ainda não carregado: não guarda a lista vazia
       faixas = {};
@@ -42,14 +50,21 @@
     return { ...niv, [h]: { n, u: fica } };
   }
 
+  // Níveis dos 5 desafios da rodada de uma brincadeira: aquece, 3 do nível atual, desafio.
+  function rodada(niv, chave) {
+    const f = faixa(chave), n = de(niv, chave), i = f.indexOf(n);
+    return [f[Math.max(0, i - 1)], n, n, n, f[Math.min(f.length - 1, i + 1)]];
+  }
+
+  const nome = h => jogos[h] ? jogos[h].nome : (LB.nomeHabilidade ? LB.nomeHabilidade(h) : h);
   const subiu = (antes, depois, h) => (de(depois, h) || 0) > (de(antes, h) || 0);
 
   // Linhas do painel do adulto: só as habilidades já respondidas.
   const painel = niv => Object.keys(niv || {}).filter(faixa).sort().map(h => ({
-    habilidade: h, nome: LB.nomeHabilidade ? LB.nomeHabilidade(h) : h, nivel: de(niv, h),
+    habilidade: h, codigo: jogos[h] ? 'brincadeira' : h, nome: nome(h), nivel: de(niv, h),
     menor: faixa(h)[0], maior: faixa(h)[faixa(h).length - 1], ultimas: [...niv[h].u].map(x => x === 'C' ? '✔' : '✘').join(' ')
   }));
 
-  const recarregar = () => { faixas = null; }; // para os testes trocarem o conteúdo
-  LB.nivel = { de, registrar, subiu, faixa, painel, recarregar, JANELA, SOBE_COM, DESCE_COM };
+  const recarregar = () => { faixas = null; }; // para os testes trocarem o conteúdo (as brincadeiras ficam)
+  LB.nivel = { de, registrar, subiu, faixa, painel, recarregar, definir, rodada, nome, JANELA, SOBE_COM, DESCE_COM };
 })();

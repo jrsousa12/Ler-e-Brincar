@@ -3,7 +3,7 @@ LB.usarRelogio = function (ctx) {
   'use strict';
   const r = LB.rodada(ctx, {
     id: 'relogio', habilidade: 'EF02MA19', titulo: 'Que horas são?',
-    sortear: () => LB.relogioRegras.sortearRodada(),
+    niveis: 4, sortear: niveis => LB.relogioRegras.sortearRodada(niveis),
     frase: d => d.fala,
     textos: {
       erro: (valor, d) => (d.modo === 'relogio' ? 'Esse relógio não é o certo.' : 'Não foi ' + valor + '.') + ' ' + d.dica + ' Tente outro!',

@@ -81,9 +81,10 @@ LB.mercadoRegras = (function () {
       etapas: [{ pergunta: 'Quanto de troco?', certa: troco, opcoes: opcoes(troco, undefined, [0.5, 1, -1, -0.5, 1.5]) }] };
   }
 
-  // Rodada de 5 compras, do fácil ao difícil: níveis 1, 2 e 3, depois as duas de centavos (nível 4).
-  function sortearRodada() {
-    return [nivel1(), nivel2(), nivel3(), nivel4Montar(), nivel4Troco()];
+  // Rodada de 5 compras nos níveis dados (js/nivel.js; sem níveis: 1, 2, 3 e as duas de centavos do nível 4).
+  function sortearRodada(niveis = [1, 2, 3, 4, 4]) {
+    let k = 0;   // nível 4: alterna pagar certinho com moedas e calcular o troco
+    return niveis.map(n => n === 1 ? nivel1() : n === 2 ? nivel2() : n === 3 ? nivel3() : (k++ % 2 ? nivel4Troco() : nivel4Montar()));
   }
 
   return { sortearRodada, nivel1, nivel2, nivel3, nivel4Montar, nivel4Troco, notaPara, texto, fala };

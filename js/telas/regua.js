@@ -3,7 +3,7 @@ LB.usarRegua = function (ctx) {
   'use strict';
   const r = LB.rodada(ctx, {
     id: 'regua', habilidade: 'EF02MA16', titulo: 'Régua',
-    sortear: () => LB.reguaRegras.sortearRodada(),
+    niveis: 4, sortear: niveis => LB.reguaRegras.sortearRodada(niveis),
     frase: d => d.fala,
     textos: {
       erro: (valor, d) => 'Não foi ' + valor + '. ' + d.dica + ' Tente outro!',

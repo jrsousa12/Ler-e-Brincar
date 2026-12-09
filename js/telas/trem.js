@@ -6,7 +6,7 @@ LB.usarTrem = function (ctx) {
 
   const r = LB.rodada(ctx, {
     id: 'trem', habilidade: 'EF02MA09', titulo: 'Trem dos números',
-    sortear: () => LB.tremRegras.sortearRodada(),
+    niveis: 4, sortear: niveis => LB.tremRegras.sortearRodada(niveis),
     etapas: t => t.faltam,
     frase: fraseTrem,
     textos: {

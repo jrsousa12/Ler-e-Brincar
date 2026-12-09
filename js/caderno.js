@@ -34,6 +34,13 @@
     return c;
   }
 
+  // Nível próprio de uma brincadeira (js/nivel.js): só mexe no nível, não pesa habilidade.
+  function anotarNivel(caderno, chave, deprimeira) {
+    const c = copiar(caderno);
+    if (LB.nivel) c.niv = LB.nivel.registrar(c.niv, chave, deprimeira);
+    return c;
+  }
+
   // Ids a revisar de uma matéria: quem tem menos acertos seguidos e está há mais tempo vem antes.
   function paraRevisar(caderno, materia) {
     const itens = (caderno && caderno.itens) || {};
@@ -50,5 +57,5 @@
 
   const total = caderno => Object.keys((caderno && caderno.itens) || {}).length;
 
-  LB.caderno = { vazio, anotar, anotarHabilidade, paraRevisar, peso, total, SAIR_COM };
+  LB.caderno = { vazio, anotar, anotarHabilidade, anotarNivel, paraRevisar, peso, total, SAIR_COM };
 })();

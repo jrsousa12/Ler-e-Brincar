@@ -43,6 +43,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
 
   // TELA: abre pela lista de brincadeiras
   await p.click('.bloco-menu.brincar');
+  await p.evaluate(() => { LB.nivel.rodada = () => [1, 2, 3, 4, 4]; });   // rodada clássica para testar cada nível na tela (a automática: t_nivel e t_rodada)
   await p.click('.bloco-brincadeira:has-text("Formas")');
   ok(await p.locator('.brincadeira-formas').count() === 1, 'abre a brincadeira');
   ok(await p.locator('.opcoes-formas.so-figuras .opcao-forma svg').count() === 3, 'nível 1 mostra 3 figuras para tocar');

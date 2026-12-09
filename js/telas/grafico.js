@@ -3,7 +3,7 @@ LB.usarGrafico = function (ctx) {
   'use strict';
   const r = LB.rodada(ctx, {
     id: 'grafico', habilidade: 'EF02MA22', titulo: 'Gráfico de barras',
-    sortear: () => LB.graficoRegras.sortearRodada(),
+    niveis: 3, sortear: niveis => LB.graficoRegras.sortearRodada(niveis),
     frase: d => d.fala,
     textos: {
       erro: (valor, d) => 'Quase! ' + d.dica + ' Tente outro!',

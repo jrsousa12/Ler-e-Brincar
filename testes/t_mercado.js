@@ -49,6 +49,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
 
   // TELA: abre pela lista de brincadeiras
   await p.click('.bloco-menu.brincar');   // Matemática
+  await p.evaluate(() => { LB.nivel.rodada = () => [1, 2, 3, 4, 4]; });   // rodada clássica para testar cada nível na tela (a automática: t_nivel e t_rodada)
   await p.click('text=Mercadinho');
   ok(await p.locator('.brincadeira-mercado').count() === 1, 'abre o Mercadinho');
   const voltar = await p.locator('.cabecalho-app .btn-voltar').boundingBox();

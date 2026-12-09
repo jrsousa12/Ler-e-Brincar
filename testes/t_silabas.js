@@ -41,7 +41,9 @@ const { novaPagina, abrirApp } = require('./_navegador');
   }
   await p.click('text=Concluir');
   ok(await p.evaluate(() => LB.app.tela === 'portugues' && LB.app.concluidos.silabas === true), 'concluir volta e marca feito');
-  // Nova rodada evita as palavras já acertadas
+  // Nova rodada evita as palavras já acertadas (antes, fecha a festa de nível ou selo que os acertos abriram)
+  await p.waitForTimeout(1200);
+  while (await p.locator('.caixa-fundo button:has-text("Oba")').count()) { await p.click('.caixa-fundo button:has-text("Oba")'); await p.waitForTimeout(600); }
   await p.click('text=Monte a Palavra');
   ok(await p.evaluate(() => LB.app.palavrasSilabas.every(w => !LB.app.concluidos[w.id])), 'nova rodada traz palavras ainda não acertadas');
   ok(erros.length === 0, 'sem erros: ' + erros.join(' | '));

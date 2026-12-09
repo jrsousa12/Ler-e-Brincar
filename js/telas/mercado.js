@@ -15,7 +15,7 @@ LB.usarMercado = function (ctx) {
 
   const r = LB.rodada(ctx, {
     id: 'mercado', habilidade: 'EF02MA20', titulo: 'Mercadinho',
-    sortear: () => LB.mercadoRegras.sortearRodada(),
+    niveis: 4, sortear: niveis => LB.mercadoRegras.sortearRodada(niveis),
     etapas: c => c.etapas,           // nível 1 (montar) não tem etapas: uma pergunta só
     frase,
     aoCarregar: () => { bandejaMercado.value = []; },

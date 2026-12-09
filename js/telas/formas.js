@@ -3,7 +3,7 @@ LB.usarFormas = function (ctx) {
   'use strict';
   const r = LB.rodada(ctx, {
     id: 'formas', habilidade: 'EF02MA15', titulo: 'Formas',
-    sortear: () => LB.formasRegras.sortearRodada(),
+    niveis: 4, sortear: niveis => LB.formasRegras.sortearRodada(niveis),
     frase: d => d.fala,
     textos: {
       erro: (valor, d) => 'Quase! ' + d.dica + ' Tente outro!',

@@ -59,8 +59,8 @@ LB.formasRegras = (function () {
 
   const desafio = nivel => nivel <= 2 ? tocar(nivel) : nivel === 3 ? nomear() : contarLados();
 
-  // Rodada de 5 desafios, do fácil ao difícil.
-  const sortearRodada = () => [1, 2, 3, 4, 4].map(desafio);
+  // Rodada de 5 desafios nos níveis dados (js/nivel.js: aquece, 3 do nível, desafio); sem níveis, do 1 ao 4.
+  const sortearRodada = (niveis = [1, 2, 3, 4, 4]) => niveis.map(n => desafio(n));
 
   return { sortearRodada, desafio, FORMAS, LADOS };
 })();

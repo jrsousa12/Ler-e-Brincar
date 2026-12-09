@@ -38,6 +38,8 @@ const { novaPagina, abrirApp } = require('./_navegador');
 
   // TELA: abre pela lista de brincadeiras
   await p.click('.bloco-menu.brincar');   // Matemática
+  ok(await p.evaluate(() => (LB.nivel.faixa('jogo:trem') || []).join() === '1,2,3,4'), 'o trem tem nível próprio de 1 a 4 (js/nivel.js)');
+  await p.evaluate(() => { LB.nivel.rodada = () => [1, 2, 3, 4, 4]; });   // rodada clássica para testar cada nível na tela (a automática: t_nivel e t_rodada)
   await p.click('text=Trem dos números');
   ok(await p.locator('.brincadeira-trem').count() === 1, 'abre o Trem dos números');
   const voltar = await p.locator('.cabecalho-app .btn-voltar').boundingBox();

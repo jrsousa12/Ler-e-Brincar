@@ -3,6 +3,7 @@
 // Uso: const r = LB.rodada(ctx, { id: 'trem', sortear: () => [...], frase: d => 'texto lido ao começar',
 //        etapas: d => d.faltam,            // perguntas de cada desafio (padrão: o próprio desafio, uma só)
 //        habilidade: 'EF02MA19', titulo: 'Que horas são?',   // anota cada resposta (Área do responsável) e pesa a habilidade na missão
+//        niveis: 4,                        // nível próprio (js/nivel.js): sortear recebe a lista de níveis da rodada
 //        aoCarregar: d => {},              // limpar o que for só da brincadeira
 //        textos: { erro: (valor, d, q) => 'msg', acerto: (q, d, final) => ['msg na tela', 'frase falada'] } });
 //      return { ...r.exportar('Trem') }   // abrirTrem, escolherTrem, perguntaTrem, estadoTrem...
@@ -20,6 +21,8 @@ LB.rodada = function (ctx, cfg) {
   let tentativa = 0;              // erros + acertos da pergunta atual (para o registro de respostas)
   const MATERIAS = { portugues: 'lingua-portuguesa', matematica: 'matematica' };
   const somLigado = () => ctx.ajustes.value.som !== false;
+  const chaveNivel = cfg.niveis ? 'jogo:' + cfg.id : null;   // nível próprio da brincadeira
+  if (chaveNivel) LB.nivel.definir(chaveNivel, cfg.niveis, cfg.titulo || cfg.id);
 
   const atual = computed(() => lista.value[indice.value]);
   const pergunta = computed(() => atual.value ? etapasDe(atual.value)[etapa.value] : null);
@@ -35,6 +38,7 @@ LB.rodada = function (ctx, cfg) {
     LB.tentativas.registrar({ id: cfg.id, materia: MATERIAS[(LB.materiaDe || {})[cfg.id]] || 'lingua-portuguesa',
       habilidade: cfg.habilidade, titulo: cfg.titulo || cfg.id, acertou, tentativa });
     if (tentativa === 1 && ctx.anotarHabilidade) ctx.anotarHabilidade(cfg.habilidade, acertou);   // só a 1ª resposta pesa
+    if (tentativa === 1 && chaveNivel && ctx.anotarNivel) ctx.anotarNivel(chaveNivel, acertou);
   }
 
   function carregar() {
@@ -46,7 +50,8 @@ LB.rodada = function (ctx, cfg) {
   }
 
   function abrir() {
-    const sorteados = cfg.sortear();
+    const niv = ctx.caderno && ctx.caderno.value && ctx.caderno.value.niv;
+    const sorteados = cfg.sortear(chaveNivel ? LB.nivel.rodada(niv, chaveNivel) : undefined);
     if (!sorteados || !sorteados.length) return;   // sem conteúdo: não abre a tela
     lista.value = sorteados;
     indice.value = 0;

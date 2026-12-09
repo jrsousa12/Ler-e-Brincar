@@ -50,6 +50,20 @@ ok(LB.caderno.anotar({ itens: {}, hab: {} }, { id: 'a1', materia: 'm', habilidad
 const p = N.painel({ H: { n: 2, u: 'CE' } })[0];
 ok(p.nivel === 2 && p.menor === 1 && p.maior === 3 && p.ultimas === '✔ ✘', 'painel mostra nível, faixa e últimas');
 ok(LB.nomeHabilidade('EF03LP03') !== 'EF03LP03' && LB.nomeHabilidade('ZZ') === 'ZZ', 'nome curto da habilidade');
+// 7. Brincadeiras com nível próprio (trem, relógio...): faixa 1..maior, rodada aquece + 3 do nível + desafio
+N.definir('jogo:trem', 4, 'Trem dos números');
+ok(N.faixa('jogo:trem').join() === '1,2,3,4' && N.de({}, 'jogo:trem') === 1, 'brincadeira começa no nível 1');
+ok(N.rodada({}, 'jogo:trem').join() === '1,1,1,1,2', 'rodada no nível 1: 1,1,1,1,2');
+ok(N.rodada({ 'jogo:trem': { n: 2, u: '' } }, 'jogo:trem').join() === '1,2,2,2,3', 'rodada no nível 2: 1,2,2,2,3');
+ok(N.rodada({ 'jogo:trem': { n: 4, u: '' } }, 'jogo:trem').join() === '3,4,4,4,4', 'rodada no nível 4: 3,4,4,4,4');
+c = LB.caderno.vazio();
+for (let i = 0; i < 4; i++) c = LB.caderno.anotarNivel(c, 'jogo:trem', true);
+ok(N.de(c.niv, 'jogo:trem') === 2 && !c.hab['jogo:trem'], 'caderno.anotarNivel sobe o nível sem pesar habilidade');
+N.recarregar();
+ok(N.faixa('jogo:trem'), 'recarregar o conteúdo não apaga as brincadeiras');
+const pj = N.painel(c.niv)[0];
+ok(pj.nome === 'Trem dos números' && pj.codigo === 'brincadeira' && pj.maior === 4, 'painel mostra a brincadeira pelo nome');
+ok(N.nome('jogo:trem') === 'Trem dos números' && N.nome('EF03LP03') === LB.nomeHabilidade('EF03LP03'), 'nome() serve à festa');
 
 console.log(falhas ? 't_nivel: ' + falhas + ' FALHA(S)' : 't_nivel: OK');
 process.exit(falhas ? 1 : 0);

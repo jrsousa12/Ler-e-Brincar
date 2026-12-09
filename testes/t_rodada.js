@@ -85,5 +85,21 @@ const original = [1, 2, 3, 4, 5, 6];
 const mist = caixa.LB.rodada.embaralhar(original);
 ok(mist !== original && original.join() === '1,2,3,4,5,6' && [...mist].sort().join() === '1,2,3,4,5,6', 'embaralhar copia e mantém os itens');
 
+// Nível próprio (niveis): sortear recebe os níveis do caderno; a 1ª resposta de cada pergunta anota o nível.
+caixa.LB.CONTEUDO = { activities: [] };
+vm.runInContext(fs.readFileSync(path.join(raiz, 'js/nivel.js'), 'utf8'), caixa);
+const anotadosNivel = [];
+caixa.LB.tentativas = { registrar() {} };
+const ctxN = { ...ctx, tela: ref(''), caderno: ref({ niv: { 'jogo:niv': { n: 3, u: '' } } }) };
+ctxN.anotarHabilidade = () => {};
+ctxN.anotarNivel = (chave, certo) => anotadosNivel.push(chave + ':' + certo);
+let recebidos = null;
+const rn = caixa.LB.rodada(ctxN, { id: 'niv', habilidade: 'X', titulo: 'Nível', niveis: 4,
+  sortear: niveis => { recebidos = niveis; return niveis.map(n => ({ certa: n })); }, textos: { erro: () => '', acerto: () => ['', ''] } });
+rn.abrir();
+ok(recebidos && recebidos.join() === '2,3,3,3,4', 'sortear recebe aquece + 3 do nível + desafio');
+rn.escolher(9); rn.escolher(2);
+ok(anotadosNivel.join() === 'jogo:niv:false', 'só a 1ª resposta anota o nível da brincadeira');
+
 console.log(falhas ? `t_rodada: ${falhas} falha(s)` : 't_rodada: OK');
 process.exit(falhas ? 1 : 0);

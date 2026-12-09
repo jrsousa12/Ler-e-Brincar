@@ -16,5 +16,4 @@ Regra: ao concluir um item, movê-lo para `HISTORICO.md` (com a data) e tirá-lo
 Decisões: menu **por matéria**; estilo **o atual, mais caprichado**; expansão **só a Fase 10**. Fazer na ordem (A a D feitas, ver `HISTORICO.md`): nada pendente.
 
 ### Depois (ideias, não aprovadas)
-- Ligar o nível por habilidade (`js/nivel.js`) às brincadeiras com níveis próprios (trem, gráfico, formas, relógio).
 - Ver se Pacotes de contas viram formato de LP após o teste em `NOTAS.md`.

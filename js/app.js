@@ -48,6 +48,8 @@
         LB.caderno.anotar(ctx.caderno.value, item, deprimeira, new Date().toISOString().slice(0, 10)), item.habilidadeBNCC);
       ctx.anotarHabilidade = (habilidade, deprimeira) =>
         trocarCaderno(LB.caderno.anotarHabilidade(ctx.caderno.value, habilidade, deprimeira), habilidade);
+      ctx.anotarNivel = (chave, deprimeira) =>   // nível próprio de uma brincadeira (js/rodada.js)
+        trocarCaderno(LB.caderno.anotarNivel(ctx.caderno.value, chave, deprimeira), chave);
       ctx.ouvir = (texto) => LB.voz.falar(texto);
       ctx.falarSozinho = (texto) => { if (ctx.ajustes.value.vozAuto) LB.voz.falar(texto); };
 
