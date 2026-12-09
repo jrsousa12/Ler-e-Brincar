@@ -59,7 +59,8 @@
     "t_exportar_clau": "testes/t_exportar_clau.js",
     "t_ortografia": "testes/t_ortografia.js",
     "t_frase": "testes/t_frase.js",
-    "t_rimas": "testes/t_rimas.js"
+    "t_rimas": "testes/t_rimas.js",
+    "t_pontuacao": "testes/t_pontuacao.js"
   },
   "navegador": [
     "t_avisoerro",
@@ -85,7 +86,8 @@
     "t_letrafalta",
     "t_ortografia",
     "t_frase",
-    "t_rimas"
+    "t_rimas",
+    "t_pontuacao"
   ],
   "limite_linhas": 300,
   "mapa": {
@@ -438,7 +440,8 @@
       "t_letrafalta",
       "t_ortografia",
       "t_frase",
-      "t_rimas"
+      "t_rimas",
+      "t_pontuacao"
     ],
     "testes/t_rodada.js": [
       "t_rodada"
@@ -674,7 +677,8 @@
       "t_letrafalta",
       "t_ortografia",
       "t_frase",
-      "t_rimas"
+      "t_rimas",
+      "t_pontuacao"
     ],
     "js/telas/materias.js": [
       "t_materias",
@@ -688,7 +692,8 @@
       "t_letrafalta",
       "t_ortografia",
       "t_frase",
-      "t_rimas"
+      "t_rimas",
+      "t_pontuacao"
     ],
     "testes/t_materias.js": [
       "t_materias"
@@ -884,6 +889,21 @@
     ],
     "testes/t_rimas.js": [
       "t_rimas"
+    ],
+    "js/pontuacaoregras.js": [
+      "t_pontuacao"
+    ],
+    "js/telas/pontuacao.js": [
+      "t_pontuacao"
+    ],
+    "js/moldes/pontuacao.js": [
+      "t_pontuacao"
+    ],
+    "css/telas/pontuacao.css": [
+      "t_pontuacao"
+    ],
+    "testes/t_pontuacao.js": [
+      "t_pontuacao"
     ]
   }
 }
