@@ -28,3 +28,4 @@
 - `node testes/t_metade.js` (Metade e terço: partes iguais, repartir entre amigos, que parte está pintada; contas em `js/metaderegras.js`, SVG em `js/metadedesenho.js`)
 - `node testes/t_reta.js` (Reta numérica: antes/depois, pulos de 1 e de 10 para frente e para trás, dica do erro, um arco por pulo; contas em `js/retaregras.js`)
 - `node testes/t_parimpar.js` (Par ou ímpar: formar pares tocando, pares prontos, só o número; rodada mistura par e ímpar; contas em `js/parimparregras.js`)
+- `node testes/t_jornada.js` (Mapa da jornada: 10 ⭐ por casinha, 10 casinhas por trecho, paisagens que recomeçam, capivara que anda até a casinha nova; regras em `js/jornada.js`; a festa do trecho fica em `t_celebracoes`)

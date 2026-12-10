@@ -37,6 +37,10 @@ const { INDEX, novaPagina } = require('./_navegador');
   const segundo = await p.locator('.selo-ganho-nome').textContent().catch(() => '');
   ok(primeiro && segundo && primeiro !== segundo, 'dois selos novos aparecem um de cada vez');
   await p.click('.caixa-selo >> text=Oba!');
+  // 100 estrelas também completam o 1º trecho do Mapa da jornada (js/jornada.js): festa própria
+  await espera(700);
+  ok((await p.locator('#selo-titulo').textContent().catch(() => '')).includes('Trecho completo'), 'trecho completo da jornada faz festa');
+  await p.click('.caixa-selo >> text=Oba!');
 
   // Reabrir não repete selo já visto
   await espera(500);
@@ -53,6 +57,12 @@ const { INDEX, novaPagina } = require('./_navegador');
   await espera(1200);
   ok(await p.locator('.caixa-selo').count() === 0, 'cópia antiga: selos existentes contam como vistos');
   ok(await p.evaluate(() => LB.app.selosVistos.includes('cem')), 'cópia antiga: lista preenchida');
+
+  // App atualizado (lista sem a marca 'jornada'): trechos antigos não fazem festa atrasada
+  await p.evaluate(() => LB.app.aplicarEstado({ estrelas: 230, selosVistos: ['cem', 'cinquenta'] }));
+  await espera(1200);
+  ok(await p.locator('.caixa-selo').count() === 0, 'atualização: trechos antigos da jornada não fazem festa');
+  ok(await p.evaluate(() => LB.app.selosVistos.includes('jornada:2')), 'atualização: trechos antigos contam como vistos');
 
   // Fim da missão animado: medalha e 3 estrelas do prêmio
   await p.evaluate(() => {

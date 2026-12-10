@@ -37,6 +37,7 @@ const TELAS = [
   ['14a-portugues', () => LB.app.irPara('portugues')],
   ['14b-matematica', () => LB.app.irPara('matematica')],
   ['14c-premios', () => LB.app.irPara('premios')],
+  ['14d-jornada', () => { LB.app.estrelas = 47; LB.app.irPara('jornada'); }],
 ];
 
 // Telas a mais do antes/depois: respostas, brincadeiras de matemática e janelas

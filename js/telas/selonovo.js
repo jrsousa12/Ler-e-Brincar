@@ -10,7 +10,10 @@ LB.usarSeloNovo = function (ctx, selos) {
 
   // Ao carregar (ou restaurar cópia antiga sem a lista): os selos que já existem contam como vistos.
   ctx.prepararSelos = () => {
-    if (!Array.isArray(ctx.selosVistos.value)) ctx.selosVistos.value = ganhos();
+    if (!Array.isArray(ctx.selosVistos.value)) ctx.selosVistos.value = [...ganhos(), 'jornada'];
+    // Jornada (10/12): quem já tinha estrelas não ganha festa atrasada dos trechos antigos
+    else if (!ctx.selosVistos.value.includes('jornada'))
+      ctx.selosVistos.value = [...new Set([...ctx.selosVistos.value, ...ganhos(), 'jornada'])];
   };
 
   function mostrar() {
@@ -39,7 +42,7 @@ LB.usarSeloNovo = function (ctx, selos) {
     const novos = selos.value.filter(s => s.desbloqueado && !vistos.includes(s.id) &&
       !fila.some(f => f.id === s.id) && seloNovo.value?.id !== s.id);
     if (!novos.length) return;
-    fila.push(...novos.map(s => ({ ...s, titulo: 'Selo novo!' })));
+    fila.push(...novos.map(s => ({ ...s, titulo: s.titulo || 'Selo novo!' })));
     setTimeout(mostrar, 900); // espera a festa do acerto ou da missão passar
   });
 

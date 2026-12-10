@@ -1,0 +1,31 @@
+/* Tela "Minha jornada" (js/telas/jornada.js): trilha de casinhas com a capivara. */
+.jornada-paisagens{display:flex;justify-content:center;gap:6px;margin-bottom:8px}
+.jornada-paisagem{
+  width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:1.05em;
+  background:var(--cor-card);border:2px solid var(--cor-borda);opacity:.55
+}
+.jornada-paisagem.feita{opacity:1;background:var(--cor-sucesso-bg);border-color:var(--cor-sucesso);color:var(--cor-sucesso);font-weight:800}
+.jornada-paisagem.atual{opacity:1;border-color:var(--cor-primaria);transform:scale(1.15)}
+.jornada-titulo{margin:4px 0 10px}
+.jornada-mapa{
+  position:relative;height:min(540px,64vh);max-width:440px;margin:0 auto;
+  border-radius:var(--radius);overflow:hidden;border:2px solid var(--cor-borda)
+}
+.jornada-caminho{position:absolute;inset:0;width:100%;height:100%}
+.jornada-caminho polyline{
+  fill:none;stroke:#fff;stroke-opacity:.85;stroke-width:14;stroke-linecap:round;stroke-linejoin:round;
+  vector-effect:non-scaling-stroke
+}
+.jornada-enfeite{position:absolute;transform:translate(-50%,-50%);font-size:1.6em;opacity:.8}
+.jornada-casa{
+  position:absolute;transform:translate(-50%,-50%);width:42px;height:42px;border-radius:50%;
+  display:grid;place-items:center;font-size:1.25em;font-weight:800;
+  background:var(--cor-card);border:3px solid var(--cor-borda-forte);color:var(--cor-texto-suave)
+}
+.jornada-casa.casa-feita{background:var(--cor-sucesso-bg);border-color:var(--cor-sucesso)}
+.jornada-casa.casa-aqui{border-color:var(--cor-primaria)}
+.jornada-casa.presente{width:52px;height:52px;font-size:1.7em;border-style:dashed}
+.jornada-capivara{
+  position:absolute;width:64px;height:60px;transform:translate(-50%,-92%);pointer-events:none
+}
+.jornada-falta{font-size:1.1em;margin:0 0 10px}

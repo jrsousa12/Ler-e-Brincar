@@ -72,6 +72,9 @@
 .confete i{position:absolute;top:-20px;width:10px;height:14px;border-radius:2px;animation:cair 2.2s ease-in forwards}
 @keyframes cair{to{top:110%;transform:rotate(720deg)}}
 
+/* Mapa da jornada: a capivara anda de uma casinha até a outra */
+.jornada-capivara{transition:left 1.4s ease-in-out,top 1.4s ease-in-out}
+
 /* Sem movimento: aviso do sistema ou ajuste "Reduzir movimento" (vale mesmo sem o aviso do sistema) */
 @media (prefers-reduced-motion: reduce){
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}

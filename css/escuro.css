@@ -41,3 +41,6 @@ html.escuro .nav-inferior a:nth-child(3).ativo{color:#FCD34D}
 /* Selos ainda bloqueados: apagados, mas visíveis */
 html.escuro .selo{opacity:.7}
 
+
+/* Mapa da jornada: paisagem um pouco mais escura */
+html.escuro .jornada-mapa{filter:brightness(.82)}
