@@ -13,4 +13,4 @@ Aplicativo para crianças do Ensino Fundamental Anos Iniciais praticarem leitura
 
 - Feito só com arquivos estáticos (Vue 3 e Dexie guardados em `vendor/`), sem instalar nada além do Node.js.
 - Antes de enviar uma mudança: `node build/tudo.js` (confere tudo e roda os testes).
-- Guias: `CLAUDE.md` (regras e resumo dos comandos), `build/CLAUDE.md` (motores), `testes/CLAUDE.md` (testes), `PLANO.md` (o que falta) e `HISTORICO.md` (o que já foi feito).
+- Guias: `CLAUDE.md` (regras e resumo dos comandos), `build/CLAUDE.md` (motores), `testes/CLAUDE.md` (testes), `PLANO.md` (o que falta) e `docs/HISTORICO.md` (o que já foi feito).

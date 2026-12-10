@@ -1,12 +1,12 @@
-// Catálogo (motor 5): gera CATALOGO.md com o que já existe (conteúdo e código), para achar sem abrir arquivos.
+// Catálogo (motor 5): gera docs/CATALOGO.md com o que já existe (conteúdo e código), para achar sem abrir arquivos.
 // Uso: node build/catalogo.js (grava e resume) · --conferir (só confere se está em dia; falha se não estiver)
-// Gerado automático: nunca editar CATALOGO.md à mão. CATALOGO_SAIDA=arquivo troca o destino (testes).
+// Gerado automático: nunca editar docs/CATALOGO.md à mão. CATALOGO_SAIDA=arquivo troca o destino (testes).
 'use strict';
 const fs = require('fs');
 const path = require('path');
 const raiz = path.join(__dirname, '..');
 const LB = require('./carregar')();
-const saida = process.env.CATALOGO_SAIDA || path.join(raiz, 'CATALOGO.md');
+const saida = process.env.CATALOGO_SAIDA || path.join(raiz, 'docs', 'CATALOGO.md');
 
 const num = id => +String(id).split('-').pop();
 const proximo = (lista, prefixo) => {
@@ -76,10 +76,10 @@ function montar() {
 const novo = montar();
 const atual = fs.existsSync(saida) ? fs.readFileSync(saida, 'utf8') : '';
 if (process.argv.includes('--conferir')) {
-  if (novo !== atual) { console.log('CATALOGO.md desatualizado: rode node build/catalogo.js'); process.exit(1); }
-  console.log('CATALOGO.md em dia.');
+  if (novo !== atual) { console.log('docs/CATALOGO.md desatualizado: rode node build/catalogo.js'); process.exit(1); }
+  console.log('docs/CATALOGO.md em dia.');
 } else {
   fs.writeFileSync(saida, novo);
   const n = k => LB[k].length;
-  console.log(`CATALOGO.md ${novo === atual ? 'já estava em dia' : 'atualizado'}: ${n('historias')} histórias, ${n('lp')} LP, ${n('mat')} Mat, ${n('colorir')} desenhos; ${novo.split('\n').length} linhas.`);
+  console.log(`docs/CATALOGO.md ${novo === atual ? 'já estava em dia' : 'atualizado'}: ${n('historias')} histórias, ${n('lp')} LP, ${n('mat')} Mat, ${n('colorir')} desenhos; ${novo.split('\n').length} linhas.`);
 }

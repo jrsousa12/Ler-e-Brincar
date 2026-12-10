@@ -2,7 +2,7 @@
 
 Anote aqui o que observar quando a criança usar o app. Pode ser curto e do seu jeito.
 Depois, peça ao Claude: "leia o NOTAS.md e ajuste" — ele corrige em tarefas pequenas.
-Quando uma nota for resolvida, ela sai daqui e vai para `HISTORICO.md` (com a data).
+Quando uma nota for resolvida, ela sai daqui e vai para `docs/HISTORICO.md` (com a data).
 
 ## Como anotar (uma linha por observação)
 `data | atividade | o que aconteceu | ideia de ajuste (se tiver)`

@@ -1,5 +1,5 @@
 // Motor 13 (09/12): exporta as questões de Português e Matemática para o formato do app irmão
-// "Estude com a Clau" (repositório Projeto-5-ano), preparando a fusão dos dois (mapa em FUSAO.md).
+// "Estude com a Clau" (repositório Projeto-5-ano), preparando a fusão dos dois (mapa em docs/FUSAO.md).
 // Uso: node build/exportar-clau.js              → resumo + relatório build/previas/exportar-clau.txt
 //      node build/exportar-clau.js --gravar     → também grava build/previas/exportar-clau/<materia>/<id>.json
 //      node build/exportar-clau.js --clau <pasta do Projeto-5-ano>  → confere com o validador de lá

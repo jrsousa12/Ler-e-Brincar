@@ -1,7 +1,7 @@
 # Plano do Ler & Brincar
 
-Só o que falta fazer e os planos futuros. O que já foi feito está em `HISTORICO.md`.
-Regra: ao concluir um item, movê-lo para `HISTORICO.md` (com a data) e tirá-lo daqui e do `CLAUDE.md`.
+Só o que falta fazer e os planos futuros. O que já foi feito está em `docs/HISTORICO.md`.
+Regra: ao concluir um item, movê-lo para `docs/HISTORICO.md` (com a data) e tirá-lo daqui e do `CLAUDE.md`.
 
 ## Decisões que valem sempre (19/11/2026)
 - Usuária: **uma criança de 8 anos, em casa**, com dificuldade em Português e Matemática.
@@ -13,12 +13,12 @@ Regra: ao concluir um item, movê-lo para `HISTORICO.md` (com a data) e tirá-lo
 - O dono observa a criança usando e anota em `NOTAS.md`; ajustes em tarefas pequenas.
 
 ### Reestruturação + Fase 10 — plano aprovado pelo dono em 27/11
-Decisões: menu **por matéria**; estilo **o atual, mais caprichado**; expansão **só a Fase 10**. Fazer na ordem (A a D feitas, ver `HISTORICO.md`): nada pendente.
+Decisões: menu **por matéria**; estilo **o atual, mais caprichado**; expansão **só a Fase 10**. Fazer na ordem (A a D feitas, ver `docs/HISTORICO.md`): nada pendente.
 
 ### Fase 14 — Novas brincadeiras e motivação (escolhido pelo dono em 09/12)
 Regra: uma etapa por conversa, na ordem; cada brincadeira nasce pelo `build/nova-brincadeira.js` (kit de rodada, `niveis`, `LB.materiaDe`, teste próprio). Modelo: Sonnet, salvo onde diz Opus.
-- Todas as etapas feitas (ver `HISTORICO.md`); nada pendente.
+- Todas as etapas feitas (ver `docs/HISTORICO.md`); nada pendente.
 
 ### Depois (ideias, não aprovadas)
 - Ver se Pacotes de contas viram formato de LP após o teste em `NOTAS.md`.
-- Juntar com o app irmão "Estude com a Clau" (repositório Projeto-5-ano): **adiado pelo dono em 09/12**; não sugerir até ele pedir. Preparação feita: mapa em `FUSAO.md`.
+- Juntar com o app irmão "Estude com a Clau" (repositório Projeto-5-ano): **adiado pelo dono em 09/12**; não sugerir até ele pedir. Preparação feita: mapa em `docs/FUSAO.md`.
