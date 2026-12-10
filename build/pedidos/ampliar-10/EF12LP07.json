@@ -1,0 +1,1067 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual palavra rima com 'foca'?",
+    "opcoes": [
+      "tigre",
+      "toca",
+      "leão"
+    ],
+    "correta": 1,
+    "explicacao": "Foca e toca terminam com o mesmo som final OCA.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Qual palavra rima com 'anel'?",
+    "opcoes": [
+      "dedo",
+      "luva",
+      "pastel"
+    ],
+    "correta": 2,
+    "explicacao": "Anel e pastel terminam com o som EL.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Qual palavra rima com 'camelo'?",
+    "opcoes": [
+      "martelo",
+      "cavalo",
+      "girafa"
+    ],
+    "correta": 0,
+    "explicacao": "Camelo e martelo terminam com o som ELO.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual palavra rima com 'boneca'?",
+    "opcoes": [
+      "bola",
+      "peteca",
+      "carrinho"
+    ],
+    "correta": 1,
+    "explicacao": "Boneca e peteca terminam com o mesmo som ECA.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual palavra rima com 'morango'?",
+    "opcoes": [
+      "banana",
+      "abacaxi",
+      "frango"
+    ],
+    "correta": 2,
+    "explicacao": "Morango e frango terminam com o som ANGO.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Qual palavra rima com 'galinha'?",
+    "opcoes": [
+      "farinha",
+      "ovo",
+      "milho"
+    ],
+    "correta": 0,
+    "explicacao": "Galinha e farinha terminam com o som INHA.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual palavra rima com 'sorvete'?",
+    "opcoes": [
+      "chocolate",
+      "tapete",
+      "gelado"
+    ],
+    "correta": 1,
+    "explicacao": "Sorvete e tapete terminam com o som ETE.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual palavra rima com 'chinelo'?",
+    "opcoes": [
+      "sapato",
+      "meia",
+      "castelo"
+    ],
+    "correta": 2,
+    "explicacao": "Chinelo e castelo terminam com o som ELO.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Qual palavra rima com 'caneta'?",
+    "opcoes": [
+      "gaveta",
+      "caderno",
+      "borracha"
+    ],
+    "correta": 0,
+    "explicacao": "Caneta e gaveta terminam com o som ETA.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual palavra rima com 'foguete'?",
+    "opcoes": [
+      "estrela",
+      "bilhete",
+      "nuvem"
+    ],
+    "correta": 1,
+    "explicacao": "Foguete e bilhete terminam com o som ETE.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Qual palavra rima com 'palhaço'?",
+    "opcoes": [
+      "circo",
+      "nariz",
+      "abraço"
+    ],
+    "correta": 2,
+    "explicacao": "Palhaço e abraço terminam com o som AÇO.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Qual palavra rima com 'macaco'?",
+    "opcoes": [
+      "buraco",
+      "banana",
+      "galho"
+    ],
+    "correta": 0,
+    "explicacao": "Macaco e buraco terminam com o som ACO.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual palavra rima com 'coruja'?",
+    "opcoes": [
+      "noite",
+      "suja",
+      "pena"
+    ],
+    "correta": 1,
+    "explicacao": "Coruja e suja terminam com o som UJA.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Qual palavra rima com 'pente'?",
+    "opcoes": [
+      "cabelo",
+      "escova",
+      "dente"
+    ],
+    "correta": 2,
+    "explicacao": "Pente e dente terminam com o som ENTE.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Qual palavra rima com 'tambor'?",
+    "opcoes": [
+      "calor",
+      "música",
+      "festa"
+    ],
+    "correta": 0,
+    "explicacao": "Tambor e calor terminam com o som OR.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Qual palavra rima com 'cenoura'?",
+    "opcoes": [
+      "coelho",
+      "vassoura",
+      "horta"
+    ],
+    "correta": 1,
+    "explicacao": "Cenoura e vassoura terminam com o som OURA.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Qual palavra rima com 'tartaruga'?",
+    "opcoes": [
+      "casco",
+      "lagoa",
+      "verruga"
+    ],
+    "correta": 2,
+    "explicacao": "Tartaruga e verruga terminam com o som UGA.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Qual palavra rima com 'manteiga'?",
+    "opcoes": [
+      "formiga",
+      "pão",
+      "queijo"
+    ],
+    "correta": 0,
+    "explicacao": "Manteiga e formiga terminam com o som IGA.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual palavra rima com 'jardim'?",
+    "opcoes": [
+      "flor",
+      "pudim",
+      "grama"
+    ],
+    "correta": 1,
+    "explicacao": "Jardim e pudim terminam com o som IM.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Qual palavra rima com 'avião'?",
+    "opcoes": [
+      "nuvem",
+      "asa",
+      "violão"
+    ],
+    "correta": 2,
+    "explicacao": "Avião e violão terminam com o som ÃO.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Na cantiga 'Pirulito que bate, bate', qual palavra rima com 'mim'?",
+    "opcoes": [
+      "sim",
+      "gosta",
+      "quem"
+    ],
+    "correta": 0,
+    "explicacao": "Na cantiga, quem gosta de mim rima com sim.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Complete a cantiga com a palavra que rima: 'Se essa rua fosse minha, eu mandava ___.'",
+    "opcoes": [
+      "pintar",
+      "ladrilhar",
+      "limpar"
+    ],
+    "correta": 1,
+    "explicacao": "Minha e ladrilhar combinam na cantiga popular.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Na cantiga 'Alecrim dourado', qual palavra rima com 'dourado'?",
+    "opcoes": [
+      "campo",
+      "nasceu",
+      "amado"
+    ],
+    "correta": 2,
+    "explicacao": "Dourado e amado terminam com o mesmo som ADO.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Na cantiga 'Terezinha de Jesus', qual palavra rima com 'chão'?",
+    "opcoes": [
+      "mão",
+      "cavalheiros",
+      "chapéu"
+    ],
+    "correta": 0,
+    "explicacao": "Na cantiga, caiu ao chão rima com deu a mão.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Complete o verso da cantiga: 'Marcha soldado, cabeça de ___.'",
+    "opcoes": [
+      "cartão",
+      "papel",
+      "madeira"
+    ],
+    "correta": 1,
+    "explicacao": "Papel rima com quartel no verso seguinte da cantiga.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 26,
+    "enunciado": "Na cantiga 'Peixe vivo', qual palavra rima com 'viver'?",
+    "opcoes": [
+      "água",
+      "fria",
+      "poder"
+    ],
+    "correta": 2,
+    "explicacao": "Viver e poder terminam com o mesmo som ER.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 27,
+    "enunciado": "Complete a cantiga: 'Boi, boi, boi, boi da cara ___.'",
+    "opcoes": [
+      "preta",
+      "branca",
+      "amarela"
+    ],
+    "correta": 0,
+    "explicacao": "Preta rima com careta no próximo verso da cantiga.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 28,
+    "enunciado": "Na cantiga 'Caranguejo não é peixe', qual palavra rima com 'vazante'?",
+    "opcoes": [
+      "palma",
+      "adiante",
+      "roda"
+    ],
+    "correta": 1,
+    "explicacao": "Vazante e adiante terminam com o som ANTE.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 29,
+    "enunciado": "Complete o verso da cantiga: 'Escravos de Jó jogavam ___.'",
+    "opcoes": [
+      "peteca",
+      "ciranda",
+      "caxangá"
+    ],
+    "correta": 2,
+    "explicacao": "Caxangá rima com deixa ficar na brincadeira.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 30,
+    "enunciado": "Na cantiga 'Samba Lelê', qual palavra rima com 'cabeça'?",
+    "opcoes": [
+      "depressa",
+      "doente",
+      "quebrada"
+    ],
+    "correta": 0,
+    "explicacao": "Na cantiga, cabeça rima com depressa.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 31,
+    "enunciado": "Complete a parlenda: 'Uni, duni, tê, salamê, ___.'",
+    "opcoes": [
+      "sorvete",
+      "minguê",
+      "colorê"
+    ],
+    "correta": 1,
+    "explicacao": "Minguê rima com tê no começo da parlenda.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 32,
+    "enunciado": "Na parlenda 'Rei, capitão, soldado, ladrão', qual palavra rima com 'capitão'?",
+    "opcoes": [
+      "moça",
+      "coração",
+      "ladrão"
+    ],
+    "correta": 2,
+    "explicacao": "Capitão e ladrão terminam com ÃO.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 33,
+    "enunciado": "Complete a parlenda: 'Batatinha quando nasce, espalha a rama pelo chão. Menininha quando dorme, põe a mão no ___.'",
+    "opcoes": [
+      "coração",
+      "travesseiro",
+      "cobertor"
+    ],
+    "correta": 0,
+    "explicacao": "Coração rima com chão na quadrinha.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 34,
+    "enunciado": "Na parlenda 'Meio-dia, macaco assobia', qual palavra rima com 'dia'?",
+    "opcoes": [
+      "panela",
+      "assobia",
+      "barriga"
+    ],
+    "correta": 1,
+    "explicacao": "Dia e assobia terminam com o mesmo som IA.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 35,
+    "enunciado": "Complete a parlenda: 'Macaco foi à feira, não sabia o que comprar. Comprou uma cadeira para a comadre se ___.'",
+    "opcoes": [
+      "deitar",
+      "dormir",
+      "sentar"
+    ],
+    "correta": 2,
+    "explicacao": "Sentar rima com comprar na parlenda.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 36,
+    "enunciado": "Na parlenda 'A casinha da vovó, cercadinha de cipó', qual palavra rima com 'vovó'?",
+    "opcoes": [
+      "cipó",
+      "café",
+      "pó"
+    ],
+    "correta": 0,
+    "explicacao": "Vovó e cipó terminam com o mesmo som Ó.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 37,
+    "enunciado": "Complete a parlenda: 'Hoje é domingo, pede cachimbo. O cachimbo é de barro, bate no ___.'",
+    "opcoes": [
+      "copo",
+      "jarro",
+      "prato"
+    ],
+    "correta": 1,
+    "explicacao": "Jarro rima com barro na parlenda.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 38,
+    "enunciado": "Na parlenda 'Lá na rua vinte e quatro', qual palavra rima com 'quatro'?",
+    "opcoes": [
+      "mulher",
+      "gato",
+      "sapato"
+    ],
+    "correta": 2,
+    "explicacao": "Quatro e sapato têm o som final ATO.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 39,
+    "enunciado": "Complete a parlenda: 'Bambalalão, senhor capitão, espada na cinta, ginete na ___.'",
+    "opcoes": [
+      "mão",
+      "perna",
+      "testa"
+    ],
+    "correta": 0,
+    "explicacao": "Mão rima com capitão e bambalalão.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 40,
+    "enunciado": "Na parlenda 'Galinha choca comeu minhoca', qual palavra rima com 'choca'?",
+    "opcoes": [
+      "pulou",
+      "minhoca",
+      "pipoca"
+    ],
+    "correta": 1,
+    "explicacao": "Choca e minhoca terminam com OCA.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 41,
+    "enunciado": "Complete a quadrinha: 'Plantei um abacateiro para comer abacate, mas não sei o que plantar para comer ___.'",
+    "opcoes": [
+      "morango",
+      "caramelo",
+      "chocolate"
+    ],
+    "correta": 2,
+    "explicacao": "Chocolate rima com abacate na quadrinha.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 42,
+    "enunciado": "Complete a quadrinha: 'Fui passar na pinguelinha, chinelinho caiu do pé. Os peixinhos reclamaram: que cheirinho de ___!'",
+    "opcoes": [
+      "chulé",
+      "café",
+      "boné"
+    ],
+    "correta": 0,
+    "explicacao": "Chulé rima com pé na quadrinha engraçada.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 43,
+    "enunciado": "Complete a quadrinha: 'Escrevi teu nome na areia, o vento veio e apagou. Escrevi no meu caderno e nunca mais se ___.'",
+    "opcoes": [
+      "perdeu",
+      "acabou",
+      "rasgou"
+    ],
+    "correta": 1,
+    "explicacao": "Acabou rima com apagou.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 44,
+    "enunciado": "Na quadrinha 'Quem quiser saber meu nome, dê uma volta no jardim', qual palavra rima com 'jardim'?",
+    "opcoes": [
+      "flor",
+      "papel",
+      "mim"
+    ],
+    "correta": 2,
+    "explicacao": "Jardim rima com mim no final da quadrinha.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 45,
+    "enunciado": "Complete a quadrinha: 'Atirei um cravo n'água, de pesado foi ao fundo. Os peixinhos responderam: viva Dom Pedro ___!'",
+    "opcoes": [
+      "Segundo",
+      "Primeiro",
+      "Terceiro"
+    ],
+    "correta": 0,
+    "explicacao": "Segundo rima com fundo na quadrinha.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 46,
+    "enunciado": "No trava-língua 'A aranha arranha a rã', qual palavra rima com 'rã'?",
+    "opcoes": [
+      "aranha",
+      "manhã",
+      "jarra"
+    ],
+    "correta": 1,
+    "explicacao": "Rã e manhã terminam com o som nasal Ã.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 47,
+    "enunciado": "No trava-língua 'Três pratos de trigo para três tigres tristes', qual palavra rima com 'trigo'?",
+    "opcoes": [
+      "prato",
+      "tigre",
+      "amigo"
+    ],
+    "correta": 2,
+    "explicacao": "Trigo e amigo terminam com o som IGO.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 48,
+    "enunciado": "No trava-língua 'O tempo perguntou pro tempo quanto tempo o tempo tem', qual palavra rima com 'tem'?",
+    "opcoes": [
+      "trem",
+      "tempo",
+      "tarde"
+    ],
+    "correta": 0,
+    "explicacao": "Tem e trem terminam com o som EM.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 49,
+    "enunciado": "No trava-língua 'Bagre branco, branco bagre', qual palavra rima com 'branco'?",
+    "opcoes": [
+      "bagre",
+      "banco",
+      "preto"
+    ],
+    "correta": 1,
+    "explicacao": "Branco e banco terminam com o som ANCO.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 50,
+    "enunciado": "No trava-língua 'A vaca malhada foi molhada por outra vaca', qual palavra rima com 'malhada'?",
+    "opcoes": [
+      "vaca",
+      "outra",
+      "molhada"
+    ],
+    "correta": 2,
+    "explicacao": "Malhada e molhada terminam com ADA.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 51,
+    "enunciado": "No trava-língua 'Num ninho de mafagafos há sete mafagafinhos', qual palavra rima com 'ninho'?",
+    "opcoes": [
+      "passarinho",
+      "galho",
+      "ovo"
+    ],
+    "correta": 0,
+    "explicacao": "Ninho e passarinho terminam com INHO.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 52,
+    "enunciado": "No trava-língua 'O doce perguntou pro doce qual é o doce mais doce', qual palavra rima com 'doce'?",
+    "opcoes": [
+      "bala",
+      "trouxe",
+      "mel"
+    ],
+    "correta": 1,
+    "explicacao": "Doce e trouxe têm som final parecido na fala.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 54,
+    "enunciado": "Qual par de palavras de brinquedo forma uma rima?",
+    "opcoes": [
+      "escada e fada",
+      "escada e degrau",
+      "fada e varinha"
+    ],
+    "correta": 0,
+    "explicacao": "Escada e fada terminam com ADA.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 55,
+    "enunciado": "Qual par de palavras combina no som final?",
+    "opcoes": [
+      "violino e música",
+      "violino e menino",
+      "menino e criança"
+    ],
+    "correta": 1,
+    "explicacao": "Violino e menino terminam com INO.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 56,
+    "enunciado": "Qual par de palavras termina com o mesmo som?",
+    "opcoes": [
+      "coelho e orelha",
+      "joelho e perna",
+      "coelho e joelho"
+    ],
+    "correta": 2,
+    "explicacao": "Coelho e joelho terminam com ELHO.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 57,
+    "enunciado": "Qual par de palavras rima entre si?",
+    "opcoes": [
+      "pente e quente",
+      "pente e escova",
+      "quente e frio"
+    ],
+    "correta": 0,
+    "explicacao": "Pente e quente terminam com o mesmo som ENTE.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 58,
+    "enunciado": "Qual par de palavras tem a mesma rima?",
+    "opcoes": [
+      "chuva e nuvem",
+      "chuva e luva",
+      "luva e mão"
+    ],
+    "correta": 1,
+    "explicacao": "Chuva e luva terminam com UVA.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 59,
+    "enunciado": "Qual par de palavras da cozinha forma uma rima?",
+    "opcoes": [
+      "tigela e colher",
+      "panela e tampa",
+      "tigela e panela"
+    ],
+    "correta": 2,
+    "explicacao": "Tigela e panela terminam com ELA.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 60,
+    "enunciado": "Qual par de frutas forma uma rima?",
+    "opcoes": [
+      "limão e mamão",
+      "limão e laranja",
+      "mamão e banana"
+    ],
+    "correta": 0,
+    "explicacao": "Limão e mamão terminam com ÃO.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 61,
+    "enunciado": "Qual palavra NÃO rima com 'janela'?",
+    "opcoes": [
+      "panela",
+      "porta",
+      "amarela"
+    ],
+    "correta": 1,
+    "explicacao": "Porta termina com ORTA, enquanto janela, panela e amarela terminam com ELA.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 62,
+    "enunciado": "Qual palavra NÃO rima com 'pato'?",
+    "opcoes": [
+      "gato",
+      "rato",
+      "galo"
+    ],
+    "correta": 2,
+    "explicacao": "Galo termina com ALO, enquanto pato, gato e rato terminam com ATO.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 63,
+    "enunciado": "Qual palavra NÃO rima com 'balão'?",
+    "opcoes": [
+      "nuvem",
+      "sabão",
+      "pião"
+    ],
+    "correta": 0,
+    "explicacao": "Nuvem termina com EM, enquanto balão, sabão e pião terminam com ÃO.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 64,
+    "enunciado": "Qual palavra NÃO rima com 'anel'?",
+    "opcoes": [
+      "papel",
+      "dedo",
+      "pastel"
+    ],
+    "correta": 1,
+    "explicacao": "Dedo termina com EDO, enquanto anel, papel e pastel terminam com EL.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 65,
+    "enunciado": "Qual palavra NÃO rima com 'fita'?",
+    "opcoes": [
+      "bonita",
+      "escrita",
+      "laço"
+    ],
+    "correta": 2,
+    "explicacao": "Laço termina com AÇO, enquanto fita, bonita e escrita terminam com ITA.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 66,
+    "enunciado": "Qual palavra está escrita certa e rima com 'coração'?",
+    "opcoes": [
+      "melão",
+      "melao",
+      "melaum"
+    ],
+    "correta": 0,
+    "explicacao": "Melão se escreve com til (Ã) e rima com coração.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 67,
+    "enunciado": "Qual palavra está escrita certa e rima com 'abelha'?",
+    "opcoes": [
+      "telia",
+      "telha",
+      "teia"
+    ],
+    "correta": 1,
+    "explicacao": "Telha se escreve com LH e rima com abelha.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 68,
+    "enunciado": "Qual palavra está escrita certa e rima com 'caixote'?",
+    "opcoes": [
+      "filiote",
+      "filote",
+      "filhote"
+    ],
+    "correta": 2,
+    "explicacao": "Filhote se escreve com LH e rima com caixote.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 69,
+    "enunciado": "Qual palavra está escrita certa e rima com 'passarinho'?",
+    "opcoes": [
+      "carinho",
+      "carino",
+      "cariho"
+    ],
+    "correta": 0,
+    "explicacao": "Carinho se escreve com NH e rima com passarinho.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 70,
+    "enunciado": "Qual palavra está escrita certa e rima com 'carroça'?",
+    "opcoes": [
+      "rossa",
+      "roça",
+      "rosa"
+    ],
+    "correta": 1,
+    "explicacao": "Roça se escreve com Ç e rima com carroça.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 71,
+    "enunciado": "Qual palavra rima com 'escola' e começa com M?",
+    "opcoes": [
+      "mala",
+      "mesa",
+      "mola"
+    ],
+    "correta": 2,
+    "explicacao": "Mola começa com M e rima com escola.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 72,
+    "enunciado": "Qual palavra rima com 'caderno' e começa com I?",
+    "opcoes": [
+      "inverno",
+      "igreja",
+      "ilha"
+    ],
+    "correta": 0,
+    "explicacao": "Inverno começa com I e rima com caderno.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  }
+]

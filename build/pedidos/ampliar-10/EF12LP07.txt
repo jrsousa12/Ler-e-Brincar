@@ -1,0 +1,72 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-10/EF12LP07.json por build/importar-lp.js (71 itens)
+escolha | Qual palavra rima com 'foca'? | tigre | *toca | leão | Foca e toca terminam com o mesmo som final OCA. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra rima com 'anel'? | dedo | luva | *pastel | Anel e pastel terminam com o som EL. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra rima com 'camelo'? | *martelo | cavalo | girafa | Camelo e martelo terminam com o som ELO. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra rima com 'boneca'? | bola | *peteca | carrinho | Boneca e peteca terminam com o mesmo som ECA. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra rima com 'morango'? | banana | abacaxi | *frango | Morango e frango terminam com o som ANGO. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra rima com 'galinha'? | *farinha | ovo | milho | Galinha e farinha terminam com o som INHA. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra rima com 'sorvete'? | chocolate | *tapete | gelado | Sorvete e tapete terminam com o som ETE. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra rima com 'chinelo'? | sapato | meia | *castelo | Chinelo e castelo terminam com o som ELO. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra rima com 'caneta'? | *gaveta | caderno | borracha | Caneta e gaveta terminam com o som ETA. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra rima com 'foguete'? | estrela | *bilhete | nuvem | Foguete e bilhete terminam com o som ETE. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra rima com 'palhaço'? | circo | nariz | *abraço | Palhaço e abraço terminam com o som AÇO. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra rima com 'macaco'? | *buraco | banana | galho | Macaco e buraco terminam com o som ACO. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra rima com 'coruja'? | noite | *suja | pena | Coruja e suja terminam com o som UJA. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra rima com 'pente'? | cabelo | escova | *dente | Pente e dente terminam com o som ENTE. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra rima com 'tambor'? | *calor | música | festa | Tambor e calor terminam com o som OR. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra rima com 'cenoura'? | coelho | *vassoura | horta | Cenoura e vassoura terminam com o som OURA. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra rima com 'tartaruga'? | casco | lagoa | *verruga | Tartaruga e verruga terminam com o som UGA. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra rima com 'manteiga'? | *formiga | pão | queijo | Manteiga e formiga terminam com o som IGA. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra rima com 'jardim'? | flor | *pudim | grama | Jardim e pudim terminam com o som IM. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra rima com 'avião'? | nuvem | asa | *violão | Avião e violão terminam com o som ÃO. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Na cantiga 'Pirulito que bate, bate', qual palavra rima com 'mim'? | *sim | gosta | quem | Na cantiga, quem gosta de mim rima com sim. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Complete a cantiga com a palavra que rima: 'Se essa rua fosse minha, eu mandava ___.' | pintar | *ladrilhar | limpar | Minha e ladrilhar combinam na cantiga popular. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Na cantiga 'Alecrim dourado', qual palavra rima com 'dourado'? | campo | nasceu | *amado | Dourado e amado terminam com o mesmo som ADO. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Na cantiga 'Terezinha de Jesus', qual palavra rima com 'chão'? | *mão | cavalheiros | chapéu | Na cantiga, caiu ao chão rima com deu a mão. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Complete o verso da cantiga: 'Marcha soldado, cabeça de ___.' | cartão | *papel | madeira | Papel rima com quartel no verso seguinte da cantiga. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Na cantiga 'Peixe vivo', qual palavra rima com 'viver'? | água | fria | *poder | Viver e poder terminam com o mesmo som ER. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Complete a cantiga: 'Boi, boi, boi, boi da cara ___.' | *preta | branca | amarela | Preta rima com careta no próximo verso da cantiga. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Na cantiga 'Caranguejo não é peixe', qual palavra rima com 'vazante'? | palma | *adiante | roda | Vazante e adiante terminam com o som ANTE. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Complete o verso da cantiga: 'Escravos de Jó jogavam ___.' | peteca | ciranda | *caxangá | Caxangá rima com deixa ficar na brincadeira. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Na cantiga 'Samba Lelê', qual palavra rima com 'cabeça'? | *depressa | doente | quebrada | Na cantiga, cabeça rima com depressa. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Complete a parlenda: 'Uni, duni, tê, salamê, ___.' | sorvete | *minguê | colorê | Minguê rima com tê no começo da parlenda. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Na parlenda 'Rei, capitão, soldado, ladrão', qual palavra rima com 'capitão'? | moça | coração | *ladrão | Capitão e ladrão terminam com ÃO. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Complete a parlenda: 'Batatinha quando nasce, espalha a rama pelo chão. Menininha quando dorme, põe a mão no ___.' | *coração | travesseiro | cobertor | Coração rima com chão na quadrinha. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Na parlenda 'Meio-dia, macaco assobia', qual palavra rima com 'dia'? | panela | *assobia | barriga | Dia e assobia terminam com o mesmo som IA. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Complete a parlenda: 'Macaco foi à feira, não sabia o que comprar. Comprou uma cadeira para a comadre se ___.' | deitar | dormir | *sentar | Sentar rima com comprar na parlenda. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Na parlenda 'A casinha da vovó, cercadinha de cipó', qual palavra rima com 'vovó'? | *cipó | café | pó | Vovó e cipó terminam com o mesmo som Ó. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Complete a parlenda: 'Hoje é domingo, pede cachimbo. O cachimbo é de barro, bate no ___.' | copo | *jarro | prato | Jarro rima com barro na parlenda. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Na parlenda 'Lá na rua vinte e quatro', qual palavra rima com 'quatro'? | mulher | gato | *sapato | Quatro e sapato têm o som final ATO. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Complete a parlenda: 'Bambalalão, senhor capitão, espada na cinta, ginete na ___.' | *mão | perna | testa | Mão rima com capitão e bambalalão. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Na parlenda 'Galinha choca comeu minhoca', qual palavra rima com 'choca'? | pulou | *minhoca | pipoca | Choca e minhoca terminam com OCA. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Complete a quadrinha: 'Plantei um abacateiro para comer abacate, mas não sei o que plantar para comer ___.' | morango | caramelo | *chocolate | Chocolate rima com abacate na quadrinha. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Complete a quadrinha: 'Fui passar na pinguelinha, chinelinho caiu do pé. Os peixinhos reclamaram: que cheirinho de ___!' | *chulé | café | boné | Chulé rima com pé na quadrinha engraçada. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Complete a quadrinha: 'Escrevi teu nome na areia, o vento veio e apagou. Escrevi no meu caderno e nunca mais se ___.' | perdeu | *acabou | rasgou | Acabou rima com apagou. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Na quadrinha 'Quem quiser saber meu nome, dê uma volta no jardim', qual palavra rima com 'jardim'? | flor | papel | *mim | Jardim rima com mim no final da quadrinha. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Complete a quadrinha: 'Atirei um cravo n'água, de pesado foi ao fundo. Os peixinhos responderam: viva Dom Pedro ___!' | *Segundo | Primeiro | Terceiro | Segundo rima com fundo na quadrinha. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | No trava-língua 'A aranha arranha a rã', qual palavra rima com 'rã'? | aranha | *manhã | jarra | Rã e manhã terminam com o som nasal Ã. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | No trava-língua 'Três pratos de trigo para três tigres tristes', qual palavra rima com 'trigo'? | prato | tigre | *amigo | Trigo e amigo terminam com o som IGO. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | No trava-língua 'O tempo perguntou pro tempo quanto tempo o tempo tem', qual palavra rima com 'tem'? | *trem | tempo | tarde | Tem e trem terminam com o som EM. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | No trava-língua 'Bagre branco, branco bagre', qual palavra rima com 'branco'? | bagre | *banco | preto | Branco e banco terminam com o som ANCO. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | No trava-língua 'A vaca malhada foi molhada por outra vaca', qual palavra rima com 'malhada'? | vaca | outra | *molhada | Malhada e molhada terminam com ADA. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | No trava-língua 'Num ninho de mafagafos há sete mafagafinhos', qual palavra rima com 'ninho'? | *passarinho | galho | ovo | Ninho e passarinho terminam com INHO. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | No trava-língua 'O doce perguntou pro doce qual é o doce mais doce', qual palavra rima com 'doce'? | bala | *trouxe | mel | Doce e trouxe têm som final parecido na fala. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual par de palavras de brinquedo forma uma rima? | *escada e fada | escada e degrau | fada e varinha | Escada e fada terminam com ADA. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual par de palavras combina no som final? | violino e música | *violino e menino | menino e criança | Violino e menino terminam com INO. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual par de palavras termina com o mesmo som? | coelho e orelha | joelho e perna | *coelho e joelho | Coelho e joelho terminam com ELHO. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual par de palavras rima entre si? | *pente e quente | pente e escova | quente e frio | Pente e quente terminam com o mesmo som ENTE. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual par de palavras tem a mesma rima? | chuva e nuvem | *chuva e luva | luva e mão | Chuva e luva terminam com UVA. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual par de palavras da cozinha forma uma rima? | tigela e colher | panela e tampa | *tigela e panela | Tigela e panela terminam com ELA. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual par de frutas forma uma rima? | *limão e mamão | limão e laranja | mamão e banana | Limão e mamão terminam com ÃO. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra NÃO rima com 'janela'? | panela | *porta | amarela | Porta termina com ORTA, enquanto janela, panela e amarela terminam com ELA. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra NÃO rima com 'pato'? | gato | rato | *galo | Galo termina com ALO, enquanto pato, gato e rato terminam com ATO. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra NÃO rima com 'balão'? | *nuvem | sabão | pião | Nuvem termina com EM, enquanto balão, sabão e pião terminam com ÃO. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra NÃO rima com 'anel'? | papel | *dedo | pastel | Dedo termina com EDO, enquanto anel, papel e pastel terminam com EL. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra NÃO rima com 'fita'? | bonita | escrita | *laço | Laço termina com AÇO, enquanto fita, bonita e escrita terminam com ITA. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra está escrita certa e rima com 'coração'? | *melão | melao | melaum | Melão se escreve com til (Ã) e rima com coração. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra está escrita certa e rima com 'abelha'? | telia | *telha | teia | Telha se escreve com LH e rima com abelha. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra está escrita certa e rima com 'caixote'? | filiote | filote | *filhote | Filhote se escreve com LH e rima com caixote. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra está escrita certa e rima com 'passarinho'? | *carinho | carino | cariho | Carinho se escreve com NH e rima com passarinho. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra está escrita certa e rima com 'carroça'? | rossa | *roça | rosa | Roça se escreve com Ç e rima com carroça. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra rima com 'escola' e começa com M? | mala | mesa | *mola | Mola começa com M e rima com escola. | titulo=Rimas | nivel=1 | bncc=EF12LP07
+escolha | Qual palavra rima com 'caderno' e começa com I? | *inverno | igreja | ilha | Inverno começa com I e rima com caderno. | titulo=Rimas | nivel=1 | bncc=EF12LP07

@@ -1,0 +1,47 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-10/EF03LP04.json por build/importar-lp.js (46 itens)
+escolha | Qual é o jeito certo de escrever o pai do papai? | vovó | *vovô | vovo | Vovô tem som fechado no O final e usa acento circunflexo (^). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual é o jeito certo de escrever a bebida feita com folhas quentes? | châ | cha | *chá | Chá tem som aberto e usa acento agudo (´). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual é o jeito certo de escrever o objeto usado na cabeça para proteger do sol? | *boné | bonê | bone | Boné tem som aberto no E e leva acento agudo (´). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual é o jeito certo de escrever a criança bem novinha? | bebé | *bebê | bebe | Bebê tem som fechado no E final e leva acento circunflexo (^). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual é o jeito certo de escrever o jogo de peças com pontinhos? | dominô | domino | *dominó | Dominó tem som aberto no O final e leva acento agudo (´). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual é o jeito certo de escrever o boneco de metal que anda? | *robô | robó | robo | Robô tem som fechado no O e leva acento circunflexo (^). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual é o jeito certo de escrever o passarinho amarelo que canta? | canârio | *canário | canario | Canário leva acento agudo (´) na letra A. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual é o jeito certo de escrever o sorvete no palito? | picolê | picole | *picolé | Picolé tem som aberto no E final e usa acento agudo (´). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual é o jeito certo de escrever a fruta vermelha usada em refrigerante? | *guaraná | guaranâ | guarana | Guaraná tem som aberto no A final e leva acento agudo (´). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual é o jeito certo de escrever o animal parecido com o boi? | bûfalo | *búfalo | bufalo | Búfalo leva acento agudo (´) na letra U. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase: 'Gosto de comer ___ no palito no calor.' | picolê | picole | *picolé | Picolé tem som aberto no E final e usa acento agudo (´). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase: 'O ___ de brinquedo acendeu as luzes.' | *robô | robó | robo | Robô tem som fechado no O e usa acento circunflexo (^). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase: 'Meu primo joga ___ muito bem.' | dominô | *dominó | domino | Dominó tem som aberto no O final e usa acento agudo (´). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase: 'O ___ amarelo cantou na gaiola.' | canârio | canario | *canário | Canário leva acento agudo (´) no A. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase: 'Comi ___ gostoso na festa.' | *vatapá | vatapâ | vatapa | Vatapá tem som aberto no A final e leva acento agudo (´). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase: 'O ___ tem chifres grandes e gosta de lama.' | bûfalo | *búfalo | bufalo | Búfalo leva acento agudo (´) na letra U. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase: 'O ___ da sala é bem macio.' | sofâ | sofa | *sofá | Sofá tem som aberto no A final e usa acento agudo (´). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase: 'O ___ quebrou e não acendeu mais.' | *fósforo | fôsforo | fosforo | Fósforo tem som aberto no primeiro O e usa acento agudo (´). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase: 'A ___ voou bem alto no céu.' | âguia | *águia | aguia | Águia tem som aberto no A e leva acento agudo (´). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase: 'A ___ voou bem alto acima das nuvens.' | âguia | aguia | *águia | Águia tem som aberto no A e leva acento agudo (´). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase: 'O ___ faz truques com a cartola.' | *mágico | mâgico | magico | Mágico tem som aberto no A e leva acento agudo (´). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase: 'O ___ tirou um coelho da cartola.' | mâgico | *mágico | magico | Mágico tem som aberto no A e leva acento agudo (´). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase: 'O ___ cuidou da criança com carinho.' | mêdico | medico | *médico | Médico tem som aberto no E e usa acento agudo (´). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase: 'Mamãe usou a ___ para tirar uma foto.' | *máquina | mâquina | maquina | Máquina tem som aberto no A e leva acento agudo (´). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase: 'Comi ___ cozida no almoço.' | abôbora | *abóbora | abobora | Abóbora tem som aberto no O e leva acento agudo (´). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase: 'Comi ___ doce no almoço de domingo.' | abôbora | abobora | *abóbora | Abóbora tem som aberto no O e usa acento agudo (´). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase: 'O ___ passou rápido no céu chuvoso.' | *relâmpago | relámpago | relampago | Relâmpago tem som fechado no Â e usa acento circunflexo (^). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase: 'No ___ não temos aula na escola.' | sâbado | *sábado | sabado | Sábado tem som aberto no A e usa acento agudo (´). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase: 'O ___ tem casco duro e anda devagar.' | câgado | cagado | *cágado | Cágado tem som aberto no A e leva acento agudo (´). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase: 'O ___ anda devagar perto do lago.' | *cágado | câgado | cagado | Cágado tem som aberto no A e leva acento agudo (´). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual palavra usa acento circunflexo (^) porque tem o som fechado? | *robô | robó | robo | Robô tem som fechado no Ô e usa acento circunflexo. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Na frase 'O metrô anda rápido.', qual acento está na palavra 'metrô'? | acento agudo | til | *acento circunflexo | O sinal (^) em cima do O chama-se acento circunflexo. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Na frase 'Tomei chá quente.', qual acento está na palavra 'chá'? | *acento agudo | acento circunflexo | til | O sinal (´) em cima do A chama-se acento agudo. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Na frase 'O bebê dormiu cedo.', qual acento está na palavra 'bebê'? | acento agudo | *acento circunflexo | cedilha | O sinal (^) na letra E é o acento circunflexo. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Na frase 'O boné azul caiu.', qual acento está na palavra 'boné'? | acento circunflexo | til | *acento agudo | O sinal (´) na letra E é o acento agudo. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Na frase 'A xícara quebrou.', qual acento está na palavra 'xícara'? | *acento agudo | acento circunflexo | til | O sinal (´) na letra I é o acento agudo. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Na frase 'O pântano tem sapos.', qual acento está na palavra 'pântano'? | acento agudo | *acento circunflexo | til | O sinal (^) na letra A é o acento circunflexo. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual par tem duas palavras com acento agudo (´)? | sofá e robô | *sofá e boné | bebê e metrô | Sofá e boné levam acento agudo (´). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual par tem duas palavras com acento circunflexo (^)? | bebê e café | boné e sofá | *bebê e robô | Bebê e robô levam acento circunflexo (^). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual par tem um acento agudo (´) e um acento circunflexo (^)? | *chá e metrô | chá e sofá | bebê e robô | Chá tem acento agudo (´) e metrô tem acento circunflexo (^). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Para que serve o acento agudo (´) nas palavras? | para marcar som nasal | para indicar pergunta | *para marcar som aberto na vogal | O acento agudo mostra que a vogal tem som aberto, como em sofá e boné. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Para que serve o acento circunflexo (^) nas palavras? | *para marcar som fechado na vogal | para marcar som aberto | para separar sílabas | O acento circunflexo mostra que a vogal tem som fechado, como em bebê e robô. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual palavra tem o som aberto no E final? | bebê | *picolé | você | Picolé tem som aberto e leva acento agudo (´). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual palavra tem o som fechado no E final? | boné | café | *bebê | Bebê tem som fechado e leva acento circunflexo (^). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual palavra tem o som aberto no O final? | *cipó | robô | metrô | Cipó tem som aberto e leva acento agudo (´). | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual palavra tem o som fechado no O final? | sofá | *metrô | paletó | Metrô tem som fechado e leva acento circunflexo (^). | titulo=Acentos | nivel=2 | bncc=EF03LP04

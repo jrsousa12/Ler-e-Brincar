@@ -1,0 +1,52 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-10/EF03LP06.json por build/importar-lp.js (51 itens)
+escolha | Qual é a sílaba mais forte (tônica) da palavra 'ba-na-na'? | ba | na final | *na | Na palavra ba-na-na, a sílaba do meio (na) é falada com mais força. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Na palavra 'so-fá', qual é a sílaba tônica? | *fá | so | so-fá | A última sílaba (fá) tem acento agudo e é a mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual é a sílaba mais forte da palavra 'mé-di-co'? | di | *mé | co | A sílaba mé tem acento agudo e é a mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Na palavra 'pi-po-ca', qual sílaba falamos com mais força? | pi | ca | *po | Em pi-po-ca, a sílaba tônica é po. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual é a sílaba tônica da palavra 'na-riz'? | *riz | na | na-riz | Em na-riz, a última sílaba (riz) é a mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Na palavra 'jan-ta', qual é a sílaba mais forte? | ta | *jan | jan-ta | Em jan-ta, a primeira sílaba (jan) é pronunciada com mais força. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual é a sílaba tônica da palavra 'a-ba-ca-te'? | a | te | *ca | Em a-ba-ca-te, a sílaba ca é a mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Na palavra 'ta-pe-te', qual é a sílaba mais forte? | *pe | ta | te | Em ta-pe-te, falamos a sílaba pe com mais força. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual é a sílaba mais forte da palavra 'pa-ne-la'? | pa | *ne | la | Em pa-ne-la, a sílaba tônica é ne. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Na palavra 'can-tor', qual é a sílaba tônica? | can | can-tor | *tor | Em can-tor, a última sílaba (tor) é a mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual é a sílaba tônica da palavra 'má-gi-co'? | *má | gi | co | A sílaba má recebe acento agudo e é a mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Na palavra 'ca-ne-ta', qual sílaba é a mais forte? | ca | *ne | ta | Em ca-ne-ta, a sílaba tônica é ne. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual é a sílaba mais forte da palavra 'ja-ne-la'? | ja | la | *ne | Em ja-ne-la, a sílaba do meio (ne) é a mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Na palavra 'sa-pa-to', qual é a sílaba tônica? | *pa | sa | to | Em sa-pa-to, a sílaba pa é falada com mais força. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual é a sílaba tônica da palavra 'pa-ra-béns'? | pa | *béns | ra | A última sílaba (béns) tem acento e é a mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Na palavra 'pês-se-go', qual é a sílaba mais forte? | se | go | *pês | A sílaba pês tem acento circunflexo e é a tônica. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual é a sílaba mais forte da palavra 'gar-fo'? | *gar | fo | gar-fo | Em gar-fo, a sílaba gar é pronunciada com mais força. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Na palavra 'co-lher', qual é a sílaba tônica? | co | *lher | co-lher | Em co-lher, a última sílaba (lher) é a mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual é a sílaba tônica da palavra 're-ló-gio'? | re | gio | *ló | A sílaba ló tem acento agudo e é a mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Na palavra 'gi-ra-fa', qual sílaba falamos com mais força? | *ra | gi | fa | Em gi-ra-fa, a sílaba tônica é ra. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual é a sílaba mais forte da palavra 'for-mi-ga'? | for | *mi | ga | Em for-mi-ga, a sílaba do meio (mi) é a mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Na palavra 'tar-ta-ru-ga', qual é a sílaba tônica? | tar | ga | *ru | Em tar-ta-ru-ga, a sílaba ru é a mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual é a sílaba tônica da palavra 'e-le-fan-te'? | *fan | e | te | Em e-le-fan-te, falamos fan com mais força. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Na palavra 'bo-ne-co', qual é a sílaba mais forte? | bo | *ne | co | Em bo-ne-co, a sílaba tônica é ne. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual é a sílaba mais forte da palavra 'a-mor'? | a | a-mor | *mor | Em a-mor, a última sílaba (mor) é a mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual destas palavras é oxítona? | copo | *balão | pássaro | Em ba-lão, a última sílaba (lão) é a mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual palavra tem a última sílaba como a mais forte? | *irmão | primo | tio | Em ir-mão, a última sílaba (mão) é a mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual palavra tem a sílaba mais forte na penúltima posição (paroxítona)? | *nuvem | céu | relâmpago | Em nu-vem, a penúltima sílaba (nu) é a mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual destas palavras é paroxítona? | papel | *livro | ônibus | Em li-vro, a penúltima sílaba (li) é a tônica. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual palavra é paroxítona (penúltima sílaba tônica)? | boné | óculos | *camisa | Em ca-mi-sa, a penúltima sílaba (mi) é a mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual palavra tem a penúltima sílaba mais forte (paroxítona)? | maracujá | *abacate | pêssego | Em a-ba-ca-te, a penúltima sílaba (ca) é a tônica. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual palavra é paroxítona? | *bolacha | pão | xícara | Em bo-la-cha, a penúltima sílaba (la) é a tônica. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual destas palavras é proparoxítona (antepenúltima sílaba mais forte)? | caneca | *xícara | café | Em xí-ca-ra, a antepenúltima sílaba (xí) é a mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual palavra tem a antepenúltima sílaba mais forte (proparoxítona)? | *sábado | domingo | segunda | Em sá-ba-do, a antepenúltima sílaba (sá) é a mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual palavra é proparoxítona? | conta | total | *número | Em nú-me-ro, a antepenúltima sílaba (nú) é a mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Como se classifica a palavra 'a-ba-ca-xi', que tem a última sílaba mais forte? | *oxítona | paroxítona | proparoxítona | Quando a última sílaba é a mais forte, a palavra é oxítona. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Como se classifica a palavra 'ja-ne-la', que tem a penúltima sílaba mais forte? | oxítona | *paroxítona | proparoxítona | Quando a penúltima sílaba é a mais forte, a palavra é paroxítona. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Como se classifica a palavra 'lâm-pa-da', que tem a antepenúltima sílaba mais forte? | paroxítona | oxítona | *proparoxítona | Toda palavra com a antepenúltima sílaba tônica é proparoxítona. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual palavra tem a mesma posição de sílaba tônica que 'ca-fé'? | *sofá | mesa | árvore | Café e sofá têm a última sílaba como a mais forte (oxítonas). | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual palavra tem a mesma posição de sílaba tônica que 'ga-to'? | jacaré | *pato | pássaro | Gato e pato têm a penúltima sílaba mais forte (paroxítonas). | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual palavra tem a mesma posição de sílaba tônica que 'ár-vo-re'? | doutor | enfermeira | *médico | Árvore e médico são proparoxítonas (antepenúltima sílaba forte). | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual palavra tem a mesma posição de sílaba tônica que 'ta-tu'? | *urubu | coruja | águia | Tatu e urubu têm a última sílaba mais forte (oxítonas). | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual palavra tem a mesma posição de sílaba tônica que 'me-ni-na'? | bebê | *garota | príncipe | Menina e garota têm a penúltima sílaba mais forte (paroxítonas). | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Na frase 'O picolé gelado caiu.', qual palavra é paroxítona? | picolé | caiu | *gelado | Em ge-la-do, a penúltima sílaba (la) é a mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Na frase 'A médica cuidou do bebê.', qual palavra é proparoxítona? | *médica | cuidou | bebê | Mé-di-ca tem a antepenúltima sílaba mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Na frase 'O cachorro dormiu no tapete.', qual palavra é paroxítona? | dormiu | *tapete | no | Ta-pe-te tem a penúltima sílaba (pe) mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Na frase 'Meu avô comeu doce.', qual palavra é paroxítona? | avô | comeu | *doce | Em do-ce, a penúltima sílaba (do) é a mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual grupo tem apenas palavras oxítonas? | *café e sabiá | café e leite | sabiá e árvore | Café e sabiá têm a última sílaba como a mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual grupo tem apenas palavras paroxítonas? | casa e sofá | *casa e bola | bola e mágico | Casa e bola têm a penúltima sílaba como a mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual grupo tem apenas palavras proparoxítonas? | sábado e domingo | mágico e fada | *sábado e mágico | Sábado e mágico têm a antepenúltima sílaba mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual palavra tem o acento colocado certo na sílaba tônica? | *fábrica | fabríca | fabricá | A sílaba mais forte de fábrica é fá, por isso leva acento. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06

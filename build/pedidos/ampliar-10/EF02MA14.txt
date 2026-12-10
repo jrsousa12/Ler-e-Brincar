@@ -1,0 +1,66 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-10/EF02MA14.json por build/importar-mat.js (65 itens)
+? Qual desses objetos tem a forma de uma esfera? | *bola de gude | caixa de leite | dado de jogar | A bola de gude é totalmente redonda como uma esfera. | bncc=EF02MA14 | emoji=⚽
+? Qual desses objetos lembra um cubo? | canudo de suco | *bloco de montar quadradinho | chapéu de palhaço | O bloco de montar quadradinho tem 6 faces iguais, como o cubo. | bncc=EF02MA14 | emoji=🧊
+? Uma caixa de leite fechada lembra qual sólido geométrico? | esfera | *bloco retangular | cone | A caixa de leite tem faces retangulares, como o bloco retangular. | bncc=EF02MA14 | emoji=🥛
+? Uma bola de basquete tem a forma parecida com qual sólido? | cubo | cilindro | *esfera | A bola de basquete é redonda por inteiro, como a esfera. | bncc=EF02MA14 | emoji=🏀
+? Um rolo de papel higiênico lembra qual sólido geométrico? | *cilindro | pirâmide | cubo | O rolo tem duas bases redondas e corpo arredondado, como o cilindro. | bncc=EF02MA14 | emoji=🧻
+? Uma bolinha de pingue-pongue tem a forma de qual sólido? | cone | *esfera | bloco retangular | A bolinha de pingue-pongue é uma esfera. | bncc=EF02MA14 | emoji=🏓
+? Um canudo de refresco lembra qual sólido geométrico? | esfera | pirâmide | *cilindro | O canudo é comprido e redondo, parecendo um cilindro fino. | bncc=EF02MA14 | emoji=🥤
+? Uma esponja de lavar louça retangular lembra qual sólido? | *bloco retangular | esfera | cone | A esponja tem formato de bloco retangular. | bncc=EF02MA14 | emoji=🧽
+? Uma casquinha de sorvete vazia lembra qual sólido geométrico? | cubo | *cone | esfera | A casquinha tem boca redonda e termina em uma ponta, como o cone. | bncc=EF02MA14 | emoji=🍦
+? Uma melancia bem redondinha lembra qual sólido geométrico? | cilindro | cubo | *esfera | A melancia redonda lembra uma esfera. | bncc=EF02MA14 | emoji=🍉
+? Um lápis apontado tem a ponta parecida com qual sólido? | *cone | esfera | cubo | A ponta do lápis afina até um vértice, como o cone. | bncc=EF02MA14 | emoji=✏️
+? Um tambor de brinquedo redondo lembra qual sólido geométrico? | pirâmide | *cilindro | esfera | O tambor tem duas tampas redondas e lado curvo, como o cilindro. | bncc=EF02MA14 | emoji=🥁
+? Uma caixa de fósforos fechada tem a forma de qual sólido? | cone | esfera | *bloco retangular | A caixa de fósforos é um bloco retangular. | bncc=EF02MA14 | emoji=📦
+? Uma bola de boliche tem a forma de qual sólido geométrico? | *esfera | cubo | cone | A bola de boliche é redonda como uma esfera. | bncc=EF02MA14 | emoji=🎳
+? Uma lata de milho verde lembra qual sólido geométrico? | pirâmide | *cilindro | bloco retangular | A lata tem formato de cilindro. | bncc=EF02MA14 | emoji=🥫
+? Uma caixa de presente com todos os lados quadrados lembra qual sólido? | cilindro | cone | *cubo | Quando todas as faces são quadradas iguais, temos um cubo. | bncc=EF02MA14 | emoji=🎁
+? O monumento famoso do Egito tem a forma de qual sólido? | *pirâmide | esfera | cilindro | As pirâmides do Egito têm lados triangulares que sobem até uma ponta. | bncc=EF02MA14 | emoji=🔺
+? Um colchão de cama tem a forma parecida com qual sólido? | esfera | *bloco retangular | cone | O colchão tem lados retangulares, como o bloco retangular. | bncc=EF02MA14 | emoji=🛏️
+? Qual sólido tem 6 faces quadradas do mesmo tamanho? | cone | esfera | *cubo | O cubo possui 6 faces quadradas iguais. | bncc=EF02MA14 | emoji=🧊
+? Qual sólido tem 2 bases circulares e não tem pontas? | *cilindro | cone | pirâmide | O cilindro tem duas bases redondas e nenhuma ponta. | bncc=EF02MA14 | emoji=🥫
+? Qual sólido tem 1 base redonda e 1 ponta no alto? | cilindro | *cone | cubo | O cone tem base circular e apenas um vértice (ponta). | bncc=EF02MA14 | emoji=🎉
+? Qual sólido não tem faces planas e rola em qualquer direção? | cubo | bloco retangular | *esfera | A esfera é toda arredondada e rola para qualquer lado. | bncc=EF02MA14 | emoji=⚽
+? Qual sólido tem faces laterais em forma de triângulo? | *pirâmide | cubo | cilindro | Os lados da pirâmide são triângulos que se juntam no topo. | bncc=EF02MA14 | emoji=🔺
+? Qual sólido tem faces retangulares, como uma caixa de sapatos? | esfera | *bloco retangular | cone | O bloco retangular é formado por faces retangulares. | bncc=EF02MA14 | emoji=📦
+? Quantas pontas (vértices) tem um cubo? | 6 | 4 | *8 | O cubo tem 4 pontas em cima e 4 pontas embaixo, somando 8. | bncc=EF02MA14 | emoji=🧊
+? Quantas pontas (vértices) tem um bloco retangular? | *8 | 6 | 9 | Assim como o cubo, o bloco retangular tem 8 pontas. | bncc=EF02MA14 | emoji=📦
+? Quantas pontas (vértices) tem um cone? | 2 | *1 | 3 | O cone tem apenas 1 ponta no alto. | bncc=EF02MA14 | emoji=🎉
+? Quantas pontas (vértices) tem uma esfera? | 1 | 2 | *0 | A esfera é toda redonda e tem 0 pontas. | bncc=EF02MA14 | emoji=⚽
+? Quantas bases redondas tem um cilindro? | *2 | 1 | 4 | O cilindro tem uma base redonda em cima e outra embaixo: 2 bases. | bncc=EF02MA14 | emoji=🥫
+? Quantas bases redondas tem um cone? | 2 | *1 | 3 | O cone tem apenas 1 base redonda e 1 ponta. | bncc=EF02MA14 | emoji=🍦
+? Quantas faces planas tem uma pirâmide de base quadrada? | 4 | 7 | *5 | Ela tem 1 base quadrada e 4 lados triangulares, somando 5 faces. | bncc=EF02MA14 | emoji=🔺
+? Quantas faces planas tem uma esfera? | *0 | 1 | 6 | A esfera tem 0 faces planas: não tem nenhuma. | bncc=EF02MA14 | emoji=⚽
+? Qual destes sólidos NÃO tem nenhuma ponta (vértice)? | cubo | *cilindro | pirâmide | O cilindro tem bases redondas e nenhuma ponta. | bncc=EF02MA14 | emoji=🥫
+? Qual destes sólidos NÃO rola na mesa? | esfera | cilindro | *bloco retangular | O bloco retangular tem faces planas e não rola. | bncc=EF02MA14 | emoji=📦
+? Qual destes sólidos pode rolar se for colocado de lado? | cubo | *cone | pirâmide | O cone tem corpo arredondado e rola se ficar deitado. | bncc=EF02MA14 | emoji=🎉
+? Qual par tem apenas sólidos que NÃO rolam? | cubo e esfera | pirâmide e cone | *cubo e pirâmide | Cubo e pirâmide têm apenas faces planas e não rolam. | bncc=EF02MA14 | emoji=🧊
+? Qual par tem apenas sólidos que rolam? | *esfera e cilindro | esfera e cubo | cilindro e bloco retangular | Esfera e cilindro têm partes arredondadas que rolam. | bncc=EF02MA14 | emoji=⚽
+? Qual é a forma das faces de um cubo? | triangular | *quadrada | redonda | Todas as 6 faces do cubo são quadradas. | bncc=EF02MA14 | emoji=🧊
+? Qual é a forma das bases de um cilindro? | quadrada | triangular | *circular | As duas bases do cilindro são circulares, ou seja, círculos. | bncc=EF02MA14 | emoji=🥫
+? Qual é a forma da base de um cone? | *circular | quadrada | triangular | A base do cone é circular, em forma de círculo. | bncc=EF02MA14 | emoji=🍦
+? Qual é a forma dos lados que sobem até a ponta da pirâmide? | circular | *triangular | quadrada | As faces laterais da pirâmide são triangulares. | bncc=EF02MA14 | emoji=🔺
+? Qual sólido geométrico tem a base quadrada e 4 lados triangulares? | cubo | cone | *pirâmide | A pirâmide de base quadrada tem 4 lados triangulares. | bncc=EF02MA14 | emoji=🔺
+? O que o cubo e o bloco retangular têm em comum? | *ambos têm 6 faces e 8 pontas | ambos rolam fácil | ambos têm base redonda | Cubo e bloco retangular: ambos têm 6 faces e 8 pontas (vértices). | bncc=EF02MA14 | emoji=📦
+? O que o cone e o cilindro têm em comum? | ambos têm 8 pontas | *ambos têm base circular | ambos têm faces quadradas | Cone e cilindro ambos têm base circular (redonda). | bncc=EF02MA14 | emoji=🥫
+? O que o cone e a pirâmide têm em comum? | ambos têm base redonda | ambos rolam para todo lado | *ambos têm uma ponta no topo | Cone e pirâmide ambos têm uma ponta no topo, um vértice no alto. | bncc=EF02MA14 | emoji=🔺
+? Se carimbarmos a base de um cilindro na tinta, qual figura aparece? | *um círculo | um quadrado | um triângulo | Como a base do cilindro é redonda, o carimbo faz um círculo. | bncc=EF02MA14 | emoji=⭕
+? Se carimbarmos uma face de um cubo na tinta, qual figura aparece? | um círculo | *um quadrado | um triângulo | Como as faces do cubo são quadradas, aparece um quadrado. | bncc=EF02MA14 | emoji=🟥
+? Se carimbarmos o lado de uma pirâmide na tinta, qual figura aparece? | um círculo | um quadrado | *um triângulo | As faces laterais da pirâmide são triangulares: aparece um triângulo. | bncc=EF02MA14 | emoji=🔺
+? Qual sólido geométrico podemos empilhar um em cima do outro sem cair? | *cubo | esfera | cone | Como tem faces planas em cima e embaixo, o cubo empilha bem. | bncc=EF02MA14 | emoji=🧊
+? Por que não dá para empilhar duas esferas uma sobre a outra? | porque são muito pesadas | *porque não têm faces planas | porque têm 8 pontas | Porque não têm faces planas: a esfera é toda curva e rola. | bncc=EF02MA14 | emoji=⚽
+? Bia montou um castelo com um cilindro e um cone no topo. Como ficou o cone? | a parede quadrada | a bola do jardim | *o telhado pontudo | O cone tem ponta no alto: fica como o telhado pontudo da torre. | bncc=EF02MA14 | emoji=🏰
+? Lucas pegou uma lata de achocolatado e uma bola de futebol. Quais sólidos ele pegou? | *um cilindro e uma esfera | um cubo e um cone | uma pirâmide e um bloco | A lata lembra um cilindro e a bola lembra uma esfera: um cilindro e uma esfera. | bncc=EF02MA14 | emoji=🥫
+? Qual sólido geométrico lembra uma caixa de lenços de papel? | esfera | *bloco retangular | cone | A caixa de lenços tem formato de bloco retangular. | bncc=EF02MA14 | emoji=📦
+? Qual sólido geométrico lembra um chapéu de bruxa? | cubo | cilindro | *cone | O chapéu de bruxa tem base redonda e ponta fina, como um cone. | bncc=EF02MA14 | emoji=🧙
+? Qual sólido geométrico lembra uma bola de sorvete? | *esfera | pirâmide | cubo | A bola de sorvete tem formato arredondado de esfera. | bncc=EF02MA14 | emoji=🍨
+? Qual sólido geométrico lembra uma vela grossa redonda? | cubo | *cilindro | pirâmide | A vela redonda tem formato de cilindro. | bncc=EF02MA14 | emoji=🕯️
+? Qual sólido geométrico lembra um apagador de quadro branco? | esfera | cone | *bloco retangular | O apagador tem formato de bloco retangular. | bncc=EF02MA14 | emoji=🧽
+? Quantas faces quadradas tem um dado comum? | *6 | 4 | 7 | O dado tem forma de cubo, com 6 faces quadradas. | bncc=EF02MA14 | emoji=🎲
+? Qual sólido tem 1 vértice (ponta) e 1 face plana circular? | esfera | *cone | cilindro | O cone tem 1 base circular e 1 ponta. | bncc=EF02MA14 | emoji=🎉
+? Qual sólido tem 2 faces planas circulares e 0 vértices? | cone | cubo | *cilindro | O cilindro tem 2 bases redondas e nenhuma ponta. | bncc=EF02MA14 | emoji=🥫
+? Qual sólido tem 0 faces planas e 0 vértices? | *esfera | cilindro | cone | A esfera não tem faces planas nem pontas. | bncc=EF02MA14 | emoji=⚽
+? Uma caixa de sapato e um tijolo têm a forma de qual sólido? | esfera | *bloco retangular | pirâmide | Ambos têm faces retangulares, como o bloco retangular. | bncc=EF02MA14 | emoji=🧱
+? Uma laranja e o planeta Terra lembram qual sólido geométrico? | cubo | cone | *esfera | Ambos têm formato arredondado parecido com uma esfera. | bncc=EF02MA14 | emoji=🌍
+? Um tronco de árvore cortado reto lembra qual sólido? | *cilindro | pirâmide | esfera | O tronco cortado reto tem formato de cilindro. | bncc=EF02MA14 | emoji=🪵
+? Qual grupo tem apenas nomes de sólidos geométricos? | cubo, quadrado e círculo | *cubo, cone e esfera | esfera, triângulo e linha | Cubo, cone e esfera são figuras espaciais (sólidos geométricos). | bncc=EF02MA14 | emoji=📐

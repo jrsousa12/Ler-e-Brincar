@@ -1,0 +1,767 @@
+[
+  {
+    "id": 16,
+    "enunciado": "Entre 'amor' e 'azul', qual palavra vem primeiro?",
+    "opcoes": [
+      "amor",
+      "azul",
+      "as duas"
+    ],
+    "correta": 0,
+    "explicacao": "As duas começam com A, mas M vem antes de Z.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Entre 'bolo' e 'bule', qual palavra vem primeiro?",
+    "opcoes": [
+      "bule",
+      "bolo",
+      "nenhuma"
+    ],
+    "correta": 1,
+    "explicacao": "As duas começam com B, mas O vem antes de U.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Entre 'casa' e 'cola', qual palavra vem primeiro?",
+    "opcoes": [
+      "cola",
+      "as duas",
+      "casa"
+    ],
+    "correta": 2,
+    "explicacao": "As duas começam com C, mas A vem antes de O.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Entre 'doce' e 'duro', qual palavra vem primeiro?",
+    "opcoes": [
+      "doce",
+      "duro",
+      "nenhuma"
+    ],
+    "correta": 0,
+    "explicacao": "As duas começam com D, mas O vem antes de U.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Entre 'festa' e 'fita', qual palavra vem primeiro?",
+    "opcoes": [
+      "fita",
+      "festa",
+      "as duas"
+    ],
+    "correta": 1,
+    "explicacao": "As duas começam com F, mas E vem antes de I.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Entre 'gato' e 'gelo', qual palavra vem primeiro?",
+    "opcoes": [
+      "gelo",
+      "nenhuma",
+      "gato"
+    ],
+    "correta": 2,
+    "explicacao": "As duas começam com G, mas A vem antes de E.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Entre 'lago' e 'lua', qual palavra vem primeiro?",
+    "opcoes": [
+      "lago",
+      "lua",
+      "as duas"
+    ],
+    "correta": 0,
+    "explicacao": "As duas começam com L, mas A vem antes de U.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Entre 'mesa' e 'mola', qual palavra vem primeiro?",
+    "opcoes": [
+      "mola",
+      "mesa",
+      "nenhuma"
+    ],
+    "correta": 1,
+    "explicacao": "As duas começam com M, mas E vem antes de O.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Entre 'pato' e 'porta', qual palavra vem primeiro?",
+    "opcoes": [
+      "porta",
+      "as duas",
+      "pato"
+    ],
+    "correta": 2,
+    "explicacao": "As duas começam com P, mas A vem antes de O.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Entre 'sapo' e 'suco', qual palavra vem primeiro?",
+    "opcoes": [
+      "sapo",
+      "suco",
+      "nenhuma"
+    ],
+    "correta": 0,
+    "explicacao": "As duas começam com S, mas A vem antes de U.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 26,
+    "enunciado": "Entre 'tatu' e 'tigre', qual palavra vem primeiro?",
+    "opcoes": [
+      "tigre",
+      "tatu",
+      "as duas"
+    ],
+    "correta": 1,
+    "explicacao": "As duas começam com T, mas A vem antes de I.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 27,
+    "enunciado": "Entre 'vaca' e 'vela', qual palavra vem primeiro?",
+    "opcoes": [
+      "vela",
+      "nenhuma",
+      "vaca"
+    ],
+    "correta": 2,
+    "explicacao": "As duas começam com V, mas A vem antes de E.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 28,
+    "enunciado": "As palavras 'cama' e 'cano' começam com CA. Qual vem primeiro?",
+    "opcoes": [
+      "cama",
+      "cano",
+      "as duas"
+    ],
+    "correta": 0,
+    "explicacao": "Olhando a terceira letra, M vem antes de N.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 29,
+    "enunciado": "As palavras 'bola' e 'bota' começam com BO. Qual vem primeiro?",
+    "opcoes": [
+      "bota",
+      "bola",
+      "nenhuma"
+    ],
+    "correta": 1,
+    "explicacao": "Olhando a terceira letra, L vem antes de T.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 30,
+    "enunciado": "As palavras 'pato' e 'pano' começam com PA. Qual vem primeiro?",
+    "opcoes": [
+      "pato",
+      "as duas",
+      "pano"
+    ],
+    "correta": 2,
+    "explicacao": "Olhando a terceira letra, N vem antes de T.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 31,
+    "enunciado": "Qual lista está em ordem alfabética?",
+    "opcoes": [
+      "anel, dado, gato",
+      "dado, anel, gato",
+      "gato, dado, anel"
+    ],
+    "correta": 0,
+    "explicacao": "As letras iniciais A, D, G seguem a ordem do alfabeto.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 33,
+    "enunciado": "Qual lista de animais está em ordem alfabética?",
+    "opcoes": [
+      "leão, cabra, zebra",
+      "zebra, leão, cabra",
+      "cabra, leão, zebra"
+    ],
+    "correta": 2,
+    "explicacao": "As letras C, L, Z seguem a ordem do alfabeto.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 34,
+    "enunciado": "Qual lista de comidas está em ordem alfabética?",
+    "opcoes": [
+      "arroz, feijão, queijo",
+      "feijão, arroz, queijo",
+      "queijo, feijão, arroz"
+    ],
+    "correta": 0,
+    "explicacao": "As iniciais A, F, Q estão em ordem alfabética.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 35,
+    "enunciado": "Qual lista de cores está em ordem alfabética?",
+    "opcoes": [
+      "rosa, amarelo, verde",
+      "amarelo, rosa, verde",
+      "verde, rosa, amarelo"
+    ],
+    "correta": 1,
+    "explicacao": "As letras A, R, V seguem a ordem do alfabeto.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 36,
+    "enunciado": "Qual lista de nomes está em ordem alfabética?",
+    "opcoes": [
+      "Júlia, Caio, Sofia",
+      "Sofia, Júlia, Caio",
+      "Caio, Júlia, Sofia"
+    ],
+    "correta": 2,
+    "explicacao": "As letras iniciais C, J, S estão na ordem certa.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 37,
+    "enunciado": "Qual lista de brinquedos está em ordem alfabética?",
+    "opcoes": [
+      "boneca, peteca, pipa",
+      "peteca, boneca, pipa",
+      "pipa, peteca, boneca"
+    ],
+    "correta": 0,
+    "explicacao": "Em boneca (B), peteca (PE) e pipa (PI), a ordem está certa.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 39,
+    "enunciado": "Qual lista de objetos está em ordem alfabética?",
+    "opcoes": [
+      "garfo, copo, prato",
+      "prato, garfo, copo",
+      "copo, garfo, prato"
+    ],
+    "correta": 2,
+    "explicacao": "As letras C, G, P estão na ordem do alfabeto.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 40,
+    "enunciado": "Qual lista está na ordem alfabética certa?",
+    "opcoes": [
+      "dedo, mão, pé",
+      "mão, dedo, pé",
+      "pé, mão, dedo"
+    ],
+    "correta": 0,
+    "explicacao": "As iniciais D, M, P seguem a ordem alfabética.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 41,
+    "enunciado": "Qual letra vem logo depois do 'A' no alfabeto?",
+    "opcoes": [
+      "C",
+      "B",
+      "D"
+    ],
+    "correta": 1,
+    "explicacao": "A sequência do alfabeto começa com A, B, C.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 42,
+    "enunciado": "Qual letra vem logo depois do 'E' no alfabeto?",
+    "opcoes": [
+      "D",
+      "G",
+      "F"
+    ],
+    "correta": 2,
+    "explicacao": "Depois da letra E vem a letra F.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 43,
+    "enunciado": "Qual letra vem logo depois do 'J' no alfabeto?",
+    "opcoes": [
+      "K",
+      "I",
+      "L"
+    ],
+    "correta": 0,
+    "explicacao": "No alfabeto, depois de J vem a letra K.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 44,
+    "enunciado": "Qual letra vem logo depois do 'N' no alfabeto?",
+    "opcoes": [
+      "M",
+      "O",
+      "P"
+    ],
+    "correta": 1,
+    "explicacao": "A sequência é M, N, O.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 45,
+    "enunciado": "Qual letra vem logo depois do 'T' no alfabeto?",
+    "opcoes": [
+      "S",
+      "V",
+      "U"
+    ],
+    "correta": 2,
+    "explicacao": "Depois da letra T vem a vogal U.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 46,
+    "enunciado": "Qual letra vem antes do 'G' no alfabeto?",
+    "opcoes": [
+      "F",
+      "H",
+      "I"
+    ],
+    "correta": 0,
+    "explicacao": "Antes da letra G vem a letra F.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 47,
+    "enunciado": "Qual letra vem antes do 'M' no alfabeto?",
+    "opcoes": [
+      "N",
+      "L",
+      "O"
+    ],
+    "correta": 1,
+    "explicacao": "A sequência é L, M, N, então L vem antes.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 48,
+    "enunciado": "Qual letra vem antes do 'S' no alfabeto?",
+    "opcoes": [
+      "T",
+      "U",
+      "R"
+    ],
+    "correta": 2,
+    "explicacao": "Antes da letra S vem a letra R.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 49,
+    "enunciado": "Qual letra completa a sequência: 'B, C, __, E'?",
+    "opcoes": [
+      "D",
+      "F",
+      "A"
+    ],
+    "correta": 0,
+    "explicacao": "A sequência certa é B, C, D, E.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 50,
+    "enunciado": "Qual letra completa a sequência: 'L, M, __, O'?",
+    "opcoes": [
+      "P",
+      "N",
+      "K"
+    ],
+    "correta": 1,
+    "explicacao": "A sequência certa é L, M, N, O.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 51,
+    "enunciado": "Qual palavra vem primeiro na chamada: 'Davi', 'Bia' ou 'Gabriel'?",
+    "opcoes": [
+      "Davi",
+      "Gabriel",
+      "Bia"
+    ],
+    "correta": 2,
+    "explicacao": "Bia começa com B, que vem antes de D e G.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 52,
+    "enunciado": "Qual palavra vem primeiro na chamada: 'Mariana', 'Helena' ou 'Otávio'?",
+    "opcoes": [
+      "Helena",
+      "Mariana",
+      "Otávio"
+    ],
+    "correta": 0,
+    "explicacao": "Helena começa com H, que vem antes de M e O.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 53,
+    "enunciado": "Qual palavra vem primeiro na chamada: 'Tiago', 'Rafael' ou 'Carla'?",
+    "opcoes": [
+      "Rafael",
+      "Carla",
+      "Tiago"
+    ],
+    "correta": 1,
+    "explicacao": "Carla começa com C, que vem antes de R e T.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 54,
+    "enunciado": "Qual palavra vem primeiro no dicionário: 'nuvem', 'fogo' ou 'chuva'?",
+    "opcoes": [
+      "fogo",
+      "nuvem",
+      "chuva"
+    ],
+    "correta": 2,
+    "explicacao": "Chuva começa com C, que vem antes de F e N.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 55,
+    "enunciado": "Qual palavra vem primeiro no dicionário: 'peixe', 'sapo' ou 'jacaré'?",
+    "opcoes": [
+      "jacaré",
+      "peixe",
+      "sapo"
+    ],
+    "correta": 0,
+    "explicacao": "Jacaré começa com J, que vem antes de P e S.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 56,
+    "enunciado": "Qual palavra vem antes de 'gato' no dicionário?",
+    "opcoes": [
+      "leão",
+      "foca",
+      "rato"
+    ],
+    "correta": 1,
+    "explicacao": "Foca começa com F, que vem antes de G.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 57,
+    "enunciado": "Qual palavra vem antes de 'pato' no dicionário?",
+    "opcoes": [
+      "rato",
+      "tucano",
+      "macaco"
+    ],
+    "correta": 2,
+    "explicacao": "Macaco começa com M, que vem antes de P.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 58,
+    "enunciado": "Qual palavra vem depois de 'cavalo' no dicionário?",
+    "opcoes": [
+      "elefante",
+      "abelha",
+      "bola"
+    ],
+    "correta": 0,
+    "explicacao": "Elefante começa com E, que vem depois de C.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 59,
+    "enunciado": "Qual palavra vem depois de 'sapo' no dicionário?",
+    "opcoes": [
+      "gato",
+      "tigre",
+      "pato"
+    ],
+    "correta": 1,
+    "explicacao": "Tigre começa com T, que vem depois de S.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 62,
+    "enunciado": "Qual palavra está escrita certa e vem antes de 'bola'?",
+    "opcoes": [
+      "abelia",
+      "abelha",
+      "abela"
+    ],
+    "correta": 1,
+    "explicacao": "Abelha começa com A e se escreve com LH.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 63,
+    "enunciado": "Qual palavra está escrita certa e vem antes de 'gato'?",
+    "opcoes": [
+      "coelio",
+      "coelo",
+      "coelho"
+    ],
+    "correta": 2,
+    "explicacao": "Coelho começa com C e se escreve com LH.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 64,
+    "enunciado": "Qual palavra está escrita certa e vem antes de 'pato'?",
+    "opcoes": [
+      "galinha",
+      "galina",
+      "galiha"
+    ],
+    "correta": 0,
+    "explicacao": "Galinha começa com G e se escreve com NH.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 65,
+    "enunciado": "Na frase 'O gato bebeu leite.', qual palavra vem primeiro na ordem alfabética?",
+    "opcoes": [
+      "gato",
+      "bebeu",
+      "leite"
+    ],
+    "correta": 1,
+    "explicacao": "Bebeu começa com B, antes de G, L e O.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 66,
+    "enunciado": "Na frase 'A menina comeu maçã.', qual palavra vem primeiro na ordem alfabética?",
+    "opcoes": [
+      "comeu",
+      "menina",
+      "A"
+    ],
+    "correta": 2,
+    "explicacao": "A letra A é a primeira letra do alfabeto.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 67,
+    "enunciado": "Na frase 'Papai comprou pão.', qual palavra vem primeiro na ordem alfabética?",
+    "opcoes": [
+      "comprou",
+      "Papai",
+      "pão"
+    ],
+    "correta": 0,
+    "explicacao": "Comprou começa com C, que vem antes de P.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 68,
+    "enunciado": "Qual palavra começa com a primeira letra do alfabeto?",
+    "opcoes": [
+      "boné",
+      "anel",
+      "copo"
+    ],
+    "correta": 1,
+    "explicacao": "A primeira letra do alfabeto é A, inicial de anel.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 69,
+    "enunciado": "Qual palavra começa com a última letra do alfabeto?",
+    "opcoes": [
+      "tigre",
+      "urso",
+      "zebra"
+    ],
+    "correta": 2,
+    "explicacao": "A última letra do alfabeto é Z, inicial de zebra.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 70,
+    "enunciado": "Se organizarmos 'sol', 'lua' e 'estrela' em ordem alfabética, qual fica no meio?",
+    "opcoes": [
+      "lua",
+      "estrela",
+      "sol"
+    ],
+    "correta": 0,
+    "explicacao": "A ordem é estrela (E), lua (L), sol (S), então lua fica no meio.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  }
+]

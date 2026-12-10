@@ -1,0 +1,52 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-10/EF01LP10.json por build/importar-lp.js (51 itens)
+escolha | Entre 'amor' e 'azul', qual palavra vem primeiro? | *amor | azul | as duas | As duas começam com A, mas M vem antes de Z. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Entre 'bolo' e 'bule', qual palavra vem primeiro? | bule | *bolo | nenhuma | As duas começam com B, mas O vem antes de U. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Entre 'casa' e 'cola', qual palavra vem primeiro? | cola | as duas | *casa | As duas começam com C, mas A vem antes de O. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Entre 'doce' e 'duro', qual palavra vem primeiro? | *doce | duro | nenhuma | As duas começam com D, mas O vem antes de U. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Entre 'festa' e 'fita', qual palavra vem primeiro? | fita | *festa | as duas | As duas começam com F, mas E vem antes de I. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Entre 'gato' e 'gelo', qual palavra vem primeiro? | gelo | nenhuma | *gato | As duas começam com G, mas A vem antes de E. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Entre 'lago' e 'lua', qual palavra vem primeiro? | *lago | lua | as duas | As duas começam com L, mas A vem antes de U. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Entre 'mesa' e 'mola', qual palavra vem primeiro? | mola | *mesa | nenhuma | As duas começam com M, mas E vem antes de O. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Entre 'pato' e 'porta', qual palavra vem primeiro? | porta | as duas | *pato | As duas começam com P, mas A vem antes de O. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Entre 'sapo' e 'suco', qual palavra vem primeiro? | *sapo | suco | nenhuma | As duas começam com S, mas A vem antes de U. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Entre 'tatu' e 'tigre', qual palavra vem primeiro? | tigre | *tatu | as duas | As duas começam com T, mas A vem antes de I. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Entre 'vaca' e 'vela', qual palavra vem primeiro? | vela | nenhuma | *vaca | As duas começam com V, mas A vem antes de E. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | As palavras 'cama' e 'cano' começam com CA. Qual vem primeiro? | *cama | cano | as duas | Olhando a terceira letra, M vem antes de N. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | As palavras 'bola' e 'bota' começam com BO. Qual vem primeiro? | bota | *bola | nenhuma | Olhando a terceira letra, L vem antes de T. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | As palavras 'pato' e 'pano' começam com PA. Qual vem primeiro? | pato | as duas | *pano | Olhando a terceira letra, N vem antes de T. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual lista está em ordem alfabética? | *anel, dado, gato | dado, anel, gato | gato, dado, anel | As letras iniciais A, D, G seguem a ordem do alfabeto. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual lista de animais está em ordem alfabética? | leão, cabra, zebra | zebra, leão, cabra | *cabra, leão, zebra | As letras C, L, Z seguem a ordem do alfabeto. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual lista de comidas está em ordem alfabética? | *arroz, feijão, queijo | feijão, arroz, queijo | queijo, feijão, arroz | As iniciais A, F, Q estão em ordem alfabética. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual lista de cores está em ordem alfabética? | rosa, amarelo, verde | *amarelo, rosa, verde | verde, rosa, amarelo | As letras A, R, V seguem a ordem do alfabeto. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual lista de nomes está em ordem alfabética? | Júlia, Caio, Sofia | Sofia, Júlia, Caio | *Caio, Júlia, Sofia | As letras iniciais C, J, S estão na ordem certa. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual lista de brinquedos está em ordem alfabética? | *boneca, peteca, pipa | peteca, boneca, pipa | pipa, peteca, boneca | Em boneca (B), peteca (PE) e pipa (PI), a ordem está certa. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual lista de objetos está em ordem alfabética? | garfo, copo, prato | prato, garfo, copo | *copo, garfo, prato | As letras C, G, P estão na ordem do alfabeto. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual lista está na ordem alfabética certa? | *dedo, mão, pé | mão, dedo, pé | pé, mão, dedo | As iniciais D, M, P seguem a ordem alfabética. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual letra vem logo depois do 'A' no alfabeto? | C | *B | D | A sequência do alfabeto começa com A, B, C. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual letra vem logo depois do 'E' no alfabeto? | D | G | *F | Depois da letra E vem a letra F. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual letra vem logo depois do 'J' no alfabeto? | *K | I | L | No alfabeto, depois de J vem a letra K. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual letra vem logo depois do 'N' no alfabeto? | M | *O | P | A sequência é M, N, O. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual letra vem logo depois do 'T' no alfabeto? | S | V | *U | Depois da letra T vem a vogal U. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual letra vem antes do 'G' no alfabeto? | *F | H | I | Antes da letra G vem a letra F. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual letra vem antes do 'M' no alfabeto? | N | *L | O | A sequência é L, M, N, então L vem antes. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual letra vem antes do 'S' no alfabeto? | T | U | *R | Antes da letra S vem a letra R. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual letra completa a sequência: 'B, C, __, E'? | *D | F | A | A sequência certa é B, C, D, E. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual letra completa a sequência: 'L, M, __, O'? | P | *N | K | A sequência certa é L, M, N, O. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual palavra vem primeiro na chamada: 'Davi', 'Bia' ou 'Gabriel'? | Davi | Gabriel | *Bia | Bia começa com B, que vem antes de D e G. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual palavra vem primeiro na chamada: 'Mariana', 'Helena' ou 'Otávio'? | *Helena | Mariana | Otávio | Helena começa com H, que vem antes de M e O. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual palavra vem primeiro na chamada: 'Tiago', 'Rafael' ou 'Carla'? | Rafael | *Carla | Tiago | Carla começa com C, que vem antes de R e T. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual palavra vem primeiro no dicionário: 'nuvem', 'fogo' ou 'chuva'? | fogo | nuvem | *chuva | Chuva começa com C, que vem antes de F e N. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual palavra vem primeiro no dicionário: 'peixe', 'sapo' ou 'jacaré'? | *jacaré | peixe | sapo | Jacaré começa com J, que vem antes de P e S. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual palavra vem antes de 'gato' no dicionário? | leão | *foca | rato | Foca começa com F, que vem antes de G. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual palavra vem antes de 'pato' no dicionário? | rato | tucano | *macaco | Macaco começa com M, que vem antes de P. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual palavra vem depois de 'cavalo' no dicionário? | *elefante | abelha | bola | Elefante começa com E, que vem depois de C. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual palavra vem depois de 'sapo' no dicionário? | gato | *tigre | pato | Tigre começa com T, que vem depois de S. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual palavra está escrita certa e vem antes de 'bola'? | abelia | *abelha | abela | Abelha começa com A e se escreve com LH. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual palavra está escrita certa e vem antes de 'gato'? | coelio | coelo | *coelho | Coelho começa com C e se escreve com LH. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual palavra está escrita certa e vem antes de 'pato'? | *galinha | galina | galiha | Galinha começa com G e se escreve com NH. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Na frase 'O gato bebeu leite.', qual palavra vem primeiro na ordem alfabética? | gato | *bebeu | leite | Bebeu começa com B, antes de G, L e O. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Na frase 'A menina comeu maçã.', qual palavra vem primeiro na ordem alfabética? | comeu | menina | *A | A letra A é a primeira letra do alfabeto. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Na frase 'Papai comprou pão.', qual palavra vem primeiro na ordem alfabética? | *comprou | Papai | pão | Comprou começa com C, que vem antes de P. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual palavra começa com a primeira letra do alfabeto? | boné | *anel | copo | A primeira letra do alfabeto é A, inicial de anel. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual palavra começa com a última letra do alfabeto? | tigre | urso | *zebra | A última letra do alfabeto é Z, inicial de zebra. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Se organizarmos 'sol', 'lua' e 'estrela' em ordem alfabética, qual fica no meio? | *lua | estrela | sol | A ordem é estrela (E), lua (L), sol (S), então lua fica no meio. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10

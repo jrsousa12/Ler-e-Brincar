@@ -1,0 +1,9 @@
+Corrija só estas questões, sem mudar as outras, e mande o lote inteiro de novo, em JSON, no mesmo formato:
+
+Questão 62:
+  - tipo de errada "trocou_ideia" não existe (troca-letra, falta-letra, sobra-letra, junta-separa, conta-errada, parecida, outra-classe, sinal-errado)
+  - tipo de errada "trocou_ideia" não existe (troca-letra, falta-letra, sobra-letra, junta-separa, conta-errada, parecida, outra-classe, sinal-errado)
+
+Questão 63:
+  - tipo de errada "trocou_ideia" não existe (troca-letra, falta-letra, sobra-letra, junta-separa, conta-errada, parecida, outra-classe, sinal-errado)
+  - tipo de errada "trocou_ideia" não existe (troca-letra, falta-letra, sobra-letra, junta-separa, conta-errada, parecida, outra-classe, sinal-errado)

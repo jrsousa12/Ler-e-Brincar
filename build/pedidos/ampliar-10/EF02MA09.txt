@@ -1,0 +1,67 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-10/EF02MA09.json por build/importar-mat.js (66 itens)
+? Qual número completa a sequência de 2 em 2: 8, 10, 12, __? | 13 | *14 | 16 | Contando de 2 em 2 depois do 12 vem o 14. | bncc=EF02MA09 | emoji=🔢
+? Qual número completa a sequência de 2 em 2: 18, 20, 22, __? | 23 | 26 | *24 | Somando 2 ao 22 chegamos ao 24. | bncc=EF02MA09 | emoji=🔢
+? Qual número completa a sequência de 2 em 2: 26, 28, 30, __? | *32 | 31 | 34 | Contando de 2 em 2 depois do 30 vem o 32. | bncc=EF02MA09 | emoji=🔢
+? Qual número completa a sequência de 2 em 2: 34, 36, 38, __? | 39 | *40 | 42 | Somando 2 ao 38 encontramos o 40. | bncc=EF02MA09 | emoji=🔢
+? Qual número completa a sequência de 2 em 2: 46, 48, 50, __? | 51 | 54 | *52 | Contando de 2 em 2 depois do 50 vem o 52. | bncc=EF02MA09 | emoji=🔢
+? Qual número completa a sequência de 2 em 2: 56, 58, 60, __? | *62 | 61 | 64 | Somando 2 ao 60 chegamos ao 62. | bncc=EF02MA09 | emoji=🔢
+? Qual número completa a sequência de 2 em 2: 72, 74, 76, __? | 77 | *78 | 80 | Contando de 2 em 2 depois do 76 vem o 78. | bncc=EF02MA09 | emoji=🔢
+? Qual número completa a sequência de 2 em 2: 80, 82, 84, __? | 85 | 88 | *86 | Somando 2 ao 84 encontramos o 86. | bncc=EF02MA09 | emoji=🔢
+? Qual número completa a sequência de 2 em 2: 88, 90, 92, __? | *94 | 93 | 96 | Contando de 2 em 2 depois do 92 vem o 94. | bncc=EF02MA09 | emoji=🔢
+? Qual número completa a sequência de 2 em 2: 94, 96, 98, __? | 99 | *100 | 90 | Somando 2 ao 98 chegamos ao 100. | bncc=EF02MA09 | emoji=🔢
+? Qual número falta na sequência de 2 em 2: 14, 16, __, 20, 22? | 17 | 15 | *18 | Entre 16 e 20, contando de 2 em 2, fica o 18. | bncc=EF02MA09 | emoji=🔢
+? Qual número falta na sequência de 2 em 2: 38, 40, __, 44, 46? | *42 | 41 | 39 | Entre 40 e 44, somando 2 ao 40, fica o 42. | bncc=EF02MA09 | emoji=🔢
+? Qual número falta na sequência de 2 em 2: 66, 68, __, 72, 74? | 69 | *70 | 67 | Entre 68 e 72, contando de 2 em 2, fica o 70. | bncc=EF02MA09 | emoji=🔢
+? Qual número falta na sequência de 2 em 2: 84, 86, __, 90, 92? | 87 | 85 | *88 | Entre 86 e 90, contando de 2 em 2, fica o 88. | bncc=EF02MA09 | emoji=🔢
+? Qual número vem antes na sequência de 2 em 2: __, 24, 26, 28? | *22 | 23 | 20 | Tirando 2 do 24 encontramos o 22. | bncc=EF02MA09 | emoji=🔢
+? Qual número vem antes na sequência de 2 em 2: __, 62, 64, 66? | 61 | *60 | 58 | Tirando 2 do 62 chegamos ao 60. | bncc=EF02MA09 | emoji=🔢
+? Na sequência de ímpares de 2 em 2: 11, 13, 15, __. Qual vem depois? | 16 | 19 | *17 | Contando de 2 em 2 depois do 15 vem o 17. | bncc=EF02MA09 | emoji=🔢
+? Na sequência de ímpares de 2 em 2: 25, 27, 29, __. Qual vem depois? | *31 | 30 | 33 | Somando 2 ao 29 encontramos o 31. | bncc=EF02MA09 | emoji=🔢
+? Qual número completa a sequência regressiva de 2 em 2: 30, 28, 26, __? | 25 | *24 | 22 | Voltando de 2 em 2 a partir do 26 chegamos ao 24. | bncc=EF02MA09 | emoji=🔢
+? Qual número completa a sequência regressiva de 2 em 2: 44, 42, 40, __? | 39 | 36 | *38 | Tirando 2 do 40 encontramos o 38. | bncc=EF02MA09 | emoji=🔢
+? Qual número completa a sequência regressiva de 2 em 2: 70, 68, 66, __? | *64 | 65 | 62 | Voltando de 2 em 2 a partir do 66 vem o 64. | bncc=EF02MA09 | emoji=🔢
+? Qual número completa a sequência regressiva de 2 em 2: 90, 88, 86, __? | 85 | *84 | 82 | Tirando 2 do 86 chegamos ao 84. | bncc=EF02MA09 | emoji=🔢
+? Ana pulou de 2 em 2 na trilha: 10, 12, 14, __. Onde ela parou? | 15 | 18 | *16 | Depois do 14, pulando de 2 em 2, vem o 16. | bncc=EF02MA09 | emoji=🎲
+? Pedro organizou carrinhos de 2 em 2: 4, 6, 8, 10, __. Qual é o próximo? | *12 | 11 | 14 | Contando de 2 em 2 depois do 10 vem o 12. | bncc=EF02MA09 | emoji=🚗
+? Qual número completa a sequência de 5 em 5: 25, 30, 35, __? | 36 | *40 | 45 | Somando 5 ao 35 chegamos ao 40. | bncc=EF02MA09 | emoji=🖐️
+? Qual número completa a sequência de 5 em 5: 35, 40, 45, __? | 46 | 55 | *50 | Contando de 5 em 5 depois do 45 vem o 50. | bncc=EF02MA09 | emoji=🖐️
+? Qual número completa a sequência de 5 em 5: 55, 60, 65, __? | *70 | 66 | 75 | Somando 5 ao 65 encontramos o 70. | bncc=EF02MA09 | emoji=🖐️
+? Qual número completa a sequência de 5 em 5: 60, 65, 70, __? | 71 | *75 | 80 | Contando de 5 em 5 depois do 70 vem o 75. | bncc=EF02MA09 | emoji=🖐️
+? Qual número completa a sequência de 5 em 5: 85, 90, 95, __? | 96 | 90 | *100 | Somando 5 ao 95 chegamos ao 100. | bncc=EF02MA09 | emoji=🖐️
+? Qual número falta na sequência de 5 em 5: 5, 10, __, 20, 25? | *15 | 12 | 16 | Entre 10 e 20, contando de 5 em 5, fica o 15. | bncc=EF02MA09 | emoji=🖐️
+? Qual número falta na sequência de 5 em 5: 30, 35, __, 45, 50? | 36 | *40 | 42 | Entre 35 e 45, somando 5 ao 35, fica o 40. | bncc=EF02MA09 | emoji=🖐️
+? Qual número falta na sequência de 5 em 5: 45, 50, __, 60, 65? | 51 | 58 | *55 | Entre 50 e 60, contando de 5 em 5, fica o 55. | bncc=EF02MA09 | emoji=🖐️
+? Qual número falta na sequência de 5 em 5: 65, 70, __, 80, 85? | *75 | 72 | 76 | Entre 70 e 80, somando 5 ao 70, fica o 75. | bncc=EF02MA09 | emoji=🖐️
+? Qual número vem antes na sequência de 5 em 5: __, 20, 25, 30? | 19 | *15 | 10 | Tirando 5 do 20 encontramos o 15. | bncc=EF02MA09 | emoji=🖐️
+? Qual número vem antes na sequência de 5 em 5: __, 55, 60, 65? | 54 | 45 | *50 | Tirando 5 do 55 chegamos ao 50. | bncc=EF02MA09 | emoji=🖐️
+? Qual número completa a sequência regressiva de 5 em 5: 40, 35, 30, __? | *25 | 29 | 20 | Voltando de 5 em 5 a partir do 30 vem o 25. | bncc=EF02MA09 | emoji=🖐️
+? Qual número completa a sequência regressiva de 5 em 5: 75, 70, 65, __? | 64 | *60 | 55 | Tirando 5 do 65 encontramos o 60. | bncc=EF02MA09 | emoji=🖐️
+? Qual número completa a sequência regressiva de 5 em 5: 95, 90, 85, __? | 84 | 75 | *80 | Voltando de 5 em 5 a partir do 85 vem o 80. | bncc=EF02MA09 | emoji=🖐️
+? Na sequência de 5 em 5 começando em 2: 2, 7, 12, __. Qual é o próximo? | *17 | 13 | 15 | Somando 5 ao 12 chegamos ao 17. | bncc=EF02MA09 | emoji=🔢
+? Na sequência de 5 em 5 começando em 3: 3, 8, 13, __. Qual é o próximo? | 14 | *18 | 15 | Somando 5 ao 13 encontramos o 18. | bncc=EF02MA09 | emoji=🔢
+? Júlia contou adesivos em grupos de 5: 15, 20, 25, __. Quantos são agora? | 26 | 35 | *30 | Contando de 5 em 5 depois do 25 vem o 30. | bncc=EF02MA09 | emoji=⭐
+? No relógio, os minutos pulam de 5 em 5: 5, 10, 15, 20, __. Qual vem depois? | *25 | 21 | 30 | Depois de 20 minutos, somando 5, temos 25. | bncc=EF02MA09 | emoji=⏰
+? Qual número completa a sequência de 10 em 10: 20, 30, 40, __? | 41 | *50 | 60 | Somando 10 ao 40 chegamos ao 50. | bncc=EF02MA09 | emoji=🔟
+? Qual número completa a sequência de 10 em 10: 50, 60, 70, __? | 71 | 90 | *80 | Contando de 10 em 10 depois do 70 vem o 80. | bncc=EF02MA09 | emoji=🔟
+? Qual número falta na sequência de 10 em 10: 30, 40, __, 60, 70? | *50 | 45 | 52 | Entre 40 e 60, contando de 10 em 10, fica o 50. | bncc=EF02MA09 | emoji=🔟
+? Qual número falta na sequência de 10 em 10: 50, 60, __, 80, 90? | 65 | *70 | 72 | Entre 60 e 80, somando 10 ao 60, fica o 70. | bncc=EF02MA09 | emoji=🔟
+? Qual número vem antes na sequência de 10 em 10: __, 50, 60, 70? | 49 | 30 | *40 | Tirando 10 do 50 encontramos o 40. | bncc=EF02MA09 | emoji=🔟
+? Qual número vem antes na sequência de 10 em 10: __, 80, 90, 100? | *70 | 79 | 60 | Tirando 10 do 80 chegamos ao 70. | bncc=EF02MA09 | emoji=🔟
+? Qual número completa a sequência regressiva de 10 em 10: 60, 50, 40, __? | 39 | *30 | 20 | Voltando de 10 em 10 a partir do 40 vem o 30. | bncc=EF02MA09 | emoji=🔟
+? Qual número completa a sequência regressiva de 10 em 10: 100, 90, 80, __? | 79 | 60 | *70 | Tirando 10 do 80 encontramos o 70. | bncc=EF02MA09 | emoji=🔟
+? Na sequência de 10 em 10 começando em 5: 5, 15, 25, __. Qual vem depois? | *35 | 26 | 45 | Somando 10 ao 25 chegamos ao 35. | bncc=EF02MA09 | emoji=🔟
+? Na sequência de 10 em 10 começando em 12: 12, 22, 32, __. Qual vem depois? | 33 | *42 | 52 | Somando 10 ao 32 encontramos o 42. | bncc=EF02MA09 | emoji=🔟
+? Na sequência de 10 em 10 começando em 17: 17, 27, 37, __. Qual vem depois? | 38 | 57 | *47 | Somando 10 ao 37 chegamos ao 47. | bncc=EF02MA09 | emoji=🔟
+? Na sequência de 10 em 10 começando em 24: 24, 34, 44, __. Qual vem depois? | *54 | 45 | 64 | Somando 10 ao 44 encontramos o 54. | bncc=EF02MA09 | emoji=🔟
+? Caio contou lápis em pacotes de 10: 10, 20, 30, 40, __. Qual é o próximo? | 45 | *50 | 60 | Contando de 10 em 10 depois do 40 vem o 50. | bncc=EF02MA09 | emoji=✏️
+? Qual sequência está contando de 5 em 5 corretamente? | 25, 26, 27, 28 | *25, 30, 35, 40 | 25, 35, 45, 55 | A sequência 25, 30, 35, 40 aumenta de 5 em 5. | bncc=EF02MA09 | emoji=🖐️
+? Qual sequência está contando de 10 em 10 corretamente? | *30, 40, 50, 60 | 30, 35, 40, 45 | 30, 31, 32, 33 | A sequência 30, 40, 50, 60 aumenta de 10 em 10. | bncc=EF02MA09 | emoji=🔟
+? Na sequência 4, 6, 8, 10, 12, os números aumentam de quanto em quanto? | de 1 em 1 | de 5 em 5 | *de 2 em 2 | De 4 para 6, de 6 para 8, aumentamos de 2 em 2. | bncc=EF02MA09 | emoji=🔢
+? Na sequência 15, 20, 25, 30, 35, os números aumentam de quanto em quanto? | *de 5 em 5 | de 2 em 2 | de 10 em 10 | De 15 para 20 e de 20 para 25, somamos de 5 em 5. | bncc=EF02MA09 | emoji=🖐️
+? Na sequência 40, 50, 60, 70, 80, os números aumentam de quanto em quanto? | de 5 em 5 | *de 10 em 10 | de 2 em 2 | De 40 para 50 e de 50 para 60, aumentamos de 10 em 10. | bncc=EF02MA09 | emoji=🔟
+? Na sequência 30, 28, 26, 24, os números estão aumentando ou diminuindo? | aumentando de 2 em 2 | diminuindo de 5 em 5 | *diminuindo de 2 em 2 | Os números ficam menores, diminuindo de 2 em 2: tiramos 2 a cada passo. | bncc=EF02MA09 | emoji=📉
+? Na sequência 60, 55, 50, 45, o que acontece com os números? | *diminuem de 5 em 5 | aumentam de 5 em 5 | diminuem de 10 em 10 | Os números diminuem de 5 em 5: 60, 55, 50, 45. | bncc=EF02MA09 | emoji=📉
+? Qual número NÃO pertence à sequência de 2 em 2: 10, 12, 15, 16, 18? | 12 | *15 | 16 | Depois do 12 deveria vir o 14, não o 15. | bncc=EF02MA09 | emoji=🔍
+? Qual número NÃO pertence à sequência de 5 em 5: 20, 25, 32, 35, 40? | 25 | 40 | *32 | Depois do 25 deveria vir o 30, não o 32. | bncc=EF02MA09 | emoji=🔍
+? Qual número NÃO pertence à sequência de 10 em 10: 10, 20, 30, 45, 50? | *45 | 40 | 48 | Depois do 30 deveria vir o 40, não o 45. | bncc=EF02MA09 | emoji=🔍
+? Se começarmos no 0 e pularmos 3 vezes de 5 em 5, em qual número chegamos? | 10 | *15 | 22 | Pulando 3 vezes de 5 em 5 temos 5, 10 e 15. | bncc=EF02MA09 | emoji=🐸
