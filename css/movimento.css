@@ -72,6 +72,10 @@
 .confete i{position:absolute;top:-20px;width:10px;height:14px;border-radius:2px;animation:cair 2.2s ease-in forwards}
 @keyframes cair{to{top:110%;transform:rotate(720deg)}}
 
+/* Cuidar da capivara: a fruta vai até a boca e some */
+.cuidar-fruta{animation:comer 2.2s ease-in forwards}
+@keyframes comer{0%{opacity:0;transform:translate(-50%,10%) scale(.6)}20%{opacity:1;transform:translate(-50%,-50%) scale(1)}70%{opacity:1;transform:translate(-50%,-70%) scale(.8)}100%{opacity:0;transform:translate(-50%,-80%) scale(.2)}}
+
 /* Mapa da jornada: a capivara anda de uma casinha até a outra */
 .jornada-capivara{transition:left 1.4s ease-in-out,top 1.4s ease-in-out}
 
@@ -85,5 +89,5 @@
 @media (prefers-reduced-motion: reduce){
   .container > div,.bloco-menu,.opcao,.feedback,.missao-icone,.passo.atual,.nav-inferior a.ativo .icone,
   .mascote-svg,.mascote-svg *,.missao-completa,.medalha-missao,.estrelas-premio span,
-  .caixa-selo,.selo-ganho,.selo-raios{animation:none}
+  .caixa-selo,.selo-ganho,.selo-raios,.cuidar-fruta{animation:none}
 }

@@ -3,7 +3,7 @@
 LB.TITULOS_TELA = {
   home: 'Ler & Brincar', brincar: '🎮 Brincar', portugues: '📝 Português', matematica: '🧮 Matemática', premios: '🏆 Prêmios',
   missao: '🚀 Missão do dia', ler: '📖 Histórias', historia: '📖 Histórias', colorir: '🎨 Desenhos para colorir',
-  'colorir-item': '🎨 Colorir', recompensas: '🏅 Minhas conquistas', jornada: '🗺️ Minha jornada', responsavel: '🔒 Área do responsável',
+  'colorir-item': '🎨 Colorir', recompensas: '🏅 Minhas conquistas', jornada: '🗺️ Minha jornada', cuidar: '🧸 Cuidar da capivara', responsavel: '🔒 Área do responsável',
   silabas: '🧩 Monte a Palavra', memoria: '🃏 Memória', 'som-figura': '🔊 Som e Figura', ordem: '🔢 Ordem dos Fatos',
   mercado: '🛒 Mercadinho', trem: '🚂 Trem dos números', pacote: '📦 Pacotes de contas'
 };

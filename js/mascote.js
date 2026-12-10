@@ -3,7 +3,7 @@
 // Animações em css/movimento.css (classes c-olhos, c-braco, c-confete).
 LB.mascote = (function () {
   'use strict';
-  const desenho = humor => LB.capivara.desenho(humor);
+  const desenho = (humor, roupa) => LB.capivara.desenho(humor, roupa);   // roupa: js/cuidar.js
 
   // Frase do balão no início, conforme o andamento da missão do dia.
   function frase(completa, feitos, total) {

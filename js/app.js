@@ -16,7 +16,7 @@
   const m = LB.moldes;
   const molde = m.cabecalho +
     '<div class="container" v-if="!portaoAberto">' + m.versao +
-    m.inicio + m.materias + m.missao + m.historias + m.atividades + m.silabas + m.memoria + m.somfigura + m.mercado + m.trem + m.ordem + m.pacote + m.relogio + m.regua + m.formas + m.grafico + m.ditado + m.letrafalta + m.ortografia + m.frase + m.rimas + m.pontuacao + m.dourado + m.metade + m.reta + m.parimpar + m.colorir + m.selos + m.jornada + m.responsavel + m.ajustes + m.backup +
+    m.inicio + m.materias + m.missao + m.historias + m.atividades + m.silabas + m.memoria + m.somfigura + m.mercado + m.trem + m.ordem + m.pacote + m.relogio + m.regua + m.formas + m.grafico + m.ditado + m.letrafalta + m.ortografia + m.frase + m.rimas + m.pontuacao + m.dourado + m.metade + m.reta + m.parimpar + m.colorir + m.selos + m.jornada + m.cuidar + m.responsavel + m.ajustes + m.backup +
     '</div>' + m.portao + m.navegacao + m.confirmar + m.selonovo;
 
   const App = {
@@ -33,6 +33,7 @@
         passoAtivo: ref(null),    // passo da missão em andamento (null = fora da missão)
         caderno: ref(LB.caderno.vazio()), // caderno de erros e pontos fracos (js/caderno.js)
         selosVistos: ref(null),   // selos já mostrados na festa (js/telas/selonovo.js)
+        roupa: ref({ ...LB.cuidar.ROUPA_VAZIA }), // o que a capivara veste (js/cuidar.js)
         ondeParou: ref(null)      // história/atividade aberta, para continuar ao reabrir (js/ondeparou.js)
       };
       ctx.marcarConcluido = (id) => {
@@ -80,7 +81,7 @@
       ctx.estadoAtual = () => ({
         estrelas: ctx.estrelas.value, concluidos: ctx.concluidos.value, ajustes: ctx.ajustes.value,
         missao: ctx.missao.value, diasMissao: ctx.diasMissao.value, caderno: ctx.caderno.value,
-        selosVistos: ctx.selosVistos.value, ondeParou: ctx.ondeParou.value
+        selosVistos: ctx.selosVistos.value, roupa: ctx.roupa.value, ondeParou: ctx.ondeParou.value
       });
       ctx.aplicarEstado = (est) => {
         ctx.estrelas.value = est.estrelas || 0;
@@ -93,10 +94,11 @@
         ctx.caderno.value = est.caderno || LB.caderno.vazio();
         ctx.selosVistos.value = est.selosVistos || null;
         ctx.ondeParou.value = est.ondeParou || null;
+        ctx.roupa.value = LB.cuidar.limpar(est.roupa, ctx.estrelas.value);
         missao.garantir();
         ctx.prepararSelos();
       };
-      watch([ctx.estrelas, ctx.concluidos, ctx.ajustes, ctx.missao, ctx.diasMissao, ctx.caderno, ctx.selosVistos, ctx.ondeParou],
+      watch([ctx.estrelas, ctx.concluidos, ctx.ajustes, ctx.missao, ctx.diasMissao, ctx.caderno, ctx.selosVistos, ctx.roupa, ctx.ondeParou],
         () => LB.banco.salvarEstado(ctx.estadoAtual()), { deep: true });
       watch(() => ctx.ajustes.value.velocidade, v => LB.voz.mudarVelocidade(v), { immediate: true });
       watch(() => ctx.ajustes.value.nomeVoz, n => LB.voz.usar(n), { immediate: true });
@@ -117,7 +119,7 @@
 
       return {
         conteudo: LB.CONTEUDO,
-        mascote: LB.mascote.desenho,
+        mascote: h => LB.mascote.desenho(h, ctx.roupa.value),   // com a roupinha escolhida (js/cuidar.js)
         textoPergunta: (p) => LB.voz.textoPergunta(p.enunciado, p.opcoes),
         ...ctx,
         ...historias,
@@ -151,6 +153,7 @@
         ...selos,
         ...seloNovo,
         ...jornada,
+        ...LB.usarCuidar(ctx),
         ...LB.usarAjustes(ctx),
         ...LB.usarResponsavel(ctx),
         ...confirmar,

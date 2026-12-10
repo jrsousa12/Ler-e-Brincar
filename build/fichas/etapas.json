@@ -65,7 +65,8 @@
     "t_metade": "testes/t_metade.js",
     "t_reta": "testes/t_reta.js",
     "t_parimpar": "testes/t_parimpar.js",
-    "t_jornada": "testes/t_jornada.js"
+    "t_jornada": "testes/t_jornada.js",
+    "t_cuidar": "testes/t_cuidar.js"
   },
   "navegador": [
     "t_avisoerro",
@@ -97,7 +98,8 @@
     "t_metade",
     "t_reta",
     "t_parimpar",
-    "t_jornada"
+    "t_jornada",
+    "t_cuidar"
   ],
   "limite_linhas": 300,
   "mapa": {
@@ -283,7 +285,8 @@
     ],
     "js/backup.js": [
       "t_backup",
-      "t_app"
+      "t_app",
+      "t_cuidar"
     ],
     "js/telas/backup.js": [
       "t_backup",
@@ -399,7 +402,8 @@
       "t_celebracoes",
       "t_nova_brincadeira",
       "t_ondeparou",
-      "t_jornada"
+      "t_jornada",
+      "t_cuidar"
     ],
     "testes/t_celebracoes.js": [
       "t_celebracoes"
@@ -807,7 +811,8 @@
       "t_app"
     ],
     "js/mascote.js": [
-      "t_app"
+      "t_app",
+      "t_cuidar"
     ],
     "js/ditadoregras.js": [
       "t_ditado"
@@ -1006,6 +1011,27 @@
     ],
     "testes/t_jornada.js": [
       "t_jornada"
+    ],
+    "js/cuidar.js": [
+      "t_cuidar"
+    ],
+    "js/capivara-roupas.js": [
+      "t_cuidar"
+    ],
+    "js/telas/cuidar.js": [
+      "t_cuidar"
+    ],
+    "js/moldes/cuidar.js": [
+      "t_cuidar"
+    ],
+    "css/telas/cuidar.css": [
+      "t_cuidar"
+    ],
+    "testes/t_cuidar.js": [
+      "t_cuidar"
+    ],
+    "js/capivara.js": [
+      "t_cuidar"
     ]
   }
 }

@@ -25,7 +25,7 @@ LB.areaDaTela = function (tela, filtroMateria) {
   'use strict';
   // Português e Matemática não têm aba própria: tudo isso acende "Brincar" (layout Clau, 09/12)
   if (LB.materiaDe[tela] || ['brincar', 'portugues', 'matematica', 'ler', 'historia', 'atividades', 'atividade'].includes(tela)) return 'brincar';
-  if (['premios', 'recompensas', 'jornada', 'colorir', 'colorir-item'].includes(tela)) return 'premios';
+  if (['premios', 'recompensas', 'jornada', 'cuidar', 'colorir', 'colorir-item'].includes(tela)) return 'premios';
   return 'home';
 };
 

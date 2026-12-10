@@ -85,10 +85,13 @@ LB.capivara = (function () {
   const sombraQueixo = '<ellipse cx="160" cy="230" rx="76" ry="9" fill="#87503F" opacity=".28" filter="url(#cap-suave)"/>';
   const contorno = parte => '<g filter="url(#cap-contorno)">' + parte + '</g>';
 
-  function desenho(humor) {
+  // roupa (opcional, js/cuidar.js): { cabeca, rosto, pescoco } com o nome de cada peça (js/capivara-roupas.js)
+  function desenho(humor, roupa) {
     const h = CORPO[humor] ? humor : 'normal';
+    const ROUPA = LB.capivaraRoupas, r = roupa || {};
+    const enfeite = r.cabeca ? ROUPA.peca(r.cabeca) : (h === 'festa' ? R.chapeu : R.laranja);
     return '<svg class="mascote-svg humor-' + h + '" viewBox="0 0 320 320" role="img" aria-label="Capivara ' + (h === 'festa' ? 'em festa' : h) + '">' + DEFS +
-      (h === 'festa' ? R.confete : '') + contorno(orelhas()) + (h === 'festa' ? contorno(bracos(h)) + contorno(corpo(h)) : contorno(corpo(h)) + sombraQueixo + contorno(bracos(h))) + contorno(cabeca) + R.rosto(h) + (h === 'festa' ? R.chapeu : R.laranja) + '</svg>';
+      (h === 'festa' ? R.confete : '') + contorno(orelhas()) + (h === 'festa' ? contorno(bracos(h)) + contorno(corpo(h)) : contorno(corpo(h)) + sombraQueixo + contorno(bracos(h))) + contorno(cabeca) + R.rosto(h) + ROUPA.peca(r.pescoco) + ROUPA.peca(r.rosto) + enfeite + '</svg>';
   }
 
   return { desenho };
