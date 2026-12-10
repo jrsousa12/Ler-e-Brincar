@@ -182,11 +182,11 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 |---|---|---|
 | `sw.js` | 72 | Guarda o app no aparelho para funcionar sem internet. |
 | `js/album.js` | 46 | Álbum de figurinhas (Fase 14, etapa 11): regras puras, sem tela. |
-| `js/app.js` | 173 | Monta o app: estado comum, navegação, salvar/carregar progresso e junta as telas (js/telas/). |
+| `js/app.js` | 174 | Monta o app: estado comum, navegação, salvar/carregar progresso e junta as telas (js/telas/). |
 | `js/avisoerro.js` | 40 | Aviso amigável quando o app dá erro: em vez de tela parada, mostra "Recomeçar" (o progresso fica guardado no aparelho). |
 | `js/backup.js` | 61 | Cópia de segurança do progresso: monta o arquivo para baixar e confere o arquivo importado. |
 | `js/banco.js` | 49 | Guarda o progresso da criança no aparelho (IndexedDB via Dexie; reserva: localStorage). |
-| `js/caderno.js` | 61 | Caderno de erros e pontos fracos (ideia do app Ondulatória). |
+| `js/caderno.js` | 63 | Caderno de erros e pontos fracos (ideia do app Ondulatória). |
 | `js/capivara-patas.js` | 71 | Patinhas e traços dos braços da capivara (SVG). Desenhadas em volta de (0,0), com a ponta para baixo (+y); |
 | `js/capivara-pelo.js` | 90 | Pelo da capivara (SVG feito pelo código): tufinhos na borda das formas e fios por dentro. |
 | `js/capivara-rosto.js` | 62 | Rosto e enfeites da capivara (SVG, 320×320): olhos, sobrancelhas, bochechas, focinho, laranja, chapéu, estrela e confete. |
@@ -209,7 +209,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/mercadoregras.js` | 91 | Regras do "Mercadinho": sorteia a compra e calcula o certo. Sem tela: só contas (testadas em testes/t_mercado.js). |
 | `js/metadedesenho.js` | 40 | Desenho da brincadeira "Metade e terço": pizza (círculo em fatias) ou chocolate (barra em pedaços), em SVG. |
 | `js/metaderegras.js` | 92 | Regras da brincadeira "Metade e terço" (EF03MA09): partes iguais, metade, terça e quarta parte. Sem tela: testado em testes/t_metade.js. |
-| `js/missao.js` | 143 | Missão do dia: 1 história + 3 de Português + 3 de Matemática + 1 desenho, em sequência. |
+| `js/missao.js` | 153 | Missão do dia: 1 história + 3 de Português + 3 de Matemática + 1 desenho, em sequência. |
 | `js/nivel.js` | 73 | Nível que se ajusta sozinho (Fase 13): um nível por habilidade da BNCC. |
 | `js/nomeshab.js` | 21 | Nome curto de cada habilidade da BNCC, para a criança e para o adulto (texto oficial em build/fichas/bncc.json). |
 | `js/ondeparou.js` | 57 | Continuar de onde parou: guarda a história (e a pergunta) ou a atividade aberta e, ao reabrir o app, |
@@ -263,7 +263,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/telas/pontuacao.js` | 16 | Brincadeira "Pontuação" (regras em js/pontuacaoregras.js; vai e vem da rodada no kit js/rodada.js). |
 | `js/telas/regua.js` | 14 | Brincadeira "Régua" (regras em js/reguaregras.js, desenho em js/reguadesenho.js; vai e vem da rodada no kit js/rodada.js). |
 | `js/telas/relogio.js` | 14 | Brincadeira "Que horas são?" (regras em js/relogioregras.js, desenho em js/relogiodesenho.js; vai e vem da rodada no kit js/rodada.js). |
-| `js/telas/responsavel.js` | 88 | Área do responsável: progresso, onde errou mais (por habilidade da BNCC) e impressão. |
+| `js/telas/responsavel.js` | 99 | Área do responsável: progresso, onde errou mais (por habilidade da BNCC) e impressão. |
 | `js/telas/reta.js` | 29 | Brincadeira "Reta numérica" (regras em js/retaregras.js; vai e vem da rodada no kit js/rodada.js). |
 | `js/telas/rimas.js` | 17 | Brincadeira "Caça-rimas" (regras em js/rimasregras.js; vai e vem da rodada no kit js/rodada.js). |
 | `js/telas/selonovo.js` | 51 | Selo novo: quando um selo é ganho, mostra uma janela de festa (molde js/moldes/selonovo.js). |
@@ -305,7 +305,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/moldes/portao.js` | 16 | Molde (HTML do Vue): Trava dos adultos — uma conta de multiplicar. |
 | `js/moldes/regua.js` | 29 | Molde (HTML do Vue): Brincadeira "Régua". Criado por build/nova-brincadeira.js. |
 | `js/moldes/relogio.js` | 38 | Molde (HTML do Vue): Brincadeira "Que horas são?" (ponteiros, digital e quanto tempo passou). |
-| `js/moldes/responsavel.js` | 114 | Molde (HTML do Vue): Área do responsável — progresso, onde errou mais e impressão. |
+| `js/moldes/responsavel.js` | 126 | Molde (HTML do Vue): Área do responsável — progresso, onde errou mais e impressão. |
 | `js/moldes/reta.js` | 38 | Molde (HTML do Vue): Brincadeira "Reta numérica" (tocar no ponto da reta; arcos dos pulos no acerto). |
 | `js/moldes/rimas.js` | 31 | Molde (HTML do Vue): Brincadeira "Caça-rimas" (achar a figura que rima com a palavra). |
 | `js/moldes/selonovo.js` | 16 | Molde (HTML do Vue): janela de festa do selo novo (js/telas/selonovo.js). |
@@ -376,7 +376,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_banco.js` | 23 | Teste guardado: pedido de guarda permanente dos dados (js/banco.js, pedirGuarda). |
 | `testes/t_bncc.js` | 60 | Teste guardado: motor da BNCC (build/bncc.js + build/bncc-regras.js + build/fichas/bncc.json). |
 | `testes/t_brincadeiras.js` | 82 | Teste guardado: brincadeiras "Memória" (js/telas/memoria.js) e "Som e Figura" (js/telas/somfigura.js). |
-| `testes/t_caderno.js` | 87 | Teste guardado: caderno de erros e pontos fracos (js/caderno.js) + escolha da missão (js/missao.js), com o nível por habilidade (js/nivel.js). |
+| `testes/t_caderno.js` | 111 | Teste guardado: caderno de erros e pontos fracos (js/caderno.js) + escolha da missão (js/missao.js), com o nível por habilidade (js/nivel.js). |
 | `testes/t_catalogo.js` | 37 | Teste guardado: catálogo (build/catalogo.js). Uso: node testes/t_catalogo.js |
 | `testes/t_celebracoes.js` | 81 | Teste guardado: celebrações (Fase 7, etapa 5) — janela do selo novo e fim da missão animado. |
 | `testes/t_colorir.js` | 97 | Teste guardado: motor de desenhos de colorir (build/colorir.js + colorir-regras.js + kit desenho.js). |
@@ -416,7 +416,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_pontuacao.js` | 58 | Teste guardado: brincadeira "Pontuação" (js/pontuacaoregras.js = contas; js/telas/pontuacao.js = tela). |
 | `testes/t_regua.js` | 74 | Teste guardado: brincadeira "Régua" (js/reguaregras.js = contas; js/telas/regua.js = tela). |
 | `testes/t_relogio.js` | 74 | Teste guardado: brincadeira "Que horas são?" (js/relogioregras.js = contas; js/telas/relogio.js = tela). |
-| `testes/t_resumosemana.js` | 63 | Teste guardado: Resumo da semana do responsável (Fase 14, etapa 13). Contas em js/resumosemana.js. |
+| `testes/t_resumosemana.js` | 71 | Teste guardado: Resumo da semana do responsável (Fase 14, etapa 13). Contas em js/resumosemana.js. |
 | `testes/t_reta.js` | 77 | Teste guardado: brincadeira "Reta numérica" (js/retaregras.js = contas; js/telas/reta.js = tela). |
 | `testes/t_rimas.js` | 61 | Teste guardado: brincadeira "Caça-rimas" (js/rimasregras.js = contas; js/telas/rimas.js = tela). |
 | `testes/t_rodada.js` | 105 | Teste guardado: kit de rodada (js/rodada.js), sem navegador. Uso: node testes/t_rodada.js |

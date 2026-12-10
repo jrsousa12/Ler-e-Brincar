@@ -34,6 +34,18 @@ LB.moldes.responsavel = `
         <p class="card-meta">Conta só a 1ª tentativa de cada pergunta; habilidade com menos de {{ resumoSemana.MIN }} perguntas fica de fora do acerto.</p>
       </div>
 
+      <div class="card sem-clique card-foco">
+        <div class="card-titulo">🎯 Foco da missão</div>
+        <p class="card-meta">Escolha uma habilidade para treinar mais: a missão do dia traz sempre uma atividade dela e sorteia mais vezes.</p>
+        <select class="campo-select campo-foco" v-model="foco" aria-label="Habilidade em foco">
+          <option value="">Sem foco (o app escolhe pelas dificuldades)</option>
+          <optgroup v-for="g in opcoesFoco" :key="g.nome" :label="g.nome">
+            <option v-for="o in g.habs" :key="o.h" :value="o.h">{{ o.nome }}</option>
+          </optgroup>
+        </select>
+        <p class="card-meta" v-if="foco">Se a missão de hoje ainda não começou, ela já vem com o foco novo.</p>
+      </div>
+
       <div class="card sem-clique">
         <div class="card-titulo">📊 Progresso</div>
         <p class="card-meta">⭐ {{ estrelas }} estrelas · 🚀 {{ missoesFeitas }} missões · 🔥 {{ diasSeguidos }} dias seguidos</p>

@@ -49,13 +49,15 @@
   }
 
   // Peso de sorteio da habilidade: 1 (sem erro) até 5 (erra sempre). Começa neutro sem dados.
-  function peso(caderno, habilidade) {
+  // Habilidade escolhida como foco pelo responsável (ajustes.foco) pesa o triplo.
+  const FOCO_VEZES = 3;
+  function peso(caderno, habilidade, foco) {
     const d = caderno && caderno.hab && caderno.hab[habilidade];
-    if (!d) return 1;
-    return 1 + 4 * (d.erradas / (d.certas + d.erradas + 2));
+    const base = d ? 1 + 4 * (d.erradas / (d.certas + d.erradas + 2)) : 1;
+    return foco && habilidade === foco ? base * FOCO_VEZES : base;
   }
 
   const total = caderno => Object.keys((caderno && caderno.itens) || {}).length;
 
-  LB.caderno = { vazio, anotar, anotarHabilidade, anotarNivel, paraRevisar, peso, total, SAIR_COM };
+  LB.caderno = { vazio, anotar, anotarHabilidade, anotarNivel, paraRevisar, peso, total, SAIR_COM, FOCO_VEZES };
 })();

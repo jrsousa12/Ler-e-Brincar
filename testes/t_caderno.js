@@ -83,5 +83,29 @@ const subida = { ...K.vazio(), niv: { [alta]: { n: 3, u: '' } } };
 const noNivel = contar(subida, ehAlta), semNivel = contar(K.vazio(), ehAlta);
 ok(noNivel > semNivel, `nível 3 de ${alta} na missão depois de subir (${noNivel} × ${semNivel} antes)`);
 
+// Foco do responsável (ajustes.foco): peso triplo e 1 passo garantido da habilidade em todo dia.
+ok(K.peso(K.vazio(), 'H1', 'H1') === K.FOCO_VEZES && K.peso(K.vazio(), 'H2', 'H1') === 1, 'foco pesa o triplo só na habilidade escolhida');
+const focoHab = habs[habs.length - 1];
+let diasComFoco = 0;
+const Real = Date;
+for (let d = 1; d <= 60; d++) {
+  const ctxF = { concluidos: ref({}), caderno: ref(K.vazio()), missao: ref(null), diasMissao: ref([]), ajustes: ref({ foco: focoHab }) };
+  const mf = LB.usarMissao(ctxF);
+  globalThis.Date = class extends Real { constructor(...x) { super(...(x.length ? x : [Real.UTC(2026, 0, d, 12)])); } };
+  mf.garantir();
+  globalThis.Date = Real;
+  const ps = ctxF.missao.value.passos;
+  if (ps.length === 8 && ps.some(p => p.tipo === 'mat' && LB.mat.find(x => x.id === p.id).habilidadeBNCC === focoHab)) diasComFoco++;
+}
+ok(diasComFoco === 60, `foco em todas as missões (${diasComFoco} de 60 dias)`);
+// Trocar o foco refaz a missão de hoje se ainda não começou; se já começou, mantém.
+const ctxT = { concluidos: ref({}), caderno: ref(K.vazio()), missao: ref(null), diasMissao: ref([]), ajustes: ref({ foco: '' }) };
+const mt = LB.usarMissao(ctxT);
+mt.garantir();
+ctxT.ajustes.value.foco = focoHab; mt.garantir();
+ok(ctxT.missao.value.foco === focoHab, 'foco novo refaz a missão não começada');
+mt.marcarPasso(0); ctxT.ajustes.value.foco = ''; mt.garantir();
+ok(ctxT.missao.value.foco === focoHab && ctxT.missao.value.feitos[0], 'missão já começada não muda com o foco');
+
 console.log(falhas ? `t_caderno: ${falhas} falha(s)` : `t_caderno: OK (fraca na missão: ${comPeso} × ${semPeso} sem peso; nível subido: ${noNivel} × ${semNivel})`);
 process.exit(falhas ? 1 : 0);

@@ -81,8 +81,19 @@ LB.usarResponsavel = function (ctx) {
   }
   const niveis = computed(() => LB.nivel.painel(ctx.caderno.value && ctx.caderno.value.niv)); // js/nivel.js
 
+  // Foco: o adulto marca uma habilidade e a missão do dia dá prioridade a ela (js/missao.js).
+  const opcoesFoco = ['lingua-portuguesa', 'matematica'].map(mat => ({
+    nome: NOMES[mat],
+    habs: [...new Set(C.activities.filter(a => a.materia === mat && a.habilidadeBNCC).map(a => a.habilidadeBNCC))]
+      .map(h => ({ h, nome: LB.nomeHabilidade(h) })).sort((a, b) => a.nome.localeCompare(b.nome))
+  }));
+  const foco = computed({
+    get: () => ctx.ajustes.value.foco || '',
+    set: v => { ctx.ajustes.value.foco = v; }
+  });
+
   return {
-    registros, evolucao, noCaderno, resumoSemana, resumoCopiado, copiarResumo, niveis, porMateria, ondeErrou, feitosPorArea, desenhoParaImprimir,
+    registros, evolucao, noCaderno, resumoSemana, resumoCopiado, copiarResumo, niveis, opcoesFoco, foco, porMateria, ondeErrou, feitosPorArea, desenhoParaImprimir,
     imprimirAtividades, imprimirDesenho
   };
 };

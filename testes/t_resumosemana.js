@@ -56,6 +56,14 @@ const { novaPagina, abrirApp } = require('./_navegador');
   await p.waitForTimeout(200);
   ok((await p.textContent('.card-semana button')).includes('Copiado'), 'botão copiar avisa que copiou');
 
+  // Foco da missão (etapa 14): escolher a habilidade guarda nos ajustes e refaz a missão não começada.
+  ok(await p.locator('.card-foco select option').count() > 10, 'lista de habilidades no foco');
+  await p.selectOption('.card-foco select', 'EF02MA05');
+  await p.waitForTimeout(300);
+  const f = await p.evaluate(() => ({ ajuste: LB.app.ajustes.foco, missao: LB.app.missao && LB.app.missao.foco }));
+  ok(f.ajuste === 'EF02MA05', 'foco guardado nos ajustes');
+  ok(!f.missao || f.missao === 'EF02MA05', 'missão de hoje refeita com o foco');
+
   ok(!erros.length, 'sem erros na página: ' + erros.join(' | '));
   await b.close();
   console.log(falhas ? `t_resumosemana: ${falhas} falha(s)` : 't_resumosemana: OK');

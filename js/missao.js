@@ -1,6 +1,7 @@
 // Missão do dia: 1 história + 3 de Português + 3 de Matemática + 1 desenho, em sequência.
 // A escolha muda a cada dia (sorteio pela data) e prefere o que a criança ainda não fez.
 // Português e Matemática: 1 (ou 2) do caderno de erros + novas puxando as habilidades fracas (js/caderno.js).
+// Foco (ajustes.foco, escolhido na área do responsável): 1 passo garantido da habilidade + peso maior nas outras.
 LB.usarMissao = function (ctx) {
   'use strict';
   const { computed } = Vue;
@@ -13,6 +14,7 @@ LB.usarMissao = function (ctx) {
 
   const dataDe = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   const hoje = () => dataDe(new Date());
+  const focoAtual = () => (ctx.ajustes && ctx.ajustes.value && ctx.ajustes.value.foco) || '';
 
   function sorteador(semente) {
     let s = 7;
@@ -32,7 +34,7 @@ LB.usarMissao = function (ctx) {
 
   // Atividades novas: no nível atual de cada habilidade (js/nivel.js) ou num vizinho, peso maior para a fraca.
   // Nível acima do "mais fácil + 1" da matéria só entra quando a habilidade já subiu até ele.
-  function escolherFracas(lista, n, rnd, fora) {
+  function escolherFracas(lista, n, rnd, fora, foco) {
     let resto = lista.filter(x => !fora.has(x.id) && !ctx.concluidos.value[x.id]);
     if (resto.length < n) resto = lista.filter(x => !fora.has(x.id));
     const minimo = Math.min(...resto.map(x => x.nivel || 1));
@@ -46,7 +48,7 @@ LB.usarMissao = function (ctx) {
       let base = resto.filter(x => permitido(x) && dist(x) <= 1);
       if (!base.length) base = resto.filter(permitido);
       if (!base.length) base = resto;
-      const pesos = base.map(x => LB.caderno.peso(ctx.caderno.value, x.habilidadeBNCC) * (dist(x) === 0 ? 2 : 1));
+      const pesos = base.map(x => LB.caderno.peso(ctx.caderno.value, x.habilidadeBNCC, foco) * (dist(x) === 0 ? 2 : 1));
       let r = rnd() * pesos.reduce((a, b) => a + b, 0), k = 0;
       while (k < base.length - 1 && (r -= pesos[k]) > 0) k++;
       saida.push(base[k]);
@@ -55,12 +57,16 @@ LB.usarMissao = function (ctx) {
     return saida;
   }
 
-  // 3 passos de uma matéria: nova, revisão(ões) do caderno, novas.
-  function passosDaMateria(tipo, materia, rnd) {
+  // 3 passos de uma matéria: nova, revisão(ões) do caderno, novas. Se o foco é desta matéria, a 1ª nova é dele.
+  function passosDaMateria(tipo, materia, rnd, foco) {
     const lista = C.activities.filter(a => a.materia === materia);
     const ids = LB.caderno.paraRevisar(ctx.caderno.value, materia).filter(id => lista.some(a => a.id === id));
     const rev = ids.slice(0, ids.length >= 4 ? 2 : 1);
-    const novas = escolherFracas(lista, 3 - rev.length, rnd, new Set(rev));
+    const fora = new Set(rev);
+    const doFoco = foco ? lista.filter(a => a.habilidadeBNCC === foco && !fora.has(a.id)) : [];
+    const novas = doFoco.length ? escolherFracas(doFoco, 1, rnd, fora, foco) : [];
+    novas.forEach(a => fora.add(a.id));
+    novas.push(...escolherFracas(lista, 3 - rev.length - novas.length, rnd, fora, foco));
     const passos = novas.map(a => ({ tipo, id: a.id }));
     passos.splice(Math.min(1, passos.length), 0, ...rev.map(id => ({ tipo, id, revisao: true })));
     return passos;
@@ -68,16 +74,20 @@ LB.usarMissao = function (ctx) {
 
   function montar(data) {
     const rnd = sorteador(data);
-    const lp = passosDaMateria('lp', 'lingua-portuguesa', rnd);
-    const mat = passosDaMateria('mat', 'matematica', rnd);
+    const foco = focoAtual();
+    const lp = passosDaMateria('lp', 'lingua-portuguesa', rnd, foco);
+    const mat = passosDaMateria('mat', 'matematica', rnd, foco);
     const passos = [{ tipo: 'historia', id: escolher(C.stories, 1, rnd)[0].id }];
     for (let i = 0; i < 3; i++) passos.push(lp[i], mat[i]);
     passos.push({ tipo: 'colorir', id: escolher(C.colorir, 1, rnd)[0].id });
-    return { data, passos, feitos: passos.map(() => false), premiada: false };
+    return { data, passos, feitos: passos.map(() => false), premiada: false, foco };
   }
 
+  // Monta de novo se mudou o dia, ou se mudou o foco e a missão de hoje ainda não começou.
   function garantir() {
-    if (!ctx.missao.value || ctx.missao.value.data !== hoje()) ctx.missao.value = montar(hoje());
+    const m = ctx.missao.value;
+    const focoMudou = m && (m.foco || '') !== focoAtual() && !m.feitos.some(Boolean);
+    if (!m || m.data !== hoje() || focoMudou) ctx.missao.value = montar(hoje());
   }
 
   const buscar = p => p.tipo === 'historia' ? C.stories.find(x => x.id === p.id)

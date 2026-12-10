@@ -17,9 +17,7 @@ Decisões: menu **por matéria**; estilo **o atual, mais caprichado**; expansão
 
 ### Fase 14 — Novas brincadeiras e motivação (escolhido pelo dono em 09/12)
 Regra: uma etapa por conversa, na ordem; cada brincadeira nasce pelo `build/nova-brincadeira.js` (kit de rodada, `niveis`, `LB.materiaDe`, teste próprio). Modelo: Sonnet, salvo onde diz Opus.
-- **Motivação**: etapas 9 a 12 feitas (ver `HISTORICO.md`).
-- **Para o responsável**:
-  14. Escolher o foco: o responsável marca uma habilidade e a missão do dia dá prioridade a ela (`js/missao.js` + `js/caderno.js`).
+- Todas as etapas feitas (ver `HISTORICO.md`); nada pendente.
 
 ### Depois (ideias, não aprovadas)
 - Ver se Pacotes de contas viram formato de LP após o teste em `NOTAS.md`.
