@@ -1,0 +1,153 @@
+Você vai criar 5 questões de Língua Portuguesa em português do Brasil
+para uma criança de 8 anos (BNCC, 3º ano do Ensino Fundamental) que tem dificuldade na matéria.
+Tema do lote: substantivo (nome) e verbo (ação) na frase.
+São questões curtas sobre a língua (escrita, sons, sílabas, frases), não de leitura de texto.
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Cada questão é um objeto assim:
+
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": ["galinha", "galina", "galiha"],
+    "correta": 0,
+    "explicacao": "Galinha se escreve com NH: ga-li-nha.",
+    "tiposErradas": ["falta-letra", "troca-letra"]
+  }
+]
+
+- "id": número de 1 em diante.
+- "enunciado": a pergunta, curta e clara (no máximo 2 frases). Pode trazer uma frase ou palavras para a criança olhar,
+  entre aspas simples. Ex.: "Qual palavra completa a frase 'O ___ late muito.'?"
+- "opcoes": exatamente 3 opções, curtas (de preferência uma palavra ou uma frase pequena), todas diferentes.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira). Varie a posição ao longo do lote.
+- "explicacao": 1 ou 2 frases simples que dizem a resposta certa e por quê (ex.: a regra ou a separação em sílabas).
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem (lista abaixo).
+
+## Regras
+
+- Só uma opção pode estar certa. A certa tem no máximo 60 letras.
+- As erradas são erros que uma criança de 8 anos de verdade cometeria, nunca bobagens.
+- Varie o jeito da pergunta: escolher a escrita certa, completar a frase, contar ou separar sílabas,
+  achar a palavra que rima, escolher o sinal de pontuação, achar o nome ou a ação na frase, conforme o tema.
+- Palavras do dia a dia de uma criança: casa, escola, família, bichos, comida, brincadeiras.
+
+## Tipos de errada
+
+- "troca-letra": troca uma letra ou sílaba por outra parecida no som (ss/ç, x/ch, lh/li, m/n, g/j, r/rr).
+- "falta-letra": esquece uma letra, um acento ou o til.
+- "sobra-letra": põe letra, acento ou sinal a mais.
+- "junta-separa": junta palavras que são separadas ou separa uma palavra que é junta (ou erra a separação das sílabas).
+- "conta-errada": um a mais ou um a menos (sílabas, letras, palavras).
+- "parecida": palavra de verdade, parecida na escrita ou no som, mas que não serve na pergunta.
+- "outra-classe": palavra de outro tipo (um verbo quando se pede um nome, um nome quando se pede uma qualidade...).
+- "sinal-errado": outro sinal de pontuação ou outro acento.
+
+## Cuidados de escrita
+
+- Português do Brasil, com a ortografia oficial (a certa precisa estar 100% certa).
+- Não use o caractere "|" em nenhum lugar, nem aspas duplas dentro dos textos (use aspas simples).
+- Nenhuma opção ou explicação pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Nada assustador ou triste demais.
+
+Atenção: todas as 5 questões são deste tema (BNCC EF03LP08).
+A lista é longa: entregue o JSON num arquivo EF03LP08.zip, com EF03LP08.json dentro (se não puder mandar arquivo, responda só com o JSON).
+Não repita nem copie estas, que já existem no app (nem com outras palavras):
+- Eu ___ um livro ontem.
+- Em "O menino corre", qual palavra é o substantivo? → menino
+- Em "A menina come", qual palavra é o verbo? → come
+- Em "O cachorro late", qual é o substantivo? → cachorro
+- Em "O pássaro voa alto", qual é o verbo? → voa
+- Qual palavra é um substantivo próprio? → Brasil
+- Qual palavra é um verbo em "A menina corre no parque."? → corre
+- Na frase 'O gato bebeu o leite.', qual palavra é um verbo (indica uma ação)? → bebeu
+- Em 'A professora escreveu no quadro.', qual palavra é um substantivo? → professora
+- Qual palavra indica uma ação (verbo) na frase 'Os alunos estudam na sala.'? → estudam
+- Qual destas palavras é um substantivo (nome de coisa ou lugar)? → escola
+- Complete a frase com um verbo: 'O sapo ___ na lagoa.' → pulou
+- Na frase 'Vovô plantou flores no jardim.', quais palavras são substantivos? → vovô, flores e jardim
+- Qual palavra é o verbo em 'Lucas desenhou um castelo.'? → desenhou
+- Qual destas palavras é um substantivo próprio (nome de pessoa)? → Mariana
+- Em 'A chuva molhou o telhado.', qual palavra é o verbo? → molhou
+- Complete a frase com um substantivo: 'A ___ voou até a flor.' → borboleta
+- Qual palavra NÃO é um verbo? → caderno
+- Na frase 'Pedro chutou a bola para o gol.', qual palavra é o verbo? → chutou
+- Em 'O coelho comeu a cenoura.', quais são os dois substantivos? → coelho e cenoura
+- Complete com um verbo: 'Nós ___ bastante na festa.' → dançamos
+- Qual palavra é um substantivo na frase 'O vento soprou forte.'? → vento
+- Qual grupo tem apenas verbos (palavras que indicam ação)? → pular, nadar e sorrir
+- Na frase 'Mamãe preparou um bolo gostoso.', qual palavra é o verbo? → preparou
+- Qual palavra é um substantivo comum (nome de objeto)? → borracha
+- Em 'Os peixes nadam no rio.', qual palavra indica a ação? → nadam
+- Complete a frase com um substantivo: 'O ___ latiu para o carteiro.' → cachorro
+- Na frase 'Bia abriu a janela do quarto.', qual palavra é o verbo? → abriu
+- Qual destas palavras é um substantivo (nome de fruta)? → melancia
+- Em 'O bebê dormiu no berço.', qual palavra é o verbo? → dormiu
+- Qual palavra é um substantivo próprio (nome de cidade ou país)? → Belém
+- Na frase 'As crianças brincam no parquinho.', qual é o verbo e qual é um substantivo? → brincam (verbo) e crianças (substantivo)
+- Na frase 'O cavalo galopa no pasto.', qual palavra é o substantivo que nomeia o bicho? → cavalo
+- Qual palavra indica uma ação na frase 'A vovó assou pães cheirosos.'? → assou
+- Complete a frase com um verbo: 'O pato ___ na lagoa azul.' → mergulhou
+- Complete a frase com um substantivo: 'A ___ guarda os cadernos da turma.' → mochila
+- Na frase 'O pintor sujou o pincel de tinta.', qual palavra é o verbo? → sujou
+- Qual destas palavras é um substantivo próprio (nome de lugar)? → Recife
+- Em 'A formiga carregou a folha.', qual palavra mostra a ação? → carregou
+- Qual destas palavras é um substantivo comum (nome de brinquedo)? → boneca
+- Complete a frase com um verbo: 'Os passarinhos ___ cedo no quintal.' → cantam
+- Na frase 'O padeiro amassou a massa.', qual palavra é o substantivo? → padeiro
+- Qual palavra NÃO é um substantivo? → correr
+- Na frase 'Tiago guardou os brinquedos na caixa.', qual é o verbo? → guardou
+- Qual grupo tem apenas substantivos (nomes de comidas)? → arroz, feijão e batata
+- Em 'A tartaruga caminhou devagar.', qual palavra é o verbo? → caminhou
+- Complete com um substantivo: 'O ___ iluminou todo o quarto.' → abajur
+- Na frase 'A macaca descascou a banana.', quais são os dois substantivos? → macaca e banana
+- Qual palavra indica uma ação na frase 'Lia penteou o cabelo.'? → penteou
+- Complete com um verbo: 'O golfinho ___ fora da água.' → saltou
+- Na frase 'O telefone tocou na sala.', qual palavra é o substantivo que nomeia o aparelho? → telefone
+- Em 'O palhaço equilibrou o prato.', qual palavra é o verbo? → equilibrou
+- Complete com um substantivo: 'A ___ caiu da árvore no outono.' → folha
+- Qual palavra é um substantivo comum (nome de roupa)? → camisa
+- Na frase 'O motorista estacionou o ônibus.', qual é o verbo? → estacionou
+- Em 'A coruja piou na noite.', qual palavra é o substantivo que nomeia a ave? → coruja
+- Complete a frase com um verbo: 'Nós ___ pipoca para ver o filme.' → fizemos
+- Qual destas palavras é um substantivo próprio (nome de país)? → Portugal
+- Na frase 'O jardineiro regou as plantas.', quais são os dois substantivos? → jardineiro e plantas
+- Em 'O sol aqueceu a areia da praia.', qual palavra é o verbo? → aqueceu
+- Complete com um substantivo: 'O ___ toca a campainha do recreio.' → sinal
+- Qual destas palavras é um substantivo (nome de inseto)? → joaninha
+- Na frase 'Davi dobrou o cobertor azul.', qual palavra indica a ação? → dobrou
+- Complete com um verbo: 'A menina ___ uma carta para a tia.' → escreveu
+- Em 'O trem apitou na estação.', qual palavra é o substantivo que nomeia o transporte? → trem
+- Qual grupo tem apenas substantivos (nomes de bichos)? → leão, zebra e girafa
+- Na frase 'Vovó costurou o botão da blusa.', qual é o verbo? → costurou
+- Complete com um substantivo: 'O ___ guarda o leite gelado.' → copo
+- Qual palavra é um substantivo próprio (nome de estado do Brasil)? → Bahia
+- Em 'O esquilo escondeu a noz.', quais são os dois substantivos? → esquilo e noz
+- Na frase 'A bola rolou pelo gramado.', qual palavra é o verbo? → rolou
+- Complete com um verbo: 'Os amigos ___ bola no recreio.' → jogam
+- Qual destas palavras é um substantivo (nome de móvel)? → cadeira
+- Na frase 'Helena embrulhou o presente.', qual palavra mostra a ação? → embrulhou
+- Em 'O pintor pintou o muro de branco.', qual palavra é o verbo? → pintou
+- Complete com um substantivo: 'A ___ varreu as folhas da calçada.' → vassoura
+- Qual grupo tem apenas verbos (ações do dia a dia)? → lavar, secar e guardar
+- Na frase 'O leão rugiu na savana.', qual palavra é o substantivo que nomeia o animal? → leão
+- Em 'A cozinheira cortou os legumes.', qual palavra é o verbo? → cortou
+- Complete com um verbo: 'O gatinho ___ no sofá macio.' → cochilou
+- Qual destas palavras é um substantivo próprio (nome de rio)? → Amazonas
+- Na frase 'O bombeiro apagou o fogo.', quais são os dois substantivos? → bombeiro e fogo
+- Qual palavra é um substantivo comum (nome de flor)? → margarida
+- Em 'Os patinhos seguiram a mamãe pata.', qual palavra é o verbo? → seguiram
+- Complete com um substantivo: 'O ___ bateu asa e subiu no galho.' → bem-te-vi
+- Na frase 'Sofia colou a figurinha no álbum.', qual é o verbo? → colou
+- Em 'O vento balançou as cortinas.', qual palavra é o substantivo que nomeia o objeto da ja → cortinas
+- Complete com um verbo: 'O cachorro ___ o osso no quintal.' → enterrou
+- Qual grupo tem apenas substantivos (materiais escolares)? → régua, apontador e cola
+- Na frase 'O barco navegou pelo rio calmo.', qual palavra é o verbo? → navegou
+- Complete com um substantivo: 'A ___ cantou uma cantiga de ninar.' → mamãe
+- Qual destas palavras é um substantivo próprio (nome de cachorro)? → Rex
+- Em 'A chuva molhou a bicicleta.', quais são os dois substantivos? → chuva e bicicleta
+- Na frase 'Os alunos aplaudiram a peça.', qual palavra indica a ação? → aplaudiram
+- Na frase 'O sapo saltou na pedra.', qual é o verbo e qual é um substantivo? → saltou (verbo) e sapo (substantivo)

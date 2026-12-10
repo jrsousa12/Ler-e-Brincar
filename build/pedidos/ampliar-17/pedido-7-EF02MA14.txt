@@ -1,0 +1,179 @@
+Você vai criar 3 questões de Matemática em português do Brasil
+para uma criança de 8 anos (BNCC, 2º ano do Ensino Fundamental).
+Tema do lote: sólidos geométricos: cubo, bloco, pirâmide, cone, cilindro e esfera.
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Existem dois tipos de questão. Pode misturar os dois na mesma lista.
+
+### Tipo 1: problema com conta (o programa cria as respostas erradas sozinho)
+
+{
+  "id": 1,
+  "conta": "11 - 4",
+  "resposta": 7,
+  "emoji": "🐟",
+  "enunciado": "No aquário havia 11 peixes. Vovô levou 4 para outro aquário. Quantos ficaram?",
+  "fraseFinal": "Ficaram 7 peixes."
+}
+
+- "conta": só dois números e um sinal: + (mais), - (menos), x (vezes) ou / (dividir). Ex.: "15 - 6".
+- A conta tem que ser exatamente a que resolve o enunciado.
+- Na subtração, o primeiro número é maior. Na divisão, a conta dá exata (sem resto).
+- "resposta": o resultado da conta, só o número. Faça a conta com cuidado: o programa confere.
+- "emoji": um emoji só, ligado ao problema (🍎, 🪙 para dinheiro, 🎈, 🐟...).
+- "enunciado": a história curta, com os dois números da conta escritos com algarismos (11, não "onze"),
+  terminando com a pergunta e o ponto de interrogação. No máximo 160 letras.
+- "fraseFinal": a resposta numa frase completa, com o número certo.
+
+### Tipo 2: questão de escolha (você escreve as 3 opções)
+
+{
+  "id": 2,
+  "enunciado": "Qual número vem depois do 49?",
+  "opcoes": ["48", "50", "59"],
+  "correta": 1,
+  "explicacao": "Depois do 49 vem o 50.",
+  "bncc": "EF02MA01",
+  "emoji": "🔢",
+  "tiposErradas": ["trocou_ideia", "dez_a_mais"]
+}
+
+- "opcoes": exatamente 3 opções, sem repetir.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira).
+- "explicacao": 1 ou 2 frases simples, que dizem a resposta certa e por que ela está certa.
+- "bncc": obrigatório (códigos abaixo).
+- "emoji": opcional.
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem. As duas de tipos DIFERENTES:
+  - "um_a_mais" / "um_a_menos": contou um a mais ou um a menos.
+  - "dez_a_mais" / "dez_a_menos": errou a dezena (59 em vez de 49).
+  - "inverteu_algarismos": trocou a ordem dos algarismos (21 e 12).
+  - "esqueceu_vai_um": esqueceu o "vai um" da soma.
+  - "subtraiu_ao_contrario": na subtração com troca, tirou o menor do maior em cada casa.
+  - "trocou_por_soma" / "trocou_por_subtracao": fez a conta errada (somou em vez de tirar, ou o contrário).
+  - "um_grupo_a_mais" / "um_grupo_a_menos": contou um grupo a mais ou a menos na multiplicação.
+  - "trocou_ideia": confundiu uma ideia com outra (antes e depois, dobro e metade, par e ímpar, maior e menor).
+  - "contrario": diz o contrário da certa (sim e não, sobra e falta).
+  - "perto": número perto da certa, que a criança daria contando errado.
+- Se a certa é um número, as erradas também são números, e perto dela
+  (diferença de no máximo 10, ou de metade da certa quando ela for grande).
+- A certa NÃO pode ficar no meio, à mesma distância das duas erradas (ex.: 49, 50, 51 ou 40, 50, 60):
+  a criança acertaria sem pensar.
+- Nada de errada absurda, que a criança descarta sem pensar.
+- Códigos BNCC mais usados:
+  - 2º ano: EF02MA01 (comparar e ordenar números), EF02MA04 (compor e decompor), EF02MA05 (fatos de mais e menos),
+    EF02MA06 (problemas de mais e menos), EF02MA07 (multiplicação), EF02MA08 (dobro e metade),
+    EF02MA09 (sequências), EF02MA20 (dinheiro).
+  - 3º ano: EF03MA01 (ler e escrever números), EF03MA03 (fatos básicos), EF03MA05 (cálculo mental),
+    EF03MA06 (problemas de mais e menos), EF03MA07 (multiplicação), EF03MA08 (divisão), EF03MA24 (compras e troco).
+
+## Cuidados de escrita
+
+- Neste lote use SOMENTE questões de escolha (tipo 2), nenhuma do tipo 1 (conta): uma conta seria posta pelo programa em outro tema. Em toda questão: "bncc": "EF02MA14", 3 opções e "tiposErradas".
+- Não escreva os sinais ÷ e ×, nem as palavras reais, moeda, dinheiro, troco, dividir e repartir, nem "cada ... tem" (o programa leria como outro tema). Use "grupos de", "vezes", "fileiras", "pacotes".
+- Números do tamanho certo: 2º ano até 100; 3º ano até 1000.
+- Não use o caractere "|" em nenhum lugar.
+- Nenhum texto pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Português do Brasil, frases curtas, situações de casa, escola, família, bichos e brincadeiras.
+
+Atenção: todas as 3 questões são deste tema (BNCC EF02MA14). Nas questões de escolha, use "bncc": "EF02MA14".
+A lista é longa: entregue o JSON num arquivo EF02MA14.zip, com EF02MA14.json dentro (se não puder mandar arquivo, responda só com o JSON).
+Não repita nem copie estas, que já existem no app (nem com outras palavras):
+- Qual desses objetos tem a forma de uma bola (esfera)? → ⚽ Bola de futebol
+- Qual desses objetos tem a forma de um cubo? → 🎲 Dado
+- Qual desses objetos tem a forma de um cilindro? → 🥫 Lata
+- Qual desses objetos lembra um cone? → 🍦 Casquinha de sorvete
+- Qual sólido rola para qualquer lado? → Esfera
+- Quantas faces tem um cubo? → 6 faces
+- Qual sólido tem duas bases redondas e não tem ponta? → Cilindro
+- Qual objeto do dia a dia tem a forma de um bloco retangular (paralelepípedo)? → Caixa de sapato
+- Qual destes objetos lembra o formato de um cone? → Chapéu de aniversário
+- Qual sólido geométrico tem apenas uma ponta (vértice) e a base redonda? → Cone
+- Qual destes objetos tem a forma parecida com uma esfera? → Laranja
+- O cubo mágico usado para brincar tem a forma de qual sólido geométrico? → Cubo
+- Qual objeto da escola tem a forma parecida com um cilindro? → Cola em bastão
+- Qual sólido geométrico tem os lados triangulares que se encontram em uma ponta no alto? → Pirâmide
+- Qual destes sólidos NÃO rola quando colocado na mesa? → Cubo
+- Um tijolo de construção lembra qual sólido geométrico? → Bloco retangular
+- Qual objeto da cozinha tem a forma de um cilindro? → Rolo de abrir massa
+- Qual é a diferença entre o cubo e o bloco retangular? → O cubo tem todos os lados quadrados igua
+- Um funil usado para colocar líquido na garrafa lembra qual sólido? → Cone
+- Qual destes objetos tem a forma de esfera? → Globo terrestre
+- Quantas pontas (vértices) tem uma pirâmide de base quadrada? → 5
+- Uma pilha de lanterna tem a forma de qual sólido geométrico? → Cilindro
+- Qual sólido geométrico tem 8 pontas (vértices) e 6 faces retangulares? → Bloco retangular
+- Uma barraca de acampamento com lados triangulares lembra qual sólido? → Pirâmide
+- Qual destes objetos lembra um cone usado no trânsito? → Cone de sinalização
+- Qual sólido geométrico NÃO tem nenhuma face plana e nenhuma ponta? → Esfera
+- Um livro fechado tem a forma parecida com qual sólido? → Bloco retangular
+- Qual sólido pode rolar se ficar deitado, mas fica parado se apoiado na base redonda? → Cilindro
+- Uma pedra de gelo quadradinha lembra qual sólido geométrico? → Cubo
+- Qual grupo tem apenas sólidos que rolam com facilidade? → Esfera, cone e cilindro
+- Uma caixa de creme dental fechada lembra qual sólido? → Bloco retangular
+- Quantas faces planas tem um bloco retangular? → 6
+- Qual desses objetos tem a forma de uma esfera? → bola de gude
+- Qual desses objetos lembra um cubo? → bloco de montar quadradinho
+- Uma caixa de leite fechada lembra qual sólido geométrico? → bloco retangular
+- Uma bola de basquete tem a forma parecida com qual sólido? → esfera
+- Um rolo de papel higiênico lembra qual sólido geométrico? → cilindro
+- Uma bolinha de pingue-pongue tem a forma de qual sólido? → esfera
+- Um canudo de refresco lembra qual sólido geométrico? → cilindro
+- Uma esponja de lavar louça retangular lembra qual sólido? → bloco retangular
+- Uma casquinha de sorvete vazia lembra qual sólido geométrico? → cone
+- Uma melancia bem redondinha lembra qual sólido geométrico? → esfera
+- Um lápis apontado tem a ponta parecida com qual sólido? → cone
+- Um tambor de brinquedo redondo lembra qual sólido geométrico? → cilindro
+- Uma caixa de fósforos fechada tem a forma de qual sólido? → bloco retangular
+- Uma bola de boliche tem a forma de qual sólido geométrico? → esfera
+- Uma lata de milho verde lembra qual sólido geométrico? → cilindro
+- Uma caixa de presente com todos os lados quadrados lembra qual sólido? → cubo
+- O monumento famoso do Egito tem a forma de qual sólido? → pirâmide
+- Um colchão de cama tem a forma parecida com qual sólido? → bloco retangular
+- Qual sólido tem 6 faces quadradas do mesmo tamanho? → cubo
+- Qual sólido tem 2 bases circulares e não tem pontas? → cilindro
+- Qual sólido tem 1 base redonda e 1 ponta no alto? → cone
+- Qual sólido não tem faces planas e rola em qualquer direção? → esfera
+- Qual sólido tem faces laterais em forma de triângulo? → pirâmide
+- Qual sólido tem faces retangulares, como uma caixa de sapatos? → bloco retangular
+- Quantas pontas (vértices) tem um cubo? → 8
+- Quantas pontas (vértices) tem um bloco retangular? → 8
+- Quantas pontas (vértices) tem um cone? → 1
+- Quantas pontas (vértices) tem uma esfera? → 0
+- Quantas bases redondas tem um cilindro? → 2
+- Quantas bases redondas tem um cone? → 1
+- Quantas faces planas tem uma pirâmide de base quadrada? → 5
+- Quantas faces planas tem uma esfera? → 0
+- Qual destes sólidos NÃO tem nenhuma ponta (vértice)? → cilindro
+- Qual destes sólidos NÃO rola na mesa? → bloco retangular
+- Qual destes sólidos pode rolar se for colocado de lado? → cone
+- Qual par tem apenas sólidos que NÃO rolam? → cubo e pirâmide
+- Qual par tem apenas sólidos que rolam? → esfera e cilindro
+- Qual é a forma das faces de um cubo? → quadrada
+- Qual é a forma das bases de um cilindro? → circular
+- Qual é a forma da base de um cone? → circular
+- Qual é a forma dos lados que sobem até a ponta da pirâmide? → triangular
+- Qual sólido geométrico tem a base quadrada e 4 lados triangulares? → pirâmide
+- O que o cubo e o bloco retangular têm em comum? → ambos têm 6 faces e 8 pontas
+- O que o cone e o cilindro têm em comum? → ambos têm base circular
+- O que o cone e a pirâmide têm em comum? → ambos têm uma ponta no topo
+- Se carimbarmos a base de um cilindro na tinta, qual figura aparece? → um círculo
+- Se carimbarmos uma face de um cubo na tinta, qual figura aparece? → um quadrado
+- Se carimbarmos o lado de uma pirâmide na tinta, qual figura aparece? → um triângulo
+- Qual sólido geométrico podemos empilhar um em cima do outro sem cair? → cubo
+- Por que não dá para empilhar duas esferas uma sobre a outra? → porque não têm faces planas
+- Bia montou um castelo com um cilindro e um cone no topo. Como ficou o cone? → o telhado pontudo
+- Lucas pegou uma lata de achocolatado e uma bola de futebol. Quais sólidos ele pegou? → um cilindro e uma esfera
+- Qual sólido geométrico lembra uma caixa de lenços de papel? → bloco retangular
+- Qual sólido geométrico lembra um chapéu de bruxa? → cone
+- Qual sólido geométrico lembra uma bola de sorvete? → esfera
+- Qual sólido geométrico lembra uma vela grossa redonda? → cilindro
+- Qual sólido geométrico lembra um apagador de quadro branco? → bloco retangular
+- Quantas faces quadradas tem um dado comum? → 6
+- Qual sólido tem 1 vértice (ponta) e 1 face plana circular? → cone
+- Qual sólido tem 2 faces planas circulares e 0 vértices? → cilindro
+- Qual sólido tem 0 faces planas e 0 vértices? → esfera
+- Uma caixa de sapato e um tijolo têm a forma de qual sólido? → bloco retangular
+- Uma laranja e o planeta Terra lembram qual sólido geométrico? → esfera
+- Um tronco de árvore cortado reto lembra qual sólido? → cilindro
+- Qual grupo tem apenas nomes de sólidos geométricos? → cubo, cone e esfera
