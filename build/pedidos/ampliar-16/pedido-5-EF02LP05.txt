@@ -1,0 +1,153 @@
+Você vai criar 5 questões de Língua Portuguesa em português do Brasil
+para uma criança de 8 anos (BNCC, 2º ano do Ensino Fundamental) que tem dificuldade na matéria.
+Tema do lote: palavras com til, M e N (mão, campo, canto).
+São questões curtas sobre a língua (escrita, sons, sílabas, frases), não de leitura de texto.
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Cada questão é um objeto assim:
+
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": ["galinha", "galina", "galiha"],
+    "correta": 0,
+    "explicacao": "Galinha se escreve com NH: ga-li-nha.",
+    "tiposErradas": ["falta-letra", "troca-letra"]
+  }
+]
+
+- "id": número de 1 em diante.
+- "enunciado": a pergunta, curta e clara (no máximo 2 frases). Pode trazer uma frase ou palavras para a criança olhar,
+  entre aspas simples. Ex.: "Qual palavra completa a frase 'O ___ late muito.'?"
+- "opcoes": exatamente 3 opções, curtas (de preferência uma palavra ou uma frase pequena), todas diferentes.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira). Varie a posição ao longo do lote.
+- "explicacao": 1 ou 2 frases simples que dizem a resposta certa e por quê (ex.: a regra ou a separação em sílabas).
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem (lista abaixo).
+
+## Regras
+
+- Só uma opção pode estar certa. A certa tem no máximo 60 letras.
+- As erradas são erros que uma criança de 8 anos de verdade cometeria, nunca bobagens.
+- Varie o jeito da pergunta: escolher a escrita certa, completar a frase, contar ou separar sílabas,
+  achar a palavra que rima, escolher o sinal de pontuação, achar o nome ou a ação na frase, conforme o tema.
+- Palavras do dia a dia de uma criança: casa, escola, família, bichos, comida, brincadeiras.
+
+## Tipos de errada
+
+- "troca-letra": troca uma letra ou sílaba por outra parecida no som (ss/ç, x/ch, lh/li, m/n, g/j, r/rr).
+- "falta-letra": esquece uma letra, um acento ou o til.
+- "sobra-letra": põe letra, acento ou sinal a mais.
+- "junta-separa": junta palavras que são separadas ou separa uma palavra que é junta (ou erra a separação das sílabas).
+- "conta-errada": um a mais ou um a menos (sílabas, letras, palavras).
+- "parecida": palavra de verdade, parecida na escrita ou no som, mas que não serve na pergunta.
+- "outra-classe": palavra de outro tipo (um verbo quando se pede um nome, um nome quando se pede uma qualidade...).
+- "sinal-errado": outro sinal de pontuação ou outro acento.
+
+## Cuidados de escrita
+
+- Português do Brasil, com a ortografia oficial (a certa precisa estar 100% certa).
+- Não use o caractere "|" em nenhum lugar, nem aspas duplas dentro dos textos (use aspas simples).
+- Nenhuma opção ou explicação pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Nada assustador ou triste demais.
+
+Atenção: todas as 5 questões são deste tema (BNCC EF02LP05).
+A lista é longa: entregue o JSON num arquivo EF02LP05.zip, com EF02LP05.json dentro (se não puder mandar arquivo, responda só com o JSON).
+Não repita nem copie estas, que já existem no app (nem com outras palavras):
+- Os bois estão no ___.
+- Complete: "bo___ba" → bomba
+- Complete: "Eu comi um ___ de chocolate."
+- Complete: "A ___ ficou acesa a noite toda."
+- Complete: "Que ___ bonito!"
+- Complete: "Ele tocou ___ na festa."
+- Complete: "O ___ ficou verde."
+- Complete: "Ela ___ chega cedo."
+- Qual palavra está escrita do jeito certo? → tampa
+- Complete a palavra com M ou N: 'O ca___po de futebol está verdinho.' → m
+- Qual é o jeito certo de escrever a fruta que tem caroço grande? → manga
+- Qual palavra precisa de til (~) para ficar certa? → coração
+- Complete a frase com a palavra escrita corretamente: 'A ___ ajuda a apagar o erro.' → bambolê
+- Qual é o jeito certo de escrever o nome do bicho grandão com tromba? → elefante
+- Qual palavra está escrita corretamente? → pomba
+- Complete a frase: 'Mamãe fez ___ doce para o café da manhã.' → pão
+- Qual é o jeito certo de escrever? → dente
+- Qual palavra usa M antes de P? → limpo
+- Complete a palavra: 'O ___ subiu bem alto no céu da festa.' → balão
+- Qual é o jeito certo de escrever o nome do brinquedo que roda? → pião
+- Qual palavra está escrita corretamente? → tambor
+- Complete a frase: 'A formiga carregou uma ___ bem pesada.' → semente
+- Qual é o jeito certo de escrever o nome da fruta redonda e doce? → melancia
+- Qual palavra tem o til (~) no lugar certo? → maçã
+- Complete com a palavra escrita corretamente: 'O ___ do carro apitou na rua.' → caminhão
+- Qual é o jeito certo de escrever? → nuvem
+- Complete a palavra com M ou N: 'Eu gosto de brincar no ca___to da sala.' → n
+- Qual palavra está escrita do jeito certo? → empada
+- Qual palavra precisa de N antes da letra D? → mundo
+- Complete a frase: 'Minha ___ mora naquela casa azul.' → irmã
+- Qual é o jeito certo de escrever? → sombra
+- Qual palavra está escrita corretamente? → limão
+- Complete a frase: 'O ___ está muito forte hoje.' → vento
+- Qual palavra usa M antes da letra B? → umbigo
+- Complete a frase com a palavra escrita corretamente: 'O cachorro abanou o ___ de alegria.' → rabo
+- Qual é o jeito certo de escrever o nome da fruta que tem casca amarela e gomos? → laranja
+- Qual palavra precisa de til (~) na letra A para ficar certa? → sabão
+- Complete a palavra com M ou N: 'A crian___ça brincou no escorregador.' → n
+- Qual é o jeito certo de escrever o nome da parte do corpo onde fica o sapato? → pé
+- Qual palavra está escrita corretamente com M antes de P? → tempo
+- Complete a frase: 'Vovó fez um ___ bem quentinho para o lanche.' → bolinho
+- Qual palavra leva til (~) na última vogal? → romã
+- Qual é o jeito certo de escrever o nome do lugar onde guardamos roupas? → guarda-roupa
+- Complete a palavra com M ou N: 'O ti___ta azul caiu no papel.' → n
+- Complete a frase: 'O ___ do navio apitou no porto.' → capitão
+- Qual palavra precisa de N antes da letra T? → ponte
+- Qual é o jeito certo de escrever o nome do bicho que faz teia? → aranha
+- Complete a frase com a palavra escrita corretamente: 'Eu ganhei um ___ de aniversário.' → carrão
+- Qual palavra usa M no final? → jardim
+- Qual é o jeito certo de escrever o nome do dia que vem antes de amanhã? → ontem
+- Complete a palavra com M ou N: 'O ba___co da praça é de madeira.' → n
+- Qual é o jeito certo de escrever o nome da roupa que usamos na chuva? → capa
+- Complete a frase: 'O ___ pulou de galho em galho.' → macaco
+- Qual palavra está escrita corretamente com M antes de B? → também
+- Qual palavra precisa de til (~) para indicar o som nasal? → botão
+- Complete a palavra com M ou N: 'A lá___pada da sala quebrou.' → m
+- Complete a frase: 'O ___ da escola é muito grande.' → portão
+- Qual é o jeito certo de escrever o nome do bicho que vive no mar? → tubarão
+- Complete a palavra com M ou N: 'O de___te de leite caiu ontem.' → n
+- Complete a frase: 'A ___ de café está em cima da mesa.' → garrafa
+- Qual palavra leva til (~) no final? → manhã
+- Qual é o jeito certo de escrever o nome do doce de festa? → bombom
+- Complete a palavra com M ou N: 'A ja___ela do quarto está aberta.' → n
+- Complete a frase: 'O ___ nadou rápido na lagoa.' → peixão
+- Qual palavra usa M antes de B? → sambista
+- Qual é o jeito certo de escrever o nome da fruta verde por fora e vermelha por dentro? → melancia
+- Complete a palavra com M ou N: 'O ca___peão ganhou a medalha.' → m
+- Complete a frase: 'O ___ da árvore tem muitas folhas.' → tronco
+- Complete a palavra com M ou N: 'O ci___to segura a calça.' → n
+- Complete a frase: 'A ___ de queijo estava deliciosa.' → empadinha
+- Complete a palavra com M ou N: 'A so___brinha protege da chuva.' → m
+- Qual é o jeito certo de escrever o nome do bicho que canta no galinheiro? → galo
+- Complete a frase: 'O ___ da casa foi pintado de azul.' → muro
+- Qual palavra usa N antes de G? → domingo
+- Complete a palavra com M ou N: 'O ca___tor cantou no palco.' → n
+- Complete a frase: 'A ___ voou até a flor amarela.' → abelha
+- Qual palavra leva til (~) no A? → chão
+- Complete a palavra com M ou N: 'O li___pador lavou a calçada.' → m
+- Complete a frase: 'O ___ da escola é muito colorido.' → mural
+- Qual palavra usa N antes de D? → bandeira
+- Complete a palavra com M ou N: 'A po___ba branca voou no céu.' → m
+- Qual é o jeito certo de escrever a parte do corpo onde ficam os dedos? → mão
+- Complete a palavra com M ou N: 'O ca___po ficou bem verde.' → m
+- Complete a palavra com M ou N: 'O pa___to tem água limpa.' → n
+- Qual é o jeito certo de escrever o nome do doce que levamos no lanche? → bombom
+- Qual palavra leva til (~) para ficar certa? → coração
+- Complete a frase: 'O menino acenou com a ___ para a avó.' → mão
+- Complete a palavra com M ou N: 'O ca___to do passarinho acordou a casa.' → n
+- Qual é o jeito certo de escrever o alimento que passamos manteiga? → pão
+- Complete a palavra com M ou N: 'A so___bra da árvore refrescou o quintal.' → m
+- Qual é o jeito certo de escrever a palavra com M antes de P? → limpo
+- Complete a palavra com M ou N: 'O ve___to balançou as folhas.' → n
+- Qual é o jeito certo de escrever o lugar com flores e árvores? → jardim
+- Complete a palavra com M ou N: 'O ba___co da praça é novo.' → n
+- Complete a frase: 'O cachorro deu a ___ para o dono.' → mão
