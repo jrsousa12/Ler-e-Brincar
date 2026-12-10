@@ -1,0 +1,124 @@
+Você vai criar 58 questões de Matemática em português do Brasil
+para uma criança de 8 anos (BNCC, 2º ano do Ensino Fundamental).
+Tema do lote: calendário: dias da semana, meses e quanto tempo falta.
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Existem dois tipos de questão. Pode misturar os dois na mesma lista.
+
+### Tipo 1: problema com conta (o programa cria as respostas erradas sozinho)
+
+{
+  "id": 1,
+  "conta": "11 - 4",
+  "resposta": 7,
+  "emoji": "🐟",
+  "enunciado": "No aquário havia 11 peixes. Vovô levou 4 para outro aquário. Quantos ficaram?",
+  "fraseFinal": "Ficaram 7 peixes."
+}
+
+- "conta": só dois números e um sinal: + (mais), - (menos), x (vezes) ou / (dividir). Ex.: "15 - 6".
+- A conta tem que ser exatamente a que resolve o enunciado.
+- Na subtração, o primeiro número é maior. Na divisão, a conta dá exata (sem resto).
+- "resposta": o resultado da conta, só o número. Faça a conta com cuidado: o programa confere.
+- "emoji": um emoji só, ligado ao problema (🍎, 🪙 para dinheiro, 🎈, 🐟...).
+- "enunciado": a história curta, com os dois números da conta escritos com algarismos (11, não "onze"),
+  terminando com a pergunta e o ponto de interrogação. No máximo 160 letras.
+- "fraseFinal": a resposta numa frase completa, com o número certo.
+
+### Tipo 2: questão de escolha (você escreve as 3 opções)
+
+{
+  "id": 2,
+  "enunciado": "Qual número vem depois do 49?",
+  "opcoes": ["48", "50", "59"],
+  "correta": 1,
+  "explicacao": "Depois do 49 vem o 50.",
+  "bncc": "EF02MA01",
+  "emoji": "🔢",
+  "tiposErradas": ["trocou_ideia", "dez_a_mais"]
+}
+
+- "opcoes": exatamente 3 opções, sem repetir.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira).
+- "explicacao": 1 ou 2 frases simples, que dizem a resposta certa e por que ela está certa.
+- "bncc": obrigatório (códigos abaixo).
+- "emoji": opcional.
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem. As duas de tipos DIFERENTES:
+  - "um_a_mais" / "um_a_menos": contou um a mais ou um a menos.
+  - "dez_a_mais" / "dez_a_menos": errou a dezena (59 em vez de 49).
+  - "inverteu_algarismos": trocou a ordem dos algarismos (21 e 12).
+  - "esqueceu_vai_um": esqueceu o "vai um" da soma.
+  - "subtraiu_ao_contrario": na subtração com troca, tirou o menor do maior em cada casa.
+  - "trocou_por_soma" / "trocou_por_subtracao": fez a conta errada (somou em vez de tirar, ou o contrário).
+  - "um_grupo_a_mais" / "um_grupo_a_menos": contou um grupo a mais ou a menos na multiplicação.
+  - "trocou_ideia": confundiu uma ideia com outra (antes e depois, dobro e metade, par e ímpar, maior e menor).
+  - "contrario": diz o contrário da certa (sim e não, sobra e falta).
+  - "perto": número perto da certa, que a criança daria contando errado.
+- Se a certa é um número, as erradas também são números, e perto dela
+  (diferença de no máximo 10, ou de metade da certa quando ela for grande).
+- A certa NÃO pode ficar no meio, à mesma distância das duas erradas (ex.: 49, 50, 51 ou 40, 50, 60):
+  a criança acertaria sem pensar.
+- Nada de errada absurda, que a criança descarta sem pensar.
+- Códigos BNCC mais usados:
+  - 2º ano: EF02MA01 (comparar e ordenar números), EF02MA04 (compor e decompor), EF02MA05 (fatos de mais e menos),
+    EF02MA06 (problemas de mais e menos), EF02MA07 (multiplicação), EF02MA08 (dobro e metade),
+    EF02MA09 (sequências), EF02MA20 (dinheiro).
+  - 3º ano: EF03MA01 (ler e escrever números), EF03MA03 (fatos básicos), EF03MA05 (cálculo mental),
+    EF03MA06 (problemas de mais e menos), EF03MA07 (multiplicação), EF03MA08 (divisão), EF03MA24 (compras e troco).
+
+## Cuidados de escrita
+
+- Neste lote use SOMENTE questões de escolha (tipo 2), nenhuma do tipo 1 (conta): uma conta seria posta pelo programa em outro tema. Em toda questão: "bncc": "EF02MA18", 3 opções e "tiposErradas".
+- Não escreva os sinais ÷ e ×, nem as palavras reais, moeda, dinheiro, troco, dividir e repartir, nem "cada ... tem" (o programa leria como outro tema). Use "grupos de", "vezes", "fileiras", "pacotes".
+- Números do tamanho certo: 2º ano até 100; 3º ano até 1000.
+- Não use o caractere "|" em nenhum lugar.
+- Nenhum texto pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Português do Brasil, frases curtas, situações de casa, escola, família, bichos e brincadeiras.
+
+Atenção: todas as 58 questões são deste tema (BNCC EF02MA18). Nas questões de escolha, use "bncc": "EF02MA18".
+A lista é longa: entregue o JSON num arquivo EF02MA18.zip, com EF02MA18.json dentro (se não puder mandar arquivo, responda só com o JSON).
+Não repita nem copie estas, que já existem no app (nem com outras palavras):
+- Que dia vem depois da terça-feira? → Quarta-feira
+- Que dia vem antes do sábado? → Sexta-feira
+- Quantos dias tem uma semana? → 7 dias
+- Qual é o primeiro dia da semana no calendário? → Domingo
+- Hoje é segunda-feira. Que dia será amanhã? → Terça-feira
+- Hoje é quinta-feira. Que dia foi ontem? → Quarta-feira
+- Hoje é sexta-feira. Que dia será daqui a 2 dias? → Domingo
+- Hoje é domingo. Quantos dias faltam para sábado? → 6 dias
+- Quantos meses tem um ano? → 12 meses
+- Qual é o primeiro mês do ano? → Janeiro
+- Qual é o último mês do ano? → Dezembro
+- Que mês vem depois de março? → Abril
+- Que mês vem antes de junho? → Maio
+- Hoje é dia 10. Que dia será daqui a 5 dias? → Dia 15
+- Hoje é dia 20. Que dia foi há 3 dias? → Dia 17
+- A festa é dia 12 e hoje é dia 5. Quantos dias faltam? → 7 dias
+- Uma semana tem 7 dias. Quantos dias têm 2 semanas? → 14 dias
+- Que dia da semana vem logo depois da quarta-feira? → Quinta-feira
+- Qual mês vem logo depois de janeiro? → Fevereiro
+- Hoje é terça-feira. Que dia da semana foi ontem? → Segunda-feira
+- Quais são os dois dias da semana que formam o fim de semana? → Sábado e domingo
+- Qual mês fica entre julho e setembro? → Agosto
+- O aniversário de Bia é dia 18 e hoje é dia 11. Quantos dias faltam? → 7 dias
+- Qual é o sétimo mês do ano? → Julho
+- Hoje é quarta-feira. Que dia da semana será daqui a 3 dias? → Sábado
+- Qual mês do ano costuma ter 28 ou 29 dias? → Fevereiro
+- O passeio da escola será dia 25. Hoje é dia 20. Quantos dias faltam para o passeio? → 5 dias
+- Que dia da semana vem antes da segunda-feira? → Domingo
+- Em qual mês comemoramos o Natal? → Dezembro
+- Lucas viajou por 14 dias. Quantas semanas ele ficou viajando? → 2 semanas
+- Que mês vem logo antes de novembro? → Outubro
+- Hoje é dia 8 de abril. Que dia será daqui a 1 semana (7 dias)? → Dia 15
+- Qual é o quinto dia útil da semana escolar, logo antes do sábado? → Sexta-feira
+- Se hoje é domingo, que dia da semana foi ontem? → Sábado
+- Um semestre tem 6 meses. Quantos semestres formam 1 ano inteiro (12 meses)? → 2 semestres
+- Em qual mês comemoramos o Dia das Crianças no Brasil? → Outubro
+- Hoje é dia 30 de maio e o mês de maio tem 31 dias. Que dia será amanhã? → Dia 31 de maio
+- Qual mês vem logo depois de abril? → Maio
+- Pedro tem consulta no dentista dia 19. Hoje é dia 14. Quantos dias faltam? → 5 dias
+- Quantos dias há na semana em que você vai para a escola (de segunda a sexta-feira)? → 5 dias
+- Que dia da semana fica bem no meio entre terça-feira e quinta-feira? → Quarta-feira
+- Se hoje é dia 2 e a feira acontece toda semana (de 7 em 7 dias), qual será o dia da próxim → Dia 9
