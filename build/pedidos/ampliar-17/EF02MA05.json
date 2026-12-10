@@ -1,0 +1,19 @@
+[
+ {
+  "id": 21,
+  "enunciado": "4 + ___ = 13. Qual número falta para completar a soma?",
+  "opcoes": [
+   "8",
+   "9",
+   "11"
+  ],
+  "correta": 1,
+  "explicacao": "4 + 9 = 13, então o número que falta é 9.",
+  "bncc": "EF02MA05",
+  "emoji": "🔢",
+  "tiposErradas": [
+   "um_a_menos",
+   "perto"
+  ]
+ }
+]

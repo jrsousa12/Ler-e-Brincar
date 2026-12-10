@@ -1,0 +1,6 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-17/EF03LP08.json por build/importar-lp.js (5 itens)
+escolha | Na frase 'O pinguim mergulhou na água fria.', qual palavra é um substantivo? | *pinguim | mergulhou | fria | A palavra 'pinguim' dá nome ao animal, por isso é um substantivo. | titulo=Substantivos e verbos | nivel=2 | bncc=EF03LP08
+escolha | Em 'A vovó tricotou um cachecol colorido.', qual palavra indica a ação (verbo)? | cachecol | *tricotou | colorido | A palavra 'tricotou' mostra o que a vovó fez, por isso é um verbo. | titulo=Substantivos e verbos | nivel=2 | bncc=EF03LP08
+escolha | Complete a frase com um substantivo: 'O ___ guardou o tesouro no baú.' | escondeu | rápido | *pirata | A palavra 'pirata' nomeia o personagem da frase, sendo um substantivo. | titulo=Substantivos e verbos | nivel=2 | bncc=EF03LP08
+escolha | Qual destas palavras é um substantivo próprio (nome de estado ou cidade)? | *Curitiba | janela | nadar | Curitiba é o nome específico de uma cidade, por isso é um substantivo próprio. | titulo=Substantivos e verbos | nivel=2 | bncc=EF03LP08
+escolha | Complete a frase com um verbo: 'As borboletas ___ sobre o canteiro florido.' | coloridas | *voaram | jardim | A palavra 'voaram' indica a ação realizada pelas borboletas, portanto é um verbo. | titulo=Substantivos e verbos | nivel=2 | bncc=EF03LP08

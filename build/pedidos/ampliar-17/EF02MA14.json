@@ -1,0 +1,53 @@
+[
+ {
+  "id": 1,
+  "enunciado": "Qual desses objetos do dia a dia tem a forma parecida com uma pirâmide?",
+  "opcoes": [
+   "telhado pontudo de quatro lados",
+   "bola de tênis",
+   "copo redondo"
+  ],
+  "correta": 0,
+  "explicacao": "Um telhado pontudo de quatro lados triangulares lembra uma pirâmide.",
+  "bncc": "EF02MA14",
+  "emoji": "🔺",
+  "tiposErradas": [
+   "perto",
+   "trocou_ideia"
+  ]
+ },
+ {
+  "id": 2,
+  "enunciado": "Qual sólido geométrico tem 6 faces quadradas e 12 quinas (arestas)?",
+  "opcoes": [
+   "esfera",
+   "cubo",
+   "cone"
+  ],
+  "correta": 1,
+  "explicacao": "O cubo é formado por 6 faces quadradas iguais e 12 arestas.",
+  "bncc": "EF02MA14",
+  "emoji": "🎲",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 3,
+  "enunciado": "Uma lata de tinta fechada lembra qual sólido geométrico?",
+  "opcoes": [
+   "pirâmide",
+   "esfera",
+   "cilindro"
+  ],
+  "correta": 2,
+  "explicacao": "A lata de tinta tem duas bases redondas e corpo arredondado, como um cilindro.",
+  "bncc": "EF02MA14",
+  "emoji": "🥫",
+  "tiposErradas": [
+   "perto",
+   "trocou_ideia"
+  ]
+ }
+]

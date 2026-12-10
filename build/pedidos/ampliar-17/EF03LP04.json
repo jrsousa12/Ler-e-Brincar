@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual palavra precisa de acento agudo (´) para marcar o som aberto?",
+    "opcoes": [
+      "jacaré",
+      "jacarê",
+      "jacare"
+    ],
+    "correta": 0,
+    "explicacao": "A palavra 'jacaré' leva acento agudo (´) no E final porque o som é aberto.",
+    "tiposErradas": [
+      "sinal-errado",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Na frase 'O vovô comprou um pêssego.', qual acento aparece nas duas palavras?",
+    "opcoes": [
+      "acento agudo",
+      "acento circunflexo",
+      "til"
+    ],
+    "correta": 1,
+    "explicacao": "Tanto 'vovô' quanto 'pêssego' usam o acento circunflexo (^) para som fechado.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Complete a frase com a palavra escrita corretamente: 'O ___ da fazenda cantou no galho.'",
+    "opcoes": [
+      "sabia",
+      "sabiâ",
+      "sabiá"
+    ],
+    "correta": 2,
+    "explicacao": "O nome do pássaro é 'sabiá', com acento agudo no A final.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual par apresenta duas palavras com acento circunflexo (^)?",
+    "opcoes": [
+      "pêssego e lâmpada",
+      "café e sofá",
+      "árvore e ônibus"
+    ],
+    "correta": 0,
+    "explicacao": "Tanto 'pêssego' quanto 'lâmpada' usam acento circunflexo (^) para som fechado.",
+    "tiposErradas": [
+      "sinal-errado",
+      "parecida"
+    ]
+  }
+]

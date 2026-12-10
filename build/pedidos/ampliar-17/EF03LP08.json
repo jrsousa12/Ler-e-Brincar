@@ -1,0 +1,77 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Na frase 'O pinguim mergulhou na água fria.', qual palavra é um substantivo?",
+    "opcoes": [
+      "pinguim",
+      "mergulhou",
+      "fria"
+    ],
+    "correta": 0,
+    "explicacao": "A palavra 'pinguim' dá nome ao animal, por isso é um substantivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Em 'A vovó tricotou um cachecol colorido.', qual palavra indica a ação (verbo)?",
+    "opcoes": [
+      "cachecol",
+      "tricotou",
+      "colorido"
+    ],
+    "correta": 1,
+    "explicacao": "A palavra 'tricotou' mostra o que a vovó fez, por isso é um verbo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Complete a frase com um substantivo: 'O ___ guardou o tesouro no baú.'",
+    "opcoes": [
+      "escondeu",
+      "rápido",
+      "pirata"
+    ],
+    "correta": 2,
+    "explicacao": "A palavra 'pirata' nomeia o personagem da frase, sendo um substantivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual destas palavras é um substantivo próprio (nome de estado ou cidade)?",
+    "opcoes": [
+      "Curitiba",
+      "janela",
+      "nadar"
+    ],
+    "correta": 0,
+    "explicacao": "Curitiba é o nome específico de uma cidade, por isso é um substantivo próprio.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Complete a frase com um verbo: 'As borboletas ___ sobre o canteiro florido.'",
+    "opcoes": [
+      "coloridas",
+      "voaram",
+      "jardim"
+    ],
+    "correta": 1,
+    "explicacao": "A palavra 'voaram' indica a ação realizada pelas borboletas, portanto é um verbo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  }
+]

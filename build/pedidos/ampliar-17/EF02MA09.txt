@@ -1,0 +1,5 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-17/EF02MA09.json por build/importar-mat.js (4 itens)
+? Qual número completa a sequência contando de 2 em 2: 52, 54, 56, __? | *58 | 57 | 60 | Somando 2 ao 56, chegamos ao 58. | bncc=EF02MA09 | emoji=🔢
+? Qual número falta na sequência de 5 em 5: 35, 40, __, 50, 55? | 42 | *45 | 46 | De 40 somamos 5 e encontramos 45. | bncc=EF02MA09 | emoji=🔢
+? Na sequência de 10 em 10 começando em 3: 3, 13, 23, __. Qual vem depois? | 24 | 43 | *33 | Aumentando de 10 em 10 a partir de 23, o próximo número é 33. | bncc=EF02MA09 | emoji=🔢
+? Qual número completa a sequência regressiva de 10 em 10: 80, 70, 60, __? | *50 | 55 | 40 | Diminuindo 10 a partir do 60, chegamos ao 50. | bncc=EF02MA09 | emoji=🔢

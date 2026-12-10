@@ -1,0 +1,5 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-17/EF03LP04.json por build/importar-lp.js (4 itens)
+escolha | Qual palavra precisa de acento agudo (´) para marcar o som aberto? | *jacaré | jacarê | jacare | A palavra 'jacaré' leva acento agudo (´) no E final porque o som é aberto. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Na frase 'O vovô comprou um pêssego.', qual acento aparece nas duas palavras? | acento agudo | *acento circunflexo | til | Tanto 'vovô' quanto 'pêssego' usam o acento circunflexo (^) para som fechado. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Complete a frase com a palavra escrita corretamente: 'O ___ da fazenda cantou no galho.' | sabia | sabiâ | *sabiá | O nome do pássaro é 'sabiá', com acento agudo no A final. | titulo=Acentos | nivel=2 | bncc=EF03LP04
+escolha | Qual par apresenta duas palavras com acento circunflexo (^)? | *pêssego e lâmpada | café e sofá | árvore e ônibus | Tanto 'pêssego' quanto 'lâmpada' usam acento circunflexo (^) para som fechado. | titulo=Acentos | nivel=2 | bncc=EF03LP04

@@ -1,0 +1,2 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-17/EF02MA05.json por build/importar-mat.js (1 itens)
+? 4 + ___ = 13. Qual número falta para completar a soma? | 8 | *9 | 11 | 4 + 9 = 13, então o número que falta é 9. | bncc=EF02MA05 | emoji=🔢

@@ -1,0 +1,4 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-17/EF02MA14.json por build/importar-mat.js (3 itens)
+? Qual desses objetos do dia a dia tem a forma parecida com uma pirâmide? | *telhado pontudo de quatro lados | bola de tênis | copo redondo | Um telhado pontudo de quatro lados triangulares lembra uma pirâmide. | bncc=EF02MA14 | emoji=🔺
+? Qual sólido geométrico tem 6 faces quadradas e 12 quinas (arestas)? | esfera | *cubo | cone | O cubo é formado por 6 faces quadradas iguais e 12 arestas. | bncc=EF02MA14 | emoji=🎲
+? Uma lata de tinta fechada lembra qual sólido geométrico? | pirâmide | esfera | *cilindro | A lata de tinta tem duas bases redondas e corpo arredondado, como um cilindro. | bncc=EF02MA14 | emoji=🥫

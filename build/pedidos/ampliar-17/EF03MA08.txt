@@ -1,0 +1,5 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-17/EF03MA08.json por build/importar-mat.js (4 itens)
+24 / 6 | 🍊 | Tia Nina repartiu 24 mexericas igualmente em 6 sacolas. Quantas mexericas ficaram em cada sacola? | Ficaram 4 mexericas em cada sacola.
+32 / 8 | 🖍️ | O professor dividiu 32 lápis de cor igualmente entre 8 alunos. Quantos lápis cada aluno recebeu? | Cada aluno recebeu 4 lápis.
+45 / 9 | 🧁 | Vovó repartiu 45 biscoitos igualmente em 9 potinhos. Quantos biscoitos ficaram em cada potinho? | Ficaram 5 biscoitos em cada potinho.
+36 / 4 | ⚽ | Na escola havia 36 bolas guardadas igualmente em 4 cestos. Quantas bolas havia em cada cesto? | Havia 9 bolas em cada cesto.

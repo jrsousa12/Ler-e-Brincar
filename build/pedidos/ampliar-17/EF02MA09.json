@@ -1,0 +1,70 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual número completa a sequência contando de 2 em 2: 52, 54, 56, __?",
+    "opcoes": [
+      "58",
+      "57",
+      "60"
+    ],
+    "correta": 0,
+    "explicacao": "Somando 2 ao 56, chegamos ao 58.",
+    "bncc": "EF02MA09",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Qual número falta na sequência de 5 em 5: 35, 40, __, 50, 55?",
+    "opcoes": [
+      "42",
+      "45",
+      "46"
+    ],
+    "correta": 1,
+    "explicacao": "De 40 somamos 5 e encontramos 45.",
+    "bncc": "EF02MA09",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "perto",
+      "um_a_mais"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Na sequência de 10 em 10 começando em 3: 3, 13, 23, __. Qual vem depois?",
+    "opcoes": [
+      "24",
+      "43",
+      "33"
+    ],
+    "correta": 2,
+    "explicacao": "Aumentando de 10 em 10 a partir de 23, o próximo número é 33.",
+    "bncc": "EF02MA09",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual número completa a sequência regressiva de 10 em 10: 80, 70, 60, __?",
+    "opcoes": [
+      "50",
+      "55",
+      "40"
+    ],
+    "correta": 0,
+    "explicacao": "Diminuindo 10 a partir do 60, chegamos ao 50.",
+    "bncc": "EF02MA09",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "perto",
+      "dez_a_menos"
+    ]
+  }
+]
