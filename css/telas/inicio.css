@@ -12,6 +12,23 @@
 .barra-meta i{display:block;height:100%;background:var(--cor-sucesso);border-radius:99px;transition:width .4s ease}
 .btn-comecar{display:block;text-align:center;padding:12px;font-size:1.1em;border-radius:var(--radius-pill);margin-top:4px}
 .contador-estrelas{display:inline-flex;align-items:center;gap:4px;background:#FFF7D6;color:#8A5A00;border-radius:var(--radius-pill);padding:3px 10px;font-weight:800;white-space:nowrap}
+.card-sequencia{cursor:pointer}
+.sequencia-topo{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.sequencia-titulo{font-family:var(--font-display);font-size:1.25em;font-weight:800;opacity:.7}
+.sequencia-titulo.acesa{opacity:1;color:#C2410C}
+.sequencia-recorde{font-size:.85em;font-weight:700;background:#FFF7D6;color:#8A5A00;border-radius:var(--radius-pill);padding:3px 10px;white-space:nowrap}
+.sequencia-dias{display:flex;justify-content:space-between;gap:4px;margin:10px 0 6px}
+.sequencia-dia{display:flex;flex-direction:column;align-items:center;gap:3px;flex:1}
+.sequencia-dia i{
+  width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:1.15em;
+  background:var(--cor-primaria-suave);border:2px solid transparent
+}
+.sequencia-dia.feito i{background:#FFEDD5;border-color:#FDBA74}
+.sequencia-dia.hoje i{border:2px dashed var(--cor-borda-forte)}
+.sequencia-dia.hoje.feito i{border:2px solid #F97316}
+.sequencia-dia small{font-size:.75em;font-weight:700;opacity:.7}
+.sequencia-dia.hoje small{opacity:1}
+.sequencia-frase{margin:4px 0 0;font-size:.95em}
 .card-caderno{background:#FFF7D6;border-left-color:#F2D675;cursor:pointer}
 .card-caderno .card-titulo{font-weight:800}
 .card-caderno p{margin:4px 0 0;color:#8A6D00}

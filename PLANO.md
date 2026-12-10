@@ -17,8 +17,7 @@ Decisões: menu **por matéria**; estilo **o atual, mais caprichado**; expansão
 
 ### Fase 14 — Novas brincadeiras e motivação (escolhido pelo dono em 09/12)
 Regra: uma etapa por conversa, na ordem; cada brincadeira nasce pelo `build/nova-brincadeira.js` (kit de rodada, `niveis`, `LB.materiaDe`, teste próprio). Modelo: Sonnet, salvo onde diz Opus.
-- **Motivação** (Sonnet; as etapas 9, 10 e 11 foram feitas: ver `HISTORICO.md`):
-  12. Sequência de dias: deixar mais visível no Início o contador de dias seguidos que já existe; sem castigo se faltar.
+- **Motivação**: etapas 9 a 12 feitas (ver `HISTORICO.md`).
 - **Para o responsável**:
   13. Resumo da semana: o que praticou, onde acertou mais, onde trava (reusa `js/evolucao.js` e o caderno).
   14. Escolher o foco: o responsável marca uma habilidade e a missão do dia dá prioridade a ela (`js/missao.js` + `js/caderno.js`).

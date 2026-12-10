@@ -17,6 +17,18 @@ LB.moldes.inicio = `
         <div class="barra-meta" aria-hidden="true"><i :style="{ width: (passosMissao.length ? passosFeitos / passosMissao.length * 100 : 0) + '%' }"></i></div>
         <div class="btn-primario btn-comecar" v-if="!missaoCompleta">{{ passosFeitos ? '▶ Continuar' : '▶ Começar' }}</div>
       </div>
+      <div class="card card-sequencia" @click="sequencia.ouvir" tabindex="0" :aria-label="sequencia.titulo + '. ' + sequencia.frase">
+        <div class="sequencia-topo">
+          <span class="sequencia-titulo" :class="{acesa: sequencia.seguidos > 0}">🔥 {{ sequencia.titulo }}</span>
+          <span v-if="sequencia.recorde > 0" class="sequencia-recorde">🏆 Recorde: {{ sequencia.recorde }}</span>
+        </div>
+        <div class="sequencia-dias" aria-hidden="true">
+          <span v-for="d in sequencia.dias" :key="d.data" class="sequencia-dia" :class="{feito: d.feito, hoje: d.hoje}">
+            <i>{{ d.feito ? '🔥' : '' }}</i><small>{{ d.hoje ? 'hoje' : d.letra }}</small>
+          </span>
+        </div>
+        <p class="sequencia-frase">{{ sequencia.frase }}</p>
+      </div>
       <div class="card card-caderno" v-if="noCaderno > 0" @click="abrirMissao" tabindex="0">
         <div class="card-titulo">📒 Revisão dos erros</div>
         <p>{{ noCaderno === 1 ? '1 questão' : noCaderno + ' questões' }} para rever. Elas voltam na missão até você acertar 2 vezes seguidas.</p>

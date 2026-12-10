@@ -67,7 +67,8 @@
     "t_parimpar": "testes/t_parimpar.js",
     "t_jornada": "testes/t_jornada.js",
     "t_cuidar": "testes/t_cuidar.js",
-    "t_album": "testes/t_album.js"
+    "t_album": "testes/t_album.js",
+    "t_sequencia": "testes/t_sequencia.js"
   },
   "navegador": [
     "t_avisoerro",
@@ -101,7 +102,8 @@
     "t_parimpar",
     "t_jornada",
     "t_cuidar",
-    "t_album"
+    "t_album",
+    "t_sequencia"
   ],
   "limite_linhas": 300,
   "mapa": {
@@ -136,7 +138,8 @@
     ],
     "js/missao.js": [
       "t_caderno",
-      "t_app"
+      "t_app",
+      "t_sequencia"
     ],
     "conteudo/": [
       "sintaxe",
@@ -407,7 +410,8 @@
       "t_ondeparou",
       "t_jornada",
       "t_cuidar",
-      "t_album"
+      "t_album",
+      "t_sequencia"
     ],
     "testes/t_celebracoes.js": [
       "t_celebracoes"
@@ -734,7 +738,8 @@
       "t_materias"
     ],
     "js/moldes/inicio.js": [
-      "t_materias"
+      "t_materias",
+      "t_sequencia"
     ],
     "js/telas/atividades.js": [
       "t_materias"
@@ -1053,6 +1058,18 @@
     ],
     "testes/t_album.js": [
       "t_album"
+    ],
+    "js/sequencia.js": [
+      "t_sequencia"
+    ],
+    "js/telas/sequencia.js": [
+      "t_sequencia"
+    ],
+    "testes/t_sequencia.js": [
+      "t_sequencia"
+    ],
+    "css/telas/inicio.css": [
+      "t_sequencia"
     ]
   }
 }

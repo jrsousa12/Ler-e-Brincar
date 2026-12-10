@@ -156,6 +156,7 @@
         ...jornada,
         ...LB.usarCuidar(ctx),
         ...LB.usarAlbum(ctx),
+        ...LB.usarSequencia(ctx),
         ...LB.usarAjustes(ctx),
         ...LB.usarResponsavel(ctx),
         ...confirmar,

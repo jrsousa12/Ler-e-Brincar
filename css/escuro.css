@@ -28,6 +28,8 @@ html.escuro .card-missao{
 }
 html.escuro .card-missao .card-titulo{color:var(--cor-primaria-2)}
 html.escuro .mini-trilha span{background:var(--cor-card)}
+html.escuro .sequencia-titulo.acesa{color:#FDBA74}
+html.escuro .sequencia-dia.feito i{background:#4A2A12;border-color:#C2410C}
 /* Etiqueta "Palavra 1 de 5", "0 de 8 passos" etc. */
 html.escuro .badge-fase{color:#FDE68A}
 /* Textos das brincadeiras em fundo suave */

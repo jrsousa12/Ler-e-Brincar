@@ -31,3 +31,4 @@
 - `node testes/t_jornada.js` (Mapa da jornada: 10 ⭐ por casinha, 10 casinhas por trecho, paisagens que recomeçam, capivara que anda até a casinha nova; regras em `js/jornada.js`; a festa do trecho fica em `t_celebracoes`)
 - `node testes/t_cuidar.js` (Cuidar da capivara: itens liberados por estrelas sem gastar, vestir/tirar, fruta que a capivara come, roupa no Início e no progresso; regras em `js/cuidar.js`)
 - `node testes/t_album.js` (Álbum de figurinhas: uma por habilidade com atividades; ganha no nível mais alto com 4 de 5 de primeira; fica colada mesmo se o nível cair; festa "Figurinha nova!" sem festa atrasada para quem atualizou; regras em `js/album.js`)
+- `node testes/t_sequencia.js` (Sequência de dias no Início: últimos 7 dias até hoje, recorde que nunca se perde, frases sem castigo; regras em `js/sequencia.js`)

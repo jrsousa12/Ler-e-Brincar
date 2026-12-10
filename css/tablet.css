@@ -24,8 +24,12 @@
   .tela-inicio .mascote-saudacao{grid-column:1 / -1;margin-bottom:0}
   .tela-inicio .card-missao{margin:0;display:flex;flex-direction:column;justify-content:center}
   .tela-inicio .card-missao{grid-column:1}
-  .tela-inicio .card-caderno{grid-column:1;margin:0}
+  .tela-inicio .card-sequencia{grid-column:1;margin:0;padding-top:10px;padding-bottom:10px}
+  .tela-inicio .card-sequencia .sequencia-dias{margin:6px 0 2px}
   .tela-inicio .grade-menu{grid-column:2;grid-row:2 / span 2}
+  /* Com revisão dos erros: ela vai embaixo dos botões, ao lado da sequência (cabe sem rolar) */
+  .tela-inicio .card-caderno{grid-column:2;grid-row:3;margin:0}
+  .tela-inicio .card-caderno ~ .grade-menu{grid-row:2}
   .tela-inicio .grade-menu{align-content:stretch}
 
   /* História: figura mais baixa, para o texto aparecer logo */
