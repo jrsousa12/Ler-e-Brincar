@@ -1,5 +1,7 @@
 # Histórico do Ler & Brincar
 
+- **10/12 · Fase 15 — Histórias em parágrafos**: as 61 histórias reescritas pelo Gemini em 3 a 4 parágrafos (motor `build/reformular.js`, teste `t_reformular`); perguntas intactas; 3 textos corrigidos aqui (09, 20, 60); validador aceita 3 a 6 parágrafos. Corrigido o `--qtd` do motor.
+
 O que já foi feito, para consulta. Pendências e planos ficam em `PLANO.md`.
 Regra: ao concluir um item do `PLANO.md`, movê-lo para cá (seção "Concluídos depois de 24/11", com a data) e tirá-lo do `PLANO.md` e do `CLAUDE.md`.
 

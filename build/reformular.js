@@ -89,7 +89,7 @@ function gravar(ver) {
 if (require.main === module) {
   const a = process.argv.slice(2);
   try {
-    if (a[0] === 'pedir') pedir(+opcao(a, '--qtd') || R.ficha.por_lote);
+    if (a[0] === 'pedir') pedir(+opcao(a, 'qtd') || R.ficha.por_lote);
     else if (a[0] === 'gravar') process.exitCode = gravar(a.includes('--ver'));
     else painel();
   } catch (e) { console.log('ERRO: ' + e.message); process.exitCode = 1; }

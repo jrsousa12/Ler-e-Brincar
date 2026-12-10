@@ -32,8 +32,11 @@ const rodar = args => { const { execFileSync } = require('child_process');
   catch (e) { return e.stdout.toString(); } };
 // a cópia volta a historia-01 ao formato antigo, para o teste não depender do conteúdo real
 const antigo = ['Era uma vez um gato cinza chamado Tobias.', 'Um dia, ele perdeu seu chapéu vermelho.', 'Tobias procurou na cozinha, no quintal e embaixo da cama.', 'Foi quando viu o chapéu na cabeça do espantalho.', 'Tobias subiu no espantalho com cuidado e pegou seu chapéu de volta.', 'E voltou para casa feliz.'];
-require('child_process').execFileSync('node', [path.join(__dirname, '../build/item.js'), 'historia-01', 'texto:=' + JSON.stringify(antigo)], { env: { ...process.env, CONTEUDO_RAIZ: c.pasta } });
-ok(rodar(['pedir', '--qtd', '30']).includes('lote-01.txt'), 'pedir cria lote-01');
+for (let n = 1; n <= 6; n++) { // 6 histórias no formato antigo: com --qtd 2 dá 3 lotes
+  const id = 'historia-0' + n;
+  require('child_process').execFileSync('node', [path.join(__dirname, '../build/item.js'), id, 'texto:=' + JSON.stringify(n === 1 ? antigo : antigo.map(f => f.replace('Tobias', 'Beto')))], { env: { ...process.env, CONTEUDO_RAIZ: c.pasta } });
+}
+ok(rodar(['pedir', '--qtd', '2']).includes('lote-01.txt'), 'pedir cria lote-01');
 const lote1 = fs.readFileSync(path.join(ped, 'lote-01.txt'), 'utf8');
 ok(lote1.startsWith('# ids: historia-01,') && lote1.includes('Texto atual:') && lote1.includes('[pista]') && lote1.includes('Nível 1:') && lote1.includes('lote-01-resposta.zip'), 'pedido traz texto, perguntas e regras');
 ok(fs.existsSync(path.join(ped, 'lote-03.txt')) && rodar(['pedir']).includes('Nada novo'), 'divide em lotes e não repete as já pedidas');

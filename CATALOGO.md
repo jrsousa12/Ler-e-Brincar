@@ -416,7 +416,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_parimpar.js` | 88 | Teste guardado: brincadeira "Par ou ímpar" (js/parimparregras.js = contas; js/telas/parimpar.js = tela). |
 | `testes/t_pedir.js` | 93 | Teste guardado: motor de pedidos para outra IA (build/pedir.js + build/pedir-dados.js). Uso: node testes/t_pedir.js |
 | `testes/t_pontuacao.js` | 58 | Teste guardado: brincadeira "Pontuação" (js/pontuacaoregras.js = contas; js/telas/pontuacao.js = tela). |
-| `testes/t_reformular.js` | 59 | Teste guardado: motor de reformular histórias (build/reformular.js + reformular-regras.js). |
+| `testes/t_reformular.js` | 62 | Teste guardado: motor de reformular histórias (build/reformular.js + reformular-regras.js). |
 | `testes/t_regua.js` | 74 | Teste guardado: brincadeira "Régua" (js/reguaregras.js = contas; js/telas/regua.js = tela). |
 | `testes/t_relogio.js` | 74 | Teste guardado: brincadeira "Que horas são?" (js/relogioregras.js = contas; js/telas/relogio.js = tela). |
 | `testes/t_resumosemana.js` | 71 | Teste guardado: Resumo da semana do responsável (Fase 14, etapa 13). Contas em js/resumosemana.js. |

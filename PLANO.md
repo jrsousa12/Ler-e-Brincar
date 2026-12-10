@@ -19,9 +19,6 @@ Decisões: menu **por matéria**; estilo **o atual, mais caprichado**; expansão
 Regra: uma etapa por conversa, na ordem; cada brincadeira nasce pelo `build/nova-brincadeira.js` (kit de rodada, `niveis`, `LB.materiaDe`, teste próprio). Modelo: Sonnet, salvo onde diz Opus.
 - Todas as etapas feitas (ver `HISTORICO.md`); nada pendente.
 
-### Fase 15 — Histórias em parágrafos (pedida pelo dono em 10/12)
-- Reescrever as 61 histórias com 3 parágrafos ou mais pelo Gemini, mantendo as perguntas: `node build/reformular.js` (13 lotes de 5).
-
 ### Depois (ideias, não aprovadas)
 - Ver se Pacotes de contas viram formato de LP após o teste em `NOTAS.md`.
 - Juntar com o app irmão "Estude com a Clau" (repositório Projeto-5-ano): **adiado pelo dono em 09/12**; não sugerir até ele pedir. Preparação feita: mapa em `FUSAO.md`.
