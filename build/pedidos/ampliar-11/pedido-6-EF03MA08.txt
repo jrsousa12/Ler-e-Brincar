@@ -1,0 +1,117 @@
+Você vai criar 64 questões de Matemática em português do Brasil
+para uma criança de 8 anos (BNCC, 3º ano do Ensino Fundamental).
+Tema do lote: divisão: repartir em partes iguais.
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Existem dois tipos de questão. Pode misturar os dois na mesma lista.
+
+### Tipo 1: problema com conta (o programa cria as respostas erradas sozinho)
+
+{
+  "id": 1,
+  "conta": "11 - 4",
+  "resposta": 7,
+  "emoji": "🐟",
+  "enunciado": "No aquário havia 11 peixes. Vovô levou 4 para outro aquário. Quantos ficaram?",
+  "fraseFinal": "Ficaram 7 peixes."
+}
+
+- "conta": só dois números e um sinal: + (mais), - (menos), x (vezes) ou / (dividir). Ex.: "15 - 6".
+- A conta tem que ser exatamente a que resolve o enunciado.
+- Na subtração, o primeiro número é maior. Na divisão, a conta dá exata (sem resto).
+- "resposta": o resultado da conta, só o número. Faça a conta com cuidado: o programa confere.
+- "emoji": um emoji só, ligado ao problema (🍎, 🪙 para dinheiro, 🎈, 🐟...).
+- "enunciado": a história curta, com os dois números da conta escritos com algarismos (11, não "onze"),
+  terminando com a pergunta e o ponto de interrogação. No máximo 160 letras.
+- "fraseFinal": a resposta numa frase completa, com o número certo.
+
+### Tipo 2: questão de escolha (você escreve as 3 opções)
+
+{
+  "id": 2,
+  "enunciado": "Qual número vem depois do 49?",
+  "opcoes": ["48", "50", "59"],
+  "correta": 1,
+  "explicacao": "Depois do 49 vem o 50.",
+  "bncc": "EF02MA01",
+  "emoji": "🔢",
+  "tiposErradas": ["trocou_ideia", "dez_a_mais"]
+}
+
+- "opcoes": exatamente 3 opções, sem repetir.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira).
+- "explicacao": 1 ou 2 frases simples, que dizem a resposta certa e por que ela está certa.
+- "bncc": obrigatório (códigos abaixo).
+- "emoji": opcional.
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem. As duas de tipos DIFERENTES:
+  - "um_a_mais" / "um_a_menos": contou um a mais ou um a menos.
+  - "dez_a_mais" / "dez_a_menos": errou a dezena (59 em vez de 49).
+  - "inverteu_algarismos": trocou a ordem dos algarismos (21 e 12).
+  - "esqueceu_vai_um": esqueceu o "vai um" da soma.
+  - "subtraiu_ao_contrario": na subtração com troca, tirou o menor do maior em cada casa.
+  - "trocou_por_soma" / "trocou_por_subtracao": fez a conta errada (somou em vez de tirar, ou o contrário).
+  - "um_grupo_a_mais" / "um_grupo_a_menos": contou um grupo a mais ou a menos na multiplicação.
+  - "trocou_ideia": confundiu uma ideia com outra (antes e depois, dobro e metade, par e ímpar, maior e menor).
+  - "contrario": diz o contrário da certa (sim e não, sobra e falta).
+  - "perto": número perto da certa, que a criança daria contando errado.
+- Se a certa é um número, as erradas também são números, e perto dela
+  (diferença de no máximo 10, ou de metade da certa quando ela for grande).
+- A certa NÃO pode ficar no meio, à mesma distância das duas erradas (ex.: 49, 50, 51 ou 40, 50, 60):
+  a criança acertaria sem pensar.
+- Nada de errada absurda, que a criança descarta sem pensar.
+- Códigos BNCC mais usados:
+  - 2º ano: EF02MA01 (comparar e ordenar números), EF02MA04 (compor e decompor), EF02MA05 (fatos de mais e menos),
+    EF02MA06 (problemas de mais e menos), EF02MA07 (multiplicação), EF02MA08 (dobro e metade),
+    EF02MA09 (sequências), EF02MA20 (dinheiro).
+  - 3º ano: EF03MA01 (ler e escrever números), EF03MA03 (fatos básicos), EF03MA05 (cálculo mental),
+    EF03MA06 (problemas de mais e menos), EF03MA07 (multiplicação), EF03MA08 (divisão), EF03MA24 (compras e troco).
+
+## Cuidados de escrita
+
+- Use problemas com conta (tipo 1) sempre que der; o tipo 2 só para o que não é uma conta só.
+- Números do tamanho certo: 2º ano até 100; 3º ano até 1000.
+- Não use o caractere "|" em nenhum lugar.
+- Nenhum texto pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Português do Brasil, frases curtas, situações de casa, escola, família, bichos e brincadeiras.
+
+Atenção: todas as 64 questões são deste tema (BNCC EF03MA08). Nas questões de escolha, use "bncc": "EF03MA08".
+A lista é longa: entregue o JSON num arquivo EF03MA08.zip, com EF03MA08.json dentro (se não puder mandar arquivo, responda só com o JSON).
+Não repita nem copie estas, que já existem no app (nem com outras palavras):
+- Divida 8 maçãs entre 2 crianças. Quantas cada uma recebe?
+- Quanto é 10 ÷ 2?
+- Quanto é 12 ÷ 3?
+- Divida 8 maçãs para 4 crianças. Quantas cada uma recebe? → 4
+- Quanto é 14 ÷ 2?
+- Quanto é 15 ÷ 3?
+- Quanto é 16 ÷ 4?
+- Quanto é 20 ÷ 5?
+- Divida 12 lápis entre 3 crianças. Quantos cada uma ganha?
+- Quanto é 12 ÷ 2?
+- Quanto é 18 ÷ 3?
+- Mamãe repartiu 16 maçãs igualmente entre 2 cestas. Quantas maçãs ficaram em cada cesta?
+- A professora dividiu 21 lápis igualmente entre 3 alunos. Quantos lápis cada aluno ganhou?
+- Vovó repartiu 24 biscoitos em 4 pratos iguais. Quantos biscoitos ela colocou em cada prato
+- Pedro dividiu 25 figurinhas igualmente entre 5 amigos. Quantas figurinhas cada amigo receb
+- Lucas repartiu 18 morangos igualmente em 2 tigelas. Quantos morangos ficaram em cada tigel
+- Caio guardou 24 carrinhos divididos igualmente em 3 caixas. Quantos carrinhos ficaram em c
+- Ana repartiu 28 flores igualmente entre 4 vasos. Quantas flores foram colocadas em cada va
+- Na festa havia 30 balões divididos igualmente em 5 mesas. Quantos balões ficaram em cada m
+- Tia Clara repartiu 18 ovos igualmente entre 6 receitas de bolo. Quantos ovos usou em cada 
+- Bia organizou 20 livros igualmente em 2 prateleiras. Quantos livros ficaram em cada pratel
+- O feirante dividiu 27 laranjas igualmente em 3 sacolas. Quantas laranjas colocou em cada s
+- Davi repartiu 32 blocos de montar igualmente entre 4 crianças. Quantos blocos cada criança
+- Sofia colou 35 adesivos divididos igualmente em 5 páginas do caderno. Quantos colou em cad
+- Papai repartiu 24 bolinhos igualmente entre 6 bandejas. Quantos bolinhos ficaram em cada b
+- O dono da loja dividiu 21 peixinhos igualmente em 7 aquários. Quantos peixinhos ficaram em
+- Júlia repartiu 30 balas igualmente entre 3 amigas. Quantas balas cada amiga ganhou?
+- A escola dividiu 36 giz de cera igualmente em 4 estojos. Quantos giz ficaram em cada estoj
+- O professor repartiu 40 bolas igualmente entre 5 turmas. Quantas bolas cada turma recebeu?
+- O macaco dividiu 30 bananas igualmente em 6 cachos. Quantas bananas ficaram em cada cacho?
+- Mariana repartiu 28 conchinhas igualmente entre 7 potinhos. Quantas conchinhas colocou em 
+- O fazendeiro dividiu 24 cenouras igualmente entre 8 coelhos. Quantas cenouras cada coelho 
+- No parque foram plantadas 45 mudas divididas igualmente em 5 fileiras. Quantas mudas há em
+- Havia 36 jogadores divididos igualmente em 6 times. Quantos jogadores ficaram em cada time
+- Beto repartiu 50 tampinhas igualmente em 5 saquinhos. Quantas tampinhas colocou em cada sa
+- O que significa dividir uma quantidade em partes iguais? → Repartir para que todos recebam a mesma 
