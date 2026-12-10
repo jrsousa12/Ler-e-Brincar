@@ -1,0 +1,722 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual palavra usa M antes da letra B?",
+    "opcoes": [
+      "umbigo",
+      "unbigo",
+      "ubigo"
+    ],
+    "correta": 0,
+    "explicacao": "Antes de P e B usamos sempre a letra M: um-bi-go.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Complete a frase com a palavra escrita corretamente: 'O cachorro abanou o ___ de alegria.'",
+    "opcoes": [
+      "rabão",
+      "rabo",
+      "rabom"
+    ],
+    "correta": 1,
+    "explicacao": "Rabo não tem som nasal no final, por isso não leva til nem M.",
+    "tiposErradas": [
+      "parecida",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Qual é o jeito certo de escrever o nome da fruta que tem casca amarela e gomos?",
+    "opcoes": [
+      "laramja",
+      "laraja",
+      "laranja"
+    ],
+    "correta": 2,
+    "explicacao": "Laranja se escreve com N antes de J: la-ran-ja.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual palavra precisa de til (~) na letra A para ficar certa?",
+    "opcoes": [
+      "sabão",
+      "sabao",
+      "sabam"
+    ],
+    "correta": 0,
+    "explicacao": "Sabão leva til no A para fazer o som nasal ÃO: sa-bão.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Complete a palavra com M ou N: 'A crian___ça brincou no escorregador.'",
+    "opcoes": [
+      "m",
+      "n",
+      "nh"
+    ],
+    "correta": 1,
+    "explicacao": "Antes da letra Ç usamos N: cri-an-ça.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Qual é o jeito certo de escrever o nome da parte do corpo onde fica o sapato?",
+    "opcoes": [
+      "pão",
+      "pém",
+      "pé"
+    ],
+    "correta": 2,
+    "explicacao": "Pé tem som aberto com acento agudo e não leva til nem M.",
+    "tiposErradas": [
+      "parecida",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual palavra está escrita corretamente com M antes de P?",
+    "opcoes": [
+      "tempo",
+      "tenpo",
+      "tepo"
+    ],
+    "correta": 0,
+    "explicacao": "Antes de P escrevemos M: tem-po.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Complete a frase: 'Vovó fez um ___ bem quentinho para o lanche.'",
+    "opcoes": [
+      "bolinhão",
+      "bolinho",
+      "bolimho"
+    ],
+    "correta": 1,
+    "explicacao": "Bolinho se escreve com NH e termina com O: bo-li-nho.",
+    "tiposErradas": [
+      "parecida",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Qual palavra leva til (~) na última vogal?",
+    "opcoes": [
+      "roma",
+      "roman",
+      "romã"
+    ],
+    "correta": 2,
+    "explicacao": "Romã (a fruta) leva til no A final: ro-mã.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual é o jeito certo de escrever o nome do lugar onde guardamos roupas?",
+    "opcoes": [
+      "guarda-roupa",
+      "guarda-roupão",
+      "guarda-roumpa"
+    ],
+    "correta": 0,
+    "explicacao": "Guarda-roupa não tem M nem til no final: guar-da-rou-pa.",
+    "tiposErradas": [
+      "parecida",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Complete a palavra com M ou N: 'O ti___ta azul caiu no papel.'",
+    "opcoes": [
+      "m",
+      "n",
+      "l"
+    ],
+    "correta": 1,
+    "explicacao": "Antes da letra T usamos N: tin-ta.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Complete a frase: 'O ___ do navio apitou no porto.'",
+    "opcoes": [
+      "capitão",
+      "capitao",
+      "capitam"
+    ],
+    "correta": 0,
+    "explicacao": "Capitão leva til no A para formar o som ÃO: ca-pi-tão.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Qual palavra precisa de N antes da letra T?",
+    "opcoes": [
+      "pomte",
+      "ponte",
+      "pote"
+    ],
+    "correta": 1,
+    "explicacao": "Ponte se escreve com N antes de T: pon-te.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Qual é o jeito certo de escrever o nome do bicho que faz teia?",
+    "opcoes": [
+      "aranhã",
+      "aramha",
+      "aranha"
+    ],
+    "correta": 2,
+    "explicacao": "Aranha se escreve com NH e sem til: a-ra-nha.",
+    "tiposErradas": [
+      "sobra-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Complete a frase com a palavra escrita corretamente: 'Eu ganhei um ___ de aniversário.'",
+    "opcoes": [
+      "carrão",
+      "carrao",
+      "carram"
+    ],
+    "correta": 0,
+    "explicacao": "Carrão leva til no A final: car-rão.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Qual palavra usa M no final?",
+    "opcoes": [
+      "jardin",
+      "jardim",
+      "jardi"
+    ],
+    "correta": 1,
+    "explicacao": "Jardim termina com a letra M: jar-dim.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Qual é o jeito certo de escrever o nome do dia que vem antes de amanhã?",
+    "opcoes": [
+      "omtem",
+      "onten",
+      "ontem"
+    ],
+    "correta": 2,
+    "explicacao": "Ontem tem N antes de T e termina com M: on-tem.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Complete a palavra com M ou N: 'O ba___co da praça é de madeira.'",
+    "opcoes": [
+      "n",
+      "m",
+      "r"
+    ],
+    "correta": 0,
+    "explicacao": "Antes da letra C usamos N: ban-co.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual é o jeito certo de escrever o nome da roupa que usamos na chuva?",
+    "opcoes": [
+      "campa",
+      "capã",
+      "capa"
+    ],
+    "correta": 2,
+    "explicacao": "Capa não tem som nasal, então não leva M nem til: ca-pa.",
+    "tiposErradas": [
+      "parecida",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Complete a frase: 'O ___ pulou de galho em galho.'",
+    "opcoes": [
+      "macaco",
+      "macacão",
+      "mancaco"
+    ],
+    "correta": 0,
+    "explicacao": "Macaco se escreve sem N e sem til: ma-ca-co.",
+    "tiposErradas": [
+      "parecida",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Qual palavra está escrita corretamente com M antes de B?",
+    "opcoes": [
+      "tanbém",
+      "também",
+      "tabém"
+    ],
+    "correta": 1,
+    "explicacao": "Também tem M antes de B e termina com M: tam-bém.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Qual palavra precisa de til (~) para indicar o som nasal?",
+    "opcoes": [
+      "botao",
+      "botam",
+      "botão"
+    ],
+    "correta": 2,
+    "explicacao": "Botão se escreve com til no A: bo-tão.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Complete a palavra com M ou N: 'A lá___pada da sala quebrou.'",
+    "opcoes": [
+      "m",
+      "n",
+      "l"
+    ],
+    "correta": 0,
+    "explicacao": "Antes da letra P escrevemos M: lâm-pa-da.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 27,
+    "enunciado": "Complete a frase: 'O ___ da escola é muito grande.'",
+    "opcoes": [
+      "portao",
+      "portam",
+      "portão"
+    ],
+    "correta": 2,
+    "explicacao": "Portão leva til no A: por-tão.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 29,
+    "enunciado": "Qual é o jeito certo de escrever o nome do bicho que vive no mar?",
+    "opcoes": [
+      "tubarao",
+      "tubarão",
+      "tubaram"
+    ],
+    "correta": 1,
+    "explicacao": "Tubarão leva til no A: tu-ba-rão.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 30,
+    "enunciado": "Complete a palavra com M ou N: 'O de___te de leite caiu ontem.'",
+    "opcoes": [
+      "m",
+      "s",
+      "n"
+    ],
+    "correta": 2,
+    "explicacao": "Antes da letra T usamos N: den-te.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 32,
+    "enunciado": "Complete a frase: 'A ___ de café está em cima da mesa.'",
+    "opcoes": [
+      "garrafão",
+      "garrafa",
+      "ganrafa"
+    ],
+    "correta": 1,
+    "explicacao": "Garrafa não tem som nasal no meio nem no fim: gar-ra-fa.",
+    "tiposErradas": [
+      "parecida",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 33,
+    "enunciado": "Qual palavra leva til (~) no final?",
+    "opcoes": [
+      "manha",
+      "manham",
+      "manhã"
+    ],
+    "correta": 2,
+    "explicacao": "Manhã (parte do dia) leva til no A final: ma-nhã.",
+    "tiposErradas": [
+      "parecida",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 34,
+    "enunciado": "Qual é o jeito certo de escrever o nome do doce de festa?",
+    "opcoes": [
+      "bombom",
+      "bonbom",
+      "bombon"
+    ],
+    "correta": 0,
+    "explicacao": "Bombom tem M antes de B e M no final: bom-bom.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 35,
+    "enunciado": "Complete a palavra com M ou N: 'A ja___ela do quarto está aberta.'",
+    "opcoes": [
+      "m",
+      "n",
+      "nh"
+    ],
+    "correta": 1,
+    "explicacao": "Janela se escreve com N antes da vogal E: ja-ne-la.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 38,
+    "enunciado": "Complete a frase: 'O ___ nadou rápido na lagoa.'",
+    "opcoes": [
+      "peixao",
+      "peixão",
+      "peixam"
+    ],
+    "correta": 1,
+    "explicacao": "Peixão leva til no A: pei-xão.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 39,
+    "enunciado": "Qual palavra usa M antes de B?",
+    "opcoes": [
+      "sanbista",
+      "sabista",
+      "sambista"
+    ],
+    "correta": 2,
+    "explicacao": "Antes de B usamos M: sam-bis-ta.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 40,
+    "enunciado": "Qual é o jeito certo de escrever o nome da fruta verde por fora e vermelha por dentro?",
+    "opcoes": [
+      "melancia",
+      "melamcia",
+      "melacia"
+    ],
+    "correta": 0,
+    "explicacao": "Melancia tem N antes de C: me-lan-ci-a.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 41,
+    "enunciado": "Complete a palavra com M ou N: 'O ca___peão ganhou a medalha.'",
+    "opcoes": [
+      "n",
+      "m",
+      "l"
+    ],
+    "correta": 1,
+    "explicacao": "Antes de P escrevemos M: cam-pe-ão.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 43,
+    "enunciado": "Complete a frase: 'O ___ da árvore tem muitas folhas.'",
+    "opcoes": [
+      "tronco",
+      "tromco",
+      "troco"
+    ],
+    "correta": 0,
+    "explicacao": "Tronco tem N antes de C: tron-co.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ]
+  },
+  {
+    "id": 46,
+    "enunciado": "Complete a palavra com M ou N: 'O ci___to segura a calça.'",
+    "opcoes": [
+      "n",
+      "m",
+      "s"
+    ],
+    "correta": 0,
+    "explicacao": "Antes da letra T usamos N: cin-to.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 48,
+    "enunciado": "Complete a frase: 'A ___ de queijo estava deliciosa.'",
+    "opcoes": [
+      "enpadinha",
+      "epadinha",
+      "empadinha"
+    ],
+    "correta": 2,
+    "explicacao": "Empadinha tem M antes de P: em-pa-di-nha.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 51,
+    "enunciado": "Complete a palavra com M ou N: 'A so___brinha protege da chuva.'",
+    "opcoes": [
+      "n",
+      "l",
+      "m"
+    ],
+    "correta": 2,
+    "explicacao": "Antes de B escrevemos M: som-bri-nha.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 53,
+    "enunciado": "Qual é o jeito certo de escrever o nome do bicho que canta no galinheiro?",
+    "opcoes": [
+      "galão",
+      "galo",
+      "ganlo"
+    ],
+    "correta": 1,
+    "explicacao": "Galo não tem som nasal, por isso não leva til nem N.",
+    "tiposErradas": [
+      "parecida",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 54,
+    "enunciado": "Complete a frase: 'O ___ da casa foi pintado de azul.'",
+    "opcoes": [
+      "murão",
+      "munro",
+      "muro"
+    ],
+    "correta": 2,
+    "explicacao": "Muro se escreve sem N e sem til: mu-ro.",
+    "tiposErradas": [
+      "parecida",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 55,
+    "enunciado": "Qual palavra usa N antes de G?",
+    "opcoes": [
+      "domingo",
+      "domimgo",
+      "domigo"
+    ],
+    "correta": 0,
+    "explicacao": "Domingo tem N antes de G: do-min-go.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 57,
+    "enunciado": "Complete a palavra com M ou N: 'O ca___tor cantou no palco.'",
+    "opcoes": [
+      "m",
+      "l",
+      "n"
+    ],
+    "correta": 2,
+    "explicacao": "Antes da letra T usamos N: can-tor.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 59,
+    "enunciado": "Complete a frase: 'A ___ voou até a flor amarela.'",
+    "opcoes": [
+      "abelhão",
+      "abelha",
+      "ambelha"
+    ],
+    "correta": 1,
+    "explicacao": "Abelha não tem M nem til: a-be-lha.",
+    "tiposErradas": [
+      "parecida",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 60,
+    "enunciado": "Qual palavra leva til (~) no A?",
+    "opcoes": [
+      "chao",
+      "cham",
+      "chão"
+    ],
+    "correta": 2,
+    "explicacao": "Chão se escreve com til no A: chão.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 62,
+    "enunciado": "Complete a palavra com M ou N: 'O li___pador lavou a calçada.'",
+    "opcoes": [
+      "n",
+      "m",
+      "r"
+    ],
+    "correta": 1,
+    "explicacao": "Antes de P escrevemos M: lim-pa-dor.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 64,
+    "enunciado": "Complete a frase: 'O ___ da escola é muito colorido.'",
+    "opcoes": [
+      "mural",
+      "murão",
+      "munral"
+    ],
+    "correta": 0,
+    "explicacao": "Mural se escreve sem N e sem til: mu-ral.",
+    "tiposErradas": [
+      "parecida",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 65,
+    "enunciado": "Qual palavra usa N antes de D?",
+    "opcoes": [
+      "bamdeira",
+      "bandeira",
+      "badeira"
+    ],
+    "correta": 1,
+    "explicacao": "Bandeira tem N antes de D: ban-dei-ra.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 67,
+    "enunciado": "Complete a palavra com M ou N: 'A po___ba branca voou no céu.'",
+    "opcoes": [
+      "m",
+      "n",
+      "l"
+    ],
+    "correta": 0,
+    "explicacao": "Antes de B escrevemos M: pom-ba.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  }
+]

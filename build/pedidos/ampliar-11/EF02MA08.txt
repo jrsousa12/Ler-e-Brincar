@@ -1,0 +1,67 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-11/EF02MA08.json por build/importar-mat.js (66 itens)
+? Qual é o dobro de 7? | *14 | 13 | 16 | O dobro de 7 é 7 + 7, que dá 14. | bncc=EF02MA08 | emoji=🔢
+? Qual é a metade de 12? | 5 | *6 | 8 | A metade de 12 é 6, pois 6 + 6 = 12. | bncc=EF02MA08 | emoji=🍎
+? Davi juntou 13 carrinhos e seu primo juntou o dobro. Quantos carrinhos o primo juntou? | 25 | 16 | *26 | O dobro de 13 é 13 + 13 = 26. | bncc=EF02MA08 | emoji=🚗
+? Na bandeja havia 16 brigadeiros. As crianças comeram a metade. Quantos brigadeiros comeram? | *8 | 7 | 10 | A metade de 16 é 8, porque 8 + 8 = 16. | bncc=EF02MA08 | emoji=🍫
+? Qual é o dobro de 14? | 27 | *28 | 18 | Somando 14 + 14 encontramos o dobro, que é 28. | bncc=EF02MA08 | emoji=🔢
+? Qual é a metade de 22? | 10 | 13 | *11 | A metade de 22 é 11, pois 11 + 11 = 22. | bncc=EF02MA08 | emoji=🎈
+? Lara leu 16 páginas de um livro e Tiago leu o dobro. Quantas páginas Tiago leu? | *32 | 31 | 22 | O dobro de 16 é 16 + 16 = 32. | bncc=EF02MA08 | emoji=📖
+? No aquário havia 26 peixinhos. A metade deles nadou para trás das pedras. Quantos peixinhos foram para lá? | 12 | *13 | 15 | A metade de 26 é 13, pois 13 + 13 = 26. | bncc=EF02MA08 | emoji=🐟
+? Qual é o dobro de 17? | 33 | 24 | *34 | O dobro de 17 é 17 + 17 = 34. | bncc=EF02MA08 | emoji=🔢
+? Qual é a metade de 28? | *14 | 13 | 16 | A metade de 28 é 14, porque 14 + 14 = 28. | bncc=EF02MA08 | emoji=🍓
+? Beto fez 18 gols no campeonato e Igor fez o dobro. Quantos gols Igor fez? | 35 | *36 | 26 | O dobro de 18 é 18 + 18 = 36. | bncc=EF02MA08 | emoji=⚽
+? Em uma árvore havia 32 passarinhos. A metade voou para o jardim. Quantos passarinhos voaram? | 15 | 18 | *16 | A metade de 32 é 16, pois 16 + 16 = 32. | bncc=EF02MA08 | emoji=🐦
+? Qual é o dobro de 19? | *38 | 37 | 28 | O dobro de 19 é 19 + 19 = 38. | bncc=EF02MA08 | emoji=🔢
+? Qual é a metade de 34? | 16 | *17 | 19 | A metade de 34 é 17, porque 17 + 17 = 34. | bncc=EF02MA08 | emoji=🌼
+? Sofia colou 21 adesivos no caderno e Nina colou o dobro. Quantos adesivos Nina colou? | 41 | 32 | *42 | O dobro de 21 é 21 + 21 = 42. | bncc=EF02MA08 | emoji=⭐
+? Na horta nasceram 36 cenouras. Vovô colheu a metade para o almoço. Quantas cenouras ele colheu? | *18 | 17 | 20 | A metade de 36 é 18, pois 18 + 18 = 36. | bncc=EF02MA08 | emoji=🥕
+? Qual é o dobro de 22? | 43 | *44 | 34 | Somando 22 + 22 obtemos 44. | bncc=EF02MA08 | emoji=🔢
+? Qual é a metade de 38? | 18 | 21 | *19 | A metade de 38 é 19, pois 19 + 19 = 38. | bncc=EF02MA08 | emoji=🍪
+? Caio tem 23 bolinhas de gude e Leo tem o dobro. Quantas bolinhas de gude Leo tem? | *46 | 45 | 36 | O dobro de 23 é 23 + 23 = 46. | bncc=EF02MA08 | emoji=🔮
+? No estacionamento havia 42 carros. A metade saiu depois do almoço. Quantos carros saíram? | 20 | *21 | 23 | A metade de 42 é 21, pois 21 + 21 = 42. | bncc=EF02MA08 | emoji=🚙
+? Qual é o dobro de 24? | 47 | 38 | *48 | O dobro de 24 é 24 + 24 = 48. | bncc=EF02MA08 | emoji=🔢
+? Qual é a metade de 44? | *22 | 21 | 24 | A metade de 44 é 22, porque 22 + 22 = 44. | bncc=EF02MA08 | emoji=🍇
+? Helena juntou 26 conchinhas na praia e Clara juntou o dobro. Quantas conchinhas Clara juntou? | 51 | *52 | 42 | O dobro de 26 é 26 + 26 = 52. | bncc=EF02MA08 | emoji=🐚
+? Na biblioteca havia 46 livros de contos na mesa. A metade foi guardada na estante. Quantos livros foram guardados? | 22 | 25 | *23 | A metade de 46 é 23, pois 23 + 23 = 46. | bncc=EF02MA08 | emoji=📚
+? Qual é o dobro de 27? | *54 | 53 | 44 | O dobro de 27 é 27 + 27 = 54. | bncc=EF02MA08 | emoji=🔢
+? Qual é a metade de 48? | 23 | *24 | 26 | A metade de 48 é 24, pois 24 + 24 = 48. | bncc=EF02MA08 | emoji=🍌
+? Rui saltou 28 vezes na corda e Pedro saltou o dobro. Quantos saltos Pedro deu? | 55 | 46 | *56 | O dobro de 28 é 28 + 28 = 56. | bncc=EF02MA08 | emoji=🤸
+? Em um pote havia 50 balas de morango. A metade das balas era azedinha. Quantas balas eram azedinhas? | *25 | 24 | 27 | A metade de 50 é 25, pois 25 + 25 = 50. | bncc=EF02MA08 | emoji=🍬
+? Qual é o dobro de 29? | 57 | *58 | 48 | O dobro de 29 é 29 + 29 = 58. | bncc=EF02MA08 | emoji=🔢
+? Qual é a metade de 52? | 25 | 28 | *26 | A metade de 52 é 26, porque 26 + 26 = 52. | bncc=EF02MA08 | emoji=🍊
+? Tia Nina assou 31 pãezinhos de queijo e vovó assou o dobro. Quantos pãezinhos vovó assou? | *62 | 61 | 52 | O dobro de 31 é 31 + 31 = 62. | bncc=EF02MA08 | emoji=🥐
+? No jardim havia 54 joaninhas nas folhas. A metade voou para as rosas. Quantas joaninhas voaram? | 26 | *27 | 29 | A metade de 54 é 27, pois 27 + 27 = 54. | bncc=EF02MA08 | emoji=🐞
+? Qual é o dobro de 32? | 63 | 54 | *64 | O dobro de 32 é 32 + 32 = 64. | bncc=EF02MA08 | emoji=🔢
+? Qual é a metade de 56? | *28 | 27 | 30 | A metade de 56 é 28, porque 28 + 28 = 56. | bncc=EF02MA08 | emoji=🍉
+? Arthur montou uma torre com 33 blocos e Theo montou uma com o dobro. Quantos blocos Theo usou? | 65 | *66 | 56 | O dobro de 33 é 33 + 33 = 66. | bncc=EF02MA08 | emoji=🧱
+? Na quadra havia 58 alunos brincando. A metade foi beber água. Quantos alunos foram beber água? | 28 | 31 | *29 | A metade de 58 é 29, pois 29 + 29 = 58. | bncc=EF02MA08 | emoji=💧
+? Qual é o dobro de 34? | *68 | 67 | 58 | O dobro de 34 é 34 + 34 = 68. | bncc=EF02MA08 | emoji=🔢
+? Qual é a metade de 60? | 29 | *30 | 32 | A metade de 60 é 30, pois 30 + 30 = 60. | bncc=EF02MA08 | emoji=🎯
+? No álbum de Bia cabem 35 figurinhas e no de Lúcia cabe o dobro. Quantas figurinhas cabem no álbum de Lúcia? | 69 | 60 | *70 | O dobro de 35 é 35 + 35 = 70. | bncc=EF02MA08 | emoji=📒
+? Em uma caixa havia 62 lápis de cor. A metade era de tons claros. Quantos lápis eram de tons claros? | *31 | 30 | 33 | A metade de 62 é 31, pois 31 + 31 = 62. | bncc=EF02MA08 | emoji=🖍️
+? Qual é o dobro de 36? | 71 | *72 | 62 | O dobro de 36 é 36 + 36 = 72. | bncc=EF02MA08 | emoji=🔢
+? Qual é a metade de 64? | 31 | 34 | *32 | A metade de 64 é 32, porque 32 + 32 = 64. | bncc=EF02MA08 | emoji=🍍
+? Gabi colheu 37 morangos no sítio e Enzo colheu o dobro. Quantos morangos Enzo colheu? | *74 | 73 | 64 | O dobro de 37 é 37 + 37 = 74. | bncc=EF02MA08 | emoji=🍓
+? No pomar havia 66 laranjas no cesto. A metade foi usada para fazer suco. Quantas laranjas foram usadas? | 32 | *33 | 35 | A metade de 66 é 33, pois 33 + 33 = 66. | bncc=EF02MA08 | emoji=🍊
+? Qual é o dobro de 38? | 75 | 66 | *76 | O dobro de 38 é 38 + 38 = 76. | bncc=EF02MA08 | emoji=🔢
+? Qual é a metade de 68? | *34 | 33 | 36 | A metade de 68 é 34, pois 34 + 34 = 68. | bncc=EF02MA08 | emoji=🍒
+? No jogo de argolas, Cauã fez 39 pontos e Yasmim fez o dobro. Quantos pontos Yasmim fez? | 77 | *78 | 68 | O dobro de 39 é 39 + 39 = 78. | bncc=EF02MA08 | emoji=🎪
+? Na festa havia 70 balões coloridos. A metade estourou no final da brincadeira. Quantos balões estouraram? | 34 | 37 | *35 | A metade de 70 é 35, pois 35 + 35 = 70. | bncc=EF02MA08 | emoji=🎈
+? Qual é o dobro de 41? | *82 | 81 | 72 | O dobro de 41 é 41 + 41 = 82. | bncc=EF02MA08 | emoji=🔢
+? Qual é a metade de 72? | 35 | *36 | 38 | A metade de 72 é 36, porque 36 + 36 = 72. | bncc=EF02MA08 | emoji=🌻
+? Dona Rosa fez 42 cocadas e Dona Marta fez o dobro. Quantas cocadas Dona Marta fez? | 83 | 74 | *84 | O dobro de 42 é 42 + 42 = 84. | bncc=EF02MA08 | emoji=🥥
+? Em uma caixa havia 74 tampinhas. A metade era azul. Quantas tampinhas eram azuis? | *37 | 36 | 39 | A metade de 74 é 37, pois 37 + 37 = 74. | bncc=EF02MA08 | emoji=🔵
+? Qual é o dobro de 43? | 85 | *86 | 76 | O dobro de 43 é 43 + 43 = 86. | bncc=EF02MA08 | emoji=🔢
+? Qual é a metade de 76? | 37 | 40 | *38 | A metade de 76 é 38, pois 38 + 38 = 76. | bncc=EF02MA08 | emoji=🍋
+? No sítio há 44 galinhas e o dobro de pintinhos. Quantos pintinhos há no sítio? | *88 | 87 | 78 | O dobro de 44 é 44 + 44 = 88. | bncc=EF02MA08 | emoji=🐤
+? Havia 80 folhas de papel na mesa da professora. A turma usou a metade. Quantas folhas a turma usou? | 39 | *40 | 42 | A metade de 80 é 40, pois 40 + 40 = 80. | bncc=EF02MA08 | emoji=📄
+? Qual é o dobro de 45? | 89 | 80 | *90 | O dobro de 45 é 45 + 45 = 90. | bncc=EF02MA08 | emoji=🔢
+? Qual é a metade de 84? | *42 | 41 | 44 | A metade de 84 é 42, porque 42 + 42 = 84. | bncc=EF02MA08 | emoji=🍉
+? Otto caminhou 46 passos até o portão e seu pai caminhou o dobro até a esquina. Quantos passos o pai deu? | 91 | *92 | 82 | O dobro de 46 é 46 + 46 = 92. | bncc=EF02MA08 | emoji=👣
+? No galinheiro havia 86 ovos guardados. A metade foi levada para a feira. Quantos ovos foram levados? | 42 | 45 | *43 | A metade de 86 é 43, pois 43 + 43 = 86. | bncc=EF02MA08 | emoji=🥚
+? Qual é o dobro de 47? | *94 | 93 | 84 | O dobro de 47 é 47 + 47 = 94. | bncc=EF02MA08 | emoji=🔢
+? Qual é a metade de 90? | 44 | *45 | 47 | A metade de 90 é 45, pois 45 + 45 = 90. | bncc=EF02MA08 | emoji=🎨
+? No tanque há 48 peixes dourados e o dobro de peixes azuis. Quantos peixes azuis há no tanque? | 95 | 86 | *96 | O dobro de 48 é 48 + 48 = 96. | bncc=EF02MA08 | emoji=🐠
+? A metade de 100 é igual a quanto? | *50 | 49 | 52 | A metade de 100 é 50, pois 50 + 50 = 100. | bncc=EF02MA08 | emoji=💯
+? Se um número é o dobro de outro, como ele é em relação ao primeiro? | Duas vezes menor | *Duas vezes maior | Igual ao primeiro | O dobro é duas vezes maior: repetimos a quantidade duas vezes. | bncc=EF02MA08 | emoji=💡
+? Quando pegamos a metade de uma quantidade, ficamos com que parte dela? | O dobro da quantidade | Três partes iguais | *Uma de duas partes iguais | A metade é uma de duas partes iguais: separamos em duas e pegamos uma. | bncc=EF02MA08 | emoji=🧩

@@ -1,0 +1,65 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-11/EF03MA07.json por build/importar-mat.js (64 itens)
+3 x 6 | 🍪 | Vovó arrumou 3 pratos com 6 rosquinhas em cada um. Quantas rosquinhas há ao todo? | Há 18 rosquinhas ao todo.
+4 x 8 | 🖍️ | Na mesa há 4 potes e cada pote guarda 8 gizes de cera. Quantos gizes há ao todo? | Há 32 gizes ao todo.
+5 x 7 | 🍓 | Mamãe preparou 5 espetinhos com 7 morangos em cada um. Quantos morangos ela usou? | Ela usou 35 morangos.
+6 x 4 | 🧁 | Na padaria há 6 bandejas com 4 bolinhos em cada bandeja. Quantos bolinhos há ao todo? | Há 24 bolinhos ao todo.
+7 x 3 | 🎈 | Para enfeitar a sala, Bia amarrou 7 cachos com 3 balões em cada cacho. Quantos balões ela usou? | Ela usou 21 balões.
+8 x 4 | 🐾 | No sítio há 8 cachorrinhos e cada um tem 4 patas. Quantas patas os cachorrinhos têm juntos? | Eles têm 32 patas juntos.
+9 x 3 | 🍌 | O feirante separou 9 pencas com 3 bananas em cada penca. Quantas bananas há ao todo? | Há 27 bananas ao todo.
+6 x 6 | 🥚 | Tia Nina comprou 6 caixinhas com 6 ovos em cada uma. Quantos ovos ela comprou? | Ela comprou 36 ovos.
+7 x 5 | ⭐ | No caderno de Sofia há 7 fileiras com 5 adesivos de estrela em cada fileira. Quantos adesivos são? | São 35 adesivos.
+8 x 6 | 🧃 | Papai comprou 8 pacotes com 6 caixinhas de suco em cada pacote. Quantas caixinhas ele comprou? | Ele comprou 48 caixinhas.
+9 x 4 | 🚗 | Caio alinhou 9 carrinhos na pista. Cada carrinho tem 4 rodas. Quantas rodas há ao todo? | Há 36 rodas ao todo.
+4 x 9 | 🌻 | No canteiro da escola há 4 fileiras com 9 girassóis em cada uma. Quantos girassóis há no canteiro? | Há 36 girassóis no canteiro.
+5 x 8 | 🍬 | Lara encheu 5 saquinhos surpresa com 8 balas em cada um. Quantas balas ela colocou ao todo? | Ela colocou 40 balas ao todo.
+6 x 7 | 📚 | Na estante da sala há 6 prateleiras com 7 livros em cada uma. Quantos livros há na estante? | Há 42 livros na estante.
+7 x 6 | ⚽ | O professor guardou 7 redes com 6 bolas em cada rede. Quantas bolas o professor guardou? | O professor guardou 42 bolas.
+8 x 7 | 🐠 | Na loja de animais há 8 aquários com 7 peixinhos em cada aquário. Quantos peixinhos há ao todo? | Há 56 peixinhos ao todo.
+9 x 5 | 🪙 | Davi juntou 9 pilhas com 5 moedas de 1 real em cada pilha. Quantos reais ele juntou? | Ele juntou 45 reais.
+3 x 9 | 🍎 | Vovô colheu 3 cestos com 9 maçãs em cada cesto. Quantas maçãs ele colheu ao todo? | Ele colheu 27 maçãs ao todo.
+4 x 7 | 📅 | Uma semana tem 7 dias. Quantos dias há em 4 semanas inteiras? | Há 28 dias em 4 semanas.
+6 x 8 | 🧱 | Theo montou 6 torres com 8 blocos de montar em cada torre. Quantos blocos ele usou? | Ele usou 48 blocos.
+7 x 7 | 🌼 | A florista montou 7 buquês com 7 margaridas em cada buquê. Quantas margaridas ela usou? | Ela usou 49 margaridas.
+8 x 8 | ♟️ | Um tabuleiro de xadrez tem 8 fileiras com 8 quadradinhos em cada uma. Quantos quadradinhos há ao todo? | Há 64 quadradinhos ao todo.
+9 x 6 | 🥟 | Dona Clara fritou 9 travessas com 6 pastéis em cada travessa. Quantos pastéis ela fritou? | Ela fritou 54 pastéis.
+5 x 6 | 🧤 | No varal há 5 pares de meias. Cada par tem 2 meias, mas cada pacote tinha 6. Quantos itens há em 5 pacotes de 6? | Há 30 itens nos pacotes.
+6 x 9 | 🍇 | Na fruteira há 6 cachos de uva e cada cacho tem 9 uvas grandes. Quantas uvas há ao todo? | Há 54 uvas ao todo.
+7 x 9 | 🎨 | A escola comprou 7 estojos de aquarela com 9 cores em cada estojo. Quantas pastilhas de tinta há ao todo? | Há 63 pastilhas de tinta ao todo.
+8 x 9 | 🍫 | Uma barra de chocolate tem 8 fileiras com 9 quadradinhos em cada fileira. Quantos quadradinhos tem a barra? | A barra tem 72 quadradinhos.
+9 x 8 | 🪑 | No auditório da escola há 9 fileiras com 8 cadeiras em cada fileira. Quantas cadeiras há no auditório? | Há 72 cadeiras no auditório.
+9 x 9 | 🌱 | Na horta comunitária há 9 canteiros com 9 mudas de tomate em cada canteiro. Quantas mudas há ao todo? | Há 81 mudas ao todo.
+3 x 8 | 🥤 | Para o piquenique, tia Bia levou 3 engradados com 8 garrafas de água em cada um. Quantas garrafas ela levou? | Ela levou 24 garrafas.
+4 x 6 | 🦋 | No jardim pousaram 4 borboletas em cada uma das 6 flores. Quantas borboletas pousaram ao todo? | Pousaram 24 borboletas ao todo.
+5 x 4 | 🖐️ | Cada mão tem 5 dedos. Quantos dedos há em 4 mãos juntas? | Há 20 dedos em 4 mãos juntas.
+6 x 5 | ✏️ | Lucas ganhou 6 caixinhas com 5 lápis pretos em cada uma. Quantos lápis ele ganhou? | Ele ganhou 30 lápis.
+7 x 4 | 🚲 | Na pista de corrida há 7 triciclos e cada triciclo tem 3 rodas, mas 7 quadriciclos têm 4 rodas cada. Quantas rodas têm 7 quadriciclos? | Os 7 quadriciclos têm 28 rodas.
+8 x 3 | 🍦 | Na sorveteria, 8 amigos pediram casquinhas com 3 bolas de sorvete cada. Quantas bolas de sorvete foram servidas? | Foram servidas 24 bolas de sorvete.
+9 x 2 | 👟 | Na sapateira há 9 pares de sapatos. Sabendo que cada par tem 2 pés, quantos sapatos há ao todo? | Há 18 sapatos ao todo.
+10 x 6 | 📦 | O caminhão trouxe 10 caixas com 6 cadernos em cada caixa. Quantos cadernos vieram no caminhão? | Vieram 60 cadernos no caminhão.
+10 x 8 | 🎟️ | Na bilheteria do circo foram vendidos 10 blocos com 8 ingressos em cada bloco. Quantos ingressos foram vendidos? | Foram vendidos 80 ingressos.
+10 x 9 | 📿 | Helena fez 10 pulseiras usando 9 miçangas coloridas em cada uma. Quantas miçangas ela usou? | Ela usou 90 miçangas.
+12 x 3 | 🥚 | Uma dúzia tem 12 ovos. Quantos ovos há em 3 dúzias? | Há 36 ovos em 3 dúzias.
+12 x 4 | 🍌 | A merendeira comprou 4 dúzias de bananas (12 bananas em cada dúzia). Quantas bananas ela comprou? | Ela comprou 48 bananas.
+15 x 2 | 📖 | Pedro leu 15 páginas de manhã e 15 páginas à tarde durante 2 dias iguais de leitura de 15 páginas. Quantas páginas ele leu? | Ele leu 30 páginas.
+15 x 3 | 🏀 | Em um treino de basquete, Rui acertou 15 cestas de 3 pontos. Quantos pontos ele marcou? | Ele marcou 45 pontos.
+20 x 4 | 💵 | Tio Marcos guardou 4 cédulas de 20 reais na carteira. Quantos reais ele guardou? | Ele guardou 80 reais.
+25 x 3 | 🧩 | Bia montou 3 quebra-cabeças com 25 peças em cada um. Quantas peças ela encaixou ao todo? | Ela encaixou 75 peças ao todo.
+25 x 4 | 🪙 | No cofrinho de Lucas há 4 moedas de 25 centavos. Quantos centavos ele tem no cofrinho? | Ele tem 100 centavos no cofrinho.
+30 x 3 | ⏱️ | Cada aula de música dura 30 minutos. Quantos minutos duram 3 aulas seguidas? | As 3 aulas duram 90 minutos.
+50 x 2 | 💵 | Vovô deu 2 cédulas de 50 reais para comprar um presente. Quantos reais vovô deu? | Vovô deu 100 reais.
+50 x 4 | 📄 | A professora pegou 4 pacotes com 50 folhas de sulfite em cada pacote. Quantas folhas ela pegou? | Ela pegou 200 folhas.
+100 x 3 | 🧱 | Na caixa grande vieram 3 sacos com 100 blocos de montar em cada saco. Quantos blocos vieram? | Vieram 300 blocos.
+100 x 5 | 📎 | Na secretaria da escola há 5 caixinhas com 100 clipes em cada uma. Quantos clipes há ao todo? | Há 500 clipes ao todo.
+200 x 3 | 🥤 | Para a festa da escola chegaram 3 fardos com 200 copos descartáveis em cada um. Quantos copos chegaram? | Chegaram 600 copos.
+7 x 8 | 🍪 | Dona Helena assou 7 formas com 8 biscoitos de polvilho em cada forma. Quantos biscoitos ela assou? | Ela assou 56 biscoitos.
+6 x 3 | 🌷 | No jardim de casa há 6 vasos com 3 tulipas em cada vaso. Quantas tulipas há no jardim? | Há 18 tulipas no jardim.
+4 x 4 | 🪟 | A janela da sala tem 4 colunas com 4 vidros em cada coluna. Quantos vidros tem a janela? | A janela tem 16 vidros.
+5 x 5 | 🎲 | Em uma brincadeira, 5 crianças tiraram 5 pontos cada uma no dado. Quantos pontos elas fizeram juntas? | Elas fizeram 25 pontos juntas.
+8 x 2 | 🍒 | No bolo de aniversário há 8 duplas de cerejas (2 cerejas em cada dupla). Quantas cerejas enfeitam o bolo? | 16 cerejas enfeitam o bolo.
+7 x 2 | 🦜 | No viveiro há 7 periquitos e cada um tem 2 asas. Quantas asas os periquitos têm juntos? | Eles têm 14 asas juntos.
+? Na barraca da feira há 3 caixas com 10 mangas em cada uma e mais 4 mangas soltas. Quantas mangas há ao todo? | 30 | *34 | 17 | 3 grupos de 10 dão 30 mangas, e 30 + 4 = 34 mangas. | bncc=EF03MA07 | emoji=🥭
+? Igor guardou 5 envelopes com 10 figurinhas em cada um e deixou 9 figurinhas na mesa. Quantas figurinhas ele tem? | 50 | 49 | *59 | 5 grupos de 10 dão 50 figurinhas, e 50 + 9 = 59 figurinhas. | bncc=EF03MA07 | emoji=🃏
+? Qual multiplicação representa a soma 6 + 6 + 6 + 6? | *4 x 6 | 6 + 4 | 3 x 6 | O número 6 aparece somado 4 vezes, por isso é 4 x 6. | bncc=EF03MA07 | emoji=➕
+? Qual soma de parcelas iguais corresponde à multiplicação 5 x 3? | 5 + 5 + 5 + 5 + 5 | *3 + 3 + 3 + 3 + 3 | 5 + 3 | 5 x 3 significa 5 grupos de 3, ou seja, 3 + 3 + 3 + 3 + 3. | bncc=EF03MA07 | emoji=🔢
+? Para organizar 3 filas com 5 cadeiras em cada fila, quantas cadeiras são necessárias? | 8 | 20 | *15 | 3 filas de 5 cadeiras correspondem a 3 x 5 = 15 cadeiras. | bncc=EF03MA07 | emoji=🪑
+? Uma camisa pode ser usada com 3 bermudas diferentes. Se Pedro tem 2 camisas e 3 bermudas, quantas combinações diferentes ele pode vestir? | *6 | 5 | 9 | Multiplicamos 2 camisas por 3 bermudas: 2 x 3 = 6 combinações. | bncc=EF03MA07 | emoji=👕

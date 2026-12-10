@@ -1,0 +1,61 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-11/EF02LP10.json por build/importar-lp.js (60 itens)
+escolha | Qual palavra tem o mesmo sentido de 'gostoso'? | *delicioso | azedo | gostosão | Delicioso significa o mesmo que gostoso, saboroso. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'largo'? | comprido | *estreito | largado | Estreito tem o sentido oposto de largo. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Na frase 'O menino ficou quieto na sala.', qual palavra pode substituir 'quieto' sem mudar o sentido? | agitado | quietinho | *calado | Calado tem o mesmo sentido de quieto. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'acender'? | *apagar | clarear | ascender | Apagar é a ação contrária de acender a luz. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra significa o mesmo que 'inteligente'? | distraído | *esperto | inteligência | Esperto tem sentido parecido com inteligente. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'limpo'? | lavado | limpeza | *sujo | Sujo é o antônimo (sentido contrário) de limpo. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra tem o mesmo sentido de 'morar'? | *residir | viajar | moradia | Residir significa viver ou morar em um lugar. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'silêncio'? | calma | *barulho | silencioso | Barulho é o oposto de silêncio. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Na frase 'A tartaruga anda devagar.', qual palavra tem o mesmo sentido de 'devagar'? | depressa | vagarosa | *lentamente | Lentamente significa o mesmo que devagar. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'depressa'? | *devagar | rápido | pressa | Devagar tem sentido contrário de depressa. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra significa o mesmo que 'brilhar'? | escurecer | *reluzir | brilho | Reluzir tem o mesmo sentido de brilhar. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'grosso'? | pesado | grossura | *fino | Fino é o contrário de grosso. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra tem o mesmo sentido de 'falar'? | *conversar | calar | fala | Conversar tem o mesmo sentido de falar. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'lembrar'? | recordar | *esquecer | lembrança | Esquecer é o antônimo de lembrar. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Na frase 'O presente era muito lindo.', qual palavra tem o mesmo sentido de 'lindo'? | feio | lindeza | *formoso | Formoso significa o mesmo que lindo ou bonito. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'comprido'? | *curto | longo | comprimento | Curto é o oposto de comprido. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra significa o mesmo que 'caminhar'? | parar | *andar | caminho | Andar e caminhar têm o mesmo sentido. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'antes'? | agora | adiante | *depois | Depois é o contrário de antes. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra tem o mesmo sentido de 'muito'? | *bastante | pouco | muita | Bastante significa o mesmo que muito. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'pouco'? | menos | *muito | pouquinho | Muito tem sentido contrário de pouco. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Na frase 'A criança estava sorridente.', qual palavra significa o mesmo que 'sorridente'? | zangada | sorriso | *risonha | Risonha significa o mesmo que sorridente. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'embaixo'? | *em cima | abaixo | debaixo | Em cima é o oposto de embaixo. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra tem o mesmo sentido de 'terminar'? | começar | *acabar | término | Acabar tem o mesmo sentido de terminar. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'verdade'? | certeza | verdadeiro | *mentira | Mentira é o contrário de verdade. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra significa o mesmo que 'garoto'? | *menino | adulto | garota | Menino tem o mesmo sentido de garoto. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'dentro'? | interno | *fora | adentro | Fora é o oposto de dentro. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Na frase 'O bolo ficou fofo.', qual palavra tem o mesmo sentido de 'fofo'? | duro | fofura | *macio | Macio tem o mesmo sentido de fofo. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'errar'? | *acertar | falhar | erro | Acertar é o antônimo de errar. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra tem o mesmo sentido de 'olhar'? | fechar | *observar | olho | Observar tem sentido parecido com olhar. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'dia'? | manhã | diário | *noite | Noite é o contrário de dia. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra significa o mesmo que 'perfume'? | *aroma | fumaça | perfumado | Aroma significa cheiro agradável ou perfume. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'raso'? | baixo | *fundo | rasgado | Fundo é o oposto de raso. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Na frase 'O cão protegia o quintal.', qual palavra tem o mesmo sentido de 'cão'? | gato | cãozinho | *cachorro | Cachorro significa o mesmo que cão. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'amarrar'? | *desamarrar | prender | amarração | Desamarrar é a ação contrária de amarrar. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra tem o mesmo sentido de 'construir'? | derrubar | *edificar | construção | Edificar tem o mesmo sentido de construir. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'fácil'? | simples | facilidade | *difícil | Difícil é o antônimo de fácil. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra significa o mesmo que 'alimento'? | *comida | bebida | alimentar | Comida tem o mesmo sentido de alimento. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'juntar'? | unir | *separar | junto | Separar é o oposto de juntar. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Na frase 'A flor tem um brilho especial.', qual palavra significa o mesmo que 'especial'? | comum | especialidade | *diferente | Diferente ou único tem sentido parecido com especial. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'ligar'? | *desligar | conectar | ligação | Desligar é o antônimo de ligar. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra tem o mesmo sentido de 'presentear'? | pedir | *ofertar | presente | Ofertar significa dar de presente ou presentear. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'subida'? | ladeira | subir | *descida | Descida é o oposto de subida. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra significa o mesmo que 'alegria'? | *felicidade | tristeza | alegre | Felicidade tem o mesmo sentido de alegria. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'gastar'? | comprar | *economizar | gasto | Economizar ou poupar é o contrário de gastar. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Na frase 'O rio é bem extenso.', qual palavra tem o mesmo sentido de 'extenso'? | curto | extensão | *comprido | Comprido ou longo significa o mesmo que extenso. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'aparecer'? | *desaparecer | surgir | aparição | Desaparecer é o oposto de aparecer. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra tem o mesmo sentido de 'responder'? | perguntar | *contestar | resposta | Contestar ou replicar tem o sentido de responder. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'perguntar'? | indagar | pergunta | *responder | Responder é o antônimo de perguntar. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra significa o mesmo que 'colocar'? | *pôr | tirar | colocação | Pôr tem o mesmo sentido de colocar. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'colocar'? | botar | *tirar | colocado | Tirar é a ação contrária de colocar. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Na frase 'A água está cristalina.', qual palavra tem o mesmo sentido de 'cristalina'? | turva | cristal | *transparente | Transparente ou límpida significa o mesmo que cristalina. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'aceitar'? | *recusar | receber | aceitação | Recusar é o contrário de aceitar. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra tem o mesmo sentido de 'bravo'? | manso | *zangado | braveza | Zangado ou irritado tem sentido parecido com bravo. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'manso'? | calmo | mansidão | *bravo | Bravo ou feroz é o antônimo de manso. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual par de palavras mostra dois sinônimos (mesmo sentido)? | *pular e saltar | subir e descer | abrir e fechar | Pular e saltar têm o mesmo significado. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'verdadeiro'? | certo | verdade | *falso | Falso é o oposto de verdadeiro. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra tem o mesmo sentido de 'cuidado'? | *atenção | descuido | cuidar | Atenção ou zelo tem o mesmo sentido de cuidado. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'aumentar'? | crescer | *diminuir | aumento | Diminuir é o antônimo de aumentar. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual palavra significa o mesmo que 'misturar'? | separar | mistura | *juntar | Juntar ou mexer junto tem sentido parecido com misturar. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10
+escolha | Qual é o contrário de 'sorrir'? | *chorar | rir | sorriso | Chorar é o sentido contrário de sorrir. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10

@@ -1,0 +1,65 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-11/EF03MA08.json por build/importar-mat.js (64 itens)
+18 / 2 | 🍪 | Vovó repartiu 18 rosquinhas igualmente em 2 potes. Quantas rosquinhas ficaram em cada pote? | Ficaram 9 rosquinhas em cada pote.
+24 / 3 | 🖍️ | A professora dividiu 24 gizes de cera igualmente entre 3 mesas. Quantos gizes ficaram em cada mesa? | Ficaram 8 gizes em cada mesa.
+32 / 4 | 🍓 | Mamãe repartiu 32 morangos igualmente em 4 taças. Quantos morangos ela colocou em cada taça? | Ela colocou 8 morangos em cada taça.
+35 / 5 | 🎈 | Para enfeitar a festa, Bia dividiu 35 balões igualmente em 5 cachos. Quantos balões ficaram em cada cacho? | Ficaram 7 balões em cada cacho.
+36 / 6 | 🧁 | O padeiro arrumou 36 bolinhos igualmente em 6 caixas. Quantos bolinhos ele colocou em cada caixa? | Ele colocou 6 bolinhos em cada caixa.
+42 / 7 | 📚 | Na biblioteca havia 42 livros divididos igualmente em 7 prateleiras. Quantos livros ficaram em cada prateleira? | Ficaram 6 livros em cada prateleira.
+48 / 8 | 🐠 | O dono da loja repartiu 48 peixinhos igualmente em 8 aquários. Quantos peixinhos ficaram em cada aquário? | Ficaram 6 peixinhos em cada aquário.
+45 / 9 | 🌻 | O jardineiro plantou 45 mudas divididas igualmente em 9 vasos. Quantas mudas ficaram em cada vaso? | Ficaram 5 mudas em cada vaso.
+20 / 4 | 🍎 | Papai repartiu 20 maçãs igualmente entre 4 crianças. Quantas maçãs cada criança recebeu? | Cada criança recebeu 5 maçãs.
+27 / 9 | 🍌 | O feirante dividiu 27 bananas igualmente em 9 sacolas. Quantas bananas ficaram em cada sacola? | Ficaram 3 bananas em cada sacola.
+32 / 8 | 🚗 | Caio guardou 32 carrinhos divididos igualmente em 8 caixinhas. Quantos carrinhos ficaram em cada caixinha? | Ficaram 4 carrinhos em cada caixinha.
+42 / 6 | 🥚 | Tia Nina repartiu 42 ovos igualmente em 6 bandejas. Quantos ovos ela colocou em cada bandeja? | Ela colocou 7 ovos em cada bandeja.
+48 / 6 | 🧃 | Para o passeio, tia Bia dividiu 48 caixinhas de suco igualmente em 6 sacolas. Quantas caixinhas ficaram em cada sacola? | Ficaram 8 caixinhas em cada sacola.
+49 / 7 | 🌼 | A florista repartiu 49 margaridas igualmente em 7 buquês. Quantas margaridas ficaram em cada buquê? | Ficaram 7 margaridas em cada buquê.
+54 / 6 | 🥟 | Dona Clara dividiu 54 pastéis igualmente em 6 travessas. Quantos pastéis ela colocou em cada travessa? | Ela colocou 9 pastéis em cada travessa.
+54 / 9 | 🍇 | Na cozinha havia 54 uvas repartidas igualmente em 9 potinhos. Quantas uvas ficaram em cada potinho? | Ficaram 6 uvas em cada potinho.
+56 / 7 | 🍪 | Dona Helena dividiu 56 biscoitos igualmente em 7 latas. Quantos biscoitos ficaram em cada lata? | Ficaram 8 biscoitos em cada lata.
+56 / 8 | 🍬 | Lara repartiu 56 balas igualmente entre 8 amigas. Quantas balas cada amiga ganhou? | Cada amiga ganhou 7 balas.
+63 / 7 | ⭐ | Sofia colou 63 adesivos divididos igualmente em 7 folhas. Quantos adesivos ela colou em cada folha? | Ela colou 9 adesivos em cada folha.
+63 / 9 | 🎨 | O professor repartiu 63 pincéis igualmente entre 9 grupos de alunos. Quantos pincéis cada grupo recebeu? | Cada grupo recebeu 7 pincéis.
+64 / 8 | 🧱 | Theo dividiu 64 blocos de montar igualmente em 8 caixas. Quantos blocos ficaram em cada caixa? | Ficaram 8 blocos em cada caixa.
+72 / 8 | 🍫 | Uma barra com 72 quadradinhos de chocolate foi repartida igualmente entre 8 crianças. Quantos quadradinhos cada uma ganhou? | Cada criança ganhou 9 quadradinhos.
+72 / 9 | 🪑 | Na sala de vídeo havia 72 cadeiras arrumadas igualmente em 9 fileiras. Quantas cadeiras havia em cada fileira? | Havia 8 cadeiras em cada fileira.
+81 / 9 | 🌱 | Na horta foram plantadas 81 mudas divididas igualmente em 9 canteiros. Quantas mudas há em cada canteiro? | Há 9 mudas em cada canteiro.
+30 / 10 | 🪙 | Davi repartiu 30 moedas igualmente em 10 montinhos. Quantas moedas ficaram em cada montinho? | Ficaram 3 moedas em cada montinho.
+40 / 10 | 📎 | A secretária dividiu 40 clipes igualmente em 10 caixinhas. Quantos clipes ficaram em cada caixinha? | Ficaram 4 clipes em cada caixinha.
+60 / 10 | 🃏 | Igor repartiu 60 figurinhas igualmente em 10 envelopes. Quantas figurinhas ficaram em cada envelope? | Ficaram 6 figurinhas em cada envelope.
+70 / 10 | ✏️ | A escola dividiu 70 lápis igualmente entre 10 turmas. Quantos lápis cada turma recebeu? | Cada turma recebeu 7 lápis.
+80 / 10 | 🎟️ | O diretor repartiu 80 ingressos igualmente entre 10 professores. Quantos ingressos cada professor recebeu? | Cada professor recebeu 8 ingressos.
+90 / 10 | 📿 | Helena dividiu 90 miçangas igualmente em 10 potinhos. Quantas miçangas ficaram em cada potinho? | Ficaram 9 miçangas em cada potinho.
+100 / 10 | 📄 | A professora repartiu 100 folhas de papel igualmente em 10 pastas. Quantas folhas ficaram em cada pasta? | Ficaram 10 folhas em cada pasta.
+40 / 8 | ⚽ | Na quadra havia 40 alunos divididos igualmente em 8 equipes. Quantos alunos ficaram em cada equipe? | Ficaram 5 alunos em cada equipe.
+45 / 5 | 🍊 | Vovô colheu 45 laranjas e repartiu igualmente em 5 cestas. Quantas laranjas ficaram em cada cesta? | Ficaram 9 laranjas em cada cesta.
+35 / 7 | 🌷 | No jardim foram plantadas 35 tulipas divididas igualmente em 7 vasos. Quantas tulipas ficaram em cada vaso? | Ficaram 5 tulipas em cada vaso.
+28 / 4 | 🥐 | A padaria repartiu 28 pãezinhos igualmente em 4 sacos. Quantos pãezinhos ficaram em cada saco? | Ficaram 7 pãezinhos em cada saco.
+24 / 8 | 🍒 | A confeiteira dividiu 24 cerejas igualmente para enfeitar 8 bolos. Quantas cerejas ela colocou em cada bolo? | Ela colocou 3 cerejas em cada bolo.
+18 / 9 | 👟 | Lucas guardou 18 tênis divididos igualmente em 9 prateleiras. Quantos tênis ficaram em cada prateleira? | Ficaram 2 tênis em cada prateleira.
+16 / 8 | 🧤 | Mamãe guardou 16 luvas repartidas igualmente em 8 gavetas. Quantas luvas ficaram em cada gaveta? | Ficaram 2 luvas em cada gaveta.
+15 / 5 | 🥭 | Tio Rui dividiu 15 mangas igualmente entre 5 vizinhos. Quantas mangas cada vizinho ganhou? | Cada vizinho ganhou 3 mangas.
+14 / 7 | 🦜 | O tratador dividiu 14 frutas igualmente entre 7 araras. Quantas frutas cada arara recebeu? | Cada arara recebeu 2 frutas.
+21 / 3 | 🍐 | Dona Rosa repartiu 21 peras igualmente em 3 fruteiras. Quantas peras ficaram em cada fruteira? | Ficaram 7 peras em cada fruteira.
+25 / 5 | 🎲 | No jogo de tabuleiro, 25 fichas foram divididas igualmente entre 5 jogadores. Quantas fichas cada um recebeu? | Cada jogador recebeu 5 fichas.
+30 / 2 | 📖 | Pedro tem um livro de 30 páginas e quer ler a metade por dia durante 2 dias iguais. Quantas páginas ele vai ler por dia? | Ele vai ler 15 páginas por dia.
+40 / 2 | 💵 | Papai repartiu 40 reais igualmente entre seus 2 filhos. Quantos reais cada filho recebeu? | Cada filho recebeu 20 reais.
+60 / 2 | ⏱️ | Uma aula de 60 minutos foi dividida igualmente em 2 partes. Quantos minutos dura cada parte? | Cada parte dura 30 minutos.
+60 / 3 | 📦 | O almoxarife repartiu 60 cadernos igualmente em 3 caixas. Quantos cadernos ficaram em cada caixa? | Ficaram 20 cadernos em cada caixa.
+80 / 2 | 🧩 | Bia e Leo repartiram 80 peças de montar igualmente entre os 2. Quantas peças cada um pegou? | Cada um pegou 40 peças.
+80 / 4 | 🥤 | Para o piquenique foram levadas 80 garrafinhas divididas igualmente em 4 caixas térmicas. Quantas garrafinhas há em cada caixa? | Há 20 garrafinhas em cada caixa.
+90 / 3 | 🎟️ | Na escola foram distribuídos 90 convites igualmente entre 3 salas. Quantos convites cada sala recebeu? | Cada sala recebeu 30 convites.
+100 / 2 | 💵 | Vovô dividiu 100 reais igualmente entre 2 netos. Quantos reais cada neto ganhou? | Cada neto ganhou 50 reais.
+100 / 4 | 🪙 | Lucas repartiu 100 moedas igualmente em 4 saquinhos. Quantas moedas ficaram em cada saquinho? | Ficaram 25 moedas em cada saquinho.
+100 / 5 | 📄 | A diretora dividiu 100 folhas coloridas igualmente entre 5 professoras. Quantas folhas cada professora recebeu? | Cada professora recebeu 20 folhas.
+200 / 2 | 🧱 | Na caixa havia 200 blocos divididos igualmente em 2 sacos grandes. Quantos blocos há em cada saco? | Há 100 blocos em cada saco.
+300 / 3 | 📎 | Na secretaria havia 300 clipes repartidos igualmente em 3 caixas. Quantos clipes ficaram em cada caixa? | Ficaram 100 clipes em cada caixa.
+400 / 4 | 🥤 | Para o evento chegaram 400 copos divididos igualmente em 4 pacotes. Quantos copos há em cada pacote? | Há 100 copos em cada pacote.
+500 / 5 | 🎟️ | A organização dividiu 500 pulseiras igualmente entre 5 portões de entrada. Quantas pulseiras ficaram em cada portão? | Ficaram 100 pulseiras em cada portão.
+36 / 9 | 🍓 | No bolo foram colocados 36 morangos divididos igualmente em 9 fatias. Quantos morangos há em cada fatia? | Há 4 morangos em cada fatia.
+36 / 3 | 🥚 | O granjeiro repartiu 36 ovos igualmente em 3 caixas de dúzia. Quantos ovos ficaram em cada caixa? | Ficaram 12 ovos em cada caixa.
+? Havia 17 balas para repartir igualmente entre 4 crianças. Quantas balas cada uma recebeu e quantas sobraram? | 5 balas cada e sobrou 1 | *4 balas cada e sobrou 1 | 3 balas cada e sobraram 2 | 4 grupos de 4 dão 16 balas: 4 balas cada e sobrou 1. | bncc=EF03MA08 | emoji=🍬
+? Papai repartiu 14 lápis igualmente entre 3 filhos. Quantos lápis cada filho ganhou e quantos restaram na caixa? | 5 lápis cada e restou 1 | 3 lápis cada e restaram 3 | *4 lápis cada e restaram 2 | 3 grupos de 4 dão 12 lápis: 4 lápis cada e restaram 2 na caixa. | bncc=EF03MA08 | emoji=✏️
+? Qual divisão tem como resultado o número 6? | *30 / 5 | 24 / 6 | 35 / 5 | 30 / 5 = 6, pois 5 x 6 = 30. A divisão é 30 / 5. | bncc=EF03MA08 | emoji=🔢
+? Se 4 x 7 = 28, qual é o resultado de 28 / 4? | 6 | *7 | 9 | A divisão é a operação inversa da multiplicação: 28 dividido por 4 é 7. | bncc=EF03MA08 | emoji=🔄
+? Bia tem 19 figurinhas e quer colar 5 em cada página do álbum. Quantas páginas ela vai completar e quantas figurinhas vão sobrar? | 4 páginas e sobra 1 | 3 páginas e sobram 2 | *3 páginas e sobram 4 | 3 x 5 = 15 figurinhas: 3 páginas e sobram 4 figurinhas soltas. | bncc=EF03MA08 | emoji=📒
+? Quando uma divisão não deixa nenhuma sobra, dizemos que ela é uma divisão o quê? | *Exata | Incompleta | Errada | Uma divisão é exata quando o resto é zero, sem sobras. | bncc=EF03MA08 | emoji=✅

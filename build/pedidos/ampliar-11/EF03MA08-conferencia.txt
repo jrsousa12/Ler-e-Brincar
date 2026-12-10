@@ -1,0 +1,13 @@
+Corrija só estas questões, sem mudar as outras, e mande o lote inteiro de novo, em JSON, no mesmo formato:
+
+Questão 59:
+  - a explicação deve dizer a resposta certa (4 balas cada e sobrou 1)
+
+Questão 60:
+  - a explicação deve dizer a resposta certa (4 lápis cada e restaram 2)
+
+Questão 61:
+  - a explicação deve dizer a resposta certa (30 / 5)
+
+Questão 63:
+  - a explicação deve dizer a resposta certa (3 páginas e sobram 4)

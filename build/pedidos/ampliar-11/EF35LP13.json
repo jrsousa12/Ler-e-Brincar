@@ -1,0 +1,887 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual palavra começa com H mudo e significa o oposto de desonesto?",
+    "opcoes": [
+      "honesto",
+      "onesto",
+      "honestro"
+    ],
+    "correta": 0,
+    "explicacao": "Honesto começa com H sem som: ho-nes-to.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Complete a frase com a palavra escrita corretamente: 'O ___ contou uma história engraçada no recreio.'",
+    "opcoes": [
+      "colegua",
+      "colega",
+      "coléga"
+    ],
+    "correta": 1,
+    "explicacao": "Colega se escreve com G e sem acento: co-le-ga.",
+    "tiposErradas": [
+      "sobra-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Qual é o jeito certo de escrever o nome da planta que nasce na água?",
+    "opcoes": [
+      "vitória-réjia",
+      "vitoria-regia",
+      "vitória-régia"
+    ],
+    "correta": 2,
+    "explicacao": "Vitória-régia leva acento agudo nas duas palavras e se escreve com G.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual palavra começa com H e nomeia a pessoa que mora perto da gente?",
+    "opcoes": [
+      "habitante",
+      "abitante",
+      "habittante"
+    ],
+    "correta": 0,
+    "explicacao": "Habitante começa com a letra H: ha-bi-tan-te.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Complete a frase: 'Mamãe cortou o ___ para fazer salada no almoço.'",
+    "opcoes": [
+      "repolio",
+      "repolho",
+      "repolo"
+    ],
+    "correta": 1,
+    "explicacao": "Repolho se escreve com LH: re-po-lho.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Qual é o jeito certo de escrever a palavra que indica muita pressa ou urgência?",
+    "opcoes": [
+      "urjência",
+      "urgencia",
+      "urgência"
+    ],
+    "correta": 2,
+    "explicacao": "Urgência se escreve com G e acento circunflexo no E: ur-gên-cia.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual palavra começa com H e nomeia um livro de músicas ou louvores?",
+    "opcoes": [
+      "hinário",
+      "inário",
+      "hinario"
+    ],
+    "correta": 0,
+    "explicacao": "Hinário começa com H e tem acento no A: hi-ná-rio.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Complete a frase com a grafia certa: 'O ___ do circo equilibrava três bolas.'",
+    "opcoes": [
+      "malabarrista",
+      "malabarista",
+      "malabalista"
+    ],
+    "correta": 1,
+    "explicacao": "Malabarista tem apenas um R: ma-la-ba-ris-ta.",
+    "tiposErradas": [
+      "sobra-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Qual destas palavras começa com H e tem 3 sílabas?",
+    "opcoes": [
+      "harpa",
+      "humano",
+      "hiena"
+    ],
+    "correta": 2,
+    "explicacao": "Hi-e-na começa com H e tem 3 sílabas (har-pa tem 2).",
+    "tiposErradas": [
+      "conta-errada",
+      "parecida"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual é o jeito certo de escrever o nome do bicho que muda de cor?",
+    "opcoes": [
+      "camaleão",
+      "camalião",
+      "camaleao"
+    ],
+    "correta": 0,
+    "explicacao": "Camaleão termina com EÃO e leva til no A: ca-ma-le-ão.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Complete a frase: 'A ___ do castelo usava uma coroa brilhante.'",
+    "opcoes": [
+      "raina",
+      "rainha",
+      "raiha"
+    ],
+    "correta": 1,
+    "explicacao": "Rainha se escreve com NH: ra-i-nha.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Qual palavra começa com H e nomeia um instrumento musical de cordas?",
+    "opcoes": [
+      "arpa",
+      "harrpa",
+      "harpa"
+    ],
+    "correta": 2,
+    "explicacao": "Harpa começa com a letra H: har-pa.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual é o jeito certo de escrever a palavra que significa algo muito bonito?",
+    "opcoes": [
+      "maravilhoso",
+      "maravilhôso",
+      "maravilioso"
+    ],
+    "correta": 0,
+    "explicacao": "Maravilhoso se escreve com LH e S, sem acento: ma-ra-vi-lho-so.",
+    "tiposErradas": [
+      "sinal-errado",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Complete a frase: 'O ___ da escola cuida muito bem das plantas.'",
+    "opcoes": [
+      "selador",
+      "zelador",
+      "zeladô"
+    ],
+    "correta": 1,
+    "explicacao": "Zelador começa com Z e termina com R: ze-la-dor.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Qual palavra começa com H e nomeia um bicho que vive no mar ou na terra?",
+    "opcoes": [
+      "iena",
+      "hienna",
+      "hiena"
+    ],
+    "correta": 2,
+    "explicacao": "Hiena começa com H mudo: hi-e-na.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Qual é o jeito certo de escrever o nome do alimento feito de leite?",
+    "opcoes": [
+      "queijo",
+      "queixo",
+      "qeijo"
+    ],
+    "correta": 0,
+    "explicacao": "Queijo se escreve com QU e J: quei-jo.",
+    "tiposErradas": [
+      "parecida",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Complete a frase com a ortografia correta: 'O cantor cantou o ___ nacional antes do jogo.'",
+    "opcoes": [
+      "ino",
+      "hino",
+      "hinno"
+    ],
+    "correta": 1,
+    "explicacao": "Hino começa com H: hi-no.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual palavra começa com H e indica quem recebe visitas em casa?",
+    "opcoes": [
+      "hospedeiro",
+      "ospedeiro",
+      "hospedero"
+    ],
+    "correta": 0,
+    "explicacao": "Hospedeiro começa com H e tem EI: hos-pe-dei-ro.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Qual é o jeito certo de escrever o nome da fruta vermelha com sementinhas?",
+    "opcoes": [
+      "moramgo",
+      "morango",
+      "morrango"
+    ],
+    "correta": 1,
+    "explicacao": "Morango tem N antes de G e apenas um R: mo-ran-go.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Complete a frase: 'A professora pediu para fazer a tarefa com ___.'",
+    "opcoes": [
+      "caprixo",
+      "capicho",
+      "capricho"
+    ],
+    "correta": 2,
+    "explicacao": "Capricho se escreve com PR e CH: ca-pri-cho.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Qual palavra começa com H e significa ser muito humilde?",
+    "opcoes": [
+      "humildade",
+      "umildade",
+      "humildadi"
+    ],
+    "correta": 0,
+    "explicacao": "Humildade começa com H e termina com E: hu-mil-da-de.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Qual é o jeito certo de escrever o nome do doce de festa?",
+    "opcoes": [
+      "brigadero",
+      "brigadeiro",
+      "brigadêro"
+    ],
+    "correta": 1,
+    "explicacao": "Brigadeiro se escreve com EI: bri-ga-dei-ro.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Complete a frase: 'Vovô sentou na ___ da varanda para ler.'",
+    "opcoes": [
+      "poutrona",
+      "potrona",
+      "poltrona"
+    ],
+    "correta": 2,
+    "explicacao": "Poltrona se escreve com L depois do O: pol-tro-na.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual palavra começa com H e indica uma pessoa muito sábia ou que estuda história?",
+    "opcoes": [
+      "historiador",
+      "istoriador",
+      "historiadô"
+    ],
+    "correta": 0,
+    "explicacao": "Historiador começa com H e termina com R: his-to-ri-a-dor.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 26,
+    "enunciado": "Qual é o jeito certo de escrever a palavra com SS?",
+    "opcoes": [
+      "pêcego",
+      "pêssego",
+      "pêsseguo"
+    ],
+    "correta": 1,
+    "explicacao": "Pêssego se escreve com SS e acento circunflexo: pês-se-go.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 27,
+    "enunciado": "Complete a frase: 'O ___ da fazenda cantou bem cedo.'",
+    "opcoes": [
+      "galho",
+      "galoo",
+      "galo"
+    ],
+    "correta": 2,
+    "explicacao": "Galo (o bicho) se escreve sem H; galho é parte da árvore.",
+    "tiposErradas": [
+      "parecida",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 28,
+    "enunciado": "Qual palavra começa com H e nomeia o lugar onde ficam os helicópteros?",
+    "opcoes": [
+      "heliponto",
+      "eliponto",
+      "helipomto"
+    ],
+    "correta": 0,
+    "explicacao": "Heliponto começa com H e tem N antes de T: he-li-pon-to.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 30,
+    "enunciado": "Complete a frase: 'O menino guardou o dinheiro no ___.'",
+    "opcoes": [
+      "cofrino",
+      "cofriho",
+      "cofrinho"
+    ],
+    "correta": 2,
+    "explicacao": "Cofrinho se escreve com NH: co-fri-nho.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 31,
+    "enunciado": "Qual palavra começa com H e significa todo ser humano?",
+    "opcoes": [
+      "humanidade",
+      "umanidade",
+      "humanidadi"
+    ],
+    "correta": 0,
+    "explicacao": "Humanidade começa com H e termina com E: hu-ma-ni-da-de.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 32,
+    "enunciado": "Qual é o jeito certo de escrever o nome da verdura verde?",
+    "opcoes": [
+      "auface",
+      "alface",
+      "alfasse"
+    ],
+    "correta": 1,
+    "explicacao": "Alface se escreve com L e C: al-fa-ce.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 33,
+    "enunciado": "Complete a frase: 'A ___ da bicicleta furou na rua.'",
+    "opcoes": [
+      "câmera",
+      "camara",
+      "câmara"
+    ],
+    "correta": 2,
+    "explicacao": "Câmara é o tubo de ar do pneu; câmera é de tirar foto.",
+    "tiposErradas": [
+      "parecida",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 34,
+    "enunciado": "Qual palavra começa com H e significa ter hábito ou costume?",
+    "opcoes": [
+      "habituado",
+      "abituado",
+      "habituadu"
+    ],
+    "correta": 0,
+    "explicacao": "Habituado começa com H e termina com O: ha-bi-tu-a-do.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 36,
+    "enunciado": "Complete a frase: 'O ___ subiu pela parede do jardim.'",
+    "opcoes": [
+      "largato",
+      "lagartto",
+      "lagarto"
+    ],
+    "correta": 2,
+    "explicacao": "Lagarto se escreve LA-GAR-TO, com o R depois do A.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 37,
+    "enunciado": "Qual palavra começa com H e significa ficar hospedado?",
+    "opcoes": [
+      "hospedar",
+      "ospedar",
+      "hospedá"
+    ],
+    "correta": 0,
+    "explicacao": "Hospedar começa com H e termina com R: hos-pe-dar.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 38,
+    "enunciado": "Qual é o jeito certo de escrever o nome do bicho que dá leite?",
+    "opcoes": [
+      "faca",
+      "vaca",
+      "vacca"
+    ],
+    "correta": 1,
+    "explicacao": "Vaca começa com V e tem apenas um C: va-ca.",
+    "tiposErradas": [
+      "parecida",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 39,
+    "enunciado": "Complete a frase: 'O ___ da festa estava muito animado.'",
+    "opcoes": [
+      "aniverssário",
+      "aniversario",
+      "aniversário"
+    ],
+    "correta": 2,
+    "explicacao": "Aniversário tem apenas um S e leva acento agudo no A: a-ni-ver-sá-rio.",
+    "tiposErradas": [
+      "sobra-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 40,
+    "enunciado": "Qual palavra começa com H e nomeia uma pessoa que herda algo?",
+    "opcoes": [
+      "herdeiro",
+      "erdeiro",
+      "herdero"
+    ],
+    "correta": 0,
+    "explicacao": "Herdeiro começa com H e tem EI: her-dei-ro.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 41,
+    "enunciado": "Qual é o jeito certo de escrever a palavra com Ç?",
+    "opcoes": [
+      "assúcar",
+      "açúcar",
+      "acúcar"
+    ],
+    "correta": 1,
+    "explicacao": "Açúcar se escreve com Ç e acento agudo no U: a-çú-car.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 42,
+    "enunciado": "Complete a frase: 'A ___ da janela estava aberta.'",
+    "opcoes": [
+      "curtina",
+      "cortinna",
+      "cortina"
+    ],
+    "correta": 2,
+    "explicacao": "Cortina começa com COR: cor-ti-na.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 43,
+    "enunciado": "Qual palavra começa com H e significa fazer homenagem?",
+    "opcoes": [
+      "homenagear",
+      "omenagear",
+      "homenajear"
+    ],
+    "correta": 0,
+    "explicacao": "Homenagear começa com H e se escreve com G: ho-me-na-ge-ar.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 45,
+    "enunciado": "Complete a frase: 'O ___ de futebol tem onze jogadores.'",
+    "opcoes": [
+      "timi",
+      "ttime",
+      "time"
+    ],
+    "correta": 2,
+    "explicacao": "Time termina com a letra E: ti-me.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 46,
+    "enunciado": "Qual palavra começa com H e significa ter muita honra?",
+    "opcoes": [
+      "honrado",
+      "onrado",
+      "honrrado"
+    ],
+    "correta": 0,
+    "explicacao": "Honrado começa com H e tem apenas um R depois do N: hon-ra-do.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 47,
+    "enunciado": "Qual é o jeito certo de escrever o nome da comida feita com milho?",
+    "opcoes": [
+      "pamona",
+      "pamonha",
+      "pamoha"
+    ],
+    "correta": 1,
+    "explicacao": "Pamonha se escreve com NH: pa-mo-nha.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 48,
+    "enunciado": "Complete a frase: 'O ___ do carro acendeu no escuro.'",
+    "opcoes": [
+      "farou",
+      "faról",
+      "farol"
+    ],
+    "correta": 2,
+    "explicacao": "Farol termina com L e não tem acento: fa-rol.",
+    "tiposErradas": [
+      "troca-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 49,
+    "enunciado": "Qual palavra começa com H e nomeia um tipo de helicóptero pequeno ou brinquedo que voa?",
+    "opcoes": [
+      "helicóptero",
+      "elicóptero",
+      "helicópitero"
+    ],
+    "correta": 0,
+    "explicacao": "Helicóptero começa com H e tem PT juntos: he-li-cóp-te-ro.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 51,
+    "enunciado": "Complete a frase: 'A menina ganhou um ___ de pelúcia.'",
+    "opcoes": [
+      "urssinho",
+      "ursino",
+      "ursinho"
+    ],
+    "correta": 2,
+    "explicacao": "Ursinho tem apenas um S e termina com NHO: ur-si-nho.",
+    "tiposErradas": [
+      "sobra-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 52,
+    "enunciado": "Qual palavra começa com H e significa que acontece a cada hora?",
+    "opcoes": [
+      "horário",
+      "orário",
+      "horario"
+    ],
+    "correta": 0,
+    "explicacao": "Horário começa com H e tem acento agudo no A: ho-rá-rio.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 53,
+    "enunciado": "Qual é o jeito certo de escrever o nome do bicho que pula?",
+    "opcoes": [
+      "camguru",
+      "canguru",
+      "cangurú"
+    ],
+    "correta": 1,
+    "explicacao": "Canguru tem N antes de G e não leva acento no U: can-gu-ru.",
+    "tiposErradas": [
+      "troca-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 54,
+    "enunciado": "Complete a frase: 'O ___ da escola tocou para a saída.'",
+    "opcoes": [
+      "sinau",
+      "cinal",
+      "sinal"
+    ],
+    "correta": 2,
+    "explicacao": "Sinal começa com S e termina com L: si-nal.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 55,
+    "enunciado": "Qual palavra começa com H e significa ser muito hospitaleiro?",
+    "opcoes": [
+      "hospitaleiro",
+      "ospitaleiro",
+      "hospitalero"
+    ],
+    "correta": 0,
+    "explicacao": "Hospitaleiro começa com H e tem EI: hos-pi-ta-lei-ro.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 57,
+    "enunciado": "Complete a frase: 'O ___ da fazenda cuida das ovelhas.'",
+    "opcoes": [
+      "pastô",
+      "passtor",
+      "pastor"
+    ],
+    "correta": 2,
+    "explicacao": "Pastor tem apenas um S e termina com R: pas-tor.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 58,
+    "enunciado": "Qual palavra começa com H e nomeia o médico que cuida de crianças ou pessoas no geral?",
+    "opcoes": [
+      "homeopata",
+      "omeopata",
+      "homeopatta"
+    ],
+    "correta": 0,
+    "explicacao": "Homeopata começa com H: ho-me-o-pa-ta.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 60,
+    "enunciado": "Complete a frase: 'A ___ do caderno estava bem desenhada.'",
+    "opcoes": [
+      "cappa",
+      "kapa",
+      "capa"
+    ],
+    "correta": 2,
+    "explicacao": "Capa se escreve com C e apenas um P: ca-pa.",
+    "tiposErradas": [
+      "sobra-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 61,
+    "enunciado": "Qual palavra começa com H e significa que tem bastante umidade?",
+    "opcoes": [
+      "úmido",
+      "húmido",
+      "humido"
+    ],
+    "correta": 0,
+    "explicacao": "No Brasil, úmido se escreve sem H e com acento no U: ú-mi-do.",
+    "tiposErradas": [
+      "sobra-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 62,
+    "enunciado": "Qual é o jeito certo de escrever o nome da ave que fala?",
+    "opcoes": [
+      "papagayo",
+      "papagaio",
+      "papagajo"
+    ],
+    "correta": 1,
+    "explicacao": "Papagaio se escreve com I: pa-pa-gai-o.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 63,
+    "enunciado": "Complete a frase: 'O ___ da piscina estava bem limpo.'",
+    "opcoes": [
+      "asulejo",
+      "azuleso",
+      "azulejo"
+    ],
+    "correta": 2,
+    "explicacao": "Azulejo se escreve com Z e J: a-zu-le-jo.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 64,
+    "enunciado": "Qual palavra começa com H e significa um gesto bonito de coragem?",
+    "opcoes": [
+      "heroísmo",
+      "eroísmo",
+      "heroismo"
+    ],
+    "correta": 0,
+    "explicacao": "Heroísmo começa com H e tem acento agudo no I: he-ro-ís-mo.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 66,
+    "enunciado": "Complete a frase: 'O ___ de aula começa às sete horas.'",
+    "opcoes": [
+      "orário",
+      "horáreo",
+      "horário"
+    ],
+    "correta": 2,
+    "explicacao": "Horário começa com H e termina com IO: ho-rá-rio.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 67,
+    "enunciado": "Qual palavra começa com H e nomeia uma planta usada como tempero?",
+    "opcoes": [
+      "hortelã",
+      "ortelã",
+      "hortelan"
+    ],
+    "correta": 0,
+    "explicacao": "Hortelã começa com H e termina com Ã: hor-te-lã.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  }
+]

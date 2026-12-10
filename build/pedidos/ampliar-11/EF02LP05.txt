@@ -1,0 +1,49 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-11/EF02LP05.json por build/importar-lp.js (48 itens)
+escolha | Qual palavra usa M antes da letra B? | *umbigo | unbigo | ubigo | Antes de P e B usamos sempre a letra M: um-bi-go. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a frase com a palavra escrita corretamente: 'O cachorro abanou o ___ de alegria.' | rabão | *rabo | rabom | Rabo não tem som nasal no final, por isso não leva til nem M. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual é o jeito certo de escrever o nome da fruta que tem casca amarela e gomos? | laramja | laraja | *laranja | Laranja se escreve com N antes de J: la-ran-ja. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual palavra precisa de til (~) na letra A para ficar certa? | *sabão | sabao | sabam | Sabão leva til no A para fazer o som nasal ÃO: sa-bão. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'A crian___ça brincou no escorregador.' | m | *n | nh | Antes da letra Ç usamos N: cri-an-ça. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual é o jeito certo de escrever o nome da parte do corpo onde fica o sapato? | pão | pém | *pé | Pé tem som aberto com acento agudo e não leva til nem M. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual palavra está escrita corretamente com M antes de P? | *tempo | tenpo | tepo | Antes de P escrevemos M: tem-po. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a frase: 'Vovó fez um ___ bem quentinho para o lanche.' | bolinhão | *bolinho | bolimho | Bolinho se escreve com NH e termina com O: bo-li-nho. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual palavra leva til (~) na última vogal? | roma | roman | *romã | Romã (a fruta) leva til no A final: ro-mã. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual é o jeito certo de escrever o nome do lugar onde guardamos roupas? | *guarda-roupa | guarda-roupão | guarda-roumpa | Guarda-roupa não tem M nem til no final: guar-da-rou-pa. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'O ti___ta azul caiu no papel.' | m | *n | l | Antes da letra T usamos N: tin-ta. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a frase: 'O ___ do navio apitou no porto.' | *capitão | capitao | capitam | Capitão leva til no A para formar o som ÃO: ca-pi-tão. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual palavra precisa de N antes da letra T? | pomte | *ponte | pote | Ponte se escreve com N antes de T: pon-te. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual é o jeito certo de escrever o nome do bicho que faz teia? | aranhã | aramha | *aranha | Aranha se escreve com NH e sem til: a-ra-nha. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a frase com a palavra escrita corretamente: 'Eu ganhei um ___ de aniversário.' | *carrão | carrao | carram | Carrão leva til no A final: car-rão. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual palavra usa M no final? | jardin | *jardim | jardi | Jardim termina com a letra M: jar-dim. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual é o jeito certo de escrever o nome do dia que vem antes de amanhã? | omtem | onten | *ontem | Ontem tem N antes de T e termina com M: on-tem. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'O ba___co da praça é de madeira.' | *n | m | r | Antes da letra C usamos N: ban-co. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual é o jeito certo de escrever o nome da roupa que usamos na chuva? | campa | capã | *capa | Capa não tem som nasal, então não leva M nem til: ca-pa. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a frase: 'O ___ pulou de galho em galho.' | *macaco | macacão | mancaco | Macaco se escreve sem N e sem til: ma-ca-co. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual palavra está escrita corretamente com M antes de B? | tanbém | *também | tabém | Também tem M antes de B e termina com M: tam-bém. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual palavra precisa de til (~) para indicar o som nasal? | botao | botam | *botão | Botão se escreve com til no A: bo-tão. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'A lá___pada da sala quebrou.' | *m | n | l | Antes da letra P escrevemos M: lâm-pa-da. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a frase: 'O ___ da escola é muito grande.' | portao | portam | *portão | Portão leva til no A: por-tão. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual é o jeito certo de escrever o nome do bicho que vive no mar? | tubarao | *tubarão | tubaram | Tubarão leva til no A: tu-ba-rão. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'O de___te de leite caiu ontem.' | m | s | *n | Antes da letra T usamos N: den-te. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a frase: 'A ___ de café está em cima da mesa.' | garrafão | *garrafa | ganrafa | Garrafa não tem som nasal no meio nem no fim: gar-ra-fa. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual palavra leva til (~) no final? | manha | manham | *manhã | Manhã (parte do dia) leva til no A final: ma-nhã. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual é o jeito certo de escrever o nome do doce de festa? | *bombom | bonbom | bombon | Bombom tem M antes de B e M no final: bom-bom. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'A ja___ela do quarto está aberta.' | m | *n | nh | Janela se escreve com N antes da vogal E: ja-ne-la. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a frase: 'O ___ nadou rápido na lagoa.' | peixao | *peixão | peixam | Peixão leva til no A: pei-xão. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual palavra usa M antes de B? | sanbista | sabista | *sambista | Antes de B usamos M: sam-bis-ta. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual é o jeito certo de escrever o nome da fruta verde por fora e vermelha por dentro? | *melancia | melamcia | melacia | Melancia tem N antes de C: me-lan-ci-a. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'O ca___peão ganhou a medalha.' | n | *m | l | Antes de P escrevemos M: cam-pe-ão. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a frase: 'O ___ da árvore tem muitas folhas.' | *tronco | tromco | troco | Tronco tem N antes de C: tron-co. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'O ci___to segura a calça.' | *n | m | s | Antes da letra T usamos N: cin-to. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a frase: 'A ___ de queijo estava deliciosa.' | enpadinha | epadinha | *empadinha | Empadinha tem M antes de P: em-pa-di-nha. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'A so___brinha protege da chuva.' | n | l | *m | Antes de B escrevemos M: som-bri-nha. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual é o jeito certo de escrever o nome do bicho que canta no galinheiro? | galão | *galo | ganlo | Galo não tem som nasal, por isso não leva til nem N. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a frase: 'O ___ da casa foi pintado de azul.' | murão | munro | *muro | Muro se escreve sem N e sem til: mu-ro. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual palavra usa N antes de G? | *domingo | domimgo | domigo | Domingo tem N antes de G: do-min-go. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'O ca___tor cantou no palco.' | m | l | *n | Antes da letra T usamos N: can-tor. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a frase: 'A ___ voou até a flor amarela.' | abelhão | *abelha | ambelha | Abelha não tem M nem til: a-be-lha. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual palavra leva til (~) no A? | chao | cham | *chão | Chão se escreve com til no A: chão. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'O li___pador lavou a calçada.' | n | *m | r | Antes de P escrevemos M: lim-pa-dor. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a frase: 'O ___ da escola é muito colorido.' | *mural | murão | munral | Mural se escreve sem N e sem til: mu-ral. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual palavra usa N antes de D? | bamdeira | *bandeira | badeira | Bandeira tem N antes de D: ban-dei-ra. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'A po___ba branca voou no céu.' | *m | n | l | Antes de B escrevemos M: pom-ba. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
