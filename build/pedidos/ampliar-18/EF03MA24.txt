@@ -1,0 +1,3 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-18/EF03MA24.json por build/importar-mat.js (2 itens)
+50 - 29 | 🪙 | Ana comprou um estojo por 29 reais e pagou com uma nota de 50 reais. Quanto sobrou de troco? | Sobraram 21 reais de troco.
+100 - 64 | 🪙 | Vovô comprou uma camisa por 64 reais e pagou com uma nota de 100 reais. Qual foi o troco? | O troco foi de 36 reais.

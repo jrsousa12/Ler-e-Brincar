@@ -414,7 +414,15 @@
         "EF02LP08",
         "EF02LP10"
       ],
-      "gravados": {}
+      "gravados": {
+        "EF03MA07": 0,
+        "EF02MA05": 0,
+        "EF02LP09": 2,
+        "EF03MA24": 2,
+        "EF02LP10": 1,
+        "EF02MA17": 3,
+        "EF02LP08": 0
+      }
     }
   ],
   "ondas": [

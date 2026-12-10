@@ -1,0 +1,2 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-18/EF02LP10.json por build/importar-lp.js (1 itens)
+escolha | Qual palavra tem o mesmo sentido de 'esperto'? | lento | triste | *inteligente | 'Inteligente' tem sentido parecido com 'esperto'. | titulo=Sinônimos e antônimos | nivel=1 | bncc=EF02LP10

@@ -1,0 +1,53 @@
+[
+ {
+  "id": 1,
+  "enunciado": "Qual garrafa guarda mais líquido?",
+  "opcoes": [
+   "Garrafa de 4 litros",
+   "Garrafa de 2 litros",
+   "Garrafa de 1 litro"
+  ],
+  "correta": 0,
+  "explicacao": "A garrafa de 4 litros guarda mais líquido, porque 4 litros é mais que 2 litros e que 1 litro.",
+  "bncc": "EF02MA17",
+  "emoji": "🫗",
+  "tiposErradas": [
+   "perto",
+   "trocou_ideia"
+  ]
+ },
+ {
+  "id": 2,
+  "enunciado": "Qual pacote pesa mais na balança?",
+  "opcoes": [
+   "Pacote de 200 gramas",
+   "Pacote de 3 quilos",
+   "Pacote de 500 gramas"
+  ],
+  "correta": 1,
+  "explicacao": "O pacote de 3 quilos pesa mais: 3 quilos são 3000 gramas, mais que 500 gramas e 200 gramas.",
+  "bncc": "EF02MA17",
+  "emoji": "⚖️",
+  "tiposErradas": [
+   "trocou_ideia",
+   "perto"
+  ]
+ },
+ {
+  "id": 3,
+  "enunciado": "Em uma jarra cabem 2 litros de suco. Quantos litros cabem em 3 jarras iguais?",
+  "opcoes": [
+   "5 litros",
+   "8 litros",
+   "6 litros"
+  ],
+  "correta": 2,
+  "explicacao": "Três vezes 2 litros dão 6 litros de suco ao todo.",
+  "bncc": "EF02MA17",
+  "emoji": "🧃",
+  "tiposErradas": [
+   "trocou_por_soma",
+   "um_grupo_a_mais"
+  ]
+ }
+]

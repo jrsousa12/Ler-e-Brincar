@@ -1,0 +1,4 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-18/EF02MA17.json por build/importar-mat.js (3 itens)
+? Qual garrafa guarda mais líquido? | *Garrafa de 4 litros | Garrafa de 2 litros | Garrafa de 1 litro | A garrafa de 4 litros guarda mais líquido, porque 4 litros é mais que 2 litros e que 1 litro. | bncc=EF02MA17 | emoji=🫗
+? Qual pacote pesa mais na balança? | Pacote de 200 gramas | *Pacote de 3 quilos | Pacote de 500 gramas | O pacote de 3 quilos pesa mais: 3 quilos são 3000 gramas, mais que 500 gramas e 200 gramas. | bncc=EF02MA17 | emoji=⚖️
+? Em uma jarra cabem 2 litros de suco. Quantos litros cabem em 3 jarras iguais? | 5 litros | 8 litros | *6 litros | Três vezes 2 litros dão 6 litros de suco ao todo. | bncc=EF02MA17 | emoji=🧃

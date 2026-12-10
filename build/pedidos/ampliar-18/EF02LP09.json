@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual sinal completa a pergunta: 'Que horas começa a brincadeira___'",
+    "opcoes": [
+      "?",
+      ".",
+      "!"
+    ],
+    "correta": 0,
+    "explicacao": "Usamos o ponto de interrogação (?) no fim de uma pergunta.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Qual frase mostra alegria e usa o sinal certo no final?",
+    "opcoes": [
+      "Que bolo gostoso.",
+      "Que bolo gostoso!",
+      "Que bolo gostoso?"
+    ],
+    "correta": 1,
+    "explicacao": "O ponto de exclamação (!) mostra emoção e alegria na frase.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  }
+]

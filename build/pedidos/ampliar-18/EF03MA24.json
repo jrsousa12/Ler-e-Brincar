@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "conta": "50 - 29",
+    "resposta": 21,
+    "emoji": "🪙",
+    "enunciado": "Ana comprou um estojo por 29 reais e pagou com uma nota de 50 reais. Quanto sobrou de troco?",
+    "fraseFinal": "Sobraram 21 reais de troco."
+  },
+  {
+    "id": 2,
+    "conta": "100 - 64",
+    "resposta": 36,
+    "emoji": "🪙",
+    "enunciado": "Vovô comprou uma camisa por 64 reais e pagou com uma nota de 100 reais. Qual foi o troco?",
+    "fraseFinal": "O troco foi de 36 reais."
+  }
+]

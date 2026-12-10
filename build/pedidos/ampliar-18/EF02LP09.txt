@@ -1,0 +1,3 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-18/EF02LP09.json por build/importar-lp.js (2 itens)
+escolha | Qual sinal completa a pergunta: 'Que horas começa a brincadeira___' | *? | . | ! | Usamos o ponto de interrogação (?) no fim de uma pergunta. | titulo=Pontuação | nivel=1 | bncc=EF02LP09
+escolha | Qual frase mostra alegria e usa o sinal certo no final? | Que bolo gostoso. | *Que bolo gostoso! | Que bolo gostoso? | O ponto de exclamação (!) mostra emoção e alegria na frase. | titulo=Pontuação | nivel=1 | bncc=EF02LP09

@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual palavra tem o mesmo sentido de 'esperto'?",
+    "opcoes": [
+      "lento",
+      "triste",
+      "inteligente"
+    ],
+    "correta": 2,
+    "explicacao": "'Inteligente' tem sentido parecido com 'esperto'.",
+    "tiposErradas": [
+      "parecida",
+      "outra-classe"
+    ]
+  }
+]
