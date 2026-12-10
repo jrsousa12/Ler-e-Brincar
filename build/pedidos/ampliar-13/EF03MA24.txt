@@ -1,0 +1,31 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-13/EF03MA24.json por build/importar-mat.js (30 itens)
+20 - 14 | 🪙 | Bia comprou um livro de 14 reais e pagou com uma nota de 20 reais. Quanto recebeu de troco? | Bia recebeu 6 reais de troco.
+50 - 28 | 🪙 | Papai gastou 28 reais na padaria e pagou com uma nota de 50 reais. Qual foi o troco? | O troco foi de 22 reais.
+100 - 63 | 🪙 | Mamãe comprou uma bolsa de 63 reais e pagou com uma nota de 100 reais. Quanto recebeu de troco? | Mamãe recebeu 37 reais de troco.
+20 - 11 | 🪙 | Lucas comprou um lanche de 11 reais e pagou com 20 reais. Quanto recebeu de troco? | Lucas recebeu 9 reais de troco.
+50 - 34 | 🪙 | Vovó gastou 34 reais na feira e pagou com uma nota de 50 reais. Quanto sobrou de troco? | Sobraram 16 reais de troco.
+100 - 45 | 🪙 | Tio Pedro comprou um jogo de 45 reais e pagou com 100 reais. Qual foi o troco? | O troco foi de 55 reais.
+10 - 6 | 🪙 | Ana comprou um suco de 6 reais e pagou com uma nota de 10 reais. Quanto recebeu de troco? | Ana recebeu 4 reais de troco.
+20 - 17 | 🪙 | Caio comprou um estojo de 17 reais e pagou com 20 reais. Quanto recebeu de troco? | Caio recebeu 3 reais de troco.
+50 - 19 | 🪙 | Sofia comprou uma mochila por 19 reais e pagou com uma nota de 50 reais. Qual foi o troco? | O troco foi de 31 reais.
+100 - 78 | 🪙 | Dona Clara pagou uma compra de 78 reais com uma nota de 100 reais. Quanto recebeu de troco? | Ela recebeu 22 reais de troco.
+15 + 12 | 🛍️ | Davi comprou uma camiseta de 15 reais e um boné de 12 reais. Quanto ele gastou ao todo? | Davi gastou 27 reais ao todo.
+18 + 14 | 🛍️ | Bia comprou uma boneca de 18 reais e uma bola de 14 reais. Qual foi o valor total? | O valor total foi de 32 reais.
+25 + 19 | 🛍️ | Pedro comprou um carrinho de 25 reais e um jogo de 19 reais. Quanto pagou pelos dois? | Pedro pagou 44 reais pelos dois.
+32 + 16 | 🛍️ | Mamãe gastou 32 reais no mercado e 16 reais na farmácia. Quanto ela gastou ao todo? | Mamãe gastou 48 reais ao todo.
+50 - 41 | 🪙 | Lia pagou uma compra de 41 reais usando uma nota de 50 reais. Quanto recebeu de troco? | Lia recebeu 9 reais de troco.
+100 - 82 | 🪙 | Papai comprou um casaco de 82 reais e pagou com uma nota de 100 reais. Qual foi o troco? | O troco foi de 18 reais.
+? Na padaria, o pão custa R$ 2,00 e o suco custa R$ 5,00. Rui comprou 2 pães e 1 suco. Pagou com R$ 10,00. Quanto recebeu de troco? | *R$ 1,00 | R$ 3,00 | R$ 9,00 | 2 pães custam R$ 4,00, mais R$ 5,00 do suco dá R$ 9,00. De R$ 10,00 sobra R$ 1,00. | bncc=EF03MA24 | emoji=🥐
+? Tabela: 1 pastel = R$ 6,00; 1 caldo de cana = R$ 4,00. Ana comprou 2 pastéis e 1 caldo de cana. Pagou com R$ 20,00. Qual foi o troco? | R$ 10,00 | *R$ 4,00 | R$ 16,00 | 2 pastéis (R$ 12,00) + 1 caldo (R$ 4,00) = R$ 16,00. O troco para R$ 20,00 é R$ 4,00. | bncc=EF03MA24 | emoji=🥟
+? Na quitanda, o quilo da banana custa R$ 5,00 e a manga custa R$ 3,00. Vovó comprou 2 kg de banana e 2 mangas. Quanto gastou? | R$ 8,00 | R$ 13,00 | *R$ 16,00 | 2 kg de banana custam R$ 10,00 e 2 mangas custam R$ 6,00. Ao todo são R$ 16,00. | bncc=EF03MA24 | emoji=🍌
+? Tabela: 1 caderno = R$ 12,00; 1 caixa de lápis = R$ 9,00; 1 borracha = R$ 3,00. Leo comprou os três e pagou com R$ 30,00. Quanto sobrou? | *R$ 6,00 | R$ 24,00 | R$ 9,00 | 12 + 9 + 3 = 24 reais. Pagando com R$ 30,00, sobram R$ 6,00 de troco. | bncc=EF03MA24 | emoji=📓
+? Um ingresso de teatro custa R$ 15,00 e a pipoca custa R$ 7,00. Clara comprou 2 ingressos e 1 pipoca. Pagou com R$ 50,00. Quanto recebeu de troco? | R$ 28,00 | *R$ 13,00 | R$ 21,00 | 2 ingressos (R$ 30,00) + 1 pipoca (R$ 7,00) = R$ 37,00. De R$ 50,00 sobram R$ 13,00. | bncc=EF03MA24 | emoji=🎟️
+? Tabela: 1 kg de tomate = R$ 7,00; 1 kg de cenoura = R$ 5,00; 1 alface = R$ 3,00. Papai comprou 1 kg de cada item e pagou com R$ 20,00. Qual foi o troco? | R$ 15,00 | R$ 3,00 | *R$ 5,00 | 7 + 5 + 3 = 15 reais. De R$ 20,00 sobram R$ 5,00 de troco. | bncc=EF03MA24 | emoji=🍅
+? Bia pagou um brinquedo de 26 reais com uma nota de 50 reais e recebeu 3 notas de troco. Quais notas ela recebeu? | *1 nota de 20 e 2 de 2 | 2 notas de 10 e 1 de 5 | 1 nota de 20 e 2 de 5 | 50 - 26 = 24 reais. Com 3 notas, ela recebeu 1 de 20 e 2 de 2 reais (20 + 2 + 2 = 24). Resposta certa: 1 nota de 20 e 2 de 2. | bncc=EF03MA24 | emoji=💵
+? Tabela: 1 sorvete = R$ 6,00; 1 picolé = R$ 4,00. Tiago comprou 2 sorvetes e 2 picolés. Pagou com R$ 20,00. Quanto recebeu de troco? | R$ 10,00 | *R$ 0,00 (não houve troco) | R$ 2,00 | 2 sorvetes (R$ 12,00) + 2 picolés (R$ 8,00) = R$ 20,00. O valor deu exato, sem troco. Resposta certa: R$ 0,00 (não houve troco). | bncc=EF03MA24 | emoji=🍦
+? Na papelaria, a cola custa R$ 4,00 e a tesoura custa R$ 8,00. Sofia comprou 2 colas e 1 tesoura. Pagou com R$ 20,00. Quanto recebeu de troco? | R$ 8,00 | R$ 16,00 | *R$ 4,00 | 2 colas (R$ 8,00) + 1 tesoura (R$ 8,00) = R$ 16,00. O troco para R$ 20,00 é R$ 4,00. | bncc=EF03MA24 | emoji=✂️
+? Tabela: 1 bolo = R$ 14,00; 1 suco = R$ 6,00; 1 café = R$ 4,00. Vovô comprou 1 bolo e 2 cafés. Pagou com R$ 25,00. Qual foi o troco? | *R$ 3,00 | R$ 7,00 | R$ 22,00 | 1 bolo (R$ 14,00) + 2 cafés (R$ 8,00) = R$ 22,00. De R$ 25,00 sobram R$ 3,00. | bncc=EF03MA24 | emoji=🍰
+? Pedro comprou um par de meias de R$ 9,00 e uma camisa de R$ 24,00. Pagou com uma nota de R$ 50,00. Quanto recebeu de troco? | R$ 27,00 | *R$ 17,00 | R$ 33,00 | 9 + 24 = 33 reais. Pagando com R$ 50,00, o troco é 50 - 33 = 17 reais. Resposta certa: R$ 17,00. | bncc=EF03MA24 | emoji=🧦
+? Tabela: 1 tapioca = R$ 7,00; 1 vitamina = R$ 6,00. Lucas comprou 1 tapioca e 2 vitaminas. Pagou com R$ 20,00. Quanto sobrou de troco? | R$ 7,00 | R$ 19,00 | *R$ 1,00 | 1 tapioca (R$ 7,00) + 2 vitaminas (R$ 12,00) = R$ 19,00. O troco para R$ 20,00 é R$ 1,00. | bncc=EF03MA24 | emoji=🥤
+? Dona Lúcia gastou 37 reais na farmácia e pagou com uma nota de 50 reais. Quanto ela recebeu de troco? | *13 reais | 23 reais | 27 reais | 50 menos 37 é igual a 13 reais de troco. | bncc=EF03MA24 | emoji=💊
+? Caio comprou um gibizinho de R$ 8,00 e um álbum de R$ 15,00. Pagou com R$ 30,00. Qual foi o troco? | R$ 17,00 | *R$ 7,00 | R$ 23,00 | 8 + 15 = 23 reais. De R$ 30,00 sobram R$ 7,00 de troco. | bncc=EF03MA24 | emoji=📖

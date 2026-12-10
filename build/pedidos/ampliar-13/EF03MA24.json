@@ -1,0 +1,368 @@
+[
+  {
+    "id": 1,
+    "conta": "20 - 14",
+    "resposta": 6,
+    "emoji": "🪙",
+    "enunciado": "Bia comprou um livro de 14 reais e pagou com uma nota de 20 reais. Quanto recebeu de troco?",
+    "fraseFinal": "Bia recebeu 6 reais de troco."
+  },
+  {
+    "id": 2,
+    "conta": "50 - 28",
+    "resposta": 22,
+    "emoji": "🪙",
+    "enunciado": "Papai gastou 28 reais na padaria e pagou com uma nota de 50 reais. Qual foi o troco?",
+    "fraseFinal": "O troco foi de 22 reais."
+  },
+  {
+    "id": 3,
+    "conta": "100 - 63",
+    "resposta": 37,
+    "emoji": "🪙",
+    "enunciado": "Mamãe comprou uma bolsa de 63 reais e pagou com uma nota de 100 reais. Quanto recebeu de troco?",
+    "fraseFinal": "Mamãe recebeu 37 reais de troco."
+  },
+  {
+    "id": 4,
+    "conta": "20 - 11",
+    "resposta": 9,
+    "emoji": "🪙",
+    "enunciado": "Lucas comprou um lanche de 11 reais e pagou com 20 reais. Quanto recebeu de troco?",
+    "fraseFinal": "Lucas recebeu 9 reais de troco."
+  },
+  {
+    "id": 5,
+    "conta": "50 - 34",
+    "resposta": 16,
+    "emoji": "🪙",
+    "enunciado": "Vovó gastou 34 reais na feira e pagou com uma nota de 50 reais. Quanto sobrou de troco?",
+    "fraseFinal": "Sobraram 16 reais de troco."
+  },
+  {
+    "id": 6,
+    "conta": "100 - 45",
+    "resposta": 55,
+    "emoji": "🪙",
+    "enunciado": "Tio Pedro comprou um jogo de 45 reais e pagou com 100 reais. Qual foi o troco?",
+    "fraseFinal": "O troco foi de 55 reais."
+  },
+  {
+    "id": 7,
+    "conta": "10 - 6",
+    "resposta": 4,
+    "emoji": "🪙",
+    "enunciado": "Ana comprou um suco de 6 reais e pagou com uma nota de 10 reais. Quanto recebeu de troco?",
+    "fraseFinal": "Ana recebeu 4 reais de troco."
+  },
+  {
+    "id": 8,
+    "conta": "20 - 17",
+    "resposta": 3,
+    "emoji": "🪙",
+    "enunciado": "Caio comprou um estojo de 17 reais e pagou com 20 reais. Quanto recebeu de troco?",
+    "fraseFinal": "Caio recebeu 3 reais de troco."
+  },
+  {
+    "id": 9,
+    "conta": "50 - 19",
+    "resposta": 31,
+    "emoji": "🪙",
+    "enunciado": "Sofia comprou uma mochila por 19 reais e pagou com uma nota de 50 reais. Qual foi o troco?",
+    "fraseFinal": "O troco foi de 31 reais."
+  },
+  {
+    "id": 10,
+    "conta": "100 - 78",
+    "resposta": 22,
+    "emoji": "🪙",
+    "enunciado": "Dona Clara pagou uma compra de 78 reais com uma nota de 100 reais. Quanto recebeu de troco?",
+    "fraseFinal": "Ela recebeu 22 reais de troco."
+  },
+  {
+    "id": 11,
+    "conta": "15 + 12",
+    "resposta": 27,
+    "emoji": "🛍️",
+    "enunciado": "Davi comprou uma camiseta de 15 reais e um boné de 12 reais. Quanto ele gastou ao todo?",
+    "fraseFinal": "Davi gastou 27 reais ao todo."
+  },
+  {
+    "id": 12,
+    "conta": "18 + 14",
+    "resposta": 32,
+    "emoji": "🛍️",
+    "enunciado": "Bia comprou uma boneca de 18 reais e uma bola de 14 reais. Qual foi o valor total?",
+    "fraseFinal": "O valor total foi de 32 reais."
+  },
+  {
+    "id": 13,
+    "conta": "25 + 19",
+    "resposta": 44,
+    "emoji": "🛍️",
+    "enunciado": "Pedro comprou um carrinho de 25 reais e um jogo de 19 reais. Quanto pagou pelos dois?",
+    "fraseFinal": "Pedro pagou 44 reais pelos dois."
+  },
+  {
+    "id": 14,
+    "conta": "32 + 16",
+    "resposta": 48,
+    "emoji": "🛍️",
+    "enunciado": "Mamãe gastou 32 reais no mercado e 16 reais na farmácia. Quanto ela gastou ao todo?",
+    "fraseFinal": "Mamãe gastou 48 reais ao todo."
+  },
+  {
+    "id": 15,
+    "conta": "50 - 41",
+    "resposta": 9,
+    "emoji": "🪙",
+    "enunciado": "Lia pagou uma compra de 41 reais usando uma nota de 50 reais. Quanto recebeu de troco?",
+    "fraseFinal": "Lia recebeu 9 reais de troco."
+  },
+  {
+    "id": 16,
+    "conta": "100 - 82",
+    "resposta": 18,
+    "emoji": "🪙",
+    "enunciado": "Papai comprou um casaco de 82 reais e pagou com uma nota de 100 reais. Qual foi o troco?",
+    "fraseFinal": "O troco foi de 18 reais."
+  },
+  {
+    "id": 17,
+    "enunciado": "Na padaria, o pão custa R$ 2,00 e o suco custa R$ 5,00. Rui comprou 2 pães e 1 suco. Pagou com R$ 10,00. Quanto recebeu de troco?",
+    "opcoes": [
+      "R$ 1,00",
+      "R$ 3,00",
+      "R$ 9,00"
+    ],
+    "correta": 0,
+    "explicacao": "2 pães custam R$ 4,00, mais R$ 5,00 do suco dá R$ 9,00. De R$ 10,00 sobra R$ 1,00.",
+    "bncc": "EF03MA24",
+    "emoji": "🥐",
+    "tiposErradas": [
+      "perto",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Tabela: 1 pastel = R$ 6,00; 1 caldo de cana = R$ 4,00. Ana comprou 2 pastéis e 1 caldo de cana. Pagou com R$ 20,00. Qual foi o troco?",
+    "opcoes": [
+      "R$ 10,00",
+      "R$ 4,00",
+      "R$ 16,00"
+    ],
+    "correta": 1,
+    "explicacao": "2 pastéis (R$ 12,00) + 1 caldo (R$ 4,00) = R$ 16,00. O troco para R$ 20,00 é R$ 4,00.",
+    "bncc": "EF03MA24",
+    "emoji": "🥟",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Na quitanda, o quilo da banana custa R$ 5,00 e a manga custa R$ 3,00. Vovó comprou 2 kg de banana e 2 mangas. Quanto gastou?",
+    "opcoes": [
+      "R$ 8,00",
+      "R$ 13,00",
+      "R$ 16,00"
+    ],
+    "correta": 2,
+    "explicacao": "2 kg de banana custam R$ 10,00 e 2 mangas custam R$ 6,00. Ao todo são R$ 16,00.",
+    "bncc": "EF03MA24",
+    "emoji": "🍌",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Tabela: 1 caderno = R$ 12,00; 1 caixa de lápis = R$ 9,00; 1 borracha = R$ 3,00. Leo comprou os três e pagou com R$ 30,00. Quanto sobrou?",
+    "opcoes": [
+      "R$ 6,00",
+      "R$ 24,00",
+      "R$ 9,00"
+    ],
+    "correta": 0,
+    "explicacao": "12 + 9 + 3 = 24 reais. Pagando com R$ 30,00, sobram R$ 6,00 de troco.",
+    "bncc": "EF03MA24",
+    "emoji": "📓",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Um ingresso de teatro custa R$ 15,00 e a pipoca custa R$ 7,00. Clara comprou 2 ingressos e 1 pipoca. Pagou com R$ 50,00. Quanto recebeu de troco?",
+    "opcoes": [
+      "R$ 28,00",
+      "R$ 13,00",
+      "R$ 21,00"
+    ],
+    "correta": 1,
+    "explicacao": "2 ingressos (R$ 30,00) + 1 pipoca (R$ 7,00) = R$ 37,00. De R$ 50,00 sobram R$ 13,00.",
+    "bncc": "EF03MA24",
+    "emoji": "🎟️",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "subtraiu_ao_contrario"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Tabela: 1 kg de tomate = R$ 7,00; 1 kg de cenoura = R$ 5,00; 1 alface = R$ 3,00. Papai comprou 1 kg de cada item e pagou com R$ 20,00. Qual foi o troco?",
+    "opcoes": [
+      "R$ 15,00",
+      "R$ 3,00",
+      "R$ 5,00"
+    ],
+    "correta": 2,
+    "explicacao": "7 + 5 + 3 = 15 reais. De R$ 20,00 sobram R$ 5,00 de troco.",
+    "bncc": "EF03MA24",
+    "emoji": "🍅",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Bia pagou um brinquedo de 26 reais com uma nota de 50 reais e recebeu 3 notas de troco. Quais notas ela recebeu?",
+    "opcoes": [
+      "1 nota de 20 e 2 de 2",
+      "2 notas de 10 e 1 de 5",
+      "1 nota de 20 e 2 de 5"
+    ],
+    "correta": 0,
+    "explicacao": "50 - 26 = 24 reais. Com 3 notas, ela recebeu 1 de 20 e 2 de 2 reais (20 + 2 + 2 = 24). Resposta certa: 1 nota de 20 e 2 de 2.",
+    "bncc": "EF03MA24",
+    "emoji": "💵",
+    "tiposErradas": [
+      "um_a_mais",
+      "perto"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Tabela: 1 sorvete = R$ 6,00; 1 picolé = R$ 4,00. Tiago comprou 2 sorvetes e 2 picolés. Pagou com R$ 20,00. Quanto recebeu de troco?",
+    "opcoes": [
+      "R$ 10,00",
+      "R$ 0,00 (não houve troco)",
+      "R$ 2,00"
+    ],
+    "correta": 1,
+    "explicacao": "2 sorvetes (R$ 12,00) + 2 picolés (R$ 8,00) = R$ 20,00. O valor deu exato, sem troco. Resposta certa: R$ 0,00 (não houve troco).",
+    "bncc": "EF03MA24",
+    "emoji": "🍦",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Na papelaria, a cola custa R$ 4,00 e a tesoura custa R$ 8,00. Sofia comprou 2 colas e 1 tesoura. Pagou com R$ 20,00. Quanto recebeu de troco?",
+    "opcoes": [
+      "R$ 8,00",
+      "R$ 16,00",
+      "R$ 4,00"
+    ],
+    "correta": 2,
+    "explicacao": "2 colas (R$ 8,00) + 1 tesoura (R$ 8,00) = R$ 16,00. O troco para R$ 20,00 é R$ 4,00.",
+    "bncc": "EF03MA24",
+    "emoji": "✂️",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 26,
+    "enunciado": "Tabela: 1 bolo = R$ 14,00; 1 suco = R$ 6,00; 1 café = R$ 4,00. Vovô comprou 1 bolo e 2 cafés. Pagou com R$ 25,00. Qual foi o troco?",
+    "opcoes": [
+      "R$ 3,00",
+      "R$ 7,00",
+      "R$ 22,00"
+    ],
+    "correta": 0,
+    "explicacao": "1 bolo (R$ 14,00) + 2 cafés (R$ 8,00) = R$ 22,00. De R$ 25,00 sobram R$ 3,00.",
+    "bncc": "EF03MA24",
+    "emoji": "🍰",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 27,
+    "enunciado": "Pedro comprou um par de meias de R$ 9,00 e uma camisa de R$ 24,00. Pagou com uma nota de R$ 50,00. Quanto recebeu de troco?",
+    "opcoes": [
+      "R$ 27,00",
+      "R$ 17,00",
+      "R$ 33,00"
+    ],
+    "correta": 1,
+    "explicacao": "9 + 24 = 33 reais. Pagando com R$ 50,00, o troco é 50 - 33 = 17 reais. Resposta certa: R$ 17,00.",
+    "bncc": "EF03MA24",
+    "emoji": "🧦",
+    "tiposErradas": [
+      "subtraiu_ao_contrario",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 28,
+    "enunciado": "Tabela: 1 tapioca = R$ 7,00; 1 vitamina = R$ 6,00. Lucas comprou 1 tapioca e 2 vitaminas. Pagou com R$ 20,00. Quanto sobrou de troco?",
+    "opcoes": [
+      "R$ 7,00",
+      "R$ 19,00",
+      "R$ 1,00"
+    ],
+    "correta": 2,
+    "explicacao": "1 tapioca (R$ 7,00) + 2 vitaminas (R$ 12,00) = R$ 19,00. O troco para R$ 20,00 é R$ 1,00.",
+    "bncc": "EF03MA24",
+    "emoji": "🥤",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 29,
+    "enunciado": "Dona Lúcia gastou 37 reais na farmácia e pagou com uma nota de 50 reais. Quanto ela recebeu de troco?",
+    "opcoes": [
+      "13 reais",
+      "23 reais",
+      "27 reais"
+    ],
+    "correta": 0,
+    "explicacao": "50 menos 37 é igual a 13 reais de troco.",
+    "bncc": "EF03MA24",
+    "emoji": "💊",
+    "tiposErradas": [
+      "dez_a_mais",
+      "subtraiu_ao_contrario"
+    ]
+  },
+  {
+    "id": 30,
+    "enunciado": "Caio comprou um gibizinho de R$ 8,00 e um álbum de R$ 15,00. Pagou com R$ 30,00. Qual foi o troco?",
+    "opcoes": [
+      "R$ 17,00",
+      "R$ 7,00",
+      "R$ 23,00"
+    ],
+    "correta": 1,
+    "explicacao": "8 + 15 = 23 reais. De R$ 30,00 sobram R$ 7,00 de troco.",
+    "bncc": "EF03MA24",
+    "emoji": "📖",
+    "tiposErradas": [
+      "dez_a_mais",
+      "trocou_ideia"
+    ]
+  }
+]

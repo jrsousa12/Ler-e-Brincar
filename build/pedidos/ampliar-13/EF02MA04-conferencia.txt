@@ -1,0 +1,94 @@
+Corrija só estas questões, sem mudar as outras, e mande o lote inteiro de novo, em JSON, no mesmo formato:
+
+Questão 1:
+  - a errada 83 está longe demais da certa 38
+
+Questão 2:
+  - a explicação deve dizer a resposta certa (6 dezenas e 4 unidades)
+
+Questão 3:
+  - a errada 94 está longe demais da certa 49
+
+Questão 5:
+  - a errada 15 está longe demais da certa 51
+
+Questão 6:
+  - a errada 7 está longe demais da certa 70
+  - a errada 20 está longe demais da certa 70
+
+Questão 10:
+  - a errada 40 está longe demais da certa 9
+
+Questão 12:
+  - a errada 24 está longe demais da certa 60
+
+Questão 13:
+  - a explicação deve dizer a resposta certa (90 + 5)
+
+Questão 14:
+  - a errada 14 está longe demais da certa 40
+  - a errada 4 está longe demais da certa 40
+
+Questão 15:
+  - a explicação deve dizer a resposta certa (6 amarrados)
+
+Questão 16:
+  - a errada 29 está longe demais da certa 92
+
+Questão 19:
+  - a errada 84 está longe demais da certa 48
+
+Questão 20:
+  - a errada 75 está longe demais da certa 48
+
+Questão 21:
+  - a errada 41 está longe demais da certa 14
+
+Questão 24:
+  - a errada 23 está longe demais da certa 63
+
+Questão 26:
+  - a errada 25 está longe demais da certa 52
+
+Questão 29:
+  - a errada 5 está longe demais da certa 50
+  - a errada 80 está longe demais da certa 50
+
+Questão 30:
+  - a explicação deve dizer a resposta certa (40 + 1)
+
+Questão 31:
+  - a errada 9 está longe demais da certa 90
+  - a errada 19 está longe demais da certa 90
+
+Questão 32:
+  - a errada 72 está longe demais da certa 27
+
+Questão 34:
+  - a errada 18 está longe demais da certa 88
+
+Questão 37:
+  - a errada 18 está longe demais da certa 81
+
+Questão 38:
+  - a errada 30 está longe demais da certa 3
+
+Questão 39:
+  - a errada 62 está longe demais da certa 26
+
+Questão 44:
+  - a errada 42 está longe demais da certa 24
+
+Questão 45:
+  - a errada 3 está longe demais da certa 30
+  - a errada 13 está longe demais da certa 30
+
+Questão 46:
+  - a errada 17 está longe demais da certa 71
+
+Questão 47:
+  - a errada 22 está longe demais da certa 82
+
+Questão 48:
+  - a errada 2 está longe demais da certa 20
+  - a errada 90 está longe demais da certa 20

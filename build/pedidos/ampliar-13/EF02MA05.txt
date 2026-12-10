@@ -1,0 +1,47 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-13/EF02MA05.json por build/importar-mat.js (46 itens)
+7 + 5 | 🍎 | Bia tinha 7 maçãs e ganhou mais 5 da vovó. Com quantas maçãs ficou? | Bia ficou com 12 maçãs.
+8 + 4 | 🎈 | Lucas encheu 8 balões azuis e 4 balões amarelos. Quantos balões encheu? | Lucas encheu 12 balões.
+9 + 4 | 🐶 | No abrigo havia 9 cachorros e chegaram mais 4. Quantos cachorros há agora? | Há 13 cachorros agora.
+7 + 6 | 🖍️ | Pedro tem 7 lápis na mesa e 6 no estojo. Quantos lápis ele tem ao todo? | Pedro tem 13 lápis ao todo.
+8 + 8 | 🍓 | Ana comeu 8 morangos de manhã e 8 à tarde. Quantos morangos ela comeu? | Ana comeu 16 morangos.
+9 + 7 | ⚽ | Na caixa havia 9 bolas grandes e 7 pequenas. Quantas bolas há na caixa? | Há 16 bolas na caixa.
+9 + 8 | 📚 | Lia leu 9 páginas ontem e 8 páginas hoje. Quantas páginas ela leu? | Lia leu 17 páginas.
+8 + 9 | 🍪 | Mamãe assou 8 biscoitos de coco e 9 de aveia. Quantos biscoitos assou? | Mamãe assou 17 biscoitos.
+9 + 10 | 🃏 | Caio tinha 9 figurinhas e ganhou um pacote com 10. Quantas tem agora? | Caio tem 19 figurinhas.
+11 + 8 | 🐟 | No lago havia 11 peixes e nasceram mais 8. Quantos peixes há no lago? | Há 19 peixes no lago.
+12 + 7 | 🌼 | No jardim abriram 12 flores amarelas e 7 brancas. Quantas flores abriram? | Abriram 19 flores.
+13 + 7 | 🧩 | Davi encaixou 13 peças do quebra-cabeça e depois mais 7. Quantas encaixou? | Davi encaixou 20 peças.
+14 + 6 | 🐦 | Havia 14 passarinhos na árvore e pousaram mais 6. Quantos ficaram? | Ficaram 20 passarinhos.
+15 + 5 | 🍬 | Sofia tinha 15 balas e ganhou mais 5 da tia. Com quantas balas ficou? | Sofia ficou com 20 balas.
+6 + 8 | 🚗 | Rui guardou 6 carrinhos na caixa e 8 na prateleira. Quantos carrinhos são? | São 14 carrinhos.
+7 + 7 | 🧁 | Na bandeja há 7 bolinhos de chocolate e 7 de limão. Quantos bolinhos são? | São 14 bolinhos.
+5 + 8 | 🦋 | Bia viu 5 borboletas azuis e 8 amarelas no parque. Quantas borboletas viu? | Bia viu 13 borboletas.
+6 + 5 | 🍌 | Na fruteira havia 6 bananas e mamãe colocou mais 5. Quantas bananas há? | Há 11 bananas na fruteira.
+8 + 3 | 🐱 | Na fazenda há 8 gatos grandes e 3 filhotes. Quantos gatos há ao todo? | Há 11 gatos ao todo.
+11 - 5 | 🍎 | Havia 11 maçãs na cesta e comemos 5 no lanche. Quantas maçãs sobraram? | Sobraram 6 maçãs.
+11 - 7 | 🎈 | Pedro segurava 11 balões e 7 voaram para o céu. Quantos balões ficaram? | Ficaram 4 balões.
+12 - 6 | 🥚 | Na caixa havia 12 ovos e mamãe usou 6 para fazer um bolo. Quantos sobraram? | Sobraram 6 ovos.
+12 - 8 | 🍪 | No pote havia 12 biscoitos e as crianças comeram 8. Quantos biscoitos ficaram? | Ficaram 4 biscoitos.
+13 - 5 | 🐦 | Estavam 13 passarinhos no fio e 5 voaram embora. Quantos ficaram no fio? | Ficaram 8 passarinhos.
+13 - 8 | 🖍️ | Ana tinha 13 giz de cera e emprestou 8 para o colega. Com quantos ficou? | Ana ficou com 5 giz de cera.
+14 - 6 | 🍓 | Havia 14 morangos no prato e Leo comeu 6. Quantos morangos restaram? | Restaram 8 morangos.
+14 - 9 | 🃏 | Caio tinha 14 cartas e deu 9 repetidas para o irmão. Com quantas ficou? | Caio ficou com 5 cartas.
+15 - 9 | 🍬 | Bia ganhou 15 balas e chupou 9 durante a semana. Quantas balas ainda tem? | Bia ainda tem 6 balas.
+16 - 8 | 📚 | Um livro tem 16 páginas e Davi já leu 8. Quantas páginas faltam para acabar? | Faltam 8 páginas.
+16 - 9 | 🍊 | Vovô colheu 16 laranjas e usou 9 para fazer suco. Quantas laranjas sobraram? | Sobraram 7 laranjas.
+17 - 8 | 🚗 | No estacionamento havia 17 carros e saíram 8. Quantos carros ficaram? | Ficaram 9 carros.
+18 - 9 | 🧁 | Tia Nina fez 18 bolinhos e vendeu 9 na feira. Quantos bolinhos sobraram? | Sobraram 9 bolinhos.
+19 - 9 | 🐟 | No aquário havia 19 peixinhos e 9 foram para outro tanque. Quantos ficaram? | Ficaram 10 peixinhos.
+19 - 7 | ✏️ | Lucas tinha 19 lápis e guardou 7 na gaveta. Quantos lápis ficaram fora? | Ficaram 12 lápis fora.
+20 - 6 | 🎈 | Na festa havia 20 balões e 6 estouraram. Quantos balões ficaram cheios? | Ficaram 14 balões cheios.
+20 - 9 | 🌼 | No vaso havia 20 flores e 9 murcharam. Quantas flores ainda estão bonitas? | Ainda estão bonitas 11 flores.
+20 - 11 | 🧩 | O jogo tem 20 peças e Sofia já achou 11. Quantas peças ainda faltam achar? | Faltam achar 9 peças.
+18 - 7 | 🍌 | Na penca havia 18 bananas e a família comeu 7. Quantas bananas sobraram? | Sobraram 11 bananas.
+17 - 9 | 🐶 | Havia 17 cachorros no parque e 9 foram para casa. Quantos cachorros ficaram? | Ficaram 8 cachorros.
+15 - 6 | 🍓 | No pote havia 15 morangos e Rui comeu 6. Quantos morangos sobraram? | Sobraram 9 morangos.
+? 8 + ___ = 14. Qual número falta para completar a soma? | *6 | 4 | 7 | De 8 para chegar a 14 faltam 6, pois 8 + 6 = 14. | bncc=EF02MA05 | emoji=➕
+? ___ + 9 = 16. Qual número falta nesta conta? | 5 | *7 | 8 | 7 mais 9 é igual a 16. | bncc=EF02MA05 | emoji=➕
+? 15 - ___ = 8. Qual número foi tirado de 15? | 5 | 8 | *7 | 15 menos 7 é igual a 8. | bncc=EF02MA05 | emoji=➖
+? Qual conta tem o resultado igual a 14? | *9 + 5 | 8 + 5 | 9 + 6 | 9 + 5 é igual a 14. | bncc=EF02MA05 | emoji=🧮
+? Qual conta dá 9? | 16 - 8 | *17 - 8 | 15 - 7 | 17 menos 8 é igual a 9. Resposta certa: 17 - 8. | bncc=EF02MA05 | emoji=🧮
+? Para chegar a 20 saindo do 13, quanto falta? | 5 | 8 | *7 | 13 mais 7 é igual a 20. | bncc=EF02MA05 | emoji=🎯

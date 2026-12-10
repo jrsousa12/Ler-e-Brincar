@@ -1,0 +1,30 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-13/EF02MA20.json por build/importar-mat.js (29 itens)
+10 + 5 | 🪙 | Ana tem uma nota de 10 reais e uma nota de 5 reais. Quantos reais ela tem ao todo? | Ana tem 15 reais ao todo.
+20 + 10 | 🪙 | Pedro ganhou uma nota de 20 reais da mãe e uma de 10 reais do pai. Quantos reais ganhou? | Pedro ganhou 30 reais.
+50 + 20 | 🪙 | Vovô guardou uma nota de 50 reais e uma de 20 reais na carteira. Quantos reais são? | São 70 reais na carteira.
+25 - 12 | 🪙 | Bia tinha 25 reais no cofrinho e gastou 12 reais num livro. Com quantos reais ficou? | Bia ficou com 13 reais.
+30 - 14 | 🪙 | Lucas levou 30 reais ao parque e gastou 14 reais no lanche. Quanto sobrou? | Sobraram 16 reais.
+45 - 20 | 🪙 | Sofia tinha 45 reais e comprou uma mochila de 20 reais. Com quantos reais ficou? | Sofia ficou com 25 reais.
+18 + 11 | 🪙 | Caio juntou 18 reais em moedas e ganhou mais 11 reais. Quantos reais tem agora? | Caio tem 29 reais agora.
+34 + 15 | 🪙 | Mamãe tinha 34 reais na bolsa e colocou mais 15 reais. Quantos reais ela tem agora? | Mamãe tem 49 reais.
+50 - 23 | 🪙 | Rui tinha 50 reais e pagou 23 reais por uma bola. Com quantos reais Rui ficou? | Rui ficou com 27 reais.
+40 - 15 | 🪙 | Um jogo custa 40 reais e Lia já juntou 15 reais. Quantos reais ainda faltam? | Ainda faltam 25 reais.
+22 + 18 | 🪙 | Davi economizou 22 reais num mês e 18 reais no outro. Quantos reais economizou? | Davi economizou 40 reais.
+60 - 25 | 🪙 | Papai tinha 60 reais e gastou 25 reais no mercado. Com quantos reais ele ficou? | Papai ficou com 35 reais.
+35 + 25 | 🪙 | Tia Bia tinha 35 reais e recebeu 25 reais de um trabalho. Quantos reais ela tem agora? | Tia Bia tem 60 reais.
+80 - 35 | 🪙 | Vovó levou 80 reais à feira e gastou 35 reais. Com quantos reais voltou para casa? | Vovó voltou com 45 reais.
+100 - 40 | 🪙 | Tio Leo tinha 100 reais e comprou uma camisa de 40 reais. Com quantos reais ficou? | Tio Leo ficou com 60 reais.
+7 x 2 | 🪙 | Nina juntou 7 notas de 2 reais no cofre. Quantos reais ela juntou ao todo? | Nina juntou 14 reais ao todo.
+6 x 5 | 🪙 | Pedro guardou 6 notas de 5 reais na carteira. Quantos reais Pedro tem? | Pedro tem 30 reais.
+4 x 10 | 🪙 | Ana ganhou 4 notas de 10 reais de aniversário. Quantos reais ela ganhou? | Ana ganhou 40 reais.
+3 x 20 | 🪙 | Papai tirou 3 notas de 20 reais no banco. Quantos reais ele tirou ao todo? | Papai tirou 60 reais ao todo.
+8 x 1 | 🪙 | Lucas achou 8 moedas de 1 real na gaveta. Quantos reais ele achou? | Lucas achou 8 reais.
+? Quantas notas de 10 reais são necessárias para formar 50 reais? | *5 notas | 10 notas | 4 notas | Contando de 10 em 10, 5 notas de 10 reais formam 50 reais. | bncc=EF02MA20 | emoji=💵
+? Bia tem 2 notas de 20 reais e 3 moedas de 1 real. Quantos reais ela tem ao todo? | 23 reais | *43 reais | 53 reais | 2 notas de 20 reais valem 40 reais, mais 3 moedas de 1 real dão 43 reais. | bncc=EF02MA20 | emoji=🪙
+? Qual conjunto de notas forma exatamente 45 reais? | 2 notas de 20 e 1 de 10 | 1 nota de 20 e 2 de 10 | *2 notas de 20 e 1 de 5 | 20 + 20 + 5 = 45 reais. Resposta certa: 2 notas de 20 e 1 de 5. | bncc=EF02MA20 | emoji=💵
+? Quantas moedas de 50 centavos formam 1 real? | *2 moedas | 5 moedas | 10 moedas | 50 centavos mais 50 centavos formam 100 centavos, que é 1 real. Resposta certa: 2 moedas. | bncc=EF02MA20 | emoji=🪙
+? Qual valor é o MAIOR: R$ 64,00, R$ 46,00 ou R$ 59,00? | R$ 46,00 | *R$ 64,00 | R$ 59,00 | R$ 64,00 é o maior valor porque tem 6 dezenas. | bncc=EF02MA20 | emoji=💰
+? Qual é a ordem do menor para o maior valor: R$ 82,00, R$ 37,00 e R$ 55,00? | R$ 55,00, R$ 37,00 e R$ 82,00 | R$ 82,00, R$ 55,00 e R$ 37,00 | *R$ 37,00, R$ 55,00 e R$ 82,00 | Do menor para o maior valor temos: R$ 37,00, R$ 55,00 e R$ 82,00. | bncc=EF02MA20 | emoji=📊
+? Caio tem 1 nota de 50 reais, 1 nota de 10 reais e 1 nota de 2 reais. Quantos reais ele tem? | *62 reais | 52 reais | 72 reais | 50 + 10 + 2 = 62 reais. | bncc=EF02MA20 | emoji=💵
+? Quantas notas de 5 reais podemos trocar por uma nota de 10 reais? | 5 notas | *2 notas | 10 notas | Duas notas de 5 reais (5 + 5) valem 10 reais. Resposta certa: 2 notas. | bncc=EF02MA20 | emoji=💵
+? Sofia quer comprar uma boneca de R$ 38,00. Ela tem 1 nota de R$ 20,00 e 1 nota de R$ 10,00. Quanto falta? | R$ 18,00 | R$ 68,00 | *R$ 8,00 | 20 + 10 = 30 reais. Para 38 reais ainda faltam R$ 8,00. | bncc=EF02MA20 | emoji=🪆

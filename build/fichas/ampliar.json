@@ -299,7 +299,15 @@
         "EF03MA24",
         "EF02MA20"
       ],
-      "gravados": {}
+      "gravados": {
+        "EF03LP01": 30,
+        "EF02MA04": 49,
+        "EF03MA07": 47,
+        "EF02MA05": 46,
+        "EF03MA24": 30,
+        "EF02MA20": 29,
+        "EF02MA01": 49
+      }
     }
   ],
   "ondas": [

@@ -1,0 +1,835 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual número é formado por 3 dezenas e 8 unidades?",
+    "opcoes": [
+      "38",
+      "48",
+      "30"
+    ],
+    "correta": 0,
+    "explicacao": "3 dezenas valem 30 e 8 unidades valem 8, formando 38.",
+    "bncc": "EF02MA04",
+    "emoji": "🧮",
+    "tiposErradas": [
+      "dez_a_mais",
+      "perto"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Como podemos decompor o número 64 em dezenas e unidades?",
+    "opcoes": [
+      "4 dezenas e 6 unidades",
+      "6 dezenas e 4 unidades",
+      "60 dezenas e 4 unidades"
+    ],
+    "correta": 1,
+    "explicacao": "No número 64, o 6 está na dezena e o 4 na unidade. Resposta certa: 6 dezenas e 4 unidades.",
+    "bncc": "EF02MA04",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Quanto é 40 + 9?",
+    "opcoes": [
+      "59",
+      "40",
+      "49"
+    ],
+    "correta": 2,
+    "explicacao": "40 mais 9 é igual a 49.",
+    "bncc": "EF02MA04",
+    "emoji": "➕",
+    "tiposErradas": [
+      "dez_a_mais",
+      "perto"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Quantas dezenas inteiras há no número 80?",
+    "opcoes": [
+      "8 dezenas",
+      "80 dezenas",
+      "18 dezenas"
+    ],
+    "correta": 0,
+    "explicacao": "Como 1 dezena vale 10, em 80 há 8 dezenas.",
+    "bncc": "EF02MA04",
+    "emoji": "📦",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual número tem 5 dezenas e 1 unidade?",
+    "opcoes": [
+      "61",
+      "51",
+      "50"
+    ],
+    "correta": 1,
+    "explicacao": "5 dezenas (50) mais 1 unidade (1) formam 51.",
+    "bncc": "EF02MA04",
+    "emoji": "🧮",
+    "tiposErradas": [
+      "dez_a_mais",
+      "um_a_menos"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "No número 72, qual é o valor do algarismo 7?",
+    "opcoes": [
+      "72",
+      "60",
+      "70"
+    ],
+    "correta": 2,
+    "explicacao": "O algarismo 7 ocupa a casa das dezenas, então vale 70.",
+    "bncc": "EF02MA04",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_menos"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual soma representa o número 87?",
+    "opcoes": [
+      "80 + 7",
+      "70 + 8",
+      "8 + 7"
+    ],
+    "correta": 0,
+    "explicacao": "O número 87 é formado por 80 + 7.",
+    "bncc": "EF02MA04",
+    "emoji": "➕",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Quantas unidades valem 6 dezenas?",
+    "opcoes": [
+      "6 unidades",
+      "60 unidades",
+      "16 unidades"
+    ],
+    "correta": 1,
+    "explicacao": "Se 1 dezena tem 10 unidades, 6 dezenas valem 60 unidades.",
+    "bncc": "EF02MA04",
+    "emoji": "🧮",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Qual número é formado por 2 dezenas e 3 unidades?",
+    "opcoes": [
+      "32",
+      "20",
+      "23"
+    ],
+    "correta": 2,
+    "explicacao": "2 dezenas (20) e 3 unidades formam 23.",
+    "bncc": "EF02MA04",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "perto"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "No número 49, qual algarismo ocupa a casa das unidades?",
+    "opcoes": [
+      "9",
+      "4",
+      "8"
+    ],
+    "correta": 0,
+    "explicacao": "Em 49, o 4 fica na dezena e o 9 fica na unidade.",
+    "bncc": "EF02MA04",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "trocou_ideia",
+      "um_a_menos"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Qual número é igual a 70 + 3?",
+    "opcoes": [
+      "37",
+      "73",
+      "70"
+    ],
+    "correta": 1,
+    "explicacao": "70 mais 3 forma o número 73.",
+    "bncc": "EF02MA04",
+    "emoji": "➕",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "perto"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Se juntarmos 4 dezenas com 2 dezenas, qual número formamos?",
+    "opcoes": [
+      "42",
+      "50",
+      "60"
+    ],
+    "correta": 2,
+    "explicacao": "4 dezenas mais 2 dezenas dão 6 dezenas, que é 60.",
+    "bncc": "EF02MA04",
+    "emoji": "🧮",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_menos"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Como decompomos o número 95?",
+    "opcoes": [
+      "90 + 5",
+      "50 + 9",
+      "9 + 5"
+    ],
+    "correta": 0,
+    "explicacao": "95 é formado por 9 dezenas (90) e 5 unidades. Resposta certa: 90 + 5.",
+    "bncc": "EF02MA04",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Qual número tem 4 dezenas e 0 unidades?",
+    "opcoes": [
+      "41",
+      "40",
+      "30"
+    ],
+    "correta": 1,
+    "explicacao": "4 dezenas inteiras sem unidades soltas formam 40.",
+    "bncc": "EF02MA04",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_menos"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Luana juntou 60 palitos em amarrados de 10. Quantos amarrados de 10 ela fez?",
+    "opcoes": [
+      "60 amarrados",
+      "16 amarrados",
+      "6 amarrados"
+    ],
+    "correta": 2,
+    "explicacao": "Em 60 palitos cabem 6 grupos de 10 palitos. Resposta certa: 6 amarrados.",
+    "bncc": "EF02MA04",
+    "emoji": "🥢",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Qual número é formado por 9 dezenas e 2 unidades?",
+    "opcoes": [
+      "92",
+      "93",
+      "90"
+    ],
+    "correta": 0,
+    "explicacao": "9 dezenas (90) mais 2 unidades formam 92.",
+    "bncc": "EF02MA04",
+    "emoji": "🧮",
+    "tiposErradas": [
+      "um_a_mais",
+      "perto"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Qual número completa a soma 50 + ___ = 56?",
+    "opcoes": [
+      "5",
+      "6",
+      "16"
+    ],
+    "correta": 1,
+    "explicacao": "Para formar 56 a partir de 50, faltam 6 unidades.",
+    "bncc": "EF02MA04",
+    "emoji": "➕",
+    "tiposErradas": [
+      "um_a_menos",
+      "dez_a_mais"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Quantas dezenas e unidades tem o número 37?",
+    "opcoes": [
+      "7 dezenas e 3 unidades",
+      "30 dezenas e 7 unidades",
+      "3 dezenas e 7 unidades"
+    ],
+    "correta": 2,
+    "explicacao": "O número 37 possui 3 dezenas e 7 unidades.",
+    "bncc": "EF02MA04",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual número equivale a 10 + 10 + 10 + 10 + 8?",
+    "opcoes": [
+      "48",
+      "47",
+      "58"
+    ],
+    "correta": 0,
+    "explicacao": "Quatro dezenas (40) mais 8 unidades formam 48.",
+    "bncc": "EF02MA04",
+    "emoji": "➕",
+    "tiposErradas": [
+      "um_a_menos",
+      "dez_a_mais"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Se tirarmos 3 dezenas do número 78, qual número sobra?",
+    "opcoes": [
+      "49",
+      "48",
+      "38"
+    ],
+    "correta": 1,
+    "explicacao": "78 menos 30 (3 dezenas) é igual a 48.",
+    "bncc": "EF02MA04",
+    "emoji": "➖",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_menos"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual número tem 1 dezena e 4 unidades?",
+    "opcoes": [
+      "24",
+      "10",
+      "14"
+    ],
+    "correta": 2,
+    "explicacao": "1 dezena (10) e 4 unidades formam 14.",
+    "bncc": "EF02MA04",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "dez_a_mais",
+      "perto"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Caio contou 73 botões. Quantos grupos de 10 botões ele consegue formar?",
+    "opcoes": [
+      "7 grupos",
+      "3 grupos",
+      "10 grupos"
+    ],
+    "correta": 0,
+    "explicacao": "73 tem 7 dezenas, então forma 7 grupos de 10 e sobram 3.",
+    "bncc": "EF02MA04",
+    "emoji": "🔘",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Qual número é formado por 80 + 6?",
+    "opcoes": [
+      "68",
+      "86",
+      "80"
+    ],
+    "correta": 1,
+    "explicacao": "80 mais 6 forma o número 86.",
+    "bncc": "EF02MA04",
+    "emoji": "➕",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "perto"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Se somarmos 2 dezenas ao número 43, qual número obtemos?",
+    "opcoes": [
+      "45",
+      "53",
+      "63"
+    ],
+    "correta": 2,
+    "explicacao": "43 mais 20 (2 dezenas) resulta em 63.",
+    "bncc": "EF02MA04",
+    "emoji": "➕",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_menos"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Na barraca há 3 pacotes de 10 balões e 4 balões soltos. Quantos balões há ao todo?",
+    "opcoes": [
+      "34",
+      "43",
+      "24"
+    ],
+    "correta": 0,
+    "explicacao": "3 pacotes de 10 dão 30, e 30 + 4 = 34 balões.",
+    "bncc": "EF02MA04",
+    "emoji": "🎈",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "dez_a_menos"
+    ]
+  },
+  {
+    "id": 26,
+    "enunciado": "A professora organizou 5 pilhas de 10 cadernos e 2 cadernos soltos. Quantos cadernos são?",
+    "opcoes": [
+      "51",
+      "52",
+      "62"
+    ],
+    "correta": 1,
+    "explicacao": "5 pilhas de 10 valem 50, e 50 + 2 = 52 cadernos.",
+    "bncc": "EF02MA04",
+    "emoji": "📓",
+    "tiposErradas": [
+      "um_a_menos",
+      "dez_a_mais"
+    ]
+  },
+  {
+    "id": 27,
+    "enunciado": "No jogo, Nina juntou 7 barras de 10 pontos e 9 cubinhos de 1 ponto. Quantos pontos ela fez?",
+    "opcoes": [
+      "97",
+      "69",
+      "79"
+    ],
+    "correta": 2,
+    "explicacao": "7 barras de 10 (70) mais 9 unidades dão 79 pontos.",
+    "bncc": "EF02MA04",
+    "emoji": "🎲",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "dez_a_menos"
+    ]
+  },
+  {
+    "id": 28,
+    "enunciado": "Qual número é composto por 6 dezenas e 9 unidades?",
+    "opcoes": [
+      "69",
+      "96",
+      "59"
+    ],
+    "correta": 0,
+    "explicacao": "6 dezenas (60) e 9 unidades formam 69.",
+    "bncc": "EF02MA04",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "dez_a_menos"
+    ]
+  },
+  {
+    "id": 29,
+    "enunciado": "No número 58, quanto vale o algarismo 5?",
+    "opcoes": [
+      "58",
+      "50",
+      "40"
+    ],
+    "correta": 1,
+    "explicacao": "O algarismo 5 está nas dezenas, por isso vale 50.",
+    "bncc": "EF02MA04",
+    "emoji": "🧮",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_menos"
+    ]
+  },
+  {
+    "id": 30,
+    "enunciado": "Qual decomposição está certa para o número 41?",
+    "opcoes": [
+      "10 + 4",
+      "4 + 1",
+      "40 + 1"
+    ],
+    "correta": 2,
+    "explicacao": "41 tem 4 dezenas (40) e 1 unidade (1). Resposta certa: 40 + 1.",
+    "bncc": "EF02MA04",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 31,
+    "enunciado": "Quantas unidades há ao todo em 9 dezenas?",
+    "opcoes": [
+      "90",
+      "91",
+      "80"
+    ],
+    "correta": 0,
+    "explicacao": "Uma dezena vale 10 unidades, então 9 dezenas são 90 unidades.",
+    "bncc": "EF02MA04",
+    "emoji": "🧮",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_menos"
+    ]
+  },
+  {
+    "id": 32,
+    "enunciado": "Qual número é formado por 20 + 7?",
+    "opcoes": [
+      "26",
+      "27",
+      "37"
+    ],
+    "correta": 1,
+    "explicacao": "20 mais 7 é igual a 27.",
+    "bncc": "EF02MA04",
+    "emoji": "➕",
+    "tiposErradas": [
+      "um_a_menos",
+      "dez_a_mais"
+    ]
+  },
+  {
+    "id": 33,
+    "enunciado": "Em uma caixa há 45 lápis. Quantos grupos de 10 lápis podemos formar?",
+    "opcoes": [
+      "5 grupos",
+      "45 grupos",
+      "4 grupos"
+    ],
+    "correta": 2,
+    "explicacao": "45 tem 4 dezenas, então formamos 4 grupos de 10 lápis.",
+    "bncc": "EF02MA04",
+    "emoji": "✏️",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  },
+  {
+    "id": 34,
+    "enunciado": "Qual número tem 8 dezenas e 8 unidades?",
+    "opcoes": [
+      "88",
+      "80",
+      "78"
+    ],
+    "correta": 0,
+    "explicacao": "8 dezenas (80) mais 8 unidades formam 88.",
+    "bncc": "EF02MA04",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "perto",
+      "dez_a_menos"
+    ]
+  },
+  {
+    "id": 35,
+    "enunciado": "Se tirarmos 1 dezena de 93, qual número fica?",
+    "opcoes": [
+      "92",
+      "83",
+      "73"
+    ],
+    "correta": 1,
+    "explicacao": "93 menos 10 (1 dezena) é igual a 83.",
+    "bncc": "EF02MA04",
+    "emoji": "➖",
+    "tiposErradas": [
+      "um_a_menos",
+      "dez_a_menos"
+    ]
+  },
+  {
+    "id": 36,
+    "enunciado": "Qual número completa 60 + ___ = 63?",
+    "opcoes": [
+      "6",
+      "13",
+      "3"
+    ],
+    "correta": 2,
+    "explicacao": "60 mais 3 unidades forma 63.",
+    "bncc": "EF02MA04",
+    "emoji": "➕",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ]
+  },
+  {
+    "id": 37,
+    "enunciado": "Lucas guardou 8 cartelas de 10 selos e 1 selo solto. Quantos selos ele tem?",
+    "opcoes": [
+      "81",
+      "80",
+      "91"
+    ],
+    "correta": 0,
+    "explicacao": "8 cartelas de 10 valem 80, mais 1 selo dão 81.",
+    "bncc": "EF02MA04",
+    "emoji": "🏷️",
+    "tiposErradas": [
+      "um_a_menos",
+      "dez_a_mais"
+    ]
+  },
+  {
+    "id": 38,
+    "enunciado": "No número 36, qual algarismo está na casa das dezenas?",
+    "opcoes": [
+      "6",
+      "3",
+      "4"
+    ],
+    "correta": 1,
+    "explicacao": "O algarismo 3 ocupa a casa das dezenas em 36.",
+    "bncc": "EF02MA04",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "trocou_ideia",
+      "um_a_mais"
+    ]
+  },
+  {
+    "id": 39,
+    "enunciado": "Qual número é igual a 10 + 10 + 6?",
+    "opcoes": [
+      "27",
+      "16",
+      "26"
+    ],
+    "correta": 2,
+    "explicacao": "Duas dezenas (20) mais 6 unidades formam 26.",
+    "bncc": "EF02MA04",
+    "emoji": "➕",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_menos"
+    ]
+  },
+  {
+    "id": 40,
+    "enunciado": "Como podemos escrever 74 em dezenas e unidades?",
+    "opcoes": [
+      "7 dezenas e 4 unidades",
+      "4 dezenas e 7 unidades",
+      "7 dezenas e 40 unidades"
+    ],
+    "correta": 0,
+    "explicacao": "O número 74 tem 7 dezenas e 4 unidades.",
+    "bncc": "EF02MA04",
+    "emoji": "🧮",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 41,
+    "enunciado": "Qual número é formado por 5 dezenas e 5 unidades?",
+    "opcoes": [
+      "50",
+      "55",
+      "65"
+    ],
+    "correta": 1,
+    "explicacao": "5 dezenas (50) mais 5 unidades formam 55.",
+    "bncc": "EF02MA04",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "perto",
+      "dez_a_mais"
+    ]
+  },
+  {
+    "id": 42,
+    "enunciado": "Se juntarmos 5 dezenas com 4 dezenas, qual número formamos?",
+    "opcoes": [
+      "54",
+      "45",
+      "90"
+    ],
+    "correta": 2,
+    "explicacao": "5 dezenas mais 4 dezenas são 9 dezenas, ou seja, 90.",
+    "bncc": "EF02MA04",
+    "emoji": "🧮",
+    "tiposErradas": [
+      "trocou_ideia",
+      "inverteu_algarismos"
+    ]
+  },
+  {
+    "id": 43,
+    "enunciado": "Qual número equivale a 90 + 8?",
+    "opcoes": [
+      "98",
+      "89",
+      "88"
+    ],
+    "correta": 0,
+    "explicacao": "90 mais 8 é igual a 98.",
+    "bncc": "EF02MA04",
+    "emoji": "➕",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "dez_a_menos"
+    ]
+  },
+  {
+    "id": 44,
+    "enunciado": "Vovó fez 2 bandejas com 10 biscoitos e colocou 4 biscoitos no prato. Quantos biscoitos são?",
+    "opcoes": [
+      "25",
+      "24",
+      "14"
+    ],
+    "correta": 1,
+    "explicacao": "2 bandejas de 10 dão 20, e 20 + 4 = 24 biscoitos.",
+    "bncc": "EF02MA04",
+    "emoji": "🍪",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_menos"
+    ]
+  },
+  {
+    "id": 45,
+    "enunciado": "Quantas unidades valem 3 dezenas?",
+    "opcoes": [
+      "31",
+      "20",
+      "30"
+    ],
+    "correta": 2,
+    "explicacao": "3 dezenas correspondem a 30 unidades.",
+    "bncc": "EF02MA04",
+    "emoji": "🧮",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_menos"
+    ]
+  },
+  {
+    "id": 46,
+    "enunciado": "Qual número tem 7 dezenas e 1 unidade?",
+    "opcoes": [
+      "71",
+      "70",
+      "81"
+    ],
+    "correta": 0,
+    "explicacao": "7 dezenas (70) e 1 unidade formam 71.",
+    "bncc": "EF02MA04",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "um_a_menos",
+      "dez_a_mais"
+    ]
+  },
+  {
+    "id": 47,
+    "enunciado": "Se somarmos 3 dezenas ao número 52, qual número encontramos?",
+    "opcoes": [
+      "55",
+      "82",
+      "72"
+    ],
+    "correta": 1,
+    "explicacao": "52 mais 30 (3 dezenas) é igual a 82.",
+    "bncc": "EF02MA04",
+    "emoji": "➕",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_menos"
+    ]
+  },
+  {
+    "id": 48,
+    "enunciado": "No número 29, qual é o valor do algarismo 2?",
+    "opcoes": [
+      "21",
+      "10",
+      "20"
+    ],
+    "correta": 2,
+    "explicacao": "Como o 2 está na casa das dezenas, ele vale 20.",
+    "bncc": "EF02MA04",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_menos"
+    ]
+  },
+  {
+    "id": 49,
+    "enunciado": "Bia tem 62 figurinhas e vai guardar em pacotes de 10. Quantos pacotes cheios ela fará?",
+    "opcoes": [
+      "6 pacotes",
+      "2 pacotes",
+      "10 pacotes"
+    ],
+    "correta": 0,
+    "explicacao": "62 tem 6 dezenas, então dá para fazer 6 pacotes de 10 figurinhas.",
+    "bncc": "EF02MA04",
+    "emoji": "🃏",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  }
+]
