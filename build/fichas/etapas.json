@@ -63,7 +63,8 @@
     "t_pontuacao": "testes/t_pontuacao.js",
     "t_dourado": "testes/t_dourado.js",
     "t_metade": "testes/t_metade.js",
-    "t_reta": "testes/t_reta.js"
+    "t_reta": "testes/t_reta.js",
+    "t_parimpar": "testes/t_parimpar.js"
   },
   "navegador": [
     "t_avisoerro",
@@ -93,7 +94,8 @@
     "t_pontuacao",
     "t_dourado",
     "t_metade",
-    "t_reta"
+    "t_reta",
+    "t_parimpar"
   ],
   "limite_linhas": 300,
   "mapa": {
@@ -450,7 +452,8 @@
       "t_pontuacao",
       "t_dourado",
       "t_metade",
-      "t_reta"
+      "t_reta",
+      "t_parimpar"
     ],
     "testes/t_rodada.js": [
       "t_rodada"
@@ -690,7 +693,8 @@
       "t_pontuacao",
       "t_dourado",
       "t_metade",
-      "t_reta"
+      "t_reta",
+      "t_parimpar"
     ],
     "js/telas/materias.js": [
       "t_materias",
@@ -708,7 +712,8 @@
       "t_pontuacao",
       "t_dourado",
       "t_metade",
-      "t_reta"
+      "t_reta",
+      "t_parimpar"
     ],
     "testes/t_materias.js": [
       "t_materias"
@@ -967,6 +972,21 @@
     ],
     "testes/t_reta.js": [
       "t_reta"
+    ],
+    "js/parimparregras.js": [
+      "t_parimpar"
+    ],
+    "js/telas/parimpar.js": [
+      "t_parimpar"
+    ],
+    "js/moldes/parimpar.js": [
+      "t_parimpar"
+    ],
+    "css/telas/parimpar.css": [
+      "t_parimpar"
+    ],
+    "testes/t_parimpar.js": [
+      "t_parimpar"
     ]
   }
 }

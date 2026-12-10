@@ -27,3 +27,4 @@
 - `node testes/t_dourado.js` (Material dourado: montar com placas, barras e cubinhos, 10 viram 1, ler os blocos; contas em `js/douradoregras.js`)
 - `node testes/t_metade.js` (Metade e terço: partes iguais, repartir entre amigos, que parte está pintada; contas em `js/metaderegras.js`, SVG em `js/metadedesenho.js`)
 - `node testes/t_reta.js` (Reta numérica: antes/depois, pulos de 1 e de 10 para frente e para trás, dica do erro, um arco por pulo; contas em `js/retaregras.js`)
+- `node testes/t_parimpar.js` (Par ou ímpar: formar pares tocando, pares prontos, só o número; rodada mistura par e ímpar; contas em `js/parimparregras.js`)

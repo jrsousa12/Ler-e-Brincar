@@ -89,6 +89,9 @@ LB.moldes.materias = `
         <button type="button" class="bloco-brincadeira mercado" @click="abrirReta">
           <span class="bloco-emoji" aria-hidden="true">🐸</span>Reta numérica<span v-if="concluidos['reta']" class="selo-feito">✓</span>
         </button>
+        <button type="button" class="bloco-brincadeira mercado" @click="abrirParimpar">
+          <span class="bloco-emoji" aria-hidden="true">🧦</span>Par ou ímpar<span v-if="concluidos['parimpar']" class="selo-feito">✓</span>
+        </button>
       </div>
     </div>
 

@@ -17,8 +17,6 @@ Decisões: menu **por matéria**; estilo **o atual, mais caprichado**; expansão
 
 ### Fase 14 — Novas brincadeiras e motivação (escolhido pelo dono em 09/12)
 Regra: uma etapa por conversa, na ordem; cada brincadeira nasce pelo `build/nova-brincadeira.js` (kit de rodada, `niveis`, `LB.materiaDe`, teste próprio). Modelo: Sonnet, salvo onde diz Opus.
-- **Matemática**:
-  8. Par ou ímpar: formar pares com objetos e ver se sobra um.
 - **Motivação** (Opus para planejar 9; os demais Sonnet):
   9. Mapa da jornada: trilha de casinhas que a capivara percorre conforme pratica (tela nova em Prêmios).
   10. Cuidar da capivara: estrelas viram frutas/roupinhas para a capivara (usa `js/capivara.js`).
