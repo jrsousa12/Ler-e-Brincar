@@ -321,8 +321,9 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `build/ajustar-mat-regras.js` | 103 | Regras do motor de ajuste de Matemática (build/ajustar-mat.js), sem ler nem gravar arquivos. |
 | `build/ajustar-mat.js` | 105 | Motor de ajuste de Matemática: acha opções fracas (certa no meio à mesma distância das erradas, |
 | `build/ajustar-regras.js` | 74 | Regras do motor de ajuste (build/ajustar-lp.js), sem ler nem gravar arquivos. |
-| `build/ampliar-dados.js` | 63 | Dados do motor build/ampliar.js: quantas questões cada tema tem, o registro das rodadas e a escolha dos temas. |
-| `build/ampliar.js` | 154 | Motor "ampliar os temas": soma 25 questões a cada tema (habilidade da BNCC), em rodadas de 6 temas, pedindo à outra IA. |
+| `build/ampliar-dados.js` | 78 | Dados do motor build/ampliar.js: quantas questões cada tema tem, o registro das rodadas e a escolha dos temas. |
+| `build/ampliar-repetidas.js` | 45 | Conferidor de repetidas do motor build/ampliar.js: tira da resposta da outra IA as questões iguais ou quase iguais |
+| `build/ampliar.js` | 197 | Motor "ampliar os temas": 1ª onda somou 25 questões a cada tema (habilidade da BNCC); as ondas seguintes levam cada tema |
 | `build/antes-depois-pagina.js` | 62 | Peças do motor antes/depois (build/antes-depois.js) que rodam dentro da página ou no navegador. |
 | `build/antes-depois.js` | 163 | Motor antes/depois (Etapa A, 27/11): prova que uma mudança no CSS não mudou nada na tela. |
 | `build/apagar-item.js` | 15 | Apaga itens inteiros de um banco de conteúdo pelo id (sem imprimir o conteúdo). |
@@ -371,7 +372,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_ajustar.js` | 108 | Teste guardado: motor de ajuste de Português (build/ajustar-lp.js, regras em build/ajustar-regras.js, |
 | `testes/t_ajustar_mat.js` | 62 | Teste guardado: ajuste de Matemática (build/ajustar-mat.js e build/ajustar-mat-regras.js). |
 | `testes/t_album.js` | 72 | Teste guardado: Álbum de figurinhas (Fase 14, etapa 11). Regras em js/album.js, tela js/telas/album.js. |
-| `testes/t_ampliar.js` | 94 | Teste guardado: motor de ampliação dos temas em rodadas (build/ampliar.js + build/ampliar-dados.js). |
+| `testes/t_ampliar.js` | 128 | Teste guardado: motor de ampliação dos temas em rodadas (build/ampliar.js + build/ampliar-dados.js). |
 | `testes/t_app.js` | 175 | Teste guardado: abre o app no navegador (Playwright) e confere as telas principais. |
 | `testes/t_avisoerro.js` | 40 | Teste guardado: aviso de erro com "Recomeçar" (js/avisoerro.js), no navegador. |
 | `testes/t_backup.js` | 46 | Teste guardado: cópia de segurança do progresso (js/backup.js). |

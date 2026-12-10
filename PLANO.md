@@ -19,6 +19,9 @@ Decisões: menu **por matéria**; estilo **o atual, mais caprichado**; expansão
 Regra: uma etapa por conversa, na ordem; cada brincadeira nasce pelo `build/nova-brincadeira.js` (kit de rodada, `niveis`, `LB.materiaDe`, teste próprio). Modelo: Sonnet, salvo onde diz Opus.
 - Todas as etapas feitas (ver `HISTORICO.md`); nada pendente.
 
+### Ampliação onda 2 (aprovada pelo dono em 10/12)
+- Levar cada tema até 100 questões: 35 temas, ~2.100 questões, 1 pedido de até 75 por tema, ~5 rodadas de 7 (`node build/ampliar.js`). Modelo: Sonnet por rodada.
+
 ### Depois (ideias, não aprovadas)
 - Ver se Pacotes de contas viram formato de LP após o teste em `NOTAS.md`.
 - Juntar com o app irmão "Estude com a Clau" (repositório Projeto-5-ano): **adiado pelo dono em 09/12**; não sugerir até ele pedir. Preparação feita: mapa em `FUSAO.md`.

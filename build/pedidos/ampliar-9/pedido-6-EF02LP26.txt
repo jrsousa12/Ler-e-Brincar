@@ -1,0 +1,95 @@
+Você vai criar 72 questões de leitura e interpretação de texto em português do Brasil
+para uma criança de 8 anos (BNCC, 2º ano do Ensino Fundamental).
+Tema do lote: ler e entender textos curtos de histórias, fábulas e poemas.
+Dificuldade: Misture: umas 29 questões fáceis (texto de 2 ou 3 frases curtas, resposta escrita no texto), umas 29 médias (3 ou 4 frases) e umas 14 um pouco mais difíceis (4 ou 5 frases, juntando duas informações).
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Cada questão é um objeto assim:
+
+[
+  {
+    "id": 1,
+    "textoBase": "Lia acordou cedo. Calçou as botas e pegou o guarda-chuva antes de sair.",
+    "enunciado": "Qual pista do texto mostra que estava chovendo?",
+    "opcoes": [
+      "Ela pegou o guarda-chuva.",
+      "Ela acordou bem cedo.",
+      "Ela saiu sem as botas."
+    ],
+    "correta": 0,
+    "explicacao": "Quem pega guarda-chuva espera chuva. Acordar cedo não tem a ver com o tempo.",
+    "tiposErradas": ["trecho", "contrario"]
+  }
+]
+
+- "id": número de 1 em diante.
+- "textoBase": texto curto (2 a 5 frases) que a criança lê. Pode faltar só se o enunciado já trouxer tudo.
+- "enunciado": a pergunta, curta e clara.
+- "opcoes": exatamente 3 opções.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira). Varie a posição.
+- "explicacao": 1 ou 2 frases simples dizendo por que a certa está certa.
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem (lista abaixo).
+
+## Regras da resposta certa
+
+- Curta: no máximo 45 letras no 2º ano e 60 no 3º ano.
+- Quando a pergunta fala em "pista" ou "segundo o texto", a certa usa palavras do próprio texto
+  (no máximo 1 palavra nova).
+- Só uma opção pode estar certa.
+
+## Regras das respostas erradas
+
+- Cada errada tem quase o mesmo tamanho da certa (nem muito menor, nem muito maior).
+- Mesmo jeito de frase da certa: se a certa começa com "Porque" ou "Para", as erradas também.
+- A errada nunca pode ser verdade pelo texto.
+- Nada de opção absurda que a criança descarta sem ler (lua, neve, dinossauro, foguete, mágica...).
+- As duas erradas de uma questão são de tipos DIFERENTES. Tipos aceitos:
+  - 2º e 3º ano:
+    - "trecho": outra informação verdadeira do texto, mas que não responde à pergunta.
+    - "contrario": diz o contrário do que o texto conta.
+    - "troca": troca o personagem, o objeto, o lugar ou o momento.
+    - "inventado": coisa possível no dia a dia, mas que o texto não conta.
+  - Só no 3º ano, também:
+    - "parcial": só uma parte da resposta, ou uma parte certa junto com uma errada.
+    - "exagero": generaliza ou exagera (sempre, nunca, todos, nenhum).
+
+## Cuidados de escrita
+
+- Português do Brasil, frases curtas, palavras do dia a dia de uma criança.
+- Não use o caractere "|" em nenhum lugar.
+- Nenhuma opção ou explicação pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Situações de casa, escola, família, bichos e brincadeiras; nada assustador ou triste demais.
+
+Atenção: todas as 72 questões são deste tema (BNCC EF02LP26).
+A lista é longa: entregue o JSON num arquivo EF02LP26.zip, com EF02LP26.json dentro (se não puder mandar arquivo, responda só com o JSON).
+Não repita nem copie estas, que já existem no app (nem com outras palavras):
+- Leia: "O menino comeu uma maçã vermelha." O que o menino comeu? → Uma maçã
+- Leia: "O sapo pulou no lago e assustou os peixes." Quem se assustou? → Os peixes
+- Leia: "A formiga guardou comida o verão inteiro. No inverno, ela não passou fome." Por que → Ela guardou comida
+- Leia: "Bia ganhou um gatinho branco da vovó. O bichinho gosta de dormir no sofá da sala."  → No sofá da sala.
+- Leia: "Pedro levou uma banana e um suco de uva para o lanche da escola. Ele comeu tudo no  → Um suco de uva.
+- Leia: "O cachorro Totó correu atrás da bola vermelha no quintal. Depois, ele bebeu bastant → A bola era vermelha.
+- Leia: "No domingo, papai fez panquecas de mel para o café da manhã. Toda a família adorou. → No domingo.
+- Leia: "A tartaruga Lili anda bem devagar pelo jardim. Ela procura folhas verdes para comer → Folhas verdes.
+- Leia: "Lucas guardou seus lápis de cor dentro do estojo azul. Depois colocou o estojo na m → Na mochila.
+- Leia: "O passarinho amarelo fez um ninho no galho da goiabeira. De manhã ele canta bem alt → No galho da goiabeira.
+- Leia: "Clara lavou as mãos antes do almoço. Ela comeu arroz, feijão e salada de tomate." O → Lavou as mãos.
+- Leia: "O coelho Nino tem orelhas compridas e pelo macio. Ele adora pular perto da cerca."  → São compridas.
+- Leia: "Na aula de artes, Júlia pintou uma casa com telhado laranja. A professora elogiou o → Uma casa.
+- Leia: "O patinho Zeca nadava na lagoa com seus irmãos. De repente, começou a ventar forte. → Porque começou a ventar forte.
+- Leia: "Mateus queria empinar pipa no parque. Ele olhou pela janela e viu o céu escuro. O m → Ele viu o céu escuro.
+- Leia: "A formiguinha carregava uma migalha de pão bem pesada. A cigarra viu o esforço da a → Levou a comida junta até o formigueiro.
+- Leia: "Vovô colheu tomates maduros na horta. Vovó cortou os tomates e colocou azeite e sal → A vovó cortou.
+- Leia: "O sapo Bento pulava alegre perto do rio. Ele viu uma mosca voando baixo. Com um sal → A mosca fugiu do sapo.
+- Leia: "No poema da escola: 'O gato sobe no muro, olha a rua sem parar. Quando ouve um baru → Quando ouve um barulhinho.
+- Leia: "Sofia esqueceu sua garrafa de água na sala de aula. Na hora da saída, ela voltou co → Embaixo da carteira.
+- Leia: "O leão dormia tranquilo à sombra da árvore. Um ratinho passou correndo e pisou na p → Porque o ratinho pisou na pata dele.
+- Leia: "Tia Helena fez um bolo de cenoura com calda de chocolate. Ela esperou o bolo esfria → Esperou o bolo esfriar.
+- Leia: "O trenzinho de brinquedo de Davi parou de andar no meio da sala. Davi olhou embaixo → Porque estava sem pilhas.
+- Leia: "Léo ganhou uma bicicleta azul no sábado. No domingo cedo, ele foi andar na praça co → Porque ainda estava aprendendo a andar.
+- Leia: "A raposa viu um cacho de uvas bem alto na parreira. Ela pulou uma, duas, três vezes → Porque ela não alcançou as uvas.
+- Leia: "Nina e Caio foram ajudar a arrumar o quarto. Nina guardou todos os livros na estant → Dentro do baú azul.
+- Leia: "Todo dia, o galo Carijó canta antes de o sol nascer. Hoje, porém, Carijó ficou rouc → Porque o galo ficou rouco e não cantou.
+- Leia: "No poema da cozinha: 'A panela no fogão faz barulho de chiado. Sobe um cheiro bem g → Um feijão bem temperado.

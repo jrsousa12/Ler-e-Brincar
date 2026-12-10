@@ -89,6 +89,40 @@ const tx = fs.readFileSync(path.join(pedidos, 'ampliar-2', fs.readdirSync(path.j
 ok(r.cod === 0 && tx.includes('SOMENTE questões de escolha') && !tx.includes('sempre que der'), 'EF02MA07: o pedido exige só questões de escolha');
 ok(tx.includes('"bncc": "EF02MA07"') && /Não escreva os sinais/.test(tx), 'EF02MA07: manda o código e as palavras a evitar');
 
+// Onda nova: não abre com rodada aberta; depois leva cada tema até o alvo, com pedidos de até --max questões
+ok(rodar(['onda', '--alvo', '200']).cod === 1, 'onda: não abre com uma rodada aberta');
+const regA = JSON.parse(fs.readFileSync(env.AMPLIAR_REGISTRO, 'utf8'));
+regA.rodadas[1].gravados.EF02MA07 = 0;   // fecha a rodada 2 na cópia
+fs.writeFileSync(env.AMPLIAR_REGISTRO, JSON.stringify(regA));
+r = rodar(['onda', '--alvo', '200', '--por-rodada', '3', '--max', '30']);
+ok(r.cod === 0 && /onda 2: levar cada um dos \d+ temas até 200/.test(r.saida), 'onda 2 aberta: ' + r.saida.split('\n')[1]);
+ok(/faltam \d+ questões em \d+ pedido\(s\), umas \d+ rodada\(s\) de 3/.test(r.saida), 'painel da onda prevê pedidos e rodadas');
+const regB = JSON.parse(fs.readFileSync(env.AMPLIAR_REGISTRO, 'utf8'));
+ok(regB.onda === 2 && regB.ondas.length === 1 && regB.ondas[0].rodadas === 2 && regB.alvo === 200, 'registro guarda a onda 1 e abre a 2');
+r = rodar(['pedir', '--temas', 'EF02MA06,EF35LP04']);
+const p3 = path.join(pedidos, 'ampliar-3'), tx3 = b => fs.readFileSync(path.join(p3, fs.readdirSync(p3).find(f => f.includes(b))), 'utf8');
+ok(r.cod === 0 && / 30 /.test(tx3('EF35LP04')) && tx3('EF35LP04').includes('umas 12 questões fáceis'), 'onda: pede até 30 e a mistura acompanha');
+ok(tx3('EF02MA06').includes('EF02MA06.zip'), 'onda: o pedido manda entregar em .zip');
+ok(JSON.parse(fs.readFileSync(env.AMPLIAR_REGISTRO, 'utf8')).rodadas[2].onda === 2, 'a rodada nova é da onda 2');
+
+// Resposta em .zip, com uma repetida (a das pipas já existe) e uma nova: tira a repetida e grava a nova
+const jsonMat = path.join(c.pasta, 'EF02MA06.json');
+fs.writeFileSync(jsonMat, JSON.stringify([
+  { id: 1, conta: '13 - 5', resposta: 8, emoji: '🪁', enunciado: 'Rafa tinha 13 pipas no varal. O vento levou 5. Quantas pipas ficaram no varal?', fraseFinal: 'Ficaram 8 pipas.' },
+  { id: 2, conta: '12 + 4', resposta: 16, emoji: '🐟', enunciado: 'No aquário havia 12 peixinhos. Papai pôs mais 4. Quantos peixinhos há no aquário?', fraseFinal: 'Há 16 peixinhos.' }
+]));
+execFileSync('zip', ['-qj', path.join(p3, 'EF02MA06.zip'), jsonMat]);
+r = rodar(['gravar']);
+const lm = r.saida.split('\n').find(l => l.startsWith('EF02MA06')) || '';
+ok(/EF02MA06: 1 gravadas/.test(lm) && lm.includes('1 repetida(s) tirada(s)'), 'zip aberto e repetida tirada · ' + lm);
+ok(fs.existsSync(path.join(p3, 'EF02MA06-repetidas.txt')), 'lista das repetidas fica na pasta da rodada');
+
+// Conferidor: quase igual (mesma certa, quase as mesmas palavras) repete; outra certa não
+const R = require(path.join(raiz, 'build/ampliar-repetidas'));
+const q = (e, certa) => R.chave({ enunciado: e, opcoes: [certa, 'x'], correta: 0 });
+ok(R.repete(q('Qual é o dobro de 6 balas que Ana tem na mão hoje?', '12'), q('Qual é o dobro das 6 balas que Ana tem na mão hoje?', '12')), 'quase igual conta como repetida');
+ok(!R.repete(q('Qual é o dobro de 6?', '12'), q('Qual é o dobro de 7?', '14')), 'outra conta não é repetida');
+
 c.apagar();
 console.log(falhas ? falhas + ' falha(s) em t_ampliar' : 'OK t_ampliar: painel, pedir, gravar, versão e registro');
 process.exit(falhas ? 1 : 0);

@@ -1,0 +1,84 @@
+Você vai criar 74 questões de Língua Portuguesa em português do Brasil
+para uma criança de 8 anos (BNCC, 2º ano do Ensino Fundamental) que tem dificuldade na matéria.
+Tema do lote: separar certo as palavras na frase (sem juntar nem cortar palavras).
+São questões curtas sobre a língua (escrita, sons, sílabas, frases), não de leitura de texto.
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Cada questão é um objeto assim:
+
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": ["galinha", "galina", "galiha"],
+    "correta": 0,
+    "explicacao": "Galinha se escreve com NH: ga-li-nha.",
+    "tiposErradas": ["falta-letra", "troca-letra"]
+  }
+]
+
+- "id": número de 1 em diante.
+- "enunciado": a pergunta, curta e clara (no máximo 2 frases). Pode trazer uma frase ou palavras para a criança olhar,
+  entre aspas simples. Ex.: "Qual palavra completa a frase 'O ___ late muito.'?"
+- "opcoes": exatamente 3 opções, curtas (de preferência uma palavra ou uma frase pequena), todas diferentes.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira). Varie a posição ao longo do lote.
+- "explicacao": 1 ou 2 frases simples que dizem a resposta certa e por quê (ex.: a regra ou a separação em sílabas).
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem (lista abaixo).
+
+## Regras
+
+- Só uma opção pode estar certa. A certa tem no máximo 60 letras.
+- As erradas são erros que uma criança de 8 anos de verdade cometeria, nunca bobagens.
+- Varie o jeito da pergunta: escolher a escrita certa, completar a frase, contar ou separar sílabas,
+  achar a palavra que rima, escolher o sinal de pontuação, achar o nome ou a ação na frase, conforme o tema.
+- Palavras do dia a dia de uma criança: casa, escola, família, bichos, comida, brincadeiras.
+
+## Tipos de errada
+
+- "troca-letra": troca uma letra ou sílaba por outra parecida no som (ss/ç, x/ch, lh/li, m/n, g/j, r/rr).
+- "falta-letra": esquece uma letra, um acento ou o til.
+- "sobra-letra": põe letra, acento ou sinal a mais.
+- "junta-separa": junta palavras que são separadas ou separa uma palavra que é junta (ou erra a separação das sílabas).
+- "conta-errada": um a mais ou um a menos (sílabas, letras, palavras).
+- "parecida": palavra de verdade, parecida na escrita ou no som, mas que não serve na pergunta.
+- "outra-classe": palavra de outro tipo (um verbo quando se pede um nome, um nome quando se pede uma qualidade...).
+- "sinal-errado": outro sinal de pontuação ou outro acento.
+
+## Cuidados de escrita
+
+- Português do Brasil, com a ortografia oficial (a certa precisa estar 100% certa).
+- Não use o caractere "|" em nenhum lugar, nem aspas duplas dentro dos textos (use aspas simples).
+- Nenhuma opção ou explicação pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Nada assustador ou triste demais.
+
+Atenção: todas as 74 questões são deste tema (BNCC EF02LP08).
+A lista é longa: entregue o JSON num arquivo EF02LP08.zip, com EF02LP08.json dentro (se não puder mandar arquivo, responda só com o JSON).
+Não repita nem copie estas, que já existem no app (nem com outras palavras):
+- Quantas palavras tem "Eu amo meu cachorro"? → 4
+- Qual frase está escrita com os espaços certos entre as palavras? → O gato bebeu leite.
+- Quantas palavras existem na frase 'A menina brinca de boneca.'? → 5 palavras
+- Qual opção mostra o jeito certo de escrever? → Eu gosto de bolo.
+- Na frase 'O sol brilha no céu.', qual palavra está escrita junta por engano em 'Osol brilh → O sol
+- Qual frase NÃO tem palavras grudadas nem cortadas? → Meu pai comprou pão.
+- Quantas palavras tem a frase 'Vovó fez suco de laranja.'? → 5 palavras
+- Como se escreve corretamente a frase que está toda junta: 'Apipoc estáquente.'? → A pipoca está quente.
+- Qual palavra foi cortada no meio por engano na frase 'O ca chorro latiu alto.'? → cachorro
+- Escolha a frase escrita do jeito certo: → Vamos jogar bola agora.
+- Quantas palavras tem na frase 'O pato nada no lago.'? → 5 palavras
+- Qual opção separa direito as palavras? → A escola é legal.
+- Na frase 'Eu vi uma borboleta azul.', qual é a quarta palavra? → borboleta
+- Qual frase está certa, sem juntar 'de' com a palavra seguinte? → Eu tomei copo de água.
+- Quantas palavras existem em 'Mamãe leu um livro.'? → 4 palavras
+- Qual palavra ficou cortada sem precisar na frase 'A ba nana está madura.'? → banana
+- Qual frase está escrita com os espaços certos? → Hoje faz muito calor.
+- Como se escreve certo a frase 'Omenino caiu nachão.'? → O menino caiu no chão.
+- Quantas palavras tem a frase 'Meu amigo ganhou uma bicicleta.'? → 5 palavras
+- Qual frase está escrita corretamente? → A galinha botou ovo.
+- Na frase 'O sapo pulou na lagoa.', quantas palavras começam com vogal? → 1 palavra
+- Escolha a opção sem erros de espaço: → Eu arrumei minha mochila.
+- Quantas palavras tem na frase 'Os peixes nadam no rio.'? → 5 palavras
+- Qual frase separa corretamente a palavra 'e'? → Pão e queijo são gostosos.
+- Qual opção está certa? → A tartaruga anda devagar.
+- Quantas palavras tem a frase 'Eu adoro brincar no parque!'? → 5 palavras
