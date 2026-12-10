@@ -1,11 +1,10 @@
 # Histórico do Ler & Brincar
 
-- **10/12 · Fase 15 — Histórias em parágrafos**: as 61 histórias reescritas pelo Gemini em 3 a 4 parágrafos (motor `build/reformular.js`, teste `t_reformular`); perguntas intactas; 3 textos corrigidos aqui (09, 20, 60); validador aceita 3 a 6 parágrafos. Corrigido o `--qtd` do motor.
-
 O que já foi feito, para consulta. Pendências e planos ficam em `PLANO.md`.
 Regra: ao concluir um item do `PLANO.md`, movê-lo para cá (seção "Concluídos depois de 24/11", com a data) e tirá-lo do `PLANO.md` e do `CLAUDE.md`.
 
 ## Concluídos depois de 24/11
+- **10/12 · Fase 15 — Histórias em parágrafos**: as 61 histórias reescritas pelo Gemini em 3 a 4 parágrafos (motor `build/reformular.js`, teste `t_reformular`); perguntas intactas; 3 textos corrigidos aqui (09, 20, 60); validador aceita 3 a 6 parágrafos. Corrigido o `--qtd` do motor.
 
 - **Fase 14, etapa 14 — Escolher o foco (10/12)**: cartão novo 🎯 "Foco da missão" na Área do responsável, logo abaixo do Resumo da semana: uma lista com as habilidades de Português e de Matemática (nome curto) ou "Sem foco". Com foco, a missão do dia traz sempre 1 atividade nova dessa habilidade (na matéria dela) e o sorteio das outras pesa o triplo para ela (`LB.caderno.peso(..., foco)`, `FOCO_VEZES`); revisões do caderno continuam iguais. Trocar o foco refaz a missão de hoje se ainda não começou; se já começou, vale a partir de amanhã. Guardado em `ajustes.foco` (vai no progresso e na cópia de segurança). Mudanças em `js/missao.js`, `js/caderno.js`, `js/app.js`, `js/telas/responsavel.js`, `js/moldes/responsavel.js`, `css/telas/responsavel.css`; testes `t_caderno` e `t_resumosemana` ampliados. sw lb-v148.
 - **Fase 14, etapa 13 — Resumo da semana (10/12)**: cartão novo 🗓️ no topo da Área do responsável, sobre os últimos 7 dias (não a semana do calendário, para não ficar vazio na segunda-feira). Frase-resumo (dias de uso, perguntas, % certas de primeira, missões completas), brincadeiras jogadas, "O que praticou" (5 habilidades mais praticadas, com nome curto), "Onde acertou mais" (até 3 com 70% ou mais) e "Onde trava" (até 3 abaixo de 60%, mais o total do caderno de revisão); só entra no acerto a habilidade com 3 perguntas ou mais, e só a 1ª tentativa conta. Botão "📋 Copiar resumo" leva um texto pronto para mandar por mensagem. Contas `js/resumosemana.js`, cartão em `js/moldes/responsavel.js` + `js/telas/responsavel.js`, CSS em `css/telas/responsavel.css`, teste `t_resumosemana`. sw lb-v147.
