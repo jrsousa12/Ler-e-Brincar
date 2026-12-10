@@ -1,0 +1,151 @@
+Você vai criar 7 questões de Língua Portuguesa em português do Brasil
+para uma criança de 8 anos (BNCC, 2º ano do Ensino Fundamental) que tem dificuldade na matéria.
+Tema do lote: sílabas: separar, contar e trocar sílabas para formar palavras novas.
+São questões curtas sobre a língua (escrita, sons, sílabas, frases), não de leitura de texto.
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Cada questão é um objeto assim:
+
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": ["galinha", "galina", "galiha"],
+    "correta": 0,
+    "explicacao": "Galinha se escreve com NH: ga-li-nha.",
+    "tiposErradas": ["falta-letra", "troca-letra"]
+  }
+]
+
+- "id": número de 1 em diante.
+- "enunciado": a pergunta, curta e clara (no máximo 2 frases). Pode trazer uma frase ou palavras para a criança olhar,
+  entre aspas simples. Ex.: "Qual palavra completa a frase 'O ___ late muito.'?"
+- "opcoes": exatamente 3 opções, curtas (de preferência uma palavra ou uma frase pequena), todas diferentes.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira). Varie a posição ao longo do lote.
+- "explicacao": 1 ou 2 frases simples que dizem a resposta certa e por quê (ex.: a regra ou a separação em sílabas).
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem (lista abaixo).
+
+## Regras
+
+- Só uma opção pode estar certa. A certa tem no máximo 60 letras.
+- As erradas são erros que uma criança de 8 anos de verdade cometeria, nunca bobagens.
+- Varie o jeito da pergunta: escolher a escrita certa, completar a frase, contar ou separar sílabas,
+  achar a palavra que rima, escolher o sinal de pontuação, achar o nome ou a ação na frase, conforme o tema.
+- Palavras do dia a dia de uma criança: casa, escola, família, bichos, comida, brincadeiras.
+
+## Tipos de errada
+
+- "troca-letra": troca uma letra ou sílaba por outra parecida no som (ss/ç, x/ch, lh/li, m/n, g/j, r/rr).
+- "falta-letra": esquece uma letra, um acento ou o til.
+- "sobra-letra": põe letra, acento ou sinal a mais.
+- "junta-separa": junta palavras que são separadas ou separa uma palavra que é junta (ou erra a separação das sílabas).
+- "conta-errada": um a mais ou um a menos (sílabas, letras, palavras).
+- "parecida": palavra de verdade, parecida na escrita ou no som, mas que não serve na pergunta.
+- "outra-classe": palavra de outro tipo (um verbo quando se pede um nome, um nome quando se pede uma qualidade...).
+- "sinal-errado": outro sinal de pontuação ou outro acento.
+
+## Cuidados de escrita
+
+- Português do Brasil, com a ortografia oficial (a certa precisa estar 100% certa).
+- Não use o caractere "|" em nenhum lugar, nem aspas duplas dentro dos textos (use aspas simples).
+- Nenhuma opção ou explicação pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Nada assustador ou triste demais.
+
+Atenção: todas as 7 questões são deste tema (BNCC EF02LP02).
+A lista é longa: entregue o JSON num arquivo EF02LP02.zip, com EF02LP02.json dentro (se não puder mandar arquivo, responda só com o JSON).
+Não repita nem copie estas, que já existem no app (nem com outras palavras):
+- Quantas sílabas tem a palavra "bola"? → 2
+- Quantas sílabas tem a palavra "escola"? → 3
+- Quantas sílabas tem a palavra "sol"? → 1
+- Quantas sílabas tem a palavra "janela"? → 3
+- Quantas sílabas tem a palavra "computador"? → 4
+- Quantas sílabas tem "pá"? → 1
+- Quantas sílabas tem "cavalo"? → 3
+- Quantas sílabas tem "borboleta"? → 4
+- Quantas sílabas tem a palavra "borboleta"? (bor-bo-le-ta) → 4 sílabas
+- Leia: "Tia Lúcia colocou o vaso de manjericão perto da janela da cozinha." Qual palavra do → man-je-ri-cão
+- Leia: "O cachorro dormiu no tapete macio da sala." Qual palavra do texto tem três sílabas  → ta-pe-te
+- Leia: "O queijo fresco foi servido com café quente na varanda." Qual palavra do texto tem  → quei-jo
+- Leia: "No sábado de manhã, Lucas acordou cedo para ajudar a avó na feira do bairro." Qual  → ma-nhã
+- Leia: "As crianças escolhiam mangas maduras e conversavam perto das bancas." Qual palavra  → es-co-lhi-am
+- Leia: "Depois do almoço, começou a cair uma chuva fina sobre o quintal." Qual palavra do t → chu-va
+- Leia: "O cachorro do vizinho correu pelo corredor até encontrar a bolinha." Qual palavra d → cachorro
+- Qual é a separação de sílabas correta da palavra 'pipoca'? → pi-po-ca
+- Quantas sílabas tem a palavra 'tartaruga'? → 4
+- Se trocarmos a primeira sílaba de 'mato' por 'pa', qual palavra formamos? → pato
+- Qual palavra tem apenas 2 sílabas? → sapo
+- Qual é a separação correta das sílabas de 'passarinho'? → pas-sa-ri-nho
+- Juntando as sílabas 'bo' + 'ne' + 'ca', que palavra aparece? → boneca
+- Se tirarmos a sílaba 'sa' do começo de 'sapato', qual palavra sobra? → pato
+- Quantas sílabas tem a palavra 'bicicleta'? → 4
+- Qual palavra está separada corretamente? → car-ro
+- Trocando a sílaba 'bo' de 'boca' por 'va', qual palavra nova nasce? → vaca
+- Qual destas palavras tem 1 sílaba só (monossílaba)? → pé
+- Qual é a última sílaba da palavra 'abacaxi'? → xi
+- Se colocarmos 'lu' no lugar de 'ma' em 'mala', qual palavra formamos? → lula
+- Quantas sílabas tem a palavra 'melancia'? → 4
+- Qual é a separação de sílabas certa de 'galinha'? → ga-li-nha
+- Qual palavra tem 3 sílabas? → menino
+- Trocando a sílaba final de 'pato' por 'no', que palavra formamos? → pano
+- Qual é a primeira sílaba de 'chocolate'? → cho
+- Se tirarmos 'ca' do início de 'camelo', qual palavra fica? → melo
+- Qual separação de sílabas está correta? → fo-lha
+- Quantas sílabas tem a palavra 'girafa'? → 3
+- Juntando 'ca' + 'ne' + 'ta', formamos qual objeto escolar? → caneta
+- Trocando 'co' por 'la' na palavra 'copo', qual palavra aparece? → lapo
+- Qual destas palavras tem 4 sílabas? → telefone
+- Qual é a sílaba do meio da palavra 'banana'? → na
+- Qual é a separação de sílabas certa da palavra 'macaco'? → ma-ca-co
+- Se trocarmos a primeira sílaba de 'casa' por 'ma', qual palavra formamos? → massa
+- Quantas sílabas tem a palavra 'pirulito'? → 4 sílabas
+- Juntando as sílabas 'to' + 'ma' + 'te', que palavra aparece? → tomate
+- Se tirarmos a sílaba 'ba' do começo de 'batata', qual palavra sobra? → tata
+- Qual é a primeira sílaba da palavra 'formiga'? → for
+- Qual palavra está separada corretamente em sílabas? → ca-der-no
+- Trocando 'ga' por 'pa' na palavra 'gato', qual palavra nova formamos? → pato
+- Quantas sílabas tem a palavra 'pão'? → 1 sílaba
+- Qual é a última sílaba da palavra 'elefante'? → te
+- Qual destas palavras tem 3 sílabas? → sorvete
+- Se colocarmos 'bo' no lugar de 'la' em 'lata', qual palavra formamos? → bota
+- Qual separação de sílabas da palavra 'abelha' está certa? → a-be-lha
+- Juntando 'ca' + 'de' + 'ra', qual palavra aparece? → cadera
+- Qual palavra tem 4 sílabas? → abacaxi
+- Se tirarmos 'fi' do começo de 'fivela', qual palavra sobra? → vela
+- Qual é a sílaba do meio da palavra 'palhaço'? → lha
+- Qual palavra está separada de forma errada? → es-co-l-a
+- Trocando a última sílaba de 'foca' por 'go', qual palavra formamos? → fogo
+- Quantas sílabas tem a palavra 'tartaruga' sem contar errado? → 4 sílabas
+- Qual destas palavras começa com a sílaba 'ba'? → baleia
+- Se juntarmos 'sa' + 'co' + 'la', qual palavra formamos? → sacola
+- Qual é a separação correta de 'pássaro'? → pás-sa-ro
+- Qual palavra tem apenas 1 sílaba? → flor
+- Trocando 'me' por 'ca' em 'mesa', que palavra aparece? → casa
+- Qual é a primeira sílaba de 'cachorro'? → ca
+- Se tirarmos 'lu' do começo de 'luva', qual sílaba sobra? → va
+- Qual destas palavras termina com a sílaba 'ta'? → gaveta
+- Qual é a separação de sílabas certa de 'árvore'? → ár-vo-re
+- Juntando 'pi' + 'ra' + 'ta', formamos qual palavra? → pirata
+- Quantas sílabas tem a palavra 'coração'? → 3 sílabas
+- Trocando 'va' por 'fa' na palavra 'vaca', qual palavra formamos? → faca
+- Qual palavra tem 2 sílabas? → nuvem
+- Qual é a separação certa de 'coelho'? → co-e-lho
+- Se tirarmos 're' do começo de 'relógio', o que sobra? → lógio
+- Trocando a sílaba 'lo' de 'lobo' por 'bo', qual palavra aparece? → bobo
+- Qual é a última sílaba da palavra 'morango'? → go
+- Juntando 'ja' + 'ne' + 'la', qual palavra formamos? → janela
+- Quantas sílabas tem a palavra 'trem'? → 1 sílaba
+- Trocando 'pa' por 'ma' na palavra 'pala', qual palavra formamos? → mala
+- Qual é a separação de sílabas certa de 'espelho'? → es-pe-lho
+- Se tirarmos 'ca' do começo de 'cavalo', o que sobra? → valo
+- Qual destas palavras começa com a sílaba 'pi'? → pipa
+- Qual é a sílaba do meio de 'menino'? → ni
+- Qual separação de sílabas da palavra 'cachorro' está certa? → ca-chor-ro
+- Juntando 'fo' + 'gue' + 'te', qual palavra aparece? → foguete
+- Quantas sílabas tem a palavra 'zebra'? → 2 sílabas
+- Trocando 'sa' por 'ma' em 'sapo', qual palavra nova aparece? → mapo
+- Qual é a primeira sílaba da palavra 'borboleta'? → bor
+- Se tirarmos 'te' do final de 'tapete', qual palavra sobra? → tape
+- Quantas sílabas tem a palavra 'mochila'? → 3 sílabas
+- Trocando 'ca' por 'bo' na palavra 'cala', qual palavra formamos? → bola
