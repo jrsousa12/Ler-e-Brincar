@@ -1,0 +1,40 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-16/EF03MA07.json por build/importar-mat.js (39 itens)
+4 x 8 | 🍪 | Vovó colocou 4 bandejas no forno com 8 biscoitos em cada uma. Quantos biscoitos ela assou? | Vovó assou 32 biscoitos.
+6 x 7 | 🍊 | Na quitanda há 6 caixotes com 7 mexericas em cada um. Quantas mexericas há ao todo? | Há 42 mexericas ao todo.
+5 x 8 | 🖍️ | Cada caixa tem 8 gizes de cera. Quantos gizes de cera há em 5 caixas iguais? | Há 40 gizes de cera.
+9 x 3 | 🍓 | Mamãe preparou 9 potinhos de sobremesa e colocou 3 morangos em cada um. Quantos morangos ela usou? | Mamãe usou 27 morangos.
+7 x 6 | 📚 | A professora organizou 7 pilhas com 6 cadernos em cada uma. Quantos cadernos ela empilhou? | Ela empilhou 42 cadernos.
+8 x 6 | 🥚 | A cozinheira comprou 8 caixinhas com 6 ovos em cada uma. Quantos ovos ela comprou? | Ela comprou 48 ovos.
+4 x 9 | 🧁 | Na padaria há 4 prateleiras com 9 bolinhos em cada uma. Quantos bolinhos há ao todo? | Há 36 bolinhos ao todo.
+9 x 5 | 🪙 | Rafael juntou 9 moedas de 5 reais no cofrinho. Quantos reais ele juntou ao todo? | Ele juntou 45 reais ao todo.
+7 x 9 | 🌻 | No canteiro da escola há 7 fileiras com 9 mudas de girassol em cada fila. Quantas mudas há? | Há 63 mudas de girassol.
+8 x 8 | ♟️ | Um tabuleiro de damas tem 8 linhas com 8 quadradinhos em cada linha. Quantos quadradinhos há? | Há 64 quadradinhos no tabuleiro.
+6 x 8 | 🖍️ | A diretora entregou 6 estojos novos com 8 canetinhas em cada um. Quantas canetinhas foram entregues? | Foram entregues 48 canetinhas.
+9 x 6 | 🍬 | Tia Lúcia fez 9 saquinhos surpresa com 6 balas de goma em cada um. Quantas balas ela colocou? | Ela colocou 54 balas.
+7 x 5 | ⚽ | No torneio da escola jogaram 7 times com 5 crianças em cada time. Quantas crianças participaram? | Participaram 35 crianças.
+8 x 7 | 🧱 | Caio montou 8 torres usando 7 peças de encaixe em cada torre. Quantas peças ele usou? | Caio usou 56 peças.
+9 x 8 | 🎨 | Na aula de arte há 9 grupos e cada grupo recebeu 8 pincéis. Quantos pincéis foram distribuídos? | Foram distribuídos 72 pincéis.
+5 x 12 | 🖍️ | Uma caixa grande de lápis de cor tem 12 unidades. Quantos lápis há em 5 caixas iguais? | Há 60 lápis de cor.
+6 x 10 | 💵 | Pedro ganhou 6 notas de 10 reais de aniversário. Quantos reais ele ganhou no total? | Ele ganhou 60 reais no total.
+4 x 15 | ⏱️ | Cada partida de videogame durou 15 minutos. Quantos minutos duraram 4 partidas seguidas? | Duraram 60 minutos.
+3 x 25 | 🪙 | Júlia tem 3 moedas de 25 centavos no bolso. Quantos centavos ela tem ao todo? | Ela tem 75 centavos ao todo.
+4 x 20 | 🎟️ | Cada cartela de bingo da festa junina custa 20 reais. Quanto custam 4 cartelas? | As 4 cartelas custam 80 reais.
+2 x 50 | 💵 | Papai trocou 2 notas de 50 reais por moedas. Quantos reais ele tinha no total? | Ele tinha 100 reais no total.
+4 x 100 | 📎 | Cada caixinha da secretaria guarda 100 clipes. Quantos clipes há em 4 caixinhas? | Há 400 clipes.
+5 x 200 | 💧 | Cada copinho descartável leva 200 mililitros de água. Quantos mililitros cabem em 5 copinhos? | Cabem 1000 mililitros.
+6 x 11 | 👕 | Um time de futebol entra em campo com 11 jogadores. Quantos jogadores há em 6 times completos? | Há 66 jogadores.
+7 x 10 | 📅 | Uma semana tem 7 dias. Quantos dias há em 10 semanas completas? | Há 70 dias.
+8 x 9 | 🧁 | A confeiteira arrumou 8 caixas com 9 docinhos em cada uma. Quantos docinhos ela arrumou? | Ela arrumou 72 docinhos.
+9 x 9 | 🌰 | No parque havia 9 esquilos e cada um guardou 9 nozes na toca. Quantas nozes eles guardaram? | Eles guardaram 81 nozes.
+3 x 14 | 📖 | Bianca leu 14 páginas de seu livro por dia durante 3 dias. Quantas páginas ela leu ao todo? | Ela leu 42 páginas ao todo.
+4 x 12 | 🖍️ | Cada pacote de papel colorido vem com 12 folhas. Quantas folhas há em 4 pacotes? | Há 48 folhas.
+3 x 30 | 🗓️ | Considerando que um mês tem 30 dias, quantos dias há em 3 meses? | Há 90 dias em 3 meses.
+? Qual multiplicação representa a soma 8 + 8 + 8 + 8 + 8? | *5 x 8 | 4 x 8 | 8 + 5 | O número 8 aparece somado 5 vezes, por isso a conta é 5 x 8. | bncc=EF03MA07 | emoji=✖️
+? Qual soma de parcelas iguais corresponde à multiplicação 6 x 4? | 4 + 4 + 4 + 4 + 4 | *4 + 4 + 4 + 4 + 4 + 4 | 6 + 4 | 6 x 4 significa somar o 4 seis vezes: 4 + 4 + 4 + 4 + 4 + 4. | bncc=EF03MA07 | emoji=➕
+? Lucas tem 3 camisetas e 4 calças diferentes. De quantas maneiras ele pode se vestir? | 7 | 15 | *12 | Multiplicamos 3 camisetas por 4 calças: 3 x 4 = 12 combinações. | bncc=EF03MA07 | emoji=👕
+? Na lanchonete há 5 tipos de suco e 3 tipos de sanduíche. Quantos lanches diferentes dá para montar? | *15 | 8 | 12 | Para combinar 5 sucos com 3 sanduíches, fazemos 5 x 3 = 15 opções. | bncc=EF03MA07 | emoji=🥪
+? Na horta da escola há 7 canteiros com 10 mudas em cada um e mais 3 mudas num vaso. Quantas mudas há? | 70 | *73 | 83 | Em 7 canteiros de 10 há 70 mudas. Somando as 3 do vaso, temos 73 mudas. | bncc=EF03MA07 | emoji=🌱
+? No auditório foram organizadas 5 fileiras com 9 cadeiras em cada fileira. Quantas cadeiras há ao todo? | 36 | 40 | *45 | Em 5 fileiras de 9 cadeiras, fazemos 5 x 9 = 45 cadeiras. | bncc=EF03MA07 | emoji=🪑
+? Beto colou 8 páginas do álbum com 10 figurinhas cada e sobraram 6 figurinhas. Quantas ele tem? | *86 | 80 | 96 | 8 páginas vezes 10 figurinhas dá 80. Com as 6 que sobraram, são 86 figurinhas. | bncc=EF03MA07 | emoji=🖼️
+? Para a sobremesa há 4 sabores de gelatina e 4 tipos de calda. Quantas combinações diferentes existem? | 8 | *16 | 20 | Combinando 4 sabores com 4 caldas, fazemos 4 x 4 = 16 combinações. | bncc=EF03MA07 | emoji=🍮
+? Qual multiplicação tem o mesmo resultado que 3 x 8? | 3 x 6 | 5 x 4 | *4 x 6 | 3 x 8 = 24, e 4 x 6 também dá 24. | bncc=EF03MA07 | emoji=🔢

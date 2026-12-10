@@ -1,0 +1,5 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-16/EF03LP01.json por build/importar-lp.js (4 itens)
+escolha | Qual palavra precisa de QU para ter o som certo? | *leque | lece | leke | Antes de E e I usamos QU para fazer o som forte: leque. | titulo=Ortografia (c/qu, g/gu, r/rr, s/ss) | nivel=2 | bncc=EF03LP01
+escolha | Qual é o jeito certo de escrever o nome do doce de milho verde? | *curau | curao | qurau | A palavra 'curau' termina com a letra U e começa com C. | titulo=Ortografia (c/qu, g/gu, r/rr, s/ss) | nivel=2 | bncc=EF03LP01
+escolha | Qual palavra se escreve com SS no meio para ter som forte? | *girassol | girasol | giraçol | Entre vogais, usamos SS para manter o som forte de S: girassol. | titulo=Ortografia (c/qu, g/gu, r/rr, s/ss) | nivel=2 | bncc=EF03LP01
+escolha | Complete a frase: 'O menino tocou a ___ na aula de música.' | gitarra | *guitarra | guitara | Usamos GU antes de I para ter o som de G, e RR no meio: guitarra. | titulo=Ortografia (c/qu, g/gu, r/rr, s/ss) | nivel=2 | bncc=EF03LP01

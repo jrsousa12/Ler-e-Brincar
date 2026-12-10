@@ -1,0 +1,227 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é a sílaba mais forte da palavra 'co-ru-ja'?",
+    "opcoes": [
+      "ru",
+      "co",
+      "ja"
+    ],
+    "correta": 0,
+    "explicacao": "Em 'co-ru-ja', a sílaba pronunciada com mais força é 'ru'.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Na palavra 'a-ba-jur', qual é a sílaba tônica?",
+    "opcoes": [
+      "ba",
+      "jur",
+      "a"
+    ],
+    "correta": 1,
+    "explicacao": "Em 'a-ba-jur', a última sílaba 'jur' é a mais forte.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Qual é a sílaba mais forte da palavra 'pás-sa-ro'?",
+    "opcoes": [
+      "sa",
+      "ro",
+      "pás"
+    ],
+    "correta": 2,
+    "explicacao": "O acento agudo em 'pás' mostra que ela é a sílaba mais forte: pás-sa-ro.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual destas palavras tem a última sílaba como a mais forte (oxítona)?",
+    "opcoes": [
+      "ca-ju",
+      "ga-to",
+      "me-sa"
+    ],
+    "correta": 0,
+    "explicacao": "Em 'ca-ju', a sílaba mais forte é a última ('ju').",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual destas palavras é paroxítona (tem a penúltima sílaba mais forte)?",
+    "opcoes": [
+      "sa-bi-á",
+      "ca-deir-a",
+      "ca-dei-ra"
+    ],
+    "correta": 2,
+    "explicacao": "A palavra 'ca-dei-ra' tem a penúltima sílaba ('dei') como a mais forte.",
+    "tiposErradas": [
+      "parecida",
+      "junta-separa"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Na palavra 'cha-péu', qual é a sílaba mais forte?",
+    "opcoes": [
+      "péu",
+      "cha",
+      "peu"
+    ],
+    "correta": 0,
+    "explicacao": "Em 'cha-péu', a sílaba mais forte é 'péu', que leva acento agudo.",
+    "tiposErradas": [
+      "parecida",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual é a sílaba tônica da palavra 'ma-ca-co'?",
+    "opcoes": [
+      "ma",
+      "ca",
+      "co"
+    ],
+    "correta": 1,
+    "explicacao": "Quando falamos 'ma-ca-co', a sílaba do meio ('ca') sai com mais força.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Qual é a sílaba mais forte da palavra 're-fri-ge-ran-te'?",
+    "opcoes": [
+      "ge",
+      "te",
+      "ran"
+    ],
+    "correta": 2,
+    "explicacao": "Em 're-fri-ge-ran-te', a penúltima sílaba ('ran') é a mais forte.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual palavra tem a mesma posição de sílaba tônica que 'pi-co-lé'?",
+    "opcoes": [
+      "ja-ca-ré",
+      "ba-na-na",
+      "xí-ca-ra"
+    ],
+    "correta": 0,
+    "explicacao": "Tanto 'pi-co-lé' quanto 'ja-ca-ré' têm a última sílaba mais forte (são oxítonas).",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Qual palavra tem a mesma posição de sílaba tônica que 'bo-la-cha'?",
+    "opcoes": [
+      "tam-bor",
+      "ca-der-no",
+      "sá-ba-do"
+    ],
+    "correta": 1,
+    "explicacao": "Tanto 'bo-la-cha' quanto 'ca-der-no' têm a penúltima sílaba mais forte.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Na frase 'O macaco comeu banana madura.', qual palavra é oxítona?",
+    "opcoes": [
+      "macaco",
+      "banana",
+      "comeu"
+    ],
+    "correta": 2,
+    "explicacao": "Em 'co-meu', a última sílaba ('meu') é a mais forte.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Na frase 'A criança ganhou um relógio bonito.', qual palavra é proparoxítona?",
+    "opcoes": [
+      "relógio",
+      "criança",
+      "ganhou"
+    ],
+    "correta": 0,
+    "explicacao": "Em 're-ló-gio', a sílaba 'ló' é acentuada e fica na antepenúltima posição na fala.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Qual grupo tem apenas palavras oxítonas (última sílaba mais forte)?",
+    "opcoes": [
+      "casa e pato",
+      "caju e bambu",
+      "médico e lápis"
+    ],
+    "correta": 1,
+    "explicacao": "Em 'ca-ju' e 'bam-bu', a última sílaba é a mais forte nas duas palavras.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Qual palavra está escrita com o acento na sílaba tônica certa?",
+    "opcoes": [
+      "árvore",
+      "arvóre",
+      "arvoré"
+    ],
+    "correta": 0,
+    "explicacao": "A sílaba mais forte de 'ár-vo-re' é a primeira ('ár'), por isso leva acento.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Como se classifica a palavra 'ja-bu-ti', que tem a última sílaba mais forte?",
+    "opcoes": [
+      "paroxítona",
+      "proparoxítona",
+      "oxítona"
+    ],
+    "correta": 2,
+    "explicacao": "Palavras com a última sílaba mais forte são chamadas de oxítonas.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  }
+]

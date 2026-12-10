@@ -1,0 +1,5 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-16/EF03LP03.json por build/importar-lp.js (4 itens)
+escolha | Qual palavra está escrita corretamente com LH? | *palhaço | paliaco | pahaço | A palavra 'palhaço' se escreve com LH: pa-lha-ço. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Complete a frase com a palavra escrita certa: 'O ___ do jardim cantou cedo.' | passarino | *passarinho | passariho | Passarinho se escreve com NH na última sílaba: pas-sa-ri-nho. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Qual é o jeito certo de escrever o nome da parte do corpo onde mastigamos? | *queixo | queicho | qeixo | A palavra 'queixo' se escreve com X (e não CH) e começa com QU. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Qual é o jeito certo de escrever o nome da verdura verde usada na salada? | repolio | repoho | *repolho | Repolho se escreve com LH na última sílaba: re-po-lho. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03

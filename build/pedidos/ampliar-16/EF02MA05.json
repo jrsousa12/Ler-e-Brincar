@@ -1,0 +1,315 @@
+[
+  {
+    "id": 1,
+    "conta": "9 + 4",
+    "resposta": 13,
+    "emoji": "🍓",
+    "enunciado": "Na tigela havia 9 morangos. Mamãe lavou mais 4 morangos e colocou lá. Quantos ficaram?",
+    "fraseFinal": "Ficaram 13 morangos na tigela."
+  },
+  {
+    "id": 2,
+    "conta": "8 + 9",
+    "resposta": 17,
+    "emoji": "🎈",
+    "enunciado": "Papai encheu 8 balões azuis e 9 balões amarelos para a festa. Quantos balões ele encheu?",
+    "fraseFinal": "Papai encheu 17 balões."
+  },
+  {
+    "id": 3,
+    "conta": "7 + 6",
+    "resposta": 13,
+    "emoji": "🐥",
+    "enunciado": "No quintal ciscavam 7 pintinhos amarelos e 6 pintinhos pretos. Quantos pintinhos havia ao todo?",
+    "fraseFinal": "Havia 13 pintinhos ao todo."
+  },
+  {
+    "id": 4,
+    "conta": "9 + 8",
+    "resposta": 17,
+    "emoji": "📚",
+    "enunciado": "Clara tinha 9 livros de histórias e ganhou mais 8 no aniversário. Com quantos livros ficou?",
+    "fraseFinal": "Clara ficou com 17 livros."
+  },
+  {
+    "id": 5,
+    "conta": "6 + 7",
+    "resposta": 13,
+    "emoji": "⚽",
+    "enunciado": "No cesto da quadra havia 6 bolas de vôlei e 7 bolas de basquete. Quantas bolas havia no cesto?",
+    "fraseFinal": "Havia 13 bolas no cesto."
+  },
+  {
+    "id": 6,
+    "conta": "8 + 8",
+    "resposta": 16,
+    "emoji": "🍪",
+    "enunciado": "No prato havia 8 biscoitos de chocolate e 8 biscoitos de coco. Quantos biscoitos havia ao todo?",
+    "fraseFinal": "Havia 16 biscoitos ao todo."
+  },
+  {
+    "id": 7,
+    "conta": "5 + 8",
+    "resposta": 13,
+    "emoji": "🖍️",
+    "enunciado": "Leo tem 5 lápis na mão e 8 lápis dentro do estojo. Quantos lápis ele tem ao todo?",
+    "fraseFinal": "Leo tem 13 lápis ao todo."
+  },
+  {
+    "id": 8,
+    "conta": "7 + 9",
+    "resposta": 16,
+    "emoji": "🌼",
+    "enunciado": "No vaso havia 7 margaridas brancas e 9 rosas vermelhas. Quantas flores havia no vaso?",
+    "fraseFinal": "Havia 16 flores no vaso."
+  },
+  {
+    "id": 9,
+    "conta": "4 + 9",
+    "resposta": 13,
+    "emoji": "🚗",
+    "enunciado": "Davi estacionou 4 carrinhos na garagem e 9 na pista. Quantos carrinhos ele tem?",
+    "fraseFinal": "Davi tem 13 carrinhos."
+  },
+  {
+    "id": 10,
+    "conta": "6 + 8",
+    "resposta": 14,
+    "emoji": "🍎",
+    "enunciado": "Na fruteira há 6 maçãs verdes e 8 maçãs vermelhas. Quantas maçãs há na fruteira?",
+    "fraseFinal": "Há 14 maçãs na fruteira."
+  },
+  {
+    "id": 11,
+    "conta": "16 - 9",
+    "resposta": 7,
+    "emoji": "🍬",
+    "enunciado": "Bia tinha 16 balas no pote e deu 9 para seus primos. Com quantas balas ela ficou?",
+    "fraseFinal": "Bia ficou com 7 balas."
+  },
+  {
+    "id": 12,
+    "conta": "14 - 5",
+    "resposta": 9,
+    "emoji": "🐦",
+    "enunciado": "Havia 14 passarinhos no fio e 5 voaram para a árvore. Quantos passarinhos ficaram no fio?",
+    "fraseFinal": "Ficaram 9 passarinhos no fio."
+  },
+  {
+    "id": 13,
+    "conta": "13 - 7",
+    "resposta": 6,
+    "emoji": "🧁",
+    "enunciado": "Vovó assou 13 bolinhos e as crianças comeram 7 no lanche. Quantos bolinhos sobraram?",
+    "fraseFinal": "Sobraram 6 bolinhos."
+  },
+  {
+    "id": 14,
+    "conta": "17 - 8",
+    "resposta": 9,
+    "emoji": "🪙",
+    "enunciado": "Pedro tinha 17 moedas e gastou 8 na cantina da escola. Com quantas moedas ele ficou?",
+    "fraseFinal": "Ele ficou com 9 moedas."
+  },
+  {
+    "id": 15,
+    "conta": "15 - 9",
+    "resposta": 6,
+    "emoji": "🍌",
+    "enunciado": "No cacho havia 15 bananas e o macaco comeu 9. Quantas bananas restaram no cacho?",
+    "fraseFinal": "Restaram 6 bananas no cacho."
+  },
+  {
+    "id": 16,
+    "conta": "12 - 7",
+    "resposta": 5,
+    "emoji": "🥚",
+    "enunciado": "A caixa tinha 12 ovos e mamãe usou 7 para fazer um bolo. Quantos ovos sobraram na caixa?",
+    "fraseFinal": "Sobraram 5 ovos na caixa."
+  },
+  {
+    "id": 17,
+    "conta": "18 - 9",
+    "resposta": 9,
+    "emoji": "🧩",
+    "enunciado": "Um quebra-cabeça tem 18 peças e Ana já encaixou 9. Quantas peças ainda faltam?",
+    "fraseFinal": "Ainda faltam 9 peças."
+  },
+  {
+    "id": 18,
+    "conta": "11 - 6",
+    "resposta": 5,
+    "emoji": "🦆",
+    "enunciado": "Na lagoa nadavam 11 patinhos e 6 saíram para a grama. Quantos patinhos ficaram na água?",
+    "fraseFinal": "Ficaram 5 patinhos na água."
+  },
+  {
+    "id": 19,
+    "conta": "19 - 9",
+    "resposta": 10,
+    "emoji": "🖍️",
+    "enunciado": "Tiago tinha 19 figurinhas repetidas e trocou 9 com um amigo. Com quantas repetidas ficou?",
+    "fraseFinal": "Tiago ficou com 10 figurinhas repetidas."
+  },
+  {
+    "id": 20,
+    "conta": "20 - 7",
+    "resposta": 13,
+    "emoji": "📖",
+    "enunciado": "O livro fino tem 20 páginas e Lucas já leu 7. Quantas páginas faltam para ele terminar?",
+    "fraseFinal": "Faltam 13 páginas para terminar."
+  },
+  {
+    "id": 21,
+    "enunciado": "9 + ___ = 17. Qual número falta para completar a soma?",
+    "opcoes": [
+      "8",
+      "7",
+      "10"
+    ],
+    "correta": 0,
+    "explicacao": "9 + 8 = 17, então o número que falta é 8.",
+    "bncc": "EF02MA05",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "___ + 8 = 17. Qual número deve ficar no espaço vazio?",
+    "opcoes": [
+      "7",
+      "9",
+      "10"
+    ],
+    "correta": 1,
+    "explicacao": "9 + 8 = 17, portanto falta o número 9.",
+    "bncc": "EF02MA05",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "perto",
+      "um_a_mais"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Qual conta tem o resultado igual a 13?",
+    "opcoes": [
+      "7 + 6",
+      "8 + 6",
+      "5 + 7"
+    ],
+    "correta": 0,
+    "explicacao": "7 + 6 = 13. Já 8 + 6 = 14 e 5 + 7 = 12.",
+    "bncc": "EF02MA05",
+    "emoji": "➕",
+    "tiposErradas": [
+      "um_a_mais",
+      "um_a_menos"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual conta dá 7?",
+    "opcoes": [
+      "15 - 7",
+      "16 - 9",
+      "14 - 8"
+    ],
+    "correta": 1,
+    "explicacao": "16 - 9 = 7. Já 15 - 7 = 8 e 14 - 8 = 6.",
+    "bncc": "EF02MA05",
+    "emoji": "➖",
+    "tiposErradas": [
+      "um_a_mais",
+      "um_a_menos"
+    ]
+  },
+  {
+    "id": 26,
+    "enunciado": "Para chegar a 20 saindo do 15, quanto falta?",
+    "opcoes": [
+      "3",
+      "6",
+      "5"
+    ],
+    "correta": 2,
+    "explicacao": "15 + 5 = 20, então faltam 5.",
+    "bncc": "EF02MA05",
+    "emoji": "🎯",
+    "tiposErradas": [
+      "perto",
+      "um_a_mais"
+    ]
+  },
+  {
+    "id": 27,
+    "enunciado": "6 + ___ = 15. Qual número completa essa conta?",
+    "opcoes": [
+      "9",
+      "7",
+      "10"
+    ],
+    "correta": 0,
+    "explicacao": "6 + 9 = 15, por isso o número que falta é 9.",
+    "bncc": "EF02MA05",
+    "emoji": "➕",
+    "tiposErradas": [
+      "perto",
+      "um_a_mais"
+    ]
+  },
+  {
+    "id": 28,
+    "enunciado": "13 - ___ = 5. Qual número falta nesta subtração?",
+    "opcoes": [
+      "6",
+      "8",
+      "9"
+    ],
+    "correta": 1,
+    "explicacao": "13 - 8 = 5, então o número que falta é 8.",
+    "bncc": "EF02MA05",
+    "emoji": "➖",
+    "tiposErradas": [
+      "perto",
+      "um_a_mais"
+    ]
+  },
+  {
+    "id": 29,
+    "enunciado": "Qual conta tem o resultado igual a 19?",
+    "opcoes": [
+      "9 + 9",
+      "8 + 10",
+      "10 + 9"
+    ],
+    "correta": 2,
+    "explicacao": "10 + 9 = 19. Já 9 + 9 = 18 e 8 + 10 = 18.",
+    "bncc": "EF02MA05",
+    "emoji": "➕",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ]
+  },
+  {
+    "id": 30,
+    "enunciado": "Para chegar a 20 saindo do 16, quanto falta?",
+    "opcoes": [
+      "4",
+      "2",
+      "5"
+    ],
+    "correta": 0,
+    "explicacao": "16 + 4 = 20, portanto faltam 4.",
+    "bncc": "EF02MA05",
+    "emoji": "🎯",
+    "tiposErradas": [
+      "perto",
+      "um_a_mais"
+    ]
+  }
+]

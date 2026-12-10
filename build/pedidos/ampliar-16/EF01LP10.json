@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Entre 'nuvem', 'fogo' e 'rio', qual palavra vem primeiro na ordem alfabética?",
+    "opcoes": [
+      "fogo",
+      "nuvem",
+      "rio"
+    ],
+    "correta": 0,
+    "explicacao": "Olhando a primeira letra (F, N, R), a letra F vem antes no alfabeto.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "As palavras 'mato' e 'muro' começam com M. Qual vem primeiro no dicionário?",
+    "opcoes": [
+      "muro",
+      "mato",
+      "as duas juntas"
+    ],
+    "correta": 1,
+    "explicacao": "Como ambas começam com M, olhamos a segunda letra: A vem antes de U, então 'mato' vem primeiro.",
+    "tiposErradas": [
+      "parecida",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Qual palavra vem primeiro na ordem alfabética: 'zebra', 'ilha' ou 'janela'?",
+    "opcoes": [
+      "janela",
+      "zebra",
+      "ilha"
+    ],
+    "correta": 2,
+    "explicacao": "No alfabeto, a letra I vem antes de J e Z, por isso 'ilha' vem primeiro.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Entre 'pipa' e 'pote', qual palavra vem primeiro na ordem alfabética?",
+    "opcoes": [
+      "pipa",
+      "pote",
+      "pota"
+    ],
+    "correta": 0,
+    "explicacao": "As duas começam com P, mas na segunda letra o I vem antes do O.",
+    "tiposErradas": [
+      "parecida",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Na chamada da turma, qual nome vem primeiro: 'Vitor', 'Nadia' ou 'Luan'?",
+    "opcoes": [
+      "Nadia",
+      "Luan",
+      "Vitor"
+    ],
+    "correta": 1,
+    "explicacao": "A letra L vem antes de N e V no alfabeto, então 'Luan' aparece primeiro.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "As palavras 'fada' e 'fala' começam com FA. Qual vem primeiro?",
+    "opcoes": [
+      "fala",
+      "falha",
+      "fada"
+    ],
+    "correta": 2,
+    "explicacao": "Na terceira letra, o D de 'fada' vem antes do L de 'fala'.",
+    "tiposErradas": [
+      "parecida",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Entre 'bolo', 'galo' e 'dado', qual palavra vem primeiro na ordem alfabética?",
+    "opcoes": [
+      "bolo",
+      "dado",
+      "galo"
+    ],
+    "correta": 0,
+    "explicacao": "A letra B vem antes de D e G no alfabeto, por isso 'bolo' vem primeiro.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  }
+]

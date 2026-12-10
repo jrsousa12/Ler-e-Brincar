@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual palavra precisa de QU para ter o som certo?",
+    "opcoes": [
+      "leque",
+      "lece",
+      "leke"
+    ],
+    "correta": 0,
+    "explicacao": "Antes de E e I usamos QU para fazer o som forte: leque.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Qual é o jeito certo de escrever o nome do doce de milho verde?",
+    "opcoes": [
+      "curau",
+      "curao",
+      "qurau"
+    ],
+    "correta": 0,
+    "explicacao": "A palavra 'curau' termina com a letra U e começa com C.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Qual palavra se escreve com SS no meio para ter som forte?",
+    "opcoes": [
+      "girassol",
+      "girasol",
+      "giraçol"
+    ],
+    "correta": 0,
+    "explicacao": "Entre vogais, usamos SS para manter o som forte de S: girassol.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Complete a frase: 'O menino tocou a ___ na aula de música.'",
+    "opcoes": [
+      "gitarra",
+      "guitarra",
+      "guitara"
+    ],
+    "correta": 1,
+    "explicacao": "Usamos GU antes de I para ter o som de G, e RR no meio: guitarra.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  }
+]

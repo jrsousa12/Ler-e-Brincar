@@ -1,0 +1,6 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-16/EF02LP05.json por build/importar-lp.js (5 itens)
+escolha | Qual é o jeito certo de escrever o nome do bicho que vive no mar e tem casco? | *tartaruga | tartarunga | tartarugã | Escrevemos 'tartaruga', sem N depois do U e sem til no final. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'A po___te de madeira passa sobre o rio.' | m | *n | nh | Antes da letra T usamos N: ponte. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual palavra precisa de M antes da letra B? | canpo | canto | *bambu | Antes de P e B escrevemos M, como em 'bambu'. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a frase com a palavra certa: 'O ___ da padaria está quentinho.' | *pão | pao | pan | A palavra 'pão' leva til (~) em cima da letra A para fazer o som nasal. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual é o jeito certo de escrever o nome do lugar onde guardamos carros? | garagen | *garagem | garagẽ | No final das palavras usamos a letra M: garagem. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05

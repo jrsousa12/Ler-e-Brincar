@@ -1,0 +1,8 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-16/EF01LP10.json por build/importar-lp.js (7 itens)
+escolha | Entre 'nuvem', 'fogo' e 'rio', qual palavra vem primeiro na ordem alfabética? | *fogo | nuvem | rio | Olhando a primeira letra (F, N, R), a letra F vem antes no alfabeto. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | As palavras 'mato' e 'muro' começam com M. Qual vem primeiro no dicionário? | muro | *mato | as duas juntas | Como ambas começam com M, olhamos a segunda letra: A vem antes de U, então 'mato' vem primeiro. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual palavra vem primeiro na ordem alfabética: 'zebra', 'ilha' ou 'janela'? | janela | zebra | *ilha | No alfabeto, a letra I vem antes de J e Z, por isso 'ilha' vem primeiro. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Entre 'pipa' e 'pote', qual palavra vem primeiro na ordem alfabética? | *pipa | pote | pota | As duas começam com P, mas na segunda letra o I vem antes do O. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Na chamada da turma, qual nome vem primeiro: 'Vitor', 'Nadia' ou 'Luan'? | Nadia | *Luan | Vitor | A letra L vem antes de N e V no alfabeto, então 'Luan' aparece primeiro. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | As palavras 'fada' e 'fala' começam com FA. Qual vem primeiro? | fala | falha | *fada | Na terceira letra, o D de 'fada' vem antes do L de 'fala'. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Entre 'bolo', 'galo' e 'dado', qual palavra vem primeiro na ordem alfabética? | *bolo | dado | galo | A letra B vem antes de D e G no alfabeto, por isso 'bolo' vem primeiro. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10

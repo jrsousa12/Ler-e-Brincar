@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual palavra está escrita corretamente com LH?",
+    "opcoes": [
+      "palhaço",
+      "paliaco",
+      "pahaço"
+    ],
+    "correta": 0,
+    "explicacao": "A palavra 'palhaço' se escreve com LH: pa-lha-ço.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Complete a frase com a palavra escrita certa: 'O ___ do jardim cantou cedo.'",
+    "opcoes": [
+      "passarino",
+      "passarinho",
+      "passariho"
+    ],
+    "correta": 1,
+    "explicacao": "Passarinho se escreve com NH na última sílaba: pas-sa-ri-nho.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Qual é o jeito certo de escrever o nome da parte do corpo onde mastigamos?",
+    "opcoes": [
+      "queixo",
+      "queicho",
+      "qeixo"
+    ],
+    "correta": 0,
+    "explicacao": "A palavra 'queixo' se escreve com X (e não CH) e começa com QU.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual é o jeito certo de escrever o nome da verdura verde usada na salada?",
+    "opcoes": [
+      "repolio",
+      "repoho",
+      "repolho"
+    ],
+    "correta": 2,
+    "explicacao": "Repolho se escreve com LH na última sílaba: re-po-lho.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  }
+]

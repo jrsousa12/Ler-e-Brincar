@@ -1,0 +1,77 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é o jeito certo de escrever o nome do bicho que vive no mar e tem casco?",
+    "opcoes": [
+      "tartaruga",
+      "tartarunga",
+      "tartarugã"
+    ],
+    "correta": 0,
+    "explicacao": "Escrevemos 'tartaruga', sem N depois do U e sem til no final.",
+    "tiposErradas": [
+      "sobra-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Complete a palavra com M ou N: 'A po___te de madeira passa sobre o rio.'",
+    "opcoes": [
+      "m",
+      "n",
+      "nh"
+    ],
+    "correta": 1,
+    "explicacao": "Antes da letra T usamos N: ponte.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Qual palavra precisa de M antes da letra B?",
+    "opcoes": [
+      "canpo",
+      "canto",
+      "bambu"
+    ],
+    "correta": 2,
+    "explicacao": "Antes de P e B escrevemos M, como em 'bambu'.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Complete a frase com a palavra certa: 'O ___ da padaria está quentinho.'",
+    "opcoes": [
+      "pão",
+      "pao",
+      "pan"
+    ],
+    "correta": 0,
+    "explicacao": "A palavra 'pão' leva til (~) em cima da letra A para fazer o som nasal.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual é o jeito certo de escrever o nome do lugar onde guardamos carros?",
+    "opcoes": [
+      "garagen",
+      "garagem",
+      "garagẽ"
+    ],
+    "correta": 1,
+    "explicacao": "No final das palavras usamos a letra M: garagem.",
+    "tiposErradas": [
+      "troca-letra",
+      "sinal-errado"
+    ]
+  }
+]
