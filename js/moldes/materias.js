@@ -106,6 +106,9 @@ LB.moldes.materias = `
         <button type="button" class="bloco-brincadeira ler" @click="irPara('jornada')">
           <span class="bloco-emoji" aria-hidden="true">🗺️</span>Minha jornada
         </button>
+        <button type="button" class="bloco-brincadeira mercado" @click="irPara('album')">
+          <span class="bloco-emoji" aria-hidden="true">📒</span>Álbum de figurinhas
+        </button>
         <button type="button" class="bloco-brincadeira brincar" @click="irPara('cuidar')">
           <span class="bloco-emoji" aria-hidden="true">🧸</span>Cuidar da capivara
         </button>

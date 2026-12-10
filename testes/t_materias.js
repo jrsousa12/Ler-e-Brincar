@@ -24,7 +24,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
   const esperado = {
     portugues: ['Histórias', 'Questões', 'Monte a Palavra', 'Memória', 'Som e Figura', 'Ordem dos Fatos', 'Ditado', 'Letra que falta', 'Escrever certo', 'Monte a frase', 'Caça-rimas', 'Pontuação'],
     matematica: ['Contas', 'Mercadinho', 'Trem dos números', 'Pacotes de contas', 'Que horas são?', 'Régua', 'Formas', 'Gráfico de barras', 'Material dourado', 'Metade e terço', 'Reta numérica', 'Par ou ímpar'],
-    premios: ['Meus selos', 'Minha jornada', 'Cuidar da capivara', 'Colorir']
+    premios: ['Meus selos', 'Minha jornada', 'Álbum de figurinhas', 'Cuidar da capivara', 'Colorir']
   };
   for (const [t, nomes] of Object.entries(esperado)) {
     await p.evaluate(x => LB.app.irPara(x), t); await espera(150);

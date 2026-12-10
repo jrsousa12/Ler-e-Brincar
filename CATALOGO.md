@@ -181,7 +181,8 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | Arquivo | Linhas | O que faz |
 |---|---|---|
 | `sw.js` | 72 | Guarda o app no aparelho para funcionar sem internet. |
-| `js/app.js` | 170 | Monta o app: estado comum, navegação, salvar/carregar progresso e junta as telas (js/telas/). |
+| `js/album.js` | 46 | Álbum de figurinhas (Fase 14, etapa 11): regras puras, sem tela. |
+| `js/app.js` | 172 | Monta o app: estado comum, navegação, salvar/carregar progresso e junta as telas (js/telas/). |
 | `js/avisoerro.js` | 40 | Aviso amigável quando o app dá erro: em vez de tela parada, mostra "Recomeçar" (o progresso fica guardado no aparelho). |
 | `js/backup.js` | 61 | Cópia de segurança do progresso: monta o arquivo para baixar e confere o arquivo importado. |
 | `js/banco.js` | 49 | Guarda o progresso da criança no aparelho (IndexedDB via Dexie; reserva: localStorage). |
@@ -209,7 +210,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/metadedesenho.js` | 40 | Desenho da brincadeira "Metade e terço": pizza (círculo em fatias) ou chocolate (barra em pedaços), em SVG. |
 | `js/metaderegras.js` | 92 | Regras da brincadeira "Metade e terço" (EF03MA09): partes iguais, metade, terça e quarta parte. Sem tela: testado em testes/t_metade.js. |
 | `js/missao.js` | 143 | Missão do dia: 1 história + 3 de Português + 3 de Matemática + 1 desenho, em sequência. |
-| `js/nivel.js` | 70 | Nível que se ajusta sozinho (Fase 13): um nível por habilidade da BNCC. |
+| `js/nivel.js` | 73 | Nível que se ajusta sozinho (Fase 13): um nível por habilidade da BNCC. |
 | `js/nomeshab.js` | 21 | Nome curto de cada habilidade da BNCC, para a criança e para o adulto (texto oficial em build/fichas/bncc.json). |
 | `js/ondeparou.js` | 57 | Continuar de onde parou: guarda a história (e a pergunta) ou a atividade aberta e, ao reabrir o app, |
 | `js/ordemregras.js` | 29 | Regras da brincadeira "Ordem dos Fatos": sorteia as sequências e monta as perguntas. Sem tela (testado em testes/t_ordem.js). |
@@ -234,6 +235,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/voltar.js` | 42 | Botão "voltar" do celular/navegador: em vez de fechar o app, faz o mesmo que o "← Voltar" da tela |
 | `js/voz.js` | 96 | Leitura em voz alta com a voz do próprio aparelho (funciona sem internet). |
 | `js/telas/ajustes.js` | 87 | Trava dos adultos (uma conta de multiplicar) e tela "Ajustes" (voz, som, fonte, tamanho, zerar). |
+| `js/telas/album.js` | 29 | Tela "Álbum de figurinhas" (em Prêmios): uma página de Português e uma de Matemática (regras em js/album.js). |
 | `js/telas/aparelho.js` | 51 | Coisas do aparelho: botão "Instalar", aviso de versão nova e tela cheia. |
 | `js/telas/atividades.js` | 53 | Telas "Atividades" (lista de uma matéria) e "Atividade" (uma questão de LP ou Matemática). |
 | `js/telas/backup.js` | 49 | Tela "Cópia de segurança" (na Área do responsável): baixar e importar o progresso. |
@@ -262,7 +264,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/telas/responsavel.js` | 80 | Área do responsável: progresso, onde errou mais (por habilidade da BNCC) e impressão. |
 | `js/telas/reta.js` | 29 | Brincadeira "Reta numérica" (regras em js/retaregras.js; vai e vem da rodada no kit js/rodada.js). |
 | `js/telas/rimas.js` | 17 | Brincadeira "Caça-rimas" (regras em js/rimasregras.js; vai e vem da rodada no kit js/rodada.js). |
-| `js/telas/selonovo.js` | 50 | Selo novo: quando um selo é ganho, mostra uma janela de festa (molde js/moldes/selonovo.js). |
+| `js/telas/selonovo.js` | 51 | Selo novo: quando um selo é ganho, mostra uma janela de festa (molde js/moldes/selonovo.js). |
 | `js/telas/selos.js` | 38 | Tela "Selos": progresso geral, conquistas e selos da missão do dia (missões e dias seguidos). |
 | `js/telas/silabas.js` | 62 | Brincadeira "Monte a Palavra": tocar nas sílabas na ordem certa para formar a palavra da dica. |
 | `js/telas/somfigura.js` | 40 | Brincadeira "Som e Figura": ouvir a palavra e tocar na figura certa (palavras de conteudo/silabas.js). |
@@ -270,6 +272,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/telas/trem.js` | 29 | Brincadeira "Trem dos números": achar o número que falta na sequência de 2 em 2, 5 em 5 ou 10 em 10 (regras em js/tremregras.js). |
 | `js/moldes/abas.js` | 12 | Molde (HTML do Vue): abas para trocar entre as brincadeiras de palavras (Monte a Palavra, Memória, Som e Figura). |
 | `js/moldes/ajustes.js` | 80 | Molde (HTML do Vue): Ajustes (aparece embaixo da Área do responsável). |
+| `js/moldes/album.js` | 29 | Molde (HTML do Vue): Tela "Álbum de figurinhas" (js/telas/album.js). |
 | `js/moldes/atividades.js` | 36 | Molde (HTML do Vue): Telas "Atividades" (lista de Questões ou Contas, conforme filtroMateria) e "Atividade" (resolver). |
 | `js/moldes/backup.js` | 25 | Molde (HTML do Vue): Cópia de segurança e instalação (embaixo dos Ajustes, na Área do responsável). |
 | `js/moldes/cabecalho.js` | 10 | Molde (HTML do Vue): Cabeçalho do topo — "← Voltar" (levado para cá pelas telas) + título da tela (estrelas na Missão; Ajustes na barra de baixo). |
@@ -285,7 +288,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/moldes/inicio.js` | 30 | Molde (HTML do Vue): Tela inicial — mascote com balão, missão do dia em destaque e 3 botões grandes (Português, Matemática, Prêmios). |
 | `js/moldes/jornada.js` | 33 | Molde (HTML do Vue): Tela "Minha jornada" (js/telas/jornada.js). Trilha de baixo para cima. |
 | `js/moldes/letrafalta.js` | 35 | Molde (HTML do Vue): Brincadeira "Letra que falta" (escolher a letra que completa a palavra). |
-| `js/moldes/materias.js` | 117 | Molde (HTML do Vue): telas "Brincar" (Português + Matemática juntas), "Português", "Matemática" e "Prêmios" (comportamento em js/telas/materias.js). |
+| `js/moldes/materias.js` | 120 | Molde (HTML do Vue): telas "Brincar" (Português + Matemática juntas), "Português", "Matemática" e "Prêmios" (comportamento em js/telas/materias.js). |
 | `js/moldes/memoria.js` | 26 | Molde (HTML do Vue): Brincadeira "Memória" (par figura + palavra). |
 | `js/moldes/mercado.js` | 54 | Molde (HTML do Vue): Brincadeira "Mercadinho" (pagar certinho e calcular o troco). |
 | `js/moldes/metade.js` | 42 | Molde (HTML do Vue): Brincadeira "Metade e terço" (partes iguais, repartir entre amigos, que parte está pintada). |
@@ -325,7 +328,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `build/biblioteca.js` | 75 | Lista e prévia da biblioteca de peças (build/pecas/). Gerado: nunca editar PECAS.md à mão. |
 | `build/bncc-regras.js` | 39 | Regras da BNCC: diz qual habilidade combina com cada item (ficha build/fichas/bncc.json). |
 | `build/bncc.js` | 88 | Motor da BNCC: confere se o código de cada item combina com a atividade e corrige. |
-| `build/capturas-telas.js` | 64 | Lista única das telas e tamanhos fotografados (usada por build/capturas.js e build/antes-depois.js). |
+| `build/capturas-telas.js` | 65 | Lista única das telas e tamanhos fotografados (usada por build/capturas.js e build/antes-depois.js). |
 | `build/capturas.js` | 74 | Motor de capturas (Fase 7, etapa 6): percorre todas as telas do app em celular e tablet, |
 | `build/carregar.js` | 17 | Carrega o conteúdo (conteudo/*.js) e a regra de resposta certa, para os motores de build/. |
 | `build/catalogo.js` | 85 | Catálogo (motor 5): gera CATALOGO.md com o que já existe (conteúdo e código), para achar sem abrir arquivos. |
@@ -362,6 +365,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/_navegador.js` | 24 | Ajudante comum dos testes que abrem o app no navegador (Playwright, Chromium já instalado). |
 | `testes/t_ajustar.js` | 108 | Teste guardado: motor de ajuste de Português (build/ajustar-lp.js, regras em build/ajustar-regras.js, |
 | `testes/t_ajustar_mat.js` | 62 | Teste guardado: ajuste de Matemática (build/ajustar-mat.js e build/ajustar-mat-regras.js). |
+| `testes/t_album.js` | 72 | Teste guardado: Álbum de figurinhas (Fase 14, etapa 11). Regras em js/album.js, tela js/telas/album.js. |
 | `testes/t_ampliar.js` | 94 | Teste guardado: motor de ampliação dos temas em rodadas (build/ampliar.js + build/ampliar-dados.js). |
 | `testes/t_app.js` | 175 | Teste guardado: abre o app no navegador (Playwright) e confere as telas principais. |
 | `testes/t_avisoerro.js` | 40 | Teste guardado: aviso de erro com "Recomeçar" (js/avisoerro.js), no navegador. |

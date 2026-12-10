@@ -1,0 +1,21 @@
+/* Tela "Álbum de figurinhas" (js/telas/album.js): páginas de Português e Matemática. */
+.album-conta{margin:4px 0 10px}
+.album-abas{display:flex;gap:8px;justify-content:center;margin-bottom:12px}
+.album-aba{
+  flex:1;max-width:200px;padding:10px 8px;border-radius:var(--radius);font-weight:700;
+  background:var(--cor-card);border:2px solid var(--cor-borda);color:inherit;cursor:pointer
+}
+.album-aba small{display:block;font-weight:600;opacity:.75}
+.album-aba.ativa{border-color:var(--cor-primaria);background:var(--cor-sucesso-bg)}
+.album-pagina{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px;margin-bottom:12px}
+.figurinha{
+  position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;min-height:132px;
+  padding:18px 6px 8px;border-radius:12px;border:2px dashed var(--cor-borda);
+  background:var(--cor-card);color:inherit;cursor:pointer;font:inherit
+}
+.figurinha-numero{position:absolute;top:4px;left:8px;font-size:.8em;font-weight:800;opacity:.6}
+.figurinha-desenho{font-size:2.2em;line-height:1.1;opacity:.35;font-weight:800}
+.figurinha-nome{font-size:.82em;font-weight:700;text-align:center;line-height:1.2}
+.figurinha-nivel{font-size:.72em;opacity:.7}
+.figurinha.colada{border-style:solid;border-color:var(--cor-primaria);background:var(--cor-sucesso-bg);box-shadow:0 2px 0 var(--cor-borda)}
+.figurinha.colada .figurinha-desenho{opacity:1}

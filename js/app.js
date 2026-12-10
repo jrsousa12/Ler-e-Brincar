@@ -16,7 +16,7 @@
   const m = LB.moldes;
   const molde = m.cabecalho +
     '<div class="container" v-if="!portaoAberto">' + m.versao +
-    m.inicio + m.materias + m.missao + m.historias + m.atividades + m.silabas + m.memoria + m.somfigura + m.mercado + m.trem + m.ordem + m.pacote + m.relogio + m.regua + m.formas + m.grafico + m.ditado + m.letrafalta + m.ortografia + m.frase + m.rimas + m.pontuacao + m.dourado + m.metade + m.reta + m.parimpar + m.colorir + m.selos + m.jornada + m.cuidar + m.responsavel + m.ajustes + m.backup +
+    m.inicio + m.materias + m.missao + m.historias + m.atividades + m.silabas + m.memoria + m.somfigura + m.mercado + m.trem + m.ordem + m.pacote + m.relogio + m.regua + m.formas + m.grafico + m.ditado + m.letrafalta + m.ortografia + m.frase + m.rimas + m.pontuacao + m.dourado + m.metade + m.reta + m.parimpar + m.colorir + m.selos + m.jornada + m.cuidar + m.album + m.responsavel + m.ajustes + m.backup +
     '</div>' + m.portao + m.navegacao + m.confirmar + m.selonovo;
 
   const App = {
@@ -113,8 +113,9 @@
 
       const selos = LB.usarSelos(ctx);
       const jornada = LB.usarJornada(ctx);
-      // Festas: selos + trechos completos da jornada (js/jornada.js)
-      const seloNovo = LB.usarSeloNovo(ctx, Vue.computed(() => [...selos.selos.value, ...LB.jornada.chegadas(ctx.estrelas.value)]));
+      // Festas: selos + trechos completos da jornada (js/jornada.js) + figurinhas do álbum (js/album.js)
+      const seloNovo = LB.usarSeloNovo(ctx, Vue.computed(() => [...selos.selos.value, ...LB.jornada.chegadas(ctx.estrelas.value),
+        ...LB.album.festas(ctx.caderno.value && ctx.caderno.value.niv)]));
       LB.usarVoltarAparelho(ctx);   // voltar do celular = "← Voltar" da tela (js/voltar.js)
 
       return {
@@ -154,6 +155,7 @@
         ...seloNovo,
         ...jornada,
         ...LB.usarCuidar(ctx),
+        ...LB.usarAlbum(ctx),
         ...LB.usarAjustes(ctx),
         ...LB.usarResponsavel(ctx),
         ...confirmar,

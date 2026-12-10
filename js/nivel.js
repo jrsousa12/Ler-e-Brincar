@@ -65,6 +65,9 @@
     menor: faixa(h)[0], maior: faixa(h)[faixa(h).length - 1], ultimas: [...niv[h].u].map(x => x === 'C' ? '✔' : '✘').join(' ')
   }));
 
+  // Habilidades da BNCC que têm atividades (as brincadeiras ficam de fora); usado pelo álbum (js/album.js)
+  const habilidades = () => { faixa(''); return faixas ? Object.keys(faixas).sort() : []; };
+
   const recarregar = () => { faixas = null; }; // para os testes trocarem o conteúdo (as brincadeiras ficam)
-  LB.nivel = { de, registrar, subiu, faixa, painel, recarregar, definir, rodada, nome, JANELA, SOBE_COM, DESCE_COM };
+  LB.nivel = { de, registrar, subiu, faixa, painel, recarregar, definir, habilidades, rodada, nome, JANELA, SOBE_COM, DESCE_COM };
 })();

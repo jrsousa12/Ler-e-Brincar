@@ -9,11 +9,12 @@ LB.usarSeloNovo = function (ctx, selos) {
   const ganhos = () => selos.value.filter(s => s.desbloqueado).map(s => s.id);
 
   // Ao carregar (ou restaurar cópia antiga sem a lista): os selos que já existem contam como vistos.
+  // Marcas de novidades: quem já usava o app não ganha festa atrasada (jornada: trechos antigos; álbum: figurinhas já dominadas)
+  const MARCAS = ['jornada', 'album'];
   ctx.prepararSelos = () => {
-    if (!Array.isArray(ctx.selosVistos.value)) ctx.selosVistos.value = [...ganhos(), 'jornada'];
-    // Jornada (10/12): quem já tinha estrelas não ganha festa atrasada dos trechos antigos
-    else if (!ctx.selosVistos.value.includes('jornada'))
-      ctx.selosVistos.value = [...new Set([...ctx.selosVistos.value, ...ganhos(), 'jornada'])];
+    if (!Array.isArray(ctx.selosVistos.value)) ctx.selosVistos.value = [...ganhos(), ...MARCAS];
+    else if (MARCAS.some(m => !ctx.selosVistos.value.includes(m)))
+      ctx.selosVistos.value = [...new Set([...ctx.selosVistos.value, ...ganhos(), ...MARCAS])];
   };
 
   function mostrar() {

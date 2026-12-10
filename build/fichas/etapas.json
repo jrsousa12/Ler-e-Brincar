@@ -66,7 +66,8 @@
     "t_reta": "testes/t_reta.js",
     "t_parimpar": "testes/t_parimpar.js",
     "t_jornada": "testes/t_jornada.js",
-    "t_cuidar": "testes/t_cuidar.js"
+    "t_cuidar": "testes/t_cuidar.js",
+    "t_album": "testes/t_album.js"
   },
   "navegador": [
     "t_avisoerro",
@@ -99,7 +100,8 @@
     "t_reta",
     "t_parimpar",
     "t_jornada",
-    "t_cuidar"
+    "t_cuidar",
+    "t_album"
   ],
   "limite_linhas": 300,
   "mapa": {
@@ -387,7 +389,8 @@
     ],
     "js/telas/selonovo.js": [
       "t_celebracoes",
-      "t_jornada"
+      "t_jornada",
+      "t_album"
     ],
     "js/moldes/selonovo.js": [
       "t_celebracoes"
@@ -403,7 +406,8 @@
       "t_nova_brincadeira",
       "t_ondeparou",
       "t_jornada",
-      "t_cuidar"
+      "t_cuidar",
+      "t_album"
     ],
     "testes/t_celebracoes.js": [
       "t_celebracoes"
@@ -848,13 +852,15 @@
       "t_nivel",
       "t_caderno",
       "t_pacote",
-      "t_app"
+      "t_app",
+      "t_album"
     ],
     "js/nomeshab.js": [
       "t_nivel",
       "t_pacote",
       "t_ampliar",
-      "t_exportar_clau"
+      "t_exportar_clau",
+      "t_album"
     ],
     "testes/t_nivel.js": [
       "t_nivel"
@@ -1032,6 +1038,21 @@
     ],
     "js/capivara.js": [
       "t_cuidar"
+    ],
+    "js/album.js": [
+      "t_album"
+    ],
+    "js/telas/album.js": [
+      "t_album"
+    ],
+    "js/moldes/album.js": [
+      "t_album"
+    ],
+    "css/telas/album.css": [
+      "t_album"
+    ],
+    "testes/t_album.js": [
+      "t_album"
     ]
   }
 }
