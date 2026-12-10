@@ -26,11 +26,12 @@ ok(R.reformulada({ texto: bom }) && !R.reformulada(h), 'reconhece formato novo')
 const c = copia('build/reformular.js');
 const ped = path.join(c.pasta, 'pedidos'), sw = path.join(c.pasta, 'sw.js');
 fs.writeFileSync(sw, "const VERSAO = 'lb-v7';\n");
-process.env.REFORMULAR_PASTA = ped; process.env.SW_ARQ = sw;
+process.env.REFORMULAR_PASTA = ped; process.env.REFORMULAR_ZIP = path.join(c.pasta, 'pedidos.zip'); process.env.SW_ARQ = sw;
 const rodar = args => { const { execFileSync } = require('child_process');
   try { return execFileSync('node', [path.join(__dirname, '../build/reformular.js'), ...args], { env: { ...process.env, CONTEUDO_RAIZ: c.pasta } }).toString(); }
   catch (e) { return e.stdout.toString(); } };
 ok(rodar(['pedir', '--qtd', '30']).includes('lote-01.txt'), 'pedir cria lote-01');
+ok(fs.existsSync(process.env.REFORMULAR_ZIP), 'pedir entrega os lotes em .zip');
 const lote1 = fs.readFileSync(path.join(ped, 'lote-01.txt'), 'utf8');
 ok(lote1.startsWith('# ids: historia-01,') && lote1.includes('Texto atual:') && lote1.includes('[pista]') && lote1.includes('Nível 1:'), 'pedido traz texto, perguntas e regras');
 ok(fs.existsSync(path.join(ped, 'lote-03.txt')) && rodar(['pedir']).includes('Nada novo'), 'divide em lotes e não repete as já pedidas');

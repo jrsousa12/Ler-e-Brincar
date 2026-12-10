@@ -3,6 +3,7 @@
 //   node build/reformular.js                 painel: quantas já foram, lotes esperando resposta, próximo passo
 //   node build/reformular.js pedir [--qtd 5] um pedido por lote em build/pedidos/reformular/lote-NN.txt
 //                                            (roteiro + texto atual + as 3 perguntas de cada história)
+//   node build/reformular.js zip             junta num .zip os lotes ainda sem resposta (o pedir já faz isso)
 //   node build/reformular.js gravar [--ver]  lê cada lote-NN-resposta.txt, confere e grava o texto novo
 //                                            (--ver só mostra); o que não passa vai para lote-NN-conferencia.txt
 // Só troca o campo "texto"; título, perguntas e o resto ficam iguais. Sobe a VERSAO do sw.js ao gravar.
@@ -16,6 +17,7 @@ const { opcao } = require('./importar-comum');
 const R = require('./reformular-regras');
 const raiz = path.join(__dirname, '..');
 const pasta = () => process.env.REFORMULAR_PASTA || path.join(__dirname, 'pedidos', 'reformular');
+const arqZip = () => process.env.REFORMULAR_ZIP || path.join(__dirname, 'previas', 'reformular-pedidos.zip');
 const arqSw = () => process.env.SW_ARQ || path.join(raiz, 'sw.js');
 const rel = a => path.relative(raiz, a);
 
@@ -52,6 +54,17 @@ function pedir(qtd) {
     console.log(`${rel(path.join(pasta(), nome + '.txt'))}: ${grupo.map(h => h.id).join(', ')}`);
   }
   console.log('Cole cada lote no Gemini e salve a resposta como lote-NN-resposta.txt na mesma pasta. Depois: node build/reformular.js gravar');
+  zipar();
+}
+
+// Entrega ao dono em .zip (decisão de 10/12): os lotes que ainda esperam resposta
+function zipar() {
+  const abertos = lotes().filter(l => !fs.existsSync(l.resposta)).map(l => l.arq);
+  if (!abertos.length) return console.log('Nenhum lote esperando resposta para pôr no .zip.');
+  fs.mkdirSync(path.dirname(arqZip()), { recursive: true });
+  if (fs.existsSync(arqZip())) fs.unlinkSync(arqZip());
+  require('child_process').execFileSync('zip', ['-j', '-q', arqZip(), ...abertos]);
+  console.log(`${rel(arqZip())}: ${abertos.length} lote(s) para enviar ao dono.`);
 }
 
 function gravar(ver) {
@@ -87,8 +100,9 @@ if (require.main === module) {
   const a = process.argv.slice(2);
   try {
     if (a[0] === 'pedir') pedir(+opcao(a, '--qtd') || R.ficha.por_lote);
+    else if (a[0] === 'zip') zipar();
     else if (a[0] === 'gravar') process.exitCode = gravar(a.includes('--ver'));
     else painel();
   } catch (e) { console.log('ERRO: ' + e.message); process.exitCode = 1; }
 }
-module.exports = { lotes, pedir, gravar };
+module.exports = { lotes, pedir, gravar, zipar };
