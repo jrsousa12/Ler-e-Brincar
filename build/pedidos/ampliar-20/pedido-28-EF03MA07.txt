@@ -1,0 +1,183 @@
+Você vai criar 50 questões de Matemática em português do Brasil
+para uma criança de 8 anos (BNCC, 3º ano do Ensino Fundamental).
+Tema do lote: problemas de multiplicação.
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Existem dois tipos de questão. Pode misturar os dois na mesma lista.
+
+### Tipo 1: problema com conta (o programa cria as respostas erradas sozinho)
+
+{
+  "id": 1,
+  "conta": "11 - 4",
+  "resposta": 7,
+  "emoji": "🐟",
+  "enunciado": "No aquário havia 11 peixes. Vovô levou 4 para outro aquário. Quantos ficaram?",
+  "fraseFinal": "Ficaram 7 peixes."
+}
+
+- "conta": só dois números e um sinal: + (mais), - (menos), x (vezes) ou / (dividir). Ex.: "15 - 6".
+- A conta tem que ser exatamente a que resolve o enunciado.
+- Na subtração, o primeiro número é maior. Na divisão, a conta dá exata (sem resto).
+- "resposta": o resultado da conta, só o número. Faça a conta com cuidado: o programa confere.
+- "emoji": um emoji só, ligado ao problema (🍎, 🪙 para dinheiro, 🎈, 🐟...).
+- "enunciado": a história curta, com os dois números da conta escritos com algarismos (11, não "onze"),
+  terminando com a pergunta e o ponto de interrogação. No máximo 160 letras.
+- "fraseFinal": a resposta numa frase completa, com o número certo.
+
+### Tipo 2: questão de escolha (você escreve as 3 opções)
+
+{
+  "id": 2,
+  "enunciado": "Qual número vem depois do 49?",
+  "opcoes": ["48", "50", "59"],
+  "correta": 1,
+  "explicacao": "Depois do 49 vem o 50.",
+  "bncc": "EF02MA01",
+  "emoji": "🔢",
+  "tiposErradas": ["trocou_ideia", "dez_a_mais"]
+}
+
+- "opcoes": exatamente 3 opções, sem repetir.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira).
+- "explicacao": 1 ou 2 frases simples, que dizem a resposta certa e por que ela está certa.
+- "bncc": obrigatório (códigos abaixo).
+- "emoji": opcional.
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem. As duas de tipos DIFERENTES:
+  - "um_a_mais" / "um_a_menos": contou um a mais ou um a menos.
+  - "dez_a_mais" / "dez_a_menos": errou a dezena (59 em vez de 49).
+  - "inverteu_algarismos": trocou a ordem dos algarismos (21 e 12).
+  - "esqueceu_vai_um": esqueceu o "vai um" da soma.
+  - "subtraiu_ao_contrario": na subtração com troca, tirou o menor do maior em cada casa.
+  - "trocou_por_soma" / "trocou_por_subtracao": fez a conta errada (somou em vez de tirar, ou o contrário).
+  - "um_grupo_a_mais" / "um_grupo_a_menos": contou um grupo a mais ou a menos na multiplicação.
+  - "trocou_ideia": confundiu uma ideia com outra (antes e depois, dobro e metade, par e ímpar, maior e menor).
+  - "contrario": diz o contrário da certa (sim e não, sobra e falta).
+  - "perto": número perto da certa, que a criança daria contando errado.
+- Se a certa é um número, as erradas também são números, e perto dela
+  (diferença de no máximo 10, ou de metade da certa quando ela for grande).
+- A certa NÃO pode ficar no meio, à mesma distância das duas erradas (ex.: 49, 50, 51 ou 40, 50, 60):
+  a criança acertaria sem pensar.
+- Nada de errada absurda, que a criança descarta sem pensar.
+- Códigos BNCC mais usados:
+  - 2º ano: EF02MA01 (comparar e ordenar números), EF02MA04 (compor e decompor), EF02MA05 (fatos de mais e menos),
+    EF02MA06 (problemas de mais e menos), EF02MA07 (multiplicação), EF02MA08 (dobro e metade),
+    EF02MA09 (sequências), EF02MA20 (dinheiro).
+  - 3º ano: EF03MA01 (ler e escrever números), EF03MA03 (fatos básicos), EF03MA05 (cálculo mental),
+    EF03MA06 (problemas de mais e menos), EF03MA07 (multiplicação), EF03MA08 (divisão), EF03MA24 (compras e troco).
+
+## Cuidados de escrita
+
+- Use problemas com conta (tipo 1) sempre que der; o tipo 2 só para o que não é uma conta só.
+- Números do tamanho certo: 2º ano até 100; 3º ano até 1000.
+- Não use o caractere "|" em nenhum lugar.
+- Nenhum texto pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Português do Brasil, frases curtas, situações de casa, escola, família, bichos e brincadeiras.
+
+Faça questões MAIS DIFÍCEIS que as que já existem (as fáceis já estão no app): umas 25 de nível 2 (médio): números até 50 no 2º ano e até 500 no 3º ano; uma etapa só; e umas 25 de nível 3 (mais difícil): números maiores dentro do ano (até 100 no 2º ano, até 1000 no 3º ano), ou problema de duas etapas curtas, ou comparar e completar quanto falta.
+Em TODA questão, acrescente o campo "nivel": 2 ou "nivel": 3 (número), conforme a dificuldade dela.
+Atenção: todas as 50 questões são deste tema (BNCC EF03MA07). Nas questões de escolha, use "bncc": "EF03MA07".
+A lista é longa: entregue o JSON num arquivo EF03MA07.zip, com EF03MA07.json dentro (se não puder mandar arquivo, responda só com o JSON).
+Não repita nem copie estas, que já existem no app (nem com outras palavras):
+- Se 2 grupos têm 3 bolas cada, quantas bolas há?
+- Cada caixa tem 4 lápis. Quantos lápis tem em 2 caixas?
+- Cada pacote tem 5 figurinhas. Quantas há em 3 pacotes?
+- Na feira, cada saco tem 10 laranjas. Uma banca tem 4 sacos e mais 7 laranjas soltas. Quant
+- Uma dúzia tem 12 unidades. A cliente da feira levou duas dúzias de bananas. Quantas banana
+- Lucas comprou 1 dúzia de ovos (R$ 12,00) e 2 maços de cheiro-verde (R$ 3,00 cada). Quanto  → R$ 18,00
+- Cada caixa tem 2 ursinhos. Quantos ursinhos há em 4 caixas?
+- Cada estojo tem 2 lápis. Quantos lápis há em 5 estojos?
+- Cada aquário tem 5 peixes. Quantos peixes há em 3 aquários?
+- Cada joaninha tem 2 antenas. Quantas antenas têm 8 joaninhas?
+- No quarto há 4 pares de tênis. Sabendo que cada par tem 2 tênis, quantos tênis são?
+- No jardim há 4 vasos e cada vaso tem 5 flores. Quantas flores há no jardim?
+- No bicicletário da escola há 6 bicicletas. Cada bicicleta tem 2 rodas. Quantas rodas há ao
+- Pedro brincava com 4 carrinhos. Cada carrinho tem 4 rodas. Quantas rodas têm os 4 carrinho
+- Papai comprou 3 sacolas com 7 laranjas em cada sacola. Quantas laranjas ele comprou?
+- Cada pessoa tem 10 dedos nos pés. Quantos dedos nos pés têm 2 crianças juntas?
+- Para a festa, tia Bia encheu 5 sacos com 9 balões em cada saco. Quantos balões ela encheu?
+- Caio tem 3 caixas com 10 carrinhos em cada uma e mais 5 carrinhos soltos. Quantos carrinho → 35
+- Cada joaninha tem 4 pintinhas nas asas. Quantas pintinhas têm 8 joaninhas juntas?
+- Papai encheu 9 sacolas com 7 tangerinas em cada sacola. Quantas tangerinas ele colheu?
+- Bia comprou 4 pacotes com 10 adesivos em cada um e ganhou mais 6 soltos. Quantos adesivos  → 46
+- Na biblioteca há 3 estantes e cada estante tem 8 livros de aventuras. Quantos livros há ao
+- Na sala de aula há 8 mesas e cada mesa tem 5 giz de cera coloridos. Quantos giz de cera há
+- No sítio do vovô há 7 tanques e cada tanque tem 8 peixes pequenos. Quantos peixes há nos t
+- Na horta da escola há 5 canteiros com 10 pés de alface em cada um e mais 4 pés num vaso. Q → 54
+- Lucas guardou 6 pacotes com 10 bolinhas de gude em cada um e deixou 8 bolinhas na sacola.  → 68
+- Mamãe fez 4 pacotes de biscoito e cada pacote tem 6 biscoitos. Quantos biscoitos há ao tod
+- Em 5 cestas, cada cesta tem 3 maçãs. Quantas maçãs há ao todo?
+- Na geladeira há 6 caixas e cada caixa tem 2 ovos. Quantos ovos há ao todo?
+- A professora deu 3 estojos e cada estojo tem 8 lápis. Quantos lápis são ao todo?
+- No jardim há 7 vasos e cada vaso tem 4 flores. Quantas flores há ao todo?
+- Bruno ganhou 2 sacos e cada saco tem 9 balas. Quantas balas ele ganhou?
+- Em 8 folhas, cada folha tem 3 joaninhas. Quantas joaninhas há ao todo?
+- Na parede há 5 cartelas e cada cartela tem 5 estrelas. Quantas estrelas há ao todo?
+- Na excursão foram 4 vans e cada van tem 7 crianças. Quantas crianças foram?
+- Na biblioteca há 6 prateleiras e cada prateleira tem 4 livros. Quantos livros há ao todo?
+- Vovó arrumou 3 pratos com 6 rosquinhas em cada um. Quantas rosquinhas há ao todo?
+- Na mesa há 4 potes e cada pote guarda 8 gizes de cera. Quantos gizes há ao todo?
+- Mamãe preparou 5 espetinhos com 7 morangos em cada um. Quantos morangos ela usou?
+- Na padaria há 6 bandejas com 4 bolinhos em cada bandeja. Quantos bolinhos há ao todo?
+- Para enfeitar a sala, Bia amarrou 7 cachos com 3 balões em cada cacho. Quantos balões ela 
+- No sítio há 8 cachorrinhos e cada um tem 4 patas. Quantas patas os cachorrinhos têm juntos
+- Caio alinhou 9 carrinhos na pista. Cada carrinho tem 4 rodas. Quantas rodas há ao todo?
+- No varal há 5 pares de meias. Cada par tem 2 meias, mas cada pacote tinha 6. Quantos itens
+- Na fruteira há 6 cachos de uva e cada cacho tem 9 uvas grandes. Quantas uvas há ao todo?
+- Cada mão tem 5 dedos. Quantos dedos há em 4 mãos juntas?
+- Na pista de corrida há 7 triciclos e cada triciclo tem 3 rodas, mas 7 quadriciclos têm 4 r
+- Na sapateira há 9 pares de sapatos. Sabendo que cada par tem 2 pés, quantos sapatos há ao 
+- Uma dúzia tem 12 ovos. Quantos ovos há em 3 dúzias?
+- A merendeira comprou 4 dúzias de bananas (12 bananas em cada dúzia). Quantas bananas ela c
+- Na caixa grande vieram 3 sacos com 100 blocos de montar em cada saco. Quantos blocos viera
+- No viveiro há 7 periquitos e cada um tem 2 asas. Quantas asas os periquitos têm juntos?
+- Na barraca da feira há 3 caixas com 10 mangas em cada uma e mais 4 mangas soltas. Quantas  → 34
+- Igor guardou 5 envelopes com 10 figurinhas em cada um e deixou 9 figurinhas na mesa. Quant → 59
+- Qual multiplicação representa a soma 6 + 6 + 6 + 6? → 4 x 6
+- Qual soma de parcelas iguais corresponde à multiplicação 5 x 3? → 3 + 3 + 3 + 3 + 3
+- Para organizar 3 filas com 5 cadeiras em cada fila, quantas cadeiras são necessárias? → 15
+- Uma camisa pode ser usada com 3 bermudas diferentes. Se Pedro tem 2 camisas e 3 bermudas,  → 6
+- Cada formiga tem 6 patas. Quantas patas têm 3 formigas juntas?
+- Cada aranha tem 8 patas. Quantas patas têm 3 aranhas juntas?
+- Cada polvo tem 8 tentáculos. Quantos tentáculos têm 3 polvos juntos?
+- Qual multiplicação representa a soma 7 + 7 + 7 + 7 + 7? → 5 x 7
+- Qual soma de parcelas iguais corresponde à multiplicação 4 x 9? → 9 + 9 + 9 + 9
+- Para organizar 6 fileiras com 4 cadeiras em cada fileira, quantas cadeiras são precisas? → 24
+- Ana tem 3 blusas e 4 saias diferentes. De quantas maneiras ela pode combinar 1 blusa e 1 s → 12
+- Na sorveteria há 4 sabores de sorvete e 2 tipos de casquinha. Quantas opções diferentes ex → 8
+- Vovó colocou 4 bandejas no forno com 8 biscoitos em cada uma. Quantos biscoitos ela assou?
+- Na quitanda há 6 caixotes com 7 mexericas em cada um. Quantas mexericas há ao todo?
+- Cada caixa tem 8 gizes de cera. Quantos gizes de cera há em 5 caixas iguais?
+- Mamãe preparou 9 potinhos de sobremesa e colocou 3 morangos em cada um. Quantos morangos e
+- A professora organizou 7 pilhas com 6 cadernos em cada uma. Quantos cadernos ela empilhou?
+- A cozinheira comprou 8 caixinhas com 6 ovos em cada uma. Quantos ovos ela comprou?
+- Na padaria há 4 prateleiras com 9 bolinhos em cada uma. Quantos bolinhos há ao todo?
+- No canteiro da escola há 7 fileiras com 9 mudas de girassol em cada fila. Quantas mudas há
+- Um tabuleiro de damas tem 8 linhas com 8 quadradinhos em cada linha. Quantos quadradinhos 
+- A diretora entregou 6 estojos novos com 8 canetinhas em cada um. Quantas canetinhas foram 
+- Tia Lúcia fez 9 saquinhos surpresa com 6 balas de goma em cada um. Quantas balas ela coloc
+- No torneio da escola jogaram 7 times com 5 crianças em cada time. Quantas crianças partici
+- Caio montou 8 torres usando 7 peças de encaixe em cada torre. Quantas peças ele usou?
+- Na aula de arte há 9 grupos e cada grupo recebeu 8 pincéis. Quantos pincéis foram distribu
+- Uma caixa grande de lápis de cor tem 12 unidades. Quantos lápis há em 5 caixas iguais?
+- Cada partida de videogame durou 15 minutos. Quantos minutos duraram 4 partidas seguidas?
+- Cada caixinha da secretaria guarda 100 clipes. Quantos clipes há em 4 caixinhas?
+- Cada copinho descartável leva 200 mililitros de água. Quantos mililitros cabem em 5 copinh
+- Um time de futebol entra em campo com 11 jogadores. Quantos jogadores há em 6 times comple
+- Uma semana tem 7 dias. Quantos dias há em 10 semanas completas?
+- A confeiteira arrumou 8 caixas com 9 docinhos em cada uma. Quantos docinhos ela arrumou?
+- No parque havia 9 esquilos e cada um guardou 9 nozes na toca. Quantas nozes eles guardaram
+- Bianca leu 14 páginas de seu livro por dia durante 3 dias. Quantas páginas ela leu ao todo
+- Cada pacote de papel colorido vem com 12 folhas. Quantas folhas há em 4 pacotes?
+- Considerando que um mês tem 30 dias, quantos dias há em 3 meses?
+- Qual multiplicação representa a soma 8 + 8 + 8 + 8 + 8? → 5 x 8
+- Qual soma de parcelas iguais corresponde à multiplicação 6 x 4? → 4 + 4 + 4 + 4 + 4 + 4
+- Lucas tem 3 camisetas e 4 calças diferentes. De quantas maneiras ele pode se vestir? → 12
+- Na lanchonete há 5 tipos de suco e 3 tipos de sanduíche. Quantos lanches diferentes dá par → 15
+- Na horta da escola há 7 canteiros com 10 mudas em cada um e mais 3 mudas num vaso. Quantas → 73
+- No auditório foram organizadas 5 fileiras com 9 cadeiras em cada fileira. Quantas cadeiras → 45
+- Beto colou 8 páginas do álbum com 10 figurinhas cada e sobraram 6 figurinhas. Quantas ele  → 86
+- Para a sobremesa há 4 sabores de gelatina e 4 tipos de calda. Quantas combinações diferent → 16
+- Qual multiplicação tem o mesmo resultado que 3 x 8? → 4 x 6

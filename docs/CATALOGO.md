@@ -322,8 +322,9 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `build/ajustar-mat.js` | 105 | Motor de ajuste de Matemática: acha opções fracas (certa no meio à mesma distância das erradas, |
 | `build/ajustar-regras.js` | 74 | Regras do motor de ajuste (build/ajustar-lp.js), sem ler nem gravar arquivos. |
 | `build/ampliar-dados.js` | 78 | Dados do motor build/ampliar.js: quantas questões cada tema tem, o registro das rodadas e a escolha dos temas. |
+| `build/ampliar-pedido.js` | 53 | Textos extras do pedido do "ampliar" (build/ampliar.js): só questões de escolha e a dificuldade por nível. |
 | `build/ampliar-repetidas.js` | 45 | Conferidor de repetidas do motor build/ampliar.js: tira da resposta da outra IA as questões iguais ou quase iguais |
-| `build/ampliar.js` | 197 | Motor "ampliar os temas": 1ª onda somou 25 questões a cada tema (habilidade da BNCC); as ondas seguintes levam cada tema |
+| `build/ampliar.js` | 201 ⚠ | Motor "ampliar os temas": 1ª onda somou 25 questões a cada tema (habilidade da BNCC); as ondas seguintes levam cada tema |
 | `build/antes-depois-pagina.js` | 62 | Peças do motor antes/depois (build/antes-depois.js) que rodam dentro da página ou no navegador. |
 | `build/antes-depois.js` | 163 | Motor antes/depois (Etapa A, 27/11): prova que uma mudança no CSS não mudou nada na tela. |
 | `build/apagar-item.js` | 15 | Apaga itens inteiros de um banco de conteúdo pelo id (sem imprimir o conteúdo). |
@@ -350,8 +351,8 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `build/gerar-silabas.js` | 101 | Motor gerador da brincadeira "Monte a Palavra": de uma linha com a palavra separada em sílabas, |
 | `build/icones.js` | 29 | Gera os ícones PNG do app (icones/). Uso: node build/icones.js |
 | `build/importar-comum.js` | 39 | Peças comuns dos importadores de lote em JSON (importar-lp, importar-mat) e da linha de comando. |
-| `build/importar-lp.js` | 75 | Importador de Português: transforma o lote em JSON enviado pelo dono num pedido do gerar-lp. |
-| `build/importar-mat.js` | 117 | Importador de Matemática: transforma o lote em JSON enviado pelo dono num pedido do gerar-mat. |
+| `build/importar-lp.js` | 77 | Importador de Português: transforma o lote em JSON enviado pelo dono num pedido do gerar-lp. |
+| `build/importar-mat.js` | 120 | Importador de Matemática: transforma o lote em JSON enviado pelo dono num pedido do gerar-mat. |
 | `build/item.js` | 131 | Motor de item único: mostra, busca e altera um item de conteudo/*.js sem abrir o arquivo. |
 | `build/nova-brincadeira.js` | 116 | Motor "brincadeira nova": cria os 5 arquivos de uma brincadeira e liga tudo no app, de uma vez. |
 | `build/pedido.js` | 100 | Peças comuns dos geradores de conteúdo (gerar-mat, gerar-lp, gerar-historia). |
@@ -372,7 +373,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_ajustar.js` | 108 | Teste guardado: motor de ajuste de Português (build/ajustar-lp.js, regras em build/ajustar-regras.js, |
 | `testes/t_ajustar_mat.js` | 62 | Teste guardado: ajuste de Matemática (build/ajustar-mat.js e build/ajustar-mat-regras.js). |
 | `testes/t_album.js` | 72 | Teste guardado: Álbum de figurinhas (Fase 14, etapa 11). Regras em js/album.js, tela js/telas/album.js. |
-| `testes/t_ampliar.js` | 128 | Teste guardado: motor de ampliação dos temas em rodadas (build/ampliar.js + build/ampliar-dados.js). |
+| `testes/t_ampliar.js` | 142 | Teste guardado: motor de ampliação dos temas em rodadas (build/ampliar.js + build/ampliar-dados.js). |
 | `testes/t_app.js` | 175 | Teste guardado: abre o app no navegador (Playwright) e confere as telas principais. |
 | `testes/t_avisoerro.js` | 40 | Teste guardado: aviso de erro com "Recomeçar" (js/avisoerro.js), no navegador. |
 | `testes/t_backup.js` | 46 | Teste guardado: cópia de segurança do progresso (js/backup.js). |

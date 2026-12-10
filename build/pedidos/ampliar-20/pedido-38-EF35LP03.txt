@@ -1,0 +1,188 @@
+Você vai criar 50 questões de leitura e interpretação de texto em português do Brasil
+para uma criança de 8 anos (BNCC, 3º ano do Ensino Fundamental).
+Tema do lote: ideia principal do texto (do que o texto fala).
+Dificuldade: Faça questões MAIS DIFÍCEIS que as que já existem (as fáceis já estão no app): umas 25 de nível 2 (médio): texto de 3 ou 4 frases; a resposta junta duas informações do texto; e umas 25 de nível 3 (mais difícil): texto de 4 ou 5 frases; a resposta pede entender o que não está escrito com todas as letras, e as erradas parecem certas à primeira vista.
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Cada questão é um objeto assim:
+
+[
+  {
+    "id": 1,
+    "textoBase": "Lia acordou cedo. Calçou as botas e pegou o guarda-chuva antes de sair.",
+    "enunciado": "Qual pista do texto mostra que estava chovendo?",
+    "opcoes": [
+      "Ela pegou o guarda-chuva.",
+      "Ela acordou bem cedo.",
+      "Ela saiu sem as botas."
+    ],
+    "correta": 0,
+    "explicacao": "Quem pega guarda-chuva espera chuva. Acordar cedo não tem a ver com o tempo.",
+    "tiposErradas": ["trecho", "contrario"]
+  }
+]
+
+- "id": número de 1 em diante.
+- "textoBase": texto curto (2 a 5 frases) que a criança lê. Pode faltar só se o enunciado já trouxer tudo.
+- "enunciado": a pergunta, curta e clara.
+- "opcoes": exatamente 3 opções.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira). Varie a posição.
+- "explicacao": 1 ou 2 frases simples dizendo por que a certa está certa.
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem (lista abaixo).
+
+## Regras da resposta certa
+
+- Curta: no máximo 45 letras no 2º ano e 60 no 3º ano.
+- Quando a pergunta fala em "pista" ou "segundo o texto", a certa usa palavras do próprio texto
+  (no máximo 1 palavra nova).
+- Só uma opção pode estar certa.
+
+## Regras das respostas erradas
+
+- Cada errada tem quase o mesmo tamanho da certa (nem muito menor, nem muito maior).
+- Mesmo jeito de frase da certa: se a certa começa com "Porque" ou "Para", as erradas também.
+- A errada nunca pode ser verdade pelo texto.
+- Nada de opção absurda que a criança descarta sem ler (lua, neve, dinossauro, foguete, mágica...).
+- As duas erradas de uma questão são de tipos DIFERENTES. Tipos aceitos:
+  - 2º e 3º ano:
+    - "trecho": outra informação verdadeira do texto, mas que não responde à pergunta.
+    - "contrario": diz o contrário do que o texto conta.
+    - "troca": troca o personagem, o objeto, o lugar ou o momento.
+    - "inventado": coisa possível no dia a dia, mas que o texto não conta.
+  - Só no 3º ano, também:
+    - "parcial": só uma parte da resposta, ou uma parte certa junto com uma errada.
+    - "exagero": generaliza ou exagera (sempre, nunca, todos, nenhum).
+
+## Cuidados de escrita
+
+- Português do Brasil, frases curtas, palavras do dia a dia de uma criança.
+- Não use o caractere "|" em nenhum lugar.
+- Nenhuma opção ou explicação pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Situações de casa, escola, família, bichos e brincadeiras; nada assustador ou triste demais.
+
+Em TODA questão, acrescente o campo "nivel": 2 ou "nivel": 3 (número), conforme a dificuldade dela.
+Atenção: todas as 50 questões são deste tema (BNCC EF35LP03).
+A lista é longa: entregue o JSON num arquivo EF35LP03.zip, com EF35LP03.json dentro (se não puder mandar arquivo, responda só com o JSON).
+Não repita nem copie estas, que já existem no app (nem com outras palavras):
+- Leia: "À noite, a família de Isa ouviu música na sala. Cada um escolheu uma canção." Qual  → O texto fala sobre uma família que ouve 
+- Leia: "Lia pegou papel, cola e canetas. Ela fez um cartão com coração para a mãe." Sobre o → O texto fala sobre uma menina que faz um
+- Leia: "Téo subiu a escada contando cada degrau. Ele parou no último e sorriu." Qual é o as → O texto fala sobre um menino que conta o
+- Leia: "A turma estudou os animais do mar. Eles viram fotos de peixes e tartarugas." Do que → O texto fala sobre uma turma que estuda 
+- Leia: "Na sala, Bia trocou de lugar com o colega. Os dois ficaram perto da janela." Qual é → O texto fala sobre uma menina que troca 
+- Leia: "O cachorro de Nino correu atrás de uma borboleta. Ele pulou no jardim e abanou o ra → O texto fala sobre um cachorro que segue
+- Leia: "A família organizou os sapatos na entrada. Cada par ficou no seu lugar." Qual é o a → O texto fala sobre uma família que organ
+- Leia: "Ivo preparou uma salada com a mãe. Ele lavou as folhas e cortou o tomate." Do que o → O texto fala sobre um menino que faz uma
+- Leia: "Clara levou um livro para a amiga. Ela emprestou o livro por dois dias." Qual é a i → O texto fala sobre uma menina que empres
+- Leia: "A professora pediu ajuda com a lousa. Rafa pegou o apagador e limpou tudo." Sobre o → O texto fala sobre um aluno que apaga a 
+- Leia: "A gata escondeu o brinquedo debaixo do sofá. Depois miou para chamar a dona." Qual  → O texto fala sobre uma gata que esconde 
+- Leia: "No quintal, Bia fez bolhas de sabão. Ela soprou o canudo e viu as bolhas voarem." D → O texto fala sobre uma menina que faz bo
+- Leia: "Beto ganhou um relógio do avô. Ele aprendeu a ver as horas e a se organizar." Qual  → O texto fala sobre um menino que aprende
+- Leia: "A família montou um quebra-cabeça na mesa. Cada um encaixou várias peças." Sobre o  → O texto fala sobre uma família que monta
+- Leia: "A turma visitou a feira de livros da escola. Cada aluno escolheu um livro para folh → O texto fala sobre uma turma que visita 
+- Leia: "Nina encheu a tigela de água. Ela colocou na sombra para o cachorro beber." Do que  → O texto fala sobre uma menina que dá águ
+- Leia: "Léo guardou as moedas no cofrinho. Ele quer juntar para comprar um jogo." Qual é a  → O texto fala sobre um menino que guarda 
+- Leia: "Vovó ensinou a neta a fazer pão. Elas misturaram farinha e esperaram a massa cresce → O texto fala sobre uma avó que ensina a 
+- Leia: "Um passarinho pousou na janela. Ele cantou por um tempo e depois voou." Qual é a id → O texto fala sobre um passarinho que can
+- Leia: "Lila pintou as unhas com a prima. Elas escolheram cores diferentes e esperaram seca → O texto fala sobre uma menina que pinta 
+- Leia: "Davi organizou seus livros na estante. Ele separou os de história e os de ciências. → O texto fala sobre um menino que organiz
+- Leia: "A família fez um piquenique no quintal. Eles estenderam uma toalha e comeram frutas → O texto fala sobre uma família que faz p
+- Leia: "Na sala, Ana viu que o colega estava com dúvida. Ela explicou a lição com calma." Q → O texto fala sobre uma aluna que ajuda o
+- Leia: "Lia procurava seu chapéu. Ela olhou no quarto e achou o chapéu atrás da porta." Do  → O texto fala sobre uma menina que procur
+- Leia: "O cachorro de Rafa aprendeu um truque. Ele senta e levanta a pata quando ganha peti → O texto fala sobre um cachorro que apren
+- Leia: "A turma preparou uma peça de teatro. Cada aluno escolheu um personagem." Sobre o qu → O texto fala sobre uma turma que faz uma
+- Leia: "Na varanda, Nina molhou as plantas. Ela usou um regador pequeno e não derramou água → O texto fala sobre uma menina que molha 
+- Leia: "O brinquedo de Ivo quebrou. Ele pegou fita e consertou a rodinha." Do que o texto f → O texto fala sobre um menino que consert
+- Leia: "A gata segue a dona pela casa. Ela mia quando quer colo." Qual é a ideia principal  → O texto fala sobre uma gata que segue a 
+- Leia: "No sábado, a família lavou o carro junto. Cada um ajudou com um pano." Sobre o que  → O texto fala sobre uma família que lava 
+- Leia: "Na feira, Bia escolheu uma fruta. Ela pegou uma maçã vermelha e colocou na sacola." → O texto fala sobre uma menina que escolh
+- Leia: "Téo dobrou uma folha de papel. Ele fez um avião e lançou no corredor." Do que o tex → O texto fala sobre um menino que faz um 
+- Leia: "Depois da pintura, a turma limpou as mesas. Eles usaram panos e guardaram os pincéi → O texto fala sobre uma turma que limpa a
+- Leia: "Com a mãe, Lila foi à biblioteca. Ela escolheu um livro de contos para levar." Sobr → O texto fala sobre uma menina que vai à 
+- Leia: "Beto treinou o cadarço até acertar. Agora ele amarra o tênis sozinho." Qual é o ass → O texto fala sobre um menino que aprende
+- Leia: "À tarde, a família assistiu a um filme em casa. Eles fizeram pipoca e sentaram no s → O texto fala sobre uma família que assis
+- Leia: "No jardim, Lila viu uma borboleta. Ela ficou quieta para não assustar o inseto." Qu → O texto fala sobre uma menina que vê uma
+- Leia: "O cachorro ganhou uma casinha nova. Ele entrou, deu uma volta e deitou para dormir. → O texto fala sobre um cachorro que dorme
+- Leia: "A turma aprendeu a reciclar o lixo. Eles separaram papel, plástico e restos de comi → O texto fala sobre uma turma que aprende
+- Leia: "Mila fez uma lista de compras com a mãe. Ela escreveu frutas, pão e leite." Do que  → O texto fala sobre uma menina que faz um
+- Leia: "Na escola, Téo ajudou a regar a horta. Ele encheu o regador e molhou as mudas." Qua → O texto fala sobre um menino que ajuda a
+- Leia: "Vovó mostrou fotos antigas para os netos. Eles riram ao ver a vovó criança." Sobre  → O texto fala sobre uma avó que mostra fo
+- Leia: "Lia chamou os amigos para brincar. Ela organizou uma roda e escolheu a primeira bri → O texto fala sobre uma menina que organi
+- Leia: "Da janela, Nando viu a chuva cair. Ele ficou olhando as gotas no vidro." Do que o t → O texto fala sobre um menino que observa
+- Leia: "A família preparou suco de laranja. Cada um apertou uma laranja e encheu o copo." Q → O texto fala sobre uma família que prepa
+- Leia: "Bia escreveu uma carta para a amiga. Ela contou sobre a festa da escola." Sobre o q → O texto fala sobre uma menina que escrev
+- Leia: "O gato viu a bolinha rolar. Ele correu e tentou pegar com a pata." Qual é o assunto → O texto fala sobre um gato que tenta peg
+- Leia: "A turma fez um mural de desenhos. Cada aluno colou seu desenho na parede." Do que o → O texto fala sobre uma turma que faz um 
+- Leia: "Beto colocou a coleira no cachorro. Ele levou o cachorro para passear na praça." Qu → O texto fala sobre um menino que leva o 
+- Leia: "Lia aprendeu a contar até dez. Ela contou os dedos e depois os brinquedos." Sobre o → O texto fala sobre uma menina que aprend
+- Leia: "A família arrumou a mala para viajar. Eles colocaram roupa e escova de dente." Qual → O texto fala sobre uma família que arrum
+- Leia: "No chão da sala, Téo achou um lápis. Ele perguntou de quem era e devolveu." Do que  → O texto fala sobre um aluno que encontra
+- Leia: "Com o pai, Lila fez um bolo de banana. Eles amassaram as bananas e misturaram na ma → O texto fala sobre uma menina que faz bo
+- Leia: "A turma cantou uma música na sala. Todos acompanharam a professora com palmas." Sob → O texto fala sobre uma turma que canta u
+- Leia: "Nina guardou os lápis na caixa. Ela organizou a mesa antes de sair." Do que o texto → O texto fala sobre uma menina que guarda
+- Leia: "Tico é um cachorro alegre. Tico gosta de correr no quintal. Tico abana o rabo quand → Do cachorro Tico.
+- Leia: "A gata Mimi dorme na rede. Mimi lambe a patinha. Mimi gosta de ficar no sol." Sobre → Da gata Mimi.
+- Leia: "Bia pinta desenhos coloridos. Bia usa lápis de cor. Bia guarda os desenhos na pasta → Dos desenhos da Bia.
+- Leia: "O coelho Pipoca come cenoura. Pipoca pula pela grama. Pipoca tem orelhas grandes."  → Do coelho Pipoca.
+- Leia: "Pedro anda de bicicleta na praça. Pedro toca a campainha. Pedro pedala devagar." Do → De Pedro andando de bike.
+- Leia: "A tartaruga Lenta anda devagar. Lenta passeia pelo jardim. Lenta gosta de folhas ve → Da tartaruga Lenta.
+- Leia: "Sofia lê histórias antes de dormir. Sofia escolhe livros com figuras. Sofia guarda  → De Sofia lendo livros.
+- Leia: "O pato Zeca nada na lagoa. Zeca bate as asas na água. Zeca faz barulho feliz." Sobr → Do pato Zeca na lagoa.
+- Leia: "Lucas rega as plantas no quintal. Lucas usa o regador azul. Lucas cuida das flores. → De Lucas cuidando de plantas.
+- Leia: "A galinha Pintadinha cisca no terreiro. Pintadinha bica o milho. Pintadinha chama o → Da galinha Pintadinha.
+- Leia: "Duda monta blocos coloridos no tapete. Duda faz torres altas. Duda mostra a torre p → De Duda brincando de montar.
+- Leia: "O peixe Dourado nada no aquário. Dourado abre e fecha a boca. Dourado segue o dedo  → Do peixe Dourado.
+- Leia: "Caio arruma a mochila para a aula. Caio coloca o caderno e o estojo. Caio fecha o z → De Caio arrumando a mochila.
+- Leia: "A abelha Zuzu voa pelo jardim. Zuzu pousa nas flores. Zuzu leva pólen com cuidado." → Da abelha Zuzu.
+- Leia: "Vovó faz bolo de banana na cozinha. Vovó amassa as bananas maduras. Vovó coloca o b → Da vovó fazendo bolo.
+- Leia: "O cavalo Trovão corre no pasto. Trovão balança a crina ao vento. Trovão para perto  → Do cavalo Trovão.
+- Leia: "Mari toca chocalho com o bebê. Mari canta uma música calma. Mari sorri para o bebê. → De Mari brincando com o bebê.
+- Leia: "O macaquinho Chico sobe no galho. Chico pega uma fruta madura. Chico balança a caud → Do macaquinho Chico.
+- Leia: "Rafa lava as mãos antes do lanche. Rafa passa sabão com calma. Rafa enxágua e seca  → De Rafa lavando as mãos.
+- Leia: "A coruja Luna abre os olhos à noite. Luna observa a árvore quietinha. Luna gira a c → Da coruja Luna.
+- Leia: "A feira de sábado enche a rua de cor e cheiro bom. Dona Sônia escolhe mangas bem do → O movimento da feira de sábado.
+- Leia: "O cuidado com os dentes evita cáries e dor. Escovar depois das refeições ajuda a li → Do cuidado diário com os dentes.
+- Leia: "A horta da escola ganhou mudas de alface e coentro. Os alunos cavaram a terra com p → A horta cuidada pelos alunos.
+- Leia: "A chuva da tarde refrescou o bairro inteiro. As folhas das árvores ficaram brilhant → A chuva da tarde e seus efeitos.
+- Leia: "Brincar de esconde-esconde reúne a turma no recreio. Quem conta fica de olhos fecha → A brincadeira de esconde-esconde.
+- Leia: "A biblioteca do bairro tem muitos livros infantis. As estantes ficam separadas por  → A biblioteca e seus livros.
+- Leia: "Economizar água ajuda o planeta e evita desperdício. Fechar a torneira ao ensaboar  → Como economizar água no dia a dia.
+- Leia: "A viagem de barco pelo rio foi calma e bonita. O motor fazia um som suave na água.  → O passeio de barco pelo rio.
+- Leia: "O cachorro Bob aprendeu a sentar quando ganha carinho. Ele presta atenção na voz de → Bob aprendendo comandos.
+- Leia: "O café da manhã dá energia para começar bem o dia. Pão, fruta e leite matam a fome  → A importância do café da manhã.
+- Leia: "A roda de leitura da turma aconteceu na sombra da mangueira. Cada aluno trouxe um c → A roda de leitura da turma.
+- Leia: "Separar o lixo ajuda na reciclagem e limpa a cidade. Papel, vidro e plástico vão pa → Separar o lixo para reciclar.
+- Leia: "O ensaio da peça de teatro deixou a turma animada. Os atores treinavam as falas com → O ensaio da peça de teatro.
+- Leia: "Andar de patins exige equilíbrio e bastante treino. Joelheiras protegem em caso de  → Aprender a andar de patins.
+- Leia: "O cuidado com os animais de estimação exige carinho e atenção. Eles precisam de águ → Cuidar bem dos animais de estimação.
+- Leia: "A festa junina da escola teve música, dança e comidas típicas. As bandeirinhas enfe → A festa junina da escola.
+- Leia: "Dormir bem ajuda o corpo a descansar e crescer com saúde. Um quarto escuro e silenc → A importância de dormir bem.
+- Leia: "O jogo de tabuleiro ensinou a esperar a vez e respeitar regras. Quatro amigos jogav → O jogo de tabuleiro com amigos.
+- Leia: "Plantar árvores deixa o ar mais fresco e dá sombra. As raízes ajudam a segurar a te → Os benefícios de plantar árvores.
+- Leia: "O passeio ao zoológico encantou as crianças do 3º ano. Elas observaram macacos, ara → O passeio da turma ao zoológico.
+- Leia: "A biblioteca da escola foi reformada neste mês. As paredes ganharam tinta azul clar → A reforma da biblioteca da escola.
+- Leia: "Brincar de pular corda é um exercício divertido para as crianças. Duas pessoas bate → Da brincadeira de pular corda.
+- Leia: "O lanche coletivo animou a tarde da turma. Cada aluno trouxe uma fruta ou um suco n → O lanche coletivo da turma
+- Leia: "Os golfinhos são animais marinhos muito inteligentes. Eles vivem em grupos e se com → Como são os golfinhos.
+- Leia: "A coleta seletiva ajuda a manter o bairro mais limpo. Papéis e papelões devem ir pa → Da importância da coleta seletiva.
+- Leia: "O passeio de trem pela serra encantou os viajantes. Pela janela era possível ver ca → O passeio de trem pela serra
+- Leia: "A aula de pintura deixou o ateliê cheio de cores. Os alunos usaram pincéis largos e → A aula de pintura dos alunos.
+- Leia: "Andar de bicicleta no parque exige atenção aos sinais. O ciclista deve usar capacet → Dos cuidados ao andar de bicicleta.
+- Leia: "A visita ao museu de ciências despertou a curiosidade da turma. Havia um esqueleto  → A visita ao museu de ciências
+- Leia: "As abelhas têm um papel essencial na natureza. Elas voam de flor em flor levando o  → O trabalho importante das abelhas.
+- Leia: "O dia de limpeza no quintal reuniu toda a família. Papai podou os galhos secos da m → Da limpeza do quintal em família.
+- Leia: "Preparar a mochila na noite anterior evita atrasos pela manhã. É bom conferir se o  → Organizar o material antes de dormir
+- Leia: "O campeonato de xadrez da escola teve partidas bem disputadas. Os tabuleiros ficara → O campeonato de xadrez da escola.
+- Leia: "Beber água ao longo do dia mantém o corpo hidratado. Nos dias mais quentes, sentimo → Da importância de beber água.
+- Leia: "A feira de ciências apresentou trabalhos criativos dos alunos. Um grupo montou um v → Os trabalhos da feira de ciências
+- Leia: "Os camaleões são lagartos conhecidos por mudar de cor. Essa habilidade ajuda o anim → As características dos camaleões.
+- Leia: "O piquenique no jardim botânico foi um passeio muito alegre. A família estendeu uma → De um piquenique no jardim botânico.
+- Leia: "Aprender a tocar violão exige treino e paciência no começo. Os dedos precisam se ac → O aprendizado do violão
+- Leia: "O aquário da sala de espera chamava a atenção de todos. Peixinhos laranjas e azuis  → O aquário da sala de espera.
+- Leia: "A campanha do agasalho arrecadou muitas roupas neste inverno. Os moradores doaram c → Da arrecadação da campanha do agasalho.
+- Leia: "O voo dos balões coloridos enfeitou o céu da manhã. O ar quente dentro do tecido fa → O passeio nos balões coloridos
+- Leia: "Cuidar dos livros da biblioteca é dever de todos os leitores. Não se deve dobrar as → Como cuidar bem dos livros.
+- Leia: "A oficina de origami ensinou as crianças a fazer dobraduras. Com folhas quadradas d → De uma oficina de dobraduras de papel.
+- Leia: "O amanhecer na fazenda começa bem cedo com o canto do galo. Os trabalhadores tiram  → O amanhecer na fazenda
+- Leia: "As tartarugas marinhas nadam por longas distâncias nos oceanos. Elas usam suas nada → A vida das tartarugas marinhas.

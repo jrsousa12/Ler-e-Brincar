@@ -1,0 +1,160 @@
+Você vai criar 50 questões de Língua Portuguesa em português do Brasil
+para uma criança de 8 anos (BNCC, 2º ano do Ensino Fundamental) que tem dificuldade na matéria.
+Tema do lote: som e letra: com que letra ou sílaba começa a palavra.
+São questões curtas sobre a língua (escrita, sons, sílabas, frases), não de leitura de texto.
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Cada questão é um objeto assim:
+
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": ["galinha", "galina", "galiha"],
+    "correta": 0,
+    "explicacao": "Galinha se escreve com NH: ga-li-nha.",
+    "tiposErradas": ["falta-letra", "troca-letra"]
+  }
+]
+
+- "id": número de 1 em diante.
+- "enunciado": a pergunta, curta e clara (no máximo 2 frases). Pode trazer uma frase ou palavras para a criança olhar,
+  entre aspas simples. Ex.: "Qual palavra completa a frase 'O ___ late muito.'?"
+- "opcoes": exatamente 3 opções, curtas (de preferência uma palavra ou uma frase pequena), todas diferentes.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira). Varie a posição ao longo do lote.
+- "explicacao": 1 ou 2 frases simples que dizem a resposta certa e por quê (ex.: a regra ou a separação em sílabas).
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem (lista abaixo).
+
+## Regras
+
+- Só uma opção pode estar certa. A certa tem no máximo 60 letras.
+- As erradas são erros que uma criança de 8 anos de verdade cometeria, nunca bobagens.
+- Varie o jeito da pergunta: escolher a escrita certa, completar a frase, contar ou separar sílabas,
+  achar a palavra que rima, escolher o sinal de pontuação, achar o nome ou a ação na frase, conforme o tema.
+- Palavras do dia a dia de uma criança: casa, escola, família, bichos, comida, brincadeiras.
+
+## Tipos de errada
+
+- "troca-letra": troca uma letra ou sílaba por outra parecida no som (ss/ç, x/ch, lh/li, m/n, g/j, r/rr).
+- "falta-letra": esquece uma letra, um acento ou o til.
+- "sobra-letra": põe letra, acento ou sinal a mais.
+- "junta-separa": junta palavras que são separadas ou separa uma palavra que é junta (ou erra a separação das sílabas).
+- "conta-errada": um a mais ou um a menos (sílabas, letras, palavras).
+- "parecida": palavra de verdade, parecida na escrita ou no som, mas que não serve na pergunta.
+- "outra-classe": palavra de outro tipo (um verbo quando se pede um nome, um nome quando se pede uma qualidade...).
+- "sinal-errado": outro sinal de pontuação ou outro acento.
+
+## Cuidados de escrita
+
+- Português do Brasil, com a ortografia oficial (a certa precisa estar 100% certa).
+- Não use o caractere "|" em nenhum lugar, nem aspas duplas dentro dos textos (use aspas simples).
+- Nenhuma opção ou explicação pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Nada assustador ou triste demais.
+
+Faça questões MAIS DIFÍCEIS que as que já existem (as fáceis já estão no app): umas 25 de nível 2 (médio): palavras de 3 sílabas ou com encontro de consoantes (BR, CL, PR) e dígrafos (LH, NH, CH); a pergunta pode trazer uma frase curta; e umas 25 de nível 3 (mais difícil): palavras maiores (3 ou 4 sílabas) dentro de uma frase; as erradas trocam letras ou sons que a criança confunde (S/Z, C/Ç, M/N, R/RR, L/U), sem pegadinha de regra que a série não estudou.
+Em TODA questão, acrescente o campo "nivel": 2 ou "nivel": 3 (número), conforme a dificuldade dela.
+Atenção: todas as 50 questões são deste tema (BNCC EF01LP08).
+A lista é longa: entregue o JSON num arquivo EF01LP08.zip, com EF01LP08.json dentro (se não puder mandar arquivo, responda só com o JSON).
+Não repita nem copie estas, que já existem no app (nem com outras palavras):
+- Qual palavra começa com a letra P? → pato
+- Com que letra começa a palavra 'cachorro'? → C
+- Qual palavra começa com a mesma sílaba de 'banana'? → baleia
+- Com qual sílaba começa o nome do desenho de uma 'girafa'? → GI
+- Qual palavra começa com a letra F? → foca
+- Complete a frase com uma palavra que começa com M: 'Eu gosto de comer ___.' → maçã
+- Com que sílaba começa a palavra 'sapato'? → SA
+- Qual destas palavras começa com a mesma letra de 'elefante'? → escola
+- Qual palavra começa com a sílaba CA? → cavalo
+- Com que letra começa a palavra 'jacaré'? → J
+- Qual palavra começa com a mesma sílaba de 'pipoca'? → pirulito
+- Qual palavra completa a frase e começa com B? 'O menino chutou a ___.' → bola
+- Com que sílaba começa a palavra 'tartaruga'? → TAR
+- Qual palavra começa com a letra V? → vela
+- Qual destas palavras começa com a sílaba CO? → coelho
+- Com que letra começa a palavra 'zebra'? → Z
+- Qual palavra começa com a mesma sílaba de 'macaco'? → maleta
+- Com que sílaba começa a palavra 'formiga'? → FOR
+- Qual palavra começa com a letra D? → dado
+- Com que letra começa a palavra 'xícara'? → X
+- Qual palavra começa com a mesma sílaba de 'tomate'? → toalha
+- Complete a frase com uma palavra que começa com L: 'Eu escrevo no caderno com o ___.' → lápis
+- Com que sílaba começa a palavra 'borboleta'? → BOR
+- Qual palavra começa com a letra G? → galinha
+- Qual destas palavras começa com a sílaba LE? → leão
+- Com que letra começa a palavra 'hipopótamo', mesmo sem ter som? → H
+- Com que letra começa a palavra 'abelha'? → A
+- Com que letra começa a palavra 'navio'? → N
+- Com que letra começa a palavra 'queijo'? → Q
+- Com que letra começa a palavra 'relógio'? → R
+- Com que letra começa a palavra 'uva'? → U
+- Com que letra começa a palavra 'igreja'? → I
+- Com que letra começa a palavra 'ônibus'? → O
+- Com que letra começa a palavra 'janela'? → J
+- Com que letra começa a palavra 'caderno'? → C
+- Com que letra começa a palavra 'moeda'? → M
+- Com que letra começa a palavra 'sorvete'? → S
+- Com que letra começa a palavra 'tigre'? → T
+- Com que letra começa a palavra 'violão'? → V
+- Com que letra começa a palavra 'helicóptero'? → H
+- Com que letra começa a palavra 'bicicleta'? → B
+- Qual palavra começa com a letra A? → anel
+- Qual palavra começa com a letra C? → camisa
+- Qual palavra começa com a letra E? → escada
+- Qual palavra começa com a letra I? → ilha
+- Qual palavra começa com a letra J? → jabuti
+- Qual palavra começa com a letra M? → melancia
+- Qual palavra começa com a letra N? → nuvem
+- Qual palavra começa com a letra O? → ovelha
+- Qual palavra começa com a letra R? → rato
+- Qual palavra começa com a letra S? → sino
+- Qual palavra começa com a letra T? → tesoura
+- Qual palavra começa com a letra U? → urso
+- Qual palavra começa com a letra Z? → zíper
+- Qual palavra começa com a letra H, mesmo sem ter som? → horta
+- Qual palavra começa com a letra Q? → quadro
+- Com que sílaba começa a palavra 'panela'? → PA
+- Com que sílaba começa a palavra 'boneca'? → BO
+- Com que sílaba começa a palavra 'caneta'? → CA
+- Com que sílaba começa a palavra 'dinossauro'? → DI
+- Com que sílaba começa a palavra 'foguete'? → FO
+- Com que sílaba começa a palavra 'goiaba'? → GOI
+- Com que sílaba começa a palavra 'laranja'? → LA
+- Com que sílaba começa a palavra 'mochila'? → MO
+- Com que sílaba começa a palavra 'peteca'? → PE
+- Com que sílaba começa a palavra 'sorriso'? → SOR
+- Com que sílaba começa a palavra 'tucano'? → TU
+- Com que sílaba começa a palavra 'vassoura'? → VAS
+- Com que sílaba começa a palavra 'morango'? → MO
+- Com que sílaba começa a palavra 'palhaço'? → PA
+- Com que sílaba começa a palavra 'cenoura'? → CE
+- Com que sílaba começa a palavra 'escova'? → ES
+- Qual palavra começa com a mesma sílaba de 'camisa'? → caneca
+- Qual palavra começa com a mesma sílaba de 'janela'? → jarra
+- Qual palavra começa com a mesma sílaba de 'menino'? → mesa
+- Qual palavra começa com a mesma sílaba de 'suco'? → subir
+- Qual palavra começa com a mesma sílaba de 'fita'? → figo
+- Qual palavra começa com a mesma sílaba de 'luva'? → lua
+- Qual palavra começa com a mesma sílaba de 'roda'? → robô
+- Qual palavra começa com a mesma sílaba de 'bico'? → bigode
+- Qual palavra começa com a mesma sílaba de 'dedo'? → desenho
+- Qual palavra começa com a mesma sílaba de 'vaso'? → vaca
+- Qual palavra começa com a mesma sílaba de 'peixe'? → peito
+- Qual palavra começa com a mesma sílaba de 'chave'? → chapéu
+- Qual palavra começa com a mesma sílaba de 'ninho'? → nível
+- Qual palavra começa com a mesma sílaba de 'bolsa'? → bolha
+- Complete a frase com uma palavra que começa com P: 'O cozinheiro mexeu a sopa na ___.' → panela
+- Complete a frase com uma palavra que começa com C: 'Eu escrevo as tarefas no meu ___.' → caderno
+- Complete a frase com uma palavra que começa com S: 'No calor, tomei um copo de ___.' → suco
+- Complete a frase com uma palavra que começa com B: 'A menina penteou o cabelo da ___.' → boneca
+- Complete a frase com uma palavra que começa com R: 'O gato correu atrás do ___.' → rato
+- Qual destas palavras começa com a mesma letra de 'abacaxi'? → amarelo
+- Qual destas palavras começa com a mesma letra de 'ovo'? → orelha
+- Qual destas palavras começa com a sílaba MA? → mala
+- Qual destas palavras começa com a sílaba TI? → tijolo
+- Qual destas palavras começa com a sílaba FO? → folha
+- Qual destas palavras começa com a sílaba GA? → garfo
+- Qual palavra está escrita certa e começa com CH? → chuva
+- Qual palavra está escrita certa e começa com H? → hora
+- Qual palavra está escrita certa e começa com C com som de S? → cidade

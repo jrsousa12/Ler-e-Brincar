@@ -1,0 +1,203 @@
+Você vai criar 50 questões de Matemática em português do Brasil
+para uma criança de 8 anos (BNCC, 2º ano do Ensino Fundamental).
+Tema do lote: problemas de juntar e tirar.
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Existem dois tipos de questão. Pode misturar os dois na mesma lista.
+
+### Tipo 1: problema com conta (o programa cria as respostas erradas sozinho)
+
+{
+  "id": 1,
+  "conta": "11 - 4",
+  "resposta": 7,
+  "emoji": "🐟",
+  "enunciado": "No aquário havia 11 peixes. Vovô levou 4 para outro aquário. Quantos ficaram?",
+  "fraseFinal": "Ficaram 7 peixes."
+}
+
+- "conta": só dois números e um sinal: + (mais), - (menos), x (vezes) ou / (dividir). Ex.: "15 - 6".
+- A conta tem que ser exatamente a que resolve o enunciado.
+- Na subtração, o primeiro número é maior. Na divisão, a conta dá exata (sem resto).
+- "resposta": o resultado da conta, só o número. Faça a conta com cuidado: o programa confere.
+- "emoji": um emoji só, ligado ao problema (🍎, 🪙 para dinheiro, 🎈, 🐟...).
+- "enunciado": a história curta, com os dois números da conta escritos com algarismos (11, não "onze"),
+  terminando com a pergunta e o ponto de interrogação. No máximo 160 letras.
+- "fraseFinal": a resposta numa frase completa, com o número certo.
+
+### Tipo 2: questão de escolha (você escreve as 3 opções)
+
+{
+  "id": 2,
+  "enunciado": "Qual número vem depois do 49?",
+  "opcoes": ["48", "50", "59"],
+  "correta": 1,
+  "explicacao": "Depois do 49 vem o 50.",
+  "bncc": "EF02MA01",
+  "emoji": "🔢",
+  "tiposErradas": ["trocou_ideia", "dez_a_mais"]
+}
+
+- "opcoes": exatamente 3 opções, sem repetir.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira).
+- "explicacao": 1 ou 2 frases simples, que dizem a resposta certa e por que ela está certa.
+- "bncc": obrigatório (códigos abaixo).
+- "emoji": opcional.
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem. As duas de tipos DIFERENTES:
+  - "um_a_mais" / "um_a_menos": contou um a mais ou um a menos.
+  - "dez_a_mais" / "dez_a_menos": errou a dezena (59 em vez de 49).
+  - "inverteu_algarismos": trocou a ordem dos algarismos (21 e 12).
+  - "esqueceu_vai_um": esqueceu o "vai um" da soma.
+  - "subtraiu_ao_contrario": na subtração com troca, tirou o menor do maior em cada casa.
+  - "trocou_por_soma" / "trocou_por_subtracao": fez a conta errada (somou em vez de tirar, ou o contrário).
+  - "um_grupo_a_mais" / "um_grupo_a_menos": contou um grupo a mais ou a menos na multiplicação.
+  - "trocou_ideia": confundiu uma ideia com outra (antes e depois, dobro e metade, par e ímpar, maior e menor).
+  - "contrario": diz o contrário da certa (sim e não, sobra e falta).
+  - "perto": número perto da certa, que a criança daria contando errado.
+- Se a certa é um número, as erradas também são números, e perto dela
+  (diferença de no máximo 10, ou de metade da certa quando ela for grande).
+- A certa NÃO pode ficar no meio, à mesma distância das duas erradas (ex.: 49, 50, 51 ou 40, 50, 60):
+  a criança acertaria sem pensar.
+- Nada de errada absurda, que a criança descarta sem pensar.
+- Códigos BNCC mais usados:
+  - 2º ano: EF02MA01 (comparar e ordenar números), EF02MA04 (compor e decompor), EF02MA05 (fatos de mais e menos),
+    EF02MA06 (problemas de mais e menos), EF02MA07 (multiplicação), EF02MA08 (dobro e metade),
+    EF02MA09 (sequências), EF02MA20 (dinheiro).
+  - 3º ano: EF03MA01 (ler e escrever números), EF03MA03 (fatos básicos), EF03MA05 (cálculo mental),
+    EF03MA06 (problemas de mais e menos), EF03MA07 (multiplicação), EF03MA08 (divisão), EF03MA24 (compras e troco).
+
+## Cuidados de escrita
+
+- Use problemas com conta (tipo 1) sempre que der; o tipo 2 só para o que não é uma conta só.
+- Números do tamanho certo: 2º ano até 100; 3º ano até 1000.
+- Não use o caractere "|" em nenhum lugar.
+- Nenhum texto pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Português do Brasil, frases curtas, situações de casa, escola, família, bichos e brincadeiras.
+
+Faça questões MAIS DIFÍCEIS que as que já existem (as fáceis já estão no app): umas 15 de nível 2 (médio): números até 50 no 2º ano e até 500 no 3º ano; uma etapa só; e umas 35 de nível 3 (mais difícil): números maiores dentro do ano (até 100 no 2º ano, até 1000 no 3º ano), ou problema de duas etapas curtas, ou comparar e completar quanto falta.
+Em TODA questão, acrescente o campo "nivel": 2 ou "nivel": 3 (número), conforme a dificuldade dela.
+Atenção: todas as 50 questões são deste tema (BNCC EF02MA06). Nas questões de escolha, use "bncc": "EF02MA06".
+A lista é longa: entregue o JSON num arquivo EF02MA06.zip, com EF02MA06.json dentro (se não puder mandar arquivo, responda só com o JSON).
+Não repita nem copie estas, que já existem no app (nem com outras palavras):
+- No estacionamento havia 39 carros e chegaram mais 42 carros. Quantos carros estão estacion
+- O jardineiro tinha 95 mudas de flores e plantou 50 no canteiro da praça. Quantas mudas sob
+- Léo guardou 29 tampinhas azuis e 51 tampinhas verdes. Quantas tampinhas ele guardou ao tod
+- Na lata havia 61 biscoitos caseiros. As crianças comeram 25 no lanche. Quantos biscoitos f
+- A escola tinha 47 lápis pretos e comprou mais 36 lápis. Quantos lápis a escola tem agora?
+- O cesto tinha 84 laranjas maduras. Vovô usou 39 laranjas para fazer suco. Quantas laranjas
+- Para o teatro da escola, venderam 58 ingressos ontem e 37 ingressos hoje. Quantos ingresso
+- O pacote tinha 100 folhas brancas. A professora usou 35 folhas para imprimir atividades. Q
+- Ana tinha 30 adesivos, ganhou 15 da tia e colou 20 no caderno. Com quantos adesivos ela fi → 25
+- Sofia tinha 8 morangos no prato e ganhou mais 6 morangos da mamãe. Quantos morangos ela te
+- Havia 13 balões coloridos na sala e 5 voaram pela janela. Quantos balões ficaram na sala?
+- Pedro colou 9 figurinhas de manhã e 7 figurinhas à tarde no álbum. Quantas figurinhas ele 
+- Vovó assou 16 biscoitos e as crianças comeram 9 no lanche. Quantos biscoitos sobraram?
+- No vaso azul há 7 margaridas e no vaso verde também há 7 margaridas. Quantas margaridas há
+- Clara tinha 14 giz de cera no estojo e emprestou 6 para a amiga. Com quantos gizes Clara f
+- O time azul fez 9 gols e o time amarelo também fez 9 gols no torneio. Quantos gols saíram 
+- Havia 17 passarinhos no galho da mangueira e 8 voaram para o telhado. Quantos ficaram no g
+- Lucas achou 8 conchas perto da pedra e 8 conchas na areia fofa. Quantas conchas ele achou 
+- Bia ganhou 18 balas de hortelã e deu 9 balas para o irmão. Com quantas balas Bia ficou?
+- Na prateleira de cima há 6 livros e na de baixo há 7 livros. Quantos livros há nas duas pr
+- Havia 11 maçãs na fruteira e a família comeu 6 depois do almoço. Quantas maçãs restaram?
+- Davi desenhou 9 estrelas no caderno e depois desenhou mais 8 estrelas. Quantas estrelas el
+- Mateus tinha 15 carrinhos na caixa e guardou 8 na estante. Quantos carrinhos ficaram na ca
+- No abrigo havia 7 cachorrinhos pretos e chegaram mais 5 cachorrinhos brancos. Quantos são 
+- O cacho tinha 13 bananas maduras e papai usou 7 para fazer vitamina. Quantas bananas sobra
+- Júlia viu 8 borboletas amarelas e 5 borboletas azuis no jardim. Quantas borboletas ela viu
+- Tia Ana fez 12 bolinhos e levou 8 para a escola. Quantos bolinhos ficaram em casa?
+- Caio juntou 9 tampinhas verdes e 6 tampinhas vermelhas. Quantas tampinhas ele juntou ao to
+- No pote da sala havia 14 lápis e 9 foram usados pelos alunos. Quantos lápis sobraram no po
+- Mamãe comprou 6 ovos brancos e 6 ovos vermelhos na feira. Quantos ovos ela comprou ao todo
+- Na cesta havia 17 laranjas e vovô espremeu 9 para o suco. Quantas laranjas restaram na ces
+- Beto empilhou 12 blocos azuis e colocou mais 8 blocos amarelos no topo. Quantos blocos tem
+- A florista tinha 20 rosas no balde e vendeu 7 pela manhã. Quantas rosas ainda estão no bal
+- Ana colocou 7 morangos na tigela e depois colocou mais 6 morangos. Quantos morangos ficara
+- Havia 14 balões amarelos na festa e 5 estouraram durante a brincadeira. Quantos balões sob
+- Tiago ganhou 8 figurinhas do primo e 9 figurinhas da tia. Quantas figurinhas ele ganhou ao
+- No pote havia 15 biscoitos de polvilho e Dudu comeu 7 no lanche da tarde. Quantos biscoito
+- No canteiro da frente nasceram 6 girassóis e no do fundo nasceram 8 girassóis. Quantos nas
+- Lia tinha 13 lápis de cor na mesa e guardou 6 dentro da mochila. Quantos lápis ficaram na 
+- No recreio, 7 meninas e 9 meninos entraram no jogo de queimada. Quantas crianças jogaram j
+- Havia 16 pombos na praça e 7 voaram quando o cachorro latiu. Quantos pombos ficaram na pra
+- Bia pegou 5 conchinhas pequenas e 8 conchinhas grandes na praia. Quantas conchinhas ela pe
+- No saquinho havia 14 balas de morango e Pedro chupou 8 durante a semana. Quantas balas sob
+- Clara leu 6 páginas do livro ontem e 9 páginas hoje antes de dormir. Quantas páginas ela l
+- Mamãe lavou 12 maçãs e usou 7 para fazer uma torta doce. Quantas maçãs sobraram na travess
+- No mural da escola havia 5 estrelas douradas e a professora colou mais 9. Quantas estrelas
+- Davi tinha 15 carrinhos na pista e emprestou 9 para o amigo brincar. Com quantos carrinhos
+- Na pracinha passeavam 5 cachorros grandes e 7 cachorros pequenos. Quantos cachorros passea
+- Havia 13 bananas na fruteira e os macacos do sítio comeram 8. Quantas bananas restaram na 
+- Caio viu 7 joaninhas na folha e 8 joaninhas no tronco da árvore. Quantas joaninhas ele viu
+- Vovó fez 11 queijadinhas e mandou 7 na lancheira das crianças. Quantas queijadinhas ficara
+- Lucas tinha 11 bolinhas de gude no bolso e ganhou mais 8 no recreio. Quantas bolinhas ele 
+- Havia 16 borrachas na caixa da sala e 8 foram entregues aos alunos. Quantas borrachas fica
+- No galinheiro havia 11 ovos no ninho e as galinhas botaram mais 9 hoje. Quantos ovos há ao
+- Papai colheu 19 tangerinas do pé e deu 8 para a vizinha. Com quantas tangerinas papai fico
+- Sofia montou uma ponte com 13 peças verdes e usou mais 6 peças brancas. Quantas peças ela 
+- Na floricultura havia 20 vasos de violetas e 9 foram vendidos de manhã. Quantos vasos sobr
+- No abrigo havia 9 cachorros e chegaram mais 4. Quantos cachorros há agora?
+- Pedro tem 7 lápis na mesa e 6 no estojo. Quantos lápis ele tem ao todo?
+- Ana comeu 8 morangos de manhã e 8 à tarde. Quantos morangos ela comeu?
+- Na caixa havia 9 bolas grandes e 7 pequenas. Quantas bolas há na caixa?
+- Lia leu 9 páginas ontem e 8 páginas hoje. Quantas páginas ela leu?
+- Mamãe assou 8 biscoitos de coco e 9 de aveia. Quantos biscoitos assou?
+- Caio tinha 9 figurinhas e ganhou um pacote com 10. Quantas tem agora?
+- No lago havia 11 peixes e nasceram mais 8. Quantos peixes há no lago?
+- No jardim abriram 12 flores amarelas e 7 brancas. Quantas flores abriram?
+- Davi encaixou 13 peças do quebra-cabeça e depois mais 7. Quantas encaixou?
+- Havia 14 passarinhos na árvore e pousaram mais 6. Quantos ficaram?
+- Sofia tinha 15 balas e ganhou mais 5 da tia. Com quantas balas ficou?
+- Rui guardou 6 carrinhos na caixa e 8 na prateleira. Quantos carrinhos são?
+- Na bandeja há 7 bolinhos de chocolate e 7 de limão. Quantos bolinhos são?
+- Bia viu 5 borboletas azuis e 8 amarelas no parque. Quantas borboletas viu?
+- Na fruteira havia 6 bananas e mamãe colocou mais 5. Quantas bananas há?
+- Na fazenda há 8 gatos grandes e 3 filhotes. Quantos gatos há ao todo?
+- Havia 11 maçãs na cesta e comemos 5 no lanche. Quantas maçãs sobraram?
+- Pedro segurava 11 balões e 7 voaram para o céu. Quantos balões ficaram?
+- Na caixa havia 12 ovos e mamãe usou 6 para fazer um bolo. Quantos sobraram?
+- No pote havia 12 biscoitos e as crianças comeram 8. Quantos biscoitos ficaram?
+- Estavam 13 passarinhos no fio e 5 voaram embora. Quantos ficaram no fio?
+- Ana tinha 13 giz de cera e emprestou 8 para o colega. Com quantos ficou?
+- Havia 14 morangos no prato e Leo comeu 6. Quantos morangos restaram?
+- Caio tinha 14 cartas e deu 9 repetidas para o irmão. Com quantas ficou?
+- Bia ganhou 15 balas e chupou 9 durante a semana. Quantas balas ainda tem?
+- Um livro tem 16 páginas e Davi já leu 8. Quantas páginas faltam para acabar?
+- Vovô colheu 16 laranjas e usou 9 para fazer suco. Quantas laranjas sobraram?
+- No estacionamento havia 17 carros e saíram 8. Quantos carros ficaram?
+- Tia Nina fez 18 bolinhos e vendeu 9 na feira. Quantos bolinhos sobraram?
+- No aquário havia 19 peixinhos e 9 foram para outro tanque. Quantos ficaram?
+- Lucas tinha 19 lápis e guardou 7 na gaveta. Quantos lápis ficaram fora?
+- Na festa havia 20 balões e 6 estouraram. Quantos balões ficaram cheios?
+- No vaso havia 20 flores e 9 murcharam. Quantas flores ainda estão bonitas?
+- O jogo tem 20 peças e Sofia já achou 11. Quantas peças ainda faltam achar?
+- Na penca havia 18 bananas e a família comeu 7. Quantas bananas sobraram?
+- Havia 17 cachorros no parque e 9 foram para casa. Quantos cachorros ficaram?
+- No pote havia 15 morangos e Rui comeu 6. Quantos morangos sobraram?
+- Bia colheu 6 maçãs vermelhas e 7 verdes no pomar. Quantas maçãs ela colheu?
+- Lucas encheu 8 balões amarelos e 9 azuis para a festa. Quantos balões encheu?
+- No parque brincavam 9 cachorros e chegaram mais 5. Quantos cachorros ficaram?
+- Pedro tem 7 lápis na mochila e 6 na mesa. Quantos lápis ele tem ao todo?
+- Ana comeu 8 morangos de manhã e 8 depois do almoço. Quantos morangos comeu?
+- Na quadra havia 9 bolas de futebol e 7 de basquete. Quantas bolas havia?
+- Lia leu 9 páginas ontem e 8 páginas hoje de manhã. Quantas páginas ela leu?
+- Mamãe assou 7 biscoitos de coco e 5 de chocolate. Quantos biscoitos assou?
+- Davi encaixou 13 peças do jogo e depois mais 7. Quantas peças ele encaixou?
+- Havia 14 passarinhos no galho e pousaram mais 6. Quantos ficaram no galho?
+- Na bandeja há 8 bolinhos de fubá e 4 de cenoura. Quantos bolinhos há?
+- Bia viu 5 borboletas azuis e 8 amarelas no sítio. Quantas borboletas viu?
+- Na fruteira havia 6 bananas e vovó colocou mais 5. Quantas bananas há agora?
+- Pedro segurava 11 balões e 7 escaparam para o céu. Quantos balões ficaram?
+- Na caixa havia 12 ovos e mamãe usou 6 no bolo. Quantos ovos sobraram?
+- Estavam 13 passarinhos no fio e 5 voaram longe. Quantos ficaram no fio?
+- Ana tinha 13 giz de cera e emprestou 8 ao amigo. Com quantos giz ficou?
+- Caio tinha 14 cartas e deu 9 repetidas ao primo. Com quantas cartas ficou?
+- Bia ganhou 15 balas e chupou 9 na semana. Quantas balas ela ainda tem?
+- Um livro tem 16 páginas e Davi já leu 8. Quantas páginas faltam ler?
+- Vovô colheu 16 laranjas e usou 9 no suco. Quantas laranjas sobraram?
+- Na garagem havia 17 carros e saíram 8. Quantos carros ficaram lá dentro?
+- No aquário havia 19 peixinhos e 9 mudaram de tanque. Quantos ficaram?
+- Lucas tinha 19 lápis e guardou 7 no estojo. Quantos lápis ficaram na mesa?
+- Na sala havia 20 balões e 6 estouraram. Quantos balões ficaram cheios?

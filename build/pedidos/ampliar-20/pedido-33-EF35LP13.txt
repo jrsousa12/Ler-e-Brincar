@@ -1,0 +1,160 @@
+Você vai criar 50 questões de Língua Portuguesa em português do Brasil
+para uma criança de 8 anos (BNCC, 3º ano do Ensino Fundamental) que tem dificuldade na matéria.
+Tema do lote: palavras de grafia difícil e com H no começo (hoje, homem, hora).
+São questões curtas sobre a língua (escrita, sons, sílabas, frases), não de leitura de texto.
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Cada questão é um objeto assim:
+
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": ["galinha", "galina", "galiha"],
+    "correta": 0,
+    "explicacao": "Galinha se escreve com NH: ga-li-nha.",
+    "tiposErradas": ["falta-letra", "troca-letra"]
+  }
+]
+
+- "id": número de 1 em diante.
+- "enunciado": a pergunta, curta e clara (no máximo 2 frases). Pode trazer uma frase ou palavras para a criança olhar,
+  entre aspas simples. Ex.: "Qual palavra completa a frase 'O ___ late muito.'?"
+- "opcoes": exatamente 3 opções, curtas (de preferência uma palavra ou uma frase pequena), todas diferentes.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira). Varie a posição ao longo do lote.
+- "explicacao": 1 ou 2 frases simples que dizem a resposta certa e por quê (ex.: a regra ou a separação em sílabas).
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem (lista abaixo).
+
+## Regras
+
+- Só uma opção pode estar certa. A certa tem no máximo 60 letras.
+- As erradas são erros que uma criança de 8 anos de verdade cometeria, nunca bobagens.
+- Varie o jeito da pergunta: escolher a escrita certa, completar a frase, contar ou separar sílabas,
+  achar a palavra que rima, escolher o sinal de pontuação, achar o nome ou a ação na frase, conforme o tema.
+- Palavras do dia a dia de uma criança: casa, escola, família, bichos, comida, brincadeiras.
+
+## Tipos de errada
+
+- "troca-letra": troca uma letra ou sílaba por outra parecida no som (ss/ç, x/ch, lh/li, m/n, g/j, r/rr).
+- "falta-letra": esquece uma letra, um acento ou o til.
+- "sobra-letra": põe letra, acento ou sinal a mais.
+- "junta-separa": junta palavras que são separadas ou separa uma palavra que é junta (ou erra a separação das sílabas).
+- "conta-errada": um a mais ou um a menos (sílabas, letras, palavras).
+- "parecida": palavra de verdade, parecida na escrita ou no som, mas que não serve na pergunta.
+- "outra-classe": palavra de outro tipo (um verbo quando se pede um nome, um nome quando se pede uma qualidade...).
+- "sinal-errado": outro sinal de pontuação ou outro acento.
+
+## Cuidados de escrita
+
+- Português do Brasil, com a ortografia oficial (a certa precisa estar 100% certa).
+- Não use o caractere "|" em nenhum lugar, nem aspas duplas dentro dos textos (use aspas simples).
+- Nenhuma opção ou explicação pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Nada assustador ou triste demais.
+
+Faça questões MAIS DIFÍCEIS que as que já existem (as fáceis já estão no app): umas 15 de nível 2 (médio): palavras de 3 sílabas ou com encontro de consoantes (BR, CL, PR) e dígrafos (LH, NH, CH); a pergunta pode trazer uma frase curta; e umas 35 de nível 3 (mais difícil): palavras maiores (3 ou 4 sílabas) dentro de uma frase; as erradas trocam letras ou sons que a criança confunde (S/Z, C/Ç, M/N, R/RR, L/U), sem pegadinha de regra que a série não estudou.
+Em TODA questão, acrescente o campo "nivel": 2 ou "nivel": 3 (número), conforme a dificuldade dela.
+Atenção: todas as 50 questões são deste tema (BNCC EF35LP13).
+A lista é longa: entregue o JSON num arquivo EF35LP13.zip, com EF35LP13.json dentro (se não puder mandar arquivo, responda só com o JSON).
+Não repita nem copie estas, que já existem no app (nem com outras palavras):
+- Tomei café na ___.
+- Complete: "___ave" (usamos para abrir a porta) → chave
+- Complete: "O ___ caiu no chão."
+- Complete: "A ___ está na gaveta."
+- Complete: "O ___ nadou no rio."
+- Complete: "A ___ está cheia de brinquedos."
+- Complete: "Eu bebo ___ quando estou gripada."
+- Qual palavra começa com a letra H, mesmo sem ter som? → hoje
+- Qual é o jeito certo de escrever a palavra? → homem
+- Complete a frase com a palavra escrita corretamente: 'Que ___ vai começar a aula?' → hora
+- Qual bicho tem o nome escrito com H no início? → hipopótamo
+- Qual é o jeito certo de escrever o lugar onde cuidam dos doentes? → hospital
+- Complete a frase: 'Vovô plantou alface e tomate na ___.' → horta
+- Qual palavra está escrita do jeito certo? → história
+- Qual palavra completa a frase: 'O ___ salvou o gatinho na árvore.'? → herói
+- Qual destas palavras NÃO começa com a letra H? → escola
+- Qual é o jeito certo de escrever o nome da ave parecida com a águia? → harpia
+- Complete a frase com a ortografia correta: 'Lavar as mãos faz parte da ___.' → higiene
+- Qual palavra de grafia difícil está escrita corretamente? → passarinho
+- Escolha a forma certa da palavra com CH: → chocolate
+- Qual é o jeito certo de escrever? → absurdo
+- Complete a frase: 'O ___ do avião gira bem rápido.' → hélice
+- Qual palavra está escrita corretamente? → palhaço
+- Qual é o jeito certo de escrever o dia de hoje quando falamos do dia seguinte? → amanhã
+- Complete a frase: 'Nós ficamos hospedados em um ___ na praia.' → hotel
+- Qual palavra está escrita do jeito certo? → bicicleta
+- Qual é o jeito certo de escrever o nome do inseto que faz mel? → abelha
+- Complete a frase: 'Meu tio toca ___ muito bem.' → violão
+- Qual palavra começa com H e significa ter bom humor? → humor
+- Qual é o jeito certo de escrever a palavra com X? → abacaxi
+- Escolha a palavra escrita corretamente: → tartaruga
+- Complete a frase: 'Preciso olhar o ___ das aulas de segunda-feira.' → horário
+- Qual palavra começa com H mudo e significa o oposto de desonesto? → honesto
+- Complete a frase com a palavra escrita corretamente: 'O ___ contou uma história engraçada  → colega
+- Qual é o jeito certo de escrever o nome da planta que nasce na água? → vitória-régia
+- Qual palavra começa com H e nomeia a pessoa que mora perto da gente? → habitante
+- Complete a frase: 'Mamãe cortou o ___ para fazer salada no almoço.' → repolho
+- Qual é o jeito certo de escrever a palavra que indica muita pressa ou urgência? → urgência
+- Qual palavra começa com H e nomeia um livro de músicas ou louvores? → hinário
+- Complete a frase com a grafia certa: 'O ___ do circo equilibrava três bolas.' → malabarista
+- Qual destas palavras começa com H e tem 3 sílabas? → hiena
+- Qual é o jeito certo de escrever o nome do bicho que muda de cor? → camaleão
+- Complete a frase: 'A ___ do castelo usava uma coroa brilhante.' → rainha
+- Qual palavra começa com H e nomeia um instrumento musical de cordas? → harpa
+- Qual é o jeito certo de escrever a palavra que significa algo muito bonito? → maravilhoso
+- Complete a frase: 'O ___ da escola cuida muito bem das plantas.' → zelador
+- Qual palavra começa com H e nomeia um bicho que vive no mar ou na terra? → hiena
+- Qual é o jeito certo de escrever o nome do alimento feito de leite? → queijo
+- Complete a frase com a ortografia correta: 'O cantor cantou o ___ nacional antes do jogo.' → hino
+- Qual palavra começa com H e indica quem recebe visitas em casa? → hospedeiro
+- Qual é o jeito certo de escrever o nome da fruta vermelha com sementinhas? → morango
+- Complete a frase: 'A professora pediu para fazer a tarefa com ___.' → capricho
+- Qual palavra começa com H e significa ser muito humilde? → humildade
+- Qual é o jeito certo de escrever o nome do doce de festa? → brigadeiro
+- Complete a frase: 'Vovô sentou na ___ da varanda para ler.' → poltrona
+- Qual palavra começa com H e indica uma pessoa muito sábia ou que estuda história? → historiador
+- Qual é o jeito certo de escrever a palavra com SS? → pêssego
+- Complete a frase: 'O ___ da fazenda cantou bem cedo.' → galo
+- Qual palavra começa com H e nomeia o lugar onde ficam os helicópteros? → heliponto
+- Complete a frase: 'O menino guardou o dinheiro no ___.' → cofrinho
+- Qual palavra começa com H e significa todo ser humano? → humanidade
+- Qual é o jeito certo de escrever o nome da verdura verde? → alface
+- Complete a frase: 'A ___ da bicicleta furou na rua.' → câmara
+- Qual palavra começa com H e significa ter hábito ou costume? → habituado
+- Complete a frase: 'O ___ subiu pela parede do jardim.' → lagarto
+- Qual palavra começa com H e significa ficar hospedado? → hospedar
+- Qual é o jeito certo de escrever o nome do bicho que dá leite? → vaca
+- Complete a frase: 'O ___ da festa estava muito animado.' → aniversário
+- Qual palavra começa com H e nomeia uma pessoa que herda algo? → herdeiro
+- Qual é o jeito certo de escrever a palavra com Ç? → açúcar
+- Complete a frase: 'A ___ da janela estava aberta.' → cortina
+- Qual palavra começa com H e significa fazer homenagem? → homenagear
+- Complete a frase: 'O ___ de futebol tem onze jogadores.' → time
+- Qual palavra começa com H e significa ter muita honra? → honrado
+- Qual é o jeito certo de escrever o nome da comida feita com milho? → pamonha
+- Complete a frase: 'O ___ do carro acendeu no escuro.' → farol
+- Qual palavra começa com H e nomeia um tipo de helicóptero pequeno ou brinquedo que voa? → helicóptero
+- Complete a frase: 'A menina ganhou um ___ de pelúcia.' → ursinho
+- Qual palavra começa com H e significa que acontece a cada hora? → horário
+- Qual é o jeito certo de escrever o nome do bicho que pula? → canguru
+- Complete a frase: 'O ___ da escola tocou para a saída.' → sinal
+- Qual palavra começa com H e significa ser muito hospitaleiro? → hospitaleiro
+- Complete a frase: 'O ___ da fazenda cuida das ovelhas.' → pastor
+- Qual palavra começa com H e nomeia o médico que cuida de crianças ou pessoas no geral? → homeopata
+- Complete a frase: 'A ___ do caderno estava bem desenhada.' → capa
+- Qual palavra começa com H e significa que tem bastante umidade? → úmido
+- Qual é o jeito certo de escrever o nome da ave que fala? → papagaio
+- Complete a frase: 'O ___ da piscina estava bem limpo.' → azulejo
+- Qual palavra começa com H e significa um gesto bonito de coragem? → heroísmo
+- Complete a frase: 'O ___ de aula começa às sete horas.' → horário
+- Qual palavra começa com H e nomeia uma planta usada como tempero? → hortelã
+- Qual é o jeito certo de escrever o nome do dia em que estamos? → hoje
+- Complete a frase com a palavra escrita corretamente: 'Que ___ o relógio está marcando?' → hora
+- Qual destas palavras começa com a letra H no início? → homem
+- Qual é o jeito certo de escrever a palavra usada para falar de agora? → hoje
+- Complete a frase: 'Chegou a ___ de guardar os brinquedos.' → hora
+- Qual palavra está escrita corretamente com H no começo? → homem
+- Complete a frase: '___ temos aula de matemática na escola.' → Hoje
+- Qual é o jeito certo de escrever a palavra que indica tempo no relógio? → hora
+- Qual destas palavras começa com H no início? → hoje

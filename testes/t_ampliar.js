@@ -123,6 +123,20 @@ const q = (e, certa) => R.chave({ enunciado: e, opcoes: [certa, 'x'], correta: 0
 ok(R.repete(q('Qual é o dobro de 6 balas que Ana tem na mão hoje?', '12'), q('Qual é o dobro das 6 balas que Ana tem na mão hoje?', '12')), 'quase igual conta como repetida');
 ok(!R.repete(q('Qual é o dobro de 6?', '12'), q('Qual é o dobro de 7?', '14')), 'outra conta não é repetida');
 
+// Onda difícil (10/12): dificuldade por nível, campo "nivel" e importar respeitando o nível do item
+const AP = require(path.join(raiz, 'build/ampliar-pedido'));
+const dv = AP.divisao(50, { 1: 90, 2: 10 });
+ok(dv[2] + dv[3] === 50 && dv[3] === 25, 'tema só com nível 1: metade 2, metade 3');
+ok(AP.divisao(50, { 2: 95, 3: 2 })[3] === 35, 'tema cheio de nível 2: mais nível 3');
+const df = AP.dificuldade({ tipo: 'lp', roteiro: 'lingua' }, 40, {});
+ok(/nível 2/.test(df.texto) && /nível 3/.test(df.texto) && /"nivel"/.test(df.campo), 'texto pede níveis 2 e 3 e o campo nivel');
+ok(/até 1000/.test(AP.dificuldade({ tipo: 'mat' }, 10, {}).texto), 'matemática: nível 3 com números maiores');
+ok(AP.nivelDoItem({ nivel: 3 }, 1) === 3 && AP.nivelDoItem({ nivel: 7 }, 1) === 1 && AP.nivelDoItem({}, undefined) === undefined, 'nível do item: válido vale, inválido cai no padrão');
+const IL = require(path.join(raiz, 'build/importar-lp.js'));
+const itemLp = { enunciado: 'Qual palavra está certa?', opcoes: ['casa', 'caza', 'kasa'], correta: 0, explicacao: 'Casa se escreve com S.', nivel: 3 };
+ok(/ \| nivel=3( |$)/.test(IL.linhaDe(itemLp, { molde: 'escolha', nivel: '1' })), 'importar-lp: o nivel do item vence o --nivel');
+ok(/ \| nivel=1( |$)/.test(IL.linhaDe({ ...itemLp, nivel: undefined }, { molde: 'escolha', nivel: '1' })), 'importar-lp: sem nivel no item, usa o --nivel');
+
 c.apagar();
 console.log(falhas ? falhas + ' falha(s) em t_ampliar' : 'OK t_ampliar: painel, pedir, gravar, versão e registro');
 process.exit(falhas ? 1 : 0);

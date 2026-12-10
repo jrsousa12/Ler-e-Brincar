@@ -17,6 +17,7 @@ const P = require('./pedir');
 const { opcao } = require('./importar-comum.js');
 const rel = f => path.relative(D.raiz, f);
 const R = require('./ampliar-repetidas');
+const { soEscolha, dificuldade } = require('./ampliar-pedido');
 // Mistura de dificuldade da leitura: 40% fáceis, 40% médias, 20% um pouco mais difíceis (25 → 10, 10, 5)
 function mistura(qtd) {
   const f = Math.round(qtd * 0.4), d = Math.max(1, qtd - 2 * f);
@@ -66,6 +67,13 @@ function situacao(r) {
   console.log('Depois de salvar as respostas: node build/ampliar.js gravar');
 }
 
+// Quantas questões o tema já tem em cada nível ({ 1: n, 2: n, 3: n })
+function niveisDe(t) {
+  const c = {};
+  for (const q of require('./carregar')()[t.tipo]) if (q.habilidadeBNCC === t.bncc) c[q.nivel || 1] = (c[q.nivel || 1] || 0) + 1;
+  return c;
+}
+
 // Lista do que já existe no tema, para a outra IA não repetir
 function existentes(t) {
   const LB = require('./carregar')();
@@ -73,16 +81,6 @@ function existentes(t) {
   const certa = q => Array.isArray(q.opcoes) && q.opcoes[q.correta] != null ? ' → ' + curto(q.opcoes[q.correta]).slice(0, 40) : '';
   const lista = LB[t.tipo].filter(q => q.habilidadeBNCC === t.bncc).map(q => '- ' + curto(q.enunciado) + certa(q));
   return lista.slice(-120);
-}
-
-// Tema sem regra para contas (a BNCC põe a conta noutro tema): pede só questões de escolha (tipo 2)
-const LINHA_CONTA = '- Use problemas com conta (tipo 1) sempre que der; o tipo 2 só para o que não é uma conta só.';
-function soEscolha(texto, t) {
-  const aviso = '- Neste lote use SOMENTE questões de escolha (tipo 2), nenhuma do tipo 1 (conta): ' +
-    'uma conta seria posta pelo programa em outro tema. Em toda questão: "bncc": "' + t.bncc + '", 3 opções e "tiposErradas".\n' +
-    '- Não escreva os sinais ÷ e ×, nem as palavras reais, moeda, dinheiro, troco, dividir e repartir, nem "cada ... tem" ' +
-    '(o programa leria como outro tema). Use "grupos de", "vezes", "fileiras", "pacotes".';
-  return texto.includes(LINHA_CONTA) ? texto.replace(LINHA_CONTA, aviso) : texto + '\n' + aviso;
 }
 
 function pedir(reg, args) {
@@ -99,13 +97,17 @@ function pedir(reg, args) {
     const qtd = reg.alvo ? Math.min(t.falta, reg.maxPedido || reg.meta) : t.falta || reg.meta;
     const { v } = P.preencher(t.roteiro, { qtd, bncc: t.bncc, serie: t.serie, nivel: t.roteiro === 'lp' ? t.nivel : 0 });
     if (t.roteiro === 'lp' && t.bncc !== 'EF35LP03') v.DIFICULDADE = mistura(qtd);   // os níveis da ficha são de ideia principal
-    const extra = ['', 'Atenção: todas as ' + qtd + ' questões são deste tema (BNCC ' + t.bncc + ').' +
-      (t.tipo === 'mat' ? ' Nas questões de escolha, use "bncc": "' + t.bncc + '".' : ''),
-      ...(reg.alvo ? ['A lista é longa: entregue o JSON num arquivo ' + t.bncc + '.zip, com ' + t.bncc + '.json dentro ' +
-        '(se não puder mandar arquivo, responda só com o JSON).'] : []),
-      'Não repita nem copie estas, que já existem no app (nem com outras palavras):', ...existentes(t)];
+    const dif = reg.dificil ? dificuldade(t, qtd, niveisDe(t)) : null;
+    if (dif && v.DIFICULDADE != null) v.DIFICULDADE = dif.texto;
     let corpo = P.trocar(P.trecho(t.roteiro), v);
     if (t.soEscolha) corpo = soEscolha(corpo, t);
+    // Roteiro sem lugar para a dificuldade (língua, matemática): o texto dela vai no fim, junto com o campo "nivel"
+    const extra = ['', ...(dif ? [...(corpo.includes(dif.texto) ? [] : [dif.texto]), dif.campo] : []),
+      'Atenção: todas as ' + qtd + ' questões são deste tema (BNCC ' + t.bncc + ').' +
+      (t.tipo === 'mat' ? ' Nas questões de escolha, use "bncc": "' + t.bncc + '".' : ''),
+      ...(reg.alvo || (reg.onda || 1) > 1 ? ['A lista é longa: entregue o JSON num arquivo ' + t.bncc + '.zip, com ' + t.bncc + '.json dentro ' +
+        '(se não puder mandar arquivo, responda só com o JSON).'] : []),
+      'Não repita nem copie estas, que já existem no app (nem com outras palavras):', ...existentes(t)];
     fs.writeFileSync(path.join(pasta, 'pedido-' + (i + 1) + '-' + t.bncc + '.txt'), corpo + '\n' + extra.join('\n') + '\n');
     console.log('Pedido ' + (i + 1) + ': ' + t.bncc + ' (' + t.tipo + ', ' + qtd + ' questões) · ' + t.tema);
   });
@@ -170,12 +172,14 @@ function gravar(reg, args) {
 
 // Fecha a onda atual e abre outra que leva cada tema até o alvo
 function onda(reg, args) {
-  const alvo = +opcao(args, 'alvo');
-  if (!alvo) { console.log('Uso: node build/ampliar.js onda --alvo 100 [--por-rodada 7] [--max 75]'); return 1; }
+  const alvo = +opcao(args, 'alvo'), soma = +opcao(args, 'soma');   // --soma 50: cada tema ganha 50, sem teto
+  if (!alvo && !soma) { console.log('Uso: node build/ampliar.js onda --alvo 100 | --soma 50 [--por-rodada 7] [--max 75] [--dificil]'); return 1; }
   if (D.aberta(reg)) { console.log('Há uma rodada aberta; termine-a antes de abrir outra onda.'); return 1; }
-  D.novaOnda(reg, alvo, +opcao(args, 'por-rodada') || reg.porRodada, +opcao(args, 'max') || 75);
+  D.novaOnda(reg, alvo || 0, +opcao(args, 'por-rodada') || reg.porRodada, +opcao(args, 'max') || 75);
+  if (soma) reg.meta = soma;
+  reg.dificil = args.includes('--dificil');   // pede nível 2 e 3, cada questão com o próprio "nivel" (build/ampliar-pedido.js)
   D.salvar(reg);
-  console.log('Onda ' + reg.onda + ' aberta: cada tema até ' + alvo + ', ' + reg.porRodada + ' temas por rodada, até ' + reg.maxPedido + ' por pedido.');
+  console.log('Onda ' + reg.onda + ' aberta: cada tema ' + (alvo ? 'até ' + alvo : 'ganha ' + soma) + ', ' + reg.porRodada + ' temas por rodada, até ' + reg.maxPedido + ' por pedido' + (reg.dificil ? ', só níveis 2 e 3' : '') + '.');
   painel(reg);
   return 0;
 }

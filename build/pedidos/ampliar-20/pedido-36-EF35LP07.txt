@@ -1,0 +1,172 @@
+Você vai criar 50 questões de Língua Portuguesa em português do Brasil
+para uma criança de 8 anos (BNCC, 3º ano do Ensino Fundamental) que tem dificuldade na matéria.
+Tema do lote: escrever frases certas: plural, concordância e ortografia.
+São questões curtas sobre a língua (escrita, sons, sílabas, frases), não de leitura de texto.
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Cada questão é um objeto assim:
+
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": ["galinha", "galina", "galiha"],
+    "correta": 0,
+    "explicacao": "Galinha se escreve com NH: ga-li-nha.",
+    "tiposErradas": ["falta-letra", "troca-letra"]
+  }
+]
+
+- "id": número de 1 em diante.
+- "enunciado": a pergunta, curta e clara (no máximo 2 frases). Pode trazer uma frase ou palavras para a criança olhar,
+  entre aspas simples. Ex.: "Qual palavra completa a frase 'O ___ late muito.'?"
+- "opcoes": exatamente 3 opções, curtas (de preferência uma palavra ou uma frase pequena), todas diferentes.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira). Varie a posição ao longo do lote.
+- "explicacao": 1 ou 2 frases simples que dizem a resposta certa e por quê (ex.: a regra ou a separação em sílabas).
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem (lista abaixo).
+
+## Regras
+
+- Só uma opção pode estar certa. A certa tem no máximo 60 letras.
+- As erradas são erros que uma criança de 8 anos de verdade cometeria, nunca bobagens.
+- Varie o jeito da pergunta: escolher a escrita certa, completar a frase, contar ou separar sílabas,
+  achar a palavra que rima, escolher o sinal de pontuação, achar o nome ou a ação na frase, conforme o tema.
+- Palavras do dia a dia de uma criança: casa, escola, família, bichos, comida, brincadeiras.
+
+## Tipos de errada
+
+- "troca-letra": troca uma letra ou sílaba por outra parecida no som (ss/ç, x/ch, lh/li, m/n, g/j, r/rr).
+- "falta-letra": esquece uma letra, um acento ou o til.
+- "sobra-letra": põe letra, acento ou sinal a mais.
+- "junta-separa": junta palavras que são separadas ou separa uma palavra que é junta (ou erra a separação das sílabas).
+- "conta-errada": um a mais ou um a menos (sílabas, letras, palavras).
+- "parecida": palavra de verdade, parecida na escrita ou no som, mas que não serve na pergunta.
+- "outra-classe": palavra de outro tipo (um verbo quando se pede um nome, um nome quando se pede uma qualidade...).
+- "sinal-errado": outro sinal de pontuação ou outro acento.
+
+## Cuidados de escrita
+
+- Português do Brasil, com a ortografia oficial (a certa precisa estar 100% certa).
+- Não use o caractere "|" em nenhum lugar, nem aspas duplas dentro dos textos (use aspas simples).
+- Nenhuma opção ou explicação pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Nada assustador ou triste demais.
+
+Faça questões MAIS DIFÍCEIS que as que já existem (as fáceis já estão no app): umas 15 de nível 2 (médio): palavras de 3 sílabas ou com encontro de consoantes (BR, CL, PR) e dígrafos (LH, NH, CH); a pergunta pode trazer uma frase curta; e umas 35 de nível 3 (mais difícil): palavras maiores (3 ou 4 sílabas) dentro de uma frase; as erradas trocam letras ou sons que a criança confunde (S/Z, C/Ç, M/N, R/RR, L/U), sem pegadinha de regra que a série não estudou.
+Em TODA questão, acrescente o campo "nivel": 2 ou "nivel": 3 (número), conforme a dificuldade dela.
+Atenção: todas as 50 questões são deste tema (BNCC EF35LP07).
+A lista é longa: entregue o JSON num arquivo EF35LP07.zip, com EF35LP07.json dentro (se não puder mandar arquivo, responda só com o JSON).
+Não repita nem copie estas, que já existem no app (nem com outras palavras):
+- A ___ está muito quente hoje.
+- Qual é o plural de "flor"? → flores
+- O ___ late no quintal.
+- Qual é o plural de "casa"? → casas
+- Qual é o singular de "meninos"? → menino
+- Qual é o feminino de "menino"? → menina
+- Qual é o masculino de "professora"? → professor
+- Onde vão as vírgulas em "Eu comi arroz feijão e carne"? → Depois de "arroz" e "feijão"
+- Nós ___ ao parque amanhã.
+- Qual palavra está no plural? → flores
+- O ___ brilha no céu durante o dia.
+- Qual frase está correta? → Eu gosto de brincar.
+- Qual palavra é um artigo? → o
+- Qual frase tem sentido completo? → O menino correu rápido no parque.
+- Complete: "Lucas anotou tudo com calma, ___ ainda faltava conferir o preço das laranjas." → mas
+- Complete: "Lucas queria comprar duas dúzias de bananas, ___ só tinha dinheiro para uma." → mas
+- Complete: "Depois de regar as plantas do quintal, Marina colocou ___ água no regador." → mais
+- Complete: "Rafael acordou cedo ___ não perder o horário de ir para a escola." → para
+- Complete: "Quando a chuva começou, os alunos ___ para debaixo da marquise." → correram
+- Complete: "No próximo sábado, a família ___ visitar a avó na feira do bairro." → vai
+- Complete: "Gabriel deixou o caderno ___ do banco da praça e esqueceu de pegar." → em cima
+- Complete: "A bicicleta ficou ___ do muro, protegida do sol forte da tarde." → atrás
+- Complete: "Tiago e o avô jogaram dominó ___ a chuva passar." → até
+- Complete: "As frutas estavam ___ maduras que deram um suco bem doce." → tão
+- Complete: "Helena lavou as mãos ___ de começar a medir a farinha do bolo." → antes
+- Complete: "O padeiro tirou o pão do forno e o colocou ___ da cesta." → dentro
+- Complete: "A pipa ficou presa no galho alto, ___ ninguém conseguiu alcançar." → porém
+- Complete: "Lorena separou os livros por assunto ___ ficou mais fácil achar cada um." → e
+- Complete: "O cachorro não dormiu ___ durante a noite, pois estava atento ao quintal." → bem
+- Complete: "O lanche ficou ___ gostoso depois que colocaram frutas frescas." → bem
+- Complete: "O menino não se sentiu ___ quando perdeu a partida de dominó, pois se divertiu. → mal
+- Complete: "Naquela história antiga, havia um lobo ___ que assustava os animais." → mau
+- Complete: "___ você guardou a chave que Seu Jorge pediu emprestada?" → Onde
+- Complete: "___ você vai levar esses livros de histórias agora à tarde?" → Aonde
+- Complete: "Sofia não ligou a televisão ___ acabou a energia elétrica na rua." → porque
+- Complete: "___ o portão da casa do vizinho estava fazendo tanto barulho?" → Por que
+- Complete: "Os alunos juntaram tampinhas plásticas ___ separar o material reciclável." → para
+- Complete: "Dona Clara pagou com uma nota de vinte reais e recebeu cinco reais ___ troco." → de
+- Complete: "Na horta comunitária, havia canteiros ___ alface, coentro e pimentão." → de
+- Complete: "Otávio contou as moedas com calma ___ não errar o valor total." → para
+- Complete: "A lâmpada do corredor piscou duas vezes e depois ___ de vez." → apagou
+- Complete: "A turma leu as regras do jogo ___ de começar a primeira partida." → antes
+- Complete: "As crianças guardaram as peças na caixa ___ o jogo terminou." → quando
+- Complete: "O manjericão ficou verde e cheiroso ___ recebeu luz do sol pela manhã." → porque
+- Complete: "Cauê escreveu uma carta caprichada ___ o primo que mora longe." → para
+- Complete: "Os estudantes ouviram a explicação ___ fizeram anotações no caderno." → e
+- Complete: "Você prefere tomar suco de laranja ___ água bem gelada hoje?" → ou
+- Complete: "A chuva fina molhou a calçada, ___ não impediu o passeio na varanda." → mas
+- Complete: "Cada aluno trouxe ___ lápis apontado e uma borracha para a aula." → um
+- Complete: "Na feira da manhã, encontramos ___ manga bem madura e cheirosa." → uma
+- Complete: "Os colegas revisaram o texto juntos ___ colar tudo na cartolina." → antes de
+- Complete: "A turma comemorou ___ a caixa de recicláveis ficou cheia." → quando
+- Complete: "O avô chamou o neto ___ a varanda para uma partida de dominó." → para
+- Complete: "As plantas precisam de água na medida certa, ___ água demais pode fazer mal." → pois
+- Complete: "Pedro espremeu as laranjas e provou o suco ___ colocar açúcar." → sem
+- Complete: "Na escola, há ___ de cem livros na estante de leitura." → mais
+- Complete: "O pai desligou a energia da casa ___ trocar a lâmpada do corredor." → antes de
+- Complete: "Os amigos riram bastante ___ a partida de tabuleiro terminou." → quando
+- Complete: "A menina guardou o lápis e a borracha ___ do estojo." → dentro
+- Complete: "O sol estava forte no pátio, ___ o grupo preferiu ficar na sombra." → por isso
+- Complete: "Davi conferiu duas vezes a conta ___ ter certeza do resultado." → para
+- Complete: "As folhas secas caíram no quintal e o vento as levou ___ o canto." → para
+- Complete: "Ana leu a pergunta com atenção, ___ ainda pediu ajuda para entender." → mas
+- Complete: "O passeio à horta aconteceu ___ sexta-feira pela manhã." → na
+- Complete: "O jogo de futebol começou ___ três horas da tarde na quadra." → às
+- Complete: "A criança ficou ___ feliz quando ganhou o livro de histórias." → muito
+- Complete: "Na caixa havia ___ tampinhas coloridas separadas pela turma." → muitas
+- Complete: "O caderno estava limpo por fora, ___ tinha algumas páginas rasgadas." → porém
+- Complete: "Lucas ajudou a avó na feira e ___ ajudou a arrumar a cozinha depois." → também
+- Complete: "Não havia ninguém na praça ___ a chuva começou a cair." → quando
+- Complete: "A professora pediu que todos falassem ___ para serem entendidos." → devagar
+- Complete: "Os alunos chegaram ___ na escola, antes de o portão abrir." → cedo
+- Complete: "O bolo ficou pronto no fim da tarde ___ serviram com suco gelado." → e
+- Complete: "Marina não saiu para a rua ___ estava chovendo forte." → porque
+- Complete: "___ você deixou o guarda-chuva hoje?" → Onde
+- Complete: "A bicicleta estava com o pneu murcho, ___ Mateus encheu antes de sair." → por isso
+- Complete: "Na receita do bolo, usaram duas xícaras de farinha e ___ de açúcar." → uma
+- Complete: "O cachorro abanou o rabo assim que viu o dono chegar ___ casa." → em
+- Complete: "Os colegas ajudaram uns aos outros ___ o trabalho ficasse pronto no prazo." → para que
+- Complete: "A janela do quarto ficou aberta ___ a brisa fresca entrar." → para
+- Complete: "Tiago contou os pontos com atenção, ___ errou uma jogada." → mas
+- Complete: "O livro estava guardado ___ da mochila, protegido da chuva." → dentro
+- Complete: "A turma plantou mudas na horta e ___ cuidou de regar todos os dias." → também
+- Complete: "O menino não quis comer doce ___ do almoço para não perder a fome." → antes
+- Complete: "As crianças brincaram na sombra das árvores ___ o sinal tocou." → até que
+- Complete: "___ você guardou a chave de fenda que Seu Jorge pediu emprestada?"
+- Complete: "Quero ___ um pedaço de bolo, por favor."
+- Qual frase está escrita com a concordância certa? → Os meninos correram no parque.
+- Complete a frase corretamente: 'As ___ estão cheias de flores.' → árvores
+- Qual frase está totalmente correta? → A gata branca dormiu no sofá.
+- Qual é o plural certo da frase 'O pão está quente.'? → Os pães estão quentes.
+- Complete a frase: 'Ontem nós ___ bola na quadra.' → jogamos
+- Qual frase está escrita do jeito certo? → Comprei duas maçãs doces.
+- Complete a frase com a ortografia correta: 'Os alunos ___ a lição.' → fizeram
+- Qual frase tem a concordância correta? → Os cachorros latiram forte.
+- Qual é o plural correto de 'O balão azul voou.'? → Os balões azuis voaram.
+- Complete a frase: 'Minha irmã e eu ___ de bicicleta.' → andamos
+- Qual frase está escrita sem erros? → Nós vamos ao cinema.
+- Complete a frase: 'As meninas estavam muito ___.' → felizes
+- Qual frase está escrita corretamente? → Os lápis novos estão na caixa.
+- Complete a frase: 'Amanhã eles ___ cedo para viajar.' → acordarão
+- Qual frase está correta? → Ganhei três livros coloridos.
+- Complete a frase: 'A professora trouxe ___ cadernos para a sala.' → bastantes
+- Qual é o plural certo de 'O peixe pequeno nadou.'? → Os peixes pequenos nadaram.
+- Complete a frase: 'As roupas limpas ___ no varal.' → secaram
+- Qual frase está escrita com a ortografia certa? → O jardim tem muitas flores.
+- Complete a frase: 'Os irmãos ___ o quarto juntos.' → arrumaram
+- Qual frase está correta? → As bolachas de chocolate acabaram.
+- Complete a frase: 'Eu e você ___ bons amigos.' → somos
+- Qual frase está escrita do jeito certo? → Comprei um par de tênis novos.
+- Complete a frase: 'As crianças ___ histórias antes de dormir.' → leem
+- Qual frase está totalmente correta? → Os passarinhos cantam na árvore.

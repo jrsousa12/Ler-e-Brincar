@@ -1,0 +1,160 @@
+Você vai criar 50 questões de Língua Portuguesa em português do Brasil
+para uma criança de 8 anos (BNCC, 3º ano do Ensino Fundamental) que tem dificuldade na matéria.
+Tema do lote: contar sílabas: monossílaba, dissílaba, trissílaba e polissílaba.
+São questões curtas sobre a língua (escrita, sons, sílabas, frases), não de leitura de texto.
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Cada questão é um objeto assim:
+
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": ["galinha", "galina", "galiha"],
+    "correta": 0,
+    "explicacao": "Galinha se escreve com NH: ga-li-nha.",
+    "tiposErradas": ["falta-letra", "troca-letra"]
+  }
+]
+
+- "id": número de 1 em diante.
+- "enunciado": a pergunta, curta e clara (no máximo 2 frases). Pode trazer uma frase ou palavras para a criança olhar,
+  entre aspas simples. Ex.: "Qual palavra completa a frase 'O ___ late muito.'?"
+- "opcoes": exatamente 3 opções, curtas (de preferência uma palavra ou uma frase pequena), todas diferentes.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira). Varie a posição ao longo do lote.
+- "explicacao": 1 ou 2 frases simples que dizem a resposta certa e por quê (ex.: a regra ou a separação em sílabas).
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem (lista abaixo).
+
+## Regras
+
+- Só uma opção pode estar certa. A certa tem no máximo 60 letras.
+- As erradas são erros que uma criança de 8 anos de verdade cometeria, nunca bobagens.
+- Varie o jeito da pergunta: escolher a escrita certa, completar a frase, contar ou separar sílabas,
+  achar a palavra que rima, escolher o sinal de pontuação, achar o nome ou a ação na frase, conforme o tema.
+- Palavras do dia a dia de uma criança: casa, escola, família, bichos, comida, brincadeiras.
+
+## Tipos de errada
+
+- "troca-letra": troca uma letra ou sílaba por outra parecida no som (ss/ç, x/ch, lh/li, m/n, g/j, r/rr).
+- "falta-letra": esquece uma letra, um acento ou o til.
+- "sobra-letra": põe letra, acento ou sinal a mais.
+- "junta-separa": junta palavras que são separadas ou separa uma palavra que é junta (ou erra a separação das sílabas).
+- "conta-errada": um a mais ou um a menos (sílabas, letras, palavras).
+- "parecida": palavra de verdade, parecida na escrita ou no som, mas que não serve na pergunta.
+- "outra-classe": palavra de outro tipo (um verbo quando se pede um nome, um nome quando se pede uma qualidade...).
+- "sinal-errado": outro sinal de pontuação ou outro acento.
+
+## Cuidados de escrita
+
+- Português do Brasil, com a ortografia oficial (a certa precisa estar 100% certa).
+- Não use o caractere "|" em nenhum lugar, nem aspas duplas dentro dos textos (use aspas simples).
+- Nenhuma opção ou explicação pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Nada assustador ou triste demais.
+
+Faça questões MAIS DIFÍCEIS que as que já existem (as fáceis já estão no app): umas 15 de nível 2 (médio): palavras de 3 sílabas ou com encontro de consoantes (BR, CL, PR) e dígrafos (LH, NH, CH); a pergunta pode trazer uma frase curta; e umas 35 de nível 3 (mais difícil): palavras maiores (3 ou 4 sílabas) dentro de uma frase; as erradas trocam letras ou sons que a criança confunde (S/Z, C/Ç, M/N, R/RR, L/U), sem pegadinha de regra que a série não estudou.
+Em TODA questão, acrescente o campo "nivel": 2 ou "nivel": 3 (número), conforme a dificuldade dela.
+Atenção: todas as 50 questões são deste tema (BNCC EF03LP05).
+A lista é longa: entregue o JSON num arquivo EF03LP05.zip, com EF03LP05.json dentro (se não puder mandar arquivo, responda só com o JSON).
+Não repita nem copie estas, que já existem no app (nem com outras palavras):
+- Leia: "O cheiro de pão quentinho se espalhou pela rua logo cedo." Qual palavra do texto é  → pão
+- Quantas sílabas tem a palavra 'banana'? → 3 sílabas
+- Qual destas palavras é monossílaba, ou seja, tem só 1 sílaba? → sol
+- Como se classificam as palavras que têm 2 sílabas, como 'bola'? → dissílaba
+- Qual palavra abaixo é polissílaba (tem 4 ou mais sílabas)? → borboleta
+- Qual é a separação de sílabas certa da palavra 'cachorro'? → ca-chor-ro
+- Complete a frase com uma palavra dissílaba: 'O ___ bebeu todo o leite.' → gato
+- Quantas sílabas tem a palavra 'bicicleta'? → 4 sílabas
+- Qual palavra rima com 'mão' e também é monossílaba? → cão
+- Qual das palavras abaixo é trissílaba? → pipoca
+- Na frase 'A menina comeu maçã.', qual palavra é dissílaba? → maçã
+- Qual palavra tem a mesma quantidade de sílabas que 'casa'? → mesa
+- Como se separa corretamente a palavra 'passarinho'? → pas-sa-ri-nho
+- Qual destas palavras NÃO é monossílaba? → dedo
+- Complete a frase com uma palavra trissílaba: 'Eu guardei meu lápis no ___.' → estojo
+- Quantas sílabas tem a palavra 'tartaruga'? → 4 sílabas
+- Qual palavra abaixo é escrita corretamente e é dissílaba? → chuva
+- A palavra 'abacaxi' tem quantas sílabas e qual é sua classificação? → 4 sílabas, polissílaba
+- Na frase 'O trem chegou cedo.', qual palavra é monossílaba? → trem
+- Qual palavra rima com 'boneca' e também é trissílaba? → peteca
+- Qual é a separação de sílabas certa da palavra 'galinha'? → ga-li-nha
+- Qual destas palavras da escola é polissílaba? → apontador
+- Quantas sílabas tem a palavra 'pai'? → 1 sílaba
+- Complete a frase com uma palavra polissílaba: 'A vovó fez um bolo de ___.' → chocolate
+- Qual palavra é dissílaba e está escrita do jeito certo? → peixe
+- Qual grupo tem apenas palavras trissílabas (com 3 sílabas)? → cavalo e macaco
+- Quantas sílabas tem a palavra 'pé'? → 1 sílaba
+- Quantas sílabas tem a palavra 'flor'? → 1 sílaba
+- Quantas sílabas tem a palavra 'nuvem'? → 2 sílabas
+- Quantas sílabas tem a palavra 'livro'? → 2 sílabas
+- Quantas sílabas tem a palavra 'pato'? → 2 sílabas
+- Quantas sílabas tem a palavra 'caderno'? → 3 sílabas
+- Quantas sílabas tem a palavra 'janela'? → 3 sílabas
+- Quantas sílabas tem a palavra 'sorvete'? → 3 sílabas
+- Quantas sílabas tem a palavra 'camisa'? → 3 sílabas
+- Quantas sílabas tem a palavra 'elefante'? → 4 sílabas
+- Quantas sílabas tem a palavra 'melancia'? → 4 sílabas
+- Quantas sílabas tem a palavra 'geladeira'? → 4 sílabas
+- Quantas sílabas tem a palavra 'borracha'? → 3 sílabas
+- Quantas sílabas tem a palavra 'helicóptero'? → 5 sílabas
+- Quantas sílabas tem a palavra 'mar'? → 1 sílaba
+- Quantas sílabas tem a palavra 'sapato'? → 3 sílabas
+- Quantas sílabas tem a palavra 'dinossauro'? → 4 sílabas
+- Quantas sílabas tem a palavra 'telefone'? → 4 sílabas
+- Qual destas palavras é monossílaba? → luz
+- Qual destas palavras é dissílaba? → fogo
+- Qual destas palavras é trissílaba? → morango
+- Qual destas palavras é polissílaba? → camiseta
+- Como se classifica uma palavra com apenas 1 sílaba, como 'céu'? → monossílaba
+- Como se classifica uma palavra com 3 sílabas, como 'panela'? → trissílaba
+- Como se classifica uma palavra com 4 ou mais sílabas, como 'computador'? → polissílaba
+- A palavra 'girafa' tem quantas sílabas e qual é sua classificação? → 3 sílabas, trissílaba
+- A palavra 'copo' tem quantas sílabas e qual é sua classificação? → 2 sílabas, dissílaba
+- A palavra 'mãe' tem quantas sílabas e qual é sua classificação? → 1 sílaba, monossílaba
+- Qual destas palavras NÃO é dissílaba? → caneta
+- Qual destas palavras NÃO é trissílaba? → sala
+- Qual destas palavras é monossílaba e começa com R? → rei
+- Qual destas palavras da cozinha é trissílaba? → tigela
+- Qual destas palavras de bichos é polissílaba? → hipopótamo
+- Qual destas palavras de frutas é trissílaba? → laranja
+- Qual destas palavras de roupas é dissílaba? → meia
+- Qual destas palavras de brinquedos é trissílaba? → carrinho
+- Qual destas palavras da natureza é monossílaba? → rio
+- Qual destas palavras de móveis é polissílaba? → prateleira
+- Qual é a separação de sílabas certa da palavra 'coelho'? → co-e-lho
+- Como se separa corretamente a palavra 'foguete'? → fo-gue-te
+- Qual é a separação de sílabas certa da palavra 'vassoura'? → vas-sou-ra
+- Como se separa corretamente a palavra 'carroça'? → car-ro-ça
+- Qual é a separação de sílabas certa da palavra 'abelha'? → a-be-lha
+- Como se separa corretamente a palavra 'ninho'? → ni-nho
+- Qual é a separação de sílabas certa da palavra 'chaveiro'? → cha-vei-ro
+- Como se separa corretamente a palavra 'escola'? → es-co-la
+- Qual é a separação de sílabas certa da palavra 'pássaro'? → pás-sa-ro
+- Como se separa corretamente a palavra 'queijo'? → quei-jo
+- Qual é a separação de sílabas certa da palavra 'manteiga'? → man-tei-ga
+- Como se separa corretamente a palavra 'palhaço'? → pa-lha-ço
+- Qual é a separação de sílabas certa da palavra 'árvore'? → ár-vo-re
+- Como se separa corretamente a palavra 'bolacha'? → bo-la-cha
+- Complete a frase com uma palavra monossílaba: 'Eu tomei um copo de ___.' → chá
+- Complete a frase com uma palavra dissílaba: 'O ___ nadou no lago.' → pato
+- Complete a frase com uma palavra trissílaba: 'A menina comeu uma ___.' → goiaba
+- Complete a frase com uma palavra polissílaba: 'Eu vi um ___ no zoológico.' → hipopótamo
+- Qual palavra rima com 'pé' e também é monossílaba? → fé
+- Qual palavra rima com 'foca' e também é dissílaba? → boca
+- Qual palavra rima com 'janela' e também é trissílaba? → panela
+- Qual palavra rima com 'menina' e também é polissílaba? → bailarina
+- Na frase 'O lobo uivou na mata.', qual palavra é dissílaba? → lobo
+- Na frase 'A formiga achou açúcar.', qual palavra é trissílaba? → formiga
+- Na frase 'O céu ficou nublado.', qual palavra é monossílaba? → céu
+- Na frase 'Vovô comprou abacate.', qual palavra é polissílaba? → abacate
+- Qual palavra tem a mesma quantidade de sílabas que 'livro'? → fada
+- Qual palavra tem a mesma quantidade de sílabas que 'caderno'? → mochila
+- Qual palavra tem a mesma quantidade de sílabas que 'sol'? → mel
+- Qual palavra tem a mesma quantidade de sílabas que 'elefante'? → tartaruga
+- Qual grupo tem apenas palavras monossílabas? → pé e mão
+- Qual grupo tem apenas palavras dissílabas? → lua e nuvem
+- Qual grupo tem apenas palavras trissílabas? → tomate e cebola
+- Qual grupo tem apenas palavras polissílabas? → melancia e abacate
+- Qual palavra está escrita certa e é dissílaba? → festa
+- Qual palavra está escrita certa e é trissílaba? → cozinha

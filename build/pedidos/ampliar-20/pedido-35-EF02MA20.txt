@@ -1,0 +1,192 @@
+Você vai criar 50 questões de Matemática em português do Brasil
+para uma criança de 8 anos (BNCC, 2º ano do Ensino Fundamental).
+Tema do lote: dinheiro: moedas e notas.
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Existem dois tipos de questão. Pode misturar os dois na mesma lista.
+
+### Tipo 1: problema com conta (o programa cria as respostas erradas sozinho)
+
+{
+  "id": 1,
+  "conta": "11 - 4",
+  "resposta": 7,
+  "emoji": "🐟",
+  "enunciado": "No aquário havia 11 peixes. Vovô levou 4 para outro aquário. Quantos ficaram?",
+  "fraseFinal": "Ficaram 7 peixes."
+}
+
+- "conta": só dois números e um sinal: + (mais), - (menos), x (vezes) ou / (dividir). Ex.: "15 - 6".
+- A conta tem que ser exatamente a que resolve o enunciado.
+- Na subtração, o primeiro número é maior. Na divisão, a conta dá exata (sem resto).
+- "resposta": o resultado da conta, só o número. Faça a conta com cuidado: o programa confere.
+- "emoji": um emoji só, ligado ao problema (🍎, 🪙 para dinheiro, 🎈, 🐟...).
+- "enunciado": a história curta, com os dois números da conta escritos com algarismos (11, não "onze"),
+  terminando com a pergunta e o ponto de interrogação. No máximo 160 letras.
+- "fraseFinal": a resposta numa frase completa, com o número certo.
+
+### Tipo 2: questão de escolha (você escreve as 3 opções)
+
+{
+  "id": 2,
+  "enunciado": "Qual número vem depois do 49?",
+  "opcoes": ["48", "50", "59"],
+  "correta": 1,
+  "explicacao": "Depois do 49 vem o 50.",
+  "bncc": "EF02MA01",
+  "emoji": "🔢",
+  "tiposErradas": ["trocou_ideia", "dez_a_mais"]
+}
+
+- "opcoes": exatamente 3 opções, sem repetir.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira).
+- "explicacao": 1 ou 2 frases simples, que dizem a resposta certa e por que ela está certa.
+- "bncc": obrigatório (códigos abaixo).
+- "emoji": opcional.
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem. As duas de tipos DIFERENTES:
+  - "um_a_mais" / "um_a_menos": contou um a mais ou um a menos.
+  - "dez_a_mais" / "dez_a_menos": errou a dezena (59 em vez de 49).
+  - "inverteu_algarismos": trocou a ordem dos algarismos (21 e 12).
+  - "esqueceu_vai_um": esqueceu o "vai um" da soma.
+  - "subtraiu_ao_contrario": na subtração com troca, tirou o menor do maior em cada casa.
+  - "trocou_por_soma" / "trocou_por_subtracao": fez a conta errada (somou em vez de tirar, ou o contrário).
+  - "um_grupo_a_mais" / "um_grupo_a_menos": contou um grupo a mais ou a menos na multiplicação.
+  - "trocou_ideia": confundiu uma ideia com outra (antes e depois, dobro e metade, par e ímpar, maior e menor).
+  - "contrario": diz o contrário da certa (sim e não, sobra e falta).
+  - "perto": número perto da certa, que a criança daria contando errado.
+- Se a certa é um número, as erradas também são números, e perto dela
+  (diferença de no máximo 10, ou de metade da certa quando ela for grande).
+- A certa NÃO pode ficar no meio, à mesma distância das duas erradas (ex.: 49, 50, 51 ou 40, 50, 60):
+  a criança acertaria sem pensar.
+- Nada de errada absurda, que a criança descarta sem pensar.
+- Códigos BNCC mais usados:
+  - 2º ano: EF02MA01 (comparar e ordenar números), EF02MA04 (compor e decompor), EF02MA05 (fatos de mais e menos),
+    EF02MA06 (problemas de mais e menos), EF02MA07 (multiplicação), EF02MA08 (dobro e metade),
+    EF02MA09 (sequências), EF02MA20 (dinheiro).
+  - 3º ano: EF03MA01 (ler e escrever números), EF03MA03 (fatos básicos), EF03MA05 (cálculo mental),
+    EF03MA06 (problemas de mais e menos), EF03MA07 (multiplicação), EF03MA08 (divisão), EF03MA24 (compras e troco).
+
+## Cuidados de escrita
+
+- Use problemas com conta (tipo 1) sempre que der; o tipo 2 só para o que não é uma conta só.
+- Números do tamanho certo: 2º ano até 100; 3º ano até 1000.
+- Não use o caractere "|" em nenhum lugar.
+- Nenhum texto pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Português do Brasil, frases curtas, situações de casa, escola, família, bichos e brincadeiras.
+
+Faça questões MAIS DIFÍCEIS que as que já existem (as fáceis já estão no app): umas 25 de nível 2 (médio): números até 50 no 2º ano e até 500 no 3º ano; uma etapa só; e umas 25 de nível 3 (mais difícil): números maiores dentro do ano (até 100 no 2º ano, até 1000 no 3º ano), ou problema de duas etapas curtas, ou comparar e completar quanto falta.
+Em TODA questão, acrescente o campo "nivel": 2 ou "nivel": 3 (número), conforme a dificuldade dela.
+Atenção: todas as 50 questões são deste tema (BNCC EF02MA20). Nas questões de escolha, use "bncc": "EF02MA20".
+A lista é longa: entregue o JSON num arquivo EF02MA20.zip, com EF02MA20.json dentro (se não puder mandar arquivo, responda só com o JSON).
+Não repita nem copie estas, que já existem no app (nem com outras palavras):
+- Maria tinha 15 reais e gastou 8. Quanto sobrou?
+- Sara tinha 18 reais e gastou 7. Quanto sobrou?
+- Um caderno custa 12 reais e uma caneta custa 3. Quanto custa tudo junto?
+- Lia tinha 10 reais e gastou 4 em um lápis. Quanto sobrou?
+- Davi tem 6 reais e ganhou mais 3 da avó. Com quanto ele ficou?
+- Um caderno custa 12 reais. Ana pagou 5 reais e vai pagar o resto depois. Quanto falta paga
+- Tito guardou 8 reais num dia e 7 reais no outro. Quanto guardou ao todo?
+- Mel levou 20 reais ao mercado e gastou 9. Quanto sobrou?
+- Um picolé custa 5 reais. Quanto custam 2 picolés?
+- Uma bala custa 3 reais. Quanto custam 4 balas?
+- Bia tinha 15 reais e pagou 6 de um brinquedo. Quanto sobrou?
+- João tem 14 reais e a mãe deu mais 6. Quantos reais ele tem agora?
+- Um livro custa 18 reais. Rita tem 10 reais. Quanto falta para comprar?
+- Pacote de sal (R$ 3,00), garrafa de óleo (R$ 8,00) e pacote de arroz (R$ 24,00). Qual é a  → R$ 3,00, R$ 8,00 e R$ 24,00
+- Saquinhos com 10 moedas cada: 5 saquinhos de 10 e 4 moedas soltas. Quantas há ao todo? → 54 moedas
+- Qual valor é o MENOR: R$ 47,00, R$ 39,00 ou R$ 51,00? → R$ 39,00
+- Qual é a ordem do menor para o maior valor: R$ 75,00, R$ 29,00 e R$ 50,00? → R$ 29,00, R$ 50,00 e R$ 75,00
+- Qual é a ordem do mais caro para o mais barato: R$ 19,00, R$ 45,00 e R$ 32,00? → R$ 45,00, R$ 32,00 e R$ 19,00
+- Qual é a ordem do menor para o maior valor: R$ 88,00, R$ 62,00 e R$ 74,00? → R$ 62,00, R$ 74,00 e R$ 88,00
+- Qual é a ordem do menor para o maior total de moedas: 33, 17 e 26? → 17, 26 e 33
+- Davi tinha R$ 50,00, gastou R$ 18,00 no almoço e R$ 12,00 no lanche. Quanto sobrou? → R$ 20,00
+- Gabriel tinha R$ 45,00, ganhou R$ 35,00 e comprou um jogo de R$ 50,00. Quanto sobrou? → R$ 30,00
+- Júlia guardou 5 moedas de 1 real em cada um dos 6 cofrinhos. Quantos reais ela guardou?
+- Clara tinha 15 reais no cofrinho e ganhou uma nota de 10 reais do avô. Quantos reais ela t
+- Um carrinho de brinquedo custa 30 reais. Lucas já juntou 18 reais. Quantos reais faltam pa
+- Na livraria, uma mochila custa 24 reais e um estojo custa 15 reais. Quanto custam os dois 
+- Beto juntou 16 reais em moedas e 14 reais em notas. Quantos reais Beto tem ao todo?
+- Sofia tinha 40 reais e comprou uma boneca de 25 reais. Com quantos reais Sofia ficou?
+- Um ingresso de cinema custa 18 reais e o combo de pipoca custa 17 reais. Quanto custa tudo
+- Mateus tinha 35 reais e gastou 19 reais na feira. Quantos reais sobraram na carteira dele?
+- Ana economizou 27 reais em maio e 23 reais em junho. Quantos reais ela economizou nos dois
+- Uma bola de futebol custa 45 reais. Tiago tem 30 reais. Quantos reais faltam para ele comp
+- Papai gastou 32 reais no açougue e 18 reais na quitanda. Quantos reais ele gastou ao todo?
+- Dona Rosa levou 60 reais ao mercado e gastou 35 reais. Quantos reais ela trouxe de volta?
+- Uma camiseta custa 29 reais e um boné custa 11 reais. Quanto custam as duas peças juntas?
+- Vovô tinha 70 reais e deu 40 reais para os netos comprarem lanche. Com quantos reais vovô 
+- Júlia tinha 36 reais e ganhou 24 reais de presente de aniversário. Quantos reais ela tem a
+- Um jogo de tabuleiro custa 80 reais. Caio já tem 45 reais. Quantos reais ainda faltam?
+- Na loja, um par de tênis custa 42 reais e uma mochila custa 28 reais. Qual é o valor total
+- Quantas notas de 5 reais são necessárias para formar 20 reais? → 4 notas
+- Davi tem 3 notas de 10 reais e 4 moedas de 1 real. Quantos reais ele tem ao todo? → 34 reais
+- Qual conjunto de notas forma exatamente 35 reais? → 1 nota de 20, 1 de 10 e 1 de 5
+- Quantas notas de 2 reais formam 10 reais? → 5 notas
+- Na padaria, Sofia comprou um bolo de 12 reais e uma jarra de suco de 9 reais. Quanto ela g
+- Pedro comprou uma mochila de 16 reais e uma garrafinha de 15 reais. Qual foi o valor total
+- No mercadinho, um pacote de café custa 18 reais e um pote de mel custa 14 reais. Quanto cu
+- Tia Clara comprou uma toalha de mesa por 24 reais e um jogo de copos por 19 reais. Quanto 
+- Vovô comprou um chapéu de 28 reais e um cinto de 17 reais. Quanto ele pagou pelos dois ite
+- Na loja de esportes, uma bola custa 35 reais e um par de meias custa 25 reais. Quanto cust
+- Júlia comprou um estojo escolar de 26 reais e uma caixa de lápis de cor de 18 reais. Quant
+- Na papelaria, o caderno custa 8 reais e a caneta custa 3 reais. Pedro comprou 1 caderno e  → 14 reais
+- Na feira, o quilo da banana custa 5 reais e o da maçã custa 6 reais. Vovó comprou 2 quilos → 16 reais
+- Um ingresso de cinema custa 12 reais e a pipoca custa 8 reais. Beto comprou 2 ingressos e  → 32 reais
+- Na loja, um carrinho custa 9 reais e um pião custa 4 reais. Tiago comprou 2 carrinhos e 1  → 22 reais
+- Na padaria, o pão de queijo custa 3 reais e o leite custa 5 reais. Sofia comprou 3 pães de → 14 reais
+- Um gibizinho custa 5 reais e um pacote de figurinhas custa 2 reais. Davi comprou 2 gibis e → 16 reais
+- Na barraca da festa, a pescaria custa 4 reais e a argola custa 3 reais. Lucas jogou 2 veze → 14 reais
+- Na feira, vovô gastou 27 reais com frutas e 15 reais com verduras. Quanto ele gastou ao to
+- Na padaria, o pão doce custa 3 reais e o achocolatado custa 4 reais. Bia comprou 2 pães do → 14 reais
+- Na sorveteria, o picolé de fruta custa 3 reais e o picolé de chocolate custa 5 reais. Tiag → 14 reais
+- Na feira, a bandeja de morango custa 7 reais e o cacho de banana custa 4 reais. Mamãe comp → 18 reais
+- Na barraca, o ingresso da cama elástica custa 6 reais e o da pescaria custa 4 reais. Caio  → 16 reais
+- Davi juntou 9 pilhas com 5 moedas de 1 real em cada pilha. Quantos reais ele juntou?
+- Tio Marcos guardou 4 cédulas de 20 reais na carteira. Quantos reais ele guardou?
+- No cofrinho de Lucas há 4 moedas de 25 centavos. Quantos centavos ele tem no cofrinho?
+- Vovô deu 2 cédulas de 50 reais para comprar um presente. Quantos reais vovô deu?
+- Davi repartiu 30 moedas igualmente em 10 montinhos. Quantas moedas ficaram em cada montinh
+- Papai repartiu 40 reais igualmente entre seus 2 filhos. Quantos reais cada filho recebeu?
+- Vovô dividiu 100 reais igualmente entre 2 netos. Quantos reais cada neto ganhou?
+- Lucas repartiu 100 moedas igualmente em 4 saquinhos. Quantas moedas ficaram em cada saquin
+- Qual medida combina melhor com o peso de uma moeda? → 5 gramas
+- Davi comprou uma camiseta de 15 reais e um boné de 12 reais. Quanto ele gastou ao todo?
+- Bia comprou uma boneca de 18 reais e uma bola de 14 reais. Qual foi o valor total?
+- Pedro comprou um carrinho de 25 reais e um jogo de 19 reais. Quanto pagou pelos dois?
+- Mamãe gastou 32 reais no mercado e 16 reais na farmácia. Quanto ela gastou ao todo?
+- Ana tem uma nota de 10 reais e uma nota de 5 reais. Quantos reais ela tem ao todo?
+- Pedro ganhou uma nota de 20 reais da mãe e uma de 10 reais do pai. Quantos reais ganhou?
+- Vovô guardou uma nota de 50 reais e uma de 20 reais na carteira. Quantos reais são?
+- Bia tinha 25 reais no cofrinho e gastou 12 reais num livro. Com quantos reais ficou?
+- Lucas levou 30 reais ao parque e gastou 14 reais no lanche. Quanto sobrou?
+- Sofia tinha 45 reais e comprou uma mochila de 20 reais. Com quantos reais ficou?
+- Caio juntou 18 reais em moedas e ganhou mais 11 reais. Quantos reais tem agora?
+- Mamãe tinha 34 reais na bolsa e colocou mais 15 reais. Quantos reais ela tem agora?
+- Rui tinha 50 reais e pagou 23 reais por uma bola. Com quantos reais Rui ficou?
+- Um jogo custa 40 reais e Lia já juntou 15 reais. Quantos reais ainda faltam?
+- Davi economizou 22 reais num mês e 18 reais no outro. Quantos reais economizou?
+- Papai tinha 60 reais e gastou 25 reais no mercado. Com quantos reais ele ficou?
+- Tia Bia tinha 35 reais e recebeu 25 reais de um trabalho. Quantos reais ela tem agora?
+- Vovó levou 80 reais à feira e gastou 35 reais. Com quantos reais voltou para casa?
+- Tio Leo tinha 100 reais e comprou uma camisa de 40 reais. Com quantos reais ficou?
+- Nina juntou 7 notas de 2 reais no cofre. Quantos reais ela juntou ao todo?
+- Pedro guardou 6 notas de 5 reais na carteira. Quantos reais Pedro tem?
+- Ana ganhou 4 notas de 10 reais de aniversário. Quantos reais ela ganhou?
+- Papai tirou 3 notas de 20 reais no banco. Quantos reais ele tirou ao todo?
+- Lucas achou 8 moedas de 1 real na gaveta. Quantos reais ele achou?
+- Quantas notas de 10 reais são necessárias para formar 50 reais? → 5 notas
+- Bia tem 2 notas de 20 reais e 3 moedas de 1 real. Quantos reais ela tem ao todo? → 43 reais
+- Qual conjunto de notas forma exatamente 45 reais? → 2 notas de 20 e 1 de 5
+- Quantas moedas de 50 centavos formam 1 real? → 2 moedas
+- Qual valor é o MAIOR: R$ 64,00, R$ 46,00 ou R$ 59,00? → R$ 64,00
+- Qual é a ordem do menor para o maior valor: R$ 82,00, R$ 37,00 e R$ 55,00? → R$ 37,00, R$ 55,00 e R$ 82,00
+- Caio tem 1 nota de 50 reais, 1 nota de 10 reais e 1 nota de 2 reais. Quantos reais ele tem → 62 reais
+- Quantas notas de 5 reais podemos trocar por uma nota de 10 reais? → 2 notas
+- Sofia quer comprar uma boneca de R$ 38,00. Ela tem 1 nota de R$ 20,00 e 1 nota de R$ 10,00 → R$ 8,00
+- Rafael juntou 9 moedas de 5 reais no cofrinho. Quantos reais ele juntou ao todo?
+- Pedro ganhou 6 notas de 10 reais de aniversário. Quantos reais ele ganhou no total?
+- Júlia tem 3 moedas de 25 centavos no bolso. Quantos centavos ela tem ao todo?
+- Cada cartela de bingo da festa junina custa 20 reais. Quanto custam 4 cartelas?
+- Pedro tinha 17 moedas e gastou 8 na cantina da escola. Com quantas moedas ele ficou?

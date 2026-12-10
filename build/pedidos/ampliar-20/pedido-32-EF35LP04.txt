@@ -1,0 +1,168 @@
+Você vai criar 50 questões de leitura e interpretação de texto em português do Brasil
+para uma criança de 8 anos (BNCC, 3º ano do Ensino Fundamental).
+Tema do lote: pistas do texto: descobrir o que não está escrito.
+Dificuldade: Faça questões MAIS DIFÍCEIS que as que já existem (as fáceis já estão no app): umas 15 de nível 2 (médio): texto de 3 ou 4 frases; a resposta junta duas informações do texto; e umas 35 de nível 3 (mais difícil): texto de 4 ou 5 frases; a resposta pede entender o que não está escrito com todas as letras, e as erradas parecem certas à primeira vista.
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Cada questão é um objeto assim:
+
+[
+  {
+    "id": 1,
+    "textoBase": "Lia acordou cedo. Calçou as botas e pegou o guarda-chuva antes de sair.",
+    "enunciado": "Qual pista do texto mostra que estava chovendo?",
+    "opcoes": [
+      "Ela pegou o guarda-chuva.",
+      "Ela acordou bem cedo.",
+      "Ela saiu sem as botas."
+    ],
+    "correta": 0,
+    "explicacao": "Quem pega guarda-chuva espera chuva. Acordar cedo não tem a ver com o tempo.",
+    "tiposErradas": ["trecho", "contrario"]
+  }
+]
+
+- "id": número de 1 em diante.
+- "textoBase": texto curto (2 a 5 frases) que a criança lê. Pode faltar só se o enunciado já trouxer tudo.
+- "enunciado": a pergunta, curta e clara.
+- "opcoes": exatamente 3 opções.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira). Varie a posição.
+- "explicacao": 1 ou 2 frases simples dizendo por que a certa está certa.
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem (lista abaixo).
+
+## Regras da resposta certa
+
+- Curta: no máximo 45 letras no 2º ano e 60 no 3º ano.
+- Quando a pergunta fala em "pista" ou "segundo o texto", a certa usa palavras do próprio texto
+  (no máximo 1 palavra nova).
+- Só uma opção pode estar certa.
+
+## Regras das respostas erradas
+
+- Cada errada tem quase o mesmo tamanho da certa (nem muito menor, nem muito maior).
+- Mesmo jeito de frase da certa: se a certa começa com "Porque" ou "Para", as erradas também.
+- A errada nunca pode ser verdade pelo texto.
+- Nada de opção absurda que a criança descarta sem ler (lua, neve, dinossauro, foguete, mágica...).
+- As duas erradas de uma questão são de tipos DIFERENTES. Tipos aceitos:
+  - 2º e 3º ano:
+    - "trecho": outra informação verdadeira do texto, mas que não responde à pergunta.
+    - "contrario": diz o contrário do que o texto conta.
+    - "troca": troca o personagem, o objeto, o lugar ou o momento.
+    - "inventado": coisa possível no dia a dia, mas que o texto não conta.
+  - Só no 3º ano, também:
+    - "parcial": só uma parte da resposta, ou uma parte certa junto com uma errada.
+    - "exagero": generaliza ou exagera (sempre, nunca, todos, nenhum).
+
+## Cuidados de escrita
+
+- Português do Brasil, frases curtas, palavras do dia a dia de uma criança.
+- Não use o caractere "|" em nenhum lugar.
+- Nenhuma opção ou explicação pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Situações de casa, escola, família, bichos e brincadeiras; nada assustador ou triste demais.
+
+Em TODA questão, acrescente o campo "nivel": 2 ou "nivel": 3 (número), conforme a dificuldade dela.
+Atenção: todas as 50 questões são deste tema (BNCC EF35LP04).
+A lista é longa: entregue o JSON num arquivo EF35LP04.zip, com EF35LP04.json dentro (se não puder mandar arquivo, responda só com o JSON).
+Não repita nem copie estas, que já existem no app (nem com outras palavras):
+- João pegou o guarda-chuva antes de sair. O que provavelmente vai acontecer? → Vai chover
+- Marina vestiu casaco e gorro. Está fazendo o quê? → Frio
+- Bia vestiu biquíni e pegou a canga. Onde ela vai? → Para a praia
+- Pedro pegou o livro e se sentou na poltrona. O que ele vai fazer? → Ler
+- Mariana colocou o casaco e o gorro para sair. Como está o tempo? → Está frio
+- Pedro escovou os dentes e vestiu o pijama. O que ele vai fazer agora? → Dormir
+- A vovó pegou a farinha, os ovos e o açúcar. O que ela vai fazer? → Um bolo
+- O cachorro balançava o rabo e pulava quando viu o dono. Como ele estava? → Feliz
+- Ana chorou muito porque o balão estourou. Como Ana ficou? → Triste
+- As ruas estavam molhadas e cheias de poças. O que aconteceu antes? → Choveu
+- Joana bocejou, esfregou os olhos e se espreguiçou. O que ela acabou de fazer? → Acordou
+- Tito sentou à mesa e pegou o garfo e a faca. O que ele vai fazer? → Comer
+- O sino tocou e os alunos saíram correndo da sala. O que aconteceu? → Acabou a aula
+- Rui pegou a pá e o balde e foi para a areia. O que ele vai fazer? → Fazer um castelo de areia
+- Leia: "Os dois sentaram na varanda com um lanche quentinho." A palavra "quentinho" dá a id → conforto e carinho
+- Leia: "Rafael viu um pacote de pão rasgado e avisou Seu Antônio." Qual pista mostra a atit → Avisou Seu Antônio sobre o pacote rasgad
+- Leia: "O sol deixou o pátio quente. O grupo foi para as mangueiras, onde havia sombra." Qu → Porque o pátio estava quente e lá havia 
+- Leia: "Acabou a luz da casa. Sofia abriu as janelas e chamou a irmã para ler histórias." Q → Abriu as janelas e leu histórias com a i
+- Leia: "Lucas colocou a mochila nas costas, pegou a lancheira e deu tchau para a mamãe no p → Ele vai estudar na escola.
+- Leia: "Sofia abriu o pacote de ração e encheu a tigela no quintal. Logo veio um bichinho l → Um cachorro.
+- Leia: "O céu ficou escuro e começaram a cair pingos grossos no telhado. Mamãe correu para  → Porque começou a chover.
+- Leia: "Pedro assoprou as oito velinhas do bolo enquanto os amigos batiam palmas." Quantos  → Oito anos.
+- Leia: "Dona Marta pegou a vassoura e a pá e começou a juntar as folhas secas espalhadas pe → Varrendo o quintal.
+- Leia: "O gatinho Mingau subiu no sofá, fechou os olhinhos e começou a ronronar bem baixinh → Ele vai dormir.
+- Leia: "Caio pegou a bola, calçou as chuteiras e chamou os amigos para o campinho." Do que  → De futebol.
+- Leia: "Bia sentou-se na cadeira do consultório e abriu bem a boca para o doutor olhar seus → O dentista.
+- Leia: "O sorvete de chocolate de Júlia ficou esquecido em cima da mesa sob o sol quente. Q → Ele derreteu no calor.
+- Leia: "Papai estacionou o carro perto da bomba, abriu a tampa do tanque e o frentista colo → No posto de gasolina.
+- Leia: "Ana entrou na cozinha e sentiu um cheiro gostoso vindo do forno. Em cima da pia hav → Um bolo de cenoura com chocolate.
+- Leia: "Mateus acordou com o nariz entupido e espirrando muito. Mamãe colocou a mão na test → Para ver se ele estava com febre.
+- Leia: "A galinha Carijó ciscava o chão do quintal seguida por cinco bolinhas amarelas que  → Os pintinhos da galinha.
+- Leia: "Davi olhou pela janela e viu as árvores balançando forte. As folhas secas voavam pe → Estava ventando muito.
+- Leia: "Clara pegou a escova, colocou pasta com sabor de morango e foi até a pia do banheir → Escovar os dentes.
+- Leia: "Na sala de aula, a professora apagou a luz e ligou o projetor na parede branca. Os  → Para todos enxergarem melhor a tela.
+- Leia: "O sapo Pulga deu um salto enorme e caiu bem no meio do prato de sopa do rei. Todos  → Levaram um grande susto.
+- Leia: "Vovô colocou o chapéu de palha, pegou a enxada e o regador e foi para o fundo do qu → Na horta do quintal.
+- Leia: "Tiago tentou abrir o pote de vidro de doce, mas a tampa não mexia. Ele pediu ajuda  → Porque a tampa estava muito apertada.
+- Leia: "No cinema, as luzes foram diminuindo devagar e uma música alta começou a tocar na t → O filme vai começar.
+- Leia: "Bia ganhou um par de patins novos no domingo. Na segunda-feira de manhã, ela quis t → Porque Bia estava usando proteção.
+- Leia: "O cachorro Bob adorava passear na praça todo fim de tarde. Hoje, porém, a chuva cai → Porque percebeu que não iria passear.
+- Leia: "Na feira, dona Rosa escolheu seis bananas bem amarelas e macias. Depois, pediu ao f → Uma salada de frutas com mel.
+- Leia: "Pedro acordou atrasado para a escola e vestiu o uniforme às pressas. Saiu correndo  → O lanche do recreio.
+- Leia: "No jardim da vovó havia um pé de goiaba carregado. Todo dia sumia uma goiaba madura → Um passarinho do jardim.
+- Leia: "Mateus colocou o capacete, subiu na bicicleta e começou a pedalar pela ciclovia do  → Ele colocou o capacete.
+- Leia: "A panela começou a apitar no fogão e um cheiro forte de feijão cozido tomou conta d → A panela começou a apitar.
+- Leia: "Camila pegou a toalha, o sabonete e entrou no banheiro fechando a porta." O que Cam → Ela vai tomar banho.
+- Leia: "O gatinho Félix chegou perto da tigela vazia e começou a miar olhando para a dona." → Porque estava com fome.
+- Leia: "Bruna abriu a geladeira, pegou a jarra de água gelada e encheu um copo grande até a → Ela estava com muita sede.
+- Leia: "Na sala de aula, todos os alunos abriram o caderno de desenho e pegaram a caixa de  → Eles vão desenhar e pintar.
+- Leia: "O céu ficou todo laranja e o sol foi sumindo devagar atrás das montanhas." Em qual  → No final da tarde.
+- Leia: "Enzo olhou para o prato de jiló, franziu o nariz e empurrou o prato bem devagar par → Ele franziu o nariz e empurrou o prato.
+- Leia: "A professora apagou o quadro, guardou os livros na bolsa e deu boa tarde para a tur → A aula terminou.
+- Leia: "Lúcia colocou a massa na forma untada e pediu para a mãe ligar o forno da cozinha." → Elas estão fazendo um bolo.
+- Leia: "O telefone tocou, papai atendeu e deu um sorriso enorme antes de bater palmas." Com → Era uma notícia muito boa.
+- Leia: "Gabriel calçou as meias grossas, vestiu o pijama de manga comprida e puxou o cobert → Estava fazendo muito frio.
+- Leia: "A bola bateu com força na vidraça da sala e fez um barulho alto de vidro quebrando. → A vidraça quebrou com a bola.
+- Leia: "Marina pegou a tesoura sem ponta, a cola branca e vários papéis coloridos em cima d → Ela vai recortar e colar papéis.
+- Leia: "O cachorro Thor corria em círculos tentando morder a própria ponta do rabo no quint → Ele estava brincando sozinho.
+- Leia: "Dona Helena pegou a lista de compras, as sacolas reutilizáveis e caminhou até a fei → Ela foi comprar alimentos.
+- Leia: "Arthur olhou o relógio da parede, arregalou os olhos e saiu correndo sem tomar o ca → Porque ele estava atrasado.
+- Leia: "O passarinho juntou gravetos secos, penas macias e folhas no alto do galho da mangu → Ele estava fazendo um ninho.
+- Leia: "Vovô colocou os óculos de leitura, sentou na cadeira de balanço e abriu o jornal do → Ele vai ler as notícias.
+- Leia: "Beatriz soprou o prato de sopa várias vezes antes de colocar a primeira colher na b → Ela soprou o prato várias vezes.
+- Leia: "As crianças espalharam os brinquedos pelo tapete, mas quando ouviram os passos da m → Porque não queriam levar bronca.
+- Leia: "O pneu da bicicleta de Igor ficou murcho e fazia um barulho de ar saindo bem devaga → O pneu furou e esvaziou.
+- Leia: "Nina colocou a coleira no cachorro, pegou um saquinho plástico e abriu o portão da  → Ela vai passear na rua.
+- Leia: "Na festa de aniversário, a mesa estava cheia de brigadeiros, beijinhos e um bolo gr → Vão cantar parabéns.
+- Leia: "Heitor ganhou um quebra-cabeça de cem peças. Ele passou a tarde inteira na sala jun → Porque terminou de montar o jogo.
+- Leia: "A turma do 3º ano entrou em fila no lugar silencioso. Nas estantes altas havia cent → Na biblioteca da escola.
+- Leia: "Laura chegou da rua com os sapatos cheios de lama. Antes de pisar no tapete limpo d → Para não sujar o tapete limpo.
+- Leia: "Durante a noite, o vento balançou os galhos das árvores com força. Pela manhã, o qu → O vento forte da noite.
+- Leia: "Rafael colocou a rede na varanda, deitou devagar e fechou os olhos. O balanço suave → Ele pegou no sono.
+- Leia: "Cecília preparou a mochila na noite anterior. Ela conferiu o estojo, colocou o cade → Ela vai para a escola cedo.
+- Leia: "O sorvete de morango caiu da casquinha de Miguel bem na calçada quente. O menino ol → Ele ficou muito triste.
+- Leia: "Na cozinha, o leite ferveu rápido e derramou por cima do fogão. A mãe de Alice desl → Para não queimar as mãos.
+- Leia: "Davi ganhou uma caixa de tinta guache e um pincel novo. Ele forrou a mesa da cozinh → Para não manchar a mesa de tinta.
+- Leia: "O ônibus escolar parou em frente ao portão azul. Os alunos desceram em fila, pegara → Na entrada da escola.
+- Leia: "A planta da sala estava com as folhas murchas e a terra do vaso bem seca e rachada. → Estava faltando água na terra.
+- Leia: "Felipe entrou no quarto na ponta dos pés, sem fazer nenhum barulho. A irmãzinha peq → Para não acordar a irmãzinha.
+- Leia: "No mercado, papai pegou uma caixa de leite na prateleira. Ele olhou a data escrita  → Porque estava perto de vencer.
+- Leia: "A tartaruga Lili colocou a cabeça e as patinhas para dentro do casco quando ouviu o → Ela ficou com medo do cachorro.
+- Leia: "Samuel tentou alcançar o pote de biscoitos na prateleira mais alta do armário. Ele  → Porque era baixo para alcançar.
+- Leia: "Na praia, Isabela passou bastante protetor solar no rosto e nos braços. Também colo → Do sol forte e quente.
+- Leia: "O padeiro tirou a forma do forno usando luvas grossas de tecido. Os pães estavam do → Porque a forma estava muito quente.
+- Leia: "Henrique escreveu uma carta com letra caprichada, dobrou o papel e colocou dentro d → Ele vai levar ao correio.
+- Leia: "A bicicleta de Lorena fazia um barulho estridente toda vez que ela apertava o freio → Ele consertou o freio da roda.
+- Leia: "Olívia abriu o guarda-roupa e experimentou seu vestido favorito do ano passado. A b → Porque Olívia cresceu bastante.
+- Leia: "O semáforo da avenida ficou vermelho para os carros. Todos os motoristas pararam an → Manda parar os carros.
+- Leia: "Vovó pegou o novelo de lã azul, duas agulhas compridas e sentou no sofá. Ela foi pa → Ela está tricotando um agasalho.
+- Leia: "Bernardo adorava brincar de carrinho na sala depois do jantar. Naquela noite, porém → Porque ele estava com muito sono.
+- Leia: "A família de Alice planejou um piquenique no parque para domingo. No sábado à noite → Porque estava chovendo forte lá fora.
+- Leia: "Caio ganhou duas moedas de seu avô e guardou tudo no cofrinho de barro. Ele queria  → Porque já tinha o valor da bola.
+- Leia: "Na escola, a professora pediu que todos trouxessem uma fruta para o lanche coletivo → Ela fez uma salada de frutas.
+- Leia: "O gatinho Bolinha sumiu dentro de casa logo depois do almoço. Mariana procurou deba → Ele entrou quando a porta estava aberta.
+- Leia: "Dona Clara preparou uma jarra de suco de limão bem azedo. Ela se distraiu atendendo → Porque o suco estava sem açúcar.
+- Leia: "No sítio do tio Marcos, as galinhas ficam soltas durante o dia ciscando no terreiro → Para proteger as galinhas à noite.
+- Leia: "Luana ganhou um caderno novo com capa de estrelas para usar nas aulas de Ciências.  → Que ela é cuidadosa com o material.
+- Leia: "O time da rua de Bruno treinou passes e chutes a gol durante toda a semana. No sába → O time de Bruno venceu o jogo.
+- Leia: "Patrícia esqueceu a garrafinha de água em cima da mesa da sala de aula antes do rec → A água vazou pela tampa frouxa.
+- Leia: "Seu Antônio acorda todos os dias antes de o sol nascer para cuidar da horta. Ele ar → Ele planta e vende verduras.

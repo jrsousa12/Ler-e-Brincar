@@ -8,6 +8,7 @@
 'use strict';
 const regras = require('./ajustar-regras.js');
 const { opcao, importarLote } = require('./importar-comum.js');
+const { nivelDoItem } = require('./ampliar-pedido.js');
 
 // Tira o que quebraria a linha do pedido: "|" separa campos, aspas fecham o texto do "Leia:"
 const limpar = s => String(s == null ? '' : s).replace(/\s+/g, ' ').replace(/\|/g, '/').trim();
@@ -24,7 +25,8 @@ function linhaDe(item, op) {
   if (campos.some(c => /^\*?\w+=/.test(c))) throw new Error('um campo começa com "palavra=" (o gerador leria como chave)');
   const titulo = op.titulo || limpar(item.categoria);
   if (titulo) campos.push('titulo=' + titulo);
-  if (op.nivel) campos.push('nivel=' + op.nivel);
+  const nivel = nivelDoItem(item, op.nivel);   // o "nivel" do item vale mais que o --nivel (onda difícil)
+  if (nivel) campos.push('nivel=' + nivel);
   if (op.bncc) campos.push('bncc=' + op.bncc);
   return campos.join(' | ');
 }
@@ -66,7 +68,7 @@ function principal(argv) {
   return importarLote({
     motor: 'importar-lp.js', entrada, saida, aceitar, notaAceitar: ' (o ajuste corrige depois)',
     linhaDe: (item) => linhaDe(item, op),
-    conferir: (item) => lingua ? conferirLingua(item) : conferirItem(item, op.nivel || item.nivel || 2),
+    conferir: (item) => lingua ? conferirLingua(item) : conferirItem(item, nivelDoItem(item, op.nivel || 2)),
     depois: 'node build/gerar-lp.js ' + saida + ' --gravar e node build/ajustar-lp.js <ids gravados>',
   });
 }

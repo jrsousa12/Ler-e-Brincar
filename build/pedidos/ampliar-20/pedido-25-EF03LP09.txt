@@ -1,0 +1,160 @@
+Você vai criar 50 questões de Língua Portuguesa em português do Brasil
+para uma criança de 8 anos (BNCC, 3º ano do Ensino Fundamental) que tem dificuldade na matéria.
+Tema do lote: adjetivo: palavra que diz como é a coisa ou a pessoa.
+São questões curtas sobre a língua (escrita, sons, sílabas, frases), não de leitura de texto.
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Cada questão é um objeto assim:
+
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": ["galinha", "galina", "galiha"],
+    "correta": 0,
+    "explicacao": "Galinha se escreve com NH: ga-li-nha.",
+    "tiposErradas": ["falta-letra", "troca-letra"]
+  }
+]
+
+- "id": número de 1 em diante.
+- "enunciado": a pergunta, curta e clara (no máximo 2 frases). Pode trazer uma frase ou palavras para a criança olhar,
+  entre aspas simples. Ex.: "Qual palavra completa a frase 'O ___ late muito.'?"
+- "opcoes": exatamente 3 opções, curtas (de preferência uma palavra ou uma frase pequena), todas diferentes.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira). Varie a posição ao longo do lote.
+- "explicacao": 1 ou 2 frases simples que dizem a resposta certa e por quê (ex.: a regra ou a separação em sílabas).
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem (lista abaixo).
+
+## Regras
+
+- Só uma opção pode estar certa. A certa tem no máximo 60 letras.
+- As erradas são erros que uma criança de 8 anos de verdade cometeria, nunca bobagens.
+- Varie o jeito da pergunta: escolher a escrita certa, completar a frase, contar ou separar sílabas,
+  achar a palavra que rima, escolher o sinal de pontuação, achar o nome ou a ação na frase, conforme o tema.
+- Palavras do dia a dia de uma criança: casa, escola, família, bichos, comida, brincadeiras.
+
+## Tipos de errada
+
+- "troca-letra": troca uma letra ou sílaba por outra parecida no som (ss/ç, x/ch, lh/li, m/n, g/j, r/rr).
+- "falta-letra": esquece uma letra, um acento ou o til.
+- "sobra-letra": põe letra, acento ou sinal a mais.
+- "junta-separa": junta palavras que são separadas ou separa uma palavra que é junta (ou erra a separação das sílabas).
+- "conta-errada": um a mais ou um a menos (sílabas, letras, palavras).
+- "parecida": palavra de verdade, parecida na escrita ou no som, mas que não serve na pergunta.
+- "outra-classe": palavra de outro tipo (um verbo quando se pede um nome, um nome quando se pede uma qualidade...).
+- "sinal-errado": outro sinal de pontuação ou outro acento.
+
+## Cuidados de escrita
+
+- Português do Brasil, com a ortografia oficial (a certa precisa estar 100% certa).
+- Não use o caractere "|" em nenhum lugar, nem aspas duplas dentro dos textos (use aspas simples).
+- Nenhuma opção ou explicação pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Nada assustador ou triste demais.
+
+Faça questões MAIS DIFÍCEIS que as que já existem (as fáceis já estão no app): umas 15 de nível 2 (médio): palavras de 3 sílabas ou com encontro de consoantes (BR, CL, PR) e dígrafos (LH, NH, CH); a pergunta pode trazer uma frase curta; e umas 35 de nível 3 (mais difícil): palavras maiores (3 ou 4 sílabas) dentro de uma frase; as erradas trocam letras ou sons que a criança confunde (S/Z, C/Ç, M/N, R/RR, L/U), sem pegadinha de regra que a série não estudou.
+Em TODA questão, acrescente o campo "nivel": 2 ou "nivel": 3 (número), conforme a dificuldade dela.
+Atenção: todas as 50 questões são deste tema (BNCC EF03LP09).
+A lista é longa: entregue o JSON num arquivo EF03LP09.zip, com EF03LP09.json dentro (se não puder mandar arquivo, responda só com o JSON).
+Não repita nem copie estas, que já existem no app (nem com outras palavras):
+- Em "O gato é fofo", qual palavra é o adjetivo? → fofo
+- Em "A menina é gentil", qual é o adjetivo? → gentil
+- Qual palavra diz como o sorvete é em "O sorvete gelado derreteu."? → gelado
+- Na frase 'O cachorro bravo latiu no portão.', qual palavra é o adjetivo? → bravo
+- Qual palavra diz como é o bolo em 'A vovó fez um bolo gostoso.'? → gostoso
+- Complete a frase com um adjetivo: 'A girafa tem um pescoço muito ___.' → comprido
+- Em 'O dia ensolarado deixou todos alegres.', quais são os dois adjetivos? → ensolarado e alegres
+- Qual destas palavras é um adjetivo que pode falar de uma casa? → arrumada
+- Na frase 'Meu caderno novo caiu no chão.', qual palavra é o adjetivo? → novo
+- Qual adjetivo está escrito do jeito certo na frase 'A princesa era muito ___.'? → corajosa
+- Em 'O suco azedo fez Pedro fazer careta.', qual palavra é o adjetivo? → azedo
+- Complete a frase com um adjetivo: 'O coelho tem o pelo bem ___.' → macio
+- Qual palavra NÃO é um adjetivo? → brincar
+- Na frase 'A mochila pesada cansou o menino.', qual palavra diz como é a mochila? → pesada
+- Qual adjetivo completa melhor a frase: 'O leão é um animal muito ___.'? → forte
+- Em 'A maçã vermelha estava doce.', quais palavras são adjetivos? → vermelha e doce
+- Qual palavra é o adjetivo em 'O travesseiro fofinho ajuda a dormir.'? → fofinho
+- Escolha o adjetivo escrito corretamente: 'O quarto ficou bem ___.' → cheiroso
+- Na frase 'A tartaruga lenta venceu a corrida.', qual é o adjetivo? → lenta
+- Qual destas palavras é um adjetivo que combina com 'sopa'? → quente
+- Em 'O palhaço engraçado fez todos rirem.', qual palavra é o adjetivo? → engraçado
+- Complete com um adjetivo: 'A rua estava ___ depois da chuva.' → molhada
+- Na frase 'Bia ganhou um vestido amarelo.', qual palavra é o adjetivo? → amarelo
+- Qual palavra é o adjetivo em 'O caminho estreito levava ao rio.'? → estreito
+- Qual grupo tem apenas adjetivos? → alegre e estudioso
+- Em 'O café amargo acordou o papai.', qual palavra diz como é o café? → amargo
+- Complete a frase com um adjetivo: 'O gigante da história era muito ___.' → alto
+- Na frase 'As nuvens escuras anunciam chuva.', qual palavra é o adjetivo? → escuras
+- Na frase 'O céu azul encantou as crianças.', qual palavra é o adjetivo? → azul
+- Em 'A sopa quentinha aqueceu o menino.', qual palavra é o adjetivo? → quentinha
+- Qual palavra diz como é o gato em 'O gato peludo dormiu na almofada.'? → peludo
+- Na frase 'Bia comprou uma mochila colorida.', qual palavra é o adjetivo? → colorida
+- Em 'O cachorro esperto achou a bola.', qual é o adjetivo? → esperto
+- Qual palavra é o adjetivo em 'O morango maduro estava na tigela.'? → maduro
+- Na frase 'Papai consertou a cadeira quebrada.', qual palavra é o adjetivo? → quebrada
+- Em 'A menina curiosa abriu a caixa.', qual palavra diz como é a menina? → curiosa
+- Qual palavra é o adjetivo em 'O vento gelado balançou as folhas.'? → gelado
+- Na frase 'Vovô contou uma história engraçada.', qual é o adjetivo? → engraçada
+- Em 'O passarinho pequeno cantou no galho.', qual palavra é o adjetivo? → pequeno
+- Qual palavra diz como é o quarto em 'Meu quarto limpo ficou bonito.'? → limpo
+- Na frase 'O bolo fofinho saiu do forno.', qual palavra é o adjetivo? → fofinho
+- Em 'A tartaruga vagarosa atravessou o jardim.', qual é o adjetivo? → vagarosa
+- Qual palavra é o adjetivo em 'O leão valente protegeu os filhotes.'? → valente
+- Na frase 'Usei uma toalha macia depois do banho.', qual é o adjetivo? → macia
+- Em 'O suco doce agradou a todos.', qual palavra diz como é o suco? → doce
+- Qual palavra é o adjetivo em 'A ponte antiga passa sobre o rio.'? → antiga
+- Na frase 'O palhaço divertido fez malabarismo.', qual é o adjetivo? → divertido
+- Em 'A água cristalina correu entre as pedras.', qual palavra é o adjetivo? → cristalina
+- Qual palavra diz como é o lápis em 'Peguei o lápis apontado no estojo.'? → apontado
+- Na frase 'O menino educado agradeceu o presente.', qual é o adjetivo? → educado
+- Em 'A flor perfumada atraiu abelhas.', qual palavra é o adjetivo? → perfumada
+- Qual palavra é o adjetivo em 'O sapato apertado machucou o pé.'? → apertado
+- Complete a frase com um adjetivo: 'O algodão é muito ___.' → leve
+- Complete a frase com um adjetivo: 'A melancia estava bem ___.' → saborosa
+- Complete a frase com um adjetivo: 'O elefante é um bicho bem ___.' → pesado
+- Complete a frase com um adjetivo: 'A noite estava muito ___.' → estrelada
+- Complete a frase com um adjetivo: 'O vidro do copo é ___.' → transparente
+- Complete a frase com um adjetivo: 'A pedra do rio era bem ___.' → lisa
+- Complete a frase com um adjetivo: 'Meu amigo Pedro é muito ___.' → companheiro
+- Complete a frase com um adjetivo: 'O limão tem um gosto ___.' → azedo
+- Complete a frase com um adjetivo: 'A cama estava bem ___.' → confortável
+- Complete a frase com um adjetivo: 'O cachorro ficou todo ___ depois da chuva.' → molhado
+- Complete a frase com um adjetivo: 'A biblioteca da escola é muito ___.' → silenciosa
+- Complete a frase com um adjetivo: 'O fogo da fogueira é bem ___.' → quente
+- Complete a frase com um adjetivo: 'A tarefa de hoje foi muito ___.' → fácil
+- Complete a frase com um adjetivo: 'O coelho branquinho é bem ___.' → rápido
+- Complete a frase com um adjetivo: 'A sala ficou bem ___ depois da festa.' → bagunçada
+- Complete a frase com um adjetivo: 'O sorvete de chocolate estava ___.' → delicioso
+- Qual adjetivo está escrito do jeito certo na frase 'O quarto ficou bem ___.'? → cheiroso
+- Escolha o adjetivo escrito corretamente: 'A menina era muito ___.' → carinhosa
+- Qual adjetivo está escrito certo em 'O dia ficou ___ depois do sol.'? → luminoso
+- Escolha o adjetivo escrito corretamente: 'O desenho ficou ___.' → maravilhoso
+- Qual adjetivo está escrito certo em 'O leão é um animal ___.'? → poderoso
+- Escolha o adjetivo escrito corretamente: 'A comida da vovó é ___.' → saborosa
+- Qual adjetivo está escrito certo em 'O jardim estava ___.'? → florido
+- Escolha o adjetivo escrito corretamente: 'O menino foi muito ___.' → atencioso
+- Qual adjetivo está escrito certo em 'A água do mar é ___.'? → salgada
+- Escolha o adjetivo escrito corretamente: 'O prédio da cidade é ___.' → gigante
+- Em 'O cachorro grande e peludo latiu.', quais são os dois adjetivos? → grande e peludo
+- Em 'A casa antiga era espaçosa.', quais são os dois adjetivos? → antiga e espaçosa
+- Em 'O bolo macio e cheiroso esfriou.', quais palavras são adjetivos? → macio e cheiroso
+- Em 'A flor vermelha e bonita abriu.', quais são os dois adjetivos? → vermelha e bonita
+- Em 'O menino alto e simpático sorriu.', quais palavras são adjetivos? → alto e simpático
+- Qual palavra deste grupo NÃO é um adjetivo? → correr
+- Entre estas palavras, qual NÃO é um adjetivo? → cadeira
+- Assinale a palavra que NÃO é um adjetivo: → pular
+- Qual destas opções NÃO é um adjetivo? → janela
+- Qual destas palavras é um adjetivo que combina com 'travesseiro'? → macio
+- Qual destas palavras é um adjetivo que combina com 'nuvem'? → branquinha
+- Qual destas palavras é um adjetivo que combina com 'cachorro'? → brincalhão
+- Qual destas palavras é um adjetivo que combina com 'fruta'? → madura
+- Qual destas palavras é um adjetivo que combina com 'rio'? → fundo
+- Qual par de palavras tem apenas adjetivos? → bonito e educado
+- Qual dupla abaixo é formada só por adjetivos? → doce e gelado
+- Marque a opção que traz apenas adjetivos: → grande e colorido
+- Escolha o grupo formado somente por adjetivos: → limpo e organizado
+- Qual palavra é um adjetivo que indica cor? → verde
+- Qual palavra é um adjetivo que indica tamanho? → enorme
+- Na frase 'A bicicleta nova brilha no sol.', qual palavra diz como é a bicicleta? → nova
+- Em 'O cachorro fiel esperou no portão.', qual palavra é o adjetivo? → fiel

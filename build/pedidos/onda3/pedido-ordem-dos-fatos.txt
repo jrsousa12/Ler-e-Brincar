@@ -1,0 +1,77 @@
+Você vai criar 100 sequências de 3 fatos para uma brincadeira de pôr fatos em ordem,
+para uma criança de 8 anos (BNCC, 2º e 3º ano do Ensino Fundamental), em português do Brasil.
+A criança lê os 3 fatos embaralhados e coloca na ordem em que acontecem.
+
+## Formato da resposta
+
+Responda SOMENTE com as linhas abaixo, uma sequência por linha, sem numerar e sem texto antes ou depois:
+
+Fazendo um sanduíche | Pegou o pão e a manteiga na cozinha. | Passou a manteiga e colocou o queijo. | Comeu o sanduíche sentado à mesa.
+Plantando um feijão | Colocou algodão molhado no copinho. | Pôs o feijão em cima do algodão. | Viu nascer um brotinho verde. | enunciado=Ordene o que Lia fez com o feijão:
+
+- 1º campo: um título de 2 a 5 palavras.
+- 2º, 3º e 4º campos: os 3 fatos JÁ NA ORDEM CERTA (o app embaralha sozinho).
+- 5º campo (opcional): "enunciado=" seguido da pergunta, quando quiser uma diferente da padrão.
+- Separe os campos com " | " (espaço, barra, espaço). Não use "|" em outro lugar.
+
+## Regras dos fatos
+
+- Cada fato tem no máximo 12 palavras e termina com ponto.
+- Só uma ordem pode fazer sentido: o 2º fato precisa do 1º, e o 3º precisa do 2º.
+  Evite fatos que poderiam trocar de lugar (ex.: "escovou os dentes" e "penteou o cabelo").
+- Os 3 fatos têm quase o mesmo tamanho, para a ordem não ser adivinhada pelo tamanho.
+- Não use números ou palavras que entregam a ordem (primeiro, depois, por fim, no final, 1º).
+- Situações de casa, escola, família, bichos, plantas, receitas e brincadeiras; nada assustador ou triste.
+
+## Não repita estes títulos, que o app já tem
+
+- Preparando o café da manhã
+- Indo para a escola
+- Lavando as mãos antes do lanche
+- Fazendo compras na feira
+- Cuidando de uma planta no vaso
+- Chuva repentina na hora de sair
+- Arrumando a estante de livros
+- Fazendo um suco de laranja
+- Enchendo o pneu da bicicleta
+- Escrevendo uma carta para o primo
+- Separando o lixo reciclável
+- Preparando um bolo simples
+- O caderno esquecido na praça
+- Ensaiando para a peça escolar
+- Jogando dominó com o avô
+- Fazendo a lição de casa
+- Comprando um gibi na banca
+- Tarde sem energia elétrica
+- Visitando a horta comunitária
+- Consertando o portão que rangia
+- Preparando a mochila para o passeio
+- Escovando os dentes após as refeições
+- Montando o cartaz da turma
+- Brincando na sombra das árvores
+- Tarde de jogo de tabuleiro
+- Plantando sementes de feijão
+- Ajudando a arrumar a mesa do jantar
+- A pipa presa no galho baixo
+- Pegando ônibus com atenção
+- Fazendo uma salada de frutas
+- Encontrando uma chave perdida
+- Preparando a apresentação de matemática
+- Dobrando roupas após lavar
+- Ajudando na padaria de manhã
+- Lendo um livro antes de dormir
+- Reunindo materiais para a aula de artes
+- Observando o céu à noite
+- Fazendo uma lista de compras
+- Trocando a lâmpada do corredor
+- Treinando corrida na quadra
+- Preparando um lanche rápido à tarde
+- Cuidando do cachorro da casa
+- Contando moedas do cofrinho
+- Organizando os cadernos no fim do bimestre
+- Atravessando a rua com segurança
+- Fazendo uma dobradura de papel
+- Ajudando na limpeza do quintal
+- Escolhendo uma roupa para o dia
+- Conferindo o material antes da prova
+- Despedida no fim da tarde

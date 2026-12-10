@@ -17,6 +17,7 @@ const LIMITE_ENUNCIADO = ler('qualidade.json').limites.enunciado;
 const TIPOS = Object.keys({ ...ficha.nomes_dos_erros, ...ficha.tipos_escolha_extra });
 const MAIOR = { 2: 100, 3: 1000 }; // maior número aceito por série
 const gerar = require('./gerar-mat.js');
+const { nivelDoItem } = require('./ampliar-pedido.js');
 const { simetrica } = require('./ajustar-mat-regras.js');
 const { opcao, importarLote } = require('./importar-comum.js');
 
@@ -35,7 +36,9 @@ const sem = s => limpar(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''
 function linhaDe(item, op) {
   const extra = [];
   if (op.titulo) extra.push('titulo=' + op.titulo);
-  if (op.nivel) extra.push('nivel=' + op.nivel);
+  // Escolha: o "nivel" do item vale mais que o --nivel (onda difícil); conta: o gerar-mat tira o nível do tamanho dos números
+  const nivel = item.conta != null ? op.nivel : nivelDoItem(item, op.nivel);
+  if (nivel) extra.push('nivel=' + nivel);
   let campos;
   if (item.conta != null) {
     if (!lerConta(item.conta)) throw new Error('conta não entendida: "' + item.conta + '" (use, por exemplo, 11 - 4)');

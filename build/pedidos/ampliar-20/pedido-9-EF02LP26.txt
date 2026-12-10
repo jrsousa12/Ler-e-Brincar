@@ -1,0 +1,168 @@
+Você vai criar 50 questões de leitura e interpretação de texto em português do Brasil
+para uma criança de 8 anos (BNCC, 2º ano do Ensino Fundamental).
+Tema do lote: ler e entender textos curtos de histórias, fábulas e poemas.
+Dificuldade: Faça questões MAIS DIFÍCEIS que as que já existem (as fáceis já estão no app): umas 25 de nível 2 (médio): texto de 3 ou 4 frases; a resposta junta duas informações do texto; e umas 25 de nível 3 (mais difícil): texto de 4 ou 5 frases; a resposta pede entender o que não está escrito com todas as letras, e as erradas parecem certas à primeira vista.
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Cada questão é um objeto assim:
+
+[
+  {
+    "id": 1,
+    "textoBase": "Lia acordou cedo. Calçou as botas e pegou o guarda-chuva antes de sair.",
+    "enunciado": "Qual pista do texto mostra que estava chovendo?",
+    "opcoes": [
+      "Ela pegou o guarda-chuva.",
+      "Ela acordou bem cedo.",
+      "Ela saiu sem as botas."
+    ],
+    "correta": 0,
+    "explicacao": "Quem pega guarda-chuva espera chuva. Acordar cedo não tem a ver com o tempo.",
+    "tiposErradas": ["trecho", "contrario"]
+  }
+]
+
+- "id": número de 1 em diante.
+- "textoBase": texto curto (2 a 5 frases) que a criança lê. Pode faltar só se o enunciado já trouxer tudo.
+- "enunciado": a pergunta, curta e clara.
+- "opcoes": exatamente 3 opções.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira). Varie a posição.
+- "explicacao": 1 ou 2 frases simples dizendo por que a certa está certa.
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem (lista abaixo).
+
+## Regras da resposta certa
+
+- Curta: no máximo 45 letras no 2º ano e 60 no 3º ano.
+- Quando a pergunta fala em "pista" ou "segundo o texto", a certa usa palavras do próprio texto
+  (no máximo 1 palavra nova).
+- Só uma opção pode estar certa.
+
+## Regras das respostas erradas
+
+- Cada errada tem quase o mesmo tamanho da certa (nem muito menor, nem muito maior).
+- Mesmo jeito de frase da certa: se a certa começa com "Porque" ou "Para", as erradas também.
+- A errada nunca pode ser verdade pelo texto.
+- Nada de opção absurda que a criança descarta sem ler (lua, neve, dinossauro, foguete, mágica...).
+- As duas erradas de uma questão são de tipos DIFERENTES. Tipos aceitos:
+  - 2º e 3º ano:
+    - "trecho": outra informação verdadeira do texto, mas que não responde à pergunta.
+    - "contrario": diz o contrário do que o texto conta.
+    - "troca": troca o personagem, o objeto, o lugar ou o momento.
+    - "inventado": coisa possível no dia a dia, mas que o texto não conta.
+  - Só no 3º ano, também:
+    - "parcial": só uma parte da resposta, ou uma parte certa junto com uma errada.
+    - "exagero": generaliza ou exagera (sempre, nunca, todos, nenhum).
+
+## Cuidados de escrita
+
+- Português do Brasil, frases curtas, palavras do dia a dia de uma criança.
+- Não use o caractere "|" em nenhum lugar.
+- Nenhuma opção ou explicação pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Situações de casa, escola, família, bichos e brincadeiras; nada assustador ou triste demais.
+
+Em TODA questão, acrescente o campo "nivel": 2 ou "nivel": 3 (número), conforme a dificuldade dela.
+Atenção: todas as 50 questões são deste tema (BNCC EF02LP26).
+A lista é longa: entregue o JSON num arquivo EF02LP26.zip, com EF02LP26.json dentro (se não puder mandar arquivo, responda só com o JSON).
+Não repita nem copie estas, que já existem no app (nem com outras palavras):
+- Leia: "O menino comeu uma maçã vermelha." O que o menino comeu? → Uma maçã
+- Leia: "O sapo pulou no lago e assustou os peixes." Quem se assustou? → Os peixes
+- Leia: "A formiga guardou comida o verão inteiro. No inverno, ela não passou fome." Por que → Ela guardou comida
+- Leia: "Bia ganhou um gatinho branco da vovó. O bichinho gosta de dormir no sofá da sala."  → No sofá da sala.
+- Leia: "Pedro levou uma banana e um suco de uva para o lanche da escola. Ele comeu tudo no  → Um suco de uva.
+- Leia: "O cachorro Totó correu atrás da bola vermelha no quintal. Depois, ele bebeu bastant → A bola era vermelha.
+- Leia: "No domingo, papai fez panquecas de mel para o café da manhã. Toda a família adorou. → No domingo.
+- Leia: "A tartaruga Lili anda bem devagar pelo jardim. Ela procura folhas verdes para comer → Folhas verdes.
+- Leia: "Lucas guardou seus lápis de cor dentro do estojo azul. Depois colocou o estojo na m → Na mochila.
+- Leia: "O passarinho amarelo fez um ninho no galho da goiabeira. De manhã ele canta bem alt → No galho da goiabeira.
+- Leia: "Clara lavou as mãos antes do almoço. Ela comeu arroz, feijão e salada de tomate." O → Lavou as mãos.
+- Leia: "O coelho Nino tem orelhas compridas e pelo macio. Ele adora pular perto da cerca."  → São compridas.
+- Leia: "Na aula de artes, Júlia pintou uma casa com telhado laranja. A professora elogiou o → Uma casa.
+- Leia: "O patinho Zeca nadava na lagoa com seus irmãos. De repente, começou a ventar forte. → Porque começou a ventar forte.
+- Leia: "Mateus queria empinar pipa no parque. Ele olhou pela janela e viu o céu escuro. O m → Ele viu o céu escuro.
+- Leia: "A formiguinha carregava uma migalha de pão bem pesada. A cigarra viu o esforço da a → Levou a comida junta até o formigueiro.
+- Leia: "Vovô colheu tomates maduros na horta. Vovó cortou os tomates e colocou azeite e sal → A vovó cortou.
+- Leia: "O sapo Bento pulava alegre perto do rio. Ele viu uma mosca voando baixo. Com um sal → A mosca fugiu do sapo.
+- Leia: "No poema da escola: 'O gato sobe no muro, olha a rua sem parar. Quando ouve um baru → Quando ouve um barulhinho.
+- Leia: "Sofia esqueceu sua garrafa de água na sala de aula. Na hora da saída, ela voltou co → Embaixo da carteira.
+- Leia: "O leão dormia tranquilo à sombra da árvore. Um ratinho passou correndo e pisou na p → Porque o ratinho pisou na pata dele.
+- Leia: "Tia Helena fez um bolo de cenoura com calda de chocolate. Ela esperou o bolo esfria → Esperou o bolo esfriar.
+- Leia: "O trenzinho de brinquedo de Davi parou de andar no meio da sala. Davi olhou embaixo → Porque estava sem pilhas.
+- Leia: "Léo ganhou uma bicicleta azul no sábado. No domingo cedo, ele foi andar na praça co → Porque ainda estava aprendendo a andar.
+- Leia: "A raposa viu um cacho de uvas bem alto na parreira. Ela pulou uma, duas, três vezes → Porque ela não alcançou as uvas.
+- Leia: "Nina e Caio foram ajudar a arrumar o quarto. Nina guardou todos os livros na estant → Dentro do baú azul.
+- Leia: "Todo dia, o galo Carijó canta antes de o sol nascer. Hoje, porém, Carijó ficou rouc → Porque o galo ficou rouco e não cantou.
+- Leia: "No poema da cozinha: 'A panela no fogão faz barulho de chiado. Sobe um cheiro bem g → Um feijão bem temperado.
+- Leia: "Cauã ganhou uma pipa amarela do seu avô. Ele correu para o campo para brincar." De  → Era amarela.
+- Leia: "A galinha Pintadinha botou três ovos brancos no ninho. Depois ela foi comer milho." → Botou três ovos.
+- Leia: "Marina guardou o seu livro de contos dentro da mochila verde. Depois foi dormir." O → Na mochila verde.
+- Leia: "O gato Mingau subiu no telhado para tomar sol. Ele ficou lá a manhã inteira." Por q → Para tomar sol.
+- Leia: "No recreio, Theo dividiu seu lanche com o amigo. Eles comeram bolo de fubá." O que  → Bolo de fubá.
+- Leia: "A abelha Zuzu voou de flor em flor no jardim. Ela queria juntar pólen doce." Onde a → No jardim.
+- Leia: "Papai lavou o carro azul no sábado de manhã. Depois enxugou tudo com um pano." Quan → No sábado de manhã.
+- Leia: "O cachorrinho Bolinha escondeu o osso atrás do vaso. Ele abanou o rabo feliz." Onde → Atrás do vaso.
+- Leia: "Helena colheu quatro margaridas no quintal. Ela colocou as flores num copo com água → Num copo com água.
+- Leia: "O macaco Chico pulou no galho da mangueira. Ele pegou uma manga bem madura." Que fr → Uma manga madura.
+- Leia: "Na aula de música, Lara tocou tambor. Todos os colegas bateram palmas no final." Qu → Ela tocou tambor.
+- Leia: "O peixinho Dourado nada rápido no aquário. Ele gosta de passar por dentro do castel → Por dentro do castelo.
+- Leia: "Vovó tricotou um cachecol azul para o neto. O fio de lã era bem macio." Para quem v → Para o neto.
+- Leia: "No poema: 'A lua redonda brilha no céu. Parece um pedaço de queijo no véu.'" Com o  → Um pedaço de queijo.
+- Leia: "No poema: 'O vento sopra forte na janela. A cortina dança leve como vela.'" O que d → A cortina.
+- Leia: "Davi calçou os tênis novos para correr na praça. Ele deu três voltas na pista." Qua → Deu três voltas.
+- Leia: "A joaninha Lili pousou na folha verde da roseira. Ela descansou um pouco ali." Onde → Na folha verde.
+- Leia: "Arthur montou um castelo alto com blocos de madeira. Depois chamou a irmã para ver. → Eram de madeira.
+- Leia: "Na fábula, o rato roeu a rede do leão com seus dentes afiados. Assim o leão ficou l → Roeu a rede.
+- Leia: "Alice tomou sopa de legumes no jantar. Ela usou uma colher pequena." O que Alice to → Sopa de legumes.
+- Leia: "O caracol Tito carrega sua casinha nas costas. Quando chove, ele entra lá dentro."  → Quando chove.
+- Leia: "Gabriel ganhou um álbum de figurinhas de bichos. A primeira figurinha foi de um tuc → Foi de um tucano.
+- Leia: "No poema: 'Pula, pula, pipoquinha, dentro da panela quente. Faz barulho de estourar → Na panela quente.
+- Leia: "Cecília regou as violetas da varanda antes de ir para a escola. As flores ficaram b → Antes de ir à escola.
+- Leia: "O urso Pardo achou uma colmeia cheia de mel no tronco. Ele lambeu as patas satisfei → Uma colmeia com mel.
+- Leia: "Bruno desenhou um foguete prateado no caderno. Pintou o fogo de vermelho e laranja. → Vermelho e laranja.
+- Leia: "A coruja Dora fica acordada durante a noite. Ela observa tudo do alto da árvore." E → Durante a noite.
+- Leia: "Tia Rosa preparou gelatina de morango para a sobremesa. Colocou na geladeira para f → Para firmar.
+- Leia: "No poema: 'O sapinho na lagoa canta alegre sem parar. Faz coachar bem baixinho.'" O → Na lagoa.
+- Leia: "Yasmin abriu a janela do quarto bem cedo. Ela viu o céu limpo e o sol brilhando for → O sol brilhando forte.
+- Leia: "O esquilo Tico juntou muitas nozes no outono. Ele guardou todas dentro do tronco oc → Dentro do tronco oco.
+- Leia: "A formiga e a pomba eram amigas na floresta. Um dia, a formiga caiu no riacho. A po → Jogou uma folha na água.
+- Leia: "Enzo foi à padaria com seu pai comprar pão. No caminho, viram um filhote de gato pe → Deram leite e acharam a dona.
+- Leia: "No poema: 'Na cozinha da vovó tem cheiro de canela. O bolo cresce bonito dentro da  → Para provar o bolo.
+- Leia: "Samuel ganhou um jogo de tabuleiro no aniversário. Ele leu as regras com atenção an → Leu as regras com atenção.
+- Leia: "O pato Quincas tinha medo de nadar no fundo do lago. Sua mãe nadou bem devagar ao l → Porque a mãe nadou ao lado.
+- Leia: "Clara preparou uma surpresa para o dia das mães. Ela dobrou um cartão colorido e de → Uma frase carinhosa.
+- Leia: "Na fábula, o corvo segurava um pedaço de queijo no bico. A raposa elogiou a voz del → Porque ele abriu para cantar.
+- Leia: "Rafael estava com dor de dente e não conseguia mastigar. Sua mãe o levou ao dentist → Porque estava com dor de dente.
+- Leia: "A lagarta Verdina comia folhas o dia inteiro. Depois ela fez um casulo bem fechado  → Saiu uma linda borboleta.
+- Leia: "No acampamento, os escoteiros montaram as barracas antes de escurecer. À noite, sen → Antes de escurecer.
+- Leia: "Bia plantou um caroço de feijão no algodão molhado. Todos os dias ela pingava um po → Pingava um pouco de água.
+- Leia: "O cachorro Rex ouviu o barulho do portão abrindo. Ele correu até a entrada abanando → Porque ouviu o portão abrir.
+- Leia: "No poema: 'Chove, chove lá fora, pingos batem no telhado. Dentro de casa eu brinco, → Dentro de casa.
+- Leia: "Lucas perdeu o lápis apontado antes da prova. Sua colega Lívia tinha dois lápis no  → Lívia emprestou um lápis.
+- Leia: "A tartaruga e a lebre apostaram uma corrida na floresta. A lebre correu muito na fr → Porque seguiu sem parar.
+- Leia: "Vovô levou os netos para pescar no rio calmo. Eles levaram varas, iscas e uma cesta → Não pegaram nenhum peixe.
+- Leia: "Mariana arrumou a mesa para o café da manhã. Colocou xícaras, pães quentinhos e gel → Xícaras, pães e geleia.
+- Leia: "O gato Frajola tentou pegar o novelo de lã da vovó. O fio desenrolou pela sala inte → Desenrolou pela sala.
+- Leia: "Na feira de ciências, a turma do 2º ano mostrou um vulcão de argila. Quando colocar → Saiu espuma vermelha.
+- Leia: "Pedro estava com muito sono depois do almoço. Ele deitou na rede da varanda e fecho → Na rede da varanda.
+- Leia: "A galinha ruiva achou grãos de trigo no quintal. Ela pediu ajuda aos amigos para pl → Ninguém ajudou a galinha.
+- Leia: "No poema: 'O trem de ferro corre ligeiro pelo trilho. Faz piuí na curva e leva gent → Faz piuí na curva.
+- Leia: "Sofia ganhou patins de quatro rodas. No começo, ela segurava na mão do pai para não → Segurava na mão do pai.
+- Leia: "O passarinho João-de-Barro constrói sua casa com barro úmido. A casinha parece um f → Com barro úmido.
+- Leia: "Caio esqueceu o guarda-chuva na escola. Quando saiu da aula, começou a cair uma chu → Cobriu com a mochila.
+- Leia: "Tia Cláudia fez suco natural de maracujá. Ela bateu a polpa no liquidificador e coo → Coou as sementes.
+- Leia: "O macaquinho Nino adorava imitar os outros bichos. Ele pulava igual ao sapo e rugia → Porque ele imitava os bichos.
+- Leia: "No sábado, Alice acordou animada para o piquenique. Ela guardou sanduíches e suco n → Porque ia chover lá fora.
+- Leia: "Léo tinha dez figurinhas repetidas. Ele trocou quatro com Bruno e deu duas para sua → Ficou com quatro figurinhas.
+- Leia: "A raposa convidou a cegonha para jantar em sua casa. Ela serviu sopa num prato bem  → O prato era raso para seu bico.
+- Leia: "Na sexta-feira, a turma ensaiou uma peça de teatro. Pedro esqueceu sua fala duas ve → Ele treinou no fim de semana.
+- Leia: "Bia queria comprar um livro que custava vinte reais. Ela abriu seu cofrinho e conto → Porque juntou os vinte reais.
+- Leia: "O cachorro Totó nunca entrava na cozinha quando mamãe cozinhava. Mas hoje ele senti → O cheiro de carne assada.
+- Leia: "No verão, a cigarra cantava o dia inteiro nos galhos. Enquanto isso, a formiga carr → Porque só cantou no verão.
+- Leia: "Tiago plantou duas sementes de girassol em vasos iguais. Deixou o vaso A perto da j → Faltou a luz do sol.
+- Leia: "Clara saiu de casa às sete horas para ir à escola. No meio do caminho, lembrou que  → Para pegar o caderno esquecido.
+- Leia: "O galo Carijó acordava toda a fazenda ao nascer do sol. Um dia, uma raposa tentou e → Fingiu ver cães chegando.
+- Leia: "Arthur ganhou uma caixa com doze lápis de cor. Ele emprestou quatro lápis para Edua → Tinha doze lápis.
+- Leia: "No poema: 'O vento levou o chapéu do menino pelo parque. O cachorro correu atrás, p → Correu atrás e pulou no ar.
+- Leia: "Vovó guardou os óculos em cima da estante antes de tirar um cochilo. Quando acordou → Porque estavam na estante.
+- Leia: "O ônibus escolar quebrou a duas quadras da escola. O motorista avisou as crianças p → Andando pela calçada segura.

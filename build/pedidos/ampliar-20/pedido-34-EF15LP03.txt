@@ -1,0 +1,173 @@
+Você vai criar 50 questões de leitura e interpretação de texto em português do Brasil
+para uma criança de 8 anos (BNCC, 2º ano do Ensino Fundamental).
+Tema do lote: localizar informações escritas no texto (quem, onde, quando).
+Dificuldade: Faça questões MAIS DIFÍCEIS que as que já existem (as fáceis já estão no app): umas 15 de nível 2 (médio): texto de 3 ou 4 frases; a resposta junta duas informações do texto; e umas 35 de nível 3 (mais difícil): texto de 4 ou 5 frases; a resposta pede entender o que não está escrito com todas as letras, e as erradas parecem certas à primeira vista.
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Cada questão é um objeto assim:
+
+[
+  {
+    "id": 1,
+    "textoBase": "Lia acordou cedo. Calçou as botas e pegou o guarda-chuva antes de sair.",
+    "enunciado": "Qual pista do texto mostra que estava chovendo?",
+    "opcoes": [
+      "Ela pegou o guarda-chuva.",
+      "Ela acordou bem cedo.",
+      "Ela saiu sem as botas."
+    ],
+    "correta": 0,
+    "explicacao": "Quem pega guarda-chuva espera chuva. Acordar cedo não tem a ver com o tempo.",
+    "tiposErradas": ["trecho", "contrario"]
+  }
+]
+
+- "id": número de 1 em diante.
+- "textoBase": texto curto (2 a 5 frases) que a criança lê. Pode faltar só se o enunciado já trouxer tudo.
+- "enunciado": a pergunta, curta e clara.
+- "opcoes": exatamente 3 opções.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira). Varie a posição.
+- "explicacao": 1 ou 2 frases simples dizendo por que a certa está certa.
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem (lista abaixo).
+
+## Regras da resposta certa
+
+- Curta: no máximo 45 letras no 2º ano e 60 no 3º ano.
+- Quando a pergunta fala em "pista" ou "segundo o texto", a certa usa palavras do próprio texto
+  (no máximo 1 palavra nova).
+- Só uma opção pode estar certa.
+
+## Regras das respostas erradas
+
+- Cada errada tem quase o mesmo tamanho da certa (nem muito menor, nem muito maior).
+- Mesmo jeito de frase da certa: se a certa começa com "Porque" ou "Para", as erradas também.
+- A errada nunca pode ser verdade pelo texto.
+- Nada de opção absurda que a criança descarta sem ler (lua, neve, dinossauro, foguete, mágica...).
+- As duas erradas de uma questão são de tipos DIFERENTES. Tipos aceitos:
+  - 2º e 3º ano:
+    - "trecho": outra informação verdadeira do texto, mas que não responde à pergunta.
+    - "contrario": diz o contrário do que o texto conta.
+    - "troca": troca o personagem, o objeto, o lugar ou o momento.
+    - "inventado": coisa possível no dia a dia, mas que o texto não conta.
+  - Só no 3º ano, também:
+    - "parcial": só uma parte da resposta, ou uma parte certa junto com uma errada.
+    - "exagero": generaliza ou exagera (sempre, nunca, todos, nenhum).
+
+## Cuidados de escrita
+
+- Português do Brasil, frases curtas, palavras do dia a dia de uma criança.
+- Não use o caractere "|" em nenhum lugar.
+- Nenhuma opção ou explicação pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Situações de casa, escola, família, bichos e brincadeiras; nada assustador ou triste demais.
+
+Em TODA questão, acrescente o campo "nivel": 2 ou "nivel": 3 (número), conforme a dificuldade dela.
+Atenção: todas as 50 questões são deste tema (BNCC EF15LP03).
+A lista é longa: entregue o JSON num arquivo EF15LP03.zip, com EF15LP03.json dentro (se não puder mandar arquivo, responda só com o JSON).
+Não repita nem copie estas, que já existem no app (nem com outras palavras):
+- Leia: "A menina pulou corda." Quem pulou? → A menina
+- Leia: "O coelho comeu a cenoura." O que o coelho comeu? → A cenoura
+- Leia: "O sol nasce de manhã." Quando o sol nasce? → De manhã
+- Leia: "O gato dormiu na almofada." Onde o gato dormiu? → Na almofada
+- Leia: "Ana comeu bolo na festa." O que Ana comeu? → Bolo
+- Leia: "O menino correu até a escola." Para onde o menino correu? → Para a escola
+- Leia: "O gato preto dormia no sofá azul." Onde o gato dormia? → No sofá
+- Leia: "Na sexta-feira, Rita foi ao parque com a mãe." Com quem Rita foi ao parque? → Com a mãe
+- Leia: "Pedro acordou cedo e tomou café com leite." O que Pedro tomou? → Café com leite
+- Na história da feira, o que Lucas fez primeiro? → Acordou cedo e arrumou as frutas na banc
+- Leia: "Antes de a escola abrir, Seu Antônio acende o forno. O cheiro do pão faz muita gent → O cheiro do pão faz muita gente apressar
+- Leia: "Rafael percebeu um pacote de pão rasgado e avisou Seu Antônio antes que alguém o le → Percebeu o pacote rasgado e avisou Seu A
+- Leia: "O manjericão ficava numa janela pequena. As folhas ficaram mais claras e os ramos c → As folhas ficaram mais claras e os ramos
+- Leia: "Bia pôs o vaso na varanda, onde batia sol de manhã. Dias depois, o manjericão recup → O manjericão recuperou a cor verde-escur
+- Leia: "No domingo à tarde, o calor diminuiu e o avô de Tiago levou a mesinha para a varand → Porque o calor diminuiu à tarde.
+- Leia: "No começo, Tiago jogava sem pensar muito. Na segunda rodada, olhou os números com c → Na segunda rodada, ele jogou com calma e
+- Leia: "Ao tirar a bicicleta da garagem, Mateus percebeu o pneu de trás murcho e pegou a bo → Percebeu o pneu murcho ao tirar a bicicl
+- Leia: "Mateus encheu o pneu devagar, vendo com a mão se ficava firme sem ficar duro demais → Quis deixar o pneu firme, sem ar demais.
+- Leia: "Helena e a mãe leram a receita juntas, passo a passo, para não esquecer nenhum ingr → Para não esquecer nenhum ingrediente.
+- Leia: "Elas esperaram o bolo esfriar um pouco para cortar as fatias e servir com suco natu → Esperaram o bolo esfriar
+- Leia: "Gabriel parou na praça e deixou o caderno no banco. Ao chegar em casa, sentiu falta → Sentiu falta dele quando chegou em casa.
+- Leia: "Gabriel e o irmão viram o caderno num canteiro, onde uma senhora o havia recolhido  → Uma senhora havia recolhido o caderno pa
+- Leia: "No recreio, o pátio estava quente. O grupo fez uma roda sob as mangueiras, onde hav → O pátio estava quente e lá havia sombra.
+- Leia: "Na roda, eles inventaram um jogo de adivinhação e cada um esperava a sua vez de fal → Cada um esperava a sua vez de falar sem 
+- Leia: "Seu Jorge consertava um portão que fazia barulho ao abrir. Cauã foi buscar uma chav → Foi buscar uma chave de fenda em casa.
+- Leia: "Com o parafuso bem apertado, o portão parou de ranger e abriu macio." Qual pista in → O portão parou de ranger e abriu macio.
+- Leia: "Luana e Davi revisaram o cartaz antes de colar e corrigiram duas palavras repetidas → Tirou duas palavras repetidas do cartaz.
+- Leia: "Na apresentação, vários visitantes pararam para ler o cartaz e elogiaram os exemplo → Pararam para ler o cartaz e elogiaram.
+- Leia: "Uma ventania derrubou um galho na fiação e a energia acabou. A televisão e o ventil → Um galho caiu na fiação e a energia acab
+- Leia: "Sofia abriu as janelas para o vento entrar e chamou a irmã para ler histórias enqua → Abriu as janelas e leu histórias com a i
+- Leia: "Otávio juntou moedas e notas por duas semanas para comprar um gibi. Pagou com uma n → Juntou moedas e notas por duas semanas.
+- Leia: "Enquanto esperava o troco, Otávio conferiu mentalmente quanto deveria sobrar e rece → Ele recebeu cinco reais, que é 20 menos 
+- Leia: "A pipa ficou presa num galho. Bruno quis puxar a linha com força, mas o primo disse → Podia rasgar o papel da pipa.
+- Leia: "Com uma vara comprida e sem pressa, eles soltaram a pipa sem estragar nada." Que pi → Soltaram a pipa com uma vara, sem estrag
+- Leia: "Na estante cheia de Lorena, os livros ficavam empilhados. Ao procurar um, ela demor → Os livros ficavam empilhados e ela demor
+- Leia: "Lorena separou os livros por assunto: histórias de um lado, ciências e jogos do out → Por assunto: histórias num lado, ciência
+- Leia: "Na horta, o responsável mostrou que a terra úmida e fofa ajuda as raízes a crescer. → Estar úmida e fofa.
+- Leia: "Depois da visita à horta, a turma voltou inspirada para cuidar do jardim da escola. → Voltaram inspirados para cuidar do jardi
+- Leia: "Pedro lavou bem as laranjas, espremeu, coou o suco e provou um pouquinho." Qual pis → Lavou bem as laranjas e coou o suco.
+- Leia: "Pedro provou o suco e viu que já estava docinho, sem precisar colocar açúcar." Qual → Ele provou e percebeu que já estava doci
+- Leia: "No ensaio de teatro, alguns alunos ficavam nervosos, falavam rápido demais e errava → Ficar nervosos, falar rápido demais e er
+- Leia: "A professora pediu que respirassem fundo e falassem devagar. Repetiram duas vezes e → O ritmo melhorou depois de repetirem dua
+- Leia: "Os alunos juntaram tampinhas e garrafas limpas numa caixa para separar o reciclável → O texto menciona 'garrafas limpas'.
+- Leia: "Toda sexta-feira, dois voluntários contavam e separavam as tampinhas por cor." Qual → Toda sexta, contavam e separavam as tamp
+- Leia: "Cauê escreveu uma carta caprichada para o primo, em vez de mandar uma mensagem apre → Escreveu uma carta caprichada, sem press
+- Leia: "Cauê contou sobre o campeonato, releu tudo para ver se fazia sentido e guardou num  → Ele releu tudo para ver se fazia sentido
+- Leia: "A lâmpada do corredor piscava há dois dias. O pai disse que ia trocá-la." Qual pist → A lâmpada do corredor piscava há dois di
+- Leia: "Larissa ajudou alcançando a lâmpada nova com as duas mãos, segurando pelo vidro com → Segurou pelo vidro com cuidado usando as
+- Leia: "Num dia de chuva, quatro amigos jogaram na sala. Antes de começar, leram juntos as  → Leram juntos as regras rápidas antes de 
+- Leia: "Mesmo quando a partida ficou disputada, o clima continuou amigável e todos guardara → O clima ficou amigável e todos guardaram
+- Leia: "Ao acordar, Mariana viu pela janela as ruas molhadas pela chuva da madrugada." Qual → As ruas estavam molhadas pela chuva da m
+- Leia: "Na feira, Dona Rosa escolheu mangas firmes e cheirosas, deixando de lado as que est → Estar firmes e cheirosas, evitando as am
+- Leia: "João anotou na agenda o dia da entrega do trabalho para não esquecer o prazo combin → Para não esquecer o prazo do trabalho.
+- Leia: "A turma preparou um mural com fotos da limpeza da praça e frases sobre manter o bai → Fotos da limpeza da praça
+- Leia: "Durante o treino na quadra, os alunos fizeram alongamento antes de correr para prep → Preparar o corpo antes de correr.
+- Leia: "Ao voltar da escola, Paulo lavou as mãos com água e sabão antes de pegar uma fruta. → Lavou as mãos com sabão
+- Leia: "Camila leu a pergunta duas vezes e sublinhou as palavras principais antes de respon → Leu duas vezes e sublinhou as palavras p
+- Leia: "O cachorro abanava o rabo e pulava perto da porta ao ouvir os passos do dono." Qual → Abanava o rabo e pulava perto da porta a
+- Leia: "A biblioteca estava silenciosa e iluminada, com mesas livres para estudar ou ler."  → Estar silenciosa e iluminada, com mesas 
+- Leia: "Faltando dez minutos para o fim da aula, o professor pediu que todos guardassem os  → Faltavam dez minutos para o fim da aula.
+- Leia: "Em vez de jogar papel no chão, André guardou o papelzinho no bolso até achar uma li → Guardou o papel no bolso até achar uma l
+- Leia: "O sol estava forte no meio-dia, então os moradores caminhavam devagar e usavam boné → Usavam bonés ou guarda-sóis e caminhavam
+- Leia: "Na caixa de som pequena, o volume estava baixo para não incomodar quem estudava na  → Para não incomodar quem estudava na sala
+- Leia: "A muda de planta recebeu água todos os dias no começo da manhã e cresceu com folhas → Recebeu água todos os dias no começo da 
+- Leia: "Quando o sinal do recreio tocou, os alunos formaram fila organizada na porta da sal → Formaram fila organizada
+- Leia: "Lucas separou as moedas de um real e de cinquenta centavos em dois montinhos para f → Para facilitar a contagem.
+- Leia: "O livro tinha ilustrações coloridas e letras grandes, o que facilitou a leitura dos → Ilustrações coloridas e letras grandes.
+- Leia: "Antes de sair, Marta conferiu se a torneira do quintal estava bem fechada para não  → Conferiu se a torneira estava bem fechad
+- Leia: "Na apresentação, Felipe explicou o raciocínio passo a passo usando desenhos no quad → Explicou passo a passo usando desenhos n
+- Leia: "A chuva acalmou no fim da tarde e um arco-íris apareceu no céu." Qual pista mostra  → A chuva acalmou no fim da tarde.
+- Leia: "Os colegas ajudaram o aluno novo a encontrar a sala de aula e apresentaram a turma  → Ajudaram a achar a sala e apresentaram a
+- Leia: "A panela com água já estava fervendo e borbulhando quando a mãe colocou os legumes  → Estava fervendo e borbulhando.
+- Leia: "Tiago guardou os lápis de cor no estojo e fechou o zíper assim que terminou de pint → Assim que terminou de pintar o desenho.
+- Leia: "Na feira livre, havia barracas de frutas, legumes e temperos frescos organizados la → Havia barracas de frutas, legumes e temp
+- Leia: "Clara marcou a página do livro com um marcador de papel para lembrar onde tinha par → Para lembrar onde tinha parado a leitura
+- Leia: "O vento forte soprou durante a noite e derrubou várias folhas secas no quintal." Qu → O vento forte derrubou as folhas à noite
+- Leia: "Os jogadores cumprimentaram uns aos outros no fim da partida, independentemente de  → Cumprimentaram uns aos outros no fim da 
+- Leia: "A garrafa térmica manteve o café quentinho por várias horas durante a manhã fria."  → manteve o café quentinho
+- Leia: "Bruno conferiu o horário do ônibus antes de sair para não ficar esperando muito na  → Para não ficar esperando muito na parada
+- Leia: "No fim da aula, os alunos recolheram os pincéis, lavaram os copinhos e deixaram a s → Recolheram os pincéis e deixaram a sala 
+- Leia: "No domingo de manhã, Sofia foi com o avô à padaria. Eles compraram pão quente e suc → No domingo de manhã.
+- Leia: "O gato Nino dorme dentro de um cesto azul na cozinha. Ele adora tirar sonecas depoi → Num cesto azul na cozinha.
+- Leia: "Pedro guardou a bola colorida dentro do armário do quarto. Depois ele foi lavar as  → O menino Pedro.
+- Leia: "Na terça-feira, a turma do segundo ano visitou o jardim botânico. Todos viram muita → Ao jardim botânico.
+- Leia: "Tia Clara trouxe uma caixa de morangos doces do sítio. As crianças comeram tudo na  → A tia Clara.
+- Leia: "Ontem à tarde, Mateus montou um quebra-cabeça na sala. Ele terminou a montagem ante → Ontem à tarde.
+- Leia: "O cachorro Totó enterrou seu osso de borracha perto da roseira no quintal. Depois c → Perto da roseira no quintal.
+- Leia: "Dona Lúcia rega as plantas da varanda todos os dias bem cedo. Ela usa um regador ve → Dona Lúcia.
+- Leia: "Na hora do recreio, Júlia dividiu sua maçã com a amiga Bia. As duas sentaram no ban → No banco do pátio.
+- Leia: "No sábado, papai levou Lucas para cortar o cabelo no salão da esquina. Na volta, to → No sábado.
+- Leia: "Marina perdeu sua borracha rosa durante a aula de matemática. Ela procurou dentro d → O colega Davi.
+- Leia: "Na quarta-feira, a família de Gabriel foi visitar a tia Helena no apartamento novo. → Num apartamento novo.
+- Leia: "O passarinho azul pousou no telhado da escola logo após o sinal tocar. Ele cantou u → Logo após o sinal tocar.
+- Leia: "Vovô Antônio guardou as ferramentas dentro de uma caixa de madeira na garagem. Ele  → Numa caixa na garagem.
+- Leia: "No dia das crianças, a escola organizou uma gincana divertida na quadra. A professo → A professora Paula.
+- Leia: "Henrique acordou cedo no feriado para ajudar o pai a lavar o carro no quintal. Eles → Cedo no feriado.
+- Leia: "A coelha Branca escapou do cercado e correu até a horta da vovó. Lá ela comeu duas  → Na horta da vovó.
+- Leia: "Durante a festa junina do bairro, o tio Marcos cuidou da barraca de pescaria. As cr → O tio Marcos.
+- Leia: "Lara deixou seu caderno de desenho em cima da mesa da cozinha ontem à noite. Hoje d → Na mesa da cozinha.
+- Leia: "Na sexta-feira, a turma plantou girassóis nos vasos perto do muro da escola. O jard → Na sexta-feira.
+- Leia: "Alice ganhou um livro de histórias no sábado de manhã. Ela começou a ler na rede da → No sofá no domingo.
+- Leia: "Papai comprou dois ingressos para o circo na quinta-feira. No sábado à noite, ele l → Papai e Tiago.
+- Leia: "A turma ensaiou uma música na sala de aula durante toda a semana. Na sexta-feira pe → No pátio da escola.
+- Leia: "Beto guardou suas conchinhas da praia em um pote de vidro no quarto. Na segunda-fei → Na estante da sala.
+- Leia: "Mamãe preparou suco de maracujá e sanduíches na cozinha. Depois, colocou tudo dentr → Mamãe, papai e Clara.
