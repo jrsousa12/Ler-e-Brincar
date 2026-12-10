@@ -62,7 +62,8 @@
     "t_rimas": "testes/t_rimas.js",
     "t_pontuacao": "testes/t_pontuacao.js",
     "t_dourado": "testes/t_dourado.js",
-    "t_metade": "testes/t_metade.js"
+    "t_metade": "testes/t_metade.js",
+    "t_reta": "testes/t_reta.js"
   },
   "navegador": [
     "t_avisoerro",
@@ -91,7 +92,8 @@
     "t_rimas",
     "t_pontuacao",
     "t_dourado",
-    "t_metade"
+    "t_metade",
+    "t_reta"
   ],
   "limite_linhas": 300,
   "mapa": {
@@ -447,7 +449,8 @@
       "t_rimas",
       "t_pontuacao",
       "t_dourado",
-      "t_metade"
+      "t_metade",
+      "t_reta"
     ],
     "testes/t_rodada.js": [
       "t_rodada"
@@ -686,7 +689,8 @@
       "t_rimas",
       "t_pontuacao",
       "t_dourado",
-      "t_metade"
+      "t_metade",
+      "t_reta"
     ],
     "js/telas/materias.js": [
       "t_materias",
@@ -703,7 +707,8 @@
       "t_rimas",
       "t_pontuacao",
       "t_dourado",
-      "t_metade"
+      "t_metade",
+      "t_reta"
     ],
     "testes/t_materias.js": [
       "t_materias"
@@ -947,6 +952,21 @@
     ],
     "testes/t_metade.js": [
       "t_metade"
+    ],
+    "js/retaregras.js": [
+      "t_reta"
+    ],
+    "js/telas/reta.js": [
+      "t_reta"
+    ],
+    "js/moldes/reta.js": [
+      "t_reta"
+    ],
+    "css/telas/reta.css": [
+      "t_reta"
+    ],
+    "testes/t_reta.js": [
+      "t_reta"
     ]
   }
 }

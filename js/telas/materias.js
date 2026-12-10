@@ -15,7 +15,8 @@ LB.materiaDe = {
   rimas: 'portugues',
   pontuacao: 'portugues',
   dourado: 'matematica',
-  metade: 'matematica'
+  metade: 'matematica',
+  reta: 'matematica'
 };
 
 // Telas de cada aba do menu de baixo (Início, Brincar, Prêmios) (para acender a aba certa)

@@ -26,3 +26,4 @@
 - `node testes/t_pontuacao.js` (Pontuação: . ? ! no fim da frase, opções por nível; frases em `js/pontuacaoregras.js`)
 - `node testes/t_dourado.js` (Material dourado: montar com placas, barras e cubinhos, 10 viram 1, ler os blocos; contas em `js/douradoregras.js`)
 - `node testes/t_metade.js` (Metade e terço: partes iguais, repartir entre amigos, que parte está pintada; contas em `js/metaderegras.js`, SVG em `js/metadedesenho.js`)
+- `node testes/t_reta.js` (Reta numérica: antes/depois, pulos de 1 e de 10 para frente e para trás, dica do erro, um arco por pulo; contas em `js/retaregras.js`)
