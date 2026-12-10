@@ -1,0 +1,9 @@
+{
+  "_leia": "Ficha do motor build/reformular.js (histórias reescritas pelo Gemini em parágrafos). 'por_lote': histórias por pedido. Por nível: quantos parágrafos, quantas frases em cada parágrafo e o máximo de palavras por frase. Calibrar = editar aqui.",
+  "por_lote": 5,
+  "niveis": {
+    "1": { "paragrafos": [3, 3], "frases": [2, 3], "palavras": 12 },
+    "2": { "paragrafos": [3, 4], "frases": [2, 3], "palavras": 15 },
+    "3": { "paragrafos": [3, 4], "frases": [2, 4], "palavras": 18 }
+  }
+}

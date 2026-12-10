@@ -38,6 +38,7 @@
     "t_ordem": "testes/t_ordem.js",
     "t_gerar_lp": "testes/t_gerar_lp.js",
     "t_gerar_historia": "testes/t_gerar_historia.js",
+    "t_reformular": "testes/t_reformular.js",
     "t_gerar_ordem": "testes/t_gerar_ordem.js",
     "t_ajustar": "testes/t_ajustar.js",
     "t_bncc": "testes/t_bncc.js",
@@ -223,7 +224,8 @@
     "build/validar.js": [
       "validar",
       "t_conteudo",
-      "t_bncc"
+      "t_bncc",
+      "t_reformular"
     ],
     "build/conferir.js": [
       "qualidade",
@@ -251,7 +253,8 @@
       "t_item",
       "t_ajustar",
       "t_bncc",
-      "t_figuras_mat"
+      "t_figuras_mat",
+      "t_reformular"
     ],
     "build/catalogo.js": [
       "catalogo",
@@ -515,7 +518,8 @@
       "t_gerar_lp",
       "t_gerar_historia",
       "t_gerar_ordem",
-      "t_ajustar"
+      "t_ajustar",
+      "t_reformular"
     ],
     "build/gerar-lp.js": [
       "t_gerar_lp",
@@ -1091,6 +1095,21 @@
     ],
     "js/tentativas.js": [
       "t_resumosemana"
+    ],
+    "build/reformular.js": [
+      "t_reformular"
+    ],
+    "build/reformular-regras.js": [
+      "t_reformular"
+    ],
+    "build/fichas/reformular.json": [
+      "t_reformular"
+    ],
+    "build/roteiros/reformular-historia.md": [
+      "t_reformular"
+    ],
+    "testes/t_reformular.js": [
+      "t_reformular"
     ]
   }
 }

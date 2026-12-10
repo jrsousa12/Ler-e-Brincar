@@ -1,0 +1,99 @@
+# ids: historia-06, historia-07, historia-08, historia-09, historia-10
+# Cole no Gemini tudo abaixo desta linha. Salve a resposta como lote-02-resposta.txt nesta pasta.
+
+Você vai REESCREVER 5 histórias curtas de um app de leitura para uma criança de 8 anos
+(2º e 3º ano do Ensino Fundamental, BNCC), em português do Brasil.
+
+Hoje cada história tem só 5 ou 6 frases soltas. Quero cada uma AMPLIADA e organizada em PARÁGRAFOS,
+contando a MESMA história, com os MESMOS personagens, nomes, lugares, objetos e acontecimentos.
+
+## O mais importante: as perguntas não mudam
+
+Cada história já tem 3 perguntas, que vão continuar no app exatamente como estão. Por isso:
+- Toda informação que responde a uma pergunta continua no texto novo, com as MESMAS palavras da resposta certa.
+- Quando a explicação cita um trecho entre aspas, esse trecho aparece igual no texto novo.
+- As respostas erradas continuam erradas: não acrescente nada que as torne verdadeiras.
+- A pergunta marcada [pista] continua sendo descoberta pelo texto, mas a resposta NÃO fica escrita com todas as letras.
+- Você pode acrescentar detalhes, falas curtas e sentimentos, desde que nada disso contradiga as perguntas.
+
+## Tamanho (depende do nível de cada história, indicado no título dela)
+
+- Nível 1: 3 parágrafo(s), cada um com 2 a 3 frases de até 12 palavras.
+- Nível 2: 3 a 4 parágrafo(s), cada um com 2 a 3 frases de até 15 palavras.
+- Nível 3: 3 a 4 parágrafo(s), cada um com 2 a 4 frases de até 18 palavras.
+
+- Frases simples, em ordem direta, com palavras do dia a dia de uma criança.
+- Nada assustador ou triste demais; final tranquilo.
+- Não use o caractere "|" nem comece linha com "=" dentro do texto.
+
+## Formato da resposta
+
+Responda SOMENTE no formato abaixo, sem texto antes ou depois, sem negrito, sem títulos e sem as perguntas.
+Cada história começa com a linha "= " seguida do código dela; depois, um parágrafo por linha:
+
+= historia-00
+Primeiro parágrafo, com duas ou três frases.
+Segundo parágrafo, com duas ou três frases.
+Terceiro parágrafo, com duas ou três frases.
+
+## As histórias como estão hoje
+
+### historia-06: "O menino e o peixe" (nível 1: 3 parágrafo(s), cada um com 2 a 3 frases de até 12 palavras)
+Texto atual:
+Lucas foi pescar com o avô no rio.
+Depois de esperar muito, ele fisgou um peixe pequeno.
+O avô explicou que peixes pequenos precisam crescer.
+Lucas devolveu o peixe à água com cuidado.
+No fim do dia, ele voltou para casa feliz, mesmo sem peixe.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. Com quem Lucas foi pescar? Certa: Com o avô. Erradas: Com o pai; Com o irmão. (Explicação: O texto diz "foi pescar com o avô".)
+2. O que Lucas fisgou? Certa: Um peixe pequeno. Erradas: Um peixe grande; Uma bota velha. (Explicação: Ele fisgou um peixe pequeno.)
+3. [pista] Por que Lucas devolveu o peixe? Certa: Porque o peixe pequeno precisava crescer. Erradas: Porque o peixe era grande e pesado demais; Porque o peixe estava machucado e doente. (Explicação: O avô explicou que peixes pequenos precisam crescer.)
+
+### historia-07: "A formiga trabalhadora" (nível 1: 3 parágrafo(s), cada um com 2 a 3 frases de até 12 palavras)
+Texto atual:
+Dona Formiga trabalhava todos os dias, carregando folhas.
+As outras formigas perguntavam por que ela não descansava.
+Ela respondia: "Quando a chuva chegar, teremos comida guardada."
+Um dia, a chuva caiu por vários dias.
+Todas as formigas ficaram quentinhas e alimentadas no formigueiro.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. O que Dona Formiga carregava? Certa: Folhas. Erradas: Pedras; Flores. (Explicação: O texto diz que ela carregava folhas.)
+2. [pista] Por que ela trabalhava todos os dias? Certa: Para guardar comida para a chuva. Erradas: Porque gostava de andar; Porque não tinha amigos. (Explicação: Ela queria ter comida guardada quando a chuva chegasse.)
+3. O que aconteceu no fim? Certa: Ficaram alimentadas e quentinhas. Erradas: Ficaram com frio e com fome; Foram embora para outro formigueiro. (Explicação: Todas ficaram quentinhas e alimentadas.)
+
+### historia-08: "O dia do circo" (nível 1: 3 parágrafo(s), cada um com 2 a 3 frases de até 12 palavras)
+Texto atual:
+Bia nunca tinha ido ao circo.
+No sábado, seu pai a levou pela primeira vez.
+Ela viu palhaços, mágicos e um elefante enorme.
+O número que mais gostou foi o do trapézio.
+Bia voltou para casa dizendo que queria ser trapezista.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. Quando Bia foi ao circo? Certa: No sábado. Erradas: No domingo; Na segunda-feira. (Explicação: O texto diz "No sábado".)
+2. Qual número ela mais gostou? Certa: Trapézio. Erradas: Palhaços; Mágicos. (Explicação: O texto diz que ela mais gostou do trapézio.)
+3. [pista] O que Bia quer ser quando crescer? Certa: Trapezista. Erradas: Palhaça; Mágica. (Explicação: Ela disse que queria ser trapezista.)
+
+### historia-09: "A bola mágica" (nível 1: 3 parágrafo(s), cada um com 2 a 3 frases de até 12 palavras)
+Texto atual:
+Téo ganhou uma bola de futebol do avô.
+Ele achou que a bola era mágica porque nunca errava o gol.
+Treinou todos os dias durante uma semana.
+No jogo contra outra escola, Téo fez três gols.
+O avô sorriu e disse: "A magia é o seu treino."
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. Quem deu a bola para Téo? Certa: O avô. Erradas: O pai; O amigo. (Explicação: O texto diz "ganhou do avô".)
+2. Quantos gols Téo fez no jogo? Certa: Três. Erradas: Um; Dois. (Explicação: O texto diz que ele fez três gols.)
+3. [pista] Por que Téo acertava sempre? Certa: Porque ele treinava muito. Erradas: Porque a bola era mágica de verdade; Porque teve sorte. (Explicação: O avô disse que a magia era o treino.)
+
+### historia-10: "O dinossauro amigável" (nível 2: 3 a 4 parágrafo(s), cada um com 2 a 3 frases de até 15 palavras)
+Texto atual:
+Dino era um dinossauro grande, mas muito gentil.
+Os outros dinossauros tinham medo dele por causa do tamanho.
+Um dia, um filhote caiu em um buraco fundo.
+Dino esticou o pescoço comprido e salvou o filhote.
+Desde então, todos viram que ele era um grande amigo.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. Como era Dino? Certa: Grande e gentil. Erradas: Pequeno e bravo; Rápido e assustador. (Explicação: O texto diz "grande, mas muito gentil".)
+2. Quem caiu no buraco? Certa: Um filhote. Erradas: Dino; Um amigo. (Explicação: Um filhote caiu no buraco.)
+3. [pista] Por que os outros tinham medo de Dino? Certa: Porque era grande. Erradas: Porque ele era bravo; Porque rugia alto. (Explicação: Eles tinham medo por causa do tamanho dele.)

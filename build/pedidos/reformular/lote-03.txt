@@ -1,0 +1,99 @@
+# ids: historia-11, historia-12, historia-13, historia-14, historia-15
+# Cole no Gemini tudo abaixo desta linha. Salve a resposta como lote-03-resposta.txt nesta pasta.
+
+Você vai REESCREVER 5 histórias curtas de um app de leitura para uma criança de 8 anos
+(2º e 3º ano do Ensino Fundamental, BNCC), em português do Brasil.
+
+Hoje cada história tem só 5 ou 6 frases soltas. Quero cada uma AMPLIADA e organizada em PARÁGRAFOS,
+contando a MESMA história, com os MESMOS personagens, nomes, lugares, objetos e acontecimentos.
+
+## O mais importante: as perguntas não mudam
+
+Cada história já tem 3 perguntas, que vão continuar no app exatamente como estão. Por isso:
+- Toda informação que responde a uma pergunta continua no texto novo, com as MESMAS palavras da resposta certa.
+- Quando a explicação cita um trecho entre aspas, esse trecho aparece igual no texto novo.
+- As respostas erradas continuam erradas: não acrescente nada que as torne verdadeiras.
+- A pergunta marcada [pista] continua sendo descoberta pelo texto, mas a resposta NÃO fica escrita com todas as letras.
+- Você pode acrescentar detalhes, falas curtas e sentimentos, desde que nada disso contradiga as perguntas.
+
+## Tamanho (depende do nível de cada história, indicado no título dela)
+
+- Nível 1: 3 parágrafo(s), cada um com 2 a 3 frases de até 12 palavras.
+- Nível 2: 3 a 4 parágrafo(s), cada um com 2 a 3 frases de até 15 palavras.
+- Nível 3: 3 a 4 parágrafo(s), cada um com 2 a 4 frases de até 18 palavras.
+
+- Frases simples, em ordem direta, com palavras do dia a dia de uma criança.
+- Nada assustador ou triste demais; final tranquilo.
+- Não use o caractere "|" nem comece linha com "=" dentro do texto.
+
+## Formato da resposta
+
+Responda SOMENTE no formato abaixo, sem texto antes ou depois, sem negrito, sem títulos e sem as perguntas.
+Cada história começa com a linha "= " seguida do código dela; depois, um parágrafo por linha:
+
+= historia-00
+Primeiro parágrafo, com duas ou três frases.
+Segundo parágrafo, com duas ou três frases.
+Terceiro parágrafo, com duas ou três frases.
+
+## As histórias como estão hoje
+
+### historia-11: "O coelho e a cenoura" (nível 1: 3 parágrafo(s), cada um com 2 a 3 frases de até 12 palavras)
+Texto atual:
+Beto era um coelho que adorava cenouras.
+Ele plantou uma semente em sua horta.
+Todos os dias, Beto regava a plantinha.
+Depois de muitas semanas, uma cenoura enorme cresceu.
+Beto ficou tão feliz que chamou os amigos para dividir.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. O que Beto plantou? Certa: Uma cenoura. Erradas: Uma flor; Uma árvore. (Explicação: O texto diz que ele plantou uma semente de cenoura.)
+2. O que Beto fazia todos os dias? Certa: Regava a plantinha. Erradas: Colhia cenouras; Brincava no quintal. (Explicação: Ele regava a plantinha todos os dias.)
+3. [pista] O que Beto fez quando a cenoura cresceu? Certa: Chamou os amigos para dividir. Erradas: Comeu a cenoura sozinho em casa; Vendeu a cenoura na feira. (Explicação: Ele chamou os amigos para dividir.)
+
+### historia-12: "A festa junina" (nível 1: 3 parágrafo(s), cada um com 2 a 3 frases de até 12 palavras)
+Texto atual:
+A escola de Nina preparou uma festa junina.
+Nina dançou quadrilha com seus amigos.
+Tinha bolo de milho, pipoca e quentão.
+Também tinha uma barraca de pescaria.
+Nina ganhou um peixinho de brinquedo e ficou muito feliz.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. Qual dança Nina dançou? Certa: Quadrilha. Erradas: Samba; Forró. (Explicação: O texto diz que ela dançou quadrilha.)
+2. O que tinha de comer? Certa: Bolo de milho, pipoca e quentão. Erradas: Pizza, sorvete e refrigerante; Bolo de cenoura, pão e suco. (Explicação: O texto lista esses alimentos.)
+3. O que Nina ganhou na pescaria? Certa: Um peixinho de brinquedo. Erradas: Um peixe de verdade; Um urso. (Explicação: Ela ganhou um peixinho de brinquedo.)
+
+### historia-13: "O urso e o mel" (nível 2: 3 a 4 parágrafo(s), cada um com 2 a 3 frases de até 15 palavras)
+Texto atual:
+Tavi era um urso que amava mel.
+Ele viu uma colmeia em uma árvore alta.
+Subiu com cuidado, mas as abelhas ficaram bravas.
+Tavi caiu no chão e ficou com o nariz inchado.
+Aprendeu que o mel deve ser comprado, não roubado.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. O que Tavi amava? Certa: Mel. Erradas: Frutas; Peixe. (Explicação: O texto diz que ele amava mel.)
+2. Onde estava a colmeia? Certa: Em uma árvore alta. Erradas: No chão; Dentro de uma caverna. (Explicação: Ele viu a colmeia em uma árvore alta.)
+3. [pista] O que Tavi aprendeu? Certa: Que não deve roubar mel. Erradas: A subir em árvores; A fugir de abelhas. (Explicação: Ele aprendeu que o mel deve ser comprado, não roubado.)
+
+### historia-14: "O trem colorido" (nível 1: 3 parágrafo(s), cada um com 2 a 3 frases de até 12 palavras)
+Texto atual:
+Tico era um trem colorido que fazia a rota do campo à cidade.
+Cada vagão tinha uma cor diferente: vermelho, azul e amarelo.
+Passava por fazendas, rios e montanhas.
+As crianças sempre acenavam quando o trem passava.
+Tico apitava bem alto para responder, todo feliz.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. Quais cores tinha o trem? Certa: Vermelho, azul e amarelo. Erradas: Verde, preto e laranja; Rosa, roxo e marrom. (Explicação: O texto cita essas três cores.)
+2. Por onde o trem passava? Certa: Por fazendas, rios e montanhas. Erradas: Só por cidades e pontes; Por praias, ilhas e desertos. (Explicação: O texto diz que ele passava por esses lugares.)
+3. [pista] Por que Tico apitava? Certa: Para responder às crianças. Erradas: Porque estava com raiva; Para avisar que estava com fome. (Explicação: Ele apitava para responder às crianças que acenavam.)
+
+### historia-15: "A princesa e o sapo" (nível 2: 3 a 4 parágrafo(s), cada um com 2 a 3 frases de até 15 palavras)
+Texto atual:
+Uma princesa chamada Clara brincava no jardim.
+Ela viu um sapo falante que pediu ajuda.
+Clara não teve medo e o ajudou a sair do poço.
+O sapo virou um príncipe, mas Clara disse que o importante era a amizade.
+Os dois brincaram juntos todos os dias no castelo.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. Onde Clara brincava? Certa: No jardim. Erradas: No castelo; Na escola. (Explicação: O texto diz que ela brincava no jardim.)
+2. O que o sapo pediu? Certa: Ajuda para sair do poço. Erradas: Comida e água fresca; Para virar um príncipe. (Explicação: O sapo pediu ajuda para sair do poço.)
+3. [pista] O que Clara disse ser mais importante? Certa: A amizade. Erradas: O castelo; A coroa. (Explicação: Ela disse que o importante era a amizade.)

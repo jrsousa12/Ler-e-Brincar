@@ -1,0 +1,99 @@
+# ids: historia-16, historia-17, historia-18, historia-19, historia-20
+# Cole no Gemini tudo abaixo desta linha. Salve a resposta como lote-04-resposta.txt nesta pasta.
+
+Você vai REESCREVER 5 histórias curtas de um app de leitura para uma criança de 8 anos
+(2º e 3º ano do Ensino Fundamental, BNCC), em português do Brasil.
+
+Hoje cada história tem só 5 ou 6 frases soltas. Quero cada uma AMPLIADA e organizada em PARÁGRAFOS,
+contando a MESMA história, com os MESMOS personagens, nomes, lugares, objetos e acontecimentos.
+
+## O mais importante: as perguntas não mudam
+
+Cada história já tem 3 perguntas, que vão continuar no app exatamente como estão. Por isso:
+- Toda informação que responde a uma pergunta continua no texto novo, com as MESMAS palavras da resposta certa.
+- Quando a explicação cita um trecho entre aspas, esse trecho aparece igual no texto novo.
+- As respostas erradas continuam erradas: não acrescente nada que as torne verdadeiras.
+- A pergunta marcada [pista] continua sendo descoberta pelo texto, mas a resposta NÃO fica escrita com todas as letras.
+- Você pode acrescentar detalhes, falas curtas e sentimentos, desde que nada disso contradiga as perguntas.
+
+## Tamanho (depende do nível de cada história, indicado no título dela)
+
+- Nível 1: 3 parágrafo(s), cada um com 2 a 3 frases de até 12 palavras.
+- Nível 2: 3 a 4 parágrafo(s), cada um com 2 a 3 frases de até 15 palavras.
+- Nível 3: 3 a 4 parágrafo(s), cada um com 2 a 4 frases de até 18 palavras.
+
+- Frases simples, em ordem direta, com palavras do dia a dia de uma criança.
+- Nada assustador ou triste demais; final tranquilo.
+- Não use o caractere "|" nem comece linha com "=" dentro do texto.
+
+## Formato da resposta
+
+Responda SOMENTE no formato abaixo, sem texto antes ou depois, sem negrito, sem títulos e sem as perguntas.
+Cada história começa com a linha "= " seguida do código dela; depois, um parágrafo por linha:
+
+= historia-00
+Primeiro parágrafo, com duas ou três frases.
+Segundo parágrafo, com duas ou três frases.
+Terceiro parágrafo, com duas ou três frases.
+
+## As histórias como estão hoje
+
+### historia-16: "O dia na praia" (nível 1: 3 parágrafo(s), cada um com 2 a 3 frases de até 12 palavras)
+Texto atual:
+A família de Rui foi à praia no domingo.
+Ele fez um castelo de areia com o pai.
+A mãe trouxe sanduíche e suco para o almoço.
+Rui viu um caranguejo pequeno perto da água.
+Antes de ir embora, Rui tirou uma foto do castelo.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. Quando a família foi à praia? Certa: No domingo. Erradas: No sábado; Na sexta-feira. (Explicação: O texto diz "no domingo".)
+2. O que Rui fez na praia? Certa: Um castelo de areia. Erradas: Uma pipa de papel; Um sanduíche e suco. (Explicação: Ele fez um castelo de areia com o pai.)
+3. O que Rui viu perto da água? Certa: Um caranguejo. Erradas: Uma estrela-do-mar; Um peixe grande. (Explicação: Ele viu um caranguejo pequeno.)
+
+### historia-17: "A abelha e a flor" (nível 2: 3 a 4 parágrafo(s), cada um com 2 a 3 frases de até 15 palavras)
+Texto atual:
+Bia era uma abelha que buscava néctar todos os dias.
+Ela voou por um jardim cheio de flores coloridas.
+Uma flor perguntou: "Por que você leva o néctar?"
+Bia explicou que transforma o néctar em mel para toda a colmeia.
+A flor ficou feliz por ajudar as abelhas.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. O que Bia buscava? Certa: Néctar. Erradas: Água; Folhas. (Explicação: O texto diz que ela buscava néctar.)
+2. [pista] Para que serve o néctar? Certa: Para fazer mel. Erradas: Para fazer pão; Para regar flores. (Explicação: Bia transforma o néctar em mel.)
+3. Como a flor ficou no final? Certa: Feliz por ajudar. Erradas: Triste e com medo; Cansada do calor. (Explicação: A flor ficou feliz por ajudar as abelhas.)
+
+### historia-18: "O lobo que não era mau" (nível 2: 3 a 4 parágrafo(s), cada um com 2 a 3 frases de até 15 palavras)
+Texto atual:
+Lupo era um lobo que gostava de flores.
+Os animais da floresta tinham medo só por ele ser lobo.
+Um dia, um coelho ficou preso em um galho.
+Lupo ajudou o coelho a se soltar com muito cuidado.
+Os outros animais perceberam que Lupo era gentil.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. O que Lupo gostava? Certa: De flores. Erradas: De caçar; De correr. (Explicação: O texto diz que Lupo gostava de flores.)
+2. [pista] Por que os animais tinham medo de Lupo? Certa: Só por ele ser lobo. Erradas: Porque ele era grande; Porque ele rugia. (Explicação: Eles tinham medo só por ele ser lobo.)
+3. Quem Lupo ajudou? Certa: Um coelho. Erradas: Uma raposa; Um pássaro. (Explicação: Ele ajudou um coelho preso em um galho.)
+
+### historia-19: "A viagem de balão" (nível 2: 3 a 4 parágrafo(s), cada um com 2 a 3 frases de até 15 palavras)
+Texto atual:
+Duda sonhava em voar em um balão.
+No aniversário de 8 anos, ganhou um passeio de balão.
+Lá de cima, viu casas pequenas e rios compridos.
+Duda ficou com um pouco de medo, mas o piloto a tranquilizou.
+Ao pousar, ela disse que foi o dia mais feliz da vida.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. O que Duda ganhou de aniversário? Certa: Um passeio de balão. Erradas: Uma bicicleta nova; Um passeio de barco. (Explicação: Ela ganhou um passeio de balão.)
+2. O que Duda viu lá de cima? Certa: Casas pequenas e rios compridos. Erradas: Prédios altos e mar azul; Estradas largas e muitas pontes. (Explicação: Ela viu casas pequenas e rios compridos.)
+3. [pista] Como Duda se sentiu ao pousar? Certa: Muito feliz. Erradas: Triste; Com muito medo. (Explicação: Ela disse que foi o dia mais feliz da vida.)
+
+### historia-20: "A galinha e o pintinho" (nível 1: 3 parágrafo(s), cada um com 2 a 3 frases de até 12 palavras)
+Texto atual:
+Dona Galinha tinha um pintinho chamado Piu.
+Piu era muito curioso e sempre saía do galinheiro.
+Um dia, ele se perdeu no quintal.
+Dona Galinha chamou: "Piu, Piu!" e ele correu para ela.
+Piu prometeu não se afastar mais sem a mãe.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. Como se chamava o pintinho? Certa: Piu. Erradas: Beto; Tico. (Explicação: O texto diz que o pintinho se chamava Piu.)
+2. O que aconteceu com Piu? Certa: Se perdeu no quintal. Erradas: Ficou preso no galinheiro; Foi levado para a cidade. (Explicação: Ele se perdeu no quintal.)
+3. [pista] O que Piu prometeu? Certa: Não sair mais sem a mãe. Erradas: Não comer; Ficar no galinheiro para sempre. (Explicação: Ele prometeu não se afastar sem a mãe.)

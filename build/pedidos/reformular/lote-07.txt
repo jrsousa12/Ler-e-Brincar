@@ -1,0 +1,100 @@
+# ids: historia-31, historia-32, historia-33, historia-34, historia-35
+# Cole no Gemini tudo abaixo desta linha. Salve a resposta como lote-07-resposta.txt nesta pasta.
+
+Você vai REESCREVER 5 histórias curtas de um app de leitura para uma criança de 8 anos
+(2º e 3º ano do Ensino Fundamental, BNCC), em português do Brasil.
+
+Hoje cada história tem só 5 ou 6 frases soltas. Quero cada uma AMPLIADA e organizada em PARÁGRAFOS,
+contando a MESMA história, com os MESMOS personagens, nomes, lugares, objetos e acontecimentos.
+
+## O mais importante: as perguntas não mudam
+
+Cada história já tem 3 perguntas, que vão continuar no app exatamente como estão. Por isso:
+- Toda informação que responde a uma pergunta continua no texto novo, com as MESMAS palavras da resposta certa.
+- Quando a explicação cita um trecho entre aspas, esse trecho aparece igual no texto novo.
+- As respostas erradas continuam erradas: não acrescente nada que as torne verdadeiras.
+- A pergunta marcada [pista] continua sendo descoberta pelo texto, mas a resposta NÃO fica escrita com todas as letras.
+- Você pode acrescentar detalhes, falas curtas e sentimentos, desde que nada disso contradiga as perguntas.
+
+## Tamanho (depende do nível de cada história, indicado no título dela)
+
+- Nível 1: 3 parágrafo(s), cada um com 2 a 3 frases de até 12 palavras.
+- Nível 2: 3 a 4 parágrafo(s), cada um com 2 a 3 frases de até 15 palavras.
+- Nível 3: 3 a 4 parágrafo(s), cada um com 2 a 4 frases de até 18 palavras.
+
+- Frases simples, em ordem direta, com palavras do dia a dia de uma criança.
+- Nada assustador ou triste demais; final tranquilo.
+- Não use o caractere "|" nem comece linha com "=" dentro do texto.
+
+## Formato da resposta
+
+Responda SOMENTE no formato abaixo, sem texto antes ou depois, sem negrito, sem títulos e sem as perguntas.
+Cada história começa com a linha "= " seguida do código dela; depois, um parágrafo por linha:
+
+= historia-00
+Primeiro parágrafo, com duas ou três frases.
+Segundo parágrafo, com duas ou três frases.
+Terceiro parágrafo, com duas ou três frases.
+
+## As histórias como estão hoje
+
+### historia-31: "O cachorro Pipoca" (nível 1: 3 parágrafo(s), cada um com 2 a 3 frases de até 12 palavras)
+Texto atual:
+Pipoca era um cachorro muito brincalhão.
+Todo dia ele corria atrás da bola no jardim.
+Um dia, a bola caiu num buraco pequeno.
+Pipoca latiu e chamou a menina Ana.
+Ana pegou a bola e deu um abraço em Pipoca.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. Quem era Pipoca? Certa: Um cachorro. Erradas: Um gato; Um coelho. (Explicação: O texto diz que Pipoca era um cachorro.)
+2. Onde a bola caiu? Certa: Num buraco pequeno. Erradas: No rio do jardim; Na casa da menina. (Explicação: A bola caiu num buraco pequeno.)
+3. [pista] Por que Pipoca latiu e chamou Ana? Certa: Precisava de ajuda para pegar a bola. Erradas: Queria dormir perto da menina; Estava com medo do buraco fundo. (Explicação: Ele não conseguia pegar a bola, então pediu ajuda.)
+
+### historia-32: "O leão e o ratinho" (nível 2: 3 a 4 parágrafo(s), cada um com 2 a 3 frases de até 15 palavras)
+Texto atual:
+Um leão dormia debaixo de uma árvore grande.
+Um ratinho passou correndo e acordou o leão.
+O leão ficou bravo, mas o ratinho pediu desculpas.
+O leão sorriu e deixou o ratinho ir embora.
+Dias depois, o leão ficou preso numa rede.
+O ratinho roeu as cordas e salvou o leão.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. Onde o leão dormia? Certa: Debaixo de uma árvore. Erradas: Dentro de uma toca; Na beira do rio. (Explicação: O leão dormia debaixo de uma árvore grande.)
+2. O que o ratinho roeu? Certa: As cordas da rede. Erradas: Um pedaço de pão; Uma folha. (Explicação: Ele roeu as cordas e salvou o leão.)
+3. [pista] Por que o ratinho ajudou o leão? Certa: Porque o leão tinha sido bom com ele. Erradas: Porque tinha medo do leão; Porque queria a rede. (Explicação: O leão tinha deixado o ratinho ir embora, e o ratinho quis retribuir.)
+
+### historia-33: "O arco-íris" (nível 1: 3 parágrafo(s), cada um com 2 a 3 frases de até 12 palavras)
+Texto atual:
+Choveu forte de manhã na casa de Lia.
+Depois, a chuva parou e o sol apareceu.
+Lia olhou pela janela e viu algo bonito no céu.
+Era um arco-íris cheio de cores.
+Ela chamou o irmão para ver também.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. Quando choveu forte? Certa: De manhã. Erradas: De noite; De tarde. (Explicação: O texto diz que choveu forte de manhã.)
+2. O que Lia viu no céu? Certa: Um arco-íris. Erradas: Uma estrela; Um balão. (Explicação: Lia viu um arco-íris cheio de cores.)
+3. [pista] Por que Lia chamou o irmão? Certa: Queria que ele visse o arco-íris. Erradas: Queria brincar na chuva; Estava com medo. (Explicação: Ela achou bonito e quis dividir com o irmão.)
+
+### historia-34: "O aquário da escola" (nível 1: 3 parágrafo(s), cada um com 2 a 3 frases de até 12 palavras)
+Texto atual:
+Na sala de aula havia um aquário pequeno.
+Nele moravam três peixinhos laranja.
+Todo dia, um aluno dava comida aos peixes.
+Hoje era a vez de Caio.
+Ele colocou só um pouquinho, do jeito que a professora ensinou.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. Quantos peixinhos moravam no aquário? Certa: Três. Erradas: Dois; Cinco. (Explicação: O texto diz que eram três peixinhos laranja.)
+2. Quem deu comida aos peixes hoje? Certa: Caio. Erradas: A professora; Lia. (Explicação: Hoje era a vez de Caio.)
+3. [pista] Por que Caio colocou só um pouquinho de comida? Certa: Porque a professora ensinou assim. Erradas: Porque estava com preguiça; Porque a comida acabou. (Explicação: Ele fez do jeito que a professora ensinou.)
+
+### historia-35: "A maçã dividida" (nível 2: 3 a 4 parágrafo(s), cada um com 2 a 3 frases de até 15 palavras)
+Texto atual:
+Teo ganhou uma maçã vermelha e grande.
+No recreio, ele viu Duda sem lanche.
+Teo pensou um pouco e cortou a maçã ao meio.
+Deu uma metade para Duda.
+Os dois comeram juntos e sorriram.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. De que cor era a maçã? Certa: Vermelha. Erradas: Verde; Amarela. (Explicação: O texto diz que a maçã era vermelha e grande.)
+2. Com quem Teo dividiu a maçã? Certa: Com Duda. Erradas: Com a professora; Com o irmão. (Explicação: Ele deu uma metade para Duda.)
+3. [pista] Por que Teo dividiu a maçã? Certa: Porque Duda estava sem lanche. Erradas: Porque não gostava de maçã; Porque a maçã era pequena. (Explicação: Ele viu Duda sem lanche e quis ajudar.)

@@ -1,0 +1,103 @@
+# ids: historia-41, historia-42, historia-43, historia-44, historia-45
+# Cole no Gemini tudo abaixo desta linha. Salve a resposta como lote-09-resposta.txt nesta pasta.
+
+Você vai REESCREVER 5 histórias curtas de um app de leitura para uma criança de 8 anos
+(2º e 3º ano do Ensino Fundamental, BNCC), em português do Brasil.
+
+Hoje cada história tem só 5 ou 6 frases soltas. Quero cada uma AMPLIADA e organizada em PARÁGRAFOS,
+contando a MESMA história, com os MESMOS personagens, nomes, lugares, objetos e acontecimentos.
+
+## O mais importante: as perguntas não mudam
+
+Cada história já tem 3 perguntas, que vão continuar no app exatamente como estão. Por isso:
+- Toda informação que responde a uma pergunta continua no texto novo, com as MESMAS palavras da resposta certa.
+- Quando a explicação cita um trecho entre aspas, esse trecho aparece igual no texto novo.
+- As respostas erradas continuam erradas: não acrescente nada que as torne verdadeiras.
+- A pergunta marcada [pista] continua sendo descoberta pelo texto, mas a resposta NÃO fica escrita com todas as letras.
+- Você pode acrescentar detalhes, falas curtas e sentimentos, desde que nada disso contradiga as perguntas.
+
+## Tamanho (depende do nível de cada história, indicado no título dela)
+
+- Nível 1: 3 parágrafo(s), cada um com 2 a 3 frases de até 12 palavras.
+- Nível 2: 3 a 4 parágrafo(s), cada um com 2 a 3 frases de até 15 palavras.
+- Nível 3: 3 a 4 parágrafo(s), cada um com 2 a 4 frases de até 18 palavras.
+
+- Frases simples, em ordem direta, com palavras do dia a dia de uma criança.
+- Nada assustador ou triste demais; final tranquilo.
+- Não use o caractere "|" nem comece linha com "=" dentro do texto.
+
+## Formato da resposta
+
+Responda SOMENTE no formato abaixo, sem texto antes ou depois, sem negrito, sem títulos e sem as perguntas.
+Cada história começa com a linha "= " seguida do código dela; depois, um parágrafo por linha:
+
+= historia-00
+Primeiro parágrafo, com duas ou três frases.
+Segundo parágrafo, com duas ou três frases.
+Terceiro parágrafo, com duas ou três frases.
+
+## As histórias como estão hoje
+
+### historia-41: "A tarde na feira e o caderno de anotações" (nível 2: 3 a 4 parágrafo(s), cada um com 2 a 3 frases de até 15 palavras)
+Texto atual:
+No sábado de manhã, Lucas acordou cedo para ajudar a avó na feira do bairro.
+O sol ainda estava fraco quando eles chegaram e arrumaram as frutas e verduras nas bancas.
+Lucas gostava de observar o movimento: vizinhos conversando, crianças escolhendo mangas e o cheiro de cheiro-verde fresco no ar.
+No meio da manhã, a avó pediu que ele fizesse uma lista do que estava acabando.
+Lucas pegou seu caderno pequeno e anotou tudo com calma, separando o que precisava repor no mesmo dia do que podia esperar até a próxima semana.
+Quando uma cliente perguntou o preço de duas dúzias de bananas, ele fez a conta de cabeça, conferiu na tabela e entregou o troco certo, ganhando um sorriso de agradecimento da avó.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. Quem Lucas foi ajudar na feira? Certa: A avó. Erradas: O pai; O vizinho. (Explicação: O texto diz que Lucas acordou cedo para ajudar a avó na feira.)
+2. O que a avó pediu que Lucas fizesse no meio da manhã? Certa: Uma lista do que estava acabando. Erradas: Um desenho das frutas da banca; A conta de duas dúzias de bananas. (Explicação: A avó pediu que ele fizesse uma lista do que estava acabando.)
+3. [pista] Por que a avó sorriu para Lucas no final? Certa: Porque ele entregou o troco certo. Erradas: Porque ele vendeu todas as mangas; Porque ele se atrasou para a feira. (Explicação: Ele ajudou a cliente e entregou o troco certo, por isso ganhou um sorriso de agradecimento.)
+
+### historia-42: "O pão quentinho da manhã" (nível 3: 3 a 4 parágrafo(s), cada um com 2 a 4 frases de até 18 palavras)
+Texto atual:
+Todo dia antes de a escola abrir, Seu Antônio acende o forno da padaria da esquina.
+O cheiro de pão assando se espalha pela rua e faz muita gente apressar o passo para buscar o café da manhã.
+Rafael costumava passar lá com o pai e ajudava a contar os pãezinhos que saíam da assadeira.
+Certo dia, percebeu que um pacote havia ficado rasgado na ponta e avisou Seu Antônio antes que alguém levasse.
+O padeiro agradeceu com um sorriso e separou o pacote para o lanche da equipe.
+Rafael saiu contente, sentindo que tinha ajudado a evitar desperdício.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. O que Rafael percebeu de errado na padaria? Certa: Que um pacote de pão estava rasgado na ponta.. Erradas: Que o forno estava apagado.; Que a padaria tinha fechado mais cedo.. (Explicação: Rafael notou o pacote rasgado e avisou Seu Antônio para evitar desperdício.)
+2. Quem acende o forno da padaria todo dia? Certa: Seu Antônio. Erradas: Rafael; O pai de Rafael. (Explicação: O texto diz que Seu Antônio acende o forno.)
+3. [pista] Por que Rafael saiu contente da padaria? Certa: Porque ajudou a evitar desperdício. Erradas: Porque ganhou um pacote de pães; Porque o pai comprou um bolo novo. (Explicação: Ele avisou do pacote rasgado e sentiu que ajudou a evitar desperdício.)
+
+### historia-43: "A planta que precisava de sol" (nível 3: 3 a 4 parágrafo(s), cada um com 2 a 4 frases de até 18 palavras)
+Texto atual:
+Tia Lúcia tinha um vaso de manjericão em cima da mesa da cozinha, perto de uma janela pequena.
+Com o passar das semanas, as folhas ficaram mais claras e os ramos começaram a pender para o lado.
+Bia observou a planta e lembrou da aula de Ciências sobre luz e crescimento.
+Ela sugeriu colocar o vaso na varanda durante a manhã, onde batia o sol suave das primeiras horas.
+Depois de alguns dias recebendo luz e água na medida certa, o manjericão recuperou a cor verde-escura e o perfume ficou ainda mais forte.
+Tia Lúcia elogiou a atenção da sobrinha.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. Por que as folhas do manjericão estavam ficando mais claras? Certa: Porque recebiam pouca luz na cozinha. Erradas: Porque recebiam água demais na terra; Porque ficaram cobertas de poeira. (Explicação: O texto mostra que a planta melhorou ao receber o sol da manhã na varanda.)
+2. Onde Bia sugeriu colocar o vaso? Certa: Na varanda, durante a manhã. Erradas: No quarto, durante a noite; Perto da janela da cozinha. (Explicação: Ela sugeriu a varanda, onde batia o sol suave das primeiras horas.)
+3. [pista] O que mostra que o manjericão ficou saudável de novo? Certa: Recuperou a cor verde-escura e o perfume. Erradas: As folhas ficaram amarelas e secas; Ganhou muitas flores e frutos novos. (Explicação: A cor e o perfume voltaram, sinal de que a planta melhorou.)
+
+### historia-44: "O jogo de dominó na varanda" (nível 3: 3 a 4 parágrafo(s), cada um com 2 a 4 frases de até 18 palavras)
+Texto atual:
+No domingo à tarde, o calor diminuiu e o avô de Tiago puxou uma mesinha de madeira para a varanda.
+Ele tirou da caixa uma caixinha antiga de dominó e chamou o neto para uma partida.
+No começo, Tiago jogava sem pensar muito e acabava ficando sem peças que encaixavam nas pontas.
+O avô pediu que ele olhasse com calma os números que já estavam na mesa antes de escolher.
+Na segunda rodada, Tiago contou os pontos com atenção e planejou suas jogadas.
+Mesmo quando perdeu por uma peça, riu junto com o avô e combinou outra partida para a semana seguinte.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. O que ajudou Tiago a jogar melhor na segunda rodada? Certa: Olhar os números e planejar com calma. Erradas: Jogar mais rápido e sem pensar; Pedir ao avô para escolher as peças. (Explicação: O avô orientou Tiago a olhar os números na mesa antes de jogar, e ele planejou melhor.)
+2. Com quem Tiago jogou dominó? Certa: Com o avô. Erradas: Com o pai; Com a professora. (Explicação: O avô de Tiago o chamou para a partida.)
+3. [pista] Como Tiago reagiu ao perder por uma peça? Certa: Riu com o avô e combinou outra partida. Erradas: Ficou bravo e foi embora da varanda; Pediu para o avô jogar sozinho. (Explicação: Ele riu junto com o avô e combinou outra partida.)
+
+### historia-45: "A bicicleta com o pneu murcho" (nível 3: 3 a 4 parágrafo(s), cada um com 2 a 4 frases de até 18 palavras)
+Texto atual:
+Mateus ia pedalar com os amigos no fim da tarde, mas, ao tirar a bicicleta da garagem, percebeu que o pneu de trás estava bem murcho.
+Se saísse daquele jeito, o passeio ia ficar difícil e podia até estragar a câmara de ar.
+Ele pegou a bomba de ar encostada na parede e começou a encher o pneu devagar, conferindo com a mão se estava ficando firme sem ficar duro demais.
+Quando o pneu ficou no ponto certo, Mateus testou o freio e saiu para encontrar a turma.
+Chegou na hora combinada e aproveitou a tarde inteira sem nenhum aperto.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. O que Mateus fez antes de sair para pedalar com os amigos? Certa: Encheu o pneu traseiro com a bomba de ar e testou o freio.. Erradas: Deixou a bicicleta no quintal e foi a pé.; Tirou as duas rodas da bicicleta.. (Explicação: Ele encheu o pneu murcho com a bomba de ar e conferiu o freio antes de sair.)
+2. Qual pneu estava murcho? Certa: O de trás. Erradas: O da frente; Os dois. (Explicação: O texto diz que o pneu de trás estava bem murcho.)
+3. [pista] Por que Mateus conferiu o pneu com a mão? Certa: Para saber se o pneu estava firme. Erradas: Para ver se a bomba funcionava; Para deixar o pneu bem murcho. (Explicação: Ele queria o pneu firme, mas não duro demais.)

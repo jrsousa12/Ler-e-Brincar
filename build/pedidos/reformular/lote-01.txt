@@ -1,0 +1,103 @@
+# ids: historia-01, historia-02, historia-03, historia-04, historia-05
+# Cole no Gemini tudo abaixo desta linha. Salve a resposta como lote-01-resposta.txt nesta pasta.
+
+Você vai REESCREVER 5 histórias curtas de um app de leitura para uma criança de 8 anos
+(2º e 3º ano do Ensino Fundamental, BNCC), em português do Brasil.
+
+Hoje cada história tem só 5 ou 6 frases soltas. Quero cada uma AMPLIADA e organizada em PARÁGRAFOS,
+contando a MESMA história, com os MESMOS personagens, nomes, lugares, objetos e acontecimentos.
+
+## O mais importante: as perguntas não mudam
+
+Cada história já tem 3 perguntas, que vão continuar no app exatamente como estão. Por isso:
+- Toda informação que responde a uma pergunta continua no texto novo, com as MESMAS palavras da resposta certa.
+- Quando a explicação cita um trecho entre aspas, esse trecho aparece igual no texto novo.
+- As respostas erradas continuam erradas: não acrescente nada que as torne verdadeiras.
+- A pergunta marcada [pista] continua sendo descoberta pelo texto, mas a resposta NÃO fica escrita com todas as letras.
+- Você pode acrescentar detalhes, falas curtas e sentimentos, desde que nada disso contradiga as perguntas.
+
+## Tamanho (depende do nível de cada história, indicado no título dela)
+
+- Nível 1: 3 parágrafo(s), cada um com 2 a 3 frases de até 12 palavras.
+- Nível 2: 3 a 4 parágrafo(s), cada um com 2 a 3 frases de até 15 palavras.
+- Nível 3: 3 a 4 parágrafo(s), cada um com 2 a 4 frases de até 18 palavras.
+
+- Frases simples, em ordem direta, com palavras do dia a dia de uma criança.
+- Nada assustador ou triste demais; final tranquilo.
+- Não use o caractere "|" nem comece linha com "=" dentro do texto.
+
+## Formato da resposta
+
+Responda SOMENTE no formato abaixo, sem texto antes ou depois, sem negrito, sem títulos e sem as perguntas.
+Cada história começa com a linha "= " seguida do código dela; depois, um parágrafo por linha:
+
+= historia-00
+Primeiro parágrafo, com duas ou três frases.
+Segundo parágrafo, com duas ou três frases.
+Terceiro parágrafo, com duas ou três frases.
+
+## As histórias como estão hoje
+
+### historia-01: "O gato que perdeu o chapéu" (nível 1: 3 parágrafo(s), cada um com 2 a 3 frases de até 12 palavras)
+Texto atual:
+Era uma vez um gato cinza chamado Tobias.
+Um dia, ele perdeu seu chapéu vermelho.
+Tobias procurou na cozinha, no quintal e embaixo da cama.
+Foi quando viu o chapéu na cabeça do espantalho.
+Tobias subiu no espantalho com cuidado e pegou seu chapéu de volta.
+E voltou para casa feliz, com o chapéu bem firme na cabeça.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. Qual é a cor do chapéu do Tobias? Certa: Vermelho. Erradas: Azul; Verde. (Explicação: O texto diz "seu chapéu vermelho".)
+2. Onde Tobias encontrou o chapéu? Certa: Na cabeça do espantalho. Erradas: Embaixo da cama do quarto; Dentro da gaveta do armário. (Explicação: O texto mostra que ele viu o chapéu no espantalho.)
+3. [pista] Por que Tobias procurou em vários lugares? Certa: Porque havia perdido o chapéu. Erradas: Porque queria brincar; Porque estava com fome. (Explicação: Ele estava procurando o chapéu que tinha perdido.)
+
+### historia-02: "A menina e a estrela" (nível 1: 3 parágrafo(s), cada um com 2 a 3 frases de até 12 palavras)
+Texto atual:
+Lia era uma menina que adorava olhar o céu à noite.
+Uma vez, ela viu uma estrela que parecia piscar só para ela.
+Lia fez um pedido: queria um amigo para brincar.
+No dia seguinte, uma menina nova chegou na escola.
+As duas logo ficaram amigas e brincaram a tarde inteira.
+Lia sorriu, pensando que a estrela tinha escutado seu pedido.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. O que Lia mais gostava de fazer? Certa: Olhar o céu à noite. Erradas: Correr no parque; Desenhar. (Explicação: O texto diz que ela adorava olhar o céu à noite.)
+2. [pista] Por que Lia sorriu no final? Certa: Porque achou que o pedido se realizou. Erradas: Porque ganhou um brinquedo; Porque viu outra estrela. (Explicação: Ela sorriu porque achou que a estrela tinha escutado seu pedido.)
+3. O que Lia pediu à estrela? Certa: Um amigo para brincar. Erradas: Um brinquedo novo; Um caderno. (Explicação: O texto diz "queria um amigo para brincar".)
+
+### historia-03: "A chuva que virou brincadeira no quintal" (nível 2: 3 a 4 parágrafo(s), cada um com 2 a 3 frases de até 15 palavras)
+Texto atual:
+Depois do almoço, o céu escureceu de repente e começou a cair uma chuva fina sobre o quintal.
+Em vez de ficar emburrada por não poder sair para a rua, Marina pegou uma bacia velha, alguns potes de plástico e um pedaço de barbante.
+Ela colocou a bacia no meio do quintal para ver quanto tempo levava para encher e fez barquinhos de papel para testar na água que escorria pelo chão de cimento.
+Quando a chuva acalmou, ela chamou o primo para ajudar a guardar tudo e contou quantos potes tinham ficado cheios.
+No fim da tarde, os dois sentaram na varanda com um lanche quentinho e combinaram de anotar no dia seguinte o que tinham descoberto.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. O que Marina colocou no meio do quintal? Certa: Uma bacia. Erradas: Uma bola; Uma cadeira. (Explicação: Ela colocou a bacia no meio do quintal para ver quanto tempo levava para encher.)
+2. O que Marina fez para testar na água que escorria? Certa: Barquinhos de papel. Erradas: Desenhou no chão; Uma pipa. (Explicação: Ela fez barquinhos de papel para testar na água.)
+3. [pista] Como Marina reagiu à chuva? Certa: Transformou a chuva em brincadeira. Erradas: Ficou emburrada o dia todo; Foi dormir. (Explicação: Em vez de ficar emburrada, ela inventou brincadeiras com a chuva.)
+
+### historia-04: "O passarinho corajoso" (nível 2: 3 a 4 parágrafo(s), cada um com 2 a 3 frases de até 15 palavras)
+Texto atual:
+Tico era um passarinho pequeno, mas muito corajoso.
+Um dia, uma tempestade o surpreendeu longe do ninho.
+Todos os outros pássaros se esconderam.
+Tico voou alto, enfrentando o vento, e encontrou um abrigo seguro.
+Depois da tempestade, Tico guiou os outros pássaros até o abrigo.
+Todos agradeceram ao pequeno herói.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. Como era Tico? Certa: Pequeno e corajoso. Erradas: Grande e forte; Tímido e lento. (Explicação: O texto diz "pequeno, mas muito corajoso".)
+2. O que Tico encontrou durante a tempestade? Certa: Um abrigo seguro. Erradas: Um ninho novo; Um amigo. (Explicação: O texto diz que ele encontrou um abrigo seguro.)
+3. [pista] Por que todos agradeceram a Tico? Certa: Porque ele os guiou até o abrigo. Erradas: Porque ele cantou bonito; Porque ele trouxe comida. (Explicação: Ele guiou os outros pássaros até o abrigo após a tempestade.)
+
+### historia-05: "A horta da vovó" (nível 2: 3 a 4 parágrafo(s), cada um com 2 a 3 frases de até 15 palavras)
+Texto atual:
+Marina adorava passar os sábados na casa da vovó.
+A vovó tinha uma horta com tomates, alfaces e cenouras.
+Um dia, Marina perguntou como as plantas cresciam.
+A vovó explicou que era preciso terra, água e sol.
+Marina plantou uma sementinha e cuidou dela toda semana.
+Depois de um mês, uma pequena cenoura apareceu.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. O que tinha na horta da vovó? Certa: Tomates, alfaces e cenouras. Erradas: Rosas, margaridas e girassóis; Bananas, maçãs e laranjas. (Explicação: O texto lista tomates, alfaces e cenouras.)
+2. O que era preciso para as plantas crescerem? Certa: Terra, água e sol. Erradas: Vento e areia; Só água. (Explicação: A vovó explicou que era preciso terra, água e sol.)
+3. [pista] O que Marina aprendeu com a vovó? Certa: A cuidar de plantas. Erradas: A cozinhar bolos doces; A desenhar com a vovó. (Explicação: Ela aprendeu a cuidar de plantas, plantando e regando.)

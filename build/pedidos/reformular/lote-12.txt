@@ -1,0 +1,104 @@
+# ids: historia-56, historia-57, historia-58, historia-59, historia-60
+# Cole no Gemini tudo abaixo desta linha. Salve a resposta como lote-12-resposta.txt nesta pasta.
+
+Você vai REESCREVER 5 histórias curtas de um app de leitura para uma criança de 8 anos
+(2º e 3º ano do Ensino Fundamental, BNCC), em português do Brasil.
+
+Hoje cada história tem só 5 ou 6 frases soltas. Quero cada uma AMPLIADA e organizada em PARÁGRAFOS,
+contando a MESMA história, com os MESMOS personagens, nomes, lugares, objetos e acontecimentos.
+
+## O mais importante: as perguntas não mudam
+
+Cada história já tem 3 perguntas, que vão continuar no app exatamente como estão. Por isso:
+- Toda informação que responde a uma pergunta continua no texto novo, com as MESMAS palavras da resposta certa.
+- Quando a explicação cita um trecho entre aspas, esse trecho aparece igual no texto novo.
+- As respostas erradas continuam erradas: não acrescente nada que as torne verdadeiras.
+- A pergunta marcada [pista] continua sendo descoberta pelo texto, mas a resposta NÃO fica escrita com todas as letras.
+- Você pode acrescentar detalhes, falas curtas e sentimentos, desde que nada disso contradiga as perguntas.
+
+## Tamanho (depende do nível de cada história, indicado no título dela)
+
+- Nível 1: 3 parágrafo(s), cada um com 2 a 3 frases de até 12 palavras.
+- Nível 2: 3 a 4 parágrafo(s), cada um com 2 a 3 frases de até 15 palavras.
+- Nível 3: 3 a 4 parágrafo(s), cada um com 2 a 4 frases de até 18 palavras.
+
+- Frases simples, em ordem direta, com palavras do dia a dia de uma criança.
+- Nada assustador ou triste demais; final tranquilo.
+- Não use o caractere "|" nem comece linha com "=" dentro do texto.
+
+## Formato da resposta
+
+Responda SOMENTE no formato abaixo, sem texto antes ou depois, sem negrito, sem títulos e sem as perguntas.
+Cada história começa com a linha "= " seguida do código dela; depois, um parágrafo por linha:
+
+= historia-00
+Primeiro parágrafo, com duas ou três frases.
+Segundo parágrafo, com duas ou três frases.
+Terceiro parágrafo, com duas ou três frases.
+
+## As histórias como estão hoje
+
+### historia-56: "A receita do suco natural" (nível 3: 3 a 4 parágrafo(s), cada um com 2 a 4 frases de até 18 palavras)
+Texto atual:
+O dia estava quente e Pedro resolveu preparar um suco de laranja natural para dividir com a família.
+Ele lavou bem as frutas na pia antes de cortar ao meio.
+Com cuidado para não se machucar, espremeu as metades e coou o suco para tirar os bagaços.
+Provou um pouquinho e viu que já estava docinho, sem precisar colocar açúcar.
+Colocou jarras na mesa com copos para todos e serviu bem gelado.
+A família elogiou o capricho de Pedro e aproveitou o refresco.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. Por que Pedro não precisou colocar açúcar no suco de laranja? Certa: Porque provou e viu que o suco já estava docinho.. Erradas: Porque o suco tinha ficado azedo demais.; Porque não havia água na cozinha.. (Explicação: O texto informa que ele provou o suco e percebeu que já estava docinho.)
+2. O que Pedro fez antes de cortar as laranjas? Certa: Lavou bem as frutas na pia. Erradas: Colocou açúcar na jarra; Coou o suco para tirar bagaços. (Explicação: Ele lavou bem as frutas antes de cortar ao meio.)
+3. [pista] Por que Pedro preparou o suco? Certa: Porque fazia calor e queria dividir. Erradas: Porque estava com a garganta doendo; Porque ia vender o suco na rua. (Explicação: O dia estava quente e ele quis dividir o suco com a família.)
+
+### historia-57: "O ensaio da apresentação escolar" (nível 3: 3 a 4 parágrafo(s), cada um com 2 a 4 frases de até 18 palavras)
+Texto atual:
+Faltava uma semana para a apresentação de teatro da escola, e o grupo ainda errava algumas falas na hora de entrar em cena.
+Alguns ficavam nervosos e falavam rápido demais.
+A professora pediu que todos respirassem fundo, falassem mais devagar e ouvissem uns aos outros com atenção.
+Repetiram a cena duas vezes seguidas e o ritmo melhorou bastante.
+Ao final do ensaio, o grupo percebeu que a calma fazia toda a diferença.
+Todos saíram mais confiantes para o dia do espetáculo.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. O que ajudou o grupo a melhorar durante o ensaio de teatro? Certa: Respirar fundo e falar mais devagar. Erradas: Gritar bem alto sem ouvir ninguém; Trocar todas as falas da peça. (Explicação: As orientações da professora para falar devagar e ouvir uns aos outros melhoraram o ensaio.)
+2. Qual era o problema do grupo no começo? Certa: Erravam falas e falavam rápido. Erradas: Ninguém decorou o texto da peça; Faltavam roupas para o teatro. (Explicação: O grupo errava falas e alguns falavam rápido por nervosismo.)
+3. [pista] Como o grupo se sentiu ao final do ensaio? Certa: Mais confiante. Erradas: Mais nervoso; Sem vontade de apresentar. (Explicação: Todos saíram mais confiantes para o espetáculo.)
+
+### historia-58: "A coleta de tampinhas e garrafas" (nível 3: 3 a 4 parágrafo(s), cada um com 2 a 4 frases de até 18 palavras)
+Texto atual:
+Durante o mês, os alunos juntaram tampinhas plásticas e garrafas limpas em uma caixa grande na sala.
+O objetivo era separar o material reciclável em vez de misturar com o lixo comum.
+Toda sexta-feira, dois voluntários contavam o que havia sido arrecadado e separavam as tampinhas por cor.
+Era um momento rápido de organização que envolvia toda a turma.
+Ao fim do mês, a caixa estava cheia e pronta para ser encaminhada à reciclagem.
+A turma comemorou o resultado do trabalho em equipe.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. Qual era o objetivo da caixa de tampinhas e garrafas na sala? Certa: Separar o material para reciclar. Erradas: Guardar brinquedos para dar de presente; Juntar todo o lixo da escola. (Explicação: O primeiro parágrafo explica que o objetivo era separar o material reciclável do lixo comum.)
+2. O que os voluntários faziam toda sexta-feira? Certa: Contavam e separavam as tampinhas. Erradas: Jogavam as tampinhas no lixo; Pintavam as garrafas de azul. (Explicação: Eles contavam o arrecadado e separavam as tampinhas por cor.)
+3. [pista] Por que a turma comemorou no fim do mês? Certa: Porque o trabalho em equipe deu resultado. Erradas: Porque a escola ganhou um prêmio; Porque a caixa ficou vazia e limpa. (Explicação: A caixa ficou cheia, fruto do trabalho em equipe.)
+
+### historia-59: "A carta para o primo distante" (nível 3: 3 a 4 parágrafo(s), cada um com 2 a 4 frases de até 18 palavras)
+Texto atual:
+Cauê queria contar para o primo que mora em outra cidade sobre o campeonato de futebol da escola.
+Em vez de mandar só uma mensagem apressada, decidiu escrever uma carta caprichada.
+Ele contou como foram os treinos, quem marcou o gol da vitória e o que tinha acontecido na comemoração.
+No fim, fez duas perguntas sobre a escola do primo.
+Leu tudo de novo para ver se fazia sentido e guardou num envelope com cuidado.
+Ficou animado imaginando a reação do primo ao ler cada detalhe.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. O que Cauê escreveu no final da carta para o primo? Certa: Duas perguntas sobre a escola do primo.. Erradas: Uma lista de compras do supermercado.; A previsão do tempo do ano inteiro.. (Explicação: O segundo parágrafo diz que no fim ele fez duas perguntas sobre a escola do primo.)
+2. Sobre o que Cauê queria contar ao primo? Certa: O campeonato de futebol da escola. Erradas: Uma viagem de avião; Uma festa de aniversário. (Explicação: Ele queria contar sobre o campeonato de futebol da escola.)
+3. [pista] Por que Cauê leu a carta de novo antes de guardar? Certa: Para ver se fazia sentido. Erradas: Porque não sabia ler; Porque queria rasgar. (Explicação: Ele releu para conferir se a carta fazia sentido.)
+
+### historia-60: "O conserto da lâmpada do corredor" (nível 3: 3 a 4 parágrafo(s), cada um com 2 a 4 frases de até 18 palavras)
+Texto atual:
+A lâmpada do corredor de casa estava piscando há dois dias e deixava a passagem escura à noite.
+O pai avisou que ia trocar a lâmpada assim que desligasse o interruptor geral para ter segurança.
+Larissa ajudou alcançando a lâmpada nova com as duas mãos, segurando pelo vidro com cuidado.
+O pai colocou a peça no lugar e testou depois de religar a energia.
+A luz acendeu firme e clara, iluminando todo o corredor sem piscar.
+Larissa achou bom ver como pequenas tarefas ficam seguras quando feitas com atenção.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. O que o pai de Larissa fez antes de trocar a lâmpada para ter segurança? Certa: Desligou a energia e o interruptor antes de mexer.. Erradas: Subiu numa cadeira com os olhos vendados.; Jogou água na tomada.. (Explicação: O texto destaca que o cuidado com a segurança veio ao desligar antes de trocar.)
+2. Qual era o problema da lâmpada do corredor? Certa: Estava piscando há dois dias. Erradas: Estava quebrada no chão; Estava muito forte. (Explicação: A lâmpada piscava há dois dias e deixava o corredor escuro.)
+3. [pista] O que Larissa percebeu no final? Certa: Que tarefas ficam seguras com atenção. Erradas: Que lâmpadas nunca precisam de troca; Que o corredor ficou mais escuro. (Explicação: Ela achou bom ver como a atenção deixa as tarefas seguras.)

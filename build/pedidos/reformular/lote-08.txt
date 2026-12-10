@@ -1,0 +1,99 @@
+# ids: historia-36, historia-37, historia-38, historia-39, historia-40
+# Cole no Gemini tudo abaixo desta linha. Salve a resposta como lote-08-resposta.txt nesta pasta.
+
+Você vai REESCREVER 5 histórias curtas de um app de leitura para uma criança de 8 anos
+(2º e 3º ano do Ensino Fundamental, BNCC), em português do Brasil.
+
+Hoje cada história tem só 5 ou 6 frases soltas. Quero cada uma AMPLIADA e organizada em PARÁGRAFOS,
+contando a MESMA história, com os MESMOS personagens, nomes, lugares, objetos e acontecimentos.
+
+## O mais importante: as perguntas não mudam
+
+Cada história já tem 3 perguntas, que vão continuar no app exatamente como estão. Por isso:
+- Toda informação que responde a uma pergunta continua no texto novo, com as MESMAS palavras da resposta certa.
+- Quando a explicação cita um trecho entre aspas, esse trecho aparece igual no texto novo.
+- As respostas erradas continuam erradas: não acrescente nada que as torne verdadeiras.
+- A pergunta marcada [pista] continua sendo descoberta pelo texto, mas a resposta NÃO fica escrita com todas as letras.
+- Você pode acrescentar detalhes, falas curtas e sentimentos, desde que nada disso contradiga as perguntas.
+
+## Tamanho (depende do nível de cada história, indicado no título dela)
+
+- Nível 1: 3 parágrafo(s), cada um com 2 a 3 frases de até 12 palavras.
+- Nível 2: 3 a 4 parágrafo(s), cada um com 2 a 3 frases de até 15 palavras.
+- Nível 3: 3 a 4 parágrafo(s), cada um com 2 a 4 frases de até 18 palavras.
+
+- Frases simples, em ordem direta, com palavras do dia a dia de uma criança.
+- Nada assustador ou triste demais; final tranquilo.
+- Não use o caractere "|" nem comece linha com "=" dentro do texto.
+
+## Formato da resposta
+
+Responda SOMENTE no formato abaixo, sem texto antes ou depois, sem negrito, sem títulos e sem as perguntas.
+Cada história começa com a linha "= " seguida do código dela; depois, um parágrafo por linha:
+
+= historia-00
+Primeiro parágrafo, com duas ou três frases.
+Segundo parágrafo, com duas ou três frases.
+Terceiro parágrafo, com duas ou três frases.
+
+## As histórias como estão hoje
+
+### historia-36: "O elefante e o passarinho" (nível 2: 3 a 4 parágrafo(s), cada um com 2 a 3 frases de até 15 palavras)
+Texto atual:
+Um elefante grande andava pela mata.
+Um passarinho fez o ninho na árvore dele.
+O elefante não queria balançar a árvore.
+Por isso, ele ficou parado por muitos dias.
+Quando os filhotes nasceram, o elefante sorriu feliz.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. Onde o passarinho fez o ninho? Certa: Numa árvore. Erradas: Numa pedra; Numa casa. (Explicação: O ninho foi feito na árvore.)
+2. Quanto tempo o elefante ficou parado? Certa: Muitos dias. Erradas: Uma hora; Uma noite. (Explicação: O texto diz que ele ficou parado por muitos dias.)
+3. [pista] O que o elefante sentiu pelo passarinho? Certa: Cuidado e carinho. Erradas: Raiva do passarinho; Medo da mata escura. (Explicação: Ele ficou parado para não derrubar o ninho, por cuidado.)
+
+### historia-37: "O primeiro dia de aula" (nível 1: 3 parágrafo(s), cada um com 2 a 3 frases de até 12 palavras)
+Texto atual:
+Hoje foi o primeiro dia de aula de Rui.
+Ele arrumou a mochila e vestiu o uniforme.
+No portão, a professora Sara esperava a turma.
+Rui ficou um pouco tímido no início.
+Depois, fez um amigo novo e brincou muito.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. Como se chamava a professora? Certa: Sara. Erradas: Ana; Lia. (Explicação: A professora se chamava Sara.)
+2. O que Rui fez depois de ficar tímido? Certa: Fez um amigo novo. Erradas: Voltou para casa; Chorou no portão. (Explicação: Depois, ele fez um amigo novo e brincou muito.)
+3. [pista] Como Rui se sentiu no final do dia? Certa: Alegre. Erradas: Zangado; Cansado de brincar. (Explicação: Ele fez um amigo e brincou muito, então ficou alegre.)
+
+### historia-38: "A borboleta" (nível 2: 3 a 4 parágrafo(s), cada um com 2 a 3 frases de até 15 palavras)
+Texto atual:
+Primeiro, a borboleta era uma lagarta verde.
+Ela comia folhas o dia inteiro.
+Depois, se escondeu num casulo e ficou quietinha.
+Passaram-se os dias, e o casulo se abriu.
+De dentro saiu uma linda borboleta colorida.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. Como era a lagarta no começo? Certa: Verde. Erradas: Azul; Amarela. (Explicação: No começo, ela era uma lagarta verde.)
+2. O que a lagarta comia? Certa: Folhas. Erradas: Flores; Frutas. (Explicação: Ela comia folhas o dia inteiro.)
+3. [pista] O que aconteceu dentro do casulo? Certa: A lagarta virou borboleta. Erradas: A lagarta foi embora; A lagarta ficou pequena. (Explicação: Com o tempo, a lagarta se transformou numa borboleta.)
+
+### historia-39: "A lua e o menino" (nível 1: 3 parágrafo(s), cada um com 2 a 3 frases de até 12 palavras)
+Texto atual:
+À noite, Davi não conseguia dormir.
+Ele olhou pela janela e viu a lua grande.
+A lua brilhava e iluminava o quintal.
+Davi ficou olhando e sentiu calma.
+Logo ele fechou os olhos e dormiu.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. O que Davi viu pela janela? Certa: A lua. Erradas: O sol; Um avião. (Explicação: Ele viu a lua grande.)
+2. O que a lua iluminava? Certa: O quintal. Erradas: A escola; A rua toda. (Explicação: A lua iluminava o quintal.)
+3. [pista] Por que Davi conseguiu dormir? Certa: Porque ficou calmo olhando a lua. Erradas: Porque a mãe cantou uma canção; Porque o dia já tinha amanhecido. (Explicação: Olhar a lua trouxe calma, e ele dormiu.)
+
+### historia-40: "A joaninha perdida" (nível 2: 3 a 4 parágrafo(s), cada um com 2 a 3 frases de até 15 palavras)
+Texto atual:
+Uma joaninha vermelha se perdeu no jardim.
+Ela não achava mais o caminho de casa.
+Uma formiguinha viu a joaninha triste.
+A formiga a levou até a folha onde ela morava.
+A joaninha agradeceu e as duas viraram amigas.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. De que cor era a joaninha? Certa: Vermelha. Erradas: Azul; Preta. (Explicação: O texto diz que a joaninha era vermelha.)
+2. Quem ajudou a joaninha? Certa: Uma formiguinha. Erradas: Uma abelha; Uma borboleta. (Explicação: Uma formiguinha viu a joaninha e a levou para casa.)
+3. [pista] Como a joaninha se sentia antes de ser ajudada? Certa: Triste e perdida. Erradas: Feliz e brincando; Com muito sono. (Explicação: A formiguinha a viu triste porque ela estava perdida.)

@@ -1,0 +1,104 @@
+# ids: historia-51, historia-52, historia-53, historia-54, historia-55
+# Cole no Gemini tudo abaixo desta linha. Salve a resposta como lote-11-resposta.txt nesta pasta.
+
+Você vai REESCREVER 5 histórias curtas de um app de leitura para uma criança de 8 anos
+(2º e 3º ano do Ensino Fundamental, BNCC), em português do Brasil.
+
+Hoje cada história tem só 5 ou 6 frases soltas. Quero cada uma AMPLIADA e organizada em PARÁGRAFOS,
+contando a MESMA história, com os MESMOS personagens, nomes, lugares, objetos e acontecimentos.
+
+## O mais importante: as perguntas não mudam
+
+Cada história já tem 3 perguntas, que vão continuar no app exatamente como estão. Por isso:
+- Toda informação que responde a uma pergunta continua no texto novo, com as MESMAS palavras da resposta certa.
+- Quando a explicação cita um trecho entre aspas, esse trecho aparece igual no texto novo.
+- As respostas erradas continuam erradas: não acrescente nada que as torne verdadeiras.
+- A pergunta marcada [pista] continua sendo descoberta pelo texto, mas a resposta NÃO fica escrita com todas as letras.
+- Você pode acrescentar detalhes, falas curtas e sentimentos, desde que nada disso contradiga as perguntas.
+
+## Tamanho (depende do nível de cada história, indicado no título dela)
+
+- Nível 1: 3 parágrafo(s), cada um com 2 a 3 frases de até 12 palavras.
+- Nível 2: 3 a 4 parágrafo(s), cada um com 2 a 3 frases de até 15 palavras.
+- Nível 3: 3 a 4 parágrafo(s), cada um com 2 a 4 frases de até 18 palavras.
+
+- Frases simples, em ordem direta, com palavras do dia a dia de uma criança.
+- Nada assustador ou triste demais; final tranquilo.
+- Não use o caractere "|" nem comece linha com "=" dentro do texto.
+
+## Formato da resposta
+
+Responda SOMENTE no formato abaixo, sem texto antes ou depois, sem negrito, sem títulos e sem as perguntas.
+Cada história começa com a linha "= " seguida do código dela; depois, um parágrafo por linha:
+
+= historia-00
+Primeiro parágrafo, com duas ou três frases.
+Segundo parágrafo, com duas ou três frases.
+Terceiro parágrafo, com duas ou três frases.
+
+## As histórias como estão hoje
+
+### historia-51: "A tarde sem energia elétrica" (nível 3: 3 a 4 parágrafo(s), cada um com 2 a 4 frases de até 18 palavras)
+Texto atual:
+No meio da tarde, uma ventania derrubou um galho sobre a fiação e a energia elétrica acabou na rua.
+A televisão e o ventilador desligaram na mesma hora, deixando a casa silenciosa.
+Em vez de ficar reclamando, Sofia abriu as janelas para deixar o vento entrar e pegou dois livros de histórias.
+Chamou a irmã mais nova para lerem juntas enquanto havia claridade.
+Quando a luz voltou no fim da tarde, as duas já tinham terminado uma história inteira.
+Sofia percebeu que dava para se divertir mesmo sem telas ligadas.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. O que Sofia fez quando a energia elétrica acabou? Certa: Abriu as janelas e leu com a irmã. Erradas: Ligou o ventilador e a televisão; Saiu para brincar na rua com amigos. (Explicação: Ela abriu as janelas e leu histórias com a irmã enquanto havia claridade.)
+2. O que causou a falta de energia? Certa: Um galho caiu sobre a fiação. Erradas: A conta de luz não foi paga; Um raio caiu perto da casa. (Explicação: O galho caiu sobre a fiação e a energia acabou na rua.)
+3. [pista] O que Sofia percebeu no fim da tarde? Certa: Que dá para se divertir sem telas ligadas. Erradas: Que não existe diversão sem televisão; Que ler é chato. (Explicação: Ela percebeu que dava para se divertir mesmo sem telas.)
+
+### historia-52: "O troco na banca de revistas e jornais" (nível 3: 3 a 4 parágrafo(s), cada um com 2 a 4 frases de até 18 palavras)
+Texto atual:
+Otávio juntou moedas e notas durante duas semanas para comprar um gibi que queria muito ler.
+Chegou à banca com o dinheiro contado na mão e escolheu o exemplar da prateleira.
+O gibi custava quinze reais, e Otávio entregou uma nota de vinte reais ao atendente.
+Enquanto esperava o troco, conferiu mentalmente quanto deveria sobrar.
+Ele recebeu cinco reais de troco, guardou no bolso com cuidado e abriu o gibi logo em seguida.
+Saiu feliz, sabendo que tinha feito a conta direitinho.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. Quanto Otávio recebeu de troco ao pagar R$ 20,00 por um gibi de R$ 15,00? Certa: R$ 5,00.. Erradas: R$ 15,00.; R$ 25,00.. (Explicação: A diferença entre R$ 20,00 e R$ 15,00 é R$ 5,00.)
+2. Quanto tempo Otávio levou juntando dinheiro? Certa: Duas semanas. Erradas: Um dia inteiro; Dois meses. (Explicação: Ele juntou moedas e notas durante duas semanas.)
+3. [pista] Por que Otávio saiu feliz da banca? Certa: Porque comprou o gibi e conferiu o troco. Erradas: Porque ganhou o gibi de presente; Porque o atendente deu desconto. (Explicação: Ele comprou o gibi e sabia que tinha feito a conta direitinho.)
+
+### historia-53: "A pipa presa no galho baixo" (nível 3: 3 a 4 parágrafo(s), cada um com 2 a 4 frases de até 18 palavras)
+Texto atual:
+Durante uma tarde de vento bom, Bruno e o primo empinavam pipa no campo perto de casa.
+A linha escapou de repente e a pipa acabou pousando em um galho baixo de uma árvore.
+Bruno teve vontade de puxar a linha com força para tentar arrancar, mas o primo lembrou que isso podia rasgar o papel.
+Eles decidiram esperar um pouco e olhar com calma.
+Com uma vara comprida e sem pressa, conseguiram soltar a pipa sem estragar nada.
+Enrolaram a linha direitinho e continuaram brincando com segurança.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. Por que o primo pediu para Bruno não puxar a linha com força? Certa: Porque podia rasgar o papel da pipa. Erradas: Porque a pipa era muito pesada; Porque a linha era curta demais. (Explicação: O segundo parágrafo explica que puxar com força podia rasgar o papel da pipa.)
+2. Onde a pipa ficou presa? Certa: Em um galho baixo de uma árvore. Erradas: No telhado da casa do vizinho; Nos fios de luz da praça. (Explicação: A pipa pousou em um galho baixo de uma árvore.)
+3. [pista] O que ajudou a soltar a pipa sem estragar? Certa: Uma vara comprida e calma. Erradas: Um puxão forte na linha; Uma escada bem alta. (Explicação: Eles usaram uma vara comprida, sem pressa.)
+
+### historia-54: "A organização dos livros da estante" (nível 3: 3 a 4 parágrafo(s), cada um com 2 a 4 frases de até 18 palavras)
+Texto atual:
+A estante do quarto de Lorena estava tão cheia que os livros ficavam empilhados de qualquer jeito.
+Na hora de procurar um livro específico, ela demorava bastante e quase sempre bagunçava os outros.
+Numa manhã livre, Lorena tirou todos os livros, limpou a poeira das prateleiras com um pano seco e separou os títulos por assunto.
+Colocou os de histórias de um lado e os de ciências e jogos do outro.
+Quando terminou, ficou fácil achar qualquer livro em poucos segundos.
+Lorena sentiu que o quarto parecia mais organizado e convidativo.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. Como Lorena organizou os livros na estante? Certa: Separou por assunto depois de limpar as prateleiras.. Erradas: Jogou todos dentro de um saco no chão.; Misturou tudo sem limpar.. (Explicação: Ela limpou as prateleiras e separou os livros por assunto.)
+2. Qual era o problema antes da arrumação? Certa: Ela demorava para achar um livro e bagunçava os outros. Erradas: Não havia livros; A estante era pequena demais para um livro. (Explicação: Os livros ficavam empilhados e ela demorava para procurar.)
+3. [pista] Qual foi o resultado da arrumação? Certa: Ficou fácil achar qualquer livro. Erradas: A estante ficou mais bagunçada; Lorena comprou livros novos. (Explicação: Depois de organizar, achar um livro ficou rápido.)
+
+### historia-55: "A visita à horta comunitária" (nível 3: 3 a 4 parágrafo(s), cada um com 2 a 4 frases de até 18 palavras)
+Texto atual:
+Na sexta-feira, a professora levou a turma para conhecer a horta cuidada pelos moradores do bairro.
+Havia canteiros de alface, coentro, pimentão e mudas recém-plantadas.
+O responsável pela horta mostrou como a terra úmida e fofa ajuda as raízes a crescerem bem.
+Os alunos fizeram perguntas e anotaram o que acharam mais interessante no caderno.
+Na volta para a escola, a turma comentou sobre a importância de cuidar dos espaços coletivos.
+Todos voltaram inspirados para cuidar melhor do jardim da escola.
+Perguntas (NÃO MUDAM; o texto novo precisa continuar respondendo):
+1. O que o responsável pela horta mostrou para os alunos? Certa: Como a terra úmida ajuda as raízes. Erradas: Como escolher as sementes de feijão; Como a terra seca ajuda as raízes. (Explicação: O segundo parágrafo destaca a explicação sobre a terra úmida e fofa para as raízes.)
+2. Quem cuidava da horta? Certa: Os moradores do bairro. Erradas: Os alunos da turma; Uma empresa. (Explicação: A horta era cuidada pelos moradores do bairro.)
+3. [pista] O que a visita inspirou os alunos a fazer? Certa: Cuidar melhor do jardim da escola. Erradas: Fechar a horta e esquecer o jardim; Plantar uma horta na casa da professora. (Explicação: Todos voltaram inspirados para cuidar melhor do jardim da escola.)

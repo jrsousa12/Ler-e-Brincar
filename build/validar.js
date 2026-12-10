@@ -39,7 +39,9 @@ function checaQuestao(id, q) {
 
 for (const h of LB.historias) {
   checaId(h, 'historia', 2);
-  if (h.texto.length < 5 || h.texto.length > 6) erro(h.id, h.texto.length + ' parágrafos (5 ou 6)');
+  const nFrases = h.texto.join(' ').split(/(?<=[.!?…]["”]?)\s+/).filter(Boolean).length; // formato antigo: 5-6 frases soltas; novo: parágrafos
+  if (h.texto.length < 3 || h.texto.length > 6) erro(h.id, h.texto.length + ' parágrafos (3 a 6)');
+  if (nFrases < 5 || nFrases > 16) erro(h.id, nFrases + ' frases (5 a 16)');
   if (h.perguntas.length !== 3) erro(h.id, h.perguntas.length + ' perguntas (precisa de 3)');
   h.habilidadesBNCC.forEach(c => BNCC.valido(c, 'lp') || erro(h.id, 'BNCC inválida ' + c));
   if (BNCC.trocarLista(h.habilidadesBNCC).join() !== h.habilidadesBNCC.join()) erro(h.id, 'BNCC não combina (rode node build/bncc.js)');
