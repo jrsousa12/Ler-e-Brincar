@@ -6,18 +6,8 @@ LB.fraseRegras = (function () {
   const embaralhar = lista => LB.rodada.embaralhar(lista);
   const POR_RODADA = 5;
 
-  // [frase, emoji]; o nível sai do número de palavras.
-  const FRASES = [
-    ['O gato dorme.', '🐱'], ['O sol brilha.', '☀️'], ['A bola rola.', '⚽'], ['O bebê chora.', '👶'],
-    ['O cão late.', '🐶'], ['O sapo pula.', '🐸'], ['A chuva cai.', '🌧️'], ['O pato nada.', '🦆'],
-    ['O galo canta.', '🐓'], ['A abelha voa.', '🐝'], ['O trem apita.', '🚂'], ['Que dia bonito!', '🌈'],
-    ['O gato bebe leite.', '🥛'], ['A menina come bolo.', '🍰'], ['Eu gosto de uva.', '🍇'], ['A vaca come capim.', '🐄'],
-    ['O macaco come banana.', '🐒'], ['O passarinho canta alto.', '🐦'], ['O coelho come cenoura.', '🐰'], ['Eu tomo banho quente.', '🛁'],
-    ['O avião voa alto.', '✈️'], ['A girafa é alta.', '🦒'], ['Nós brincamos no parquinho.', '🛝'], ['Você gosta de sorvete?', '🍦'],
-    ['O menino chuta a bola.', '⚽'], ['A menina lê um livro.', '📖'], ['O cachorro corre no parque.', '🐕'], ['Eu escovo os dentes de manhã.', '🪥'],
-    ['A tartaruga anda bem devagar.', '🐢'], ['O peixe nada no rio.', '🐟'], ['O pato toma banho no lago.', '🦆'], ['A vovó faz um bolo gostoso.', '🎂'],
-    ['O bombeiro apaga o fogo.', '🧑‍🚒'], ['A professora escreve na lousa.', '👩‍🏫'], ['O sapo pula na lagoa.', '🐸'], ['Você quer brincar comigo?', '🧸']
-  ].map(([frase, emoji]) => {
+  // [frase, emoji] (conteudo/listas.js; ampliar com build/listas.js); o nível sai do número de palavras.
+  const FRASES = LB.listas.frases.map(([frase, emoji]) => {
     const palavras = frase.split(' ');
     return { frase, emoji, palavras, nivel: palavras.length <= 3 ? 1 : palavras.length === 4 ? 2 : 3 };
   });

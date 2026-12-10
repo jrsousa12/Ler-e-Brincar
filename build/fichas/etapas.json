@@ -70,7 +70,8 @@
     "t_cuidar": "testes/t_cuidar.js",
     "t_album": "testes/t_album.js",
     "t_sequencia": "testes/t_sequencia.js",
-    "t_resumosemana": "testes/t_resumosemana.js"
+    "t_resumosemana": "testes/t_resumosemana.js",
+    "t_listas": "testes/t_listas.js"
   },
   "navegador": [
     "t_avisoerro",
@@ -1110,6 +1111,26 @@
     ],
     "testes/t_reformular.js": [
       "t_reformular"
+    ],
+    "build/listas.js": [
+      "t_listas"
+    ],
+    "build/listas-regras.js": [
+      "t_listas"
+    ],
+    "build/fichas/listas.json": [
+      "t_listas"
+    ],
+    "testes/t_listas.js": [
+      "t_listas"
+    ],
+    "conteudo/listas.js": [
+      "t_listas",
+      "t_rimas",
+      "t_pontuacao",
+      "t_frase",
+      "t_ortografia",
+      "t_offline"
     ]
   }
 }

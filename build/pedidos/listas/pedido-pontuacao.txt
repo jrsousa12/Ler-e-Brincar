@@ -1,0 +1,58 @@
+Você vai criar frases para a brincadeira "Pontuação" de um app para uma criança de 8 anos (BNCC EF02LP09), em português do Brasil.
+A criança lê a frase sem o sinal do fim e escolhe: ponto final (.), ponto de interrogação (?) ou ponto de exclamação (!).
+
+Crie 60 frases: um terço com ponto final (conta algo), um terço com interrogação (pergunta) e um terço com exclamação (emoção: alegria, susto, surpresa, aviso).
+
+## Formato da resposta
+Responda SOMENTE com as linhas, uma frase por linha, sem numerar e sem texto antes ou depois:
+
+O gato dormiu no sofá. | 🐱
+Onde está o meu sapato? | 👟
+Que susto! | 😱
+
+- 1º campo: a frase completa, começando com maiúscula e terminando com UM só sinal (. ? ou !), de 1 a 8 palavras.
+- Nenhum outro ponto, interrogação ou exclamação no meio da frase (vírgula pode).
+- 2º campo: UM emoji que combina com a frase.
+
+## Cuidados
+- Cenas do dia a dia de uma criança: casa, escola, bichos, brincadeiras, comida, família.
+- O sinal certo tem que ser claro só pela frase: pergunta começa com Quem, Onde, Quando, Como, Qual, Quantos, Por que, ou é um pedido de permissão; exclamação tem Que, Oba, Viva, Uau, Cuidado, Ai...
+- Frase que conta algo não pode parecer pergunta nem emoção.
+
+Não repita nem copie estas, que já existem no app:
+O gato dormiu no sofá. | 🐱
+Eu gosto de banana. | 🍌
+A escola fica perto de casa. | 🏫
+Hoje está chovendo. | 🌧️
+Meu irmão tem sete anos. | 👦
+A vovó fez pão. | 🍞
+O cachorro late para o carteiro. | 🐶
+Nós fomos à praia. | 🏖️
+A lua apareceu no céu. | 🌙
+O sorvete é de morango. | 🍦
+Ana desenhou uma flor. | 🌸
+O ônibus chegou atrasado. | 🚌
+Quem comeu o bolo? | 🍰
+Onde está o meu sapato? | 👟
+Que horas são? | 🕐
+Você quer brincar comigo? | 🧸
+Como é o seu nome? | 🙋
+Quando vamos ao parque? | 🌳
+Qual é a sua cor favorita? | 🎨
+Por que o céu é azul? | 🌤️
+Você viu o meu gato? | 🐈
+Quantos anos você tem? | 🎈
+Posso beber água? | 💧
+Onde mora o passarinho? | 🐦
+Que susto! | 😱
+Oba, hoje tem festa! | 🎉
+Cuidado com o fogo! | 🔥
+Que bolo delicioso! | 🎂
+Socorro! | 🆘
+Parabéns pra você! | 🥳
+Uau, que lindo! | 🌈
+Viva, ganhamos o jogo! | 🏆
+Que dia lindo! | ☀️
+Corra, o ônibus vai sair! | 🏃
+Que medo! | 👻
+Ai, que dor! | 🤕

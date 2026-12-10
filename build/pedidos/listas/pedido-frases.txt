@@ -1,0 +1,57 @@
+Você vai criar frases para a brincadeira "Monte a frase" de um app para uma criança de 8 anos (BNCC EF02LP08), em português do Brasil.
+A criança recebe as palavras embaralhadas e monta a frase na ordem certa.
+
+Crie 60 frases: umas 10 de 3 palavras, umas 20 de 4 palavras e umas 30 de 5 a 7 palavras.
+
+## Formato da resposta
+Responda SOMENTE com as linhas, uma frase por linha, sem numerar e sem texto antes ou depois:
+
+O sapo pula. | 🐸
+A menina come bolo. | 🍰
+O cachorro corre no parque. | 🐕
+
+- 1º campo: a frase completa, com maiúscula no começo e um só sinal no fim (. ? ou !), de 2 a 7 palavras.
+- Sem vírgula e sem outro sinal no meio (cada palavra vira uma peça).
+- 2º campo: UM emoji que mostra a cena.
+
+## Cuidados
+- Só UMA ordem certa possível: evite frases em que dá para trocar palavras de lugar e continuar certo.
+- Palavras simples do dia a dia da criança; frases curtas e concretas.
+
+Não repita nem copie estas, que já existem no app:
+O gato dorme. | 🐱
+O sol brilha. | ☀️
+A bola rola. | ⚽
+O bebê chora. | 👶
+O cão late. | 🐶
+O sapo pula. | 🐸
+A chuva cai. | 🌧️
+O pato nada. | 🦆
+O galo canta. | 🐓
+A abelha voa. | 🐝
+O trem apita. | 🚂
+Que dia bonito! | 🌈
+O gato bebe leite. | 🥛
+A menina come bolo. | 🍰
+Eu gosto de uva. | 🍇
+A vaca come capim. | 🐄
+O macaco come banana. | 🐒
+O passarinho canta alto. | 🐦
+O coelho come cenoura. | 🐰
+Eu tomo banho quente. | 🛁
+O avião voa alto. | ✈️
+A girafa é alta. | 🦒
+Nós brincamos no parquinho. | 🛝
+Você gosta de sorvete? | 🍦
+O menino chuta a bola. | ⚽
+A menina lê um livro. | 📖
+O cachorro corre no parque. | 🐕
+Eu escovo os dentes de manhã. | 🪥
+A tartaruga anda bem devagar. | 🐢
+O peixe nada no rio. | 🐟
+O pato toma banho no lago. | 🦆
+A vovó faz um bolo gostoso. | 🎂
+O bombeiro apaga o fogo. | 🧑‍🚒
+A professora escreve na lousa. | 👩‍🏫
+O sapo pula na lagoa. | 🐸
+Você quer brincar comigo? | 🧸

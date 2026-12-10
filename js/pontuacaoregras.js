@@ -13,18 +13,8 @@ LB.pontuacaoRegras = (function () {
     '!': { nome: 'ponto de exclamação', serve: 'O ponto de exclamação mostra emoção: alegria, susto, surpresa ou um aviso.' }
   };
 
-  // [frase com o sinal, emoji]
-  const FRASES = [
-    ['O gato dormiu no sofá.', '🐱'], ['Eu gosto de banana.', '🍌'], ['A escola fica perto de casa.', '🏫'], ['Hoje está chovendo.', '🌧️'],
-    ['Meu irmão tem sete anos.', '👦'], ['A vovó fez pão.', '🍞'], ['O cachorro late para o carteiro.', '🐶'], ['Nós fomos à praia.', '🏖️'],
-    ['A lua apareceu no céu.', '🌙'], ['O sorvete é de morango.', '🍦'], ['Ana desenhou uma flor.', '🌸'], ['O ônibus chegou atrasado.', '🚌'],
-    ['Quem comeu o bolo?', '🍰'], ['Onde está o meu sapato?', '👟'], ['Que horas são?', '🕐'], ['Você quer brincar comigo?', '🧸'],
-    ['Como é o seu nome?', '🙋'], ['Quando vamos ao parque?', '🌳'], ['Qual é a sua cor favorita?', '🎨'], ['Por que o céu é azul?', '🌤️'],
-    ['Você viu o meu gato?', '🐈'], ['Quantos anos você tem?', '🎈'], ['Posso beber água?', '💧'], ['Onde mora o passarinho?', '🐦'],
-    ['Que susto!', '😱'], ['Oba, hoje tem festa!', '🎉'], ['Cuidado com o fogo!', '🔥'], ['Que bolo delicioso!', '🎂'],
-    ['Socorro!', '🆘'], ['Parabéns pra você!', '🥳'], ['Uau, que lindo!', '🌈'], ['Viva, ganhamos o jogo!', '🏆'],
-    ['Que dia lindo!', '☀️'], ['Corra, o ônibus vai sair!', '🏃'], ['Que medo!', '👻'], ['Ai, que dor!', '🤕']
-  ].map(([frase, emoji]) => ({ frase, emoji, texto: frase.slice(0, -1), certa: frase.slice(-1) }));
+  // [frase com o sinal, emoji] (conteudo/listas.js; ampliar com build/listas.js)
+  const FRASES = LB.listas.pontuacao.map(([frase, emoji]) => ({ frase, emoji, texto: frase.slice(0, -1), certa: frase.slice(-1) }));
 
   const OPCOES = { 1: ['.', '?'], 2: ['.', '!'], 3: ['.', '?', '!'] };
 

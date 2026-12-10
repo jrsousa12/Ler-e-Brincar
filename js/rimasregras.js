@@ -6,23 +6,8 @@ LB.rimasRegras = (function () {
   const embaralhar = lista => LB.rodada.embaralhar(lista);
   const POR_RODADA = 5;
 
-  // Grupos de rima: [final que rima, 'PALAVRA emoji', ...]
-  const GRUPOS = [
-    ['ÃO', 'MÃO ✋', 'PÃO 🍞', 'CÃO 🐶', 'LIMÃO 🍋', 'AVIÃO ✈️', 'BALÃO 🎈', 'LEÃO 🦁', 'CORAÇÃO ❤️', 'CAMINHÃO 🚚'],
-    ['ATO', 'GATO 🐱', 'PATO 🦆', 'RATO 🐭', 'SAPATO 👞', 'PRATO 🍽️'],
-    ['ELA', 'PANELA 🍳', 'JANELA 🪟', 'VELA 🕯️', 'ESTRELA ⭐'],
-    ['OLA', 'BOLA ⚽', 'CEBOLA 🧅', 'ESCOLA 🏫'],
-    ['EIJO', 'QUEIJO 🧀', 'BEIJO 💋'],
-    ['ADA', 'FADA 🧚', 'ESCADA 🪜', 'SALADA 🥗', 'ESPADA 🗡️'],
-    ['UA', 'LUA 🌙', 'RUA 🛣️'],
-    ['ELO', 'MARTELO 🔨', 'CAMELO 🐫', 'CABELO 💇', 'CASTELO 🏰'],
-    ['OTA', 'BOTA 👢', 'GOTA 💧'],
-    ['ETA', 'CANETA 🖊️', 'BICICLETA 🚲', 'BORBOLETA 🦋'],
-    ['ETE', 'FOGUETE 🚀', 'SORVETE 🍦', 'PATINETE 🛴', 'CAPACETE ⛑️'],
-    ['ANHA', 'ARANHA 🕷️', 'MONTANHA ⛰️'],
-    ['INO', 'SINO 🔔', 'MENINO 👦'],
-    ['ANGO', 'MORANGO 🍓', 'FRANGO 🍗']
-  ];
+  // Grupos de rima: [final que rima, "PALAVRA emoji", ...] (conteudo/listas.js; ampliar com build/listas.js)
+  const GRUPOS = LB.listas.rimas;
   const PALAVRAS = GRUPOS.flatMap(([final, ...itens]) => itens.map(t => {
     const [palavra, emoji] = t.split(' ');
     return { palavra, emoji, final };

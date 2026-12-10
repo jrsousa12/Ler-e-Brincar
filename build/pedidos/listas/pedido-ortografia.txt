@@ -1,0 +1,90 @@
+Você vai criar palavras para a brincadeira "Escrever certo" de um app para uma criança de 8 anos (BNCC EF02LP04 e EF03LP01), em português do Brasil.
+A criança vê o desenho e a palavra com um pedaço faltando, e escolhe o que completa (por exemplo R ou RR).
+
+Crie 80 palavras, nestas regras:
+- r (R ou RR): umas 10. RR só entre duas vogais (CA[RR]O); R entre vogais é som fraco (PE[R]A); R no começo é forte ([R]ATO).
+- s (S, SS ou Z): umas 10. SS só entre duas vogais (PÁ[SS]ARO); S entre vogais tem som de Z (CA[S]A).
+- m (M ou N): umas 15. M só antes de P e B (TA[M]BOR); N antes das outras letras (PA[N]DA).
+- c (C ou QU): umas 22. QU antes de E e I ([QU]EIJO); C antes de A, O e U ([C]OCO).
+- g (G ou GU): umas 23. GU antes de E e I (FO[GU]ETE); G antes de A, O e U ([G]ATO).
+
+## Formato da resposta
+Responda SOMENTE com as linhas, uma palavra por linha, sem numerar e sem texto antes ou depois:
+
+CA[RR]O | 🚗 | r
+PO[M]BA | 🕊️ | m
+[QU]EIJO | 🧀 | c
+
+- 1º campo: a palavra em MAIÚSCULAS, com o pedaço que falta entre colchetes, UM só par de colchetes.
+- 2º campo: UM emoji que mostra a palavra (a criança precisa reconhecer só pelo desenho).
+- 3º campo: a regra: r, s, m, c ou g.
+
+## Cuidados
+- Substantivos concretos do dia a dia da criança, que dá para mostrar com um emoji.
+- O pedaço entre colchetes é exatamente o que a regra ensina (não ponha outras letras dentro).
+
+Não repita nem copie estas, que já existem no app:
+CA[RR]O | 🚗 | r
+BU[RR]O | 🫏 | r
+GA[RR]AFA | 🍾 | r
+CACHO[RR]O | 🐶 | r
+TE[RR]A | 🌍 | r
+TO[RR]E | 🗼 | r
+A[RR]OZ | 🍚 | r
+SE[RR]OTE | 🪚 | r
+PE[R]A | 🍐 | r
+A[R]ARA | 🦜 | r
+CENOU[R]A | 🥕 | r
+GI[R]AFA | 🦒 | r
+[R]ATO | 🐭 | r
+[R]ELÓGIO | ⌚ | r
+CAMA[R]ÃO | 🦐 | r
+PI[R]ULITO | 🍭 | r
+LA[R]ANJA | 🍊 | r
+BO[R]BOLETA | 🦋 | r
+CA[S]A | 🏠 | s
+RO[S]A | 🌹 | s
+BLU[S]A | 👚 | s
+CAMI[S]A | 👕 | s
+MÚ[S]ICA | 🎵 | s
+PRE[S]ENTE | 🎁 | s
+[S]APO | 🐸 | s
+[S]OL | ☀️ | s
+PÁ[SS]ARO | 🐦 | s
+O[SS]O | 🦴 | s
+MA[SS]A | 🍝 | s
+PÊ[SS]EGO | 🍑 | s
+TO[SS]E | 🤧 | s
+GIRA[SS]OL | 🌻 | s
+A[SS]ENTO | 💺 | s
+BÚ[SS]OLA | 🧭 | s
+TA[M]BOR | 🥁 | m
+PO[M]BA | 🕊️ | m
+LÂ[M]PADA | 💡 | m
+E[M]PADA | 🥟 | m
+CA[M]PAINHA | 🔔 | m
+XA[M]PU | 🧴 | m
+TRO[M]PETE | 🎺 | m
+BO[M]BEIRO | 🧑‍🚒 | m
+PI[N]TO | 🐤 | m
+BA[N]DEIRA | 🚩 | m
+PA[N]DA | 🐼 | m
+SA[N]DÁLIA | 🩴 | m
+DE[N]TE | 🦷 | m
+ELEFA[N]TE | 🐘 | m
+PLA[N]TA | 🌱 | m
+MO[N]TANHA | ⛰️ | m
+[QU]EIJO | 🧀 | c
+MOS[QU]ITO | 🦟 | c
+ES[QU]ILO | 🐿️ | c
+[C]OCO | 🥥 | c
+[C]AMELO | 🐫 | c
+PA[C]OTE | 📦 | c
+FO[GU]ETE | 🚀 | g
+FO[GU]EIRA | 🔥 | g
+[GU]INDASTE | 🏗️ | g
+[GU]ITARRA | 🎸 | g
+[G]ATO | 🐱 | g
+[G]OTA | 💧 | g
+FORMI[G]A | 🐜 | g
+[G]ALO | 🐓 | g

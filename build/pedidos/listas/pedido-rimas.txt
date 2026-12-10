@@ -1,0 +1,36 @@
+Você vai criar palavras que RIMAM para a brincadeira "Caça-rimas" de um app para uma criança de 8 anos (BNCC, 2º e 3º ano), em português do Brasil.
+A criança ouve uma palavra, vê o desenho dela e escolhe, entre 3 ou 4 desenhos, o que rima.
+
+Crie umas 80 palavras novas, em grupos de rima: uns 15 grupos NOVOS (final que ainda não existe) com 3 a 6 palavras cada,
+e o resto aumentando os grupos que já existem (mesmo final).
+
+## Formato da resposta
+Responda SOMENTE com as linhas, um grupo por linha, sem numerar e sem texto antes ou depois:
+
+ÃO | MÃO ✋ | PÃO 🍞 | LEÃO 🦁
+INHO | NINHO 🪺 | VIZINHO 🏘️ | CARRINHO 🚗
+
+- 1º campo: o final que rima, em MAIÚSCULAS (ÃO, ELA, INHO...). Toda palavra do grupo termina exatamente com ele.
+- Depois: cada palavra em MAIÚSCULAS, um espaço e UM emoji que mostra a palavra (a criança precisa reconhecer só pelo desenho).
+- Separe com " | ". Nada de espaço dentro da palavra (nada de palavras compostas com espaço).
+
+## Cuidados
+- Substantivos concretos do dia a dia da criança, que dá para mostrar com um emoji: bichos, comida, objetos, natureza, casa, escola.
+- A mesma palavra não pode aparecer em dois grupos.
+- Rima de verdade no som (não só na escrita).
+
+Não repita nem copie estas, que já existem no app:
+ÃO | MÃO ✋ | PÃO 🍞 | CÃO 🐶 | LIMÃO 🍋 | AVIÃO ✈️ | BALÃO 🎈 | LEÃO 🦁 | CORAÇÃO ❤️ | CAMINHÃO 🚚
+ATO | GATO 🐱 | PATO 🦆 | RATO 🐭 | SAPATO 👞 | PRATO 🍽️
+ELA | PANELA 🍳 | JANELA 🪟 | VELA 🕯️ | ESTRELA ⭐
+OLA | BOLA ⚽ | CEBOLA 🧅 | ESCOLA 🏫
+EIJO | QUEIJO 🧀 | BEIJO 💋
+ADA | FADA 🧚 | ESCADA 🪜 | SALADA 🥗 | ESPADA 🗡️
+UA | LUA 🌙 | RUA 🛣️
+ELO | MARTELO 🔨 | CAMELO 🐫 | CABELO 💇 | CASTELO 🏰
+OTA | BOTA 👢 | GOTA 💧
+ETA | CANETA 🖊️ | BICICLETA 🚲 | BORBOLETA 🦋
+ETE | FOGUETE 🚀 | SORVETE 🍦 | PATINETE 🛴 | CAPACETE ⛑️
+ANHA | ARANHA 🕷️ | MONTANHA ⛰️
+INO | SINO 🔔 | MENINO 👦
+ANGO | MORANGO 🍓 | FRANGO 🍗
