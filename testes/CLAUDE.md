@@ -32,3 +32,4 @@
 - `node testes/t_cuidar.js` (Cuidar da capivara: itens liberados por estrelas sem gastar, vestir/tirar, fruta que a capivara come, roupa no Início e no progresso; regras em `js/cuidar.js`)
 - `node testes/t_album.js` (Álbum de figurinhas: uma por habilidade com atividades; ganha no nível mais alto com 4 de 5 de primeira; fica colada mesmo se o nível cair; festa "Figurinha nova!" sem festa atrasada para quem atualizou; regras em `js/album.js`)
 - `node testes/t_sequencia.js` (Sequência de dias no Início: últimos 7 dias até hoje, recorde que nunca se perde, frases sem castigo; regras em `js/sequencia.js`)
+- `node testes/t_resumosemana.js` (Resumo da semana do responsável: últimos 7 dias, só a 1ª tentativa, acertou mais ≥70% e trava <60% com 3 perguntas ou mais, brincadeiras, missões, texto para copiar; contas em `js/resumosemana.js`)

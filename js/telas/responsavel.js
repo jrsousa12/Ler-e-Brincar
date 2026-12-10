@@ -71,10 +71,18 @@ LB.usarResponsavel = function (ctx) {
   });
 
   const noCaderno = computed(() => LB.caderno.total(ctx.caderno.value));
+  // Resumo dos últimos 7 dias (contas em js/resumosemana.js); "Copiar" leva o texto para mandar por mensagem
+  const resumoSemana = computed(() => LB.resumoSemana.calcular(registros.value, new Date(), ctx.diasMissao.value, noCaderno.value));
+  const resumoCopiado = ref(false);
+  async function copiarResumo() {
+    try { await navigator.clipboard.writeText(resumoSemana.value.texto); resumoCopiado.value = true; }
+    catch (e) { resumoCopiado.value = false; window.prompt('Copie o resumo:', resumoSemana.value.texto); }
+    setTimeout(() => { resumoCopiado.value = false; }, 2500);
+  }
   const niveis = computed(() => LB.nivel.painel(ctx.caderno.value && ctx.caderno.value.niv)); // js/nivel.js
 
   return {
-    registros, evolucao, noCaderno, niveis, porMateria, ondeErrou, feitosPorArea, desenhoParaImprimir,
+    registros, evolucao, noCaderno, resumoSemana, resumoCopiado, copiarResumo, niveis, porMateria, ondeErrou, feitosPorArea, desenhoParaImprimir,
     imprimirAtividades, imprimirDesenho
   };
 };

@@ -4,6 +4,36 @@ LB.moldes.responsavel = `
     <div v-if="tela === 'responsavel'">
       <button class="btn-voltar sobrio" @click="irPara('home')">← Sair da área dos adultos</button>
 
+      <div class="card sem-clique card-semana">
+        <div class="card-titulo">🗓️ Resumo da semana <small class="card-meta">({{ resumoSemana.periodo }})</small></div>
+        <p class="semana-frase">{{ resumoSemana.frase }}</p>
+        <template v-if="resumoSemana.dias">
+          <p class="card-meta" v-if="resumoSemana.brincadeiras.length">🎮 Brincadeiras: {{ resumoSemana.brincadeiras.join(', ') }}</p>
+          <div class="semana-bloco">
+            <strong>📚 O que praticou</strong>
+            <div class="linha-resumo" v-for="h in resumoSemana.praticou" :key="'p' + h.habilidade">
+              <span>{{ h.nome }}</span><span>{{ h.perguntas }} pergunta(s)</span></div>
+          </div>
+          <div class="semana-bloco">
+            <strong>✅ Onde acertou mais</strong>
+            <p class="card-meta" v-if="!resumoSemana.melhores.length">Ainda nenhuma habilidade com 70% ou mais (e {{ resumoSemana.MIN }} perguntas).</p>
+            <div class="linha-resumo" v-for="h in resumoSemana.melhores" :key="'m' + h.habilidade">
+              <span>{{ h.nome }}</span><span>{{ h.taxa }}% de {{ h.perguntas }}</span></div>
+          </div>
+          <div class="semana-bloco">
+            <strong>⚠️ Onde trava</strong>
+            <p class="card-meta" v-if="!resumoSemana.trava.length">Nenhuma habilidade abaixo de 60% esta semana. 🎉</p>
+            <div class="linha-resumo" v-for="h in resumoSemana.trava" :key="'t' + h.habilidade">
+              <span>{{ h.nome }}</span><span>{{ h.taxa }}% de {{ h.perguntas }}</span></div>
+            <p class="card-meta" v-if="resumoSemana.noCaderno">🔁 {{ resumoSemana.noCaderno }} pergunta(s) no caderno de revisão.</p>
+          </div>
+        </template>
+        <div class="linha-botoes">
+          <button class="btn-secundario" @click="copiarResumo">{{ resumoCopiado ? '✓ Copiado!' : '📋 Copiar resumo' }}</button>
+        </div>
+        <p class="card-meta">Conta só a 1ª tentativa de cada pergunta; habilidade com menos de {{ resumoSemana.MIN }} perguntas fica de fora do acerto.</p>
+      </div>
+
       <div class="card sem-clique">
         <div class="card-titulo">📊 Progresso</div>
         <p class="card-meta">⭐ {{ estrelas }} estrelas · 🚀 {{ missoesFeitas }} missões · 🔥 {{ diasSeguidos }} dias seguidos</p>

@@ -19,7 +19,6 @@ Decisões: menu **por matéria**; estilo **o atual, mais caprichado**; expansão
 Regra: uma etapa por conversa, na ordem; cada brincadeira nasce pelo `build/nova-brincadeira.js` (kit de rodada, `niveis`, `LB.materiaDe`, teste próprio). Modelo: Sonnet, salvo onde diz Opus.
 - **Motivação**: etapas 9 a 12 feitas (ver `HISTORICO.md`).
 - **Para o responsável**:
-  13. Resumo da semana: o que praticou, onde acertou mais, onde trava (reusa `js/evolucao.js` e o caderno).
   14. Escolher o foco: o responsável marca uma habilidade e a missão do dia dá prioridade a ela (`js/missao.js` + `js/caderno.js`).
 
 ### Depois (ideias, não aprovadas)

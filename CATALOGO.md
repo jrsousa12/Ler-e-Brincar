@@ -225,6 +225,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/relogiodesenho.js` | 23 | Desenho do relógio de ponteiros (SVG feito pelo código, sem imagem): LB.relogioDesenho(h, m, tamanho). |
 | `js/relogioregras.js` | 73 | Regras da brincadeira "Que horas são?": sorteia os desafios e calcula o certo. Sem tela: só contas (testadas em testes/t_relogio.js). |
 | `js/respostas.js` | 22 | Regra única de "resposta certa", usada pelo app e pelo validador (build/validar.js). |
+| `js/resumosemana.js` | 69 | Resumo da semana para o responsável (Fase 14, etapa 13): só contas, sem tela. |
 | `js/retaregras.js` | 68 | Regras da brincadeira "Reta numérica" (EF02MA05): antes e depois, e pulos para frente (somar) e para trás (subtrair). |
 | `js/rimasregras.js` | 56 | Regras da brincadeira "Caça-rimas" (EF12LP07): ouve uma palavra e acha, entre as figuras, a que rima com ela. |
 | `js/rodada.js` | 120 | Kit de rodada: a parte que toda brincadeira repete (sortear os desafios, "1 de 5", errar e tentar de novo, |
@@ -262,7 +263,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/telas/pontuacao.js` | 16 | Brincadeira "Pontuação" (regras em js/pontuacaoregras.js; vai e vem da rodada no kit js/rodada.js). |
 | `js/telas/regua.js` | 14 | Brincadeira "Régua" (regras em js/reguaregras.js, desenho em js/reguadesenho.js; vai e vem da rodada no kit js/rodada.js). |
 | `js/telas/relogio.js` | 14 | Brincadeira "Que horas são?" (regras em js/relogioregras.js, desenho em js/relogiodesenho.js; vai e vem da rodada no kit js/rodada.js). |
-| `js/telas/responsavel.js` | 80 | Área do responsável: progresso, onde errou mais (por habilidade da BNCC) e impressão. |
+| `js/telas/responsavel.js` | 88 | Área do responsável: progresso, onde errou mais (por habilidade da BNCC) e impressão. |
 | `js/telas/reta.js` | 29 | Brincadeira "Reta numérica" (regras em js/retaregras.js; vai e vem da rodada no kit js/rodada.js). |
 | `js/telas/rimas.js` | 17 | Brincadeira "Caça-rimas" (regras em js/rimasregras.js; vai e vem da rodada no kit js/rodada.js). |
 | `js/telas/selonovo.js` | 51 | Selo novo: quando um selo é ganho, mostra uma janela de festa (molde js/moldes/selonovo.js). |
@@ -304,7 +305,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/moldes/portao.js` | 16 | Molde (HTML do Vue): Trava dos adultos — uma conta de multiplicar. |
 | `js/moldes/regua.js` | 29 | Molde (HTML do Vue): Brincadeira "Régua". Criado por build/nova-brincadeira.js. |
 | `js/moldes/relogio.js` | 38 | Molde (HTML do Vue): Brincadeira "Que horas são?" (ponteiros, digital e quanto tempo passou). |
-| `js/moldes/responsavel.js` | 84 | Molde (HTML do Vue): Área do responsável — progresso, onde errou mais e impressão. |
+| `js/moldes/responsavel.js` | 114 | Molde (HTML do Vue): Área do responsável — progresso, onde errou mais e impressão. |
 | `js/moldes/reta.js` | 38 | Molde (HTML do Vue): Brincadeira "Reta numérica" (tocar no ponto da reta; arcos dos pulos no acerto). |
 | `js/moldes/rimas.js` | 31 | Molde (HTML do Vue): Brincadeira "Caça-rimas" (achar a figura que rima com a palavra). |
 | `js/moldes/selonovo.js` | 16 | Molde (HTML do Vue): janela de festa do selo novo (js/telas/selonovo.js). |
@@ -415,6 +416,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_pontuacao.js` | 58 | Teste guardado: brincadeira "Pontuação" (js/pontuacaoregras.js = contas; js/telas/pontuacao.js = tela). |
 | `testes/t_regua.js` | 74 | Teste guardado: brincadeira "Régua" (js/reguaregras.js = contas; js/telas/regua.js = tela). |
 | `testes/t_relogio.js` | 74 | Teste guardado: brincadeira "Que horas são?" (js/relogioregras.js = contas; js/telas/relogio.js = tela). |
+| `testes/t_resumosemana.js` | 63 | Teste guardado: Resumo da semana do responsável (Fase 14, etapa 13). Contas em js/resumosemana.js. |
 | `testes/t_reta.js` | 77 | Teste guardado: brincadeira "Reta numérica" (js/retaregras.js = contas; js/telas/reta.js = tela). |
 | `testes/t_rimas.js` | 61 | Teste guardado: brincadeira "Caça-rimas" (js/rimasregras.js = contas; js/telas/rimas.js = tela). |
 | `testes/t_rodada.js` | 105 | Teste guardado: kit de rodada (js/rodada.js), sem navegador. Uso: node testes/t_rodada.js |

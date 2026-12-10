@@ -68,7 +68,8 @@
     "t_jornada": "testes/t_jornada.js",
     "t_cuidar": "testes/t_cuidar.js",
     "t_album": "testes/t_album.js",
-    "t_sequencia": "testes/t_sequencia.js"
+    "t_sequencia": "testes/t_sequencia.js",
+    "t_resumosemana": "testes/t_resumosemana.js"
   },
   "navegador": [
     "t_avisoerro",
@@ -103,7 +104,8 @@
     "t_jornada",
     "t_cuidar",
     "t_album",
-    "t_sequencia"
+    "t_sequencia",
+    "t_resumosemana"
   ],
   "limite_linhas": 300,
   "mapa": {
@@ -865,7 +867,8 @@
       "t_pacote",
       "t_ampliar",
       "t_exportar_clau",
-      "t_album"
+      "t_album",
+      "t_resumosemana"
     ],
     "testes/t_nivel.js": [
       "t_nivel"
@@ -1070,6 +1073,24 @@
     ],
     "css/telas/inicio.css": [
       "t_sequencia"
+    ],
+    "js/resumosemana.js": [
+      "t_resumosemana"
+    ],
+    "testes/t_resumosemana.js": [
+      "t_resumosemana"
+    ],
+    "js/telas/responsavel.js": [
+      "t_resumosemana"
+    ],
+    "js/moldes/responsavel.js": [
+      "t_resumosemana"
+    ],
+    "css/telas/responsavel.css": [
+      "t_resumosemana"
+    ],
+    "js/tentativas.js": [
+      "t_resumosemana"
     ]
   }
 }
