@@ -12,9 +12,9 @@ const { novaPagina, abrirApp } = require('./_navegador');
   // CONTAS: 300 rodadas sorteadas, todas coerentes
   const defeitos = await p.evaluate(() => {
     const R = LB.douradoRegras, d = [];
-    const faixa = { 1: [11, 49], 2: [111, 399], 3: [101, 990] };
+    const faixa = { 1: [11, 49], 2: [111, 399], 3: [101, 990], 4: [400, 999] };
     for (let i = 0; i < 300; i++) {
-      const r = R.sortearRodada(i % 2 ? [3, 3, 3, 3, 3] : undefined);
+      const r = R.sortearRodada([undefined, [3, 3, 3, 3, 3], [4, 4, 4, 4, 4]][i % 3]);
       if (r.length !== 5) d.push('rodada sem 5 desafios');
       if (new Set(r.map(x => x.numero)).size !== 5) d.push('número repetido');
       r.forEach(x => {
@@ -29,7 +29,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
           if (!Array.isArray(x.opcoes) || new Set(x.opcoes).size !== 3 || !x.opcoes.includes(x.certa)) d.push('opções ruins ' + x.opcoes);
         }
       });
-      if (i % 2 && !r.some(x => x.tipo === 'ler')) d.push('nível 3 sem ler');
+      if (i % 3 && !r.some(x => x.tipo === 'ler')) d.push('níveis 3 e 4 sem ler');
     }
     // Troca 10 por 1, dica e decomposição
     const j = R.juntar({ c: 0, d: 9, u: 10 });

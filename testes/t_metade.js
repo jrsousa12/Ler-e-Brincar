@@ -13,9 +13,9 @@ const { novaPagina, abrirApp } = require('./_navegador');
   const defeitos = await p.evaluate(() => {
     const R = LB.metadeRegras, d = [];
     for (let i = 0; i < 300; i++) {
-      const r = R.sortearRodada([undefined, [1, 1, 1, 1, 1], [2, 2, 2, 2, 2], [3, 3, 3, 3, 3]][i % 4]);
+      const r = R.sortearRodada([undefined, [1, 1, 1, 1, 1], [2, 2, 2, 2, 2], [3, 3, 3, 3, 3], [4, 4, 4, 4, 4]][i % 5]);
       if (r.length !== 5) d.push('rodada sem 5 desafios');
-      if (i % 4 === 1 && new Set(r.map(x => x.tipo)).size < 2) d.push('nível 1 sem revezar tipos');
+      if (i % 5 === 1 && new Set(r.map(x => x.tipo)).size < 2) d.push('nível 1 sem revezar tipos');
       r.forEach(x => {
         if (!R.NIVEIS[x.nivel].divisores.includes(x.divisor)) d.push('divisor fora do nível ' + x.nivel + ': ' + x.divisor);
         if (typeof x.enunciado !== 'string' || typeof x.fala !== 'string' || typeof x.final !== 'string') d.push('sem enunciado, fala ou final');
@@ -26,6 +26,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
           if (certas.length !== 1 || certas[0] !== x.certa) d.push('iguais: certa não é a única com ' + x.divisor + ' partes iguais');
           x.opcoes.forEach(o => { if (o !== x.certa && !x.explica[o]) d.push('iguais sem explicação do erro'); });
         }
+        if (x.nivel === 4 && x.tipo === 'dividir' && (x.cada < 5 || x.cada > 8)) d.push('nível 4: cada um ganha 5 a 8');
         if (x.tipo === 'dividir' && (x.cada * x.divisor !== x.total || x.certa !== x.cada || x.opcoes.length !== 3)) d.push('dividir errado ' + x.total + '/' + x.divisor);
         if (x.tipo === 'parte') {
           if (x.nivel === 1) d.push('parte no nível 1');

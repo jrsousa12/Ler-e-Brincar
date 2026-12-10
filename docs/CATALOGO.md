@@ -194,21 +194,21 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/capivara.js` | 98 | Capivara em SVG feita pelo código, 320×320, em 3 humores: 'normal', 'feliz', 'festa' (usada por js/mascote.js). |
 | `js/cuidar.js` | 50 | Cuidar da capivara (Fase 14, etapa 10): regras puras, sem tela. |
 | `js/ditadoregras.js` | 31 | Regras da brincadeira "Ditado": sorteia as palavras e monta o teclado de letras. Sem tela (testado em testes/t_ditado.js). |
-| `js/douradoregras.js` | 94 | Regras da brincadeira "Material dourado" (EF02MA04): montar o número com placas (100), barras (10) e cubinhos (1), |
+| `js/douradoregras.js` | 95 | Regras da brincadeira "Material dourado" (EF02MA04): montar o número com placas (100), barras (10) e cubinhos (1), |
 | `js/evolucao.js` | 77 | Evolução no tempo: só contas, a partir das respostas guardadas (js/tentativas.js). |
 | `js/festa.js` | 95 | Festa do acerto (confete + som) e incentivo no erro. Som feito pelo próprio app, sem arquivos. |
 | `js/formasdesenho.js` | 14 | Desenho de uma forma (SVG feito pelo código, sem imagem): LB.formasDesenho({ forma, cor, tam, giro }). |
 | `js/formasregras.js` | 66 | Regras da brincadeira "Formas": sorteia os desafios e calcula o certo. Sem tela: só contas (testadas em testes/t_formas.js). |
 | `js/fraseregras.js` | 48 | Regras da brincadeira "Monte a frase" (EF02LP08): palavras soltas e embaralhadas; tocar na ordem certa para formar |
 | `js/graficodesenho.js` | 15 | Desenho do gráfico de barras (HTML feito pelo código, sem imagem): LB.graficoDesenho({ titulo, barras: [{ e, nome, valor, cor }] }). |
-| `js/graficoregras.js` | 79 | Regras da brincadeira "Gráfico de barras" (EF02MA22): monta gráficos de figuras e calcula o certo. Sem tela: só contas (testadas em testes/t_grafico.js). |
+| `js/graficoregras.js` | 91 | Regras da brincadeira "Gráfico de barras" (EF02MA22): monta gráficos de figuras e calcula o certo. Sem tela: só contas (testadas em testes/t_grafico.js). |
 | `js/impressao.js` | 36 | Monta folhas para imprimir (desenho ou lista de atividades) em #print-container. |
 | `js/jornada.js` | 52 | Mapa da jornada (Fase 14, etapa 9): regras puras, sem tela. |
 | `js/letrafaltaregras.js` | 37 | Regras da brincadeira "Letra que falta": figura + palavra com um buraco; escolher entre 3 letras. Sem tela (testado em testes/t_letrafalta.js). |
 | `js/mascote.js` | 16 | Mascote: capivara em 3 humores, desenhada em SVG pelo código (js/capivara*.js, carregados antes). |
 | `js/mercadoregras.js` | 91 | Regras do "Mercadinho": sorteia a compra e calcula o certo. Sem tela: só contas (testadas em testes/t_mercado.js). |
 | `js/metadedesenho.js` | 40 | Desenho da brincadeira "Metade e terço": pizza (círculo em fatias) ou chocolate (barra em pedaços), em SVG. |
-| `js/metaderegras.js` | 92 | Regras da brincadeira "Metade e terço" (EF03MA09): partes iguais, metade, terça e quarta parte. Sem tela: testado em testes/t_metade.js. |
+| `js/metaderegras.js` | 93 | Regras da brincadeira "Metade e terço" (EF03MA09): partes iguais, metade, terça e quarta parte. Sem tela: testado em testes/t_metade.js. |
 | `js/missao.js` | 153 | Missão do dia: 1 história + 3 de Português + 3 de Matemática + 1 desenho, em sequência. |
 | `js/nivel.js` | 73 | Nível que se ajusta sozinho (Fase 13): um nível por habilidade da BNCC. |
 | `js/nomeshab.js` | 21 | Nome curto de cada habilidade da BNCC, para a criança e para o adulto (texto oficial em build/fichas/bncc.json). |
@@ -216,7 +216,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/ordemregras.js` | 29 | Regras da brincadeira "Ordem dos Fatos": sorteia as sequências e monta as perguntas. Sem tela (testado em testes/t_ordem.js). |
 | `js/ortografiaregras.js` | 60 | Regras da brincadeira "Escrever certo" (EF03LP01): figura + palavra com um buraco; escolher a grafia certa |
 | `js/pacoteregras.js` | 89 | Regras da brincadeira "Pacotes de contas": monta pacotes com as questões do banco (conteudo/mat.js). |
-| `js/parimparregras.js` | 61 | Regras da brincadeira "Par ou ímpar" (EF03MA01): formar pares e ver se sobra um. Sem tela: testado em testes/t_parimpar.js. |
+| `js/parimparregras.js` | 62 | Regras da brincadeira "Par ou ímpar" (EF03MA01): formar pares e ver se sobra um. Sem tela: testado em testes/t_parimpar.js. |
 | `js/pergunta.js` | 45 | Regra de responder (histórias e atividades): acertou → festa; errou → incentivo e nova |
 | `js/pontuacaoregras.js` | 48 | Regras da brincadeira "Pontuação" (EF02LP09): frase sem o sinal do fim; ouvir (a voz lê com a entonação) e escolher . ? ou ! |
 | `js/registrar-sw.js` | 23 | Liga o modo sem internet (só em https ou localhost; em arquivo aberto direto, ignora). |
@@ -226,7 +226,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/relogioregras.js` | 73 | Regras da brincadeira "Que horas são?": sorteia os desafios e calcula o certo. Sem tela: só contas (testadas em testes/t_relogio.js). |
 | `js/respostas.js` | 22 | Regra única de "resposta certa", usada pelo app e pelo validador (build/validar.js). |
 | `js/resumosemana.js` | 69 | Resumo da semana para o responsável (Fase 14, etapa 13): só contas, sem tela. |
-| `js/retaregras.js` | 68 | Regras da brincadeira "Reta numérica" (EF02MA05): antes e depois, e pulos para frente (somar) e para trás (subtrair). |
+| `js/retaregras.js` | 70 | Regras da brincadeira "Reta numérica" (EF02MA05): antes e depois, e pulos para frente (somar) e para trás (subtrair). |
 | `js/rimasregras.js` | 56 | Regras da brincadeira "Caça-rimas" (EF12LP07): ouve uma palavra e acha, entre as figuras, a que rima com ela. |
 | `js/rodada.js` | 120 | Kit de rodada: a parte que toda brincadeira repete (sortear os desafios, "1 de 5", errar e tentar de novo, |
 | `js/rolagem.js` | 40 | Rolagem automática: quando aparece a resposta ("Muito bem!", "Tente de novo") e o botão de seguir, |
@@ -400,14 +400,14 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_gerar_mat.js` | 59 | Teste guardado: gerador de Matemática (build/gerar-mat.js). Uso: node testes/t_gerar_mat.js |
 | `testes/t_gerar_ordem.js` | 32 | Teste guardado: gerador da Ordem dos Fatos (build/gerar-ordem.js). Uso: node testes/t_gerar_ordem.js |
 | `testes/t_gerar_silabas.js` | 47 | Teste guardado: gerador da brincadeira "Monte a Palavra" (build/gerar-silabas.js). Uso: node testes/t_gerar_silabas.js |
-| `testes/t_grafico.js` | 82 | Teste guardado: brincadeira "Gráfico de barras" (js/graficoregras.js = contas; js/telas/grafico.js = tela). |
+| `testes/t_grafico.js` | 83 | Teste guardado: brincadeira "Gráfico de barras" (js/graficoregras.js = contas; js/telas/grafico.js = tela). |
 | `testes/t_importar_mat.js` | 69 | Teste guardado: importador de Matemática (build/importar-mat.js). Uso: node testes/t_importar_mat.js |
 | `testes/t_item.js` | 62 | Teste guardado: motor de item único (build/item.js). Uso: node testes/t_item.js |
 | `testes/t_jornada.js` | 74 | Teste guardado: Mapa da jornada (Fase 14, etapa 9). Regras em js/jornada.js, tela js/telas/jornada.js. |
 | `testes/t_letrafalta.js` | 67 | Teste guardado: brincadeira "Letra que falta" (js/letrafaltaregras.js = regras; js/telas/letrafalta.js = tela). |
 | `testes/t_materias.js` | 87 | Teste guardado: mapa por matéria (Etapa B, 27/11): Início · Português · Matemática · Prêmios. |
 | `testes/t_mercado.js` | 119 | Teste guardado: brincadeira "Mercadinho" (js/mercadoregras.js = contas; js/telas/mercado.js = tela). |
-| `testes/t_metade.js` | 89 | Teste guardado: brincadeira "Metade e terço" (js/metaderegras.js = contas; js/metadedesenho.js = SVG; js/telas/metade.js = tela). |
+| `testes/t_metade.js` | 90 | Teste guardado: brincadeira "Metade e terço" (js/metaderegras.js = contas; js/metadedesenho.js = SVG; js/telas/metade.js = tela). |
 | `testes/t_nivel.js` | 69 | Teste guardado: nível que se ajusta sozinho por habilidade (js/nivel.js), ligado ao caderno e à missão. |
 | `testes/t_nova_brincadeira.js` | 67 | Teste guardado: motor build/nova-brincadeira.js. Trabalha numa cópia temporária do projeto (a pasta real não muda). |
 | `testes/t_offline.js` | 44 | Teste guardado: modo sem internet. Confere a lista do sw.js, o manifesto e abre o app offline. |
@@ -422,7 +422,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_regua.js` | 74 | Teste guardado: brincadeira "Régua" (js/reguaregras.js = contas; js/telas/regua.js = tela). |
 | `testes/t_relogio.js` | 74 | Teste guardado: brincadeira "Que horas são?" (js/relogioregras.js = contas; js/telas/relogio.js = tela). |
 | `testes/t_resumosemana.js` | 71 | Teste guardado: Resumo da semana do responsável (Fase 14, etapa 13). Contas em js/resumosemana.js. |
-| `testes/t_reta.js` | 77 | Teste guardado: brincadeira "Reta numérica" (js/retaregras.js = contas; js/telas/reta.js = tela). |
+| `testes/t_reta.js` | 78 | Teste guardado: brincadeira "Reta numérica" (js/retaregras.js = contas; js/telas/reta.js = tela). |
 | `testes/t_rimas.js` | 61 | Teste guardado: brincadeira "Caça-rimas" (js/rimasregras.js = contas; js/telas/rimas.js = tela). |
 | `testes/t_rodada.js` | 105 | Teste guardado: kit de rodada (js/rodada.js), sem navegador. Uso: node testes/t_rodada.js |
 | `testes/t_rolagem.js` | 80 | Teste guardado: rolagem automática até a resposta (js/rolagem.js), voltar do aparelho (js/voltar.js) |

@@ -10,7 +10,7 @@ LB.usarDourado = function (ctx) {
 
   const r = LB.rodada(ctx, {
     id: 'dourado', habilidade: 'EF02MA04', titulo: 'Material dourado',
-    niveis: 3, sortear: niveis => R().sortearRodada(niveis),
+    niveis: 4, sortear: niveis => R().sortearRodada(niveis),
     frase: d => d.fala,
     aoCarregar: d => { mesa.value = d.tipo === 'ler' ? { ...d.mesa } : { c: 0, d: 0, u: 0 }; aviso.value = ''; },
     textos: {

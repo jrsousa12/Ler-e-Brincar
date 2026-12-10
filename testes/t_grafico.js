@@ -13,9 +13,9 @@ const { novaPagina, abrirApp } = require('./_navegador');
   const defeitos = await p.evaluate(() => {
     const d = [];
     for (let i = 0; i < 300; i++) {
-      const r = LB.graficoRegras.sortearRodada();
+      const r = i % 2 ? LB.graficoRegras.sortearRodada([2, 3, 4, 3, 4]) : LB.graficoRegras.sortearRodada();
       if (r.length !== 5) d.push('rodada sem 5 desafios');
-      if (r.map(x => x.nivel).join() !== '1,2,3,2,3') d.push('níveis fora de ordem');
+      if (r.map(x => x.nivel).join() !== (i % 2 ? '2,3,4,3,4' : '1,2,3,2,3')) d.push('níveis fora de ordem');
       if (r[0].grafico !== r[1].grafico || r[1].grafico !== r[2].grafico || r[3].grafico !== r[4].grafico || r[0].grafico === r[3].grafico) d.push('gráficos mal repartidos');
       r.forEach(x => {
         if (typeof x.enunciado !== 'string' || typeof x.fala !== 'string' || !x.nivel || !x.dica || !x.explicacao) d.push('desafio incompleto');
@@ -35,6 +35,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
           if (!x.enunciado.includes(alta.nome) || !x.enunciado.endsWith('que ' + baixa.nome + '?')) d.push('nível 3: enunciado não pergunta maior − menor');
           if (x.opcoes.some(o => o < 1)) d.push('nível 3: opção sem sentido');
         }
+        if (x.nivel === 4 && (x.certa !== v[0] + v[1] + v[2] || x.opcoes.some(o => o < 1))) d.push('nível 4: total errado ou opção sem sentido');
       });
     }
     return [...new Set(d)];

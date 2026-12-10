@@ -1,6 +1,7 @@
 // Regras da brincadeira "Material dourado" (EF02MA04): montar o número com placas (100), barras (10) e cubinhos (1),
 // ou ler o número que os blocos mostram. Sem tela: testado em testes/t_dourado.js.
 // Nível 1: montar 11 a 49 (sem placas) · 2: montar 100 a 399 (sem zero) · 3: números com zero, montar e ler.
+// Nível 4 (10/12): números de 400 a 999 (com ou sem zero), montar e ler.
 LB.douradoRegras = (function () {
   'use strict';
   const embaralhar = lista => LB.rodada.embaralhar(lista);
@@ -72,20 +73,20 @@ LB.douradoRegras = (function () {
 
   function sortearNumero(nivel, usados) {
     for (let i = 0; i < 50; i++) {
-      const n = nivel === 1 ? sorte(11, 49) : nivel === 2 ? sorte(1, 3) * 100 + sorte(1, 9) * 10 + sorte(1, 9) : comZero();
+      const n = nivel === 1 ? sorte(11, 49) : nivel === 2 ? sorte(1, 3) * 100 + sorte(1, 9) * 10 + sorte(1, 9) : nivel === 4 ? sorte(400, 999) : comZero();
       if (!usados.has(n)) return n;
     }
     return null;
   }
 
-  // Rodada de 5 números sem repetir; sem níveis: 1, 1, 2, 2, 3. No nível 3, alterna montar e ler.
+  // Rodada de 5 números sem repetir; sem níveis: 1, 1, 2, 2, 3. Nos níveis 3 e 4, alterna montar e ler.
   function sortearRodada(niveis = [1, 1, 2, 2, 3]) {
     const usados = new Set();
     let vez3 = Math.random() < 0.5 ? 0 : 1;
     return niveis.map(nivel => {
       const n = sortearNumero(nivel, usados);
       usados.add(n);
-      const tipo = nivel === 3 && (vez3++ % 2) ? 'ler' : 'montar';
+      const tipo = nivel >= 3 && (vez3++ % 2) ? 'ler' : 'montar';
       return desafio(n, nivel, tipo);
     });
   }

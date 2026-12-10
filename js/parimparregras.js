@@ -2,6 +2,7 @@
 // Nível 1: até 10 objetos, ela mesma forma os pares tocando de dois em dois.
 // Nível 2: 7 a 20 objetos já arrumados em duplas; olhar se sobrou um.
 // Nível 3: só o número (11 a 99); a dica é olhar o último algarismo (0, 2, 4, 6, 8 = par).
+// Nível 4 (10/12): só o número, com 3 algarismos (100 a 999); a mesma dica do último algarismo.
 LB.parimparRegras = (function () {
   'use strict';
   const sorte = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
@@ -10,14 +11,14 @@ LB.parimparRegras = (function () {
   const OPCOES = ['par', 'ímpar'];
   // [emoji, nome, 'dois' ou 'duas']
   const OBJETOS = [['🧦', 'meias', 'duas'], ['👟', 'tênis', 'dois'], ['🧤', 'luvas', 'duas'], ['🍒', 'cerejas', 'duas'], ['🐟', 'peixinhos', 'dois'], ['⭐', 'estrelas', 'duas'], ['🎈', 'balões', 'dois'], ['🐞', 'joaninhas', 'duas']];
-  const FAIXA = { 1: [3, 10], 2: [7, 20], 3: [11, 99] };
+  const FAIXA = { 1: [3, 10], 2: [7, 20], 3: [11, 99], 4: [100, 999] };
 
   const tipo = n => (n % 2 === 0 ? 'par' : 'ímpar');
 
   // Explicação dita no acerto (e usada na dica do erro).
   function porque(n, nivel) {
     const pares = Math.floor(n / 2);
-    if (nivel === 3) {
+    if (nivel >= 3) {
       const ult = n % 10;
       return n + ' termina em ' + ult + ', então é ' + tipo(n) + '.';
     }
@@ -38,7 +39,7 @@ LB.parimparRegras = (function () {
 
   // Dica do erro.
   function dica(d) {
-    if (d.nivel === 3) return 'Olhe o último algarismo: se termina em 0, 2, 4, 6 ou 8, é par. Tente de novo!';
+    if (d.nivel >= 3) return 'Olhe o último algarismo: se termina em 0, 2, 4, 6 ou 8, é par. Tente de novo!';
     return d.certa === 'par' ? 'Olhe bem: todos ficaram com par, ninguém sobrou sozinho.' : 'Olhe bem: sobrou um sozinho, sem par.';
   }
 

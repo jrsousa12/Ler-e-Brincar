@@ -3,7 +3,7 @@
 //   'iguais'  → qual pizza/chocolate foi repartido em N partes IGUAIS? (opções: figuras f0, f1, f2)
 //   'dividir' → repartir N objetos entre 2, 3 ou 4 amigos: quanto cada um ganha? (a metade de 8 é 4)
 //   'parte'   → que parte está pintada? metade, um terço ou um quarto
-// Nível 1: metade · 2: terço (e metade) · 3: quarto (e os outros).
+// Nível 1: metade · 2: terço (e metade) · 3: quarto (e os outros) · 4 (10/12): repartir quantidades maiores (cada um ganha 5 a 8).
 LB.metadeRegras = (function () {
   'use strict';
   const embaralhar = lista => LB.rodada.embaralhar(lista);
@@ -23,7 +23,8 @@ LB.metadeRegras = (function () {
   const NIVEIS = {
     1: { divisores: [2], tipos: ['iguais', 'dividir'] },
     2: { divisores: [3, 2], tipos: ['iguais', 'dividir', 'parte'] },
-    3: { divisores: [4, 3, 2], tipos: ['iguais', 'dividir', 'parte'] }
+    3: { divisores: [4, 3, 2], tipos: ['iguais', 'dividir', 'parte'] },
+    4: { divisores: [4, 3, 2], tipos: ['dividir', 'parte', 'dividir'], grande: true }
   };
 
   const iguais = n => Array.from({ length: n + 1 }, (_, i) => i / n);
@@ -54,7 +55,7 @@ LB.metadeRegras = (function () {
 
   // Repartir objetos: a metade de 8 é 4.
   function desafioDividir(nivel, n) {
-    const cada = sorte(2, n === 2 ? 6 : n === 3 ? 5 : 4), total = cada * n;
+    const cada = NIVEIS[nivel].grande ? sorte(5, 8) : sorte(2, n === 2 ? 6 : n === 3 ? 5 : 4), total = cada * n;
     const [emoji, nome] = um(OBJETOS);
     const erradas = [cada + 1, cada - 1, total, total - n, cada + 2].filter(v => v > 0 && v !== cada);
     const opcoes = embaralhar([cada, ...[...new Set(erradas)].slice(0, 2)]);

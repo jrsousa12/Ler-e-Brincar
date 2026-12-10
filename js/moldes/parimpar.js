@@ -10,7 +10,7 @@ LB.moldes.parimpar = `
 
       <p class="enunciado-parimpar">{{ prontoParimpar && atualParimpar.montar ? atualParimpar.numero + ' ' + atualParimpar.nome + '. É par ou ímpar?' : atualParimpar.enunciado }}</p>
 
-      <div v-if="atualParimpar.nivel === 3" class="numero-parimpar">{{ atualParimpar.numero }}</div>
+      <div v-if="atualParimpar.nivel >= 3" class="numero-parimpar">{{ atualParimpar.numero }}</div>
       <template v-else>
         <div class="pares-parimpar">
           <span v-for="(p, k) in paresParimpar" :key="'p' + k" class="dupla-parimpar" aria-hidden="true">{{ atualParimpar.emoji }}{{ atualParimpar.emoji }}</span>

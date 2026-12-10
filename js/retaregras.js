@@ -1,6 +1,6 @@
 // Regras da brincadeira "Reta numérica" (EF02MA05): antes e depois, e pulos para frente (somar) e para trás (subtrair).
 // A resposta é tocar no ponto certo da reta (9 marcas). Sem tela: testado em testes/t_reta.js.
-// Nível 1: logo antes / logo depois · 2: pulos de 1 (2 a 4 pulos) · 3: pulos de 10 (2 a 4 pulos).
+// Nível 1: logo antes / logo depois · 2: pulos de 1 (2 a 4 pulos) · 3: pulos de 10 (2 a 4 pulos) · 4: pulos de 100 (10/12).
 // O Trem dos números já faz sequências de 2, 5 e 10; aqui o foco é andar na reta (ver js/tremregras.js).
 LB.retaRegras = (function () {
   'use strict';
@@ -28,11 +28,13 @@ LB.retaRegras = (function () {
   }
 
   function pulos(nivel) {
-    const passo = nivel === 2 ? 1 : 10;
+    const passo = { 2: 1, 3: 10, 4: 100 }[nivel];
     const n = sorte(2, 4), frente = Math.random() < 0.5;
-    const inicio = frente ? sorte(passo === 1 ? 5 : 3, passo === 1 ? 80 : 140) : sorte(n * passo + 1, passo === 1 ? 90 : 180);
+    // Faixa do início por passo: [menor indo para frente, maior indo para frente, maior indo para trás]
+    const [a, b, c] = { 1: [5, 80, 90], 10: [3, 140, 180], 100: [100, 500, 900] }[passo];
+    const inicio = frente ? sorte(a, b) : sorte(Math.max(n * passo + 1, passo === 100 ? n * passo + 100 : 0), c);
     const certa = frente ? inicio + n * passo : inicio - n * passo;
-    const pulo = passo === 1 ? 'pulos de 1' : 'pulos de 10';
+    const pulo = 'pulos de ' + passo;
     const sentido = frente ? 'para frente' : 'para trás';
     const conta = inicio + (frente ? ' + ' : ' − ') + n * passo + ' = ' + certa;
     return { nivel, tipo: frente ? 'frente' : 'tras', inicio, certa, passo, pulos: n, marcas: marcas(inicio, certa, passo), conta,

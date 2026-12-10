@@ -1,5 +1,6 @@
 // Regras da brincadeira "Gráfico de barras" (EF02MA22): monta gráficos de figuras e calcula o certo. Sem tela: só contas (testadas em testes/t_grafico.js).
-// Níveis: 1 qual tem mais? · 2 quantos? (contar a barra) · 3 quantos a mais? (diferença entre duas barras).
+// Níveis: 1 qual tem mais? · 2 quantos? (contar a barra) · 3 quantos a mais? (diferença entre duas barras)
+// · 4 (10/12) quantos ao todo? (soma das três barras).
 // Rodada de 5: um gráfico com 3 perguntas (níveis 1, 2, 3) e outro com 2 (níveis 2 e 3).
 // Desafio: { nivel, enunciado, fala, certa, opcoes (3, com a certa), grafico { titulo, barras [{ e, nome, g, valor, cor }] }, dica, explicacao }.
 LB.graficoRegras = (function () {
@@ -65,14 +66,25 @@ LB.graficoRegras = (function () {
       explicacao: maior.valor + ' − ' + menor.valor + ' = ' + d + '. Tem ' + d + ' ' + maior.nome + ' a mais.' };
   }
 
-  const PERGUNTAS = [null, qualTemMais, quantosTem, quantoAMais];
+  // Nível 4: quantos ao todo (soma das três barras; as erradas: soma de só duas, um a mais ou a menos).
+  function quantosAoTodo(g) {
+    const [x, y, z] = g.barras, total = x.valor + y.valor + z.valor;
+    const q = 'Quantas figuras há ao todo no gráfico?';
+    return { nivel: 4, grafico: g, certa: total,
+      opcoes: opcoes(total, [x.valor + y.valor, total + 1, total - 1, y.valor + z.valor, total + 2]),
+      enunciado: q, fala: q + ' Junte as três barras.',
+      dica: 'Conte as figuras de cada barra e junte tudo.',
+      explicacao: x.valor + ' + ' + y.valor + ' + ' + z.valor + ' = ' + total + '. Há ' + total + ' figuras ao todo.' };
+  }
+
+  const PERGUNTAS = [null, qualTemMais, quantosTem, quantoAMais, quantosAoTodo];
   const desafio = (nivel, g) => PERGUNTAS[nivel](g || novoGrafico());
 
   // Rodada de 5 desafios nos níveis dados (js/nivel.js; sem níveis, do fácil ao difícil):
-  // o primeiro gráfico com 3 perguntas, o segundo com 2. Só há 3 níveis (3 tipos de pergunta).
+  // o primeiro gráfico com 3 perguntas, o segundo com 2. Há 4 níveis (4 tipos de pergunta).
   function sortearRodada(niveis = [1, 2, 3, 2, 3]) {
     const a = novoGrafico(), b = novoGrafico();
-    return niveis.map((n, i) => desafio(Math.min(n, 3), i < 3 ? a : b));
+    return niveis.map((n, i) => desafio(Math.min(n, 4), i < 3 ? a : b));
   }
 
   return { sortearRodada, desafio, opcoes };

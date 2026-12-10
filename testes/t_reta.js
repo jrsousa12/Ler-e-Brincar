@@ -13,7 +13,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
   const defeitos = await p.evaluate(() => {
     const R = LB.retaRegras, d = [];
     for (let i = 0; i < 400; i++) {
-      const r = R.sortearRodada([undefined, [1, 1, 1, 1, 1], [2, 2, 2, 2, 2], [3, 3, 3, 3, 3]][i % 4]);
+      const r = R.sortearRodada([undefined, [1, 1, 1, 1, 1], [2, 2, 2, 2, 2], [3, 3, 3, 3, 3], [4, 4, 4, 4, 4]][i % 5]);
       if (r.length !== 5) d.push('rodada sem 5 desafios');
       if (new Set(r.map(x => x.inicio)).size !== 5) d.push('início repetido');
       r.forEach(x => {
@@ -23,6 +23,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
         if (x.nivel === 1 && (x.passo !== 1 || Math.abs(x.certa - x.inicio) !== 1 || !['antes', 'depois'].includes(x.tipo))) d.push('nível 1 errado');
         if (x.nivel === 2 && x.passo !== 1) d.push('nível 2 sem passo 1');
         if (x.nivel === 3 && x.passo !== 10) d.push('nível 3 sem passo 10');
+        if (x.nivel === 4 && (x.passo !== 100 || x.certa < 100 || x.certa > 999)) d.push('nível 4: pulos de 100, entre 100 e 999 (' + x.inicio + ' → ' + x.certa + ')');
         if (x.nivel > 1) {
           const esperado = x.inicio + (x.tipo === 'frente' ? 1 : -1) * x.pulos * x.passo;
           if (x.certa !== esperado || x.pulos < 2 || x.pulos > 4 || x.certa < 0) d.push('pulos errados ' + x.conta);

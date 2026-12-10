@@ -4,7 +4,7 @@ LB.usarMetade = function (ctx) {
   'use strict';
   const r = LB.rodada(ctx, {
     id: 'metade', habilidade: 'EF03MA09', titulo: 'Metade e terço',
-    niveis: 3, sortear: niveis => LB.metadeRegras.sortearRodada(niveis),
+    niveis: 4, sortear: niveis => LB.metadeRegras.sortearRodada(niveis),
     frase: d => d.fala,
     textos: {
       erro: (valor, d) => {

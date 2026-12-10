@@ -13,7 +13,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
   const defeitos = await p.evaluate(() => {
     const R = LB.parimparRegras, d = [];
     for (let i = 0; i < 400; i++) {
-      const r = R.sortearRodada([undefined, [1, 1, 1, 1, 1], [2, 2, 2, 2, 2], [3, 3, 3, 3, 3]][i % 4]);
+      const r = R.sortearRodada([undefined, [1, 1, 1, 1, 1], [2, 2, 2, 2, 2], [3, 3, 3, 3, 3], [4, 4, 4, 4, 4]][i % 5]);
       if (r.length !== 5) d.push('rodada sem 5 desafios');
       if (new Set(r.map(x => x.numero)).size !== 5) d.push('número repetido');
       if (new Set(r.map(x => x.certa)).size !== 2) d.push('rodada só de par ou só de ímpar');

@@ -10,10 +10,10 @@ LB.usarParimpar = function (ctx) {
 
   const r = LB.rodada(ctx, {
     id: 'parimpar', habilidade: 'EF03MA01', titulo: 'Par ou ímpar',
-    niveis: 3, sortear: niveis => LB.parimparRegras.sortearRodada(niveis),
+    niveis: 4, sortear: niveis => LB.parimparRegras.sortearRodada(niveis),
     frase: d => d.fala,
     aoCarregar: d => {
-      const todos = Array.from({ length: d.nivel === 3 ? 0 : d.numero }, (_, i) => i);
+      const todos = Array.from({ length: d.nivel >= 3 ? 0 : d.numero }, (_, i) => i);
       tocado.value = null;
       if (d.montar) { soltos.value = todos; pares.value = []; return; }
       pares.value = [];
