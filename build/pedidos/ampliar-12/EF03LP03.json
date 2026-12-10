@@ -1,0 +1,497 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual palavra com LH está escrita corretamente?",
+    "opcoes": [
+      "biliete",
+      "bilete",
+      "bilhete"
+    ],
+    "correta": 2,
+    "explicacao": "Bilhete se escreve com LH na segunda sílaba: bi-lhe-te.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Qual é o jeito certo de escrever o nome do doce de festa feito com leite condensado e coco?",
+    "opcoes": [
+      "beijinho",
+      "beijino",
+      "beijiho"
+    ],
+    "correta": 0,
+    "explicacao": "Beijinho se escreve com NH no final: bei-ji-nho.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Complete a frase com a palavra certa: 'O ___ da fazenda cantou bem cedo.'",
+    "opcoes": [
+      "galho",
+      "galo",
+      "gacho"
+    ],
+    "correta": 1,
+    "explicacao": "O animal que canta no amanhecer é o galo (galho é o ramo da árvore).",
+    "tiposErradas": [
+      "parecida",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual é o jeito certo de escrever o nome da roupa usada para dormir?",
+    "opcoes": [
+      "camisola",
+      "caminhola",
+      "camichola"
+    ],
+    "correta": 0,
+    "explicacao": "Camisola se escreve apenas com S, sem NH ou CH: ca-mi-so-la.",
+    "tiposErradas": [
+      "sobra-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Complete a frase: 'Vovó guardou a linha e a ___ na caixinha de costura.'",
+    "opcoes": [
+      "agulia",
+      "agulha",
+      "agula"
+    ],
+    "correta": 1,
+    "explicacao": "Agulha se escreve com LH na última sílaba: a-gu-lha.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual palavra tem NH na escrita?",
+    "opcoes": [
+      "passarino",
+      "passariho",
+      "passarinho"
+    ],
+    "correta": 2,
+    "explicacao": "Passarinho termina com NH: pas-sa-ri-nho.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual é o jeito certo de escrever o nome do fruto da pinha ou da árvore de Natal?",
+    "opcoes": [
+      "pinheiro",
+      "pineiro",
+      "pinhero"
+    ],
+    "correta": 0,
+    "explicacao": "Pinheiro se escreve com NH e EI: pi-nhei-ro.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Complete a frase: 'A ___ do cachorro balançava de alegria.'",
+    "opcoes": [
+      "orelia",
+      "orelha",
+      "orela"
+    ],
+    "correta": 1,
+    "explicacao": "Orelha se escreve com LH: o-re-lha.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual palavra se escreve com CH no meio?",
+    "opcoes": [
+      "caxoeira",
+      "casoeira",
+      "cachoeira"
+    ],
+    "correta": 2,
+    "explicacao": "Cachoeira se escreve com CH na segunda sílaba: ca-cho-ei-ra.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Qual é o jeito certo de escrever o nome do bicho pequeno que faz teia?",
+    "opcoes": [
+      "aranha",
+      "arana",
+      "araha"
+    ],
+    "correta": 0,
+    "explicacao": "Aranha se escreve com NH na última sílaba: a-ra-nha.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Complete a frase: 'O menino deu uma ___ bem grande antes de dormir.'",
+    "opcoes": [
+      "bochejada",
+      "bocejada",
+      "bolhejada"
+    ],
+    "correta": 1,
+    "explicacao": "Bocejada vem de bocejo e se escreve com C: bo-ce-ja-da.",
+    "tiposErradas": [
+      "sobra-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual palavra tem LH na última sílaba?",
+    "opcoes": [
+      "vermelio",
+      "vermeio",
+      "vermelho"
+    ],
+    "correta": 2,
+    "explicacao": "Vermelho termina com LH: ver-me-lho.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Complete a frase: 'Mamãe cortou o ___ para temperar o feijão.'",
+    "opcoes": [
+      "alio",
+      "alho",
+      "alo"
+    ],
+    "correta": 1,
+    "explicacao": "O tempero alho se escreve com LH: a-lho.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Qual palavra se escreve com CH no início?",
+    "opcoes": [
+      "xupeta",
+      "supeta",
+      "chupeta"
+    ],
+    "correta": 2,
+    "explicacao": "Chupeta começa com CH: chu-pe-ta.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Qual é o jeito certo de escrever o nome da parte do corpo onde piscamos?",
+    "opcoes": [
+      "olho",
+      "olio",
+      "olo"
+    ],
+    "correta": 0,
+    "explicacao": "Olho se escreve com LH: o-lho.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Complete a frase: 'O ___ da fazenda guarda o trigo e o milho.'",
+    "opcoes": [
+      "moino",
+      "moinho",
+      "moiho"
+    ],
+    "correta": 1,
+    "explicacao": "Moinho se escreve com NH na última sílaba: mo-i-nho.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual palavra tem CH na segunda sílaba?",
+    "opcoes": [
+      "salsixa",
+      "salsissa",
+      "salsicha"
+    ],
+    "correta": 2,
+    "explicacao": "Salsicha se escreve com CH no final: sal-si-cha.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Complete a frase: 'A ___ de papel caiu no meio da poça d agua.'",
+    "opcoes": [
+      "bolina",
+      "bolinha",
+      "boliha"
+    ],
+    "correta": 1,
+    "explicacao": "Bolinha se escreve com NH: bo-li-nha.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Qual palavra se escreve com LH?",
+    "opcoes": [
+      "repollho",
+      "repolio",
+      "repolho"
+    ],
+    "correta": 2,
+    "explicacao": "Repolho se escreve com apenas um L antes do H: re-po-lho.",
+    "tiposErradas": [
+      "sobra-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Qual é o jeito certo de escrever o nome da bebida feita com ervas quentes?",
+    "opcoes": [
+      "chá",
+      "xá",
+      "sá"
+    ],
+    "correta": 0,
+    "explicacao": "A bebida chá se escreve com CH e acento agudo.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Complete a frase: 'O ___ do navio apitou antes de partir.'",
+    "opcoes": [
+      "marineiro",
+      "marinheiro",
+      "mariheiro"
+    ],
+    "correta": 1,
+    "explicacao": "Marinheiro se escreve com NH: ma-ri-nhei-ro.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 27,
+    "enunciado": "Complete a frase: 'Papai usou o ___ para bater o prego na madeira.'",
+    "opcoes": [
+      "martelho",
+      "martelo",
+      "martecho"
+    ],
+    "correta": 1,
+    "explicacao": "Martelo se escreve apenas com L no final, sem H: mar-te-lo.",
+    "tiposErradas": [
+      "sobra-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 29,
+    "enunciado": "Qual é o jeito certo de escrever o nome do cereal amarelo usado na pipoca?",
+    "opcoes": [
+      "milho",
+      "milio",
+      "milo"
+    ],
+    "correta": 0,
+    "explicacao": "Milho se escreve com LH: mi-lho.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 30,
+    "enunciado": "Complete a frase: 'A ___ da porta estava trancada por dentro.'",
+    "opcoes": [
+      "fexadura",
+      "fechadura",
+      "fessadura"
+    ],
+    "correta": 1,
+    "explicacao": "Fechadura se escreve com CH na segunda sílaba: fe-cha-du-ra.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 33,
+    "enunciado": "Complete a frase: 'A ___ de queijo saiu quentinha do forno.'",
+    "opcoes": [
+      "empada",
+      "empadinha",
+      "empadina"
+    ],
+    "correta": 1,
+    "explicacao": "Empadinha se escreve com NH na última sílaba: em-pa-di-nha.",
+    "tiposErradas": [
+      "parecida",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 35,
+    "enunciado": "Qual é o jeito certo de escrever o nome da mãe do pintinho?",
+    "opcoes": [
+      "galinha",
+      "galina",
+      "galiha"
+    ],
+    "correta": 0,
+    "explicacao": "Galinha se escreve com NH: ga-li-nha.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 36,
+    "enunciado": "Complete a frase: 'O ___ da cama estava bem arrumado.'",
+    "opcoes": [
+      "lençolho",
+      "lençol",
+      "lençocho"
+    ],
+    "correta": 1,
+    "explicacao": "Lençol termina com L, sem H no final: len-çol.",
+    "tiposErradas": [
+      "sobra-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 39,
+    "enunciado": "Complete a frase: 'O menino tomou banho de ___ gelado no verão.'",
+    "opcoes": [
+      "xuveiro",
+      "chuveiro",
+      "suveiro"
+    ],
+    "correta": 1,
+    "explicacao": "Chuveiro começa com CH: chu-vei-ro.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ]
+  },
+  {
+    "id": 42,
+    "enunciado": "Complete a frase: 'A ___ de trigo faz o pão crescer.'",
+    "opcoes": [
+      "farina",
+      "farinha",
+      "fariha"
+    ],
+    "correta": 1,
+    "explicacao": "Farinha se escreve com NH: fa-ri-nha.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 45,
+    "enunciado": "Complete a frase: 'A ___ do mar deixou a areia molhada.'",
+    "opcoes": [
+      "ondina",
+      "ondinha",
+      "ondiha"
+    ],
+    "correta": 1,
+    "explicacao": "Ondinha se escreve com NH: on-di-nha.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 48,
+    "enunciado": "Complete a frase: 'O ___ da escola toca na hora da saída.'",
+    "opcoes": [
+      "sinino",
+      "sininho",
+      "siniho"
+    ],
+    "correta": 1,
+    "explicacao": "Sininho se escreve com NH: si-ni-nho.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 51,
+    "enunciado": "Complete a frase: 'A ___ de papelão virou um castelo na brincadeira.'",
+    "opcoes": [
+      "caixina",
+      "caixinha",
+      "caixiha"
+    ],
+    "correta": 1,
+    "explicacao": "Caixinha tem X no meio e NH no final: cai-xi-nha.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 54,
+    "enunciado": "Complete a frase: 'O ___ da mamãe estava muito cheiroso.'",
+    "opcoes": [
+      "carino",
+      "carinho",
+      "cariho"
+    ],
+    "correta": 1,
+    "explicacao": "Carinho se escreve com NH: ca-ri-nho.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  }
+]

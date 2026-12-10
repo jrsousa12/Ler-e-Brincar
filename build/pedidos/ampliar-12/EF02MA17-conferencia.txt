@@ -1,0 +1,58 @@
+Corrija só estas questões, sem mudar as outras, e mande o lote inteiro de novo, em JSON, no mesmo formato:
+
+Questão 1:
+  - a explicação deve dizer a resposta certa (Uma abóbora)
+
+Questão 3:
+  - a explicação deve dizer a resposta certa (Uma piscina infantil)
+
+Questão 4:
+  - a explicação deve dizer a resposta certa (Um botão de camisa)
+
+Questão 7:
+  - a explicação deve dizer a resposta certa (Carne bovina)
+
+Questão 9:
+  - a explicação deve dizer a resposta certa (Um copinho de café)
+
+Questão 15:
+  - a explicação deve dizer a resposta certa (Uma bicicleta)
+
+Questão 20:
+  - a explicação deve dizer a resposta certa (Um pacote de 50 gramas de queijo)
+
+Questão 22:
+  - a explicação deve dizer a resposta certa (Um galão de água)
+
+Questão 23:
+  - a explicação deve dizer a resposta certa (Pacote de 40 gramas)
+
+Questão 27:
+  - a explicação deve dizer a resposta certa (Um adulto)
+
+Questão 30:
+  - a explicação deve dizer a resposta certa (A melancia é mais pesada)
+
+Questão 33:
+  - a explicação deve dizer a resposta certa (Um boi)
+
+Questão 37:
+  - a explicação deve dizer a resposta certa (Garrafa de 3 litros)
+
+Questão 39:
+  - a explicação deve dizer a resposta certa (Um copo medidor)
+
+Questão 49:
+  - a explicação deve dizer a resposta certa (Um clipe de papel)
+
+Questão 50:
+  - a explicação deve dizer a resposta certa (O livro de 1 quilo)
+
+Questão 52:
+  - a explicação deve dizer a resposta certa (Uma borboleta)
+
+Questão 55:
+  - a explicação deve dizer a resposta certa (Uma tampa de caneta)
+
+Questão 59:
+  - a explicação deve dizer a resposta certa (Um sofá)

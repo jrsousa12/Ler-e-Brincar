@@ -1,0 +1,59 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-12/EF02MA18.json por build/importar-mat.js (58 itens)
+? Que dia da semana vem logo depois da sexta-feira? | *Sábado | Quinta-feira | Domingo | Na ordem da semana, depois da sexta-feira vem o sábado. | bncc=EF02MA18 | emoji=📅
+? Que dia da semana vem logo antes da quarta-feira? | Quinta-feira | *Terça-feira | Segunda-feira | Antes da quarta-feira vem a terça-feira. | bncc=EF02MA18 | emoji=📅
+? Qual mês vem logo depois de agosto? | Julho | Outubro | *Setembro | Os meses seguem a ordem: julho, agosto e setembro. | bncc=EF02MA18 | emoji=🗓️
+? Qual mês vem logo antes de março? | *Fevereiro | Abril | Janeiro | O segundo mês do ano, logo antes de março, é fevereiro. | bncc=EF02MA18 | emoji=🗓️
+? Hoje é segunda-feira. Que dia da semana será daqui a 3 dias? | Quarta-feira | *Quinta-feira | Sexta-feira | Contando 3 dias depois de segunda: terça (1), quarta (2) e quinta-feira (3). | bncc=EF02MA18 | emoji=📆
+? O jogo de futebol será dia 22 e hoje é dia 15. Quantos dias faltam para o jogo? | 6 dias | *7 dias | 9 dias | De 15 até 22 faltam 7 dias (22 - 15 = 7). | bncc=EF02MA18 | emoji=⚽
+? Qual é o terceiro mês do ano? | *Março | Fevereiro | Abril | Janeiro é o 1º, fevereiro é o 2º e março é o 3º mês do ano. | bncc=EF02MA18 | emoji=🗓️
+? Hoje é sábado. Que dia da semana foi ontem? | Domingo | *Sexta-feira | Quinta-feira | O dia que vem antes do sábado é a sexta-feira. | bncc=EF02MA18 | emoji=📅
+? Uma semana tem 7 dias. Quantos dias têm 3 semanas completas? | 14 dias | *21 dias | 24 dias | Três semanas somam 7 + 7 + 7 = 21 dias. | bncc=EF02MA18 | emoji=📆
+? Qual mês fica bem entre maio e julho? | Abril | Agosto | *Junho | A sequência dos meses é maio, junho e julho. | bncc=EF02MA18 | emoji=🗓️
+? Hoje é dia 12. Que dia foi há 4 dias? | *Dia 8 | Dia 16 | Dia 9 | Voltando 4 dias a partir do dia 12 (12 - 4), chegamos ao dia 8. | bncc=EF02MA18 | emoji=📅
+? Em qual mês costumamos comemorar as festas juninas na escola? | Janeiro | *Junho | Setembro | As festas juninas acontecem tradicionalmente no mês de junho. | bncc=EF02MA18 | emoji=🎉
+? Hoje é quarta-feira. Que dia será amanhã? | Terça-feira | Sexta-feira | *Quinta-feira | O dia seguinte à quarta-feira é quinta-feira. | bncc=EF02MA18 | emoji=📅
+? A viagem da família será dia 28 e hoje é dia 20. Quantos dias faltam? | 7 dias | *8 dias | 10 dias | De 20 até 28 faltam 8 dias (28 - 20 = 8). | bncc=EF02MA18 | emoji=🚗
+? Qual é o décimo mês do ano? | *Outubro | Novembro | Setembro | Contando os meses de janeiro a outubro, outubro é o 10º mês. | bncc=EF02MA18 | emoji=🗓️
+? Qual dia da semana fica entre domingo e terça-feira? | Sábado | *Segunda-feira | Quarta-feira | A semana começa no domingo, depois vem segunda-feira e terça-feira. | bncc=EF02MA18 | emoji=📅
+? Hoje é dia 9 de maio. Que dia será daqui a 6 dias? | Dia 14 | *Dia 15 | Dia 17 | Somando 9 + 6, chegamos ao dia 15 de maio. | bncc=EF02MA18 | emoji=📆
+? Quantos meses têm 2 anos juntos? | 12 meses | *24 meses | 20 meses | Um ano tem 12 meses, então 2 anos somam 12 + 12 = 24 meses. | bncc=EF02MA18 | emoji=🗓️
+? Qual mês vem logo depois de setembro? | *Outubro | Agosto | Novembro | Depois de setembro vem outubro. | bncc=EF02MA18 | emoji=🗓️
+? Se hoje é quinta-feira, quantos dias faltam para chegar no domingo? | 2 dias | *3 dias | 5 dias | De quinta para domingo contamos sexta (1), sábado (2) e domingo (3). Resposta: 3 dias. | bncc=EF02MA18 | emoji=📅
+? Qual destes meses tem 31 dias? | Fevereiro | Abril | *Janeiro | Janeiro tem 31 dias; abril tem 30 e fevereiro tem 28 ou 29. | bncc=EF02MA18 | emoji=🗓️
+? Lucas começou a ler um livro no dia 3 e terminou no dia 11. Quantos dias ele levou? | *8 dias | 14 dias | 7 dias | De 3 para 11 passaram 8 dias (11 - 3 = 8). | bncc=EF02MA18 | emoji=📖
+? Qual é o quinto mês do ano? | Abril | *Maio | Junho | Janeiro (1), fevereiro (2), março (3), abril (4) e maio (5). | bncc=EF02MA18 | emoji=🗓️
+? Hoje é segunda-feira. Que dia da semana foi ontem? | Terça-feira | Sábado | *Domingo | Antes da segunda-feira vem o domingo. | bncc=EF02MA18 | emoji=📅
+? O mês de novembro vem logo antes de qual mês? | *Dezembro | Outubro | Janeiro | Novembro é o 11º mês e vem logo antes de dezembro, o 12º. | bncc=EF02MA18 | emoji=🗓️
+? A prova de Ciências será dia 17 e hoje é dia 10. Quantos dias faltam para a prova? | 6 dias | *7 dias | 9 dias | De 10 para 17 faltam 7 dias (17 - 10 = 7). | bncc=EF02MA18 | emoji=📝
+? Qual dia da semana vem logo depois do domingo? | Sábado | *Segunda-feira | Terça-feira | Depois do domingo começa a semana escolar na segunda-feira. | bncc=EF02MA18 | emoji=📅
+? Um bimestre tem 2 meses. Quantos meses têm 3 bimestres? | 5 meses | *6 meses | 8 meses | Três bimestres somam 2 + 2 + 2 = 6 meses. | bncc=EF02MA18 | emoji=🗓️
+? Hoje é dia 25 de julho. Que dia foi há 5 dias? | *Dia 20 | Dia 30 | Dia 21 | Voltando 5 dias de 25 (25 - 5), chegamos ao dia 20. | bncc=EF02MA18 | emoji=📆
+? Qual mês fica entre fevereiro e abril? | Janeiro | *Março | Maio | A ordem dos meses é fevereiro, março e abril. | bncc=EF02MA18 | emoji=🗓️
+? Hoje é terça-feira. Que dia será daqui a 4 dias? | Sexta-feira | *Sábado | Domingo | Contando 4 dias após terça: quarta (1), quinta (2), sexta (3) e sábado (4). | bncc=EF02MA18 | emoji=📅
+? Qual é o quarto mês do ano? | *Abril | Março | Maio | Janeiro (1), fevereiro (2), março (3) e abril (4). | bncc=EF02MA18 | emoji=🗓️
+? Na escola, as férias começaram dia 1º de julho e terminaram dia 31 de julho. Quantos dias duraram? | 30 dias | *31 dias | 28 dias | Do dia 1º até o dia 31 de julho são 31 dias inteiros. | bncc=EF02MA18 | emoji=🏖️
+? Qual dia da semana vem antes da quinta-feira? | Sexta-feira | *Quarta-feira | Terça-feira | Na ordem da semana, quarta-feira vem antes de quinta-feira. | bncc=EF02MA18 | emoji=📅
+? Bia planta feijão no algodão no dia 4. O broto nasceu no dia 10. Quantos dias demorou? | 5 dias | *6 dias | 14 dias | De 4 até 10 passaram 6 dias (10 - 4 = 6). | bncc=EF02MA18 | emoji=🌱
+? Qual mês vem logo depois de maio? | Abril | Julho | *Junho | Depois de maio vem o mês de junho. | bncc=EF02MA18 | emoji=🗓️
+? Se hoje é dia 14, qual será o dia daqui a 1 semana (7 dias)? | Dia 20 | *Dia 21 | Dia 23 | Somando 14 + 7 dias, chegamos ao dia 21. | bncc=EF02MA18 | emoji=📆
+? Quantos dias tem uma quinzena? | *15 dias | 12 dias | 20 dias | Uma quinzena corresponde a um período de 15 dias. | bncc=EF02MA18 | emoji=📅
+? Qual é o oitavo mês do ano? | Julho | *Agosto | Setembro | Agosto é o 8º mês do calendário. | bncc=EF02MA18 | emoji=🗓️
+? Hoje é sexta-feira. Que dia da semana foi anteontem? | *Quarta-feira | Quinta-feira | Sábado | Ontem foi quinta-feira e anteontem foi quarta-feira. | bncc=EF02MA18 | emoji=📅
+? O campeonato começa dia 29 de agosto e hoje é dia 23. Quantos dias faltam? | 5 dias | *6 dias | 8 dias | De 23 para 29 faltam 6 dias (29 - 23 = 6). | bncc=EF02MA18 | emoji=🏆
+? Qual mês fica bem entre outubro e dezembro? | Setembro | *Novembro | Janeiro | A sequência final do ano é outubro, novembro e dezembro. | bncc=EF02MA18 | emoji=🗓️
+? Um trimestre tem 3 meses. Quantos meses têm 2 trimestres? | 5 meses | *6 meses | 9 meses | Dois trimestres somam 3 + 3 = 6 meses. | bncc=EF02MA18 | emoji=🗓️
+? Hoje é domingo. Que dia será depois de amanhã? | Segunda-feira | *Terça-feira | Sábado | Amanhã será segunda-feira e depois de amanhã será terça-feira. | bncc=EF02MA18 | emoji=📅
+? Qual mês vem logo antes de agosto? | *Julho | Junho | Setembro | O mês que vem logo antes de agosto é julho. | bncc=EF02MA18 | emoji=🗓️
+? Hoje é dia 6. Que dia será daqui a 9 dias? | Dia 14 | *Dia 15 | Dia 17 | Somando 6 + 9, chegamos ao dia 15. | bncc=EF02MA18 | emoji=📆
+? Qual é o nono mês do ano? | Outubro | *Setembro | Agosto | Setembro é o 9º mês do ano. | bncc=EF02MA18 | emoji=🗓️
+? No calendário, qual dia da semana fica entre quarta-feira e sexta-feira? | *Quinta-feira | Terça-feira | Sábado | Entre quarta-feira e sexta-feira fica a quinta-feira. | bncc=EF02MA18 | emoji=📅
+? A vovó vem visitar no dia 19 e hoje é dia 11. Quantos dias faltam para ela chegar? | 7 dias | *8 dias | 10 dias | De 11 até 19 faltam 8 dias (19 - 11 = 8). | bncc=EF02MA18 | emoji=👵
+? Qual mês marca o início do ano novo? | Dezembro | *Janeiro | Fevereiro | O ano começa no dia 1º de janeiro. | bncc=EF02MA18 | emoji=🎆
+? Hoje é dia 27 de abril e abril tem 30 dias. Quantos dias faltam para acabar o mês? | 2 dias | *3 dias | 5 dias | De 27 para 30 faltam 3 dias (30 - 27 = 3). | bncc=EF02MA18 | emoji=🗓️
+? Qual destes dias NÃO faz parte dos dias de aula da semana? | Quarta-feira | *Domingo | Segunda-feira | Domingo faz parte do fim de semana e não tem aula regular. | bncc=EF02MA18 | emoji=🏫
+? Se hoje é dia 18, que dia foi há 6 dias? | *Dia 12 | Dia 24 | Dia 13 | Voltando 6 dias de 18 (18 - 6), chegamos ao dia 12. | bncc=EF02MA18 | emoji=📅
+? Qual mês vem logo depois de junho? | Maio | *Julho | Agosto | Depois de junho vem julho. | bncc=EF02MA18 | emoji=🗓️
+? Paulo ficou 21 dias na casa dos avós. Quantas semanas completas ele ficou lá? | 2 semanas | *3 semanas | 5 semanas | Como 1 semana tem 7 dias, 3 semanas têm 7 + 7 + 7 = 21 dias. | bncc=EF02MA18 | emoji=🏡
+? Qual é o segundo mês do ano? | Janeiro | *Fevereiro | Março | Janeiro é o 1º mês e fevereiro é o 2º. | bncc=EF02MA18 | emoji=🗓️
+? Hoje é sexta-feira. Quantos dias faltam para a próxima segunda-feira? | 2 dias | *3 dias | 5 dias | De sexta para segunda contamos sábado (1), domingo (2) e segunda (3). Resposta: 3 dias. | bncc=EF02MA18 | emoji=📅
+? O mês de junho tem 30 dias. Se hoje é dia 25, quantos dias faltam para terminar junho? | 4 dias | *5 dias | 7 dias | De 25 para 30 faltam 5 dias (30 - 25 = 5). | bncc=EF02MA18 | emoji=🗓️

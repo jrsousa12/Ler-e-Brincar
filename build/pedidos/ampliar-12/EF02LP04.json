@@ -1,0 +1,512 @@
+[
+  {
+    "id": 2,
+    "enunciado": "Qual é o jeito certo de escrever o nome do brinquedo que gira no chão?",
+    "opcoes": [
+      "piam",
+      "pião",
+      "piao"
+    ],
+    "correta": 1,
+    "explicacao": "Pião se escreve com ÃO no final: pi-ão.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Complete a frase com a palavra escrita do jeito certo: 'A ___ da escola tem livros legais.'",
+    "opcoes": [
+      "biblioteca",
+      "bibioteca",
+      "bibrioteca"
+    ],
+    "correta": 0,
+    "explicacao": "Biblioteca se escreve com BL na sílaba bli: bi-bli-o-te-ca.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Escolha a forma certa da palavra com PR:",
+    "opcoes": [
+      "pofessor",
+      "profesor",
+      "professor"
+    ],
+    "correta": 2,
+    "explicacao": "Professor começa com PR e tem SS no meio: pro-fes-sor.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual é o jeito certo de escrever o nome da fruta amarela e comprida?",
+    "opcoes": [
+      "bananna",
+      "banana",
+      "balana"
+    ],
+    "correta": 1,
+    "explicacao": "Banana tem três sílabas simples: ba-na-na.",
+    "tiposErradas": [
+      "sobra-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Qual palavra com CR está escrita corretamente?",
+    "opcoes": [
+      "creme",
+      "queme",
+      "cereme"
+    ],
+    "correta": 0,
+    "explicacao": "Creme começa com o encontro de consoantes CR: cre-me.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Complete a frase: 'O ___ do jardim estava cheio de flores vermelhas.'",
+    "opcoes": [
+      "cavo",
+      "clavo",
+      "cravo"
+    ],
+    "correta": 2,
+    "explicacao": "Cravo se escreve com CR no começo: cra-vo.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual palavra completa a frase corretamente: 'O ___ voou bem alto no céu azul.'?",
+    "opcoes": [
+      "aviam",
+      "aviao",
+      "avião"
+    ],
+    "correta": 2,
+    "explicacao": "Avião termina com ÃO e leva til no A: a-vi-ão.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Qual é o jeito certo de escrever o nome do bicho que pula e coaxa na lagoa?",
+    "opcoes": [
+      "sapu",
+      "sapo",
+      "ssapo"
+    ],
+    "correta": 1,
+    "explicacao": "Sapo começa com apenas um S e termina com O: sa-po.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Escolha a forma certa da palavra com BR:",
+    "opcoes": [
+      "brinquedo",
+      "binquedo",
+      "brimquedo"
+    ],
+    "correta": 0,
+    "explicacao": "Brinquedo começa com BR e usa N antes de QU: brin-que-do.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Complete a frase: 'Mamãe colocou o suco gelado na ___ de vidro.'",
+    "opcoes": [
+      "jara",
+      "garra",
+      "jarra"
+    ],
+    "correta": 2,
+    "explicacao": "Jarra se escreve com J e RR: jar-ra.",
+    "tiposErradas": [
+      "falta-letra",
+      "parecida"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Qual palavra com GR está escrita corretamente?",
+    "opcoes": [
+      "gama",
+      "grama",
+      "glama"
+    ],
+    "correta": 1,
+    "explicacao": "Grama começa com GR: gra-ma.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Complete a frase: 'O ___ da festa estava decorado com balões coloridos.'",
+    "opcoes": [
+      "salam",
+      "salao",
+      "salão"
+    ],
+    "correta": 2,
+    "explicacao": "Salão se escreve com ÃO no final: sa-lão.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Escolha a forma certa da palavra com DR:",
+    "opcoes": [
+      "dagão",
+      "dragão",
+      "dragao"
+    ],
+    "correta": 1,
+    "explicacao": "Dragão começa com DR e termina com ÃO: dra-gão.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Qual é o jeito certo de escrever o nome do objeto usado para varrer a casa?",
+    "opcoes": [
+      "vassoura",
+      "vasoura",
+      "vassora"
+    ],
+    "correta": 0,
+    "explicacao": "Vassoura tem SS e o ditongo OU: vas-sou-ra.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual palavra com FR está escrita corretamente?",
+    "opcoes": [
+      "futa",
+      "fluta",
+      "fruta"
+    ],
+    "correta": 2,
+    "explicacao": "Fruta começa com FR: fru-ta.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Complete a frase: 'Papai abriu a ___ para entrar no quintal.'",
+    "opcoes": [
+      "pota",
+      "porta",
+      "porrta"
+    ],
+    "correta": 1,
+    "explicacao": "Porta tem R no meio da primeira sílaba: por-ta.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Complete a frase: 'A ___ de chocolate ficou deliciosa.'",
+    "opcoes": [
+      "tota",
+      "torta",
+      "torrta"
+    ],
+    "correta": 1,
+    "explicacao": "Torta tem R no final da primeira sílaba: tor-ta.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Qual palavra com VR está escrita corretamente?",
+    "opcoes": [
+      "palavra",
+      "palava",
+      "palavla"
+    ],
+    "correta": 0,
+    "explicacao": "Palavra termina com a sílaba vra: pa-la-vra.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual é o jeito certo de escrever o nome do lugar onde os carros passam?",
+    "opcoes": [
+      "estada",
+      "esterada",
+      "estrada"
+    ],
+    "correta": 2,
+    "explicacao": "Estrada tem TR na segunda sílaba: es-tra-da.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 26,
+    "enunciado": "Escolha a forma certa da palavra com GL:",
+    "opcoes": [
+      "gobo",
+      "globo",
+      "grobo"
+    ],
+    "correta": 1,
+    "explicacao": "Globo começa com GL: glo-bo.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 27,
+    "enunciado": "Complete a frase: 'O ___ da sala marca as horas do dia.'",
+    "opcoes": [
+      "relógio",
+      "relogio",
+      "relójio"
+    ],
+    "correta": 0,
+    "explicacao": "Relógio se escreve com G e acento agudo no O: re-ló-gio.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 28,
+    "enunciado": "Qual palavra com BR está escrita corretamente?",
+    "opcoes": [
+      "caba",
+      "cabla",
+      "cabra"
+    ],
+    "correta": 2,
+    "explicacao": "Cabra tem BR na segunda sílaba: ca-bra.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 30,
+    "enunciado": "Complete a frase: 'Lucas guardou o lápis dentro do ___ escolar.'",
+    "opcoes": [
+      "estojo",
+      "estogo",
+      "estôjo"
+    ],
+    "correta": 0,
+    "explicacao": "Estojo se escreve com J e sem acento: es-to-jo.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 32,
+    "enunciado": "Qual palavra com CL está escrita corretamente?",
+    "opcoes": [
+      "cima",
+      "clima",
+      "crima"
+    ],
+    "correta": 1,
+    "explicacao": "Clima começa com CL: cli-ma.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 33,
+    "enunciado": "Qual é o jeito certo de escrever o nome do doce gelado de palito ou casquinha?",
+    "opcoes": [
+      "sorvete",
+      "sovete",
+      "sorveti"
+    ],
+    "correta": 0,
+    "explicacao": "Sorvete tem R na primeira sílaba e termina com E: sor-ve-te.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 34,
+    "enunciado": "Complete a frase: 'A ___ voou de flor em flor no jardim.'",
+    "opcoes": [
+      "boboleta",
+      "borbuleta",
+      "borboleta"
+    ],
+    "correta": 2,
+    "explicacao": "Borboleta tem R na primeira sílaba e O na segunda: bor-bo-le-ta.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 37,
+    "enunciado": "Complete a frase: 'Vovó fez um ___ quentinho para o café da tarde.'",
+    "opcoes": [
+      "bolu",
+      "bôlo",
+      "bolo"
+    ],
+    "correta": 2,
+    "explicacao": "Bolo se escreve sem acento e termina com O: bo-lo.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 41,
+    "enunciado": "Complete a frase: 'O ___ é um instrumento musical com teclas pretas e brancas.'",
+    "opcoes": [
+      "peano",
+      "piano",
+      "pianu"
+    ],
+    "correta": 1,
+    "explicacao": "Piano se escreve com I na primeira sílaba e O no final: pi-a-no.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 44,
+    "enunciado": "Complete a frase: 'A ___ da janela deixou o quarto bem ventilado.'",
+    "opcoes": [
+      "bisa",
+      "brisa",
+      "briza"
+    ],
+    "correta": 1,
+    "explicacao": "Brisa começa com BR e tem som de Z escrito com S: bri-sa.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 45,
+    "enunciado": "Escolha a forma certa da palavra com FL:",
+    "opcoes": [
+      "flauta",
+      "fauta",
+      "frauta"
+    ],
+    "correta": 0,
+    "explicacao": "Flauta começa com FL: flau-ta.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 47,
+    "enunciado": "Complete a frase: 'As crianças brincaram na ___ do bairro.'",
+    "opcoes": [
+      "paça",
+      "praça",
+      "prassa"
+    ],
+    "correta": 1,
+    "explicacao": "Praça começa com PR e usa Ç: pra-ça.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 48,
+    "enunciado": "Qual palavra com TR está escrita corretamente?",
+    "opcoes": [
+      "trigo",
+      "tigo",
+      "tligo"
+    ],
+    "correta": 0,
+    "explicacao": "Trigo começa com TR: tri-go.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 51,
+    "enunciado": "Complete a frase: 'O ___ da porta estava enferrujado.'",
+    "opcoes": [
+      "prego",
+      "pego",
+      "plego"
+    ],
+    "correta": 0,
+    "explicacao": "Prego começa com PR: pre-go.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 54,
+    "enunciado": "Complete a frase: 'O menino ganhou um ___ de ouro na corrida.'",
+    "opcoes": [
+      "prêmio",
+      "pêmio",
+      "premio"
+    ],
+    "correta": 0,
+    "explicacao": "Prêmio começa com PR e tem acento circunflexo no E: prê-mio.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  }
+]

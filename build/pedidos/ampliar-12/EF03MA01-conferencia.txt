@@ -1,0 +1,25 @@
+Corrija só estas questões, sem mudar as outras, e mande o lote inteiro de novo, em JSON, no mesmo formato:
+
+Questão 8:
+  - as duas erradas são do tipo "perto": use tipos diferentes
+
+Questão 11:
+  - as duas erradas são do tipo "perto": use tipos diferentes
+
+Questão 12:
+  - as duas erradas são do tipo "perto": use tipos diferentes
+
+Questão 32:
+  - as duas erradas são do tipo "perto": use tipos diferentes
+
+Questão 34:
+  - as duas erradas são do tipo "perto": use tipos diferentes
+
+Questão 40:
+  - as duas erradas são do tipo "perto": use tipos diferentes
+
+Questão 41:
+  - as duas erradas são do tipo "perto": use tipos diferentes
+
+Questão 50:
+  - as duas erradas são do tipo "perto": use tipos diferentes

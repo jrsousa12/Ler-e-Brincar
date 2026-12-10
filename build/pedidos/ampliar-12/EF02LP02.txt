@@ -1,0 +1,53 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-12/EF02LP02.json por build/importar-lp.js (52 itens)
+escolha | Qual é a separação de sílabas certa da palavra 'macaco'? | mac-a-co | *ma-ca-co | ma-caco | A palavra macaco se separa em três partes: ma-ca-co. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Se trocarmos a primeira sílaba de 'casa' por 'ma', qual palavra formamos? | cama | masa | *massa | Trocando 'ca' por 'ma' em casa, formamos massa (com dois S). | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Quantas sílabas tem a palavra 'pirulito'? | *4 sílabas | 3 sílabas | 5 sílabas | Separando pi-ru-li-to, contamos 4 sílabas. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Juntando as sílabas 'to' + 'ma' + 'te', que palavra aparece? | tomati | *tomate | tamote | As sílabas to-ma-te formam o nome da fruta tomate. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Se tirarmos a sílaba 'ba' do começo de 'batata', qual palavra sobra? | *tata | bata | tapa | Tirando 'ba' de ba-ta-ta, sobra a palavra tata. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual é a primeira sílaba da palavra 'formiga'? | fo | *for | formi | A separação é for-mi-ga, por isso a primeira sílaba é for. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual palavra está separada corretamente em sílabas? | ca-de-rno | cad-er-no | *ca-der-no | O R fica junto com o E na segunda sílaba: ca-der-no. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Trocando 'ga' por 'pa' na palavra 'gato', qual palavra nova formamos? | *pato | rato | mato | Ao colocar 'pa' no lugar de 'ga' em gato, aparece pato. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Quantas sílabas tem a palavra 'pão'? | 2 sílabas | *1 sílaba | 3 sílabas | Pão é pronunciada de uma só vez, tendo 1 sílaba. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual é a última sílaba da palavra 'elefante'? | fan | nte | *te | A palavra se separa e-le-fan-te, terminando com a sílaba te. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual destas palavras tem 3 sílabas? | *sorvete | mão | chocolate | Sor-ve-te tem 3 sílabas; mão tem 1 e cho-co-la-te tem 4. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Se colocarmos 'bo' no lugar de 'la' em 'lata', qual palavra formamos? | bola | *bota | boca | Trocando 'la' por 'bo' em lata, formamos bota. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual separação de sílabas da palavra 'abelha' está certa? | ab-e-lha | a-bel-ha | *a-be-lha | O LH não se separa na divisão silábica: a-be-lha. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Juntando 'ca' + 'de' + 'ra', qual palavra aparece? | *cadera | cadeira | careca | Juntando exatamente as três sílabas ca-de-ra, escrevemos cadera. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual palavra tem 4 sílabas? | mesa | *abacaxi | jacaré | A-ba-ca-xi tem 4 sílabas; mesa tem 2 e ja-ca-ré tem 3. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Se tirarmos 'fi' do começo de 'fivela', qual palavra sobra? | fela | vila | *vela | Tirando 'fi' de fi-ve-la, sobra a palavra vela. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual é a sílaba do meio da palavra 'palhaço'? | *lha | pa | ço | Em pa-lha-ço, a sílaba que fica no meio é lha. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual palavra está separada de forma errada? | pi-ja-ma | *es-co-l-a | pa-ne-la | O jeito certo de separar escola é es-co-la, sem deixar o L sozinho. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Trocando a última sílaba de 'foca' por 'go', qual palavra formamos? | foco | foga | *fogo | Substituindo 'ca' por 'go' em foca, formamos fogo. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Quantas sílabas tem a palavra 'tartaruga' sem contar errado? | *4 sílabas | 3 sílabas | 5 sílabas | Separando tar-ta-ru-ga, contamos 4 sílabas. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual destas palavras começa com a sílaba 'ba'? | boneca | *baleia | bicicleta | Ba-lei-a começa com a sílaba ba. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Se juntarmos 'sa' + 'co' + 'la', qual palavra formamos? | salada | sapato | *sacola | As sílabas sa-co-la juntas formam sacola. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual é a separação correta de 'pássaro'? | *pás-sa-ro | pá-ssa-ro | páss-a-ro | As letras SS ficam em sílabas separadas: pás-sa-ro. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual palavra tem apenas 1 sílaba? | rosa | *flor | tulipa | Flor tem apenas 1 sílaba; rosa tem 2 e tu-li-pa tem 3. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Trocando 'me' por 'ca' em 'mesa', que palavra aparece? | cama | capa | *casa | Colocando 'ca' no lugar de 'me' em mesa, formamos casa. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual é a primeira sílaba de 'cachorro'? | cac | *ca | cacho | A palavra se divide em ca-chor-ro, começando com ca. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Se tirarmos 'lu' do começo de 'luva', qual sílaba sobra? | lu | la | *va | Luva tem duas sílabas (lu-va); tirando 'lu', sobra 'va'. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual destas palavras termina com a sílaba 'ta'? | *gaveta | caderno | estojo | Ga-ve-ta termina com a sílaba ta. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual é a separação de sílabas certa de 'árvore'? | á-rvo-re | *ár-vo-re | árv-o-re | O R fica na primeira sílaba junto com o A: ár-vo-re. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Juntando 'pi' + 'ra' + 'ta', formamos qual palavra? | pipoca | pinhata | *pirata | As três sílabas pi-ra-ta formam a palavra pirata. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Quantas sílabas tem a palavra 'coração'? | *3 sílabas | 2 sílabas | 4 sílabas | Separando co-ra-ção, contamos 3 sílabas. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Trocando 'va' por 'fa' na palavra 'vaca', qual palavra formamos? | maca | *faca | paca | Trocando 'va' por 'fa' em vaca, formamos faca. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual palavra tem 2 sílabas? | arco-íris | céu | *nuvem | Nu-vem tem 2 sílabas; céu tem 1 e arco-íris tem 4. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual é a separação certa de 'coelho'? | *co-e-lho | coe-lho | co-el-ho | As vogais O e E ficam em sílabas diferentes: co-e-lho. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Se tirarmos 're' do começo de 'relógio', o que sobra? | régio | *lógio | légio | Separando re-ló-gio e tirando 're', sobra lógio. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Trocando a sílaba 'lo' de 'lobo' por 'bo', qual palavra aparece? | *bobo | bolo | bico | Colocando 'bo' no lugar de 'lo' em lobo, aparece bobo. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual é a última sílaba da palavra 'morango'? | ran | *go | mo | Mo-ran-go termina com a sílaba go. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Juntando 'ja' + 'ne' + 'la', qual palavra formamos? | *janela | panela | canela | As sílabas ja-ne-la juntas formam janela. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Quantas sílabas tem a palavra 'trem'? | 2 sílabas | *1 sílaba | 3 sílabas | Trem é uma palavra de 1 sílaba só. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Trocando 'pa' por 'ma' na palavra 'pala', qual palavra formamos? | sala | fala | *mala | Trocando 'pa' por 'ma' em pala, formamos mala. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual é a separação de sílabas certa de 'espelho'? | *es-pe-lho | e-spe-lho | es-pel-ho | O jeito certo de separar espelho é es-pe-lho. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Se tirarmos 'ca' do começo de 'cavalo', o que sobra? | calo | cavo | *valo | Tirando 'ca' de ca-va-lo, sobra valo. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual destas palavras começa com a sílaba 'pi'? | *pipa | pato | pera | Pi-pa começa com a sílaba pi. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual é a sílaba do meio de 'menino'? | me | *ni | no | Em me-ni-no, a sílaba do meio é ni. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual separação de sílabas da palavra 'cachorro' está certa? | ca-cho-rro | cac-hor-ro | *ca-chor-ro | As letras RR se separam na divisão silábica: ca-chor-ro. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Juntando 'fo' + 'gue' + 'te', qual palavra aparece? | *foguete | fogete | fogueira | As sílabas fo-gue-te juntas formam foguete. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Quantas sílabas tem a palavra 'zebra'? | 3 sílabas | *2 sílabas | 1 sílaba | Separando ze-bra, contamos 2 sílabas. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Trocando 'sa' por 'ma' em 'sapo', qual palavra nova aparece? | mato | saco | *mapo | Trocando a sílaba 'sa' por 'ma' em sapo, formamos mapo. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual é a primeira sílaba da palavra 'borboleta'? | bo | *bor | borbo | A palavra se divide em bor-bo-le-ta, começando com bor. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Se tirarmos 'te' do final de 'tapete', qual palavra sobra? | *tape | tapa | pote | Tirando a última sílaba 'te' de ta-pe-te, sobra tape. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Quantas sílabas tem a palavra 'mochila'? | 2 sílabas | *3 sílabas | 4 sílabas | Separando mo-chi-la, contamos 3 sílabas. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Trocando 'ca' por 'bo' na palavra 'cala', qual palavra formamos? | boca | cola | *bola | Colocando 'bo' no lugar de 'ca' em cala, formamos bola. | titulo=Sílabas | nivel=1 | bncc=EF02LP02

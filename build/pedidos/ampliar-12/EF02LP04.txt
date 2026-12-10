@@ -1,0 +1,35 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-12/EF02LP04.json por build/importar-lp.js (34 itens)
+escolha | Qual é o jeito certo de escrever o nome do brinquedo que gira no chão? | piam | *pião | piao | Pião se escreve com ÃO no final: pi-ão. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase com a palavra escrita do jeito certo: 'A ___ da escola tem livros legais.' | *biblioteca | bibioteca | bibrioteca | Biblioteca se escreve com BL na sílaba bli: bi-bli-o-te-ca. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Escolha a forma certa da palavra com PR: | pofessor | profesor | *professor | Professor começa com PR e tem SS no meio: pro-fes-sor. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual é o jeito certo de escrever o nome da fruta amarela e comprida? | bananna | *banana | balana | Banana tem três sílabas simples: ba-na-na. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual palavra com CR está escrita corretamente? | *creme | queme | cereme | Creme começa com o encontro de consoantes CR: cre-me. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase: 'O ___ do jardim estava cheio de flores vermelhas.' | cavo | clavo | *cravo | Cravo se escreve com CR no começo: cra-vo. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual palavra completa a frase corretamente: 'O ___ voou bem alto no céu azul.'? | aviam | aviao | *avião | Avião termina com ÃO e leva til no A: a-vi-ão. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual é o jeito certo de escrever o nome do bicho que pula e coaxa na lagoa? | sapu | *sapo | ssapo | Sapo começa com apenas um S e termina com O: sa-po. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Escolha a forma certa da palavra com BR: | *brinquedo | binquedo | brimquedo | Brinquedo começa com BR e usa N antes de QU: brin-que-do. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase: 'Mamãe colocou o suco gelado na ___ de vidro.' | jara | garra | *jarra | Jarra se escreve com J e RR: jar-ra. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual palavra com GR está escrita corretamente? | gama | *grama | glama | Grama começa com GR: gra-ma. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase: 'O ___ da festa estava decorado com balões coloridos.' | salam | salao | *salão | Salão se escreve com ÃO no final: sa-lão. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Escolha a forma certa da palavra com DR: | dagão | *dragão | dragao | Dragão começa com DR e termina com ÃO: dra-gão. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual é o jeito certo de escrever o nome do objeto usado para varrer a casa? | *vassoura | vasoura | vassora | Vassoura tem SS e o ditongo OU: vas-sou-ra. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual palavra com FR está escrita corretamente? | futa | fluta | *fruta | Fruta começa com FR: fru-ta. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase: 'Papai abriu a ___ para entrar no quintal.' | pota | *porta | porrta | Porta tem R no meio da primeira sílaba: por-ta. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase: 'A ___ de chocolate ficou deliciosa.' | tota | *torta | torrta | Torta tem R no final da primeira sílaba: tor-ta. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual palavra com VR está escrita corretamente? | *palavra | palava | palavla | Palavra termina com a sílaba vra: pa-la-vra. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual é o jeito certo de escrever o nome do lugar onde os carros passam? | estada | esterada | *estrada | Estrada tem TR na segunda sílaba: es-tra-da. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Escolha a forma certa da palavra com GL: | gobo | *globo | grobo | Globo começa com GL: glo-bo. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase: 'O ___ da sala marca as horas do dia.' | *relógio | relogio | relójio | Relógio se escreve com G e acento agudo no O: re-ló-gio. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual palavra com BR está escrita corretamente? | caba | cabla | *cabra | Cabra tem BR na segunda sílaba: ca-bra. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase: 'Lucas guardou o lápis dentro do ___ escolar.' | *estojo | estogo | estôjo | Estojo se escreve com J e sem acento: es-to-jo. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual palavra com CL está escrita corretamente? | cima | *clima | crima | Clima começa com CL: cli-ma. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual é o jeito certo de escrever o nome do doce gelado de palito ou casquinha? | *sorvete | sovete | sorveti | Sorvete tem R na primeira sílaba e termina com E: sor-ve-te. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase: 'A ___ voou de flor em flor no jardim.' | boboleta | borbuleta | *borboleta | Borboleta tem R na primeira sílaba e O na segunda: bor-bo-le-ta. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase: 'Vovó fez um ___ quentinho para o café da tarde.' | bolu | bôlo | *bolo | Bolo se escreve sem acento e termina com O: bo-lo. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase: 'O ___ é um instrumento musical com teclas pretas e brancas.' | peano | *piano | pianu | Piano se escreve com I na primeira sílaba e O no final: pi-a-no. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase: 'A ___ da janela deixou o quarto bem ventilado.' | bisa | *brisa | briza | Brisa começa com BR e tem som de Z escrito com S: bri-sa. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Escolha a forma certa da palavra com FL: | *flauta | fauta | frauta | Flauta começa com FL: flau-ta. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase: 'As crianças brincaram na ___ do bairro.' | paça | *praça | prassa | Praça começa com PR e usa Ç: pra-ça. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual palavra com TR está escrita corretamente? | *trigo | tigo | tligo | Trigo começa com TR: tri-go. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase: 'O ___ da porta estava enferrujado.' | *prego | pego | plego | Prego começa com PR: pre-go. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase: 'O menino ganhou um ___ de ouro na corrida.' | *prêmio | pêmio | premio | Prêmio começa com PR e tem acento circunflexo no E: prê-mio. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
