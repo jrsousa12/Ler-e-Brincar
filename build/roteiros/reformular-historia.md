@@ -1,8 +1,8 @@
 # Roteiro para o Gemini reescrever as histórias em parágrafos
 
 Como usar: `node build/reformular.js pedir` preenche este roteiro com as histórias atuais e as perguntas
-(um arquivo por lote em `build/pedidos/reformular/`). O dono cola no Gemini e salva a resposta ao lado,
-com o nome que o motor indicar. Depois: `node build/reformular.js gravar`.
+(um arquivo por lote em `build/pedidos/reformular/`). O dono cola no Gemini, que devolve a resposta em .zip;
+salvar o .zip ao lado, com o nome que o motor indicar. Depois: `node build/reformular.js gravar`.
 
 ---- INÍCIO ----
 
@@ -38,6 +38,11 @@ Cada história começa com a linha "= " seguida do código dela; depois, um par�
 Primeiro parágrafo, com duas ou três frases.
 Segundo parágrafo, com duas ou três frases.
 Terceiro parágrafo, com duas ou três frases.
+
+## Entrega em arquivo .zip
+
+Gere um arquivo de texto chamado [ARQUIVO].txt com a resposta no formato acima e me entregue
+compactado num arquivo .zip chamado [ARQUIVO].zip, para download.
 
 ## As histórias como estão hoje
 

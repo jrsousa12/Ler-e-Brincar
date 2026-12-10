@@ -26,29 +26,33 @@ ok(R.reformulada({ texto: bom }) && !R.reformulada(h), 'reconhece formato novo')
 const c = copia('build/reformular.js');
 const ped = path.join(c.pasta, 'pedidos'), sw = path.join(c.pasta, 'sw.js');
 fs.writeFileSync(sw, "const VERSAO = 'lb-v7';\n");
-process.env.REFORMULAR_PASTA = ped; process.env.REFORMULAR_ZIP = path.join(c.pasta, 'pedidos.zip'); process.env.SW_ARQ = sw;
+process.env.REFORMULAR_PASTA = ped; process.env.SW_ARQ = sw;
 const rodar = args => { const { execFileSync } = require('child_process');
   try { return execFileSync('node', [path.join(__dirname, '../build/reformular.js'), ...args], { env: { ...process.env, CONTEUDO_RAIZ: c.pasta } }).toString(); }
   catch (e) { return e.stdout.toString(); } };
+// a cópia volta a historia-01 ao formato antigo, para o teste não depender do conteúdo real
+const antigo = ['Era uma vez um gato cinza chamado Tobias.', 'Um dia, ele perdeu seu chapéu vermelho.', 'Tobias procurou na cozinha, no quintal e embaixo da cama.', 'Foi quando viu o chapéu na cabeça do espantalho.', 'Tobias subiu no espantalho com cuidado e pegou seu chapéu de volta.', 'E voltou para casa feliz.'];
+require('child_process').execFileSync('node', [path.join(__dirname, '../build/item.js'), 'historia-01', 'texto:=' + JSON.stringify(antigo)], { env: { ...process.env, CONTEUDO_RAIZ: c.pasta } });
 ok(rodar(['pedir', '--qtd', '30']).includes('lote-01.txt'), 'pedir cria lote-01');
-ok(fs.existsSync(process.env.REFORMULAR_ZIP), 'pedir entrega os lotes em .zip');
 const lote1 = fs.readFileSync(path.join(ped, 'lote-01.txt'), 'utf8');
-ok(lote1.startsWith('# ids: historia-01,') && lote1.includes('Texto atual:') && lote1.includes('[pista]') && lote1.includes('Nível 1:'), 'pedido traz texto, perguntas e regras');
+ok(lote1.startsWith('# ids: historia-01,') && lote1.includes('Texto atual:') && lote1.includes('[pista]') && lote1.includes('Nível 1:') && lote1.includes('lote-01-resposta.zip'), 'pedido traz texto, perguntas e regras');
 ok(fs.existsSync(path.join(ped, 'lote-03.txt')) && rodar(['pedir']).includes('Nada novo'), 'divide em lotes e não repete as já pedidas');
-fs.writeFileSync(path.join(ped, 'lote-01-resposta.txt'), `= historia-01
+const tmpTxt = path.join(c.pasta, 'lote-01-resposta.txt'); // o Gemini manda em .zip
+fs.writeFileSync(tmpTxt, `= historia-01
 Era uma vez um gato cinza chamado Tobias. Ele usava seu chapéu vermelho.
 Um dia, Tobias perdeu o chapéu. Procurou na cozinha, no quintal e embaixo da cama.
 Foi quando viu o chapéu na cabeça do espantalho. Subiu com cuidado e pegou de volta.
 = historia-02
 Curto demais.
 `);
+require('child_process').execFileSync('zip', ['-j', '-q', path.join(ped, 'lote-01-resposta.zip'), tmpTxt]);
 ok(rodar(['gravar', '--ver']).includes('1 passariam') && fs.readFileSync(sw, 'utf8').includes('lb-v7'), '--ver não grava');
 const saida = rodar(['gravar']);
 ok(saida.includes('1 gravada(s)') && fs.existsSync(path.join(ped, 'lote-01-conferencia.txt')), 'grava a boa e barra a ruim');
 ok(fs.readFileSync(sw, 'utf8').includes('lb-v8'), 'sobe a VERSAO');
 ok(c.ler('historias.js').includes('Ele usava seu chapéu vermelho.'), 'texto novo gravado');
 ok(c.validar().cod === 0, 'validador aceita o formato novo');
-ok(rodar([]).includes('1 de '), 'painel conta a reformulada');
+ok(/reformuladas: \d+ de/.test(rodar([])), 'painel conta as reformuladas');
 c.apagar();
 
 console.log(falhas ? falhas + ' falha(s)' : 'OK: reformular histórias');

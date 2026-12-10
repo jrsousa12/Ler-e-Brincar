@@ -24,7 +24,7 @@ Exemplos:
 ## Outras ideias
 
 ## Decisões tomadas (para não perguntar de novo)
-- 10/12: pedidos para o Gemini (reformular histórias e próximos lotes) vão ao dono sempre em `.zip`.
+- 10/12: pedidos ao Gemini vão em `.txt`; o roteiro pede que o Gemini devolva a resposta em `.zip` (ex.: `lote-02-resposta.zip`).
 - 24/11: a voz do aparelho fala em português do Brasil (conferido pelo dono).
 - 24/11: a impressão dos desenhos funciona no tablet e no celular (conferido pelo dono).
 - 09/12: toda tarefa concluída (testes OK) sobe ao `main` sem perguntar: commit na branch da sessão, depois mesclar no `main` e enviar.

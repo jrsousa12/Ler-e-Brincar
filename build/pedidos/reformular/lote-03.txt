@@ -1,5 +1,5 @@
 # ids: historia-11, historia-12, historia-13, historia-14, historia-15
-# Cole no Gemini tudo abaixo desta linha. Salve a resposta como lote-03-resposta.txt nesta pasta.
+# Cole no Gemini tudo abaixo desta linha. O Gemini devolve lote-03-resposta.zip: salve nesta pasta.
 
 Você vai REESCREVER 5 histórias curtas de um app de leitura para uma criança de 8 anos
 (2º e 3º ano do Ensino Fundamental, BNCC), em português do Brasil.
@@ -35,6 +35,11 @@ Cada história começa com a linha "= " seguida do código dela; depois, um par�
 Primeiro parágrafo, com duas ou três frases.
 Segundo parágrafo, com duas ou três frases.
 Terceiro parágrafo, com duas ou três frases.
+
+## Entrega em arquivo .zip
+
+Gere um arquivo de texto chamado lote-03-resposta.txt com a resposta no formato acima e me entregue
+compactado num arquivo .zip chamado lote-03-resposta.zip, para download.
 
 ## As histórias como estão hoje
 
