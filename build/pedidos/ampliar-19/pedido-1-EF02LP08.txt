@@ -1,0 +1,157 @@
+Você vai criar 1 questões de Língua Portuguesa em português do Brasil
+para uma criança de 8 anos (BNCC, 2º ano do Ensino Fundamental) que tem dificuldade na matéria.
+Tema do lote: separar certo as palavras na frase (sem juntar nem cortar palavras).
+São questões curtas sobre a língua (escrita, sons, sílabas, frases), não de leitura de texto.
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Cada questão é um objeto assim:
+
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": ["galinha", "galina", "galiha"],
+    "correta": 0,
+    "explicacao": "Galinha se escreve com NH: ga-li-nha.",
+    "tiposErradas": ["falta-letra", "troca-letra"]
+  }
+]
+
+- "id": número de 1 em diante.
+- "enunciado": a pergunta, curta e clara (no máximo 2 frases). Pode trazer uma frase ou palavras para a criança olhar,
+  entre aspas simples. Ex.: "Qual palavra completa a frase 'O ___ late muito.'?"
+- "opcoes": exatamente 3 opções, curtas (de preferência uma palavra ou uma frase pequena), todas diferentes.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira). Varie a posição ao longo do lote.
+- "explicacao": 1 ou 2 frases simples que dizem a resposta certa e por quê (ex.: a regra ou a separação em sílabas).
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem (lista abaixo).
+
+## Regras
+
+- Só uma opção pode estar certa. A certa tem no máximo 60 letras.
+- As erradas são erros que uma criança de 8 anos de verdade cometeria, nunca bobagens.
+- Varie o jeito da pergunta: escolher a escrita certa, completar a frase, contar ou separar sílabas,
+  achar a palavra que rima, escolher o sinal de pontuação, achar o nome ou a ação na frase, conforme o tema.
+- Palavras do dia a dia de uma criança: casa, escola, família, bichos, comida, brincadeiras.
+
+## Tipos de errada
+
+- "troca-letra": troca uma letra ou sílaba por outra parecida no som (ss/ç, x/ch, lh/li, m/n, g/j, r/rr).
+- "falta-letra": esquece uma letra, um acento ou o til.
+- "sobra-letra": põe letra, acento ou sinal a mais.
+- "junta-separa": junta palavras que são separadas ou separa uma palavra que é junta (ou erra a separação das sílabas).
+- "conta-errada": um a mais ou um a menos (sílabas, letras, palavras).
+- "parecida": palavra de verdade, parecida na escrita ou no som, mas que não serve na pergunta.
+- "outra-classe": palavra de outro tipo (um verbo quando se pede um nome, um nome quando se pede uma qualidade...).
+- "sinal-errado": outro sinal de pontuação ou outro acento.
+
+## Cuidados de escrita
+
+- Português do Brasil, com a ortografia oficial (a certa precisa estar 100% certa).
+- Não use o caractere "|" em nenhum lugar, nem aspas duplas dentro dos textos (use aspas simples).
+- Nenhuma opção ou explicação pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Nada assustador ou triste demais.
+
+Atenção: todas as 1 questões são deste tema (BNCC EF02LP08).
+A lista é longa: entregue o JSON num arquivo EF02LP08.zip, com EF02LP08.json dentro (se não puder mandar arquivo, responda só com o JSON).
+Não repita nem copie estas, que já existem no app (nem com outras palavras):
+- Quantas palavras tem "Eu amo meu cachorro"? → 4
+- Qual frase está escrita com os espaços certos entre as palavras? → O gato bebeu leite.
+- Quantas palavras existem na frase 'A menina brinca de boneca.'? → 5 palavras
+- Qual opção mostra o jeito certo de escrever? → Eu gosto de bolo.
+- Na frase 'O sol brilha no céu.', qual palavra está escrita junta por engano em 'Osol brilh → O sol
+- Qual frase NÃO tem palavras grudadas nem cortadas? → Meu pai comprou pão.
+- Quantas palavras tem a frase 'Vovó fez suco de laranja.'? → 5 palavras
+- Como se escreve corretamente a frase que está toda junta: 'Apipoc estáquente.'? → A pipoca está quente.
+- Qual palavra foi cortada no meio por engano na frase 'O ca chorro latiu alto.'? → cachorro
+- Escolha a frase escrita do jeito certo: → Vamos jogar bola agora.
+- Quantas palavras tem na frase 'O pato nada no lago.'? → 5 palavras
+- Qual opção separa direito as palavras? → A escola é legal.
+- Na frase 'Eu vi uma borboleta azul.', qual é a quarta palavra? → borboleta
+- Qual frase está certa, sem juntar 'de' com a palavra seguinte? → Eu tomei copo de água.
+- Quantas palavras existem em 'Mamãe leu um livro.'? → 4 palavras
+- Qual palavra ficou cortada sem precisar na frase 'A ba nana está madura.'? → banana
+- Qual frase está escrita com os espaços certos? → Hoje faz muito calor.
+- Como se escreve certo a frase 'Omenino caiu nachão.'? → O menino caiu no chão.
+- Quantas palavras tem a frase 'Meu amigo ganhou uma bicicleta.'? → 5 palavras
+- Qual frase está escrita corretamente? → A galinha botou ovo.
+- Na frase 'O sapo pulou na lagoa.', quantas palavras começam com vogal? → 1 palavra
+- Escolha a opção sem erros de espaço: → Eu arrumei minha mochila.
+- Quantas palavras tem na frase 'Os peixes nadam no rio.'? → 5 palavras
+- Qual frase separa corretamente a palavra 'e'? → Pão e queijo são gostosos.
+- Qual opção está certa? → A tartaruga anda devagar.
+- Quantas palavras tem a frase 'Eu adoro brincar no parque!'? → 5 palavras
+- Qual frase tem os espaços certos entre todas as palavras? → A vovó fez bolo de milho.
+- Escolha a frase escrita com os espaços corretos: → Meu cachorro gosta de correr.
+- Qual opção mostra a frase sem palavras grudadas? → O passarinho cantou na árvore.
+- Qual frase está escrita do jeito certo? → Eu escovo os dentes cedo.
+- Marque a frase em que nenhuma palavra foi cortada: → A borboleta pousou na flor.
+- Qual frase separa direitinho todas as palavras? → O coelho comeu cenoura.
+- Escolha a opção com os espaços certos na frase: → Nós vamos passear no domingo.
+- Qual frase está escrita sem erros de separação? → A professora leu uma história.
+- Qual destas frases está escrita corretamente? → O macaco pulou no galho.
+- Marque a frase que tem os espaços nos lugares certos: → Minha irmã ganhou um patins.
+- Qual opção apresenta a frase escrita certa? → O ônibus parou na esquina.
+- Escolha a frase que não tem palavras juntas por engano: → A chuva molhou o jardim.
+- Qual frase está com todas as palavras separadas do jeito certo? → Papai lavou o carro ontem.
+- Qual destas opções está escrita sem cortar palavras? → O elefante bebeu muita água.
+- Marque a frase escrita corretamente: → A formiga carregou a folha.
+- Qual frase mostra os espaços certos entre as palavras? → Os alunos pintaram o desenho.
+- Escolha a opção escrita do jeito certo: → Tia Carla trouxe doces gostosos.
+- Quantas palavras tem a frase 'O gato dorme no tapete.'? → 5 palavras
+- Quantas palavras existem na frase 'Eu gosto de uva.'? → 4 palavras
+- Quantas palavras tem na frase 'A vaca dá leite.'? → 4 palavras
+- Quantas palavras tem a frase 'Meu tio toca violão.'? → 4 palavras
+- Quantas palavras existem em 'O céu está azul hoje.'? → 5 palavras
+- Quantas palavras tem a frase 'Bia comeu pão com manteiga.'? → 5 palavras
+- Quantas palavras tem na frase 'O leão rugiu alto.'? → 4 palavras
+- Quantas palavras existem na frase 'Nós brincamos no quintal.'? → 4 palavras
+- Quantas palavras tem a frase 'A bola rolou para longe.'? → 5 palavras
+- Quantas palavras existem em 'Vovô regou as plantas.'? → 4 palavras
+- Quantas palavras tem a frase 'O trem apitou na estação.'? → 5 palavras
+- Quantas palavras tem na frase 'Léo desenhou um foguete.'? → 4 palavras
+- Quantas palavras existem na frase 'A janela ficou aberta.'? → 4 palavras
+- Quantas palavras tem a frase 'Os patinhos nadam juntos.'? → 4 palavras
+- Quantas palavras tem na frase 'Mamãe comprou maçã e pera.'? → 5 palavras
+- Quantas palavras existem em 'O carro vermelho parou.'? → 4 palavras
+- Quantas palavras tem a frase 'Pedro guardou os brinquedos.'? → 4 palavras
+- Quantas palavras tem na frase 'A lua brilha de noite.'? → 5 palavras
+- Como se escreve corretamente a frase junta: 'Osol nasceu cedo.'? → O sol nasceu cedo.
+- Como se escreve certo a frase: 'Aboneca caiu nochão.'? → A boneca caiu no chão.
+- Como se escreve corretamente: 'Eucomi arroz efeijão.'? → Eu comi arroz e feijão.
+- Como se escreve certo a frase: 'Opássaro voou parao céu.'? → O pássaro voou para o céu.
+- Como se escreve corretamente: 'Meupai faz café.'? → Meu pai faz café.
+- Como se escreve certo a frase: 'Agalinha cisca noquintal.'? → A galinha cisca no quintal.
+- Como se escreve corretamente: 'Opeixe nada noaquário.'? → O peixe nada no aquário.
+- Como se escreve certo a frase: 'Eutenho umcarro azul.'? → Eu tenho um carro azul.
+- Como se escreve corretamente: 'Avaca come capimverde.'? → A vaca come capim verde.
+- Como se escreve certo a frase: 'Omenino leu umlivro.'? → O menino leu um livro.
+- Como se escreve corretamente: 'Asopa está bemquente.'? → A sopa está bem quente.
+- Como se escreve certo a frase: 'Ovento balança asfolhas.'? → O vento balança as folhas.
+- Como se escreve corretamente: 'Eubebi leite gelado.'? → Eu bebi leite gelado.
+- Como se escreve certo a frase: 'Acasa tem portaverde.'? → A casa tem porta verde.
+- Qual palavra foi cortada no meio na frase 'A gi rafa tem pescoço longo.'? → girafa
+- Qual palavra ficou cortada sem precisar em 'O ca valo correu no pasto.'? → cavalo
+- Qual palavra foi cortada por engano em 'Eu comi ma carrão no almoço.'? → macarrão
+- Qual palavra ficou separada por engano em 'A tar taruga entrou no casco.'? → tartaruga
+- Qual palavra foi cortada no meio em 'O ja caré abriu a boca.'? → jacaré
+- Qual palavra ficou cortada sem precisar em 'Meu ca derno caiu da mesa.'? → caderno
+- Na frase 'O macaquinho comeu banana.', qual é a segunda palavra? → macaquinho
+- Na frase 'A menina pulou corda.', qual é a terceira palavra? → pulou
+- Na frase 'Meu avô conta histórias.', qual é a última palavra? → histórias
+- Na frase 'O cachorro dormiu na casinha.', qual é a quarta palavra? → na
+- Qual frase separa corretamente a palavra 'de'? → Eu gosto de suco.
+- Qual frase separa corretamente a palavra 'no'? → O livro está no sofá.
+- Qual frase separa corretamente a palavra 'na'? → A boneca está na cama.
+- Qual frase separa corretamente a palavra 'com'? → Eu brinco com meu irmão.
+- Qual frase separa corretamente a palavra 'um'? → Eu vi um sapo verde.
+- Qual frase separa corretamente a palavra 'uma'? → Ela ganhou uma flor.
+- Qual frase separa corretamente a palavra 'do'? → O rabo do gato é longo.
+- Qual frase separa corretamente a palavra 'da'? → A porta da sala fechou.
+- Qual frase separa corretamente a palavra 'os'? → Eu guardei os lápis.
+- Qual frase separa corretamente a palavra 'as'? → Mamãe lavou as frutas.
+- Qual opção mostra um cumprimento escrito em duas palavras separadas? → bom dia
+- Qual opção mostra um pedido educado escrito em duas palavras? → por favor
+- Qual opção mostra o nome de uma flor escrito numa palavra só? → girassol
+- Qual opção mostra uma brincadeira escrita numa palavra só? → passatempo
