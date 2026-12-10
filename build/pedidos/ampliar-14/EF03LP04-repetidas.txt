@@ -1,0 +1,5 @@
+# Questões tiradas por repetir uma que já existe (o tema volta numa próxima rodada com o que faltar)
+- Qual palavra está escrita com o acento errado?
+- Qual par tem duas palavras com acento circunflexo (^)?
+- Qual par tem duas palavras com acento agudo (´)?
+- Qual é o jeito certo de escrever o nome do número 3?

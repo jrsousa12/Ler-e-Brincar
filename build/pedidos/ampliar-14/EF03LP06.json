@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é a sílaba mais forte (tônica) da palavra 'bo-ne-ca'?",
+    "opcoes": [
+      "ne",
+      "bo",
+      "ca"
+    ],
+    "correta": 0,
+    "explicacao": "Chamando a palavra bo-NE-ca, percebemos que NE é a sílaba mais forte.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Na palavra 'ca-va-lo', qual é a sílaba tônica?",
+    "opcoes": [
+      "ca",
+      "va",
+      "lo"
+    ],
+    "correta": 1,
+    "explicacao": "Em ca-VA-lo, a sílaba mais forte é VA.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  }
+]

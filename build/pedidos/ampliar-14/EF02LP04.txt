@@ -1,0 +1,21 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-14/EF02LP04.json por build/importar-lp.js (20 itens)
+escolha | Qual é o jeito certo de escrever o nome do veículo de duas rodas que pedalamos? | *bicicleta | bicicreta | biciceta | Bicicleta tem o encontro de consoantes CL: bi-ci-cle-ta. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase com a palavra escrita corretamente: 'A ___ de papel colorido enfeitou a festa.' | for | *flor | flôr | Flor começa com o encontro FL e não leva acento. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual palavra começa com encontro de consoantes? | casa | sapo | *prato | Prato começa com PR (duas consoantes juntas): pra-to. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual é o jeito certo de escrever o nome do lugar onde guardamos os livros na parede? | *prateleira | pateleira | plateleira | Prateleira começa com PR: pra-te-lei-ra. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase: 'O copo de ___ caiu no chão e quebrou.' | vido | *vidro | virdo | Vidro tem o encontro DR na segunda sílaba: vi-dro. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual palavra tem o encontro de consoantes BL? | bola | bule | *blusa | Blusa começa com BL: blu-sa. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual é o jeito certo de escrever o nome da cor escura da noite? | *preto | peto | pleto | Preto começa com PR: pre-to. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase: 'O ___ passou apitando pelos trilhos.' | tem | *trem | ten | Trem começa com TR e termina com M. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual palavra começa com o encontro GR? | gato | gota | *grade | Grade começa com GR: gra-de. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual é o jeito certo de escrever o nome do livro usado para contar histórias? | *livro | livo | lívro | Livro tem o encontro VR: li-vro. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase: 'A ___ brilhava forte no céu escuro.' | estela | *estrela | estlera | Estrela tem o encontro TR na segunda sílaba: es-tre-la. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual palavra tem o encontro de consoantes FR? | faca | fogo | *frio | Frio começa com FR: fri-o. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual é o jeito certo de escrever o nome da parte do corpo entre o ombro e a mão? | *braço | baço | blaco | Braço começa com BR e usa Ç: bra-ço. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase: 'O ___ listrado mora na savana.' | tige | *tigre | tirge | Tigre tem o encontro GR: ti-gre. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual palavra começa com o encontro PL? | pato | pipa | *placa | Placa começa com PL: pla-ca. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual é o jeito certo de escrever o nome da cor da nuvem e do algodão? | *branco | banco | blanço | Branco começa com BR: bran-co. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase: 'O ___ de futebol da escola é grande.' | *clube | cube | crube | Clube começa com CL: clu-be. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual palavra tem o encontro de consoantes CR? | casa | copo | *creme | Creme começa com CR: cre-me. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Qual é o jeito certo de escrever o nome do animal listrado parecido com o cavalo? | *zebra | zeba | zebla | Zebra tem o encontro BR: ze-bra. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04
+escolha | Complete a frase: 'Mamãe cortou a ___ madura para o lanche.' | futa | *fruta | fluta | Fruta começa com FR: fru-ta. | titulo=Ler e escrever palavras | nivel=1 | bncc=EF02LP04

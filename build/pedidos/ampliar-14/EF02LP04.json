@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é o jeito certo de escrever o nome do veículo de duas rodas que pedalamos?",
+    "opcoes": [
+      "bicicleta",
+      "bicicreta",
+      "biciceta"
+    ],
+    "correta": 0,
+    "explicacao": "Bicicleta tem o encontro de consoantes CL: bi-ci-cle-ta.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Complete a frase com a palavra escrita corretamente: 'A ___ de papel colorido enfeitou a festa.'",
+    "opcoes": [
+      "for",
+      "flor",
+      "flôr"
+    ],
+    "correta": 1,
+    "explicacao": "Flor começa com o encontro FL e não leva acento.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Qual palavra começa com encontro de consoantes?",
+    "opcoes": [
+      "casa",
+      "sapo",
+      "prato"
+    ],
+    "correta": 2,
+    "explicacao": "Prato começa com PR (duas consoantes juntas): pra-to.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual é o jeito certo de escrever o nome do lugar onde guardamos os livros na parede?",
+    "opcoes": [
+      "prateleira",
+      "pateleira",
+      "plateleira"
+    ],
+    "correta": 0,
+    "explicacao": "Prateleira começa com PR: pra-te-lei-ra.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Complete a frase: 'O copo de ___ caiu no chão e quebrou.'",
+    "opcoes": [
+      "vido",
+      "vidro",
+      "virdo"
+    ],
+    "correta": 1,
+    "explicacao": "Vidro tem o encontro DR na segunda sílaba: vi-dro.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Qual palavra tem o encontro de consoantes BL?",
+    "opcoes": [
+      "bola",
+      "bule",
+      "blusa"
+    ],
+    "correta": 2,
+    "explicacao": "Blusa começa com BL: blu-sa.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual é o jeito certo de escrever o nome da cor escura da noite?",
+    "opcoes": [
+      "preto",
+      "peto",
+      "pleto"
+    ],
+    "correta": 0,
+    "explicacao": "Preto começa com PR: pre-to.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Complete a frase: 'O ___ passou apitando pelos trilhos.'",
+    "opcoes": [
+      "tem",
+      "trem",
+      "ten"
+    ],
+    "correta": 1,
+    "explicacao": "Trem começa com TR e termina com M.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Qual palavra começa com o encontro GR?",
+    "opcoes": [
+      "gato",
+      "gota",
+      "grade"
+    ],
+    "correta": 2,
+    "explicacao": "Grade começa com GR: gra-de.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual é o jeito certo de escrever o nome do livro usado para contar histórias?",
+    "opcoes": [
+      "livro",
+      "livo",
+      "lívro"
+    ],
+    "correta": 0,
+    "explicacao": "Livro tem o encontro VR: li-vro.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Complete a frase: 'A ___ brilhava forte no céu escuro.'",
+    "opcoes": [
+      "estela",
+      "estrela",
+      "estlera"
+    ],
+    "correta": 1,
+    "explicacao": "Estrela tem o encontro TR na segunda sílaba: es-tre-la.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Qual palavra tem o encontro de consoantes FR?",
+    "opcoes": [
+      "faca",
+      "fogo",
+      "frio"
+    ],
+    "correta": 2,
+    "explicacao": "Frio começa com FR: fri-o.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual é o jeito certo de escrever o nome da parte do corpo entre o ombro e a mão?",
+    "opcoes": [
+      "braço",
+      "baço",
+      "blaco"
+    ],
+    "correta": 0,
+    "explicacao": "Braço começa com BR e usa Ç: bra-ço.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Complete a frase: 'O ___ listrado mora na savana.'",
+    "opcoes": [
+      "tige",
+      "tigre",
+      "tirge"
+    ],
+    "correta": 1,
+    "explicacao": "Tigre tem o encontro GR: ti-gre.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Qual palavra começa com o encontro PL?",
+    "opcoes": [
+      "pato",
+      "pipa",
+      "placa"
+    ],
+    "correta": 2,
+    "explicacao": "Placa começa com PL: pla-ca.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Qual é o jeito certo de escrever o nome da cor da nuvem e do algodão?",
+    "opcoes": [
+      "branco",
+      "banco",
+      "blanço"
+    ],
+    "correta": 0,
+    "explicacao": "Branco começa com BR: bran-co.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Complete a frase: 'O ___ de futebol da escola é grande.'",
+    "opcoes": [
+      "clube",
+      "cube",
+      "crube"
+    ],
+    "correta": 0,
+    "explicacao": "Clube começa com CL: clu-be.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Qual palavra tem o encontro de consoantes CR?",
+    "opcoes": [
+      "casa",
+      "copo",
+      "creme"
+    ],
+    "correta": 2,
+    "explicacao": "Creme começa com CR: cre-me.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual é o jeito certo de escrever o nome do animal listrado parecido com o cavalo?",
+    "opcoes": [
+      "zebra",
+      "zeba",
+      "zebla"
+    ],
+    "correta": 0,
+    "explicacao": "Zebra tem o encontro BR: ze-bra.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Complete a frase: 'Mamãe cortou a ___ madura para o lanche.'",
+    "opcoes": [
+      "futa",
+      "fruta",
+      "fluta"
+    ],
+    "correta": 1,
+    "explicacao": "Fruta começa com FR: fru-ta.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  }
+]

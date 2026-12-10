@@ -1,0 +1,17 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-14/EF03LP03.json por build/importar-lp.js (16 itens)
+escolha | Qual é o jeito certo de escrever o nome do objeto que usamos para ver o rosto? | *espelho | espelio | espelo | Espelho se escreve com LH na última sílaba: es-pe-lho. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Complete a frase com a palavra escrita corretamente: 'O ___ dormiu na casinha do quintal.' | cachoro | *cachorro | xachorro | Cachorro começa com CA, tem CHO no meio e RR: ca-chor-ro. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Qual é o jeito certo de escrever o nome do calçado que usamos em casa? | *chinelo | xinelo | cinelo | Chinelo começa com CH: chi-ne-lo. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Complete a frase: 'A ___ voou da colmeia até a flor.' | abelia | *abelha | abela | Abelha se escreve com LH: a-be-lha. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Qual é o jeito certo de escrever o nome do bicho orelhudo que gosta de cenoura? | *coelho | coelio | coelo | Coelho se escreve com LH: co-e-lho. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Complete a frase: 'O menino guardou os cadernos na ___.' | moxila | *mochila | mocila | Mochila se escreve com CH na segunda sílaba: mo-chi-la. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Qual palavra tem NH na última sílaba? | folha | bicho | *cozinha | Cozinha termina com NHA: co-zi-nha. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Qual é o jeito certo de escrever o nome do pano usado para secar o corpo? | *toalha | toalia | toala | Toalha se escreve com LH: to-a-lha. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Complete a frase: 'O ___ da mamãe ficou pronto no fogão.' | lanxe | *lanche | lance | Lanche termina com CHE: lan-che. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Qual é o jeito certo de escrever o nome da moeda usada para comprar coisas? | *dinheiro | dineiro | dinhero | Dinheiro se escreve com NH e EI: di-nhei-ro. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Complete a frase: 'A ___ caiu da árvore com o vento.' | folia | *folha | fola | Folha se escreve com LH: fo-lha. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Qual é o jeito certo de escrever o nome do alimento usado para fazer bolo? | *farinha | farina | fariha | Farinha se escreve com NH: fa-ri-nha. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Complete a frase: 'O menino machucou o ___ jogando bola.' | joelio | *joelho | joelo | Joelho se escreve com LH: jo-e-lho. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Qual é o jeito certo de escrever o nome do doce redondo com recheio? | *bolacha | bolaxa | bolaca | Bolacha se escreve com CH na última sílaba: bo-la-cha. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Complete a frase: 'A ___ do sítio botou três ovos hoje.' | galina | *galinha | galia | Galinha se escreve com NH: ga-li-nha. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03
+escolha | Qual palavra se escreve com LH na última sílaba? | rainha | chuveiro | *repolho | Repolho termina com LHO: re-po-lho. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03

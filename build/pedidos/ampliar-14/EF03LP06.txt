@@ -1,0 +1,3 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-14/EF03LP06.json por build/importar-lp.js (2 itens)
+escolha | Qual é a sílaba mais forte (tônica) da palavra 'bo-ne-ca'? | *ne | bo | ca | Chamando a palavra bo-NE-ca, percebemos que NE é a sílaba mais forte. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Na palavra 'ca-va-lo', qual é a sílaba tônica? | ca | *va | lo | Em ca-VA-lo, a sílaba mais forte é VA. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06

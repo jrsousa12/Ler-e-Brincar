@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é o jeito certo de escrever o nome do objeto que usamos para ver o rosto?",
+    "opcoes": [
+      "espelho",
+      "espelio",
+      "espelo"
+    ],
+    "correta": 0,
+    "explicacao": "Espelho se escreve com LH na última sílaba: es-pe-lho.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Complete a frase com a palavra escrita corretamente: 'O ___ dormiu na casinha do quintal.'",
+    "opcoes": [
+      "cachoro",
+      "cachorro",
+      "xachorro"
+    ],
+    "correta": 1,
+    "explicacao": "Cachorro começa com CA, tem CHO no meio e RR: ca-chor-ro.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual é o jeito certo de escrever o nome do calçado que usamos em casa?",
+    "opcoes": [
+      "chinelo",
+      "xinelo",
+      "cinelo"
+    ],
+    "correta": 0,
+    "explicacao": "Chinelo começa com CH: chi-ne-lo.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Complete a frase: 'A ___ voou da colmeia até a flor.'",
+    "opcoes": [
+      "abelia",
+      "abelha",
+      "abela"
+    ],
+    "correta": 1,
+    "explicacao": "Abelha se escreve com LH: a-be-lha.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual é o jeito certo de escrever o nome do bicho orelhudo que gosta de cenoura?",
+    "opcoes": [
+      "coelho",
+      "coelio",
+      "coelo"
+    ],
+    "correta": 0,
+    "explicacao": "Coelho se escreve com LH: co-e-lho.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Complete a frase: 'O menino guardou os cadernos na ___.'",
+    "opcoes": [
+      "moxila",
+      "mochila",
+      "mocila"
+    ],
+    "correta": 1,
+    "explicacao": "Mochila se escreve com CH na segunda sílaba: mo-chi-la.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Qual palavra tem NH na última sílaba?",
+    "opcoes": [
+      "folha",
+      "bicho",
+      "cozinha"
+    ],
+    "correta": 2,
+    "explicacao": "Cozinha termina com NHA: co-zi-nha.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual é o jeito certo de escrever o nome do pano usado para secar o corpo?",
+    "opcoes": [
+      "toalha",
+      "toalia",
+      "toala"
+    ],
+    "correta": 0,
+    "explicacao": "Toalha se escreve com LH: to-a-lha.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Complete a frase: 'O ___ da mamãe ficou pronto no fogão.'",
+    "opcoes": [
+      "lanxe",
+      "lanche",
+      "lance"
+    ],
+    "correta": 1,
+    "explicacao": "Lanche termina com CHE: lan-che.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual é o jeito certo de escrever o nome da moeda usada para comprar coisas?",
+    "opcoes": [
+      "dinheiro",
+      "dineiro",
+      "dinhero"
+    ],
+    "correta": 0,
+    "explicacao": "Dinheiro se escreve com NH e EI: di-nhei-ro.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Complete a frase: 'A ___ caiu da árvore com o vento.'",
+    "opcoes": [
+      "folia",
+      "folha",
+      "fola"
+    ],
+    "correta": 1,
+    "explicacao": "Folha se escreve com LH: fo-lha.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Qual é o jeito certo de escrever o nome do alimento usado para fazer bolo?",
+    "opcoes": [
+      "farinha",
+      "farina",
+      "fariha"
+    ],
+    "correta": 0,
+    "explicacao": "Farinha se escreve com NH: fa-ri-nha.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Complete a frase: 'O menino machucou o ___ jogando bola.'",
+    "opcoes": [
+      "joelio",
+      "joelho",
+      "joelo"
+    ],
+    "correta": 1,
+    "explicacao": "Joelho se escreve com LH: jo-e-lho.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual é o jeito certo de escrever o nome do doce redondo com recheio?",
+    "opcoes": [
+      "bolacha",
+      "bolaxa",
+      "bolaca"
+    ],
+    "correta": 0,
+    "explicacao": "Bolacha se escreve com CH na última sílaba: bo-la-cha.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Complete a frase: 'A ___ do sítio botou três ovos hoje.'",
+    "opcoes": [
+      "galina",
+      "galinha",
+      "galia"
+    ],
+    "correta": 1,
+    "explicacao": "Galinha se escreve com NH: ga-li-nha.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual palavra se escreve com LH na última sílaba?",
+    "opcoes": [
+      "rainha",
+      "chuveiro",
+      "repolho"
+    ],
+    "correta": 2,
+    "explicacao": "Repolho termina com LHO: re-po-lho.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  }
+]

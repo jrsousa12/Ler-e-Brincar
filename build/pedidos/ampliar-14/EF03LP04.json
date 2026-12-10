@@ -1,0 +1,272 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é o jeito certo de escrever o nome da fruta amarela usada na vitamina?",
+    "opcoes": [
+      "mamão",
+      "maracujá",
+      "maracuja"
+    ],
+    "correta": 1,
+    "explicacao": "Maracujá tem som forte e aberto no final, por isso leva acento agudo no A.",
+    "tiposErradas": [
+      "parecida",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Complete a frase com a palavra escrita corretamente: 'O ___ da escola estava cheio de alunos.'",
+    "opcoes": [
+      "pátio",
+      "patio",
+      "pâtio"
+    ],
+    "correta": 0,
+    "explicacao": "Pátio tem som aberto na primeira sílaba e leva acento agudo no A.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Qual palavra usa acento circunflexo (^) para marcar o som fechado?",
+    "opcoes": [
+      "jacaré",
+      "picolé",
+      "triângulo"
+    ],
+    "correta": 2,
+    "explicacao": "Triângulo tem som fechado no Â e usa acento circunflexo: tri-ân-gu-lo.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual é o jeito certo de escrever o nome da fruta redonda de casca aveludada?",
+    "opcoes": [
+      "pessego",
+      "péssego",
+      "pêssego"
+    ],
+    "correta": 2,
+    "explicacao": "Pêssego leva acento circunflexo no primeiro E porque tem som fechado.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Complete a frase: 'Vovó guardou as roupas na ___.'",
+    "opcoes": [
+      "cômoda",
+      "comoda",
+      "cómoda"
+    ],
+    "correta": 0,
+    "explicacao": "Cômoda tem som fechado no primeiro O e usa acento circunflexo (^).",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Na frase 'O tênis novo apertou o pé.', qual acento há em 'tênis'?",
+    "opcoes": [
+      "acento circunflexo",
+      "acento agudo",
+      "til"
+    ],
+    "correta": 0,
+    "explicacao": "Em tênis, o E tem som fechado e recebe acento circunflexo (^).",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual é o jeito certo de escrever o nome do objeto que gruda na geladeira?",
+    "opcoes": [
+      "ima",
+      "imã",
+      "ímã"
+    ],
+    "correta": 2,
+    "explicacao": "Ímã leva acento agudo no I e til no A: í-mã.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Complete a frase: 'O ___ da festa estava cheio de balões coloridos.'",
+    "opcoes": [
+      "salão",
+      "pátio",
+      "patio"
+    ],
+    "correta": 1,
+    "explicacao": "Pátio leva acento agudo no A: pá-ti-o.",
+    "tiposErradas": [
+      "parecida",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual palavra tem acento agudo (´) na primeira sílaba?",
+    "opcoes": [
+      "fábrica",
+      "robô",
+      "metrô"
+    ],
+    "correta": 0,
+    "explicacao": "Fábrica tem som aberto no primeiro A e leva acento agudo: fá-bri-ca.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Complete a frase: 'A professora escreveu o ___ no quadro.'",
+    "opcoes": [
+      "titulo",
+      "título",
+      "tîtulo"
+    ],
+    "correta": 1,
+    "explicacao": "Título leva acento agudo no primeiro I: tí-tu-lo.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Qual é o jeito certo de escrever o nome do móvel onde guardamos roupas?",
+    "opcoes": [
+      "armario",
+      "armáriu",
+      "armário"
+    ],
+    "correta": 2,
+    "explicacao": "Armário tem som aberto no segundo A e leva acento agudo: ar-má-ri-o.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Na frase 'O avô comprou um boné.', qual palavra tem acento agudo?",
+    "opcoes": [
+      "boné",
+      "avô",
+      "comprou"
+    ],
+    "correta": 0,
+    "explicacao": "Boné tem acento agudo (´) no E final; já avô tem acento circunflexo (^).",
+    "tiposErradas": [
+      "sinal-errado",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Qual é o jeito certo de escrever o nome do instrumento usado para ver estrelas?",
+    "opcoes": [
+      "telescopio",
+      "telescópio",
+      "telescôpio"
+    ],
+    "correta": 1,
+    "explicacao": "Telescópio tem som aberto no O e leva acento agudo: te-les-có-pi-o.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Complete a frase: 'O ___ voou bem alto sobre a cidade.'",
+    "opcoes": [
+      "helicoptero",
+      "helicóptero",
+      "helicôptero"
+    ],
+    "correta": 1,
+    "explicacao": "Helicóptero tem som aberto no O e leva acento agudo: he-li-cóp-te-ro.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Complete a frase: 'A ___ da bicicleta furou na rua.'",
+    "opcoes": [
+      "câmara",
+      "camara",
+      "cámara"
+    ],
+    "correta": 0,
+    "explicacao": "Câmara de ar tem som fechado no primeiro A e usa acento circunflexo (^).",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Qual palavra tem o som aberto marcado pelo acento agudo?",
+    "opcoes": [
+      "estômago",
+      "jacaré",
+      "pântano"
+    ],
+    "correta": 1,
+    "explicacao": "Jacaré tem som aberto no E final, marcado pelo acento agudo (´).",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual é o jeito certo de escrever o nome da parte do corpo abaixo do peito?",
+    "opcoes": [
+      "estomago",
+      "estómago",
+      "estômago"
+    ],
+    "correta": 2,
+    "explicacao": "Estômago tem som fechado no O e leva acento circunflexo (^).",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Complete a frase: 'O marinheiro jogou a ___ do barco no mar.'",
+    "opcoes": [
+      "ancora",
+      "áncora",
+      "âncora"
+    ],
+    "correta": 2,
+    "explicacao": "Âncora leva acento circunflexo no A inicial: ân-co-ra.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  }
+]
