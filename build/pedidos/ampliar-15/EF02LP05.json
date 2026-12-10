@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é o jeito certo de escrever a parte do corpo onde ficam os dedos?",
+    "opcoes": [
+      "mão",
+      "mao",
+      "mãu"
+    ],
+    "correta": 0,
+    "explicacao": "Mão leva til (~) no A para marcar o som nasal: mão.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Complete a palavra com M ou N: 'O ca___po ficou bem verde.'",
+    "opcoes": [
+      "n",
+      "m",
+      "l"
+    ],
+    "correta": 1,
+    "explicacao": "Antes de P usamos M: cam-po.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Complete a palavra com M ou N: 'O pa___to tem água limpa.'",
+    "opcoes": [
+      "n",
+      "m",
+      "r"
+    ],
+    "correta": 0,
+    "explicacao": "Antes de T usamos N: pan-to.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual é o jeito certo de escrever o nome do doce que levamos no lanche?",
+    "opcoes": [
+      "bonbom",
+      "bombom",
+      "bobom"
+    ],
+    "correta": 1,
+    "explicacao": "Bombom usa N antes de B e M antes de B no fim: bom-bom.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Qual palavra leva til (~) para ficar certa?",
+    "opcoes": [
+      "mao",
+      "pao",
+      "coração"
+    ],
+    "correta": 2,
+    "explicacao": "Coração leva til (~) no A: co-ra-ção.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Complete a frase: 'O menino acenou com a ___ para a avó.'",
+    "opcoes": [
+      "mão",
+      "mao",
+      "mãon"
+    ],
+    "correta": 0,
+    "explicacao": "Mão se escreve com A, til (~) e O.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Complete a palavra com M ou N: 'O ca___to do passarinho acordou a casa.'",
+    "opcoes": [
+      "m",
+      "n",
+      "s"
+    ],
+    "correta": 1,
+    "explicacao": "Antes de T usamos N: can-to.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual é o jeito certo de escrever o alimento que passamos manteiga?",
+    "opcoes": [
+      "pão",
+      "pao",
+      "pãu"
+    ],
+    "correta": 0,
+    "explicacao": "Pão leva til (~) no A: pão.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Complete a palavra com M ou N: 'A so___bra da árvore refrescou o quintal.'",
+    "opcoes": [
+      "n",
+      "m",
+      "l"
+    ],
+    "correta": 1,
+    "explicacao": "Antes de B usamos M: som-bra.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual é o jeito certo de escrever a palavra com M antes de P?",
+    "opcoes": [
+      "limpo",
+      "linpo",
+      "limbo"
+    ],
+    "correta": 0,
+    "explicacao": "Limpo se escreve com M antes de P: lim-po.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Complete a palavra com M ou N: 'O ve___to balançou as folhas.'",
+    "opcoes": [
+      "m",
+      "n",
+      "r"
+    ],
+    "correta": 1,
+    "explicacao": "Antes de T usamos N: ven-to.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Qual é o jeito certo de escrever o lugar com flores e árvores?",
+    "opcoes": [
+      "jardim",
+      "jardin",
+      "jardimn"
+    ],
+    "correta": 0,
+    "explicacao": "Jardim termina com M: jar-dim.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Complete a palavra com M ou N: 'O ba___co da praça é novo.'",
+    "opcoes": [
+      "m",
+      "n",
+      "l"
+    ],
+    "correta": 1,
+    "explicacao": "Antes de C usamos N: ban-co.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Complete a frase: 'O cachorro deu a ___ para o dono.'",
+    "opcoes": [
+      "mão",
+      "mao",
+      "mãon"
+    ],
+    "correta": 0,
+    "explicacao": "Mão tem til (~) no A para indicar o som nasal.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  }
+]

@@ -1780,4 +1780,10 @@ LB.mat = [
 {id:'mat-1777',titulo:'Pense e escolha',materia:'matematica',habilidadeBNCC:'EF02MA05',nivel:2,tipo:'multipla',enunciado:'Qual conta tem o resultado igual a 16?',opcoes:['9 + 7','8 + 7','9 + 8'],correta:0,explicacao:'9 + 7 é igual a 16.'},
 {id:'mat-1778',titulo:'Pense e escolha',materia:'matematica',habilidadeBNCC:'EF02MA05',nivel:2,tipo:'multipla',enunciado:'Para chegar a 20 saindo do 11, quanto falta?',opcoes:['8','9','7'],correta:1,explicacao:'11 mais 9 é igual a 20.'},
 {id:'mat-1779',titulo:'Problema de grupos',materia:'matematica',habilidadeBNCC:'EF03MA03',nivel:3,tipo:'operacao',enunciado:'Na sapateira há 15 pares de tênis, com 2 tênis em cada par. Quantos tênis são?',apoioVisual:{esquerda:'👟👟👟👟👟👟👟👟👟👟👟👟👟👟👟 👟👟👟👟👟👟👟👟👟👟👟👟👟👟👟',operador:'2 × 15',direita:''},opcoes:[17,30,45],correta:30,explicacao:'2 × 15 = 30. São 30 tênis na sapateira.'},
+{id:'mat-1780',titulo:'Pense e escolha',materia:'matematica',habilidadeBNCC:'EF02MA05',nivel:2,tipo:'multipla',enunciado:'5 + ___ = 12. Qual número falta para completar a soma?',opcoes:['7','5','8'],correta:0,explicacao:'De 5 para chegar a 12 faltam 7, pois 5 + 7 = 12.'},
+{id:'mat-1781',titulo:'Pense e escolha',materia:'matematica',habilidadeBNCC:'EF02MA05',nivel:2,tipo:'multipla',enunciado:'___ + 7 = 14. Qual número falta nesta conta?',opcoes:['6','7','9'],correta:1,explicacao:'7 mais 7 é igual a 14.'},
+{id:'mat-1782',titulo:'Pense e escolha',materia:'matematica',habilidadeBNCC:'EF02MA05',nivel:2,tipo:'multipla',enunciado:'14 - ___ = 6. Qual número foi tirado de 14?',opcoes:['5','9','8'],correta:2,explicacao:'14 menos 8 é igual a 6.'},
+{id:'mat-1783',titulo:'Pense e escolha',materia:'matematica',habilidadeBNCC:'EF02MA05',nivel:2,tipo:'multipla',enunciado:'Qual conta tem o resultado igual a 18?',opcoes:['9 + 9','8 + 9','9 + 10'],correta:0,explicacao:'9 + 9 é igual a 18.'},
+{id:'mat-1784',titulo:'Pense e escolha',materia:'matematica',habilidadeBNCC:'EF02MA05',nivel:2,tipo:'multipla',enunciado:'Para chegar a 20 saindo do 14, quanto falta?',opcoes:['5','6','8'],correta:1,explicacao:'14 mais 6 é igual a 20.'},
+
 ];

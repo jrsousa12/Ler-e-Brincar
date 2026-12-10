@@ -1,0 +1,32 @@
+[
+  {
+    "id": 2,
+    "enunciado": "Na palavra 'a-ba-ca-xi', qual é a sílaba tônica?",
+    "opcoes": [
+      "a",
+      "xi",
+      "ca"
+    ],
+    "correta": 1,
+    "explicacao": "Em a-ba-ca-XI, falamos a última sílaba (XI) com mais força.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual é a sílaba mais forte da palavra 'lá-pis'?",
+    "opcoes": [
+      "lá",
+      "pis",
+      "a"
+    ],
+    "correta": 0,
+    "explicacao": "LÁ leva acento agudo e é a sílaba mais forte de LÁ-pis.",
+    "tiposErradas": [
+      "parecida",
+      "conta-errada"
+    ]
+  }
+]

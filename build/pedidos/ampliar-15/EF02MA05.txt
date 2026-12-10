@@ -1,0 +1,36 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-15/EF02MA05.json por build/importar-mat.js (35 itens)
+8 + 9 | 🎈 | Lucas encheu 8 balões amarelos e 9 azuis para a festa. Quantos balões encheu? | Lucas encheu 17 balões.
+7 + 6 | 🖍️ | Pedro tem 7 lápis na mochila e 6 na mesa. Quantos lápis ele tem ao todo? | Pedro tem 13 lápis ao todo.
+8 + 8 | 🍓 | Ana comeu 8 morangos de manhã e 8 depois do almoço. Quantos morangos comeu? | Ana comeu 16 morangos.
+9 + 8 | 📚 | Lia leu 9 páginas ontem e 8 páginas hoje de manhã. Quantas páginas ela leu? | Lia leu 17 páginas.
+9 + 10 | 🃏 | Caio tinha 9 figurinhas e ganhou um pacote com 10. Quantas tem agora? | Caio tem 19 figurinhas agora.
+11 + 8 | 🐟 | No lago havia 11 peixes e nasceram mais 8. Quantos peixes há no lago? | Há 19 peixes no lago.
+12 + 7 | 🌼 | No jardim abriram 12 flores amarelas e 7 brancas. Quantas flores abriram? | Abriram 19 flores no jardim.
+13 + 7 | 🧩 | Davi encaixou 13 peças do jogo e depois mais 7. Quantas peças ele encaixou? | Davi encaixou 20 peças.
+14 + 6 | 🐦 | Havia 14 passarinhos no galho e pousaram mais 6. Quantos ficaram no galho? | Ficaram 20 passarinhos no galho.
+15 + 5 | 🍬 | Sofia tinha 15 balas e ganhou mais 5 da tia. Com quantas balas ficou? | Sofia ficou com 20 balas.
+6 + 8 | 🚗 | Rui guardou 6 carrinhos na caixa e 8 na prateleira. Quantos carrinhos são? | São 14 carrinhos ao todo.
+8 + 4 | 🧁 | Na bandeja há 8 bolinhos de fubá e 4 de cenoura. Quantos bolinhos há? | Há 12 bolinhos na bandeja.
+5 + 8 | 🦋 | Bia viu 5 borboletas azuis e 8 amarelas no sítio. Quantas borboletas viu? | Bia viu 13 borboletas.
+6 + 5 | 🍌 | Na fruteira havia 6 bananas e vovó colocou mais 5. Quantas bananas há agora? | Há 11 bananas na fruteira.
+8 + 3 | 🐱 | Na fazenda há 8 gatos grandes e 3 filhotes. Quantos gatos há ao todo? | Há 11 gatos ao todo.
+11 - 5 | 🍎 | Havia 11 maçãs na cesta e comemos 5 no lanche. Quantas maçãs sobraram? | Sobraram 6 maçãs na cesta.
+11 - 7 | 🎈 | Pedro segurava 11 balões e 7 escaparam para o céu. Quantos balões ficaram? | Ficaram 4 balões com Pedro.
+12 - 6 | 🥚 | Na caixa havia 12 ovos e mamãe usou 6 no bolo. Quantos ovos sobraram? | Sobraram 6 ovos na caixa.
+12 - 8 | 🍪 | No pote havia 12 biscoitos e as crianças comeram 8. Quantos biscoitos ficaram? | Ficaram 4 biscoitos no pote.
+13 - 5 | 🐦 | Estavam 13 passarinhos no fio e 5 voaram longe. Quantos ficaram no fio? | Ficaram 8 passarinhos no fio.
+13 - 8 | 🖍️ | Ana tinha 13 giz de cera e emprestou 8 ao amigo. Com quantos giz ficou? | Ana ficou com 5 giz de cera.
+14 - 9 | 🃏 | Caio tinha 14 cartas e deu 9 repetidas ao primo. Com quantas cartas ficou? | Caio ficou com 5 cartas.
+15 - 9 | 🍬 | Bia ganhou 15 balas e chupou 9 na semana. Quantas balas ela ainda tem? | Bia ainda tem 6 balas.
+16 - 8 | 📚 | Um livro tem 16 páginas e Davi já leu 8. Quantas páginas faltam ler? | Faltam ler 8 páginas.
+16 - 9 | 🍊 | Vovô colheu 16 laranjas e usou 9 no suco. Quantas laranjas sobraram? | Sobraram 7 laranjas.
+17 - 8 | 🚗 | Na garagem havia 17 carros e saíram 8. Quantos carros ficaram lá dentro? | Ficaram 9 carros na garagem.
+18 - 7 | 🍌 | Na penca havia 18 bananas e a família comeu 7. Quantas bananas sobraram? | Sobraram 11 bananas na penca.
+19 - 9 | 🐟 | No aquário havia 19 peixinhos e 9 mudaram de tanque. Quantos ficaram? | Ficaram 10 peixinhos no aquário.
+19 - 7 | ✏️ | Lucas tinha 19 lápis e guardou 7 no estojo. Quantos lápis ficaram na mesa? | Ficaram 12 lápis na mesa.
+20 - 6 | 🎈 | Na sala havia 20 balões e 6 estouraram. Quantos balões ficaram cheios? | Ficaram 14 balões cheios.
+? 5 + ___ = 12. Qual número falta para completar a soma? | *7 | 5 | 8 | De 5 para chegar a 12 faltam 7, pois 5 + 7 = 12. | bncc=EF02MA05 | emoji=➕
+? ___ + 7 = 14. Qual número falta nesta conta? | 6 | *7 | 9 | 7 mais 7 é igual a 14. | bncc=EF02MA05 | emoji=➕
+? 14 - ___ = 6. Qual número foi tirado de 14? | 5 | 9 | *8 | 14 menos 8 é igual a 6. | bncc=EF02MA05 | emoji=➖
+? Qual conta tem o resultado igual a 18? | *9 + 9 | 8 + 9 | 9 + 10 | 9 + 9 é igual a 18. | bncc=EF02MA05 | emoji=🧮
+? Para chegar a 20 saindo do 14, quanto falta? | 5 | *6 | 8 | 14 mais 6 é igual a 20. | bncc=EF02MA05 | emoji=🎯

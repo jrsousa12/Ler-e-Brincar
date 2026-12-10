@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Quantas sílabas tem a palavra 'ca-sa'?",
+    "opcoes": [
+      "2",
+      "3",
+      "1"
+    ],
+    "correta": 0,
+    "explicacao": "Ca-sa tem 2 sílabas: ca e sa.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Se tirarmos a sílaba 'ca' do começo de 'ca-ne-ta', o que sobra?",
+    "opcoes": [
+      "caneta",
+      "neta",
+      "ta"
+    ],
+    "correta": 1,
+    "explicacao": "Tirando 'ca' de ca-ne-ta, sobra 'ne-ta'.",
+    "tiposErradas": [
+      "parecida",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Trocando a primeira sílaba de 'ma-to' por 'pa', qual palavra formamos?",
+    "opcoes": [
+      "mato",
+      "mapa",
+      "pato"
+    ],
+    "correta": 2,
+    "explicacao": "Trocando 'ma' por 'pa' em ma-to, formamos 'pa-to'.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual é a separação de sílabas correta da palavra 'ca-ma'?",
+    "opcoes": [
+      "ca-ma",
+      "c-ama",
+      "cam-a"
+    ],
+    "correta": 0,
+    "explicacao": "Cama se separa em duas sílabas simples: ca-ma.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Juntando as sílabas 'bo' + 'la', qual palavra formamos?",
+    "opcoes": [
+      "bala",
+      "bola",
+      "bela"
+    ],
+    "correta": 1,
+    "explicacao": "Juntando 'bo' e 'la', formamos a palavra 'bola'.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Quantas sílabas tem a palavra 'me-sa'?",
+    "opcoes": [
+      "1",
+      "3",
+      "2"
+    ],
+    "correta": 2,
+    "explicacao": "Me-sa tem 2 sílabas: me e sa.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Se colocarmos 'pa' no lugar de 'ga' em 'ga-to', qual palavra formamos?",
+    "opcoes": [
+      "pato",
+      "gato",
+      "mato"
+    ],
+    "correta": 0,
+    "explicacao": "Trocando 'ga' por 'pa' em ga-to, formamos 'pato'.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  }
+]

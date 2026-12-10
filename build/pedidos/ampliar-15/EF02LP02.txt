@@ -1,0 +1,8 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-15/EF02LP02.json por build/importar-lp.js (7 itens)
+escolha | Quantas sílabas tem a palavra 'ca-sa'? | *2 | 3 | 1 | Ca-sa tem 2 sílabas: ca e sa. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Se tirarmos a sílaba 'ca' do começo de 'ca-ne-ta', o que sobra? | caneta | *neta | ta | Tirando 'ca' de ca-ne-ta, sobra 'ne-ta'. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Trocando a primeira sílaba de 'ma-to' por 'pa', qual palavra formamos? | mato | mapa | *pato | Trocando 'ma' por 'pa' em ma-to, formamos 'pa-to'. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Qual é a separação de sílabas correta da palavra 'ca-ma'? | *ca-ma | c-ama | cam-a | Cama se separa em duas sílabas simples: ca-ma. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Juntando as sílabas 'bo' + 'la', qual palavra formamos? | bala | *bola | bela | Juntando 'bo' e 'la', formamos a palavra 'bola'. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Quantas sílabas tem a palavra 'me-sa'? | 1 | 3 | *2 | Me-sa tem 2 sílabas: me e sa. | titulo=Sílabas | nivel=1 | bncc=EF02LP02
+escolha | Se colocarmos 'pa' no lugar de 'ga' em 'ga-to', qual palavra formamos? | *pato | gato | mato | Trocando 'ga' por 'pa' em ga-to, formamos 'pato'. | titulo=Sílabas | nivel=1 | bncc=EF02LP02

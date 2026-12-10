@@ -1,0 +1,182 @@
+[
+  {
+    "id": 2,
+    "enunciado": "Entre 'tatu', 'foca' e 'pato', qual palavra vem primeiro no alfabeto?",
+    "opcoes": [
+      "tatu",
+      "foca",
+      "pato"
+    ],
+    "correta": 1,
+    "explicacao": "Foca começa com F, que vem antes de P e de T no alfabeto.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Qual palavra aparece primeiro na ordem alfabética?",
+    "opcoes": [
+      "sopa",
+      "uva",
+      "caderno"
+    ],
+    "correta": 2,
+    "explicacao": "Caderno começa com C, que vem antes de S e de U.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Entre 'bola' e 'bule', qual palavra vem primeiro?",
+    "opcoes": [
+      "bola",
+      "bule",
+      "nenhuma"
+    ],
+    "correta": 0,
+    "explicacao": "As duas começam com B, mas O (bola) vem antes de U (bule).",
+    "tiposErradas": [
+      "parecida",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Na ordem alfabética, qual destas palavras vem antes?",
+    "opcoes": [
+      "leao",
+      "dente",
+      "rabo"
+    ],
+    "correta": 1,
+    "explicacao": "Dente começa com D, que aparece antes de L e de R.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Qual palavra vem primeiro no dicionário: 'peixe', 'morango' ou 'gato'?",
+    "opcoes": [
+      "peixe",
+      "morango",
+      "gato"
+    ],
+    "correta": 2,
+    "explicacao": "Gato começa com G, que vem antes de M e de P no alfabeto.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Entre 'casa' e 'copo', qual palavra vem primeiro?",
+    "opcoes": [
+      "casa",
+      "copo",
+      "as duas"
+    ],
+    "correta": 0,
+    "explicacao": "As duas começam com C, e A (casa) vem antes de O (copo).",
+    "tiposErradas": [
+      "parecida",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual palavra vem primeiro na ordem alfabética: 'sol', 'estrela' ou 'lua'?",
+    "opcoes": [
+      "sol",
+      "estrela",
+      "lua"
+    ],
+    "correta": 1,
+    "explicacao": "Estrela começa com E, que vem antes de L e de S.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual palavra vem primeiro na lista: 'zebra', 'arvore' ou 'macaco'?",
+    "opcoes": [
+      "arvore",
+      "macaco",
+      "zebra"
+    ],
+    "correta": 0,
+    "explicacao": "Arvore começa com A, a primeira letra do alfabeto.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Qual destas palavras vem primeiro na ordem alfabética?",
+    "opcoes": [
+      "vaca",
+      "tatu",
+      "janela"
+    ],
+    "correta": 2,
+    "explicacao": "Janela começa com J, que vem antes de T e de V.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Qual palavra vem primeiro: 'pato', 'bola' ou 'navio'?",
+    "opcoes": [
+      "pato",
+      "bola",
+      "navio"
+    ],
+    "correta": 1,
+    "explicacao": "Bola começa com B, que vem antes de N e de P.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Qual destas palavras vem antes no alfabeto?",
+    "opcoes": [
+      "boneca",
+      "sapo",
+      "urso"
+    ],
+    "correta": 0,
+    "explicacao": "Boneca começa com B, que vem antes de S e de U.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Qual palavra vem primeiro na ordem alfabética: 'vela', 'pipa' ou 'fogo'?",
+    "opcoes": [
+      "vela",
+      "pipa",
+      "fogo"
+    ],
+    "correta": 2,
+    "explicacao": "Fogo começa com F, que vem antes de P e de V.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  }
+]

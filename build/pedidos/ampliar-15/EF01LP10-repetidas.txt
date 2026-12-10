@@ -1,0 +1,8 @@
+# Questões tiradas por repetir uma que já existe (o tema volta numa próxima rodada com o que faltar)
+- Qual palavra vem primeiro na ordem alfabética?
+- Entre 'gato' e 'gelo', qual palavra vem primeiro?
+- Entre 'festa' e 'fita', qual palavra vem primeiro?
+- Entre 'lago' e 'lua', qual palavra vem primeiro?
+- Entre 'doce' e 'duro', qual palavra vem primeiro?
+- Entre 'sapo' e 'suco', qual palavra vem primeiro?
+- Entre 'vaca' e 'vela', qual palavra vem primeiro?

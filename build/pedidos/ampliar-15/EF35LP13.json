@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é o jeito certo de escrever o nome do dia em que estamos?",
+    "opcoes": [
+      "hoje",
+      "oje",
+      "hoge"
+    ],
+    "correta": 0,
+    "explicacao": "Hoje começa com H sem som e tem J: ho-je.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Complete a frase com a palavra escrita corretamente: 'Que ___ o relógio está marcando?'",
+    "opcoes": [
+      "ora",
+      "hora",
+      "horra"
+    ],
+    "correta": 1,
+    "explicacao": "Hora começa com H inicial sem som e usa um R: ho-ra.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Qual destas palavras começa com a letra H no início?",
+    "opcoes": [
+      "escola",
+      "janela",
+      "homem"
+    ],
+    "correta": 2,
+    "explicacao": "Homem começa com H sem som: ho-mem.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual é o jeito certo de escrever a palavra usada para falar de agora?",
+    "opcoes": [
+      "hoje",
+      "oje",
+      "hôje"
+    ],
+    "correta": 0,
+    "explicacao": "Hoje se escreve com H inicial e O sem acento circunflexo.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Complete a frase: 'Chegou a ___ de guardar os brinquedos.'",
+    "opcoes": [
+      "ora",
+      "hora",
+      "horra"
+    ],
+    "correta": 1,
+    "explicacao": "Hora começa com H inicial sem som: ho-ra.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Qual palavra está escrita corretamente com H no começo?",
+    "opcoes": [
+      "omem",
+      "homen",
+      "homem"
+    ],
+    "correta": 2,
+    "explicacao": "Homem começa com H e termina com M: ho-mem.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Complete a frase: '___ temos aula de matemática na escola.'",
+    "opcoes": [
+      "Hoje",
+      "Oje",
+      "Hoge"
+    ],
+    "correta": 0,
+    "explicacao": "Hoje começa com H mudo: ho-je.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual é o jeito certo de escrever a palavra que indica tempo no relógio?",
+    "opcoes": [
+      "ora",
+      "hora",
+      "horra"
+    ],
+    "correta": 1,
+    "explicacao": "Hora começa com H sem som: ho-ra.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Qual destas palavras começa com H no início?",
+    "opcoes": [
+      "porta",
+      "mesa",
+      "hoje"
+    ],
+    "correta": 2,
+    "explicacao": "Hoje começa com a letra H sem som.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-15/EF02LP05.json por build/importar-lp.js (14 itens)
+escolha | Qual é o jeito certo de escrever a parte do corpo onde ficam os dedos? | *mão | mao | mãu | Mão leva til (~) no A para marcar o som nasal: mão. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'O ca___po ficou bem verde.' | n | *m | l | Antes de P usamos M: cam-po. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'O pa___to tem água limpa.' | *n | m | r | Antes de T usamos N: pan-to. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual é o jeito certo de escrever o nome do doce que levamos no lanche? | bonbom | *bombom | bobom | Bombom usa N antes de B e M antes de B no fim: bom-bom. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual palavra leva til (~) para ficar certa? | mao | pao | *coração | Coração leva til (~) no A: co-ra-ção. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a frase: 'O menino acenou com a ___ para a avó.' | *mão | mao | mãon | Mão se escreve com A, til (~) e O. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'O ca___to do passarinho acordou a casa.' | m | *n | s | Antes de T usamos N: can-to. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual é o jeito certo de escrever o alimento que passamos manteiga? | *pão | pao | pãu | Pão leva til (~) no A: pão. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'A so___bra da árvore refrescou o quintal.' | n | *m | l | Antes de B usamos M: som-bra. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual é o jeito certo de escrever a palavra com M antes de P? | *limpo | linpo | limbo | Limpo se escreve com M antes de P: lim-po. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'O ve___to balançou as folhas.' | m | *n | r | Antes de T usamos N: ven-to. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Qual é o jeito certo de escrever o lugar com flores e árvores? | *jardim | jardin | jardimn | Jardim termina com M: jar-dim. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'O ba___co da praça é novo.' | m | *n | l | Antes de C usamos N: ban-co. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05
+escolha | Complete a frase: 'O cachorro deu a ___ para o dono.' | *mão | mao | mãon | Mão tem til (~) no A para indicar o som nasal. | titulo=Til, M e N | nivel=1 | bncc=EF02LP05

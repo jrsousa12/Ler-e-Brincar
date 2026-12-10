@@ -1,0 +1,10 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-15/EF35LP13.json por build/importar-lp.js (9 itens)
+escolha | Qual é o jeito certo de escrever o nome do dia em que estamos? | *hoje | oje | hoge | Hoje começa com H sem som e tem J: ho-je. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Complete a frase com a palavra escrita corretamente: 'Que ___ o relógio está marcando?' | ora | *hora | horra | Hora começa com H inicial sem som e usa um R: ho-ra. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Qual destas palavras começa com a letra H no início? | escola | janela | *homem | Homem começa com H sem som: ho-mem. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Qual é o jeito certo de escrever a palavra usada para falar de agora? | *hoje | oje | hôje | Hoje se escreve com H inicial e O sem acento circunflexo. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Complete a frase: 'Chegou a ___ de guardar os brinquedos.' | ora | *hora | horra | Hora começa com H inicial sem som: ho-ra. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Qual palavra está escrita corretamente com H no começo? | omem | homen | *homem | Homem começa com H e termina com M: ho-mem. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Complete a frase: '___ temos aula de matemática na escola.' | *Hoje | Oje | Hoge | Hoje começa com H mudo: ho-je. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Qual é o jeito certo de escrever a palavra que indica tempo no relógio? | ora | *hora | horra | Hora começa com H sem som: ho-ra. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13
+escolha | Qual destas palavras começa com H no início? | porta | mesa | *hoje | Hoje começa com a letra H sem som. | titulo=Palavras com X ou CH | nivel=2 | bncc=EF35LP13

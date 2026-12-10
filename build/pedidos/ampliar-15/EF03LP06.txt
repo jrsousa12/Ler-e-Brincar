@@ -1,0 +1,3 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-15/EF03LP06.json por build/importar-lp.js (2 itens)
+escolha | Na palavra 'a-ba-ca-xi', qual é a sílaba tônica? | a | *xi | ca | Em a-ba-ca-XI, falamos a última sílaba (XI) com mais força. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06
+escolha | Qual é a sílaba mais forte da palavra 'lá-pis'? | *lá | pis | a | LÁ leva acento agudo e é a sílaba mais forte de LÁ-pis. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06

@@ -1,0 +1,13 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-15/EF01LP10.json por build/importar-lp.js (12 itens)
+escolha | Entre 'tatu', 'foca' e 'pato', qual palavra vem primeiro no alfabeto? | tatu | *foca | pato | Foca começa com F, que vem antes de P e de T no alfabeto. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual palavra aparece primeiro na ordem alfabética? | sopa | uva | *caderno | Caderno começa com C, que vem antes de S e de U. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Entre 'bola' e 'bule', qual palavra vem primeiro? | *bola | bule | nenhuma | As duas começam com B, mas O (bola) vem antes de U (bule). | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Na ordem alfabética, qual destas palavras vem antes? | leao | *dente | rabo | Dente começa com D, que aparece antes de L e de R. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual palavra vem primeiro no dicionário: 'peixe', 'morango' ou 'gato'? | peixe | morango | *gato | Gato começa com G, que vem antes de M e de P no alfabeto. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Entre 'casa' e 'copo', qual palavra vem primeiro? | *casa | copo | as duas | As duas começam com C, e A (casa) vem antes de O (copo). | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual palavra vem primeiro na ordem alfabética: 'sol', 'estrela' ou 'lua'? | sol | *estrela | lua | Estrela começa com E, que vem antes de L e de S. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual palavra vem primeiro na lista: 'zebra', 'arvore' ou 'macaco'? | *arvore | macaco | zebra | Arvore começa com A, a primeira letra do alfabeto. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual destas palavras vem primeiro na ordem alfabética? | vaca | tatu | *janela | Janela começa com J, que vem antes de T e de V. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual palavra vem primeiro: 'pato', 'bola' ou 'navio'? | pato | *bola | navio | Bola começa com B, que vem antes de N e de P. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual destas palavras vem antes no alfabeto? | *boneca | sapo | urso | Boneca começa com B, que vem antes de S e de U. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
+escolha | Qual palavra vem primeiro na ordem alfabética: 'vela', 'pipa' ou 'fogo'? | vela | pipa | *fogo | Fogo começa com F, que vem antes de P e de V. | titulo=Ordem alfabética | nivel=1 | bncc=EF01LP10
