@@ -34,6 +34,11 @@
 .titulo-secao.ler{color:var(--cor-ler)}
 .titulo-secao.brincar{color:var(--cor-brincar)}
 .secao-seguinte{margin-top:22px}
+/* Grupos por assunto dentro de cada matéria (10/12): título pequeno acima de cada grade */
+.titulo-grupo{margin:16px 2px 8px;font-size:1em;font-weight:800;font-family:var(--font-display);display:flex;align-items:center;gap:6px}
+.titulo-grupo:first-of-type{margin-top:4px}
+.titulo-grupo.ler{color:var(--cor-ler)}
+.titulo-grupo.brincar{color:var(--cor-brincar)}
 
 /* Telas das matérias (Etapa B, 27/11): Matemática e Prêmios em 2 colunas (4 e 2 botões) */
 .grade-matematica,.grade-premios{grid-template-columns:repeat(2,1fr)}

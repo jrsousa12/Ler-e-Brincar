@@ -22,8 +22,10 @@ const { novaPagina, abrirApp } = require('./_navegador');
 
   // Cada tela da matéria: botões na ordem combinada
   const esperado = {
-    portugues: ['Histórias', 'Questões', 'Monte a Palavra', 'Memória', 'Som e Figura', 'Ordem dos Fatos', 'Ditado', 'Letra que falta', 'Escrever certo', 'Monte a frase', 'Caça-rimas', 'Pontuação'],
-    matematica: ['Contas', 'Mercadinho', 'Trem dos números', 'Pacotes de contas', 'Que horas são?', 'Régua', 'Formas', 'Gráfico de barras', 'Material dourado', 'Metade e terço', 'Reta numérica', 'Par ou ímpar'],
+    // Em grupos por assunto (10/12): Ler e entender · Sons, letras e sílabas · Escrever certo
+    portugues: ['Histórias', 'Questões', 'Ordem dos Fatos', 'Monte a Palavra', 'Som e Figura', 'Letra que falta', 'Caça-rimas', 'Memória', 'Ditado', 'Escrever certo', 'Monte a frase', 'Pontuação'],
+    // Números · Contas · Dinheiro, horas, medidas e formas
+    matematica: ['Trem dos números', 'Reta numérica', 'Par ou ímpar', 'Material dourado', 'Contas', 'Pacotes de contas', 'Metade e terço', 'Mercadinho', 'Que horas são?', 'Régua', 'Formas', 'Gráfico de barras'],
     premios: ['Meus selos', 'Minha jornada', 'Álbum de figurinhas', 'Cuidar da capivara', 'Colorir']
   };
   for (const [t, nomes] of Object.entries(esperado)) {
@@ -31,6 +33,8 @@ const { novaPagina, abrirApp } = require('./_navegador');
     const achou = (await textos('.container .bloco-brincadeira')).map(s => s.replace(/[✓\n]/g, ' ').trim());
     ok(nomes.every((n, i) => (achou[i] || '').includes(n)) && achou.length === nomes.length, t + ': ' + achou.join(', '));
     ok((await aba()).includes(nomes === esperado.premios ? 'Prêmios' : 'Brincar'), t + ': aba de baixo acesa');
+    const grupos = { portugues: 'Ler e entender|Sons, letras e sílabas|Escrever certo', matematica: 'Números|Contas|Dinheiro, horas, medidas e formas', premios: '' };
+    ok((await textos('.titulo-grupo')).map(s => s.replace(/^[^A-Za-zÀ-ú]+/, '').trim()).join('|') === grupos[t], t + ': títulos dos grupos');
   }
 
   // Tela Brincar (layout Clau): os dois grupos juntos, com título colorido, e Português/Matemática continuam à parte

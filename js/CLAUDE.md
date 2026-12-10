@@ -18,7 +18,7 @@
 - `js/album.js` + `js/telas/album.js` (Álbum de figurinhas em Prêmios: uma por habilidade dominada; teste `t_album`)
 - `js/sequencia.js` + `js/telas/sequencia.js` (cartão de dias seguidos no Início, sem castigo; teste `t_sequencia`)
 - `js/resumosemana.js` (Resumo da semana na área do responsável; teste `t_resumosemana`)
-- `js/telas/materias.js` (telas Português/Matemática/Prêmios; `LB.materiaDe` diz onde fica cada brincadeira; teste `t_materias`)
+- `js/telas/materias.js` (telas Português/Matemática/Prêmios; brincadeiras em grupos por assunto no molde `js/moldes/materias.js`; `LB.materiaDe` diz onde fica cada brincadeira; teste `t_materias`)
 - `js/telas/topo.js` (título do cabeçalho; o Voltar de cada tela vai para o cabeçalho via `<teleport to="#slot-voltar">`)
 - `js/telas/confirmar.js` (caixa "Tem certeza?": usar `ctx.perguntar`, nunca `confirm`)
 - `js/telas/aparelho.js` (instalar, versão nova, tela cheia)
