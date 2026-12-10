@@ -1,0 +1,136 @@
+Você vai criar 22 questões de Língua Portuguesa em português do Brasil
+para uma criança de 8 anos (BNCC, 2º ano do Ensino Fundamental) que tem dificuldade na matéria.
+Tema do lote: ponto final, ponto de interrogação e ponto de exclamação.
+São questões curtas sobre a língua (escrita, sons, sílabas, frases), não de leitura de texto.
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Cada questão é um objeto assim:
+
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": ["galinha", "galina", "galiha"],
+    "correta": 0,
+    "explicacao": "Galinha se escreve com NH: ga-li-nha.",
+    "tiposErradas": ["falta-letra", "troca-letra"]
+  }
+]
+
+- "id": número de 1 em diante.
+- "enunciado": a pergunta, curta e clara (no máximo 2 frases). Pode trazer uma frase ou palavras para a criança olhar,
+  entre aspas simples. Ex.: "Qual palavra completa a frase 'O ___ late muito.'?"
+- "opcoes": exatamente 3 opções, curtas (de preferência uma palavra ou uma frase pequena), todas diferentes.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira). Varie a posição ao longo do lote.
+- "explicacao": 1 ou 2 frases simples que dizem a resposta certa e por quê (ex.: a regra ou a separação em sílabas).
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem (lista abaixo).
+
+## Regras
+
+- Só uma opção pode estar certa. A certa tem no máximo 60 letras.
+- As erradas são erros que uma criança de 8 anos de verdade cometeria, nunca bobagens.
+- Varie o jeito da pergunta: escolher a escrita certa, completar a frase, contar ou separar sílabas,
+  achar a palavra que rima, escolher o sinal de pontuação, achar o nome ou a ação na frase, conforme o tema.
+- Palavras do dia a dia de uma criança: casa, escola, família, bichos, comida, brincadeiras.
+
+## Tipos de errada
+
+- "troca-letra": troca uma letra ou sílaba por outra parecida no som (ss/ç, x/ch, lh/li, m/n, g/j, r/rr).
+- "falta-letra": esquece uma letra, um acento ou o til.
+- "sobra-letra": põe letra, acento ou sinal a mais.
+- "junta-separa": junta palavras que são separadas ou separa uma palavra que é junta (ou erra a separação das sílabas).
+- "conta-errada": um a mais ou um a menos (sílabas, letras, palavras).
+- "parecida": palavra de verdade, parecida na escrita ou no som, mas que não serve na pergunta.
+- "outra-classe": palavra de outro tipo (um verbo quando se pede um nome, um nome quando se pede uma qualidade...).
+- "sinal-errado": outro sinal de pontuação ou outro acento.
+
+## Cuidados de escrita
+
+- Português do Brasil, com a ortografia oficial (a certa precisa estar 100% certa).
+- Não use o caractere "|" em nenhum lugar, nem aspas duplas dentro dos textos (use aspas simples).
+- Nenhuma opção ou explicação pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Nada assustador ou triste demais.
+
+Atenção: todas as 22 questões são deste tema (BNCC EF02LP09).
+A lista é longa: entregue o JSON num arquivo EF02LP09.zip, com EF02LP09.json dentro (se não puder mandar arquivo, responda só com o JSON).
+Não repita nem copie estas, que já existem no app (nem com outras palavras):
+- Qual sinal combina com uma pergunta? → ? (interrogação)
+- Qual sinal usamos no fim de uma frase afirmativa? → .
+- Qual sinal usamos em perguntas? → ?
+- Qual sinal usamos em frases com emoção forte? → !
+- Qual frase está com a pontuação certa? → Onde você mora?
+- Qual sinal completa a frase "Que dia lindo___"? → !
+- Qual sinal de pontuação completa a frase: 'Qual é o seu nome___' → ?
+- Qual frase termina com ponto final (.)? → O gato bebeu o leite.
+- Qual sinal completa a frase de surpresa: 'Parabéns pelo seu aniversário___' → !
+- Escolha a frase que está com a pontuação correta: → Que horas são?
+- Qual sinal devemos colocar no fim de 'Hoje eu fui para a escola___'? → .
+- Qual frase expressa admiração e precisa do ponto de exclamação (!)? → Como esse bolo está gostoso
+- Complete com o sinal certo: 'Você quer brincar de bola___' → ?
+- Qual frase está pontuada do jeito certo? → A pipa voou alto.
+- Qual sinal completa o grito de aviso: 'Cuidado com o degrau___' → !
+- Qual destas frases é uma pergunta? → Quem bateu na porta?
+- Complete a frase: 'Vovó fez suco de laranja___' → .
+- Qual sinal vai no fim de 'Nossa, que cachorro grande___'? → !
+- Escolha a frase escrita com o sinal de pontuação correto: → Por que o bebê chorou?
+- Qual sinal completa 'O passarinho cantou na janela___'? → .
+- Qual frase precisa de ponto de exclamação (!)? → Viva, ganhamos o jogo
+- Complete a pergunta da professora: 'Todos trouxeram o caderno___' → ?
+- Qual frase está com a pontuação correta? → Meu irmão gosta de futebol.
+- Qual sinal completa a frase: 'Ai, que dor no dedo___' → !
+- Qual sinal usamos no fim de 'Quantos anos você tem___'? → ?
+- Complete com o sinal certo: 'A tartaruga anda bem devagar___' → .
+- Qual frase mostra surpresa e está pontuada corretamente? → Que presente maravilhoso!
+- Qual sinal falta na pergunta: 'De quem é esta mochila azul___' → ?
+- Escolha a frase que termina corretamente com ponto final: → O sol brilha no céu.
+- Qual sinal completa a frase: 'Socorro, o gato subiu na árvore___' → !
+- Qual frase está pontuada do jeito certo? → Qual é a sua cor favorita?
+- Qual sinal de pontuação completa a frase: 'Como você se chama___' → ?
+- Qual sinal completa a frase: 'O cachorro dormiu no tapete___' → .
+- Qual sinal completa a frase: 'Que susto você me deu___' → !
+- Qual sinal de pontuação falta em: 'Onde está o meu lápis___' → ?
+- Qual sinal completa a frase: 'Mamãe fez bolo de chocolate___' → .
+- Qual sinal completa a frase: 'Que cachorro fofinho___' → !
+- Qual sinal falta na pergunta: 'Você já lavou as mãos___' → ?
+- Qual sinal completa a frase: 'O menino leu um livro na escola___' → .
+- Qual sinal completa a frase: 'Eba, hoje tem passeio no parque___' → !
+- Qual sinal falta na pergunta: 'Qual fruta você prefere___' → ?
+- Qual sinal completa a frase: 'A borboleta pousou na flor amarela___' → .
+- Qual sinal completa a frase: 'Nossa, como a lua está brilhante___' → !
+- Qual sinal falta na pergunta: 'Quem deixou a porta aberta___' → ?
+- Qual sinal completa a frase: 'Papai guardou o carro na garagem___' → .
+- Qual sinal completa a frase: 'Parabéns pelo desenho lindo___' → !
+- Qual sinal falta na pergunta: 'A que horas começa a aula___' → ?
+- Qual sinal completa a frase: 'Os peixinhos nadam no aquário___' → .
+- Qual sinal completa a frase: 'Atenção, o chão está molhado___' → !
+- Qual sinal falta na pergunta: 'Você viu onde coloquei a borracha___' → ?
+- Qual sinal completa a frase: 'A menina comeu maçã no lanche___' → .
+- Qual sinal completa a frase: 'Uau, que bicicleta rápida___' → !
+- Qual sinal falta na pergunta: 'Por que o cachorro está latindo___' → ?
+- Qual sinal completa a frase: 'O coelho gosta de comer cenoura___' → .
+- Qual sinal completa a frase: 'Oba, chegou a hora do recreio___' → !
+- Qual destas frases termina com ponto final (.)? → A formiga carregou a folha.
+- Qual destas frases precisa de ponto de exclamação (!)? → Que desenho maravilhoso
+- Para que serve o ponto de interrogação (?) no fim da frase? → para fazer uma pergunta
+- Para que serve o ponto de exclamação (!) no fim da frase? → para mostrar emoção ou surpresa
+- Para que serve o ponto final (.) no fim da frase? → para encerrar uma ideia ou afirmação
+- Qual sinal usamos quando queremos saber algo de alguém? → ponto de interrogação (?)
+- Qual sinal usamos para mostrar alegria ou espanto na escrita? → ponto de exclamação (!)
+- Na frase 'Que dia ensolarado!', o ponto de exclamação indica: → admiração e alegria
+- Na frase 'Você quer jogar bola?', o ponto de interrogação indica: → um convite em forma de pergunta
+- Na frase 'O gato subiu no telhado.', o ponto final indica: → que a frase acabou
+- Se trocarmos o ponto final de 'Ela chegou.' por '?', a frase vira: → uma pergunta
+- Qual frase muda de sentido e vira pergunta com a pontuação certa? → O lanche já está pronto?
+- Complete o diálogo da sala: 'Professora, posso beber água___' → ?
+- Complete a resposta da professora: 'Pode sim, volte logo___' → .
+- Complete a fala do goleiro: 'Defendi o pênalti___' → !
+- Complete a pergunta da mamãe: 'Você escovou os dentes___' → ?
+- Complete a frase do bilhete: 'Amanhã teremos aula de arte___' → .
+- Complete a fala da criança: 'Olha o arco-íris no céu___' → !
+- Qual frase tem um ponto de interrogação? → Como se escreve essa palavra?
+- Qual frase tem um ponto de exclamação? → Que gol incrível!
+- Qual frase tem um ponto final? → A tartaruga entrou no casco.
+- Qual opção mostra o ponto de interrogação, o de exclamação e o ponto final nessa ordem? → ?, !, .
+- Qual palavra inicia muitas perguntas que terminam com (?)? → Quem

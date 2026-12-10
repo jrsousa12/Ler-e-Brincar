@@ -1,0 +1,138 @@
+Você vai criar 20 questões de Língua Portuguesa em português do Brasil
+para uma criança de 8 anos (BNCC, 2º ano do Ensino Fundamental) que tem dificuldade na matéria.
+Tema do lote: escrever certo palavras com sílabas simples e com encontro de consoantes (bra, cla, pre).
+São questões curtas sobre a língua (escrita, sons, sílabas, frases), não de leitura de texto.
+
+## Formato da resposta
+
+Responda SOMENTE com uma lista em JSON, sem nenhum texto antes ou depois e sem comentários.
+Cada questão é um objeto assim:
+
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": ["galinha", "galina", "galiha"],
+    "correta": 0,
+    "explicacao": "Galinha se escreve com NH: ga-li-nha.",
+    "tiposErradas": ["falta-letra", "troca-letra"]
+  }
+]
+
+- "id": número de 1 em diante.
+- "enunciado": a pergunta, curta e clara (no máximo 2 frases). Pode trazer uma frase ou palavras para a criança olhar,
+  entre aspas simples. Ex.: "Qual palavra completa a frase 'O ___ late muito.'?"
+- "opcoes": exatamente 3 opções, curtas (de preferência uma palavra ou uma frase pequena), todas diferentes.
+- "correta": a posição da certa: 0 (primeira), 1 (segunda) ou 2 (terceira). Varie a posição ao longo do lote.
+- "explicacao": 1 ou 2 frases simples que dizem a resposta certa e por quê (ex.: a regra ou a separação em sílabas).
+- "tiposErradas": o tipo de cada uma das 2 erradas, na ordem em que aparecem (lista abaixo).
+
+## Regras
+
+- Só uma opção pode estar certa. A certa tem no máximo 60 letras.
+- As erradas são erros que uma criança de 8 anos de verdade cometeria, nunca bobagens.
+- Varie o jeito da pergunta: escolher a escrita certa, completar a frase, contar ou separar sílabas,
+  achar a palavra que rima, escolher o sinal de pontuação, achar o nome ou a ação na frase, conforme o tema.
+- Palavras do dia a dia de uma criança: casa, escola, família, bichos, comida, brincadeiras.
+
+## Tipos de errada
+
+- "troca-letra": troca uma letra ou sílaba por outra parecida no som (ss/ç, x/ch, lh/li, m/n, g/j, r/rr).
+- "falta-letra": esquece uma letra, um acento ou o til.
+- "sobra-letra": põe letra, acento ou sinal a mais.
+- "junta-separa": junta palavras que são separadas ou separa uma palavra que é junta (ou erra a separação das sílabas).
+- "conta-errada": um a mais ou um a menos (sílabas, letras, palavras).
+- "parecida": palavra de verdade, parecida na escrita ou no som, mas que não serve na pergunta.
+- "outra-classe": palavra de outro tipo (um verbo quando se pede um nome, um nome quando se pede uma qualidade...).
+- "sinal-errado": outro sinal de pontuação ou outro acento.
+
+## Cuidados de escrita
+
+- Português do Brasil, com a ortografia oficial (a certa precisa estar 100% certa).
+- Não use o caractere "|" em nenhum lugar, nem aspas duplas dentro dos textos (use aspas simples).
+- Nenhuma opção ou explicação pode começar com uma palavra seguida de "=" (ex.: "nivel=").
+- Nada assustador ou triste demais.
+
+Atenção: todas as 20 questões são deste tema (BNCC EF02LP04).
+A lista é longa: entregue o JSON num arquivo EF02LP04.zip, com EF02LP04.json dentro (se não puder mandar arquivo, responda só com o JSON).
+Não repita nem copie estas, que já existem no app (nem com outras palavras):
+- Leia: "A bicicleta estava com o pneu murcho encostada na parede da garagem." Qual palavra  → bi-ci-cle-ta
+- Leia: "Tiago abriu a caixa de dominó e puxou a mesinha para a sombra." Qual palavra do tex → a-briu
+- Leia: "Sofia pegou dois livros de histórias na prateleira do quarto." Qual palavra do text → pra-te-lei-ra
+- Leia: "Os alunos desenharam flores coloridas na cartolina branca." Qual palavra do texto p → flo-res
+- Leia: "Pedro espremeu as laranjas e serviu o suco gelado no copo de vidro." Qual palavra d → vi-dro
+- Leia: "O atleta treinou na quadra da escola antes do campeonato." Qual palavra do texto co → trei-nou
+- Leia: "A professora escreveu um problema no quadro com giz branco." Qual palavra do texto  → pro-ble-ma
+- Leia: "A estrela brilhava no céu limpo depois que a chuva passou." Qual palavra do texto p → es-tre-la
+- Leia: "O globo terrestre fica sobre a estante da biblioteca." Qual palavra do texto começa → glo-bo
+- Leia: "A placa azul indicava o caminho certo para a praça." Qual palavra do texto começa c → pla-ca
+- Leia: "O cravo vermelho perfumava o vaso da sala de estar." Qual palavra do texto começa c → cra-vo
+- Leia: "A gruta escura ficava escondida atrás das pedras grandes." Qual palavra do texto co → gru-ta
+- Leia: "A blusa azul estava pendurada no cabide do guarda-roupa." Qual palavra do texto com → blu-sa
+- Leia: "O dragão de papel colorido enfeitava a festa da escola." Qual palavra do texto come → dra-gão
+- Leia: "As frutas frescas foram lavadas antes de ir para a mesa." Qual palavra do texto pos → fru-tas
+- Leia: "O livro de ciências tinha figuras de plantas e animais." Qual palavra do texto come → plan-tas
+- Leia: "O trem passou rápido pela ponte sobre o rio." Qual palavra do texto é monossílaba e → trem
+- Leia: "A praia estava calma pela manhã antes de o sol esquentar." Qual palavra do texto co → prai-a
+- Leia: "O clima estava agradável para caminhar na praça." Qual palavra do texto começa com  → cli-ma
+- Leia: "O frango assado estava temperado com alho e cheiro-verde." Qual palavra do texto co → fran-go
+- Leia: "A criança desenhou um barco grande navegando no mar." Qual palavra do texto começa  → gran-de
+- Qual é o jeito certo de escrever o nome do objeto que abre a porta? → chave
+- Qual palavra com encontro de consoantes está escrita corretamente? → braço
+- Complete a frase com a palavra escrita do jeito certo: 'O ___ da sala estava limpo.' → quadro
+- Qual é o jeito certo de escrever o nome da cor da neve e do leite? → branco
+- Qual palavra está escrita corretamente? → prato
+- Complete a frase: 'A professora escreveu com giz na ___.' → lousa
+- Qual é o jeito certo de escrever? → tigre
+- Escolha a forma certa da palavra com CL: → claro
+- Qual palavra completa a frase corretamente: 'Ganhei um ___ de aniversário.'? → presente
+- Qual é o jeito certo de escrever o nome do lugar onde compramos remédios? → farmácia
+- Qual palavra está escrita corretamente? → flor
+- Complete a frase: 'O ___ do barco é feito de madeira.' → barco
+- Qual é o jeito certo de escrever? → livro
+- Escolha a palavra escrita do jeito certo: → criança
+- Qual é o jeito certo de escrever o nome do bicho que anda devagar e tem casco? → jabuti
+- Complete a frase: 'A ___ de futebol estava cheia de crianças.' → quadra
+- Qual palavra com PL está escrita corretamente? → planeta
+- Qual é o jeito certo de escrever? → frita
+- Escolha a palavra escrita corretamente: → zebra
+- Complete a frase: 'Vovô comprou um ___ novo para a sala.' → tapete
+- Qual é o jeito certo de escrever? → grande
+- Qual palavra está escrita do jeito certo? → preto
+- Complete a frase: 'O ___ da escola tocou na hora do recreio.' → sino
+- Qual é o jeito certo de escrever o nome do doce feito de fruta? → geleia
+- Escolha a forma certa da palavra com TR: → trabalho
+- Qual é o jeito certo de escrever o nome do brinquedo que gira no chão? → pião
+- Complete a frase com a palavra escrita do jeito certo: 'A ___ da escola tem livros legais. → biblioteca
+- Escolha a forma certa da palavra com PR: → professor
+- Qual é o jeito certo de escrever o nome da fruta amarela e comprida? → banana
+- Qual palavra com CR está escrita corretamente? → creme
+- Complete a frase: 'O ___ do jardim estava cheio de flores vermelhas.' → cravo
+- Qual palavra completa a frase corretamente: 'O ___ voou bem alto no céu azul.'? → avião
+- Qual é o jeito certo de escrever o nome do bicho que pula e coaxa na lagoa? → sapo
+- Escolha a forma certa da palavra com BR: → brinquedo
+- Complete a frase: 'Mamãe colocou o suco gelado na ___ de vidro.' → jarra
+- Qual palavra com GR está escrita corretamente? → grama
+- Complete a frase: 'O ___ da festa estava decorado com balões coloridos.' → salão
+- Escolha a forma certa da palavra com DR: → dragão
+- Qual é o jeito certo de escrever o nome do objeto usado para varrer a casa? → vassoura
+- Qual palavra com FR está escrita corretamente? → fruta
+- Complete a frase: 'Papai abriu a ___ para entrar no quintal.' → porta
+- Complete a frase: 'A ___ de chocolate ficou deliciosa.' → torta
+- Qual palavra com VR está escrita corretamente? → palavra
+- Qual é o jeito certo de escrever o nome do lugar onde os carros passam? → estrada
+- Escolha a forma certa da palavra com GL: → globo
+- Complete a frase: 'O ___ da sala marca as horas do dia.' → relógio
+- Qual palavra com BR está escrita corretamente? → cabra
+- Complete a frase: 'Lucas guardou o lápis dentro do ___ escolar.' → estojo
+- Qual palavra com CL está escrita corretamente? → clima
+- Qual é o jeito certo de escrever o nome do doce gelado de palito ou casquinha? → sorvete
+- Complete a frase: 'A ___ voou de flor em flor no jardim.' → borboleta
+- Complete a frase: 'Vovó fez um ___ quentinho para o café da tarde.' → bolo
+- Complete a frase: 'O ___ é um instrumento musical com teclas pretas e brancas.' → piano
+- Complete a frase: 'A ___ da janela deixou o quarto bem ventilado.' → brisa
+- Escolha a forma certa da palavra com FL: → flauta
+- Complete a frase: 'As crianças brincaram na ___ do bairro.' → praça
+- Qual palavra com TR está escrita corretamente? → trigo
+- Complete a frase: 'O ___ da porta estava enferrujado.' → prego
+- Complete a frase: 'O menino ganhou um ___ de ouro na corrida.' → prêmio
