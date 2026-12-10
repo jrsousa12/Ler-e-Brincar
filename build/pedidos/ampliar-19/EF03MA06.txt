@@ -1,0 +1,2 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-19/EF03MA06.json por build/importar-mat.js (1 itens)
+? Lia tinha 15 figurinhas e ganhou 8 de Teo. Com quantas figurinhas ela ficou? | 22 | *23 | 33 | 15 + 8 = 23. Lia ficou com 23 figurinhas. | bncc=EF03MA06 | emoji=🎴

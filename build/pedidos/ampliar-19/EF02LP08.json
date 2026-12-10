@@ -1,0 +1,17 @@
+[
+ {
+  "id": 1,
+  "enunciado": "Qual frase está com as palavras separadas do jeito certo?",
+  "opcoes": [
+   "Meuirmão gosta de pipoca.",
+   "Meu irmão gosta de pipoca.",
+   "Meu ir mão gosta de pipoca."
+  ],
+  "correta": 1,
+  "explicacao": "A frase certa é 'Meu irmão gosta de pipoca.': cada palavra fica separada das outras por um espaço, sem juntar nem cortar.",
+  "tiposErradas": [
+   "junta-separa",
+   "junta-separa"
+  ]
+ }
+]

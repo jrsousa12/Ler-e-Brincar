@@ -1,0 +1,2 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-19/EF12LP07.json por build/importar-lp.js (1 itens)
+escolha | Qual palavra rima com 'janela'? | janta | jarra | *panela | Janela rima com panela, porque as duas terminam com o mesmo som 'ela'. | titulo=Rimas | nivel=1 | bncc=EF12LP07

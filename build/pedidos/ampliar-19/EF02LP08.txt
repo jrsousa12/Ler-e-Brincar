@@ -1,0 +1,2 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-19/EF02LP08.json por build/importar-lp.js (1 itens)
+escolha | Qual frase está com as palavras separadas do jeito certo? | Meuirmão gosta de pipoca. | *Meu irmão gosta de pipoca. | Meu ir mão gosta de pipoca. | A frase certa é 'Meu irmão gosta de pipoca.': cada palavra fica separada das outras por um espaço, sem juntar nem cortar. | titulo=Separar as palavras | nivel=1 | bncc=EF02LP08

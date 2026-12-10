@@ -1,0 +1,17 @@
+[
+ {
+  "id": 1,
+  "enunciado": "Qual é a sílaba mais forte da palavra 'abacaxi'?",
+  "opcoes": [
+   "a",
+   "ca",
+   "xi"
+  ],
+  "correta": 2,
+  "explicacao": "Em a-ba-ca-xi, a sílaba mais forte é 'xi': a-ba-ca-XI.",
+  "tiposErradas": [
+   "parecida",
+   "parecida"
+  ]
+ }
+]

@@ -1,0 +1,2 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-19/EF03LP06.json por build/importar-lp.js (1 itens)
+escolha | Qual é a sílaba mais forte da palavra 'abacaxi'? | a | ca | *xi | Em a-ba-ca-xi, a sílaba mais forte é 'xi': a-ba-ca-XI. | titulo=Sílaba mais forte | nivel=2 | bncc=EF03LP06

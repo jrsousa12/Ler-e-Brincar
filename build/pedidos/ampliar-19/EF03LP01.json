@@ -1,0 +1,17 @@
+[
+ {
+  "id": 1,
+  "enunciado": "Qual palavra está escrita do jeito certo?",
+  "opcoes": [
+   "foquete",
+   "fogete",
+   "foguete"
+  ],
+  "correta": 2,
+  "explicacao": "Foguete se escreve com GU, porque o G só tem som de 'g' antes do E se tiver o U: fo-gue-te.",
+  "tiposErradas": [
+   "troca-letra",
+   "falta-letra"
+  ]
+ }
+]

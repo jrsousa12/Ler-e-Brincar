@@ -1,0 +1,19 @@
+[
+ {
+  "id": 1,
+  "enunciado": "Lia tinha 15 figurinhas e ganhou 8 de Teo. Com quantas figurinhas ela ficou?",
+  "opcoes": [
+   "22",
+   "23",
+   "33"
+  ],
+  "correta": 1,
+  "explicacao": "15 + 8 = 23. Lia ficou com 23 figurinhas.",
+  "bncc": "EF03MA06",
+  "emoji": "🎴",
+  "tiposErradas": [
+   "um_a_menos",
+   "dez_a_mais"
+  ]
+ }
+]

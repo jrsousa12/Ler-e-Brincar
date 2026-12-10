@@ -1,0 +1,2 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-19/EF03LP03.json por build/importar-lp.js (1 itens)
+escolha | Qual palavra está escrita do jeito certo? | abelia | *abelha | abeia | Abelha se escreve com LH: a-be-lha. | titulo=Palavras com lh, nh e ch | nivel=2 | bncc=EF03LP03

@@ -1,0 +1,2 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-19/EF03LP01.json por build/importar-lp.js (1 itens)
+escolha | Qual palavra está escrita do jeito certo? | foquete | fogete | *foguete | Foguete se escreve com GU, porque o G só tem som de 'g' antes do E se tiver o U: fo-gue-te. | titulo=Ortografia (c/qu, g/gu, r/rr, s/ss) | nivel=2 | bncc=EF03LP01
