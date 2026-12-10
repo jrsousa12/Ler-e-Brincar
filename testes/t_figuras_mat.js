@@ -29,7 +29,7 @@ if (semFig) {
   ok(c.rodar([p]).cod === 1, 'recusa item que já tem figuras');
 }
 if (comFig) ok(c.rodar([c.pedido(comFig.id + ' | 🍬')]).cod === 1, 'recusa item com figuras');
-ok(c.rodar([c.pedido('mat-999 | 🍬')]).cod === 1, 'recusa id que não existe');
+ok(c.rodar([c.pedido('mat-99999 | 🍬')]).cod === 1, 'recusa id que não existe');
 c.apagar();
 
 console.log(falhas ? `t_figuras_mat: ${falhas} falha(s)` : 't_figuras_mat: tudo certo');
