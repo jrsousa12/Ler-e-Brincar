@@ -22,6 +22,7 @@ LB.moldes.atividades = `
         <button class="btn-ouvir redondo" @click="ouvir(textoPergunta(atividadeAtual))" aria-label="Ouvir a pergunta">🔊</button>
         <strong>{{ atividadeAtual.enunciado }}</strong>
       </div>
+      <div v-if="atividadeAtual.figura" class="apoio-visual figura-atividade" aria-hidden="true">{{ atividadeAtual.figura }}</div>
       <div v-if="atividadeAtual.apoioVisual" class="apoio-visual">
         <div>{{ atividadeAtual.apoioVisual.esquerda }}</div>
         <div style="margin:8px 0">{{ atividadeAtual.apoioVisual.operador }} {{ atividadeAtual.apoioVisual.direita }}</div>

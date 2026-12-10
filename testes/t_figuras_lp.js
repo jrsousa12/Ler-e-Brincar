@@ -1,0 +1,47 @@
+// Teste guardado: figuras nas perguntas de escrita certa da LP (build/figuras-lp.js + regras + tela).
+// Uso: node testes/t_figuras_lp.js. O motor roda numa CÓPIA do conteúdo; o conteudo/ real não é tocado.
+'use strict';
+const path = require('path');
+const copia = require('./_gerador');
+const { novaPagina, abrirApp } = require('./_navegador');
+const R = require(path.join(__dirname, '../build/figuras-lp-regras.js'));
+const ficha = require(path.join(__dirname, '../build/fichas/figuras-lp.json'));
+let falhas = 0;
+const ok = (cond, msg) => { if (!cond) { falhas++; console.log('FALHA: ' + msg); } };
+const q = (enunciado, opcoes, correta = 0) => ({ tipo: 'multipla', enunciado, opcoes, correta });
+
+(async () => {
+  // 1. Regras: só perguntas de "qual a escrita certa" (a resposta não pode virar figura em rima, sinônimo...)
+  ok(R.ehEscrita(q('Qual é o jeito certo de escrever?', ['livro', 'livo', 'livru'])), 'jeito certo de escrever entra');
+  ok(R.ehEscrita(q("Complete a frase: 'O ___ voou.'", ['avião', 'aviao', 'avian'])), 'complete com a grafia certa entra');
+  ok(!R.ehEscrita(q('Qual palavra rima com pão?', ['mão', 'pé', 'sol'])), 'rima fica de fora');
+  ok(!R.ehEscrita(q('Complete a frase certa: o ___ late.', ['cão', 'gato', 'peixe'])), 'palavras diferentes ficam de fora');
+  ok(!R.ehEscrita(q('Qual palavra significa o mesmo que pular?', ['saltar', 'sentar', 'andar'])), 'sinônimo fica de fora');
+  ok(R.chave(q('Como se separa?', ['car-ro', 'ca-rro'])) === 'carro', 'chave sem hífen de sílabas');
+  ok(ficha['avó'] !== ficha['avô'], 'ficha separa palavras que só mudam no acento');
+
+  // 2. Motor na cópia: a prévia não grava; o conteúdo atual já está todo com figura; validador aprova
+  const c = copia('build/figuras-lp.js');
+  const antes = c.ler('lp.js');
+  const r = c.rodar([]);
+  ok(r.cod === 0 && c.ler('lp.js') === antes, 'prévia não muda o conteúdo');
+  ok(/0 ganham figura/.test(r.saida), 'toda pergunta de escrita certa com figura na ficha já tem figura');
+  ok(!/Faltam na ficha/.test(r.saida), 'nenhuma palavra faltando na ficha');
+  ok(c.validar().cod === 0, 'validador aprova');
+  c.apagar();
+
+  // 3. Tela: a atividade mostra a figura
+  const { b, p, erros } = await novaPagina();
+  await abrirApp(p);
+  await p.evaluate(() => {
+    const a = LB.lp.find(x => x.figura);
+    LB.app.abrirAtividade(a);
+  });
+  await p.waitForTimeout(300);
+  const fig = await p.locator('.figura-atividade').count() === 1 ? await p.textContent('.figura-atividade') : '';
+  ok(fig.trim().length > 0, 'atividade mostra a figura da palavra');
+  ok(!erros.length, 'sem erros na página: ' + erros.join(' | '));
+  await b.close();
+  console.log(falhas ? `t_figuras_lp: ${falhas} falha(s)` : 't_figuras_lp: OK');
+  process.exit(falhas ? 1 : 0);
+})();

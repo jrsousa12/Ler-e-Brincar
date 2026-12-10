@@ -7,9 +7,11 @@ LB.usarCuidar = function (ctx) {
   const C = LB.cuidar;
   const comendo = ref('');   // emoji da fruta que a capivara está comendo agora
   let fimComer = null;
+  const aberto = ref('');    // grupo aberto (um por vez, para a capivara caber na tela); '' = todos fechados
+  const alternar = lugar => { aberto.value = aberto.value === lugar ? '' : lugar; };
 
   const grupos = computed(() => C.GRUPOS.map(g => ({
-    ...g,
+    ...g, aberto: aberto.value === g.lugar,
     itens: C.ITENS.filter(i => i.lugar === g.lugar).map(i => ({
       ...i, liberado: C.liberado(i, ctx.estrelas.value),
       vestindo: g.lugar !== 'fruta' && ctx.roupa.value[g.lugar] === i.id
@@ -35,5 +37,5 @@ LB.usarCuidar = function (ctx) {
     ctx.falarSozinho(tirou ? 'Tirou: ' + item.nome + '.' : 'Ficou lindo: ' + item.nome + '!');
   }
 
-  return { cuidar: reactive({ grupos, proximo, humor, comendo, tocar }) };
+  return { cuidar: reactive({ grupos, proximo, humor, comendo, tocar, alternar }) };
 };

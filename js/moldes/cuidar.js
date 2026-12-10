@@ -13,8 +13,9 @@ LB.moldes.cuidar = `
       </p>
       <p class="texto-centro cuidar-proximo" v-else>Você ganhou tudo! 🎉</p>
       <div v-for="g in cuidar.grupos" :key="g.lugar" class="cuidar-grupo">
-        <h3 class="cuidar-titulo">{{ g.titulo }}</h3>
-        <div class="cuidar-itens">
+        <button type="button" class="cuidar-titulo" :class="{aberto: g.aberto}" :aria-expanded="g.aberto"
+                @click="cuidar.alternar(g.lugar)"><span class="cuidar-seta" aria-hidden="true">▶</span>{{ g.titulo }}</button>
+        <div class="cuidar-itens" v-show="g.aberto">
           <button v-for="i in g.itens" :key="i.id" type="button" class="cuidar-item"
                   :class="{trancado: !i.liberado, vestindo: i.vestindo}" :aria-pressed="g.lugar === 'fruta' ? null : i.vestindo"
                   @click="cuidar.tocar(i)">

@@ -71,7 +71,8 @@
     "t_album": "testes/t_album.js",
     "t_sequencia": "testes/t_sequencia.js",
     "t_resumosemana": "testes/t_resumosemana.js",
-    "t_listas": "testes/t_listas.js"
+    "t_listas": "testes/t_listas.js",
+    "t_figuras_lp": "testes/t_figuras_lp.js"
   },
   "navegador": [
     "t_avisoerro",
@@ -107,7 +108,8 @@
     "t_cuidar",
     "t_album",
     "t_sequencia",
-    "t_resumosemana"
+    "t_resumosemana",
+    "t_figuras_lp"
   ],
   "limite_linhas": 300,
   "mapa": {
@@ -255,7 +257,8 @@
       "t_ajustar",
       "t_bncc",
       "t_figuras_mat",
-      "t_reformular"
+      "t_reformular",
+      "t_figuras_lp"
     ],
     "build/catalogo.js": [
       "catalogo",
@@ -391,7 +394,8 @@
       "t_ordem",
       "t_pedir",
       "t_pacote",
-      "t_materias"
+      "t_materias",
+      "t_figuras_lp"
     ],
     "css/tema-creme.css": [
       "t_app"
@@ -1131,6 +1135,21 @@
       "t_frase",
       "t_ortografia",
       "t_offline"
+    ],
+    "build/figuras-lp.js": [
+      "t_figuras_lp"
+    ],
+    "build/figuras-lp-regras.js": [
+      "t_figuras_lp"
+    ],
+    "build/fichas/figuras-lp.json": [
+      "t_figuras_lp"
+    ],
+    "testes/t_figuras_lp.js": [
+      "t_figuras_lp"
+    ],
+    "css/pecas/opcao.css": [
+      "t_figuras_lp"
     ]
   }
 }

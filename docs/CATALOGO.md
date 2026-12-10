@@ -243,7 +243,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/telas/backup.js` | 49 | Tela "Cópia de segurança" (na Área do responsável): baixar e importar o progresso. |
 | `js/telas/colorir.js` | 67 | Telas "Colorir" (lista) e "Colorir item" (pintar o desenho tocando nas partes). |
 | `js/telas/confirmar.js` | 22 | Caixa de confirmação própria (no lugar do confirm do navegador). |
-| `js/telas/cuidar.js` | 39 | Tela "Cuidar da capivara" (em Prêmios): vestir roupinhas e dar frutas (regras em js/cuidar.js). |
+| `js/telas/cuidar.js` | 41 | Tela "Cuidar da capivara" (em Prêmios): vestir roupinhas e dar frutas (regras em js/cuidar.js). |
 | `js/telas/ditado.js` | 51 | Brincadeira "Ditado": a voz fala a palavra e a criança monta com letras grandes (regras em js/ditadoregras.js; |
 | `js/telas/dourado.js` | 51 | Brincadeira "Material dourado" (regras em js/douradoregras.js; vai e vem da rodada no kit js/rodada.js). |
 | `js/telas/formas.js` | 14 | Brincadeira "Formas" (regras em js/formasregras.js, desenho em js/formasdesenho.js; vai e vem da rodada no kit js/rodada.js). |
@@ -276,12 +276,12 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/moldes/abas.js` | 12 | Molde (HTML do Vue): abas para trocar entre as brincadeiras de palavras (Monte a Palavra, Memória, Som e Figura). |
 | `js/moldes/ajustes.js` | 80 | Molde (HTML do Vue): Ajustes (aparece embaixo da Área do responsável). |
 | `js/moldes/album.js` | 29 | Molde (HTML do Vue): Tela "Álbum de figurinhas" (js/telas/album.js). |
-| `js/moldes/atividades.js` | 36 | Molde (HTML do Vue): Telas "Atividades" (lista de Questões ou Contas, conforme filtroMateria) e "Atividade" (resolver). |
+| `js/moldes/atividades.js` | 37 | Molde (HTML do Vue): Telas "Atividades" (lista de Questões ou Contas, conforme filtroMateria) e "Atividade" (resolver). |
 | `js/moldes/backup.js` | 25 | Molde (HTML do Vue): Cópia de segurança e instalação (embaixo dos Ajustes, na Área do responsável). |
 | `js/moldes/cabecalho.js` | 10 | Molde (HTML do Vue): Cabeçalho do topo — "← Voltar" (levado para cá pelas telas) + título da tela (estrelas na Missão; Ajustes na barra de baixo). |
 | `js/moldes/colorir.js` | 42 | Molde (HTML do Vue): Telas "Colorir" (lista) e desenho para pintar. |
 | `js/moldes/confirmar.js` | 14 | Molde (HTML do Vue): caixa de confirmação própria (js/telas/confirmar.js). |
-| `js/moldes/cuidar.js` | 28 | Molde (HTML do Vue): Tela "Cuidar da capivara" (js/telas/cuidar.js). |
+| `js/moldes/cuidar.js` | 29 | Molde (HTML do Vue): Tela "Cuidar da capivara" (js/telas/cuidar.js). |
 | `js/moldes/ditado.js` | 36 | Molde (HTML do Vue): Brincadeira "Ditado" (ouvir a palavra e montar com letras). |
 | `js/moldes/dourado.js` | 49 | Molde (HTML do Vue): Brincadeira "Material dourado" (montar o número com placas, barras e cubinhos; ou ler os blocos). |
 | `js/moldes/formas.js` | 32 | Molde (HTML do Vue): Brincadeira "Formas". Criado por build/nova-brincadeira.js. |
@@ -343,6 +343,8 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `build/desenho.js` | 57 | Kit base dos desenhos de colorir (viewBox 300x300): traços e formas simples. As peças prontas (orelha, tronco, torre...) |
 | `build/escrever.js` | 10 | Escreve um item no estilo de conteudo/*.js: {chave:'texto',...} numa linha só (usado por gerar-mat e item) |
 | `build/exportar-clau.js` | 119 | Motor 13 (09/12): exporta as questões de Português e Matemática para o formato do app irmão |
+| `build/figuras-lp-regras.js` | 43 | Regras do motor de figuras da LP (build/figuras-lp.js): quais perguntas são de "qual a escrita certa" |
+| `build/figuras-lp.js` | 55 | Motor de figuras da LP: põe `figura` (emoji) nas perguntas de "qual a escrita certa", |
 | `build/figuras-mat.js` | 66 | Motor de figuras da Matemática: põe apoioVisual (figuras) em contas que ainda não têm. |
 | `build/gerar-historia.js` | 91 | Motor gerador de histórias: de um pedido em texto simples, monta a história com 3 perguntas conferidas. |
 | `build/gerar-lp.js` | 153 | Motor gerador de Língua Portuguesa: de uma linha curta de pedido, monta a atividade completa |
@@ -388,12 +390,13 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_colorir.js` | 97 | Teste guardado: motor de desenhos de colorir (build/colorir.js + colorir-regras.js + kit desenho.js). |
 | `testes/t_conferir.js` | 68 | Teste guardado: conferidor de qualidade (build/conferir.js). Uso: node testes/t_conferir.js |
 | `testes/t_conteudo.js` | 47 | Teste guardado: regra de resposta certa + validador. Uso: node testes/t_conteudo.js |
-| `testes/t_cuidar.js` | 74 | Teste guardado: Cuidar da capivara (Fase 14, etapa 10). Regras em js/cuidar.js, roupas em js/capivara-roupas.js. |
+| `testes/t_cuidar.js` | 86 | Teste guardado: Cuidar da capivara (Fase 14, etapa 10). Regras em js/cuidar.js, roupas em js/capivara-roupas.js. |
 | `testes/t_ditado.js` | 81 | Teste guardado: brincadeira "Ditado" (js/ditadoregras.js = contas; js/telas/ditado.js = tela). |
 | `testes/t_dourado.js` | 91 | Teste guardado: brincadeira "Material dourado" (js/douradoregras.js = contas; js/telas/dourado.js = tela). |
 | `testes/t_estilos.js` | 62 | Teste guardado: organização do CSS (Etapa A, 27/11). Uso: node testes/t_estilos.js |
 | `testes/t_evolucao.js` | 47 | Teste guardado: contas da Evolução no tempo (js/evolucao.js). |
 | `testes/t_exportar_clau.js` | 43 | Teste guardado: exportador para o app "Estude com a Clau" (build/exportar-clau.js, Motor 13). |
+| `testes/t_figuras_lp.js` | 47 | Teste guardado: figuras nas perguntas de escrita certa da LP (build/figuras-lp.js + regras + tela). |
 | `testes/t_figuras_mat.js` | 36 | Teste guardado: motor de figuras da Matemática (build/figuras-mat.js). Uso: node testes/t_figuras_mat.js |
 | `testes/t_formas.js` | 80 | Teste guardado: brincadeira "Formas" (js/formasregras.js = regras; js/formasdesenho.js = desenho; js/telas/formas.js = tela). |
 | `testes/t_frase.js` | 68 | Teste guardado: brincadeira "Monte a frase" (js/fraseregras.js = frases e peças; js/telas/frase.js = tela). |

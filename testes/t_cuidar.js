@@ -42,6 +42,17 @@ const { novaPagina, abrirApp } = require('./_navegador');
   ok(await p.locator('.cuidar-grupo').count() === 4, '4 grupos (cabeça, rosto, pescoço, frutas)');
   ok(await p.locator('.cuidar-item:not(.trancado)').count() === 3, '25 ⭐: maçã, banana e boné liberados');
   ok((await p.textContent('.cuidar-proximo')).includes('30 ⭐'), 'mostra o próximo (30 ⭐)');
+  // Grupos com setinha: começam fechados; abre um por vez (a capivara continua à vista)
+  ok(await p.locator('.cuidar-item:visible').count() === 0, 'grupos começam fechados');
+  await p.click('.cuidar-titulo >> text=Frutas');
+  await espera(100);
+  ok(await p.locator('.cuidar-item:visible').count() > 0 && await p.locator('.cuidar-titulo.aberto').count() === 1, 'setinha abre o grupo');
+  const palco = await p.locator('.cuidar-palco').boundingBox();
+  const fruta = await p.locator('.cuidar-item:visible >> nth=0').boundingBox();
+  ok(palco.y >= 0 && fruta.y + fruta.height <= p.viewportSize().height, 'capivara e frutas cabem juntas na tela');
+  await p.click('.cuidar-titulo >> text=Na cabeça');
+  await espera(100);
+  ok(await p.locator('.cuidar-titulo.aberto').count() === 1 && (await p.textContent('.cuidar-titulo.aberto')).includes('cabeça'), 'abrir outro fecha o anterior');
   await p.click('.cuidar-item >> text=Boné');
   await espera(150);
   ok(await p.evaluate(() => LB.app.roupa.cabeca) === 'bone', 'tocar no boné veste');
@@ -53,6 +64,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
   ok(await p.evaluate(() => LB.app.roupa.rosto) === '', 'trancado não veste');
 
   // Fruta: a capivara come (fica feliz) e a fruta some depois
+  await p.click('.cuidar-titulo >> text=Frutas');
   await p.click('.cuidar-item >> text=Maçã');
   await espera(200);
   ok(await p.locator('.cuidar-fruta').count() === 1 && await p.locator('.cuidar-capivara .humor-feliz').count() === 1, 'fruta aparece e a capivara fica feliz');
