@@ -29,6 +29,10 @@ LB.moldes.colorir = `
           :title="cor"
         ></button>
       </div>
+      <div class="linha-passos">
+        <button class="btn-secundario btn-passo" @click="desfazer" :disabled="posicao === 0" aria-label="Voltar um passo">↶ Voltar passo</button>
+        <button class="btn-secundario btn-passo" @click="refazer" :disabled="posicao >= totalPassos - 1" aria-label="Avançar um passo">Avançar passo ↷</button>
+      </div>
       <div class="svg-colorir" ref="svgRef" @click="pintarForma"></div>
       <div class="linha-botoes mt">
         <button class="btn-secundario" @click="resetarDesenho">🔄 Recomeçar</button>

@@ -85,6 +85,22 @@ const pasta = process.env.CAPTURAS || '';   // se definido, salva capturas de te
   });
   await p.waitForTimeout(300);
   ok((await p.locator('svg path:not(.solto)').count()) > 8, 'colorir-30 (Abelha) desenhado');
+  ok((await p.locator('.paleta .cor').count()) >= 24, 'paleta com mais cores');
+  // Voltar e Avançar um passo: pinta de vermelho e depois de azul, volta e avança
+  const corDe = () => p.evaluate(() => document.querySelector('.svg-colorir svg path:not(.solto)').getAttribute('fill'));
+  const original = await corDe();
+  ok(await p.locator('.btn-passo:has-text("Voltar")').isDisabled(), 'sem pintar, Voltar fica apagado');
+  for (const c of ['#C92A2A', '#1864AB']) { await p.click(`.cor[title="${c}"]`); await p.dispatchEvent('.svg-colorir svg path:not(.solto) >> nth=0', 'click'); }
+  ok(await corDe() === '#1864AB', 'tocar pinta com a cor escolhida');
+  await p.click('.btn-passo:has-text("Voltar")');
+  ok(await corDe() === '#C92A2A', 'Voltar desfaz um passo');
+  await p.click('.btn-passo:has-text("Avançar")');
+  ok(await corDe() === '#1864AB', 'Avançar refaz o passo');
+  ok(await p.locator('.btn-passo:has-text("Avançar")').isDisabled(), 'no último passo, Avançar fica apagado');
+  await p.click('text=Recomeçar');
+  ok(await corDe() === original, 'Recomeçar limpa o desenho');
+  await p.click('.btn-passo:has-text("Voltar")');
+  ok(await corDe() === '#1864AB', 'Recomeçar também pode ser desfeito');
   await foto('4-colorir');
 
   // Conquistas (selos) pela barra de baixo: Prêmios → Meus selos
