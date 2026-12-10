@@ -57,4 +57,3 @@ html.tema-clau:not(.escuro) .nav-inferior a.ativo{transform:none;box-shadow:none
 /* Balão da capivara: branco, sem contorno, com sombra macia */
 html.tema-clau:not(.escuro) .balao-mascote{border:0;box-shadow:var(--sombra-1)}
 html.tema-clau:not(.escuro) .balao-mascote::before{border-right-color:#fff}
-

@@ -23,8 +23,7 @@
 .feedback{animation:balao .4s cubic-bezier(.34,1.56,.64,1)}
 @keyframes balao{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:none}}
 
-/* Foguete da missão flutua; passo atual pulsa */
-.missao-icone{animation:flutuar 3s ease-in-out infinite}
+/* Passo atual da missão pulsa */
 @keyframes flutuar{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-8px) rotate(3deg)}}
 .passo.atual{animation:pulsar 1.6s ease-in-out infinite}
 @keyframes pulsar{0%,100%{box-shadow:0 0 0 4px var(--cor-primaria-suave)}50%{box-shadow:0 0 0 9px var(--cor-primaria-suave)}}
@@ -87,7 +86,7 @@
 .reduzir-movimento *,.reduzir-movimento *::before,.reduzir-movimento *::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
 .reduzir-movimento .confete{display:none}
 @media (prefers-reduced-motion: reduce){
-  .container > div,.bloco-menu,.opcao,.feedback,.missao-icone,.passo.atual,.nav-inferior a.ativo .icone,
+  .container > div,.bloco-menu,.opcao,.feedback,.passo.atual,.nav-inferior a.ativo .icone,
   .mascote-svg,.mascote-svg *,.missao-completa,.medalha-missao,.estrelas-premio span,
   .caixa-selo,.selo-ganho,.selo-raios,.cuidar-fruta{animation:none}
 }

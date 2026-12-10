@@ -4,7 +4,6 @@
 // Desafio: { nivel, enunciado, fala, certa, opcoes (3, com a certa), grafico { titulo, barras [{ e, nome, g, valor, cor }] }, dica, explicacao }.
 LB.graficoRegras = (function () {
   'use strict';
-  const sortearEntre = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
   const unico = lista => lista[Math.floor(Math.random() * lista.length)];
   function embaralhar(lista) {
     const c = [...lista];

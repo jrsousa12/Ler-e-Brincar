@@ -76,7 +76,7 @@ LB.usarResponsavel = function (ctx) {
   const resumoCopiado = ref(false);
   async function copiarResumo() {
     try { await navigator.clipboard.writeText(resumoSemana.value.texto); resumoCopiado.value = true; }
-    catch (e) { resumoCopiado.value = false; window.prompt('Copie o resumo:', resumoSemana.value.texto); }
+    catch (e) { resumoCopiado.value = false; ctx.perguntar({ titulo: 'Copie o resumo', texto: resumoSemana.value.texto, sim: 'Fechar', nao: 'Voltar' }); }
     setTimeout(() => { resumoCopiado.value = false; }, 2500);
   }
   const niveis = computed(() => LB.nivel.painel(ctx.caderno.value && ctx.caderno.value.niv)); // js/nivel.js

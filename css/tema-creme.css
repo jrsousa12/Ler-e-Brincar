@@ -20,4 +20,3 @@ html.tema-creme:not(.escuro) .bloco-menu.ler,html.tema-creme:not(.escuro) .bloco
 html.tema-creme:not(.escuro) .bloco-menu.brincar,html.tema-creme:not(.escuro) .bloco-brincadeira.brincar{background:linear-gradient(180deg,#FB923C,var(--cor-brincar))}
 html.tema-creme:not(.escuro) .card-missao{background:linear-gradient(135deg,#FFF3D6,#FFE9E1)}
 html.tema-creme:not(.escuro) .btn-ouvir{color:var(--cor-primaria-escura);border-color:var(--cor-primaria-suave)}
-

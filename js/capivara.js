@@ -51,7 +51,7 @@ LB.capivara = (function () {
     P.tufos(CORPO[h], { passo: 4, comp: [2, 4], larg: 2.2, cor: h === 'festa' ? '#D49A6E' : '#B97B56', semente: 33, centro: [160, 250], so: p => p.y > 226 }) +
     '<clipPath id="cap-rc-' + h + '"><path d="' + CORPO[h] + '"/></clipPath><g clip-path="url(#cap-rc-' + h + ')">' +
     P.fios(160, 268, 84, 42, { n: 150, comp: [9, 16], semente: 32, grossura: .8, cores: [['#EBB98E', .3], ['#A9694A', .14], ['#F6CFA6', .22]] }) + '</g>' +
-''; 
+'';
 
   // Braços (lado esquerdo; o direito é o espelho): volume claro, traço que afina até a patinha e patinha caprichada.
   const volume = d => '<path d="' + d + '" fill="url(#cap-braco-luz)" filter="url(#cap-macio)"/>';
