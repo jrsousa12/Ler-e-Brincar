@@ -45,6 +45,7 @@ const NIVEL_DA_REGRA = { r: 1, s: 2, m: 3, c: 4, g: 4 };
 function conferirOrtografia(antes, certa, depois, regra) {
   const prox = depois[0] || '', ant = antes.slice(-1);
   if (regra === 'm' && (certa === 'M') !== /^[PB]/.test(depois)) throw new Error('M só antes de P e B; antes das outras, N');
+  if (regra === 'm' && !/^[B-DF-HJ-NP-TV-Z]/.test(depois)) throw new Error('M ou N aqui só no fim da sílaba, antes de outra consoante');
   if (regra === 'r' && certa === 'RR' && !(VOGAL.test(ant) && VOGAL.test(prox))) throw new Error('RR só entre duas vogais');
   if (regra === 's' && certa === 'SS' && !(VOGAL.test(ant) && VOGAL.test(prox))) throw new Error('SS só entre duas vogais');
   if ((regra === 'c' || regra === 'g') && (certa.length === 2) !== /^[EIÉÍÊ]/.test(depois)) throw new Error(regra === 'c' ? 'QU antes de E e I; C antes de A, O e U' : 'GU antes de E e I; G antes de A, O e U');

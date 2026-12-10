@@ -14,6 +14,10 @@ const ok = (cond, msg) => { if (!cond) { falhas++; console.log('FALHA: ' + msg);
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'listas-'));
 const env = { ...process.env, LISTAS_ARQ: path.join(tmp, 'listas.js'), SW_ARQ: path.join(tmp, 'sw.js'), LISTAS_PEDIDOS: path.join(tmp, 'pedidos') };
 fs.copyFileSync(path.join(raiz, 'conteudo/listas.js'), env.LISTAS_ARQ);
+// As palavras do teste de gravar não podem já estar no banco: tira da cópia (o teste não depende do conteúdo real)
+{ const LB = {}; new Function('LB', fs.readFileSync(env.LISTAS_ARQ, 'utf8'))(LB);
+  LB.listas.rimas = LB.listas.rimas.map(g => g.filter(p => !/^(PIÃO|FESTA|CESTA) /.test(p))).filter(g => g[0] !== 'ESTA');
+  fs.writeFileSync(env.LISTAS_ARQ, 'LB.listas = ' + JSON.stringify(LB.listas) + ';\n'); }
 fs.writeFileSync(env.SW_ARQ, "const VERSAO = 'lb-v10';\n");
 const rodar = (...a) => { try { return execFileSync(process.execPath, [path.join(raiz, 'build/listas.js'), ...a], { env, encoding: 'utf8' }); } catch (e) { return e.stdout + 'SAIU ' + e.status; } };
 const ler = () => { const LB = {}; new Function('LB', fs.readFileSync(env.LISTAS_ARQ, 'utf8'))(LB); return LB.listas; };
@@ -47,14 +51,14 @@ ok(/emoji/.test(erro('frases', 'O sapo pula. | sapo')), 'emoji com letras é rec
 
 // Gravar: junta no grupo que já existe, cria grupo novo, tira repetidas, recusa linha ruim
 const resp = path.join(tmp, 'rimas.txt');
-fs.writeFileSync(resp, ['ÃO | FEIJÃO 🫘 | MÃO ✋', 'INHO | NINHO 🪺 | CARRINHO 🚗', 'ÃO | GATO 🐱', '# comentário'].join('\n'));
+fs.writeFileSync(resp, ['ÃO | PIÃO 🪀 | MÃO ✋', 'ESTA | FESTA 🎉 | CESTA 🧺', 'ÃO | GATO 🐱', '# comentário'].join('\n'));
 const previa = rodar('gravar', 'rimas', resp);
 ok(/3 novo\(s\) · 1 repetido\(s\) tirado\(s\) · 1 problema/.test(previa) && /SAIU 1/.test(previa), 'prévia: 3 novas, 1 repetida, 1 problema: ' + previa.split('\n')[0]);
 ok(ler().rimas.length === real.rimas.length, 'prévia não grava');
 const gravou = rodar('gravar', 'rimas', resp, '--gravar');
 const depois = ler();
 ok(/VERSAO lb-v11/.test(gravou) && fs.readFileSync(env.SW_ARQ, 'utf8').includes("'lb-v11'"), 'gravar sobe a VERSAO');
-ok(depois.rimas.find(g => g[0] === 'ÃO').includes('FEIJÃO 🫘') && depois.rimas.some(g => g[0] === 'INHO' && g.length === 3), 'palavra entra no grupo certo e grupo novo nasce');
+ok(depois.rimas.find(g => g[0] === 'ÃO').includes('PIÃO 🪀') && depois.rimas.some(g => g[0] === 'ESTA' && g.length === 3), 'palavra entra no grupo certo e grupo novo nasce');
 ok(depois.pontuacao.length === real.pontuacao.length, 'as outras listas ficam iguais');
 
 fs.rmSync(tmp, { recursive: true, force: true });
