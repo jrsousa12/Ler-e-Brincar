@@ -1,0 +1,74 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-9/EF03MA06.json por build/importar-mat.js (73 itens)
+? Na feira, Dona Rosa vendeu 135 bananas de manhã e 128 à tarde. Quantas bananas ela vendeu ao todo? | 253 | *263 | 270 | Juntando as bananas da manhã e da tarde: 135 + 128 = 263. | bncc=EF03MA06 | emoji=🍌
+? No passeio da escola foram 146 alunos do turno da manhã e 137 da tarde. Quantos alunos foram no total? | 273 | 290 | *283 | Somando os alunos dos dois turnos: 146 + 137 = 283. | bncc=EF03MA06 | emoji=🚌
+? O caminhão levou 240 caixas de suco na segunda-feira e 185 na terça-feira. Quantas caixas ele levou nos dois dias? | *425 | 325 | 435 | Juntando as cargas dos dois dias: 240 + 185 = 425 caixas. | bncc=EF03MA06 | emoji=🧃
+? Lúcia tinha 96 adesivos no caderno e ganhou mais 48 da prima. Com quantos adesivos ela ficou? | 134 | *144 | 150 | Somando os adesivos que tinha com os que ganhou: 96 + 48 = 144. | bncc=EF03MA06 | emoji=🌟
+? No parque plantaram 175 árvores em janeiro e 140 em fevereiro. Quantas árvores foram plantadas ao todo? | 215 | 325 | *315 | Somando as árvores dos dois meses: 175 + 140 = 315. | bncc=EF03MA06 | emoji=🌳
+? Miguel juntou 264 tampinhas azuis e 158 tampinhas vermelhas. Quantas tampinhas ele tem no total? | *422 | 412 | 430 | Somando as tampinhas das duas cores: 264 + 158 = 422. | bncc=EF03MA06 | emoji=🔵
+? Na estante da sala há 189 livros de histórias e 124 livros de ciências. Quantos livros há na estante? | 303 | *313 | 320 | Juntando os dois tipos de livros: 189 + 124 = 313 livros. | bncc=EF03MA06 | emoji=📚
+? A padaria assou 315 pães doces e 245 pães salgados no sábado. Quantos pães foram assados ao todo? | 550 | 575 | *560 | Somando os pães doces e salgados: 315 + 245 = 560 pães. | bncc=EF03MA06 | emoji=🥖
+? Tiago fez 154 pontos na primeira fase do jogo e 168 na segunda. Quantos pontos ele fez ao todo? | *322 | 312 | 330 | Juntando os pontos das duas fases: 154 + 168 = 322 pontos. | bncc=EF03MA06 | emoji=🎮
+? Na festa junina venderam 275 bandeirinhas verdes e 190 amarelas. Quantas bandeirinhas foram vendidas? | 365 | *465 | 475 | Somando as bandeirinhas verdes e amarelas: 275 + 190 = 465. | bncc=EF03MA06 | emoji=🎏
+? Vovô colheu 88 laranjas no pé grande e 67 no pé pequeno. Quantas laranjas ele colheu ao todo? | 145 | 160 | *155 | Somando as laranjas dos dois pés: 88 + 67 = 155 laranjas. | bncc=EF03MA06 | emoji=🍊
+? Na caixa de brinquedos há 118 peças amarelas e 95 peças verdes. Quantas peças há na caixa? | *213 | 203 | 220 | Juntando as peças das duas cores: 118 + 95 = 213 peças. | bncc=EF03MA06 | emoji=🧱
+? Carla leu 132 páginas do livro na semana passada e 119 nesta semana. Quantas páginas ela já leu? | 241 | *251 | 260 | Somando as páginas lidas nas duas semanas: 132 + 119 = 251. | bncc=EF03MA06 | emoji=📖
+? No sítio há 248 patos e 175 galinhas no terreiro. Quantas aves há ao todo no terreiro? | 413 | 430 | *423 | Somando os patos e as galinhas: 248 + 175 = 423 aves. | bncc=EF03MA06 | emoji=🦆
+? A turma do 3º ano arrecadou 340 garrafas plásticas e o 2º ano arrecadou 285. Quantas garrafas juntaram? | *625 | 525 | 635 | Somando as garrafas das duas turmas: 340 + 285 = 625 garrafas. | bncc=EF03MA06 | emoji=♻️
+? Rafael tinha 167 figurinhas e ganhou um pacote com 45 figurinhas. Com quantas figurinhas ficou? | 202 | *212 | 220 | Somando as figurinhas que tinha com as novas: 167 + 45 = 212. | bncc=EF03MA06 | emoji=🃏
+? Na corrida participaram 380 adultos e 145 crianças. Quantas pessoas participaram da corrida? | 425 | 535 | *525 | Somando adultos e crianças: 380 + 145 = 525 pessoas. | bncc=EF03MA06 | emoji=🏃
+? Dona Marta fez 145 docinhos de morango e 178 de chocolate. Quantos docinhos ela preparou ao todo? | *323 | 313 | 330 | Juntando os dois sabores: 145 + 178 = 323 docinhos. | bncc=EF03MA06 | emoji=🍬
+? No trem viajavam 295 passageiros e subiram mais 130 na estação. Quantos passageiros ficaram no trem? | 325 | *425 | 435 | Somando os passageiros que estavam com os que subiram: 295 + 130 = 425. | bncc=EF03MA06 | emoji=🚆
+? Alice guardou 194 conchas grandes e 128 conchas pequenas. Quantas conchas ela tem na coleção? | 312 | 330 | *322 | Somando as conchas grandes e pequenas: 194 + 128 = 322 conchas. | bncc=EF03MA06 | emoji=🐚
+? Havia 162 balões na decoração da festa e 48 estouraram. Quantos balões sobraram cheios? | *114 | 124 | 110 | Tirando os balões que estouraram: 162 - 48 = 114 balões. | bncc=EF03MA06 | emoji=🎈
+? Na loja havia 250 bicicletas e 135 foram vendidas no mês. Quantas bicicletas ainda estão na loja? | 125 | *115 | 110 | Subtraindo as vendidas do total: 250 - 135 = 115 bicicletas. | bncc=EF03MA06 | emoji=🚲
+? Bernardo tinha 143 bolinhas de gude e deu 56 para seu irmão. Com quantas bolinhas ele ficou? | 93 | 80 | *87 | Tirando as bolinhas que ele deu: 143 - 56 = 87 bolinhas. | bncc=EF03MA06 | emoji=🔮
+? No pomar havia 320 mangas maduras e foram colhidas 185. Quantas mangas ficaram nas árvores? | *135 | 145 | 130 | Subtraindo as mangas colhidas: 320 - 185 = 135 mangas. | bncc=EF03MA06 | emoji=🥭
+? A biblioteca tinha 410 revistas e emprestou 145 para os alunos. Quantas revistas ficaram lá? | 275 | *265 | 260 | Tirando as revistas emprestadas: 410 - 145 = 265 revistas. | bncc=EF03MA06 | emoji=📰
+? Havia 184 copos na cozinha da escola e 69 foram usados no lanche. Quantos copos limpos sobraram? | 125 | 110 | *115 | Subtraindo os copos usados: 184 - 69 = 115 copos. | bncc=EF03MA06 | emoji=🥤
+? No estacionamento havia 235 carros e saíram 148 depois do jogo. Quantos carros ficaram? | *87 | 97 | 80 | Tirando os carros que saíram: 235 - 148 = 87 carros. | bncc=EF03MA06 | emoji=🚗
+? Beatriz fez 152 pulseiras e entregou 75 para as amigas. Com quantas pulseiras ela ficou? | 83 | *77 | 70 | Subtraindo as pulseiras entregues: 152 - 75 = 77 pulseiras. | bncc=EF03MA06 | emoji=📿
+? Havia 530 tijolos na obra e os pedreiros usaram 275. Quantos tijolos sobraram no monte? | 265 | 250 | *255 | Tirando os tijolos usados: 530 - 275 = 255 tijolos. | bncc=EF03MA06 | emoji=🧱
+? O padeiro fez 214 rosquinhas e vendeu 138 logo cedo. Quantas rosquinhas ainda restam? | *76 | 84 | 70 | Subtraindo as rosquinhas vendidas: 214 - 138 = 76 rosquinhas. | bncc=EF03MA06 | emoji=🍩
+? Na caixa havia 300 lápis novos e 164 foram entregues às turmas. Quantos lápis sobraram na caixa? | 146 | *136 | 130 | Tirando os lápis entregues: 300 - 164 = 136 lápis. | bncc=EF03MA06 | emoji=✏️
+? Gustavo juntou 191 cartas e trocou 84 repetidas. Com quantas cartas ele ficou? | 113 | 100 | *107 | Subtraindo as cartas trocadas: 191 - 84 = 107 cartas. | bncc=EF03MA06 | emoji=🎴
+? No tanque havia 450 litros de água e foram gastos 185 para regar a horta. Quantos litros ficaram? | *265 | 275 | 260 | Tirando a água gasta: 450 - 185 = 265 litros. | bncc=EF03MA06 | emoji=💧
+? A floricultura tinha 263 rosas e vendeu 147 no Dia das Mães. Quantas rosas sobraram? | 124 | *116 | 110 | Subtraindo as rosas vendidas: 263 - 147 = 116 rosas. | bncc=EF03MA06 | emoji=🌹
+? Havia 175 páginas para imprimir e a impressora já fez 89. Quantas páginas ainda faltam imprimir? | 94 | 80 | *86 | Tirando as páginas já impressas: 175 - 89 = 86 páginas. | bncc=EF03MA06 | emoji=🖨️
+? No avião viajavam 220 pessoas e 135 desceram na primeira parada. Quantas pessoas seguiram viagem? | *85 | 95 | 80 | Subtraindo quem desceu: 220 - 135 = 85 pessoas. | bncc=EF03MA06 | emoji=✈️
+? Tia Paula preparou 160 empadas e os convidados comeram 118. Quantas empadas sobraram? | 58 | *42 | 40 | Tirando as empadas comidas: 160 - 118 = 42 empadas. | bncc=EF03MA06 | emoji=🥧
+? Havia 640 folhas de papel na secretaria e usaram 295 na semana. Quantas folhas sobraram? | 355 | 340 | *345 | Subtraindo as folhas usadas: 640 - 295 = 345 folhas. | bncc=EF03MA06 | emoji=📄
+? Henrique tinha 134 figurinhas e perdeu 49 na brincadeira. Com quantas figurinhas ele ficou? | *85 | 95 | 80 | Tirando as figurinhas perdidas: 134 - 49 = 85 figurinhas. | bncc=EF03MA06 | emoji=🃏
+? Daniel tem 142 carrinhos e Enzo tem 118. Quantos carrinhos Daniel tem a mais que Enzo? | 34 | *24 | 20 | Comparando as duas coleções: 142 - 118 = 24 carrinhos a mais. | bncc=EF03MA06 | emoji=🚗
+? A árvore da praça tem 345 folhas e a do quintal tem 280. Quantas folhas a árvore da praça tem a mais? | 75 | 60 | *65 | Fazendo a diferença: 345 - 280 = 65 folhas a mais. | bncc=EF03MA06 | emoji=🍃
+? Laura fez 215 pontos no videogame e Camila fez 178. Quantos pontos Camila fez a menos que Laura? | *37 | 43 | 30 | Comparando os pontos: 215 - 178 = 37 pontos a menos. | bncc=EF03MA06 | emoji=🕹️
+? O livro de aventuras tem 264 páginas e o de animais tem 195. Quantas páginas o livro de aventuras tem a mais? | 71 | *69 | 60 | Calculando a diferença: 264 - 195 = 69 páginas a mais. | bncc=EF03MA06 | emoji=📘
+? No cesto grande há 183 maçãs e no cesto pequeno há 129. Quantas maçãs há a menos no cesto pequeno? | 66 | 50 | *54 | Subtraindo as quantidades: 183 - 129 = 54 maçãs a menos. | bncc=EF03MA06 | emoji=🍎
+? A equipe amarela marcou 430 pontos e a equipe azul marcou 365. Quantos pontos a equipe amarela marcou a mais? | *65 | 75 | 60 | Calculando a diferença: 430 - 365 = 65 pontos a mais. | bncc=EF03MA06 | emoji=🏆
+? Vitor caminhou 520 passos até a escola e Igor caminhou 445. Quantos passos Vitor deu a mais que Igor? | 85 | *75 | 70 | Subtraindo os passos: 520 - 445 = 75 passos a mais. | bncc=EF03MA06 | emoji=👟
+? Na caixa vermelha há 156 botões e na caixa azul há 98. Quantos botões a caixa vermelha tem a mais? | 62 | 50 | *58 | Comparando as caixas: 156 - 98 = 58 botões a mais. | bncc=EF03MA06 | emoji=🔘
+? O prédio alto tem 124 janelas e o prédio baixo tem 87. Quantas janelas o prédio baixo tem a menos? | *37 | 43 | 30 | Fazendo a diferença: 124 - 87 = 37 janelas a menos. | bncc=EF03MA06 | emoji=🏢
+? Tia Helena assou 172 biscoitos de coco e 135 de chocolate. Quantos biscoitos de coco ela assou a mais? | 43 | *37 | 30 | Subtraindo as quantidades: 172 - 135 = 37 biscoitos a mais. | bncc=EF03MA06 | emoji=🍪
+? No lago havia 240 peixes grandes e 165 peixes pequenos. Quantos peixes grandes havia a mais? | 85 | 70 | *75 | Calculando a diferença: 240 - 165 = 75 peixes a mais. | bncc=EF03MA06 | emoji=🐟
+? Clara juntou 312 palitos e Eduarda juntou 258. Quantos palitos Eduarda tem a menos que Clara? | *54 | 66 | 50 | Subtraindo os palitos: 312 - 258 = 54 palitos a menos. | bncc=EF03MA06 | emoji=🥢
+? O álbum de animais tem 180 figurinhas coladas e o de carros tem 124. Quantas figurinhas o primeiro álbum tem a mais? | 64 | *56 | 50 | Fazendo a diferença: 180 - 124 = 56 figurinhas a mais. | bncc=EF03MA06 | emoji=📒
+? Na barraca A venderam 415 pipocas e na barraca B venderam 350. Quantas pipocas a barraca A vendeu a mais? | 75 | 60 | *65 | Subtraindo as vendas: 415 - 350 = 65 pipocas a mais. | bncc=EF03MA06 | emoji=🍿
+? Samuel tem 161 selos e seu primo tem 128. Quantos selos o primo tem a menos que Samuel? | *33 | 47 | 30 | Comparando as coleções: 161 - 128 = 33 selos a menos. | bncc=EF03MA06 | emoji=✉️
+? O jardim da escola tem 234 flores e o jardim da praça tem 189. Quantas flores o jardim da escola tem a mais? | 55 | *45 | 40 | Subtraindo as flores: 234 - 189 = 45 flores a mais. | bncc=EF03MA06 | emoji=🌻
+? Mateus leu 190 palavras por minuto e Lucas leu 145. Quantas palavras Mateus leu a mais que Lucas? | 55 | 40 | *45 | Calculando a diferença: 190 - 145 = 45 palavras a mais. | bncc=EF03MA06 | emoji=🗣️
+? O álbum da Copa cabe 240 figurinhas. João já colou 165. Quantas figurinhas faltam para completar o álbum? | *75 | 85 | 70 | Para chegar a 240: 240 - 165 = 75 figurinhas. | bncc=EF03MA06 | emoji=⚽
+? Uma caixa grande guarda 350 blocos. Já colocaram 215 blocos dentro. Quantos blocos ainda cabem? | 145 | *135 | 130 | Para completar a caixa: 350 - 215 = 135 blocos. | bncc=EF03MA06 | emoji=🧱
+? Para ganhar o prêmio, Lívia precisa de 500 pontos. Ela já tem 345. Quantos pontos ainda faltam? | 165 | 150 | *155 | Subtraindo os pontos que ela já tem: 500 - 345 = 155 pontos. | bncc=EF03MA06 | emoji=🎯
+? O quebra-cabeça tem 300 peças. Pedro já encaixou 184 peças. Quantas peças faltam para terminar? | *116 | 124 | 110 | Tirando as peças já montadas: 300 - 184 = 116 peças. | bncc=EF03MA06 | emoji=🧩
+? A turma quer juntar 400 livros para a biblioteca. Eles já conseguiram 265. Quantos livros ainda faltam? | 145 | *135 | 130 | Para alcançar 400 livros: 400 - 265 = 135 livros. | bncc=EF03MA06 | emoji=📚
+? O ônibus leva 180 passageiros sentados. Já entraram 126 pessoas. Quantos lugares ainda estão vazios? | 66 | 50 | *54 | Subtraindo os lugares ocupados: 180 - 126 = 54 lugares. | bncc=EF03MA06 | emoji=🚌
+? Cecília quer fazer 150 dobraduras de papel. Ela já dobrou 87. Quantas dobraduras faltam? | *63 | 77 | 60 | Para completar 150: 150 - 87 = 63 dobraduras. | bncc=EF03MA06 | emoji=🦢
+? O pote guarda 220 balas. Mamãe já colocou 148 balas dentro. Quantas balas faltam para encher o pote? | 88 | *72 | 70 | Subtraindo o que já está no pote: 220 - 148 = 72 balas. | bncc=EF03MA06 | emoji=🍬
+? Para pintar o muro, são necessárias 160 latas de tinta. Já compraram 95 latas. Quantas latas faltam? | 75 | 60 | *65 | Para chegar a 160 latas: 160 - 95 = 65 latas. | bncc=EF03MA06 | emoji=🎨
+? O caderno de desenho tem 120 folhas. Thiago já usou 74 folhas. Quantas folhas ainda estão em branco? | *46 | 54 | 40 | Tirando as folhas usadas: 120 - 74 = 46 folhas. | bncc=EF03MA06 | emoji=📒
+? A meta da campanha é arrecadar 600 brinquedos. Já chegaram 435. Quantos brinquedos ainda faltam? | 175 | *165 | 160 | Subtraindo o que já foi arrecadado: 600 - 435 = 165 brinquedos. | bncc=EF03MA06 | emoji=🧸
+? O teatro tem 450 cadeiras. Já foram ocupadas 378 cadeiras. Quantas cadeiras ainda estão livres? | 88 | 70 | *72 | Para completar as 450 cadeiras: 450 - 378 = 72 cadeiras. | bncc=EF03MA06 | emoji=🎭
+? Gabriel precisa percorrer 800 metros na pista. Ele já correu 545 metros. Quantos metros faltam? | *255 | 265 | 250 | Subtraindo o que ele já correu: 800 - 545 = 255 metros. | bncc=EF03MA06 | emoji=🏃
+? A bandeja cabe 140 docinhos. Já arrumaram 86 docinhos nela. Quantos docinhos faltam para completar? | 66 | *54 | 50 | Para encher a bandeja: 140 - 86 = 54 docinhos. | bncc=EF03MA06 | emoji=🍫
+? O livro de histórias tem 320 páginas. Yasmin já leu 245 páginas. Quantas páginas faltam para acabar? | 85 | 70 | *75 | Tirando as páginas já lidas: 320 - 245 = 75 páginas. | bncc=EF03MA06 | emoji=📖
+? Na festa vão 250 convidados. Já chegaram 178 pessoas. Quantos convidados ainda não chegaram? | *72 | 88 | 70 | Subtraindo quem já chegou: 250 - 178 = 72 convidados. | bncc=EF03MA06 | emoji=🎉
+? Davi quer juntar 360 tampinhas para a arte da escola. Ele já tem 275. Quantas tampinhas ainda faltam? | 95 | *85 | 80 | Para chegar a 360 tampinhas: 360 - 275 = 85 tampinhas. | bncc=EF03MA06 | emoji=🔴

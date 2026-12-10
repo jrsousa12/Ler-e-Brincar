@@ -1,0 +1,75 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-9/EF01LP08.json por build/importar-lp.js (74 itens)
+escolha | Com que letra começa a palavra 'abelha'? | E | *A | O | Abelha começa com a vogal A: a-be-lha. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que letra começa a palavra 'navio'? | M | L | *N | Navio começa com a consoante N: na-vi-o. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que letra começa a palavra 'queijo'? | *Q | C | G | Queijo começa com a letra Q: quei-jo. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que letra começa a palavra 'relógio'? | L | *R | H | Relógio começa com a letra R: re-ló-gio. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que letra começa a palavra 'uva'? | O | V | *U | Uva começa com a vogal U: u-va. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que letra começa a palavra 'igreja'? | *I | E | Y | Igreja começa com a vogal I: i-gre-ja. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que letra começa a palavra 'ônibus'? | U | *O | A | Ônibus começa com a vogal O: ô-ni-bus. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que letra começa a palavra 'janela'? | G | Z | *J | Janela começa com a consoante J: ja-ne-la. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que letra começa a palavra 'caderno'? | *C | K | Q | Caderno começa com a letra C: ca-der-no. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que letra começa a palavra 'moeda'? | N | *M | W | Moeda começa com a letra M: mo-e-da. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que letra começa a palavra 'sorvete'? | C | Z | *S | Sorvete começa com a letra S: sor-ve-te. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que letra começa a palavra 'tigre'? | *T | D | P | Tigre começa com a letra T: ti-gre. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que letra começa a palavra 'violão'? | F | *V | B | Violão começa com a letra V: vi-o-lão. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que letra começa a palavra 'helicóptero'? | E | I | *H | Helicóptero começa com a letra muda H: he-li-cóp-te-ro. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que letra começa a palavra 'bicicleta'? | *B | P | D | Bicicleta começa com a consoante B: bi-ci-cle-ta. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a letra A? | boné | *anel | copo | Anel começa com a letra A: a-nel. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a letra C? | sapato | menino | *camisa | Camisa começa com a letra C: ca-mi-sa. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a letra E? | *escada | ilha | urso | Escada começa com a letra E: es-ca-da. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a letra I? | abelha | *ilha | orelha | Ilha começa com a letra I: i-lha. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a letra J? | gato | camelo | *jabuti | Jabuti começa com a letra J: ja-bu-ti. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a letra M? | *melancia | laranja | goiaba | Melancia começa com a letra M: me-lan-ci-a. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a letra N? | chuva | *nuvem | vento | Nuvem começa com a letra N: nu-vem. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a letra O? | vacas | cabra | *ovelha | Ovelha começa com a letra O: o-ve-lha. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a letra R? | *rato | sapo | lobo | Rato começa com a letra R: ra-to. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a letra S? | cinto | *sino | circo | Sino começa com a letra S: si-no. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a letra T? | régua | borracha | *tesoura | Tesoura começa com a letra T: te-sou-ra. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a letra U? | *urso | onça | anta | Urso começa com a letra U: ur-so. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a letra Z? | botão | *zíper | bolso | Zíper começa com a letra Z: zí-per. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a letra H, mesmo sem ter som? | árvore | erva | *horta | Horta começa com a letra H: hor-ta. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a letra Q? | *quadro | cartaz | folha | Quadro começa com a letra Q: qua-dro. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que sílaba começa a palavra 'panela'? | PE | *PA | BA | Panela começa com a sílaba PA: pa-ne-la. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que sílaba começa a palavra 'boneca'? | BU | PO | *BO | Boneca começa com a sílaba BO: bo-ne-ca. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que sílaba começa a palavra 'caneta'? | *CA | GA | CO | Caneta começa com a sílaba CA: ca-ne-ta. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que sílaba começa a palavra 'dinossauro'? | DE | *DI | TI | Dinossauro começa com a sílaba DI: di-nos-sau-ro. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que sílaba começa a palavra 'foguete'? | FU | VO | *FO | Foguete começa com a sílaba FO: fo-gue-te. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que sílaba começa a palavra 'goiaba'? | *GOI | GO | COI | Goiaba começa com a sílaba GOI: goi-a-ba. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que sílaba começa a palavra 'laranja'? | RA | *LA | LE | Laranja começa com a sílaba LA: la-ran-ja. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que sílaba começa a palavra 'mochila'? | MU | NO | *MO | Mochila começa com a sílaba MO: mo-chi-la. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que sílaba começa a palavra 'peteca'? | *PE | PI | BE | Peteca começa com a sílaba PE: pe-te-ca. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que sílaba começa a palavra 'sorriso'? | SO | *SOR | ZOR | Sorriso começa com a sílaba SOR: sor-ri-so. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que sílaba começa a palavra 'tucano'? | TO | DU | *TU | Tucano começa com a sílaba TU: tu-ca-no. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que sílaba começa a palavra 'vassoura'? | *VAS | VA | FAS | Vassoura começa com a sílaba VAS: vas-sou-ra. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que sílaba começa a palavra 'morango'? | MA | *MO | NO | Morango começa com a sílaba MO: mo-ran-go. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que sílaba começa a palavra 'palhaço'? | BA | PE | *PA | Palhaço começa com a sílaba PA: pa-lha-ço. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que sílaba começa a palavra 'cenoura'? | *CE | SE | CI | Cenoura começa com a sílaba CE: ce-nou-ra. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Com que sílaba começa a palavra 'escova'? | E | *ES | IS | Escova começa com a sílaba ES: es-co-va. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a mesma sílaba de 'camisa'? | chinelo | sapato | *caneca | Camisa e caneca começam com a sílaba CA. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a mesma sílaba de 'janela'? | *jarra | gelo | folha | Janela e jarra começam com a sílaba JA. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a mesma sílaba de 'menino'? | nuvem | *mesa | pipa | Menino e mesa começam com a sílaba ME. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a mesma sílaba de 'suco'? | sapo | sino | *subir | Suco e subir começam com a sílaba SU. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a mesma sílaba de 'fita'? | *figo | foca | fada | Fita e figo começam com a sílaba FI. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a mesma sílaba de 'luva'? | lago | *lua | leite | Luva e lua começam com a sílaba LU. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a mesma sílaba de 'roda'? | rato | rede | *robô | Roda e robô começam com a sílaba RO. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a mesma sílaba de 'bico'? | *bigode | boca | baú | Bico e bigode começam com a sílaba BI. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a mesma sílaba de 'dedo'? | doce | *desenho | dia | Dedo e desenho começam com a sílaba DE. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a mesma sílaba de 'vaso'? | vidro | vento | *vaca | Vaso e vaca começam com a sílaba VA. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a mesma sílaba de 'peixe'? | *peito | pato | porta | Peixe e peito começam com a sílaba PEI. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a mesma sílaba de 'chave'? | chuva | *chapéu | chinelo | Chave e chapéu começam com a sílaba CHA. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a mesma sílaba de 'ninho'? | navio | noite | *nível | Ninho e nível começam com a sílaba NI. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra começa com a mesma sílaba de 'bolsa'? | *bolha | bala | bule | Bolsa e bolha começam com a sílaba BOL. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Complete a frase com uma palavra que começa com P: 'O cozinheiro mexeu a sopa na ___.' | tigela | *panela | colher | Panela começa com P e serve para fazer sopa. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Complete a frase com uma palavra que começa com C: 'Eu escrevo as tarefas no meu ___.' | livro | estojo | *caderno | Caderno começa com a letra C. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Complete a frase com uma palavra que começa com S: 'No calor, tomei um copo de ___.' | *suco | água | leite | Suco começa com a letra S. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Complete a frase com uma palavra que começa com B: 'A menina penteou o cabelo da ___.' | amiga | *boneca | menina | Boneca começa com a letra B. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Complete a frase com uma palavra que começa com R: 'O gato correu atrás do ___.' | sapo | pássaro | *rato | Rato começa com a letra R. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual destas palavras começa com a mesma letra de 'abacaxi'? | *amarelo | escova | igreja | Abacaxi e amarelo começam com a vogal A. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual destas palavras começa com a mesma letra de 'ovo'? | unha | *orelha | ilha | Ovo e orelha começam com a vogal O. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual destas palavras começa com a sílaba MA? | mesa | mola | *mala | Mala começa com a sílaba MA: ma-la. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual destas palavras começa com a sílaba TI? | *tijolo | tapete | tomada | Tijolo começa com a sílaba TI: ti-jo-lo. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual destas palavras começa com a sílaba FO? | faca | *folha | fila | Folha começa com a sílaba FO: fo-lha. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual destas palavras começa com a sílaba GA? | gota | gelo | *garfo | Garfo começa com a sílaba GA: gar-fo. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra está escrita certa e começa com CH? | *chuva | xuva | cuva | Chuva começa com CH: chu-va. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra está escrita certa e começa com H? | ora | *hora | rora | Hora de relógio começa com H: ho-ra. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08
+escolha | Qual palavra está escrita certa e começa com C com som de S? | sidade | ssidade | *cidade | Cidade começa com C: ci-da-de. | titulo=Sons e letras | nivel=1 | bncc=EF01LP08

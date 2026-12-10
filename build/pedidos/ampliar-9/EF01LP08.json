@@ -1,0 +1,1112 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Com que letra começa a palavra 'abelha'?",
+    "opcoes": [
+      "E",
+      "A",
+      "O"
+    ],
+    "correta": 1,
+    "explicacao": "Abelha começa com a vogal A: a-be-lha.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 2,
+    "enunciado": "Com que letra começa a palavra 'navio'?",
+    "opcoes": [
+      "M",
+      "L",
+      "N"
+    ],
+    "correta": 2,
+    "explicacao": "Navio começa com a consoante N: na-vi-o.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 3,
+    "enunciado": "Com que letra começa a palavra 'queijo'?",
+    "opcoes": [
+      "Q",
+      "C",
+      "G"
+    ],
+    "correta": 0,
+    "explicacao": "Queijo começa com a letra Q: quei-jo.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 4,
+    "enunciado": "Com que letra começa a palavra 'relógio'?",
+    "opcoes": [
+      "L",
+      "R",
+      "H"
+    ],
+    "correta": 1,
+    "explicacao": "Relógio começa com a letra R: re-ló-gio.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 5,
+    "enunciado": "Com que letra começa a palavra 'uva'?",
+    "opcoes": [
+      "O",
+      "V",
+      "U"
+    ],
+    "correta": 2,
+    "explicacao": "Uva começa com a vogal U: u-va.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ]
+  },
+  {
+    "id": 6,
+    "enunciado": "Com que letra começa a palavra 'igreja'?",
+    "opcoes": [
+      "I",
+      "E",
+      "Y"
+    ],
+    "correta": 0,
+    "explicacao": "Igreja começa com a vogal I: i-gre-ja.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 7,
+    "enunciado": "Com que letra começa a palavra 'ônibus'?",
+    "opcoes": [
+      "U",
+      "O",
+      "A"
+    ],
+    "correta": 1,
+    "explicacao": "Ônibus começa com a vogal O: ô-ni-bus.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 8,
+    "enunciado": "Com que letra começa a palavra 'janela'?",
+    "opcoes": [
+      "G",
+      "Z",
+      "J"
+    ],
+    "correta": 2,
+    "explicacao": "Janela começa com a consoante J: ja-ne-la.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 9,
+    "enunciado": "Com que letra começa a palavra 'caderno'?",
+    "opcoes": [
+      "C",
+      "K",
+      "Q"
+    ],
+    "correta": 0,
+    "explicacao": "Caderno começa com a letra C: ca-der-no.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 10,
+    "enunciado": "Com que letra começa a palavra 'moeda'?",
+    "opcoes": [
+      "N",
+      "M",
+      "W"
+    ],
+    "correta": 1,
+    "explicacao": "Moeda começa com a letra M: mo-e-da.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 11,
+    "enunciado": "Com que letra começa a palavra 'sorvete'?",
+    "opcoes": [
+      "C",
+      "Z",
+      "S"
+    ],
+    "correta": 2,
+    "explicacao": "Sorvete começa com a letra S: sor-ve-te.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 12,
+    "enunciado": "Com que letra começa a palavra 'tigre'?",
+    "opcoes": [
+      "T",
+      "D",
+      "P"
+    ],
+    "correta": 0,
+    "explicacao": "Tigre começa com a letra T: ti-gre.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 13,
+    "enunciado": "Com que letra começa a palavra 'violão'?",
+    "opcoes": [
+      "F",
+      "V",
+      "B"
+    ],
+    "correta": 1,
+    "explicacao": "Violão começa com a letra V: vi-o-lão.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 14,
+    "enunciado": "Com que letra começa a palavra 'helicóptero'?",
+    "opcoes": [
+      "E",
+      "I",
+      "H"
+    ],
+    "correta": 2,
+    "explicacao": "Helicóptero começa com a letra muda H: he-li-cóp-te-ro.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 15,
+    "enunciado": "Com que letra começa a palavra 'bicicleta'?",
+    "opcoes": [
+      "B",
+      "P",
+      "D"
+    ],
+    "correta": 0,
+    "explicacao": "Bicicleta começa com a consoante B: bi-ci-cle-ta.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 16,
+    "enunciado": "Qual palavra começa com a letra A?",
+    "opcoes": [
+      "boné",
+      "anel",
+      "copo"
+    ],
+    "correta": 1,
+    "explicacao": "Anel começa com a letra A: a-nel.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 17,
+    "enunciado": "Qual palavra começa com a letra C?",
+    "opcoes": [
+      "sapato",
+      "menino",
+      "camisa"
+    ],
+    "correta": 2,
+    "explicacao": "Camisa começa com a letra C: ca-mi-sa.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 18,
+    "enunciado": "Qual palavra começa com a letra E?",
+    "opcoes": [
+      "escada",
+      "ilha",
+      "urso"
+    ],
+    "correta": 0,
+    "explicacao": "Escada começa com a letra E: es-ca-da.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual palavra começa com a letra I?",
+    "opcoes": [
+      "abelha",
+      "ilha",
+      "orelha"
+    ],
+    "correta": 1,
+    "explicacao": "Ilha começa com a letra I: i-lha.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 20,
+    "enunciado": "Qual palavra começa com a letra J?",
+    "opcoes": [
+      "gato",
+      "camelo",
+      "jabuti"
+    ],
+    "correta": 2,
+    "explicacao": "Jabuti começa com a letra J: ja-bu-ti.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ]
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual palavra começa com a letra M?",
+    "opcoes": [
+      "melancia",
+      "laranja",
+      "goiaba"
+    ],
+    "correta": 0,
+    "explicacao": "Melancia começa com a letra M: me-lan-ci-a.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 22,
+    "enunciado": "Qual palavra começa com a letra N?",
+    "opcoes": [
+      "chuva",
+      "nuvem",
+      "vento"
+    ],
+    "correta": 1,
+    "explicacao": "Nuvem começa com a letra N: nu-vem.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 23,
+    "enunciado": "Qual palavra começa com a letra O?",
+    "opcoes": [
+      "vacas",
+      "cabra",
+      "ovelha"
+    ],
+    "correta": 2,
+    "explicacao": "Ovelha começa com a letra O: o-ve-lha.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 24,
+    "enunciado": "Qual palavra começa com a letra R?",
+    "opcoes": [
+      "rato",
+      "sapo",
+      "lobo"
+    ],
+    "correta": 0,
+    "explicacao": "Rato começa com a letra R: ra-to.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual palavra começa com a letra S?",
+    "opcoes": [
+      "cinto",
+      "sino",
+      "circo"
+    ],
+    "correta": 1,
+    "explicacao": "Sino começa com a letra S: si-no.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 26,
+    "enunciado": "Qual palavra começa com a letra T?",
+    "opcoes": [
+      "régua",
+      "borracha",
+      "tesoura"
+    ],
+    "correta": 2,
+    "explicacao": "Tesoura começa com a letra T: te-sou-ra.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 27,
+    "enunciado": "Qual palavra começa com a letra U?",
+    "opcoes": [
+      "urso",
+      "onça",
+      "anta"
+    ],
+    "correta": 0,
+    "explicacao": "Urso começa com a letra U: ur-so.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 28,
+    "enunciado": "Qual palavra começa com a letra Z?",
+    "opcoes": [
+      "botão",
+      "zíper",
+      "bolso"
+    ],
+    "correta": 1,
+    "explicacao": "Zíper começa com a letra Z: zí-per.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 29,
+    "enunciado": "Qual palavra começa com a letra H, mesmo sem ter som?",
+    "opcoes": [
+      "árvore",
+      "erva",
+      "horta"
+    ],
+    "correta": 2,
+    "explicacao": "Horta começa com a letra H: hor-ta.",
+    "tiposErradas": [
+      "falta-letra",
+      "parecida"
+    ]
+  },
+  {
+    "id": 30,
+    "enunciado": "Qual palavra começa com a letra Q?",
+    "opcoes": [
+      "quadro",
+      "cartaz",
+      "folha"
+    ],
+    "correta": 0,
+    "explicacao": "Quadro começa com a letra Q: qua-dro.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ]
+  },
+  {
+    "id": 31,
+    "enunciado": "Com que sílaba começa a palavra 'panela'?",
+    "opcoes": [
+      "PE",
+      "PA",
+      "BA"
+    ],
+    "correta": 1,
+    "explicacao": "Panela começa com a sílaba PA: pa-ne-la.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 32,
+    "enunciado": "Com que sílaba começa a palavra 'boneca'?",
+    "opcoes": [
+      "BU",
+      "PO",
+      "BO"
+    ],
+    "correta": 2,
+    "explicacao": "Boneca começa com a sílaba BO: bo-ne-ca.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 33,
+    "enunciado": "Com que sílaba começa a palavra 'caneta'?",
+    "opcoes": [
+      "CA",
+      "GA",
+      "CO"
+    ],
+    "correta": 0,
+    "explicacao": "Caneta começa com a sílaba CA: ca-ne-ta.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 34,
+    "enunciado": "Com que sílaba começa a palavra 'dinossauro'?",
+    "opcoes": [
+      "DE",
+      "DI",
+      "TI"
+    ],
+    "correta": 1,
+    "explicacao": "Dinossauro começa com a sílaba DI: di-nos-sau-ro.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 35,
+    "enunciado": "Com que sílaba começa a palavra 'foguete'?",
+    "opcoes": [
+      "FU",
+      "VO",
+      "FO"
+    ],
+    "correta": 2,
+    "explicacao": "Foguete começa com a sílaba FO: fo-gue-te.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 36,
+    "enunciado": "Com que sílaba começa a palavra 'goiaba'?",
+    "opcoes": [
+      "GOI",
+      "GO",
+      "COI"
+    ],
+    "correta": 0,
+    "explicacao": "Goiaba começa com a sílaba GOI: goi-a-ba.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 37,
+    "enunciado": "Com que sílaba começa a palavra 'laranja'?",
+    "opcoes": [
+      "RA",
+      "LA",
+      "LE"
+    ],
+    "correta": 1,
+    "explicacao": "Laranja começa com a sílaba LA: la-ran-ja.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 38,
+    "enunciado": "Com que sílaba começa a palavra 'mochila'?",
+    "opcoes": [
+      "MU",
+      "NO",
+      "MO"
+    ],
+    "correta": 2,
+    "explicacao": "Mochila começa com a sílaba MO: mo-chi-la.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 39,
+    "enunciado": "Com que sílaba começa a palavra 'peteca'?",
+    "opcoes": [
+      "PE",
+      "PI",
+      "BE"
+    ],
+    "correta": 0,
+    "explicacao": "Peteca começa com a sílaba PE: pe-te-ca.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 40,
+    "enunciado": "Com que sílaba começa a palavra 'sorriso'?",
+    "opcoes": [
+      "SO",
+      "SOR",
+      "ZOR"
+    ],
+    "correta": 1,
+    "explicacao": "Sorriso começa com a sílaba SOR: sor-ri-so.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 41,
+    "enunciado": "Com que sílaba começa a palavra 'tucano'?",
+    "opcoes": [
+      "TO",
+      "DU",
+      "TU"
+    ],
+    "correta": 2,
+    "explicacao": "Tucano começa com a sílaba TU: tu-ca-no.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 42,
+    "enunciado": "Com que sílaba começa a palavra 'vassoura'?",
+    "opcoes": [
+      "VAS",
+      "VA",
+      "FAS"
+    ],
+    "correta": 0,
+    "explicacao": "Vassoura começa com a sílaba VAS: vas-sou-ra.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 43,
+    "enunciado": "Com que sílaba começa a palavra 'morango'?",
+    "opcoes": [
+      "MA",
+      "MO",
+      "NO"
+    ],
+    "correta": 1,
+    "explicacao": "Morango começa com a sílaba MO: mo-ran-go.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 44,
+    "enunciado": "Com que sílaba começa a palavra 'palhaço'?",
+    "opcoes": [
+      "BA",
+      "PE",
+      "PA"
+    ],
+    "correta": 2,
+    "explicacao": "Palhaço começa com a sílaba PA: pa-lha-ço.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 45,
+    "enunciado": "Com que sílaba começa a palavra 'cenoura'?",
+    "opcoes": [
+      "CE",
+      "SE",
+      "CI"
+    ],
+    "correta": 0,
+    "explicacao": "Cenoura começa com a sílaba CE: ce-nou-ra.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 46,
+    "enunciado": "Com que sílaba começa a palavra 'escova'?",
+    "opcoes": [
+      "E",
+      "ES",
+      "IS"
+    ],
+    "correta": 1,
+    "explicacao": "Escova começa com a sílaba ES: es-co-va.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 47,
+    "enunciado": "Qual palavra começa com a mesma sílaba de 'camisa'?",
+    "opcoes": [
+      "chinelo",
+      "sapato",
+      "caneca"
+    ],
+    "correta": 2,
+    "explicacao": "Camisa e caneca começam com a sílaba CA.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 48,
+    "enunciado": "Qual palavra começa com a mesma sílaba de 'janela'?",
+    "opcoes": [
+      "jarra",
+      "gelo",
+      "folha"
+    ],
+    "correta": 0,
+    "explicacao": "Janela e jarra começam com a sílaba JA.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ]
+  },
+  {
+    "id": 49,
+    "enunciado": "Qual palavra começa com a mesma sílaba de 'menino'?",
+    "opcoes": [
+      "nuvem",
+      "mesa",
+      "pipa"
+    ],
+    "correta": 1,
+    "explicacao": "Menino e mesa começam com a sílaba ME.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ]
+  },
+  {
+    "id": 50,
+    "enunciado": "Qual palavra começa com a mesma sílaba de 'suco'?",
+    "opcoes": [
+      "sapo",
+      "sino",
+      "subir"
+    ],
+    "correta": 2,
+    "explicacao": "Suco e subir começam com a sílaba SU.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 51,
+    "enunciado": "Qual palavra começa com a mesma sílaba de 'fita'?",
+    "opcoes": [
+      "figo",
+      "foca",
+      "fada"
+    ],
+    "correta": 0,
+    "explicacao": "Fita e figo começam com a sílaba FI.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 52,
+    "enunciado": "Qual palavra começa com a mesma sílaba de 'luva'?",
+    "opcoes": [
+      "lago",
+      "lua",
+      "leite"
+    ],
+    "correta": 1,
+    "explicacao": "Luva e lua começam com a sílaba LU.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 53,
+    "enunciado": "Qual palavra começa com a mesma sílaba de 'roda'?",
+    "opcoes": [
+      "rato",
+      "rede",
+      "robô"
+    ],
+    "correta": 2,
+    "explicacao": "Roda e robô começam com a sílaba RO.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 54,
+    "enunciado": "Qual palavra começa com a mesma sílaba de 'bico'?",
+    "opcoes": [
+      "bigode",
+      "boca",
+      "baú"
+    ],
+    "correta": 0,
+    "explicacao": "Bico e bigode começam com a sílaba BI.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 55,
+    "enunciado": "Qual palavra começa com a mesma sílaba de 'dedo'?",
+    "opcoes": [
+      "doce",
+      "desenho",
+      "dia"
+    ],
+    "correta": 1,
+    "explicacao": "Dedo e desenho começam com a sílaba DE.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 56,
+    "enunciado": "Qual palavra começa com a mesma sílaba de 'vaso'?",
+    "opcoes": [
+      "vidro",
+      "vento",
+      "vaca"
+    ],
+    "correta": 2,
+    "explicacao": "Vaso e vaca começam com a sílaba VA.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 57,
+    "enunciado": "Qual palavra começa com a mesma sílaba de 'peixe'?",
+    "opcoes": [
+      "peito",
+      "pato",
+      "porta"
+    ],
+    "correta": 0,
+    "explicacao": "Peixe e peito começam com a sílaba PEI.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 58,
+    "enunciado": "Qual palavra começa com a mesma sílaba de 'chave'?",
+    "opcoes": [
+      "chuva",
+      "chapéu",
+      "chinelo"
+    ],
+    "correta": 1,
+    "explicacao": "Chave e chapéu começam com a sílaba CHA.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 59,
+    "enunciado": "Qual palavra começa com a mesma sílaba de 'ninho'?",
+    "opcoes": [
+      "navio",
+      "noite",
+      "nível"
+    ],
+    "correta": 2,
+    "explicacao": "Ninho e nível começam com a sílaba NI.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 60,
+    "enunciado": "Qual palavra começa com a mesma sílaba de 'bolsa'?",
+    "opcoes": [
+      "bolha",
+      "bala",
+      "bule"
+    ],
+    "correta": 0,
+    "explicacao": "Bolsa e bolha começam com a sílaba BOL.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 61,
+    "enunciado": "Complete a frase com uma palavra que começa com P: 'O cozinheiro mexeu a sopa na ___.'",
+    "opcoes": [
+      "tigela",
+      "panela",
+      "colher"
+    ],
+    "correta": 1,
+    "explicacao": "Panela começa com P e serve para fazer sopa.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 62,
+    "enunciado": "Complete a frase com uma palavra que começa com C: 'Eu escrevo as tarefas no meu ___.'",
+    "opcoes": [
+      "livro",
+      "estojo",
+      "caderno"
+    ],
+    "correta": 2,
+    "explicacao": "Caderno começa com a letra C.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 63,
+    "enunciado": "Complete a frase com uma palavra que começa com S: 'No calor, tomei um copo de ___.'",
+    "opcoes": [
+      "suco",
+      "água",
+      "leite"
+    ],
+    "correta": 0,
+    "explicacao": "Suco começa com a letra S.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 64,
+    "enunciado": "Complete a frase com uma palavra que começa com B: 'A menina penteou o cabelo da ___.'",
+    "opcoes": [
+      "amiga",
+      "boneca",
+      "menina"
+    ],
+    "correta": 1,
+    "explicacao": "Boneca começa com a letra B.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 65,
+    "enunciado": "Complete a frase com uma palavra que começa com R: 'O gato correu atrás do ___.'",
+    "opcoes": [
+      "sapo",
+      "pássaro",
+      "rato"
+    ],
+    "correta": 2,
+    "explicacao": "Rato começa com a letra R.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 66,
+    "enunciado": "Qual destas palavras começa com a mesma letra de 'abacaxi'?",
+    "opcoes": [
+      "amarelo",
+      "escova",
+      "igreja"
+    ],
+    "correta": 0,
+    "explicacao": "Abacaxi e amarelo começam com a vogal A.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 67,
+    "enunciado": "Qual destas palavras começa com a mesma letra de 'ovo'?",
+    "opcoes": [
+      "unha",
+      "orelha",
+      "ilha"
+    ],
+    "correta": 1,
+    "explicacao": "Ovo e orelha começam com a vogal O.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 68,
+    "enunciado": "Qual destas palavras começa com a sílaba MA?",
+    "opcoes": [
+      "mesa",
+      "mola",
+      "mala"
+    ],
+    "correta": 2,
+    "explicacao": "Mala começa com a sílaba MA: ma-la.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 69,
+    "enunciado": "Qual destas palavras começa com a sílaba TI?",
+    "opcoes": [
+      "tijolo",
+      "tapete",
+      "tomada"
+    ],
+    "correta": 0,
+    "explicacao": "Tijolo começa com a sílaba TI: ti-jo-lo.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 70,
+    "enunciado": "Qual destas palavras começa com a sílaba FO?",
+    "opcoes": [
+      "faca",
+      "folha",
+      "fila"
+    ],
+    "correta": 1,
+    "explicacao": "Folha começa com a sílaba FO: fo-lha.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 71,
+    "enunciado": "Qual destas palavras começa com a sílaba GA?",
+    "opcoes": [
+      "gota",
+      "gelo",
+      "garfo"
+    ],
+    "correta": 2,
+    "explicacao": "Garfo começa com a sílaba GA: gar-fo.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ]
+  },
+  {
+    "id": 72,
+    "enunciado": "Qual palavra está escrita certa e começa com CH?",
+    "opcoes": [
+      "chuva",
+      "xuva",
+      "cuva"
+    ],
+    "correta": 0,
+    "explicacao": "Chuva começa com CH: chu-va.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 73,
+    "enunciado": "Qual palavra está escrita certa e começa com H?",
+    "opcoes": [
+      "ora",
+      "hora",
+      "rora"
+    ],
+    "correta": 1,
+    "explicacao": "Hora de relógio começa com H: ho-ra.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 74,
+    "enunciado": "Qual palavra está escrita certa e começa com C com som de S?",
+    "opcoes": [
+      "sidade",
+      "ssidade",
+      "cidade"
+    ],
+    "correta": 2,
+    "explicacao": "Cidade começa com C: ci-da-de.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  }
+]

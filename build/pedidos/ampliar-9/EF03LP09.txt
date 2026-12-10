@@ -1,0 +1,73 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-9/EF03LP09.json por build/importar-lp.js (72 itens)
+escolha | Na frase 'O céu azul encantou as crianças.', qual palavra é o adjetivo? | *azul | céu | encantou | Azul é o adjetivo porque diz como o céu é. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Em 'A sopa quentinha aqueceu o menino.', qual palavra é o adjetivo? | sopa | *quentinha | aqueceu | Quentinha diz como a sopa estava, por isso é um adjetivo. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Qual palavra diz como é o gato em 'O gato peludo dormiu na almofada.'? | gato | almofada | *peludo | Peludo dá uma característica do gato, então é adjetivo. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Na frase 'Bia comprou uma mochila colorida.', qual palavra é o adjetivo? | *colorida | mochila | comprou | Colorida diz como a mochila é, sendo um adjetivo. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Em 'O cachorro esperto achou a bola.', qual é o adjetivo? | cachorro | *esperto | achou | Esperto mostra uma qualidade do cachorro. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Qual palavra é o adjetivo em 'O morango maduro estava na tigela.'? | morango | tigela | *maduro | Maduro diz como o morango está, por isso é adjetivo. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Na frase 'Papai consertou a cadeira quebrada.', qual palavra é o adjetivo? | *quebrada | cadeira | consertou | Quebrada diz como a cadeira estava. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Em 'A menina curiosa abriu a caixa.', qual palavra diz como é a menina? | menina | *curiosa | caixa | Curiosa é o adjetivo que caracteriza a menina. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Qual palavra é o adjetivo em 'O vento gelado balançou as folhas.'? | vento | folhas | *gelado | Gelado diz como era o vento. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Na frase 'Vovô contou uma história engraçada.', qual é o adjetivo? | *engraçada | história | contou | Engraçada diz como a história era, por isso é adjetivo. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Em 'O passarinho pequeno cantou no galho.', qual palavra é o adjetivo? | passarinho | *pequeno | galho | Pequeno indica o tamanho do passarinho, sendo adjetivo. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Qual palavra diz como é o quarto em 'Meu quarto limpo ficou bonito.'? | quarto | ficou | *limpo | Limpo diz como o quarto estava. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Na frase 'O bolo fofinho saiu do forno.', qual palavra é o adjetivo? | *fofinho | bolo | forno | Fofinho diz como o bolo ficou, por isso é adjetivo. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Em 'A tartaruga vagarosa atravessou o jardim.', qual é o adjetivo? | tartaruga | *vagarosa | atravessou | Vagarosa diz como a tartaruga anda. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Qual palavra é o adjetivo em 'O leão valente protegeu os filhotes.'? | leão | protegeu | *valente | Valente mostra uma qualidade do leão. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Na frase 'Usei uma toalha macia depois do banho.', qual é o adjetivo? | *macia | toalha | banho | Macia diz como a toalha é, por isso é adjetivo. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Em 'O suco doce agradou a todos.', qual palavra diz como é o suco? | suco | *doce | agradou | Doce é o adjetivo que indica o sabor do suco. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Qual palavra é o adjetivo em 'A ponte antiga passa sobre o rio.'? | ponte | passa | *antiga | Antiga diz como a ponte é, sendo um adjetivo. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Na frase 'O palhaço divertido fez malabarismo.', qual é o adjetivo? | *divertido | palhaço | fez | Divertido diz como o palhaço é. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Em 'A água cristalina correu entre as pedras.', qual palavra é o adjetivo? | água | *cristalina | pedras | Cristalina diz como a água era, por isso é adjetivo. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Qual palavra diz como é o lápis em 'Peguei o lápis apontado no estojo.'? | lápis | estojo | *apontado | Apontado mostra o estado do lápis, sendo adjetivo. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Na frase 'O menino educado agradeceu o presente.', qual é o adjetivo? | *educado | menino | presente | Educado mostra uma qualidade do menino. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Em 'A flor perfumada atraiu abelhas.', qual palavra é o adjetivo? | flor | *perfumada | atraiu | Perfumada diz como a flor era. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Qual palavra é o adjetivo em 'O sapato apertado machucou o pé.'? | sapato | machucou | *apertado | Apertado diz como o sapato estava. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Complete a frase com um adjetivo: 'O algodão é muito ___.' | *leve | nuvem | voar | Leve é um adjetivo que diz como o algodão é. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Complete a frase com um adjetivo: 'A melancia estava bem ___.' | fruta | *saborosa | comer | Saborosa é um adjetivo que diz como a melancia estava. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Complete a frase com um adjetivo: 'O elefante é um bicho bem ___.' | tromba | andar | *pesado | Pesado é um adjetivo que caracteriza o elefante. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Complete a frase com um adjetivo: 'A noite estava muito ___.' | *estrelada | lua | brilhar | Estrelada diz como a noite estava, sendo um adjetivo. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Complete a frase com um adjetivo: 'O vidro do copo é ___.' | água | *transparente | beber | Transparente diz como o vidro é. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Complete a frase com um adjetivo: 'A pedra do rio era bem ___.' | rio | rolar | *lisa | Lisa é um adjetivo que diz como a pedra era. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Complete a frase com um adjetivo: 'Meu amigo Pedro é muito ___.' | *companheiro | brincar | escola | Companheiro diz como Pedro é, sendo um adjetivo. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Complete a frase com um adjetivo: 'O limão tem um gosto ___.' | casca | *azedo | espremer | Azedo diz como é o gosto do limão. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Complete a frase com um adjetivo: 'A cama estava bem ___.' | travesseiro | dormir | *confortável | Confortável é um adjetivo que diz como a cama estava. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Complete a frase com um adjetivo: 'O cachorro ficou todo ___ depois da chuva.' | *molhado | pelo | correr | Molhado diz como o cachorro ficou. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Complete a frase com um adjetivo: 'A biblioteca da escola é muito ___.' | livros | *silenciosa | ler | Silenciosa é um adjetivo que diz como a biblioteca é. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Complete a frase com um adjetivo: 'O fogo da fogueira é bem ___.' | lenha | queimar | *quente | Quente diz como o fogo é, por isso é adjetivo. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Complete a frase com um adjetivo: 'A tarefa de hoje foi muito ___.' | *fácil | caderno | escrever | Fácil diz como a tarefa foi. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Complete a frase com um adjetivo: 'O coelho branquinho é bem ___.' | orelha | *rápido | pular | Rápido diz como o coelho é. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Complete a frase com um adjetivo: 'A sala ficou bem ___ depois da festa.' | balões | limpar | *bagunçada | Bagunçada diz como a sala ficou. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Complete a frase com um adjetivo: 'O sorvete de chocolate estava ___.' | *delicioso | casquinha | lamber | Delicioso é um adjetivo que qualifica o sorvete. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Qual adjetivo está escrito do jeito certo na frase 'O quarto ficou bem ___.'? | cheirozo | *cheiroso | xeiroso | Cheiroso se escreve com CH e S entre vogais. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Escolha o adjetivo escrito corretamente: 'A menina era muito ___.' | carinhoza | carinosa | *carinhosa | Carinhosa se escreve com NH e S. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Qual adjetivo está escrito certo em 'O dia ficou ___ depois do sol.'? | *luminoso | luminozo | luminosso | Luminoso se escreve com apenas um S entre vogais. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Escolha o adjetivo escrito corretamente: 'O desenho ficou ___.' | maravilhozo | *maravilhoso | maravilioso | Maravilhoso se escreve com LH e S. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Qual adjetivo está escrito certo em 'O leão é um animal ___.'? | poderozo | poderosso | *poderoso | Poderoso se escreve com S entre vogais. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Escolha o adjetivo escrito corretamente: 'A comida da vovó é ___.' | *saborosa | saboroza | ssaborosa | Saborosa começa com um S e usa S entre vogais. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Qual adjetivo está escrito certo em 'O jardim estava ___.'? | frorido | *florido | floridu | Florido se escreve com L e termina com O. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Escolha o adjetivo escrito corretamente: 'O menino foi muito ___.' | atenciozo | atensioso | *atencioso | Atencioso se escreve com C e S. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Qual adjetivo está escrito certo em 'A água do mar é ___.'? | *salgada | sauga | salgad | Salgada se escreve com L antes do G: sal-ga-da. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Escolha o adjetivo escrito corretamente: 'O prédio da cidade é ___.' | jigante | *gigante | giganti | Gigante começa com G: gi-gan-te. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Em 'O cachorro grande e peludo latiu.', quais são os dois adjetivos? | cachorro e grande | peludo e latiu | *grande e peludo | Grande e peludo dizem como o cachorro é. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Em 'A casa antiga era espaçosa.', quais são os dois adjetivos? | *antiga e espaçosa | casa e antiga | era e espaçosa | Antiga e espaçosa caracterizam a casa. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Em 'O bolo macio e cheiroso esfriou.', quais palavras são adjetivos? | bolo e macio | *macio e cheiroso | cheiroso e esfriou | Macio e cheiroso dizem como o bolo estava. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Em 'A flor vermelha e bonita abriu.', quais são os dois adjetivos? | flor e vermelha | bonita e abriu | *vermelha e bonita | Vermelha e bonita dizem como a flor é. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Em 'O menino alto e simpático sorriu.', quais palavras são adjetivos? | *alto e simpático | menino e alto | simpático e sorriu | Alto e simpático caracterizam o menino. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Qual palavra deste grupo NÃO é um adjetivo? | rápido | *correr | feliz | Correr é uma ação (verbo), enquanto rápido e feliz são adjetivos. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Entre estas palavras, qual NÃO é um adjetivo? | bonita | pesada | *cadeira | Cadeira é o nome de um objeto, não um adjetivo. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Assinale a palavra que NÃO é um adjetivo: | *pular | alegre | esperto | Pular é uma ação, enquanto alegre e esperto são qualidades. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Qual destas opções NÃO é um adjetivo? | aberta | *janela | limpa | Janela é o nome de uma coisa, não um adjetivo. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Qual destas palavras é um adjetivo que combina com 'travesseiro'? | dormir | cama | *macio | Macio é um adjetivo que diz como o travesseiro é. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Qual destas palavras é um adjetivo que combina com 'nuvem'? | *branquinha | chover | céu | Branquinha diz como a nuvem é, sendo um adjetivo. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Qual destas palavras é um adjetivo que combina com 'cachorro'? | latir | *brincalhão | osso | Brincalhão é um adjetivo que caracteriza o cachorro. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Qual destas palavras é um adjetivo que combina com 'fruta'? | comer | árvore | *madura | Madura diz como a fruta está, sendo um adjetivo. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Qual destas palavras é um adjetivo que combina com 'rio'? | *fundo | nadar | peixe | Fundo diz como o rio é, por isso é um adjetivo. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Qual par de palavras tem apenas adjetivos? | bonito e menino | *bonito e educado | educado e estudar | Bonito e educado são duas qualidades (adjetivos). | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Qual dupla abaixo é formada só por adjetivos? | doce e sorvete | gelado e lamber | *doce e gelado | Doce e gelado são dois adjetivos que qualificam coisas. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Marque a opção que traz apenas adjetivos: | *grande e colorido | grande e balão | colorido e voar | Grande e colorido são dois adjetivos. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Escolha o grupo formado somente por adjetivos: | limpo e quarto | *limpo e organizado | organizado e arrumar | Limpo e organizado dizem como algo está. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Qual palavra é um adjetivo que indica cor? | folha | pintar | *verde | Verde é uma cor usada para dizer como algo é. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Qual palavra é um adjetivo que indica tamanho? | *enorme | gigante | crescer | Enorme diz o tamanho de algo, sendo um adjetivo. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Na frase 'A bicicleta nova brilha no sol.', qual palavra diz como é a bicicleta? | bicicleta | *nova | brilha | Nova diz como a bicicleta é, por isso é adjetivo. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09
+escolha | Em 'O cachorro fiel esperou no portão.', qual palavra é o adjetivo? | cachorro | portão | *fiel | Fiel mostra uma qualidade do cachorro. | titulo=Adjetivos | nivel=2 | bncc=EF03LP09

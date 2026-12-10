@@ -1,0 +1,7 @@
+Corrija só estas questões, sem mudar as outras, e mande o lote inteiro de novo, em JSON, no mesmo formato:
+
+Questão 26:
+  - errada "Verde e roxo." com 13 letras (a certa tem 19; peça entre 15 e 24)
+
+Questão 69:
+  - errada "Não ganhou nenhum lápis." com 24 letras (a certa tem 17; peça entre 13 e 22)

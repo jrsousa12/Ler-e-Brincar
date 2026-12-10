@@ -1,0 +1,75 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-9/EF03LP05.json por build/importar-lp.js (74 itens)
+escolha | Quantas sílabas tem a palavra 'pé'? | 2 sílabas | *1 sílaba | 3 sílabas | A palavra pé tem só uma sílaba: pé. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Quantas sílabas tem a palavra 'flor'? | 2 sílabas | 3 sílabas | *1 sílaba | A palavra flor é pronunciada de uma só vez: flor. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Quantas sílabas tem a palavra 'nuvem'? | *2 sílabas | 1 sílaba | 3 sílabas | Separando as sílabas de nuvem: nu-vem (2 sílabas). | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Quantas sílabas tem a palavra 'livro'? | 1 sílaba | *2 sílabas | 3 sílabas | Separando as sílabas de livro: li-vro (2 sílabas). | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Quantas sílabas tem a palavra 'pato'? | 1 sílaba | 3 sílabas | *2 sílabas | A palavra pato tem 2 sílabas: pa-to. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Quantas sílabas tem a palavra 'caderno'? | *3 sílabas | 2 sílabas | 4 sílabas | Separando caderno em sílabas: ca-der-no (3 sílabas). | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Quantas sílabas tem a palavra 'janela'? | 2 sílabas | *3 sílabas | 4 sílabas | A palavra janela tem 3 sílabas: ja-ne-la. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Quantas sílabas tem a palavra 'sorvete'? | 2 sílabas | 4 sílabas | *3 sílabas | Separando sorvete: sor-ve-te (3 sílabas). | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Quantas sílabas tem a palavra 'camisa'? | *3 sílabas | 2 sílabas | 4 sílabas | A palavra camisa tem 3 sílabas: ca-mi-sa. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Quantas sílabas tem a palavra 'elefante'? | 3 sílabas | *4 sílabas | 5 sílabas | Separando elefante: e-le-fan-te (4 sílabas). | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Quantas sílabas tem a palavra 'melancia'? | 3 sílabas | 5 sílabas | *4 sílabas | A palavra melancia tem 4 sílabas: me-lan-ci-a. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Quantas sílabas tem a palavra 'geladeira'? | *4 sílabas | 3 sílabas | 5 sílabas | Separando geladeira: ge-la-dei-ra (4 sílabas). | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Quantas sílabas tem a palavra 'borracha'? | 2 sílabas | *3 sílabas | 4 sílabas | A palavra borracha tem 3 sílabas: bor-ra-cha. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Quantas sílabas tem a palavra 'helicóptero'? | 4 sílabas | 6 sílabas | *5 sílabas | Separando helicóptero: he-li-cóp-te-ro (5 sílabas). | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Quantas sílabas tem a palavra 'mar'? | *1 sílaba | 2 sílabas | 3 sílabas | A palavra mar tem apenas 1 sílaba: mar. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Quantas sílabas tem a palavra 'sapato'? | 2 sílabas | *3 sílabas | 4 sílabas | Separando sapato: sa-pa-to (3 sílabas). | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Quantas sílabas tem a palavra 'dinossauro'? | 3 sílabas | 5 sílabas | *4 sílabas | A palavra dinossauro tem 4 sílabas: di-nos-sau-ro. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Quantas sílabas tem a palavra 'telefone'? | *4 sílabas | 3 sílabas | 5 sílabas | Separando telefone: te-le-fo-ne (4 sílabas). | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual destas palavras é monossílaba? | vela | *luz | lampada | Luz tem só 1 sílaba, por isso é monossílaba. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual destas palavras é dissílaba? | fumaça | chama | *fogo | Fogo tem 2 sílabas (fo-go), então é dissílaba. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual destas palavras é trissílaba? | *morango | uva | melancia | Morango tem 3 sílabas: mo-ran-go. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual destas palavras é polissílaba? | blusa | *camiseta | calça | Camiseta tem 4 sílabas (ca-mi-se-ta), sendo polissílaba. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Como se classifica uma palavra com apenas 1 sílaba, como 'céu'? | dissílaba | trissílaba | *monossílaba | Palavras com 1 sílaba são chamadas de monossílabas. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Como se classifica uma palavra com 3 sílabas, como 'panela'? | *trissílaba | dissílaba | polissílaba | Palavras com 3 sílabas são chamadas de trissílabas. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Como se classifica uma palavra com 4 ou mais sílabas, como 'computador'? | trissílaba | *polissílaba | dissílaba | Palavras com 4 ou mais sílabas são polissílabas. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | A palavra 'girafa' tem quantas sílabas e qual é sua classificação? | 2 sílabas, dissílaba | 4 sílabas, polissílaba | *3 sílabas, trissílaba | Gi-ra-fa tem 3 sílabas, por isso é trissílaba. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | A palavra 'copo' tem quantas sílabas e qual é sua classificação? | *2 sílabas, dissílaba | 1 sílaba, monossílaba | 3 sílabas, trissílaba | Co-po tem 2 sílabas, por isso é dissílaba. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | A palavra 'mãe' tem quantas sílabas e qual é sua classificação? | 2 sílabas, dissílaba | *1 sílaba, monossílaba | 3 sílabas, trissílaba | Mãe tem 1 sílaba só, por isso é monossílaba. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual destas palavras NÃO é dissílaba? | lápis | régua | *caneta | Caneta tem 3 sílabas (ca-ne-ta), então é trissílaba. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual destas palavras NÃO é trissílaba? | *sala | escola | pátio | Sala tem 2 sílabas (sa-la), enquanto escola e pátio têm 3. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual destas palavras é monossílaba e começa com R? | rainha | *rei | príncipe | Rei tem só 1 sílaba e começa com R. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual destas palavras da cozinha é trissílaba? | garfo | faca | *tigela | Tigela tem 3 sílabas (ti-ge-la), enquanto garfo e faca têm 2. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual destas palavras de bichos é polissílaba? | *hipopótamo | tigre | coelho | Hipopótamo tem 5 sílabas: hi-po-pó-ta-mo. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual destas palavras de frutas é trissílaba? | pera | *laranja | tangerina | Laranja tem 3 sílabas: la-ran-ja. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual destas palavras de roupas é dissílaba? | camisa | jaqueta | *meia | Meia tem 2 sílabas: mei-a. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual destas palavras de brinquedos é trissílaba? | *carrinho | pião | trem | Carrinho tem 3 sílabas: car-ri-nho. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual destas palavras da natureza é monossílaba? | lago | *rio | oceano | Rio tem apenas 1 sílaba (rio), enquanto lago tem 2. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual destas palavras de móveis é polissílaba? | cama | cadeira | *prateleira | Prateleira tem 4 sílabas: pra-te-lei-ra. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual é a separação de sílabas certa da palavra 'coelho'? | *co-e-lho | coe-lho | co-el-ho | A palavra coelho se separa em 3 sílabas: co-e-lho. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Como se separa corretamente a palavra 'foguete'? | fo-gu-e-te | *fo-gue-te | fog-ue-te | O grupo GUE fica junto na mesma sílaba: fo-gue-te. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual é a separação de sílabas certa da palavra 'vassoura'? | va-ssou-ra | vas-so-u-ra | *vas-sou-ra | Letras iguais como SS ficam em sílabas separadas: vas-sou-ra. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Como se separa corretamente a palavra 'carroça'? | *car-ro-ça | ca-rro-ça | carr-o-ça | Os dois R ficam separados: car-ro-ça. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual é a separação de sílabas certa da palavra 'abelha'? | ab-e-lha | *a-be-lha | a-bel-ha | O LH não se separa: a-be-lha. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Como se separa corretamente a palavra 'ninho'? | nin-ho | n-i-nho | *ni-nho | O NH fica junto na mesma sílaba: ni-nho. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual é a separação de sílabas certa da palavra 'chaveiro'? | *cha-vei-ro | ch-a-vei-ro | cha-ve-i-ro | O CH e o ditongo EI ficam juntos: cha-vei-ro. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Como se separa corretamente a palavra 'escola'? | e-sco-la | *es-co-la | esc-o-la | Separamos escola assim: es-co-la. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual é a separação de sílabas certa da palavra 'pássaro'? | pá-ssa-ro | páss-a-ro | *pás-sa-ro | Os dois S se separam: pás-sa-ro. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Como se separa corretamente a palavra 'queijo'? | *quei-jo | qu-ei-jo | que-i-jo | Queijo tem 2 sílabas: quei-jo. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual é a separação de sílabas certa da palavra 'manteiga'? | ma-ntei-ga | *man-tei-ga | man-te-i-ga | Separamos manteiga em 3 sílabas: man-tei-ga. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Como se separa corretamente a palavra 'palhaço'? | pal-ha-ço | pa-lhaç-o | *pa-lha-ço | O LH fica junto: pa-lha-ço. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual é a separação de sílabas certa da palavra 'árvore'? | *ár-vo-re | á-rvo-re | ár-vor-e | Separamos árvore em 3 sílabas: ár-vo-re. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Como se separa corretamente a palavra 'bolacha'? | bol-a-cha | *bo-la-cha | bo-lac-ha | O CH não se separa: bo-la-cha. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Complete a frase com uma palavra monossílaba: 'Eu tomei um copo de ___.' | suco | leite | *chá | Chá tem apenas 1 sílaba, por isso é monossílaba. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Complete a frase com uma palavra dissílaba: 'O ___ nadou no lago.' | *pato | jacaré | peixinho | Pato tem 2 sílabas (pa-to), por isso é dissílaba. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Complete a frase com uma palavra trissílaba: 'A menina comeu uma ___.' | pera | *goiaba | melancia | Goiaba tem 3 sílabas: goi-a-ba. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Complete a frase com uma palavra polissílaba: 'Eu vi um ___ no zoológico.' | tigre | macaco | *hipopótamo | Hipopótamo tem 5 sílabas, sendo polissílaba. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual palavra rima com 'pé' e também é monossílaba? | *fé | café | boné | Fé rima com pé e tem só 1 sílaba. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual palavra rima com 'foca' e também é dissílaba? | minhoca | *boca | pipoca | Boca rima com foca e tem 2 sílabas (bo-ca). | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual palavra rima com 'janela' e também é trissílaba? | vela | passarela | *panela | Panela rima com janela e tem 3 sílabas: pa-ne-la. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual palavra rima com 'menina' e também é polissílaba? | *bailarina | mina | cortina | Bailarina rima com menina e tem 4 sílabas: bai-la-ri-na. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Na frase 'O lobo uivou na mata.', qual palavra é dissílaba? | O | *lobo | uivou | Lobo tem 2 sílabas: lo-bo. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Na frase 'A formiga achou açúcar.', qual palavra é trissílaba? | A | achou | *formiga | Formiga tem 3 sílabas: for-mi-ga. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Na frase 'O céu ficou nublado.', qual palavra é monossílaba? | *céu | ficou | nublado | Céu tem apenas 1 sílaba. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Na frase 'Vovô comprou abacate.', qual palavra é polissílaba? | Vovô | *abacate | comprou | Abacate tem 4 sílabas: a-ba-ca-te. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual palavra tem a mesma quantidade de sílabas que 'livro'? | princesa | rei | *fada | Livro e fada têm 2 sílabas cada uma. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual palavra tem a mesma quantidade de sílabas que 'caderno'? | *mochila | lápis | giz | Caderno e mochila têm 3 sílabas cada uma. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual palavra tem a mesma quantidade de sílabas que 'sol'? | abelha | *mel | doce | Sol e mel têm 1 sílaba cada uma. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual palavra tem a mesma quantidade de sílabas que 'elefante'? | leão | coelho | *tartaruga | Elefante e tartaruga têm 4 sílabas cada uma. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual grupo tem apenas palavras monossílabas? | *pé e mão | pé e dedo | mão e braço | Pé e mão têm 1 sílaba cada uma. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual grupo tem apenas palavras dissílabas? | lua e sol | *lua e nuvem | nuvem e céu | Lua (lu-a) e nuvem (nu-vem) têm 2 sílabas cada uma. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual grupo tem apenas palavras trissílabas? | tomate e alho | cebola e sal | *tomate e cebola | Tomate (to-ma-te) e cebola (ce-bo-la) têm 3 sílabas. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual grupo tem apenas palavras polissílabas? | *melancia e abacate | melancia e uva | abacate e coco | Melancia e abacate têm 4 sílabas cada uma. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual palavra está escrita certa e é dissílaba? | fezta | *festa | festaa | Festa se escreve com S e tem 2 sílabas: fes-ta. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05
+escolha | Qual palavra está escrita certa e é trissílaba? | cosinha | cozina | *cozinha | Cozinha se escreve com Z e NH, e tem 3 sílabas: co-zi-nha. | titulo=Contar sílabas | nivel=2 | bncc=EF03LP05

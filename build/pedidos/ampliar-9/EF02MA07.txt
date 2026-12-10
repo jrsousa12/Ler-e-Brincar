@@ -1,0 +1,75 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-9/EF02MA07.json por build/importar-mat.js (74 itens)
+? Ana montou 3 grupos de 4 lápis na mesa. Quantos lápis ela usou ao todo? | *12 | 8 | 17 | 3 grupos de 4 lápis dão 4 + 4 + 4 = 12 lápis. | bncc=EF02MA07 | emoji=✏️
+? Na bandeja há 4 pacotes com 5 biscoitos dentro. Quantos biscoitos há ao todo? | 15 | *20 | 26 | 4 pacotes de 5 biscoitos somam 5 + 5 + 5 + 5 = 20 biscoitos. | bncc=EF02MA07 | emoji=🍪
+? Carlos organizou 2 fileiras de 8 carrinhos no tapete. Quantos carrinhos ele arrumou? | 10 | 18 | *16 | 2 fileiras de 8 carrinhos dão 8 + 8 = 16 carrinhos. | bncc=EF02MA07 | emoji=🚗
+? No cesto há 5 grupos de 3 maçãs vermelhas. Quantas maçãs estão no cesto? | *15 | 12 | 19 | 5 grupos de 3 maçãs somam 3 + 3 + 3 + 3 + 3 = 15 maçãs. | bncc=EF02MA07 | emoji=🍎
+? Bia colou 4 fileiras de 6 estrelas no caderno. Quantas estrelas ela colou? | 18 | *24 | 25 | 4 fileiras de 6 estrelas dão 6 + 6 + 6 + 6 = 24 estrelas. | bncc=EF02MA07 | emoji=⭐
+? Em cima da mesa há 3 pacotes de 7 balas de morango. Quantas balas há no total? | 14 | 29 | *21 | 3 pacotes de 7 balas somam 7 + 7 + 7 = 21 balas. | bncc=EF02MA07 | emoji=🍬
+? Vovô plantou 5 fileiras de 5 mudas de alface na horta. Quantas mudas ele plantou? | *25 | 20 | 31 | 5 fileiras de 5 mudas dão 5 + 5 + 5 + 5 + 5 = 25 mudas. | bncc=EF02MA07 | emoji=🥬
+? Davi juntou 6 grupos de 4 tampinhas coloridas. Quantas tampinhas ele conseguiu? | 20 | *24 | 29 | 6 grupos de 4 tampinhas somam 4 + 4 + 4 + 4 + 4 + 4 = 24 tampinhas. | bncc=EF02MA07 | emoji=🔵
+? Na prateleira há 2 caixas com 9 bonecos guardados. Quantos bonecos há nas caixas? | 11 | 20 | *18 | 2 grupos de 9 bonecos dão 9 + 9 = 18 bonecos. | bncc=EF02MA07 | emoji=🧸
+? Marina fez 4 grupos de 8 conchinhas na areia. Quantas conchinhas ela usou? | *32 | 24 | 34 | 4 grupos de 8 conchinhas somam 8 + 8 + 8 + 8 = 32 conchinhas. | bncc=EF02MA07 | emoji=🐚
+? Na cozinha há 3 pacotes com 9 pães de forma. Quantos pães há ao todo? | 18 | *27 | 30 | 3 pacotes de 9 pães dão 9 + 9 + 9 = 27 pães. | bncc=EF02MA07 | emoji=🍞
+? Lucas formou 7 grupos de 2 bolinhas de gude. Quantas bolinhas ele separou? | 9 | 16 | *14 | 7 grupos de 2 bolinhas somam 14 bolinhas. | bncc=EF02MA07 | emoji=🔮
+? Na sala de aula há 5 fileiras de 6 carteiras. Quantas carteiras há na sala? | *30 | 24 | 37 | 5 fileiras de 6 carteiras dão 6 + 6 + 6 + 6 + 6 = 30 carteiras. | bncc=EF02MA07 | emoji=🪑
+? Tia Júlia comprou 4 pacotes com 7 adesivos de bichos. Quantos adesivos ela comprou? | 21 | *28 | 30 | 4 pacotes de 7 adesivos somam 7 + 7 + 7 + 7 = 28 adesivos. | bncc=EF02MA07 | emoji=🏷️
+? No pomar há 6 fileiras de 5 pés de laranja. Quantos pés de laranja há no pomar? | 25 | 36 | *30 | 6 fileiras de 5 pés de laranja dão 30 árvores ao todo. | bncc=EF02MA07 | emoji=🍊
+? Pedro arrumou 3 grupos de 10 blocos de montar. Quantos blocos ele usou? | *30 | 20 | 41 | 3 grupos de 10 blocos somam 10 + 10 + 10 = 30 blocos. | bncc=EF02MA07 | emoji=🧱
+? Na festa havia 8 mesas com 3 cadeiras em volta. Quantas cadeiras havia ao todo? | 21 | *24 | 28 | 8 grupos de 3 cadeiras dão 24 cadeiras no total. | bncc=EF02MA07 | emoji=🎈
+? Clara separou 5 pacotes de 8 figurinhas repetidas. Quantas figurinhas ela separou? | 32 | 45 | *40 | 5 pacotes de 8 figurinhas somam 8 + 8 + 8 + 8 + 8 = 40 figurinhas. | bncc=EF02MA07 | emoji=🃏
+? No jardim nasceram 7 grupos de 3 margaridas brancas. Quantas margaridas nasceram? | *21 | 18 | 25 | 7 grupos de 3 margaridas dão 21 flores ao todo. | bncc=EF02MA07 | emoji=🌼
+? Papai guardou 4 caixas com 9 ferramentas dentro. Quantas ferramentas ele guardou? | 27 | *36 | 40 | 4 grupos de 9 ferramentas somam 9 + 9 + 9 + 9 = 36 ferramentas. | bncc=EF02MA07 | emoji=🧰
+? No jogo, Bruno fez 6 grupos de 3 pontos seguidos. Quantos pontos ele marcou? | 9 | 21 | *18 | 6 grupos de 3 pontos somam 18 pontos. | bncc=EF02MA07 | emoji=🎯
+? Mamãe preparou 3 bandejas com 8 docinhos de coco. Quantos docinhos ela fez? | *24 | 16 | 26 | 3 bandejas de 8 docinhos dão 8 + 8 + 8 = 24 docinhos. | bncc=EF02MA07 | emoji=🥥
+? Na parede há 4 fileiras de 10 azulejos azuis. Quantos azulejos há na parede? | 30 | *40 | 51 | 4 fileiras de 10 azulejos somam 10 + 10 + 10 + 10 = 40 azulejos. | bncc=EF02MA07 | emoji=🟦
+? Nina colheu 5 grupos de 7 morangos maduros. Quantos morangos ela colheu? | 28 | 40 | *35 | 5 grupos de 7 morangos dão 7 + 7 + 7 + 7 + 7 = 35 morangos. | bncc=EF02MA07 | emoji=🍓
+? Na biblioteca há 7 prateleiras com 4 livros de contos. Quantos livros há ao todo? | *28 | 24 | 33 | 7 grupos de 4 livros somam 28 livros. | bncc=EF02MA07 | emoji=📚
+? Léo empilhou 8 grupos de 2 copos de plástico. Quantos copos ele empilhou? | 10 | *16 | 18 | 8 grupos de 2 copos dão 16 copos ao todo. | bncc=EF02MA07 | emoji=🥤
+? No galinheiro há 6 ninhos com 4 ovos brancos. Quantos ovos há nos ninhos? | 20 | 29 | *24 | 6 grupos de 4 ovos somam 24 ovos. | bncc=EF02MA07 | emoji=🥚
+? Vovó tricotou 5 pares de meias para os netos. Quantas meias ela fez ao todo? | *10 | 5 | 12 | Um par são 2 meias, então 5 grupos de 2 dão 10 meias. | bncc=EF02MA07 | emoji=🧦
+? Na corrida havia 4 bicicletas com 2 rodas. Quantas rodas havia no total? | 6 | *8 | 11 | 4 grupos de 2 rodas somam 2 + 2 + 2 + 2 = 8 rodas. | bncc=EF02MA07 | emoji=🚲
+? No estacionamento há 5 carros com 4 pneus no chão. Quantos pneus encostam no chão? | 16 | 25 | *20 | 5 grupos de 4 pneus somam 4 + 4 + 4 + 4 + 4 = 20 pneus. | bncc=EF02MA07 | emoji=🚙
+? Na fazenda há 3 cavalos com 4 patas. Quantas patas os 3 cavalos têm juntos? | *12 | 7 | 16 | 3 grupos de 4 patas dão 4 + 4 + 4 = 12 patas. | bncc=EF02MA07 | emoji=🐴
+? Em cima da árvore há 6 passarinhos com 2 asas. Quantas asas eles têm juntos? | 8 | *12 | 14 | 6 grupos de 2 asas somam 12 asas. | bncc=EF02MA07 | emoji=🐦
+? Na caixa há 9 pacotes com 2 borrachas escolares. Quantas borrachas há na caixa? | 11 | 20 | *18 | 9 pacotes de 2 borrachas somam 18 borrachas. | bncc=EF02MA07 | emoji=🧽
+? Tio Beto comprou 7 pacotes com 5 pregos dentro. Quantos pregos ele comprou? | *35 | 30 | 41 | 7 pacotes de 5 pregos dão 35 pregos ao todo. | bncc=EF02MA07 | emoji=🔨
+? Sofia fez 8 grupos de 5 palitos de picolé. Quantos palitos ela juntou? | 35 | *40 | 46 | 8 grupos de 5 palitos somam 40 palitos. | bncc=EF02MA07 | emoji=🍨
+? Na quadra há 4 times com 5 jogadores jogando. Quantos jogadores estão na quadra? | 15 | 26 | *20 | 4 grupos de 5 jogadores dão 5 + 5 + 5 + 5 = 20 jogadores. | bncc=EF02MA07 | emoji=⚽
+? Rafaela guardou 6 pacotes de 6 canetinhas coloridas. Quantas canetinhas ela tem? | *36 | 30 | 43 | 6 pacotes de 6 canetinhas somam 36 canetinhas. | bncc=EF02MA07 | emoji=🖍️
+? No tabuleiro há 5 fileiras de 9 casas pintadas. Quantas casas estão pintadas? | 36 | *45 | 50 | 5 fileiras de 9 casas dão 9 + 9 + 9 + 9 + 9 = 45 casas. | bncc=EF02MA07 | emoji=🎲
+? Arthur montou 7 fileiras de 6 peças de dominó. Quantas peças ele usou? | 36 | 49 | *42 | 7 fileiras de 6 peças somam 42 peças. | bncc=EF02MA07 | emoji=🁣
+? Na vitrine há 8 bandejas com 4 queijadinhas. Quantas queijadinhas há na vitrine? | *32 | 28 | 37 | 8 grupos de 4 queijadinhas dão 32 queijadinhas. | bncc=EF02MA07 | emoji=🧀
+? Helena juntou 9 grupos de 3 folhas secas no parque. Quantas folhas ela pegou? | 24 | *27 | 31 | 9 grupos de 3 folhas somam 27 folhas. | bncc=EF02MA07 | emoji=🍂
+? No caderno há 6 fileiras de 7 selos de estrelas. Quantos selos há no caderno? | 35 | 45 | *42 | 6 fileiras de 7 selos somam 42 selos. | bncc=EF02MA07 | emoji=🌟
+? Gabriel organizou 8 grupos de 6 cartas de baralho. Quantas cartas ele organizou? | *48 | 42 | 55 | 8 grupos de 6 cartas somam 48 cartas. | bncc=EF02MA07 | emoji=🎴
+? Na horta há 9 fileiras de 5 pés de cebolinha. Quantos pés de cebolinha há ao todo? | 40 | *45 | 51 | 9 fileiras de 5 pés dão 45 pés de cebolinha. | bncc=EF02MA07 | emoji=🌱
+? Quanto é 3 vezes o número 8? | 16 | 27 | *24 | 3 vezes 8 é o mesmo que 8 + 8 + 8 = 24. | bncc=EF02MA07 | emoji=🔢
+? Quanto é 6 grupos de 5 botões? | *30 | 25 | 36 | 6 grupos de 5 botões dão 5 + 5 + 5 + 5 + 5 + 5 = 30 botões. | bncc=EF02MA07 | emoji=🔘
+? Quanto é 7 vezes o número 3? | 18 | *21 | 25 | 7 vezes 3 é 3 + 3 + 3 + 3 + 3 + 3 + 3 = 21. | bncc=EF02MA07 | emoji=🔢
+? Quanto é 4 vezes o número 9? | 27 | 40 | *36 | 4 vezes 9 é 9 + 9 + 9 + 9 = 36. | bncc=EF02MA07 | emoji=🔢
+? Quanto é 8 grupos de 3 tampinhas? | *24 | 21 | 28 | 8 grupos de 3 tampinhas somam 24 tampinhas. | bncc=EF02MA07 | emoji=🔴
+? Quanto é 5 vezes o número 7? | 28 | *35 | 40 | 5 vezes 7 é 7 + 7 + 7 + 7 + 7 = 35. | bncc=EF02MA07 | emoji=🔢
+? Quanto é 9 grupos de 4 pedrinhas? | 32 | 41 | *36 | 9 grupos de 4 pedrinhas dão 36 pedrinhas. | bncc=EF02MA07 | emoji=🪨
+? Quanto é 6 vezes o número 8? | *48 | 40 | 50 | 6 vezes 8 é 8 + 8 + 8 + 8 + 8 + 8 = 48. | bncc=EF02MA07 | emoji=🔢
+? Quanto é 7 grupos de 7 estrelas? | 42 | *49 | 57 | 7 grupos de 7 estrelas dão 49 estrelas. | bncc=EF02MA07 | emoji=⭐
+? Quanto é 10 grupos de 4 lápis? | 36 | 45 | *40 | 10 grupos de 4 lápis somam 40 lápis. | bncc=EF02MA07 | emoji=✏️
+? Qual conta representa 3 grupos de 8 maçãs? | *3 x 8 | 3 + 8 | 8 - 3 | 3 grupos de 8 é a multiplicação 3 x 8. | bncc=EF02MA07 | emoji=🍎
+? Qual conta representa 6 grupos de 4 carrinhos? | 6 + 4 | *6 x 4 | 6 - 4 | 6 grupos de 4 carrinhos se escreve 6 x 4. | bncc=EF02MA07 | emoji=🚗
+? Qual conta mostra 7 grupos de 5 figurinhas? | 7 + 5 | 7 - 5 | *7 x 5 | Para 7 grupos iguais de 5, usamos 7 x 5. | bncc=EF02MA07 | emoji=🃏
+? Qual conta representa 4 fileiras de 9 cadeiras? | *4 x 9 | 4 + 9 | 9 - 4 | 4 fileiras de 9 cadeiras é 4 x 9. | bncc=EF02MA07 | emoji=🪑
+? Qual conta mostra 8 pacotes de 3 biscoitos? | 8 + 3 | *8 x 3 | 8 - 3 | 8 pacotes de 3 biscoitos se escreve 8 x 3. | bncc=EF02MA07 | emoji=🍪
+? Qual conta representa 9 grupos de 2 balas? | 9 + 2 | 9 - 2 | *9 x 2 | 9 grupos de 2 balas é a multiplicação 9 x 2. | bncc=EF02MA07 | emoji=🍬
+? Qual soma mostra o mesmo que 4 vezes o número 7? | *7 + 7 + 7 + 7 | 4 + 7 | 7 + 7 + 7 | 4 vezes o 7 é 7 + 7 + 7 + 7: o 7 somado quatro vezes. | bncc=EF02MA07 | emoji=➕
+? Qual soma é igual a 5 vezes o número 3? | 5 + 3 | *3 + 3 + 3 + 3 + 3 | 3 + 3 + 3 | 5 vezes o 3 é 3 + 3 + 3 + 3 + 3: o 3 somado cinco vezes. | bncc=EF02MA07 | emoji=➕
+? Qual soma mostra o mesmo que 3 vezes o número 9? | 3 + 9 | 9 + 9 | *9 + 9 + 9 | 3 vezes o 9 é 9 + 9 + 9. | bncc=EF02MA07 | emoji=➕
+? Qual soma é igual a 6 vezes o número 4? | *4 + 4 + 4 + 4 + 4 + 4 | 6 + 4 | 4 + 4 + 4 + 4 | 6 vezes o 4 é 4 + 4 + 4 + 4 + 4 + 4: o 4 somado seis vezes. | bncc=EF02MA07 | emoji=➕
+? Qual soma mostra o mesmo que 4 vezes o número 8? | 4 + 8 | *8 + 8 + 8 + 8 | 8 + 8 + 8 | 4 vezes o 8 é 8 + 8 + 8 + 8: o 8 somado quatro vezes. | bncc=EF02MA07 | emoji=➕
+? Qual multiplicação dá o mesmo resultado que 3 + 3 + 3 + 3 + 3? | 3 x 3 | 5 + 3 | *5 x 3 | O número 3 aparece 5 vezes, então é 5 x 3. | bncc=EF02MA07 | emoji=✖️
+? Qual multiplicação dá o mesmo resultado que 7 + 7 + 7? | *3 x 7 | 7 x 7 | 3 + 7 | O número 7 foi somado 3 vezes, que é 3 x 7. | bncc=EF02MA07 | emoji=✖️
+? Qual multiplicação representa 4 + 4 + 4 + 4 + 4 + 4? | 4 x 4 | *6 x 4 | 6 + 4 | O número 4 aparece 6 vezes na soma, então é 6 x 4. | bncc=EF02MA07 | emoji=✖️
+? Qual multiplicação dá o mesmo resultado que 8 + 8 + 8 + 8? | 3 x 8 | 4 + 8 | *4 x 8 | O número 8 aparece 4 vezes, então é 4 x 8. | bncc=EF02MA07 | emoji=✖️
+? Qual multiplicação representa 9 + 9 + 9 + 9 + 9? | *5 x 9 | 4 x 9 | 5 + 9 | Somar o 9 cinco vezes é o mesmo que 5 x 9. | bncc=EF02MA07 | emoji=✖️
+? Qual multiplicação dá o mesmo resultado que 2 + 2 + 2 + 2 + 2 + 2? | 5 x 2 | *6 x 2 | 6 + 2 | O número 2 foi somado 6 vezes, que é 6 x 2. | bncc=EF02MA07 | emoji=✖️
+? Em 4 pacotes há 5 figurinhas dentro. Qual soma mostra o total de figurinhas? | 4 + 5 | 5 + 5 + 5 | *5 + 5 + 5 + 5 | São 4 pacotes de 5, então somamos 5 + 5 + 5 + 5. | bncc=EF02MA07 | emoji=🃏
+? Em 3 caixas há 9 bombons dentro. Qual soma mostra o total de bombons? | *9 + 9 + 9 | 3 + 9 | 9 + 9 | São 3 caixas de 9 bombons: 9 + 9 + 9. | bncc=EF02MA07 | emoji=🍫
+? Em 5 cestas há 4 laranjas dentro. Qual soma mostra o total de laranjas? | 5 + 4 | *4 + 4 + 4 + 4 + 4 | 4 + 4 + 4 + 4 | São 5 cestas de 4 laranjas: 4 + 4 + 4 + 4 + 4. | bncc=EF02MA07 | emoji=🍊

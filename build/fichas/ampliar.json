@@ -207,7 +207,15 @@
         "EF02LP26",
         "EF03LP09"
       ],
-      "gravados": {}
+      "gravados": {
+        "EF01LP08": 74,
+        "EF03LP05": 74,
+        "EF03MA06": 73,
+        "EF03LP09": 72,
+        "EF02LP08": 73,
+        "EF02MA07": 74,
+        "EF02LP26": 72
+      }
     }
   ],
   "ondas": [
