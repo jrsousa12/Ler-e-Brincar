@@ -1,5 +1,5 @@
 // Selo novo: quando um selo é ganho, mostra uma janela de festa (molde js/moldes/selonovo.js).
-// Também festeja quando uma habilidade sobe de nível (ctx.festejarNivel, js/nivel.js); essa não vira selo visto.
+// Só aparece fora das atividades (espera a atividade terminar). Também festeja quando uma habilidade sobe de nível (ctx.festejarNivel, js/nivel.js); essa não vira selo visto.
 // ctx.selosVistos guarda os selos já mostrados (null = ainda não carregado; não mostra nada).
 LB.usarSeloNovo = function (ctx, selos) {
   'use strict';
@@ -17,8 +17,12 @@ LB.usarSeloNovo = function (ctx, selos) {
       ctx.selosVistos.value = [...new Set([...ctx.selosVistos.value, ...ganhos(), ...MARCAS])];
   };
 
+  // Durante uma atividade a festa espera (pedido do dono, 10/12): aparece quando ela termina e a tela muda.
+  const emAtividade = () => { const t = ctx.tela.value;
+    return ['atividade', 'historia', 'colorir-item'].includes(t) || !!(LB.materiaDe || {})[t]; };
+
   function mostrar() {
-    if (seloNovo.value || !fila.length) return;
+    if (seloNovo.value || !fila.length || emAtividade()) return;
     seloNovo.value = fila.shift();
     LB.festa.grande(ctx.ajustes.value.som !== false);
     ctx.falarSozinho(seloNovo.value.titulo + ' ' + seloNovo.value.nome);
@@ -46,6 +50,8 @@ LB.usarSeloNovo = function (ctx, selos) {
     fila.push(...novos.map(s => ({ ...s, titulo: s.titulo || 'Selo novo!' })));
     setTimeout(mostrar, 900); // espera a festa do acerto ou da missão passar
   });
+
+  watch(ctx.tela, () => { if (fila.length) setTimeout(mostrar, 600); });
 
   return { seloNovo, fecharSeloNovo };
 };

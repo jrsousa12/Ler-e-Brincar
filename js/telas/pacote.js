@@ -17,8 +17,8 @@ LB.usarPacote = function (ctx) {
         errouNessa = false;
         const porque = q.explicacao ? ' ' + q.explicacao : '';
         return final
-          ? ['Pacote completo! ⭐' + porque, 'Muito bem! Você terminou o pacote!']
-          : ['Isso! É ' + q.certa + '!' + porque, 'Muito bem! É ' + q.certa + '!'];
+          ? ['Pacote completo! ⭐' + porque, LB.elogio() + ' Você terminou o pacote!']
+          : [LB.elogio() + ' É ' + q.certa + '!' + porque, LB.elogio() + ' É ' + q.certa + '!'];
       }
     }
   });

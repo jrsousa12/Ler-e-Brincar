@@ -22,7 +22,7 @@ LB.usarSomFigura = function (ctx) {
     aoCarregar: alvo => setTimeout(() => LB.voz.falar(alvo.palavra), 300),
     textos: {
       erro: valor => 'Essa é ' + valor + '. Ouça de novo e tente outra figura!',
-      acerto: q => ['Acertou! Essa é a figura de ' + q.certa + '! ⭐', 'Muito bem! ' + q.certa]
+      acerto: q => [LB.elogio() + ' Essa é a figura de ' + q.certa + '! ⭐', LB.elogio() + ' ' + q.certa]
     }
   });
 

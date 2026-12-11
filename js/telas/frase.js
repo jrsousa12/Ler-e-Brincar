@@ -18,7 +18,7 @@ LB.usarFrase = function (ctx) {
     const certas = r.atual.value.palavras;
     if (casas.value.every((c, i) => c.texto === certas[i])) {
       const frase = r.atual.value.frase;
-      return r.acertou('Muito bem! ' + frase + ' ⭐', 'Muito bem! ' + frase);
+      return r.acertou(LB.elogio() + ' ' + frase + ' ⭐', LB.elogio() + ' ' + frase);
     }
     casas.value = casas.value.map((c, i) => {
       if (c.texto === certas[i]) return c;

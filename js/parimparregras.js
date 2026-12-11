@@ -29,7 +29,7 @@ LB.parimparRegras = (function () {
 
   function desafio(nivel, n) {
     const [emoji, nome, dois] = um(OBJETOS);
-    const base = { nivel, numero: n, emoji, nome, certa: tipo(n), opcoes: [...OPCOES], final: 'Isso! ' + porque(n, nivel) };
+    const base = { nivel, numero: n, emoji, nome, certa: tipo(n), opcoes: [...OPCOES], final: porque(n, nivel) };
     if (nivel === 1) return { ...base, montar: true,
       enunciado: 'Toque em ' + dois + ' ' + nome + ' para formar um par.', fala: 'Forme pares com ' + (dois === 'duas' ? 'as ' : 'os ') + nome + '. Toque em ' + dois + ' de cada vez.' };
     if (nivel === 2) return { ...base, montar: false,

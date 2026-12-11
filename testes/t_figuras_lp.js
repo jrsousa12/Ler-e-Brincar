@@ -40,6 +40,12 @@ const q = (enunciado, opcoes, correta = 0) => ({ tipo: 'multipla', enunciado, op
   await p.waitForTimeout(300);
   const fig = await p.locator('.figura-atividade').count() === 1 ? await p.textContent('.figura-atividade') : '';
   ok(fig.trim().length > 0, 'atividade mostra a figura da palavra');
+  const voz = await p.evaluate(() => {
+    const esc = LB.lp.find(x => x.id === 'lp-881'), outra = LB.lp.find(x => !LB.escritaCerta.ehEscrita(x) && x.tipo === 'multipla');
+    return { esc: LB.app.textoPergunta(esc), opcoesEsc: esc.opcoes, outra: LB.app.textoPergunta(outra), opcoesOutra: outra.opcoes };
+  });
+  ok(voz.opcoesEsc.every(o => !voz.esc.includes(o)), 'escrita certa: a voz lê só a pergunta (sem as opções erradas)');
+  ok(voz.opcoesOutra.every(o => voz.outra.includes(String(o))), 'outras perguntas: a voz continua lendo as opções');
   ok(!erros.length, 'sem erros na página: ' + erros.join(' | '));
   await b.close();
   console.log(falhas ? `t_figuras_lp: ${falhas} falha(s)` : 't_figuras_lp: OK');

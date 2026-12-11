@@ -72,7 +72,8 @@
     "t_sequencia": "testes/t_sequencia.js",
     "t_resumosemana": "testes/t_resumosemana.js",
     "t_listas": "testes/t_listas.js",
-    "t_figuras_lp": "testes/t_figuras_lp.js"
+    "t_figuras_lp": "testes/t_figuras_lp.js",
+    "t_elogios": "testes/t_elogios.js"
   },
   "navegador": [
     "t_avisoerro",
@@ -421,7 +422,8 @@
       "t_jornada",
       "t_cuidar",
       "t_album",
-      "t_sequencia"
+      "t_sequencia",
+      "t_figuras_lp"
     ],
     "testes/t_celebracoes.js": [
       "t_celebracoes"
@@ -753,7 +755,8 @@
       "t_sequencia"
     ],
     "js/telas/atividades.js": [
-      "t_materias"
+      "t_materias",
+      "t_figuras_lp"
     ],
     "js/relogioregras.js": [
       "t_relogio"
@@ -1149,6 +1152,18 @@
       "t_figuras_lp"
     ],
     "css/pecas/opcao.css": [
+      "t_figuras_lp"
+    ],
+    "js/elogios.js": [
+      "t_elogios"
+    ],
+    "testes/t_elogios.js": [
+      "t_elogios"
+    ],
+    "js/festa.js": [
+      "t_elogios"
+    ],
+    "js/escritacerta.js": [
       "t_figuras_lp"
     ]
   }

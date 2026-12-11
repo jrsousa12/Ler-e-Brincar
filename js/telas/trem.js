@@ -12,8 +12,8 @@ LB.usarTrem = function (ctx) {
     textos: {
       erro: (valor, t) => 'Não foi o ' + valor + '. Conte de ' + t.passo + ' em ' + t.passo + ' e tente outro!',
       acerto: (q, t, final) => final
-        ? ['Isso! O número é ' + q.certa + '! ⭐', 'Muito bem! O número é ' + q.certa + '!']
-        : ['Isso! Agora falta mais um vagão.', 'Isso! Agora falta mais um vagão.']
+        ? [LB.elogio() + ' O número é ' + q.certa + '! ⭐', LB.elogio() + ' O número é ' + q.certa + '!']
+        : [LB.elogio() + ' Agora falta mais um vagão.', LB.elogio() + ' Agora falta mais um vagão.']
     }
   });
 

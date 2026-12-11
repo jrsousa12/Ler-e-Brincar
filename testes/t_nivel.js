@@ -19,15 +19,16 @@ const seq = (niv, h, lista) => lista.reduce((n, c) => N.registrar(n, h, c), niv)
 // 1. Começo, limites e faixa
 ok(N.de({}, 'H') === 1 && N.de({}, 'S') === 3, 'começa no menor nível que existe');
 ok(N.de({}, 'X') === null && Object.keys(N.registrar({}, 'X', true)).length === 0, 'habilidade sem atividades não tem nível');
-// 2. Subir com 4 de 5
-let n = seq({}, 'H', [true, true, true]);
-ok(N.de(n, 'H') === 1, '3 acertos: ainda não sobe');
+// 2. Subir com 8 de 10
+let n = seq({}, 'H', [true, true, true, true, true, true, true]);
+ok(N.de(n, 'H') === 1, '7 acertos: ainda não sobe');
 n = seq(n, 'H', [true]);
-ok(N.de(n, 'H') === 2 && n.H.u === '', '4 acertos: sobe e zera as últimas');
-n = seq(n, 'H', [true, false, true, true, true]);
-ok(N.de(n, 'H') === 3, '4 de 5 (com 1 erro no meio): sobe');
+ok(N.de(n, 'H') === 2 && n.H.u === '', '8 acertos: sobe e zera as últimas');
+n = seq(n, 'H', [true, false, true, true, false, true, true, true, true, true]);
+ok(N.de(n, 'H') === 3, '8 de 10 (com 2 erros separados): sobe');
+ok(N.de(seq({}, 'H', [true, false, true, true, false, true, true, true, false]), 'H') === 1, '6 de 9: ainda não sobe');
 ok(N.subiu({ H: { n: 2, u: '' } }, n, 'H') && !N.subiu(n, n, 'H'), 'subiu() percebe a subida');
-n = seq(n, 'H', [true, true, true, true, true]);
+n = seq(n, 'H', [true, true, true, true, true, true, true, true, true, true]);
 ok(N.de(n, 'H') === 3, 'no maior nível não passa dele');
 // 3. Descer com 2 erros seguidos
 n = seq(n, 'H', [false]);
@@ -37,11 +38,11 @@ ok(N.de(n, 'H') === 2, '2 erros seguidos: desce');
 ok(N.de(seq({}, 'H', [false, false, false]), 'H') === 1, 'no menor nível não desce mais');
 ok(N.de(seq({}, 'H', [false, true, false, true]), 'H') === 1, 'erros alternados: fica');
 // 4. Níveis que pulam (1 e 3): sobe direto para o próximo que existe
-ok(N.de(seq({}, 'P', [true, true, true, true]), 'P') === 3, 'pula o nível que não existe');
+ok(N.de(seq({}, 'P', [true, true, true, true, true, true, true, true]), 'P') === 3, 'pula o nível que não existe');
 ok(N.de({ H: { n: 7, u: '' } }, 'H') === 1, 'nível guardado que não existe mais volta ao menor');
 // 5. Caderno guarda o nível (itens e brincadeiras)
 let c = LB.caderno.vazio();
-for (let i = 0; i < 4; i++) c = LB.caderno.anotar(c, { id: 'a1', materia: 'm', habilidadeBNCC: 'H' }, true, '2026-11-28');
+for (let i = 0; i < 8; i++) c = LB.caderno.anotar(c, { id: 'a1', materia: 'm', habilidadeBNCC: 'H' }, true, '2026-11-28');
 ok(N.de(c.niv, 'H') === 2, 'caderno.anotar ajusta o nível');
 c = LB.caderno.anotarHabilidade(LB.caderno.anotarHabilidade(c, 'H', false), 'H', false);
 ok(N.de(c.niv, 'H') === 1, 'caderno.anotarHabilidade ajusta o nível');
@@ -57,7 +58,7 @@ ok(N.rodada({}, 'jogo:trem').join() === '1,1,1,1,2', 'rodada no nível 1: 1,1,1,
 ok(N.rodada({ 'jogo:trem': { n: 2, u: '' } }, 'jogo:trem').join() === '1,2,2,2,3', 'rodada no nível 2: 1,2,2,2,3');
 ok(N.rodada({ 'jogo:trem': { n: 4, u: '' } }, 'jogo:trem').join() === '3,4,4,4,4', 'rodada no nível 4: 3,4,4,4,4');
 c = LB.caderno.vazio();
-for (let i = 0; i < 4; i++) c = LB.caderno.anotarNivel(c, 'jogo:trem', true);
+for (let i = 0; i < 8; i++) c = LB.caderno.anotarNivel(c, 'jogo:trem', true);
 ok(N.de(c.niv, 'jogo:trem') === 2 && !c.hab['jogo:trem'], 'caderno.anotarNivel sobe o nível sem pesar habilidade');
 N.recarregar();
 ok(N.faixa('jogo:trem'), 'recarregar o conteúdo não apaga as brincadeiras');

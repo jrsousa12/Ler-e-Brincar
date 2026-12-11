@@ -74,6 +74,14 @@ const { INDEX, novaPagina } = require('./_navegador');
   ok(await p.locator('.missao-completa .medalha-missao').count() === 1, 'missão completa com medalha');
   ok(await p.locator('.estrelas-premio span').count() === 3, 'missão completa com 3 estrelas do prêmio');
 
+  // Durante uma atividade a festa (nível ou selo) espera; aparece quando a atividade termina
+  await p.evaluate(() => { LB.app.irPara('trem'); LB.app.festejarNivel('jogo:trem'); });
+  await espera(1300);
+  ok(await p.locator('.caixa-selo').count() === 0, 'na atividade: festa de nível espera');
+  await p.evaluate(() => LB.app.irPara('matematica'));
+  await espera(900);
+  ok((await p.locator('.caixa-selo').count()) === 1 && (await p.textContent('.caixa-selo')).includes('subiu de nível'), 'ao terminar: festa de nível aparece');
+
   ok(!erros.length, 'sem erros na página: ' + erros.join(' | '));
   await b.close();
   console.log(falhas ? `t_celebracoes: ${falhas} falha(s)` : 't_celebracoes: OK');

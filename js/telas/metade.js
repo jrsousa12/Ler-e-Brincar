@@ -12,7 +12,7 @@ LB.usarMetade = function (ctx) {
         if (d.tipo === 'parte') return 'Não é ' + valor + '. Conte em quantas partes iguais foi repartida.';
         return 'Não é ' + valor + '. Faça grupos: dê um para cada amigo, até acabar.';
       },
-      acerto: (q, d) => [d.final + ' ⭐', d.final]
+      acerto: (q, d) => { const t = LB.elogio() + ' ' + d.final; return [t + ' ⭐', t]; }
     }
   });
   const desenharMetade = fig => LB.metadeDesenho.desenhar(fig);

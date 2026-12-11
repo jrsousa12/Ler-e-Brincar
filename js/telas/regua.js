@@ -7,7 +7,7 @@ LB.usarRegua = function (ctx) {
     frase: d => d.fala,
     textos: {
       erro: (valor, d) => 'Não foi ' + valor + '. ' + d.dica + ' Tente outro!',
-      acerto: d => [d.explicacao + ' ⭐', 'Isso! ' + d.explicacao]
+      acerto: d => { const t = LB.elogio() + ' ' + d.explicacao; return [t + ' ⭐', t]; }
     }
   });
   return { ...r.exportar('Regua'), desenharRegua: LB.reguaDesenho };

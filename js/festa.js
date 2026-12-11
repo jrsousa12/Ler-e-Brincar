@@ -88,7 +88,7 @@
       vibrar([80, 60, 80, 60, 160]);
       if (comSom) tocar([[523, 0, 0.15], [659, 0.15, 0.15], [784, 0.3, 0.15], [1047, 0.45, 0.5]]);
     },
-    elogio: () => sorteia(['Muito bem!', 'Isso aí!', 'Você acertou!', 'Mandou bem!', 'Parabéns!']),
+    elogio: () => LB.elogio(),   // lista em js/elogios.js
     incentivo: () => sorteia(['Quase! Tente de novo.', 'Não foi dessa vez. Você consegue!',
       'Pense mais um pouquinho e tente outra vez.'])
   };

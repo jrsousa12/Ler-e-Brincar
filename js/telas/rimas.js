@@ -8,8 +8,8 @@ LB.usarRimas = function (ctx) {
     frase: d => d.fala,
     textos: {
       erro: (valor, d) => valor + ' não rima com ' + d.alvo + '. Escute o final: ' + d.alvo.toLowerCase() + '... Tente outra!',
-      acerto: d => ['Isso! ' + d.alvo + ' rima com ' + d.certa + ': os dois terminam com ' + d.final + '! ⭐',
-        'Isso! ' + d.alvo.toLowerCase() + ' rima com ' + d.certa.toLowerCase() + '!']
+      acerto: d => [LB.elogio() + ' ' + d.alvo + ' rima com ' + d.certa + ': os dois terminam com ' + d.final + '! ⭐',
+        LB.elogio() + ' ' + d.alvo.toLowerCase() + ' rima com ' + d.certa.toLowerCase() + '!']
     }
   });
   const emojiRima = palavra => LB.rimasRegras.EMOJI[palavra] || '';

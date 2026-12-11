@@ -7,7 +7,7 @@ LB.usarLetraFalta = function (ctx) {
     frase: d => d.fala,
     textos: {
       erro: valor => 'Com ' + valor + ' não fica certo. Olhe a figura e tente outra!',
-      acerto: d => ['Isso! ' + d.palavra + ' é com ' + d.certa + '! ⭐', 'Muito bem! ' + d.palavra]
+      acerto: d => [LB.elogio() + ' ' + d.palavra + ' é com ' + d.certa + '! ⭐', LB.elogio() + ' ' + d.palavra]
     }
   });
   return { ...r.exportar('LetraFalta') };

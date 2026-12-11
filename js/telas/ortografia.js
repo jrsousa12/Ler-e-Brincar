@@ -8,7 +8,7 @@ LB.usarOrtografia = function (ctx) {
     frase: d => d.fala,
     textos: {
       erro: (valor, d) => 'Não é com ' + valor + '. Dica: ' + d.dica,
-      acerto: d => ['Isso! ' + d.palavra + ' é com ' + d.certa + '! ⭐ ' + d.dica, 'Muito bem! ' + d.dica]
+      acerto: d => [LB.elogio() + ' ' + d.palavra + ' é com ' + d.certa + '! ⭐ ' + d.dica, LB.elogio() + ' ' + d.dica]
     }
   });
   return { ...r.exportar('Ortografia') };

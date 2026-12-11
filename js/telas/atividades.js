@@ -44,7 +44,7 @@ LB.usarAtividades = function (ctx) {
     ra.zerar();
     ctx.tela.value = 'atividade';
     window.scrollTo({ top: 0, behavior: 'smooth' });
-    ctx.falarSozinho(LB.voz.textoPergunta(a.enunciado, a.opcoes));
+    ctx.falarSozinho(LB.voz.textoPergunta(a.enunciado, LB.escritaCerta.ehEscrita(a) ? [] : a.opcoes)); // escrita certa: só a pergunta
   }
 
   const concluirAtividade = () => ctx.terminarItem('atividades');

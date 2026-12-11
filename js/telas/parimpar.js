@@ -22,7 +22,7 @@ LB.usarParimpar = function (ctx) {
     },
     textos: {
       erro: (valor, d) => 'Não é ' + valor + '. ' + LB.parimparRegras.dica(d),
-      acerto: (q, d) => [d.final + ' ⭐', d.final]
+      acerto: (q, d) => { const t = LB.elogio() + ' ' + d.final; return [t + ' ⭐', t]; }
     }
   });
 

@@ -11,7 +11,7 @@
 - `js/ondeparou.js` (reabre na mesma pergunta; teste `t_ondeparou`)
 - `js/missao.js`
 - `js/caderno.js` (caderno de erros: volta na missão até 2 acertos seguidos; pesa habilidades fracas)
-- `js/nivel.js` (nível por habilidade e por brincadeira, `niveis: N` no kit de rodada: 4 de 5 sobe, 2 erros desce; teste `t_nivel`) + `js/nomeshab.js` (nome curto de cada habilidade)
+- `js/nivel.js` (nível por habilidade e por brincadeira, `niveis: N` no kit de rodada: 8 das últimas 10 sobe, 2 erros seguidos desce; teste `t_nivel`) + `js/nomeshab.js` (nome curto de cada habilidade)
 - `js/backup.js` (cópia de segurança)
 - `js/jornada.js` + `js/telas/jornada.js` (Mapa da jornada em Prêmios: 10 ⭐ = 1 casinha; teste `t_jornada`)
 - `js/cuidar.js` + `js/capivara-roupas.js` (Cuidar da capivara: roupinhas e frutas liberadas por estrelas, `ctx.roupa`; teste `t_cuidar`)
@@ -23,5 +23,6 @@
 - `js/telas/confirmar.js` (caixa "Tem certeza?": usar `ctx.perguntar`, nunca `confirm`)
 - `js/telas/aparelho.js` (instalar, versão nova, tela cheia)
 - `js/voz.js`
-- `js/festa.js` (confete, som, vibração)
+- `js/festa.js` (confete, som, vibração) + `js/elogios.js` (`LB.elogio()`: elogio sorteado do acerto, sem repetir; usar em toda brincadeira nova; teste `t_elogios`)
+- `js/escritacerta.js` (perguntas de "qual a escrita certa": a voz lê só a pergunta; regras também do motor `build/figuras-lp.js`)
 - `js/tentativas.js`

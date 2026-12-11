@@ -24,7 +24,7 @@ LB.retaRegras = (function () {
     return { nivel, tipo, inicio, certa, passo: 1, pulos: 1, marcas: marcas(inicio, certa, 1),
       enunciado: 'Toque no número que vem ' + onde + ' ' + inicio + '.',
       fala: 'Que número vem ' + onde + ' ' + inicio + '? Toque nele na reta.',
-      final: 'Isso! ' + certa + ' vem ' + onde + ' ' + inicio + '.' };
+      final: certa + ' vem ' + onde + ' ' + inicio + '.' };
   }
 
   function pulos(nivel) {
@@ -40,7 +40,7 @@ LB.retaRegras = (function () {
     return { nivel, tipo: frente ? 'frente' : 'tras', inicio, certa, passo, pulos: n, marcas: marcas(inicio, certa, passo), conta,
       enunciado: 'O sapo está no ' + inicio + '. Ele dá ' + n + ' ' + pulo + ' ' + sentido + '. Onde ele para?',
       fala: 'O sapo está no ' + inicio + '. Ele dá ' + n + ' ' + pulo + ' ' + sentido + '. Toque onde ele para.',
-      final: 'Isso! ' + conta + '.' };
+      final: conta + '.' };
   }
 
   // Dica do erro: quantos pulos dá do início até onde ela tocou.

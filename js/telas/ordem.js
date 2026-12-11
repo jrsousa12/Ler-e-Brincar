@@ -10,8 +10,8 @@ LB.usarOrdem = function (ctx) {
     textos: {
       erro: () => 'Ainda não. Pense no que acontece antes e tente outro!',
       acerto: (q, d, final) => final
-        ? ['Isso! A história ficou na ordem certa! ⭐', 'Muito bem! A ordem certa é: ' + d.frases.join(' ')]
-        : ['Isso! Esse veio primeiro.', 'Isso! Esse veio primeiro.']
+        ? [LB.elogio() + ' A história ficou na ordem certa! ⭐', LB.elogio() + ' A ordem certa é: ' + d.frases.join(' ')]
+        : [LB.elogio() + ' Esse veio primeiro.', LB.elogio() + ' Esse veio primeiro.']
     }
   });
 

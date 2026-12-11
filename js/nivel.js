@@ -1,5 +1,6 @@
 // Nível que se ajusta sozinho (Fase 13): um nível por habilidade da BNCC.
-// Olha as últimas 5 respostas de primeira: 4 acertos sobe um nível; 2 erros seguidos desce um.
+// Olha as últimas 10 respostas de primeira: 8 acertos sobe um nível; 2 erros seguidos desce um.
+// (Era 4 de 5 até 10/12: subia rápido demais, pedido do dono.)
 // Os níveis possíveis de cada habilidade são os que existem no conteúdo (LB.CONTEUDO.activities).
 // Estado (no caderno, campo niv): { habilidade: { n: nível, u: 'CCE' } } (u = últimas; C = certa, E = errada).
 // Brincadeiras com níveis próprios (trem, relógio...) se apresentam com definir('jogo:trem', 4, 'Trem dos números')
@@ -7,7 +8,7 @@
 // Funções puras: recebem o estado e devolvem um novo.
 (function () {
   'use strict';
-  const JANELA = 5, SOBE_COM = 4, DESCE_COM = 2;
+  const JANELA = 10, SOBE_COM = 8, DESCE_COM = 2;
   let faixas = null; // { habilidade: [níveis que existem, em ordem] }
   const jogos = {};  // { 'jogo:trem': { faixa: [1, 2, 3, 4], nome } }
 

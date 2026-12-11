@@ -1,6 +1,6 @@
 // Álbum de figurinhas (Fase 14, etapa 11): regras puras, sem tela.
 // Uma figurinha por habilidade da BNCC que tem atividades (LB.nivel.habilidades()).
-// Dominar = estar no nível mais alto da habilidade e acertar 4 das últimas 5 de primeira lá (js/nivel.js).
+// Dominar = estar no nível mais alto da habilidade e acertar 8 das últimas 10 de primeira lá (js/nivel.js).
 // Depois de ganha, a figurinha fica colada para sempre: a festa guarda 'figurinha:<código>' em ctx.selosVistos.
 // Teste: testes/t_album.js
 LB.album = (function () {

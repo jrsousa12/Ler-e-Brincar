@@ -8,7 +8,7 @@ LB.usarPontuacao = function (ctx) {
     frase: d => d.fala,
     textos: {
       erro: (valor, d) => 'Não é ' + LB.pontuacaoRegras.SINAIS[valor].nome + '. Escute a frase de novo e tente outro!',
-      acerto: d => ['Isso! É ' + d.nome + '! ⭐ ' + d.serve, 'Isso! ' + d.serve]
+      acerto: d => [LB.elogio() + ' É ' + d.nome + '! ⭐ ' + d.serve, LB.elogio() + ' ' + d.serve]
     }
   });
   const nomeSinal = s => LB.pontuacaoRegras.SINAIS[s].nome;

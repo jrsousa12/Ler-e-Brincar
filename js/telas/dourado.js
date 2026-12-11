@@ -15,7 +15,7 @@ LB.usarDourado = function (ctx) {
     aoCarregar: d => { mesa.value = d.tipo === 'ler' ? { ...d.mesa } : { c: 0, d: 0, u: 0 }; aviso.value = ''; },
     textos: {
       erro: valor => 'Não é ' + valor + '. Conte as placas, as barras e os cubinhos e tente de novo!',
-      acerto: q => ['Isso! É ' + q.certa + ': ' + R().decompor(q.certa) + '! ⭐', 'Isso! ' + q.certa + ' tem ' + R().decompor(q.certa) + '!']
+      acerto: q => [LB.elogio() + ' É ' + q.certa + ': ' + R().decompor(q.certa) + '! ⭐', LB.elogio() + ' ' + q.certa + ' tem ' + R().decompor(q.certa) + '!']
     }
   });
 
@@ -38,7 +38,7 @@ LB.usarDourado = function (ctx) {
     const alvo = r.atual.value.numero;
     if (totalDourado.value === alvo) {
       const como = R().decompor(alvo);
-      return r.acertou('Muito bem! ' + alvo + ' é ' + como + '! ⭐', 'Muito bem! ' + alvo + ' é ' + como + '!');
+      return r.acertou(LB.elogio() + ' ' + alvo + ' é ' + como + '! ⭐', LB.elogio() + ' ' + alvo + ' é ' + como + '!');
     }
     r.errou('Você montou ' + totalDourado.value + '. ' + R().dica(mesa.value, alvo));
   }

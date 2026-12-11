@@ -20,7 +20,7 @@ LB.usarAlbum = function (ctx) {
     if (f.colada) { ctx.ouvir(f.nome + '. Figurinha ganha!'); return; }
     ctx.ouvir(f.nome + '. ' + (f.nivel < f.maior
       ? 'Você está no nível ' + f.nivel + '. Chegue no nível ' + f.maior + '.'
-      : 'Você já está no último nível. Acerte 4 de 5 para ganhar.'));
+      : 'Você já está no último nível. Acerte ' + LB.nivel.SOBE_COM + ' de ' + LB.nivel.JANELA + ' para ganhar.'));
   }
 
   return {

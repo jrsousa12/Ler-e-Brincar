@@ -33,7 +33,7 @@ LB.usarSilabas = function (ctx) {
     const certa = r.atual.value.palavra;
     if (montada !== certa) return r.errou('Quase lá! Toque em uma sílaba para trocar e tentar de novo.');
     ctx.marcarConcluido(r.atual.value.id);
-    r.acertou('Muito bem! Você formou ' + certa + '! ⭐', 'Muito bem! ' + certa);
+    r.acertou(LB.elogio() + ' Você formou ' + certa + '! ⭐', LB.elogio() + ' ' + certa);
   }
 
   function encaixarSilaba(bloco) {

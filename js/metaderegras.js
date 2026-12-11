@@ -50,7 +50,7 @@ LB.metadeRegras = (function () {
     return { nivel, tipo: 'iguais', divisor: n, forma, figuras, explica, certa, opcoes: Object.keys(figuras),
       enunciado: 'Qual ' + coisa + ' foi repartida em ' + n + ' partes iguais?',
       fala: 'Qual ' + coisa + ' foi repartida em ' + n + ' partes iguais? Cada um ganha ' + PARTES[n].nome + '.',
-      final: 'Isso! ' + n + ' partes iguais: cada parte é ' + PARTES[n].nome + '.' };
+      final: n + ' partes iguais: cada parte é ' + PARTES[n].nome + '.' };
   }
 
   // Repartir objetos: a metade de 8 é 4.
@@ -62,7 +62,7 @@ LB.metadeRegras = (function () {
     return { nivel, tipo: 'dividir', divisor: n, total, cada, emoji, nome, certa: cada, opcoes,
       enunciado: 'Repartir ' + total + ' ' + nome + ' entre ' + PARTES[n].amigos + '. Quantos cada um ganha?',
       fala: 'Vamos repartir ' + total + ' ' + nome + ' entre ' + PARTES[n].amigos + ', em partes iguais. Quantos cada um ganha?',
-      final: 'Isso! ' + PARTES[n].parte.replace(/^a/, 'A') + ' de ' + total + ' é ' + cada + '.' };
+      final: PARTES[n].parte.replace(/^a/, 'A') + ' de ' + total + ' é ' + cada + '.' };
   }
 
   // Que parte está pintada? (as opções são os nomes das partes que o nível já conhece)
@@ -72,7 +72,7 @@ LB.metadeRegras = (function () {
     return { nivel, tipo: 'parte', divisor: n, forma, figura: figura(forma, iguais(n), sorte(0, n - 1)), certa: PARTES[n].nome, opcoes,
       enunciado: 'Que parte está pintada?',
       fala: 'A ' + (forma === 'pizza' ? 'pizza' : 'barra de chocolate') + ' foi repartida em partes iguais. Que parte está pintada?',
-      final: 'Isso! Repartida em ' + n + ' partes iguais, cada parte é ' + PARTES[n].nome + '.' };
+      final: 'Repartida em ' + n + ' partes iguais, cada parte é ' + PARTES[n].nome + '.' };
   }
 
   const FAZER = { iguais: desafioIguais, dividir: desafioDividir, parte: desafioParte };

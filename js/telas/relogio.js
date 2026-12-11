@@ -7,7 +7,7 @@ LB.usarRelogio = function (ctx) {
     frase: d => d.fala,
     textos: {
       erro: (valor, d) => (d.modo === 'relogio' ? 'Esse relógio não é o certo.' : 'Não foi ' + valor + '.') + ' ' + d.dica + ' Tente outro!',
-      acerto: d => [d.explicacao + ' ⭐', 'Isso! ' + d.explicacao]
+      acerto: d => { const t = LB.elogio() + ' ' + d.explicacao; return [t + ' ⭐', t]; }
     }
   });
   return { ...r.exportar('Relogio'), desenharRelogio: LB.relogioDesenho, horaDoBotao: v => { const [h, m] = v.split(':'); return { h: +h, m: +m }; } };

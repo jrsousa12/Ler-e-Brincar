@@ -22,8 +22,8 @@ LB.usarMercado = function (ctx) {
     textos: {
       erro: valor => 'Não foi ' + reais(valor) + '. Pense de novo e tente outra!',
       acerto: (q, c, final) => final
-        ? ['Acertou! O troco é ' + reais(q.certa) + '! ⭐', 'Muito bem! O troco é ' + falado(q.certa) + '!']
-        : ['Isso! Tudo junto dá ' + reais(q.certa) + '.', 'Isso! Dá ' + falado(q.certa) + '.']
+        ? [LB.elogio() + ' O troco é ' + reais(q.certa) + '! ⭐', LB.elogio() + ' O troco é ' + falado(q.certa) + '!']
+        : [LB.elogio() + ' Tudo junto dá ' + reais(q.certa) + '.', LB.elogio() + ' Dá ' + falado(q.certa) + '.']
     }
   });
 
@@ -42,7 +42,7 @@ LB.usarMercado = function (ctx) {
   function conferirBandeja() {
     r.limpar();
     const soma = somaBandeja.value, total = compraMercado.value.total;
-    if (soma === total) r.acertou('Pagou certinho: ' + reais(total) + '! ⭐', 'Muito bem! Pagou certinho!');
+    if (soma === total) r.acertou('Pagou certinho: ' + reais(total) + '! ⭐', LB.elogio() + ' Pagou certinho!');
     else if (soma > total) r.errou('Passou! Você pôs ' + reais(soma) + '. Toque numa nota ou moeda da bandeja para tirar.');
   }
 

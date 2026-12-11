@@ -16,7 +16,7 @@ LB.usarDitado = function (ctx) {
   function conferir() {
     if (casas.value.some(c => c === null)) return;
     const palavra = r.atual.value.palavra;
-    if (casas.value.map(c => c.texto).join('') === palavra) return r.acertou('Muito bem! Você escreveu ' + palavra + '! ⭐', 'Muito bem! ' + palavra);
+    if (casas.value.map(c => c.texto).join('') === palavra) return r.acertou(LB.elogio() + ' Você escreveu ' + palavra + '! ⭐', LB.elogio() + ' ' + palavra);
     // Fica o que está certo; as letras erradas voltam para o teclado.
     casas.value = casas.value.map((c, i) => {
       if (c.texto === palavra[i]) return c;

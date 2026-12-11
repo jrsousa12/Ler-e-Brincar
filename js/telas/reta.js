@@ -8,7 +8,7 @@ LB.usarReta = function (ctx) {
     frase: d => d.fala,
     textos: {
       erro: (valor, d) => LB.retaRegras.dica(d, valor),
-      acerto: (q, d) => [d.final + ' ⭐', d.final]
+      acerto: (q, d) => { const t = LB.elogio() + ' ' + d.final; return [t + ' ⭐', t]; }
     }
   });
 
