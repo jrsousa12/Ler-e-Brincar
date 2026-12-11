@@ -18,7 +18,7 @@ const svg = n => '<svg viewBox="0 0 300 300">' + '<circle r="1"/>'.repeat(n) + '
 const arquivos = {
   historias: [1, 2].map(n => ({ id: 'historia-0' + n, emoji: '🐱', nivel: 1, perguntas: [p(['Sim', 'Não', 'Na cabeça do espantalho'], 2)] })),
   lp: [lp('lp-001', p(['a', 'b', 'c'], 0, 'Igual?')), lp('lp-002', p(['a', 'b', 'c'], 0, 'igual?  ')),
-       lp('lp-003', p(['a', 'b', 'c'], 0, 'x'.repeat(200)))],
+       lp('lp-003', p(['a', 'b', 'c'], 0, 'x'.repeat(400)))],
   mat: [mat('mat-001', 1, 'Quanto é 2 + 1?', [2, 3, 4], 3, '2 + 1 = 3.'),
         mat('mat-002', 2, 'Tinha 3 e ganhou 2.', [4, 5, 6], 5, '3 + 2 = 5.', { esquerda: '🍎🍎', operador: '+', direita: '🍎🍎' }),
         mat('mat-003', 2, 'Quanto é 5 − 2?', [-1, 3, 40], 3, 'Tire e conte.'),

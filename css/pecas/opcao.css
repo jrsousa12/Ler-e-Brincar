@@ -1,5 +1,7 @@
 /* Peça: opção de resposta (grande, redonda, afunda ao tocar), balão de resposta e apoio visual. */
 .enunciado{display:flex;gap:12px;align-items:flex-start;font-size:1.15em;margin:var(--space) 0}
+/* Texto longo (níveis 2 e 3): o botão de som fica em cima e o texto usa a largura toda, um pouco menor */
+.enunciado.longo{flex-direction:column;gap:8px;font-size:1.02em;line-height:1.5}
 .opcao{
   display:block;width:100%;text-align:left;
   background:var(--cor-card);color:var(--cor-texto);

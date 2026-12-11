@@ -19,7 +19,7 @@ LB.moldes.atividades = `
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="voltar('atividades')">← Voltar</button></teleport>
       <h2>{{ atividadeAtual.materia === 'matematica' ? '🧮' : '📝' }} {{ atividadeAtual.titulo }}</h2>
       <div class="card-meta" v-if="progressoRodada">{{ progressoRodada }}</div>
-      <div class="enunciado">
+      <div class="enunciado" :class="{ longo: atividadeAtual.enunciado.length > 160 }">
         <button class="btn-ouvir redondo" @click="ouvir(textoPergunta(atividadeAtual))" aria-label="Ouvir a pergunta">🔊</button>
         <strong>{{ atividadeAtual.enunciado }}</strong>
       </div>

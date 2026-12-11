@@ -26,6 +26,7 @@ ok(Object.keys(contar('mat.js')).length === 17, 'Matemática deveria ter 17 cart
 
 // A tela mostra o progresso da rodada e a contagem de feitas (não "x de 289").
 const molde = fs.readFileSync(path.join(raiz, 'js', 'moldes', 'atividades.js'), 'utf8');
+ok(molde.includes('longo: atividadeAtual.enunciado.length'), 'molde: enunciado longo usa a largura toda');
 ok(molde.includes('progressoRodada'), 'molde deve mostrar "Pergunta X de 10"');
 ok(!molde.includes('{{ g.feitos }} de'), 'molde não deve mostrar "x de N" nos cartões');
 

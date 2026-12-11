@@ -30,7 +30,7 @@ function confereQuestao(id, q, eMat, nivel) {
     if (certa.length >= maior * L.certa_mais_longa_fator && certa.length - maior >= L.certa_mais_longa_letras)
       avisa(id, 'certa_mais_longa', `"${certa}" (${certa.length}) × outras até ${maior} letras`);
   }
-  const lim = nivel === 1 ? L.enunciado_nivel1 : L.enunciado;
+  const lim = nivel === 1 ? L.enunciado_nivel1 : nivel === 2 ? (L.enunciado_nivel2 || L.enunciado) : nivel >= 3 ? (L.enunciado_nivel3 || L.enunciado) : L.enunciado;
   if ((q.enunciado || '').length > lim) avisa(id, 'texto_longo', `enunciado com ${q.enunciado.length} letras (até ${lim})`);
   if ((q.explicacao || '').length > L.explicacao) avisa(id, 'texto_longo', `explicação com ${q.explicacao.length} letras (até ${L.explicacao})`);
   if (!eMat) return;

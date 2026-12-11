@@ -383,7 +383,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_album.js` | 72 | Teste guardado: Álbum de figurinhas (Fase 14, etapa 11). Regras em js/album.js, tela js/telas/album.js. |
 | `testes/t_ampliar.js` | 142 | Teste guardado: motor de ampliação dos temas em rodadas (build/ampliar.js + build/ampliar-dados.js). |
 | `testes/t_app.js` | 191 | Teste guardado: abre o app no navegador (Playwright) e confere as telas principais. |
-| `testes/t_atividades.js` | 38 | Teste guardado: Questões e Contas por habilidade (js/telas/atividades.js), sem navegador. |
+| `testes/t_atividades.js` | 39 | Teste guardado: Questões e Contas por habilidade (js/telas/atividades.js), sem navegador. |
 | `testes/t_avisoerro.js` | 40 | Teste guardado: aviso de erro com "Recomeçar" (js/avisoerro.js), no navegador. |
 | `testes/t_backup.js` | 46 | Teste guardado: cópia de segurança do progresso (js/backup.js). |
 | `testes/t_banco.js` | 23 | Teste guardado: pedido de guarda permanente dos dados (js/banco.js, pedirGuarda). |

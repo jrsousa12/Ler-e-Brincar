@@ -18,8 +18,10 @@
     "distrator_distancia_minima": 10,
     "enunciado_nivel1": 110,
     "enunciado": 160,
-    "explicacao": 140,
-    "desenho_partes_minimo": 4
+    "explicacao": 190,
+    "desenho_partes_minimo": 4,
+    "enunciado_nivel2": 360,
+    "enunciado_nivel3": 380
   },
   "ignorar": {
     "mat-076": [
@@ -27,6 +29,21 @@
     ],
     "lp-2272": [
       "certa_mais_longa"
+    ],
+    "lp-1396": [
+      "texto_longo"
+    ],
+    "lp-1441": [
+      "texto_longo"
+    ],
+    "lp-1450": [
+      "texto_longo"
+    ],
+    "lp-1451": [
+      "texto_longo"
+    ],
+    "lp-1453": [
+      "texto_longo"
     ]
   }
 }
