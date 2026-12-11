@@ -39,16 +39,33 @@ function confereQuestao(id, q, eMat, nivel) {
     if (+x < 0) avisa(id, 'opcao_negativa', String(x));
     else if (Math.abs(+x - r) > Math.max(L.distrator_distancia_minima, r) && !tipicos.includes(+x)) avisa(id, 'distrator_facil', `${x} (certa ${r})`);
   });
-  const escapada = certa.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  if (!new RegExp('(^|\\D)' + escapada + '(\\D|$)').test(q.explicacao || ''))
-    avisa(id, 'explicacao_sem_resposta', `certa ${certa}`);
+  if (!explicacaoTemResposta(q.explicacao || '', certa)) avisa(id, 'explicacao_sem_resposta', `certa ${certa}`);
+}
+
+// A explicação "mostra a resposta" se tiver o texto da certa sem contar maiúsculas, acentos nem artigo (o/a/um/uma),
+// ou, quando a certa tem número ("Dia 17"), se tiver esse número solto.
+const limpa = t => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, ' ').trim();
+function explicacaoTemResposta(explicacao, certa) {
+  const e = limpa(explicacao), c = limpa(certa).replace(/^(o|a|os|as|um|uma) /, '');
+  // sobra: até 2 letras no fim da palavra de texto (plural e feminino: pirâmide/pirâmides, quadrada/quadradas, circular/circulares)
+  const solto = (t, sobra = '') => new RegExp('(^|[^a-z0-9])' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + sobra + '([^a-z0-9]|$)').test(e);
+  if (solto(c) || (c.length >= 4 && !/\d/.test(c) && solto(c, '[a-z]{0,2}'))) return true;
+  const numeros = c.match(/\d+([.,]\d+)?/g);
+  return !!numeros && numeros.every(n => solto(n));
 }
 
 function confereFiguras(a) {
   const v = a.apoioVisual;
-  if (!v) { if (a.nivel === 1) avisa(a.id, 'falta_figura', a.enunciado); return; }
+  if (!v) {
+    // Apoio visual também é a `figura` do item ou emoji nas próprias opções (ex.: "⚽ Bola de futebol")
+    const emojiNasOpcoes = (a.opcoes || []).some(o => /\p{Extended_Pictographic}/u.test(String(o)));
+    if (a.nivel === 1 && !a.figura && !emojiNasOpcoes) avisa(a.id, 'falta_figura', a.enunciado);
+    return;
+  }
   if (!['+', '−'].includes(v.operador)) return; // grupos (×2) e repartir: contagem é outra
-  const nums = (a.enunciado.match(/\d+/g) || []).map(Number);
+  let nums = (a.enunciado.match(/\d+/g) || []).map(Number);
+  // Troco: a figura da esquerda mostra o valor PAGO (o maior) e a direita o preço, mesmo que o enunciado diga o preço primeiro.
+  if (/troco/i.test(a.enunciado) && nums.length === 2) nums = [Math.max(...nums), Math.min(...nums)];
   [['esquerda', 0], ['direita', 1]].forEach(([lado, k]) => {
     const t = String(v[lado] || '');
     const n = /\d/.test(t) ? 0 : contaFiguras(t); // "✏️×12" já diz o número
@@ -69,8 +86,10 @@ for (const h of LB.historias) {
   repetido('emoji_repetido', 'história ' + h.emoji, h.id);
   h.perguntas.forEach((p, j) => confereQuestao(h.id + '#' + (j + 1), p, false, h.nivel));
 }
-for (const a of LB.lp) { repetido('enunciado_repetido', normal(a.enunciado), a.id); confereQuestao(a.id, a, false, a.nivel); }
-for (const a of LB.mat) { repetido('enunciado_repetido', normal(a.enunciado) + ' ' + JSON.stringify(a.apoioVisual || ''), a.id); confereQuestao(a.id, a, true, a.nivel); confereFiguras(a); }
+// Repetida = mesma pergunta E mesma resposta certa (o molde "qual palavra está escrita certo?" com palavras diferentes é normal)
+const certaDe = a => { const i = indiceCorreto(a); return i < 0 ? '' : normal((a.opcoes || [])[i]); };
+for (const a of LB.lp) { repetido('enunciado_repetido', normal(a.enunciado) + ' → ' + certaDe(a), a.id); confereQuestao(a.id, a, false, a.nivel); }
+for (const a of LB.mat) { repetido('enunciado_repetido', normal(a.enunciado) + ' ' + JSON.stringify(a.apoioVisual || '') + ' → ' + certaDe(a), a.id); confereQuestao(a.id, a, true, a.nivel); confereFiguras(a); }
 for (const c of LB.colorir) {
   repetido('emoji_repetido', 'colorir ' + c.emoji, c.id);
   const partes = (c.svg.match(/<(path|circle|ellipse|rect|polygon)\b/g) || []).length;

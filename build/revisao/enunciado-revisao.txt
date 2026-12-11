@@ -1,17 +1,1277 @@
 # Folha dos enunciados longos (build/ajustar-enunciado.js). Encurte o texto= de cada item com outras palavras,
 # mantendo a pista da certa e as palavras das opções. Depois: node build/ajustar-enunciado.js --aplicar build/revisao/enunciado-revisao.txt
 
-# lp-415 · nível 3 · enunciado com 177 letras (até 160) · texto até 96 letras com esta pergunta
-# opções: Escondeu o pacote rasgado atrás do balcão. | *Avisou Seu Antônio sobre o pacote rasgado. | Comprou todos os pacotes sem olhar a embalagem.
-# explicação: O texto diz que Rafael percebeu o pacote rasgado e avisou Seu Antônio.
-lp-415 | texto=Rafael viu um pacote de pão rasgado e avisou Seu Antônio. | pergunta=Qual pista mostra a atitude de Rafael?
+# lp-474 · nível 2 · enunciado com 225 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: *O movimento da feira de sábado. | As mangas docinhas de Dona Sônia. | A feira de sábado sem barracas.
+# explicação: O texto apresenta a feira de sábado na rua e mostra o que acontece nela. As mangas são apenas um detalhe.
+lp-474 | texto=A feira de sábado enche a rua de cor e cheiro bom. Dona Sônia escolhe mangas bem docinhas. As barracas vendem frutas, verduras e peixe fresco. As pessoas conversam enquanto passam. | pergunta=Qual é o assunto principal do texto?
 
-# lp-416 · nível 3 · enunciado com 203 letras (até 160) · texto até 79 letras com esta pergunta
-# opções: Porque não havia espaço nenhum no pátio. | Porque ia chover na hora do recreio. | *Porque o pátio estava quente e lá havia sombra.
-# explicação: O pátio estava quente com o sol forte, e embaixo das mangueiras havia sombra.
-lp-416 | texto=O sol deixou o pátio quente. O grupo foi para as mangueiras, onde havia sombra. | pergunta=Qual pista mostra por que o grupo escolheu as mangueiras?
+# lp-476 · nível 2 · enunciado com 208 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: A merenda da escola nova. | As pazinhas guardadas. | *A horta cuidada pelos alunos.
+# explicação: O texto gira em torno da horta da escola e do trabalho dos alunos nela. A merenda é só um resultado citado no fim.
+lp-476 | texto=A horta da escola ganhou mudas de alface e coentro. Os alunos cavaram a terra com pazinhas. Regar de manhã mantém as folhas frescas. Logo haverá salada na merenda. | pergunta=Qual é o melhor título para o texto?
 
-# lp-417 · nível 3 · enunciado com 172 letras (até 160) · texto até 93 letras com esta pergunta
-# opções: Ficou no escuro, sem fazer nada na sala. | *Abriu as janelas e leu histórias com a irmã. | Saiu correndo pela rua sem avisar ninguém.
-# explicação: Sofia abriu as janelas para aproveitar a claridade e leu histórias com a irmã.
-lp-417 | texto=Acabou a luz da casa. Sofia abriu as janelas e chamou a irmã para ler histórias. | pergunta=Qual pista mostra o que Sofia fez sem luz?
+# lp-477 · nível 2 · enunciado com 204 letras (até 160) · texto até 124 letras com esta pergunta
+# opções: *A chuva da tarde e seus efeitos. | As botas de borracha de Lucas. | O sol forte durante toda a tarde.
+# explicação: O texto começa falando da chuva da tarde e mostra como ela refrescou o bairro. As botas são apenas um detalhe.
+lp-477 | texto=A chuva da tarde refrescou o bairro inteiro. As folhas das árvores ficaram brilhantes. Lucas brincou de pular poças com botas de borracha. O calor forte deu uma trégua. | pergunta=Qual é o assunto principal?
+
+# lp-478 · nível 2 · enunciado com 211 letras (até 160) · texto até 131 letras com esta pergunta
+# opções: O poste perto do pátio da escola. | *A brincadeira de esconde-esconde. | A turma jogando queimada.
+# explicação: O texto explica como funciona a brincadeira de esconde-esconde. O poste é só um detalhe do jogo, e não é queimada.
+lp-478 | texto=Brincar de esconde-esconde reúne a turma no recreio. Quem conta fica de olhos fechados perto do poste. Os amigos procuram um canto bem escondido. Todos dão risada quando são achados. | pergunta=Do que o texto fala?
+
+# lp-479 · nível 2 · enunciado com 235 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: As mesas de estudo da sala. | Os livros esquecidos. | *A biblioteca e seus livros.
+# explicação: O texto apresenta a biblioteca do bairro, seus livros e como funciona. As mesas são apenas parte do espaço.
+lp-479 | texto=A biblioteca do bairro tem muitos livros infantis. As estantes ficam separadas por assuntos. Crianças podem ler nas mesas ou levar para casa. A bibliotecária ajuda a escolher boas histórias. | pergunta=Qual é o melhor título para o texto?
+
+# lp-480 · nível 2 · enunciado com 221 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: *Como economizar água no dia a dia. | A água da chuva no quintal. | Desperdiçar água sem pensar.
+# explicação: O texto fala sobre economizar água e mostra formas simples de fazer isso. A água da chuva é só um exemplo.
+lp-480 | texto=Economizar água ajuda o planeta e evita desperdício. Fechar a torneira ao ensaboar as mãos é simples. Reaproveitar a água da chuva ajuda na limpeza. Cada atitude faz diferença. | pergunta=Qual é o assunto principal do texto?
+
+# lp-482 · nível 2 · enunciado com 213 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: O biscoito de cachorro. | A voz de Clara na sala. | *Bob aprendendo comandos.
+# explicação: O texto mostra Bob aprendendo a sentar e treinando. O biscoito é apenas um agrado do treino.
+lp-482 | texto=O cachorro Bob aprendeu a sentar quando ganha carinho. Ele presta atenção na voz de Clara. Quando acerta, recebe um biscoito pequeno. Bob adora treinar no fim da tarde. | pergunta=Qual é o melhor título para o texto?
+
+# lp-483 · nível 2 · enunciado com 206 letras (até 160) · texto até 124 letras com esta pergunta
+# opções: *A importância do café da manhã. | As frutas da fruteira da casa. | Pular o café da manhã todo dia.
+# explicação: O texto explica por que o café da manhã é importante para o dia. As frutas são apenas um detalhe dos alimentos.
+lp-483 | texto=O café da manhã dá energia para começar bem o dia. Pão, fruta e leite matam a fome logo cedo. Quem toma café da manhã fica mais atento na aula. É uma refeição importante. | pergunta=Qual é o assunto principal?
+
+# lp-484 · nível 2 · enunciado com 211 letras (até 160) · texto até 131 letras com esta pergunta
+# opções: A sombra da mangueira. | *A roda de leitura da turma. | A prova de matemática.
+# explicação: O texto fala sobre a roda de leitura feita pela turma. A mangueira é apenas o local onde sentaram.
+lp-484 | texto=A roda de leitura da turma aconteceu na sombra da mangueira. Cada aluno trouxe um conto curto. Todos ouviram com atenção e comentaram as ideias. Foi um momento tranquilo e divertido. | pergunta=Do que o texto fala?
+
+# lp-485 · nível 2 · enunciado com 222 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: O adubo para o jardim novo. | A cidade cheia de lixo. | *Separar o lixo para reciclar.
+# explicação: O texto trata da separação do lixo e da reciclagem. O adubo é apenas um detalhe sobre o lixo orgânico.
+lp-485 | texto=Separar o lixo ajuda na reciclagem e limpa a cidade. Papel, vidro e plástico vão para lugares certos. O lixo orgânico pode virar adubo. A coleta seletiva facilita esse trabalho. | pergunta=Qual é o melhor título para o texto?
+
+# lp-486 · nível 2 · enunciado com 216 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: *O ensaio da peça de teatro. | O cenário de papelão pintado. | O cancelamento da peça.
+# explicação: O texto fala do ensaio da peça de teatro pela turma. O cenário é só um detalhe da preparação.
+lp-486 | texto=O ensaio da peça de teatro deixou a turma animada. Os atores treinavam as falas com expressão. O cenário de papelão ficou bem colorido. No fim, todos aplaudiram o esforço. | pergunta=Qual é o assunto principal do texto?
+
+# lp-488 · nível 2 · enunciado com 225 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: Os passeios no parque da cidade. | Os animais abandonados na rua. | *Cuidar bem dos animais de estimação.
+# explicação: O texto mostra o que é preciso para cuidar bem dos animais de estimação. Os passeios são apenas parte desse cuidado.
+lp-488 | texto=O cuidado com os animais de estimação exige carinho e atenção. Eles precisam de água limpa, comida e vacinas. Passeios também fazem bem para a saúde. Um lar acolhedor traz alegria. | pergunta=Qual é o melhor título para o texto?
+
+# lp-489 · nível 2 · enunciado com 224 letras (até 160) · texto até 124 letras com esta pergunta
+# opções: *A festa junina da escola. | As bandeirinhas coloridas. | A festa junina sem música.
+# explicação: O texto fala da festa junina da escola e da participação de todos. As bandeirinhas são apenas um detalhe da decoração.
+lp-489 | texto=A festa junina da escola teve música, dança e comidas típicas. As bandeirinhas enfeitavam o pátio inteiro. Canjica e bolo de milho fizeram sucesso. Famílias inteiras participaram da noite. | pergunta=Qual é o assunto principal?
+
+# lp-490 · nível 2 · enunciado com 206 letras (até 160) · texto até 131 letras com esta pergunta
+# opções: O quarto escuro e calmo. | *A importância de dormir bem. | Dormir pouco para jogar mais.
+# explicação: O texto explica como dormir bem faz bem para o corpo e para o dia seguinte. O quarto escuro é só um detalhe.
+lp-490 | texto=Dormir bem ajuda o corpo a descansar e crescer com saúde. Um quarto escuro e silencioso facilita o sono. Evitar telas antes de deitar ajuda a relaxar. De manhã, o humor melhora. | pergunta=Do que o texto fala?
+
+# lp-491 · nível 2 · enunciado com 227 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: As peças coloridas na caixa. | A briga por causa do jogo. | *O jogo de tabuleiro com amigos.
+# explicação: O texto fala do jogo de tabuleiro entre amigos e do que ele ensina. As peças são apenas um detalhe do jogo.
+lp-491 | texto=O jogo de tabuleiro ensinou a esperar a vez e respeitar regras. Quatro amigos jogavam concentrados na mesa. As peças coloridas avançavam devagar. Cada partida trazia novas surpresas. | pergunta=Qual é o melhor título para o texto?
+
+# lp-492 · nível 2 · enunciado com 215 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: *Os benefícios de plantar árvores. | Os ninhos nos galhos altos. | Cortar todas as árvores da rua.
+# explicação: O texto destaca os benefícios de plantar e cuidar das árvores. Os ninhos são apenas um detalhe.
+lp-492 | texto=Plantar árvores deixa o ar mais fresco e dá sombra. As raízes ajudam a segurar a terra. Pássaros costumam fazer ninho nos galhos. Cuidar das árvores é cuidar do ambiente. | pergunta=Qual é o assunto principal do texto?
+
+# lp-493 · nível 2 · enunciado com 207 letras (até 160) · texto até 131 letras com esta pergunta
+# opções: As araras no viveiro grande. | *O passeio da turma ao zoológico. | O passeio ao aquário da cidade.
+# explicação: O texto conta sobre o passeio da turma ao zoológico. As araras são apenas um dos animais citados.
+lp-493 | texto=O passeio ao zoológico encantou as crianças do 3º ano. Elas observaram macacos, araras e jacarés. O guia contou curiosidades sobre cada bicho. Todos voltaram cheios de histórias. | pergunta=Do que o texto fala?
+
+# lp-929 · nível 2 · enunciado com 224 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: Um pão de queijo com milho. | *Um bolo de cenoura com chocolate. | Uma torta de maçã com canela.
+# explicação: Cascas de cenoura, chocolate e forno quente indicam um bolo de cenoura com chocolate.
+lp-929 | texto=Ana entrou na cozinha e sentiu um cheiro gostoso vindo do forno. Em cima da pia havia cascas de cenoura e uma forma suja de chocolate. Logo mamãe abriu o forno com luvas térmicas. | pergunta=O que mamãe estava assando no forno?
+
+# lp-931 · nível 2 · enunciado com 224 letras (até 160) · texto até 106 letras com esta pergunta
+# opções: *Os pintinhos da galinha. | Os gatos do vizinho. | Cinco bolas de tênis.
+# explicação: Bolinhas amarelas que piam e seguem a galinha são os pintinhos dela.
+lp-931 | texto=A galinha Carijó ciscava o chão do quintal seguida por cinco bolinhas amarelas que piavam sem parar. Sempre que um gato passava perto, ela abria as asas para protegê-los. | pergunta=Quem são as cinco bolinhas amarelas do texto?
+
+# lp-939 · nível 2 · enunciado com 301 letras (até 160) · texto até 94 letras com esta pergunta
+# opções: *Porque Bia estava usando proteção. | Porque Bia guardou os patins novos. | Porque a rua estava cheia de carros.
+# explicação: Juntando as pistas, Bia ia andar de patins pela primeira vez, mas estava protegida com capacete e joelheiras.
+lp-939 | texto=Bia ganhou um par de patins novos no domingo. Na segunda-feira de manhã, ela quis testar os patins na calçada da rua. Antes de sair, colocou capacete, joelheiras e cotoveleiras. Sua mãe ficou olhando da janela com um sorriso tranquilo. | pergunta=Por que a mãe de Bia ficou tranquila olhando pela janela?
+
+# lp-940 · nível 2 · enunciado com 272 letras (até 160) · texto até 95 letras com esta pergunta
+# opções: Porque ele tinha medo de coleira. | *Porque percebeu que não iria passear. | Porque o sol estava muito forte.
+# explicação: Como chovia e a coleira foi guardada, Bob entendeu que não haveria passeio na praça.
+lp-940 | texto=O cachorro Bob adorava passear na praça todo fim de tarde. Hoje, porém, a chuva caiu sem parar desde o almoço. Quando papai pegou a coleira para guardar no armário, Bob abaixou as orelhas e deitou no tapete. | pergunta=Por que Bob ficou triste quando papai guardou a coleira?
+
+# lp-941 · nível 2 · enunciado com 271 letras (até 160) · texto até 112 letras com esta pergunta
+# opções: Apenas bananas amassadas. | Um bolo assado de banana. | *Uma salada de frutas com mel.
+# explicação: Picar várias frutas juntas em uma tigela e colocar mel forma uma salada de frutas.
+lp-941 | texto=Na feira, dona Rosa escolheu seis bananas bem amarelas e macias. Depois, pediu ao feirante duas laranjas bem doces. Em casa, ela descascou as frutas, picou tudo em uma tigela e jogou mel por cima para o lanche das crianças. | pergunta=O que dona Rosa preparou para o lanche?
+
+# lp-942 · nível 2 · enunciado com 277 letras (até 160) · texto até 108 letras com esta pergunta
+# opções: *O lanche do recreio. | O caderno de tarefas. | Todos os seus brinquedos.
+# explicação: Abrir a mochila no recreio, achar só cadernos e estojo e ficar com fome mostra que ele esqueceu o lanche.
+lp-942 | texto=Pedro acordou atrasado para a escola e vestiu o uniforme às pressas. Saiu correndo de casa sem olhar dentro da mochila. Na hora do recreio, abriu o zíper e viu que só havia cadernos e o estojo, ficando com a barriga roncando. | pergunta=O que Pedro esqueceu de colocar na mochila?
+
+# lp-943 · nível 2 · enunciado com 248 letras (até 160) · texto até 106 letras com esta pergunta
+# opções: O próprio Léo escondido. | *Um passarinho do jardim. | O cachorro da vizinha.
+# explicação: Juntando o sumiço das goiabas no alto com a cena do passarinho bicando a fruta, descobrimos quem as comia.
+lp-943 | texto=No jardim da vovó havia um pé de goiaba carregado. Todo dia sumia uma goiaba madura bem no alto dos galhos. Certa manhã, Léo viu um passarinho bicando uma fruta lá em cima e depois voando feliz. | pergunta=Quem estava pegando as goiabas maduras do pé?
+
+# lp-996 · nível 2 · enunciado com 202 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: A toalha quadriculada da mesa | Como fazer suco de laranja | *O lanche coletivo da turma
+# explicação: O texto conta como foi o lanche coletivo; a toalha quadriculada é um detalhe da cena.
+lp-996 | texto=O lanche coletivo animou a tarde da turma. Cada aluno trouxe uma fruta ou um suco natural para dividir. A professora arrumou uma toalha quadriculada na mesa. | pergunta=Qual é o melhor título para o texto?
+
+# lp-997 · nível 2 · enunciado com 210 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: *Como são os golfinhos. | O som dos assobios no mar. | A vida dos tubarões brancos.
+# explicação: O texto descreve características dos golfinhos; os assobios são apenas um detalhe.
+lp-997 | texto=Os golfinhos são animais marinhos muito inteligentes. Eles vivem em grupos e se comunicam por meio de assobios. Esses mamíferos também gostam de saltar fora da água. | pergunta=Qual é o assunto principal do texto?
+
+# lp-999 · nível 2 · enunciado com 202 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: O som forte do apito do trem | As cachoeiras geladas | *O passeio de trem pela serra
+# explicação: Todo o texto descreve o passeio de trem; o apito e as cachoeiras são detalhes.
+lp-999 | texto=O passeio de trem pela serra encantou os viajantes. Pela janela era possível ver cachoeiras e árvores altas. O apito da locomotiva ecoava entre as montanhas. | pergunta=Qual é o melhor título para o texto?
+
+# lp-1000 · nível 2 · enunciado com 204 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: *A aula de pintura dos alunos. | Como lavar pincéis largos. | A aula de música da escola.
+# explicação: O texto fala sobre a aula de pintura; os pincéis largos são um detalhe do material usado.
+lp-1000 | texto=A aula de pintura deixou o ateliê cheio de cores. Os alunos usaram pincéis largos e tinta guache no papel. Ao final, penduraram os quadros no varal para secar. | pergunta=Qual é o assunto principal do texto?
+
+# lp-1002 · nível 2 · enunciado com 220 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: Brincando com ímãs em casa | O esqueleto da entrada | *A visita ao museu de ciências
+# explicação: O texto conta como foi a visita ao museu; o esqueleto é um detalhe da exposição.
+lp-1002 | texto=A visita ao museu de ciências despertou a curiosidade da turma. Havia um esqueleto gigante logo na entrada do salão. As crianças também testaram experimentos com ímãs e luzes. | pergunta=Qual é o melhor título para o texto?
+
+# lp-1003 · nível 2 · enunciado com 212 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: *O trabalho importante das abelhas. | O sabor doce do mel na colmeia. | Como plantar flores no jardim.
+# explicação: O texto explica o papel das abelhas na natureza; o mel é um detalhe desse trabalho.
+lp-1003 | texto=As abelhas têm um papel essencial na natureza. Elas voam de flor em flor levando o pólen que ajuda a formar frutos. Dentro da colmeia, também produzem um mel saboroso. | pergunta=Qual é o assunto principal do texto?
+
+# lp-1005 · nível 2 · enunciado com 217 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: Como escolher um estojo novo | O uniforme limpo e separado | *Organizar o material antes de dormir
+# explicação: O texto fala sobre preparar tudo na noite anterior; o uniforme é apenas um detalhe.
+lp-1005 | texto=Preparar a mochila na noite anterior evita atrasos pela manhã. É bom conferir se o estojo e os cadernos estão lá dentro. Deixar o uniforme separado também facilita a saída. | pergunta=Qual é o melhor título para o texto?
+
+# lp-1006 · nível 2 · enunciado com 221 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: *O campeonato de xadrez da escola. | As mesas do refeitório da escola. | O lanche servido no refeitório.
+# explicação: O assunto é o campeonato de xadrez; o refeitório é apenas o lugar onde ocorreu.
+lp-1006 | texto=O campeonato de xadrez da escola teve partidas bem disputadas. Os tabuleiros ficaram arrumados nas mesas do refeitório. Os jogadores pensavam bastante antes de mover cada peça. | pergunta=Qual é o assunto principal do texto?
+
+# lp-1008 · nível 2 · enunciado com 223 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: O vulcão de espuma colorida | Uma feira de roupas usadas | *Os trabalhos da feira de ciências
+# explicação: O texto apresenta a feira de ciências; o vulcão e o filtro são exemplos de trabalhos.
+lp-1008 | texto=A feira de ciências apresentou trabalhos criativos dos alunos. Um grupo montou um vulcão que soltava espuma colorida. Outro grupo mostrou como funciona um filtro de água caseiro. | pergunta=Qual é o melhor título para o texto?
+
+# lp-1009 · nível 2 · enunciado com 225 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: *As características dos camaleões. | Os olhos que giram para os lados. | As árvores altas da floresta.
+# explicação: O texto fala sobre os camaleões; os olhos são apenas um detalhe citado no final.
+lp-1009 | texto=Os camaleões são lagartos conhecidos por mudar de cor. Essa habilidade ajuda o animal a se esconder entre folhas e galhos. Eles também têm olhos que se mexem para lados diferentes. | pergunta=Qual é o assunto principal do texto?
+
+# lp-1010 · nível 2 · enunciado com 208 letras (até 160) · texto até 131 letras com esta pergunta
+# opções: Da manta xadrez que ficou à sombra. | *De um piquenique no jardim botânico. | De uma viagem longa de avião.
+# explicação: O assunto é o piquenique; a manta e os alimentos são detalhes do passeio.
+lp-1010 | texto=O piquenique no jardim botânico foi um passeio muito alegre. A família estendeu uma manta xadrez na sombra de uma árvore. Eles comeram sanduíches naturais, uvas e bolo de cenoura. | pergunta=Do que o texto fala?
+
+# lp-1011 · nível 2 · enunciado com 229 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: Apertar as cordas com firmeza | Como cantar músicas rápidas | *O aprendizado do violão
+# explicação: O texto trata do aprendizado do violão; apertar as cordas é um detalhe do treino.
+lp-1011 | texto=Aprender a tocar violão exige treino e paciência no começo. Os dedos precisam se acostumar a apertar as cordas com firmeza. Com o tempo, o músico consegue tocar suas músicas favoritas. | pergunta=Qual é o melhor título para o texto?
+
+# lp-1012 · nível 2 · enunciado com 223 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: *O aquário da sala de espera. | As bolhas de ar na superfície. | Como pescar peixes no rio.
+# explicação: O texto descreve o aquário; as bolhas de ar são apenas um detalhe dentro dele.
+lp-1012 | texto=O aquário da sala de espera chamava a atenção de todos. Peixinhos laranjas e azuis nadavam entre pedrinhas brancas. Uma pequena bomba fazia bolhas de ar subirem até a superfície. | pergunta=Qual é o assunto principal do texto?
+
+# lp-1013 · nível 2 · enunciado com 213 letras (até 160) · texto até 131 letras com esta pergunta
+# opções: Das caixas com roupas que foram doadas. | *Da arrecadação da campanha do agasalho. | Do calor forte que faz no verão.
+# explicação: O tema central é a campanha do agasalho; meias e caixas são detalhes da ação.
+lp-1013 | texto=A campanha do agasalho arrecadou muitas roupas neste inverno. Os moradores doaram casacos, meias e cobertores em bom estado. Tudo foi separado em caixas para ajudar famílias da cidade. | pergunta=Do que o texto fala?
+
+# lp-1014 · nível 2 · enunciado com 208 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: Os campos vistos do alto | O vento forte que vem da noite | *O passeio nos balões coloridos
+# explicação: O texto fala sobre os balões voando; ver os campos é um detalhe do passeio.
+lp-1014 | texto=O voo dos balões coloridos enfeitou o céu da manhã. O ar quente dentro do tecido faz o balão subir devagar. Lá do alto, os passageiros veem os campos bem pequenos. | pergunta=Qual é o melhor título para o texto?
+
+# lp-1015 · nível 2 · enunciado com 234 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: *Como cuidar bem dos livros. | Usar um marcador de papel. | Como escrever histórias infantis.
+# explicação: O tema principal é o cuidado com os livros; o marcador é uma das formas de cuidar.
+lp-1015 | texto=Cuidar dos livros da biblioteca é dever de todos os leitores. Não se deve dobrar as pontas das páginas nem riscar as figuras. Usar um marcador de papel ajuda a guardar onde a leitura parou. | pergunta=Qual é o assunto principal do texto?
+
+# lp-1016 · nível 2 · enunciado com 211 letras (até 160) · texto até 131 letras com esta pergunta
+# opções: De barcos e tsurus feitos de papel. | *De uma oficina de dobraduras de papel. | De pintura com tinta em tela branca.
+# explicação: O assunto é a oficina de origami; barcos e tsurus são exemplos do que foi dobrado.
+lp-1016 | texto=A oficina de origami ensinou as crianças a fazer dobraduras. Com folhas quadradas de papel colorido, elas criaram barcos e tsurus. Todos levaram suas criações para enfeitar o quarto. | pergunta=Do que o texto fala?
+
+# lp-1017 · nível 2 · enunciado com 209 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: O canto alto do galo | A noite escura na cidade | *O amanhecer na fazenda
+# explicação: O texto mostra o começo do dia na fazenda; o galo e o café são momentos dessa manhã.
+lp-1017 | texto=O amanhecer na fazenda começa bem cedo com o canto do galo. Os trabalhadores tiram o leite fresco das vacas no curral. Depois, todos tomam café da manhã na varanda. | pergunta=Qual é o melhor título para o texto?
+
+# lp-1018 · nível 2 · enunciado com 237 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: *A vida das tartarugas marinhas. | Os ovos botados na areia. | Os peixes coloridos dos recifes.
+# explicação: O texto fala sobre as tartarugas marinhas; botar ovos na areia é um detalhe da vida delas.
+lp-1018 | texto=As tartarugas marinhas nadam por longas distâncias nos oceanos. Elas usam suas nadadeiras fortes para se mover com agilidade. Na época certa, as fêmeas voltam à praia para botar ovos na areia. | pergunta=Qual é o assunto principal do texto?
+
+# lp-1374 · nível 1 · enunciado com 208 letras (até 110) · texto até 62 letras com esta pergunta
+# opções: *Porque ele abriu para cantar. | Porque o vento soprou forte. | Porque ele voou muito alto.
+# explicação: O corvo abriu o bico para cantar e deixou o queijo cair.
+lp-1374 | texto=Na fábula, o corvo segurava um pedaço de queijo no bico. A raposa elogiou a voz dele e pediu uma canção. Quando o corvo abriu o bico para cantar, o queijo caiu. | pergunta=Por que o queijo caiu do bico do corvo?
+
+# lp-1375 · nível 1 · enunciado com 186 letras (até 110) · texto até 70 letras com esta pergunta
+# opções: Porque precisava limpar os dentes. | *Porque estava com dor de dente. | Porque queria ganhar uma escova.
+# explicação: A primeira frase diz que ele estava com dor de dente.
+lp-1375 | texto=Rafael estava com dor de dente e não conseguia mastigar. Sua mãe o levou ao dentista logo cedo. O doutor cuidou do dente e Rafael voltou sorrindo. | pergunta=Por que Rafael foi ao dentista?
+
+# lp-1376 · nível 1 · enunciado com 200 letras (até 110) · texto até 50 letras com esta pergunta
+# opções: Ela voltou a comer folhas. | Ela caiu no chão do jardim. | *Saiu uma linda borboleta.
+# explicação: A última frase mostra que ela se transformou em borboleta.
+lp-1376 | texto=A lagarta Verdina comia folhas o dia inteiro. Depois ela fez um casulo bem fechado no galho. Semanas depois, saiu de lá uma linda borboleta. | pergunta=O que aconteceu depois que Verdina ficou no casulo?
+
+# lp-1377 · nível 1 · enunciado com 198 letras (até 110) · texto até 59 letras com esta pergunta
+# opções: *Antes de escurecer. | Depois da fogueira. | No meio da madrugada.
+# explicação: A primeira frase conta que eles montaram as barracas antes de escurecer.
+lp-1377 | texto=No acampamento, os escoteiros montaram as barracas antes de escurecer. À noite, sentaram em volta da fogueira. O chefe contou histórias engraçadas. | pergunta=Quando os escoteiros montaram as barracas?
+
+# lp-1378 · nível 1 · enunciado com 173 letras (até 110) · texto até 71 letras com esta pergunta
+# opções: Trocava o algodão seco. | *Pingava um pouco de água. | Colocava terra no copo.
+# explicação: A segunda frase conta que ela pingava um pouco de água todo dia.
+lp-1378 | texto=Bia plantou um caroço de feijão no algodão molhado. Todos os dias ela pingava um pouco de água. Em poucos dias, nasceu um broto verde. | pergunta=O que Bia fazia todos os dias?
+
+# lp-1379 · nível 1 · enunciado com 170 letras (até 110) · texto até 68 letras com esta pergunta
+# opções: Porque queria sair na rua. | Porque viu um gato passar. | *Porque ouviu o portão abrir.
+# explicação: O texto explica que Rex ouviu o barulho do portão abrindo.
+lp-1379 | texto=O cachorro Rex ouviu o barulho do portão abrindo. Ele correu até a entrada abanando o rabo. Era o seu dono chegando do trabalho. | pergunta=Por que Rex correu até a entrada?
+
+# lp-1380 · nível 1 · enunciado com 160 letras (até 110) · texto até 62 letras com esta pergunta
+# opções: *Dentro de casa. | Debaixo da chuva. | No quintal molhado.
+# explicação: O poema diz que dentro de casa a criança brinca agasalhada.
+lp-1380 | texto=No poema: 'Chove, chove lá fora, pingos batem no telhado. Dentro de casa eu brinco, bem quentinho e agasalhado.' | pergunta=Segundo o poema, onde a criança brinca?
+
+# lp-1381 · nível 1 · enunciado com 184 letras (até 110) · texto até 66 letras com esta pergunta
+# opções: Ele achou o lápis no chão. | *Lívia emprestou um lápis. | A professora deu uma caneta.
+# explicação: O texto conta que Lívia emprestou um lápis para ele.
+lp-1381 | texto=Lucas perdeu o lápis apontado antes da prova. Sua colega Lívia tinha dois lápis no estojo. Ela emprestou um lápis para Lucas fazer a tarefa. | pergunta=Como Lucas conseguiu fazer a prova?
+
+# lp-1382 · nível 1 · enunciado com 201 letras (até 110) · texto até 64 letras com esta pergunta
+# opções: Porque correu mais rápido. | Porque a lebre se perdeu. | *Porque seguiu sem parar.
+# explicação: Enquanto a lebre dormia, a tartaruga seguiu devagar sem parar.
+lp-1382 | texto=A tartaruga e a lebre apostaram uma corrida na floresta. A lebre correu muito na frente e parou para dormir. A tartaruga seguiu devagar sem parar e venceu. | pergunta=Por que a tartaruga venceu a corrida?
+
+# lp-1383 · nível 1 · enunciado com 194 letras (até 110) · texto até 62 letras com esta pergunta
+# opções: *Não pegaram nenhum peixe. | Sim, encheram a cesta. | Sim, pegaram três peixes.
+# explicação: A última frase conta que eles voltaram sem pegar nenhum peixe.
+lp-1383 | texto=Vovô levou os netos para pescar no rio calmo. Eles levaram varas, iscas e uma cesta com lanche. Voltaram para casa felizes sem pegar nenhum peixe. | pergunta=Eles pegaram muitos peixes na pescaria?
+
+# lp-1384 · nível 1 · enunciado com 174 letras (até 110) · texto até 71 letras com esta pergunta
+# opções: Pratos, arroz e feijão. | *Xícaras, pães e geleia. | Copos, bolo e suco.
+# explicação: A segunda frase lista xícaras, pães quentinhos e geleia de uva.
+lp-1384 | texto=Mariana arrumou a mesa para o café da manhã. Colocou xícaras, pães quentinhos e geleia de uva. Depois chamou toda a família para comer. | pergunta=O que Mariana colocou na mesa?
+
+# lp-1385 · nível 1 · enunciado com 176 letras (até 110) · texto até 66 letras com esta pergunta
+# opções: Caiu dentro da cesta. | Ficou preso na porta. | *Desenrolou pela sala.
+# explicação: O texto conta que o fio desenrolou pela sala inteira.
+lp-1385 | texto=O gato Frajola tentou pegar o novelo de lã da vovó. O fio desenrolou pela sala inteira. Frajola ficou enrolado igual a um pacotinho. | pergunta=O que aconteceu com o novelo de lã?
+
+# lp-1386 · nível 1 · enunciado com 194 letras (até 110) · texto até 70 letras com esta pergunta
+# opções: *Saiu espuma vermelha. | Saiu fumaça preta. | Saiu água gelada.
+# explicação: A segunda frase informa que saiu espuma vermelha.
+lp-1386 | texto=Na feira de ciências, a turma do 2º ano mostrou um vulcão de argila. Quando colocaram vinagre e bicarbonato, saiu espuma vermelha. Todos acharam incrível. | pergunta=O que saiu do vulcão de argila?
+
+# lp-1387 · nível 1 · enunciado com 163 letras (até 110) · texto até 79 letras com esta pergunta
+# opções: No sofá da sala. | *Na rede da varanda. | Na cama do quarto.
+# explicação: O texto diz que ele deitou na rede da varanda.
+lp-1387 | texto=Pedro estava com muito sono depois do almoço. Ele deitou na rede da varanda e fechou os olhos. Dormiu tranquilo com o balanço suave. | pergunta=Onde Pedro foi dormir?
+
+# lp-1388 · nível 1 · enunciado com 213 letras (até 110) · texto até 55 letras com esta pergunta
+# opções: O pato e o gato ajudaram. | Todos os bichos ajudaram. | *Ninguém ajudou a galinha.
+# explicação: O texto conta que ninguém quis ajudar e ela fez tudo sozinha.
+lp-1388 | texto=A galinha ruiva achou grãos de trigo no quintal. Ela pediu ajuda aos amigos para plantar, mas ninguém quis. Sozinha, ela plantou, colheu e fez um pão gostoso. | pergunta=Quem ajudou a galinha ruiva a plantar o trigo?
+
+# lp-1389 · nível 1 · enunciado com 149 letras (até 110) · texto até 59 letras com esta pergunta
+# opções: *Faz piuí na curva. | Para na estação. | Buzina bem alto.
+# explicação: O poema diz exatamente que o trem faz piuí na curva.
+lp-1389 | texto=No poema: 'O trem de ferro corre ligeiro pelo trilho. Faz piuí na curva e leva gente para viajar.' | pergunta=O que o trem faz na curva segundo o poema?
+
+# lp-1396 · nível 1 · enunciado com 262 letras (até 110) · texto até 49 letras com esta pergunta
+# opções: Ficou com seis figurinhas. | *Ficou com quatro figurinhas. | Ficou com dez figurinhas.
+# explicação: Léo tinha 10, tirou 4 na troca e deu 2 (10 − 4 − 2 = 4).
+lp-1396 | texto=Léo tinha dez figurinhas repetidas. Ele trocou quatro com Bruno e deu duas para sua irmã menor. No final do recreio, Léo guardou as que sobraram no bolso. Ele ficou muito feliz com as figurinhas novas. | pergunta=Com quantas figurinhas repetidas Léo ficou no bolso?
+
+# lp-1397 · nível 1 · enunciado com 239 letras (até 110) · texto até 56 letras com esta pergunta
+# opções: A sopa estava muito quente. | A cegonha não estava com fome. | *O prato era raso para seu bico.
+# explicação: Juntando duas pistas: o prato era raso e a cegonha tinha bico comprido.
+lp-1397 | texto=A raposa convidou a cegonha para jantar em sua casa. Ela serviu sopa num prato bem raso. A cegonha tinha o bico comprido e não conseguiu comer nada. A raposa lambeu toda a sopa sozinha. | pergunta=Por que a cegonha não conseguiu tomar a sopa?
+
+# lp-1398 · nível 1 · enunciado com 277 letras (até 110) · texto até 42 letras com esta pergunta
+# opções: *Ele treinou no fim de semana. | O texto da peça era curto. | O amigo soprou as falas.
+# explicação: Pedro praticou em frente ao espelho no fim de semana e por isso acertou.
+lp-1398 | texto=Na sexta-feira, a turma ensaiou uma peça de teatro. Pedro esqueceu sua fala duas vezes no começo. No fim de semana, ele treinou bastante em frente ao espelho. Na segunda-feira, Pedro apresentou tudo sem errar. | pergunta=O que ajudou Pedro a apresentar sem errar na segunda-feira?
+
+# lp-1399 · nível 1 · enunciado com 274 letras (até 110) · texto até 52 letras com esta pergunta
+# opções: Porque o livro ficou mais barato. | *Porque juntou os vinte reais. | Porque ganhou o livro de graça.
+# explicação: Ela tinha 15 reais e ganhou 5 reais, completando os 20 reais do livro.
+lp-1399 | texto=Bia queria comprar um livro que custava vinte reais. Ela abriu seu cofrinho e contou quinze reais em moedas. Então ela ajudou o pai a lavar o quintal e ganhou cinco reais. Na tarde seguinte, Bia foi feliz à livraria. | pergunta=Por que Bia pôde ir à livraria na tarde seguinte?
+
+# lp-1400 · nível 1 · enunciado com 268 letras (até 110) · texto até 49 letras com esta pergunta
+# opções: O barulho das panelas. | O chamado da mamãe. | *O cheiro de carne assada.
+# explicação: Mesmo sem entrar antes, o cheiro de carne assada atraiu Totó.
+lp-1400 | texto=O cachorro Totó nunca entrava na cozinha quando mamãe cozinhava. Mas hoje ele sentiu um cheiro gostoso de carne assada. Totó entrou bem devagar e sentou perto do fogão. Mamãe riu e deu um pedacinho para ele. | pergunta=O que fez Totó mudar de costume e entrar na cozinha?
+
+# lp-1401 · nível 1 · enunciado com 267 letras (até 110) · texto até 58 letras com esta pergunta
+# opções: *Porque só cantou no verão. | Porque perdeu suas folhas. | Porque deu tudo à formiga.
+# explicação: No verão ela passou o tempo cantando em vez de guardar comida.
+lp-1401 | texto=No verão, a cigarra cantava o dia inteiro nos galhos. Enquanto isso, a formiga carregava folhas sem descanso. Quando chegou o frio, a cigarra estava sem comida e pediu abrigo. A formiga dividiu seu alimento com ela. | pergunta=Por que a cigarra ficou sem comida no frio?
+
+# lp-1402 · nível 1 · enunciado com 287 letras (até 110) · texto até 50 letras com esta pergunta
+# opções: Faltou água todos os dias. | *Faltou a luz do sol. | Faltou terra no vaso.
+# explicação: Os dois vasos receberam água, mas o vaso B ficou no escuro sem sol.
+lp-1402 | texto=Tiago plantou duas sementes de girassol em vasos iguais. Deixou o vaso A perto da janela ensolarada e o vaso B dentro do armário escuro. Regou os dois da mesma forma. Depois de duas semanas, só a planta do vaso A cresceu forte. | pergunta=O que faltou para a planta do vaso B crescer forte?
+
+# lp-1403 · nível 1 · enunciado com 261 letras (até 110) · texto até 61 letras com esta pergunta
+# opções: Porque o sinal já tinha tocado. | Porque esqueceu o lanche. | *Para pegar o caderno esquecido.
+# explicação: Ela lembrou que deixou o caderno na mesa e voltou para buscar.
+lp-1403 | texto=Clara saiu de casa às sete horas para ir à escola. No meio do caminho, lembrou que o caderno de matemática ficou na mesa. Ela voltou correndo para pegar o material. Mesmo assim, Clara chegou antes do sinal tocar. | pergunta=Por que Clara voltou correndo para casa?
+
+# lp-1404 · nível 1 · enunciado com 269 letras (até 110) · texto até 64 letras com esta pergunta
+# opções: *Fingiu ver cães chegando. | Chamou o dono da fazenda. | Cantou bem alto no galho.
+# explicação: O galo inventou que cães de caça vinham vindo, fazendo a raposa fugir.
+lp-1404 | texto=O galo Carijó acordava toda a fazenda ao nascer do sol. Um dia, uma raposa tentou enganar o galo dizendo que os bichos fizeram paz. Carijó fingiu ver cães de caça chegando ao longe. A raposa ficou com medo e fugiu correndo. | pergunta=Como o galo Carijó espantou a raposa?
+
+# lp-1405 · nível 1 · enunciado com 264 letras (até 110) · texto até 56 letras com esta pergunta
+# opções: Tinha cinco lápis. | *Tinha doze lápis. | Não ganhou lápis.
+# explicação: Os amigos devolveram todos os lápis emprestados, então voltaram a ser 12.
+lp-1405 | texto=Arthur ganhou uma caixa com doze lápis de cor. Ele emprestou quatro lápis para Eduarda desenhar o céu. Depois emprestou três para Lucas pintar as árvores. Quando terminaram, os amigos devolveram todos os lápis. | pergunta=Quantos lápis Arthur tinha na caixa no final?
+
+# lp-1406 · nível 1 · enunciado com 203 letras (até 110) · texto até 60 letras com esta pergunta
+# opções: Esperou o chapéu cair no lago. | Subiu no banco do parque. | *Correu atrás e pulou no ar.
+# explicação: O poema conta que o cachorro correu atrás, pulou alto e pegou no ar.
+lp-1406 | texto=No poema: 'O vento levou o chapéu do menino pelo parque. O cachorro correu atrás, pulou alto e pegou no ar. O menino agradeceu fazendo carinho no amigo.' | pergunta=Como o cachorro pegou o chapéu do menino?
+
+# lp-1407 · nível 1 · enunciado com 274 letras (até 110) · texto até 48 letras com esta pergunta
+# opções: *Porque estavam na estante. | Porque Bia tinha escondido. | Porque caíram atrás da cama.
+# explicação: A primeira frase mostra que ela havia guardado os óculos na estante.
+lp-1407 | texto=Vovó guardou os óculos em cima da estante antes de tirar um cochilo. Quando acordou, procurou na mesa e no sofá sem achar nada. Sua neta Bia apontou para a estante e sorriu. Vovó colocou os óculos e voltou a ler. | pergunta=Por que vovó não achou os óculos na mesa nem no sofá?
+
+# lp-1408 · nível 1 · enunciado com 261 letras (até 110) · texto até 62 letras com esta pergunta
+# opções: Em outro ônibus escolar. | *Andando pela calçada segura. | De carro com os pais.
+# explicação: Com o ônibus quebrado, a monitora guiou a fila andando pela calçada.
+lp-1408 | texto=O ônibus escolar quebrou a duas quadras da escola. O motorista avisou as crianças para descerem com calma. A monitora guiou a fila pela calçada segura. Todos chegaram à sala apenas cinco minutos depois do horário. | pergunta=Como as crianças chegaram até a escola?
+
+# lp-1441 · nível 1 · enunciado com 114 letras (até 110)
+# opções: *coração | travesseiro | cobertor
+# explicação: Coração rima com chão na quadrinha.
+lp-1441 | enunciado=Complete a parlenda: 'Batatinha quando nasce, espalha a rama pelo chão. Menininha quando dorme, põe a mão no ___.'
+
+# lp-1450 · nível 1 · enunciado com 120 letras (até 110)
+# opções: *chulé | café | boné
+# explicação: Chulé rima com pé na quadrinha engraçada.
+lp-1450 | enunciado=Complete a quadrinha: 'Fui passar na pinguelinha, chinelinho caiu do pé. Os peixinhos reclamaram: que cheirinho de ___!'
+
+# lp-1451 · nível 1 · enunciado com 117 letras (até 110)
+# opções: perdeu | *acabou | rasgou
+# explicação: Acabou rima com apagou.
+lp-1451 | enunciado=Complete a quadrinha: 'Escrevi teu nome na areia, o vento veio e apagou. Escrevi no meu caderno e nunca mais se ___.'
+
+# lp-1453 · nível 1 · enunciado com 117 letras (até 110)
+# opções: *Segundo | Primeiro | Terceiro
+# explicação: Segundo rima com fundo na quadrinha.
+lp-1453 | enunciado=Complete a quadrinha: 'Atirei um cravo n'água, de pesado foi ao fundo. Os peixinhos responderam: viva Dom Pedro ___!'
+
+# lp-1928 · nível 2 · enunciado com 259 letras (até 160) · texto até 96 letras com esta pergunta
+# opções: *Vão cantar parabéns. | Vão embora da festa. | Vão abrir os presentes.
+# explicação: Acender a vela do bolo, apagar a luz e bater palmas acontece na hora de cantar parabéns.
+lp-1928 | texto=Na festa de aniversário, a mesa estava cheia de brigadeiros, beijinhos e um bolo grande. Quando o pai acendeu a vela, todos ficaram em volta batendo palmas. Em seguida, a luz da sala foi apagada. | pergunta=O que as pessoas vão fazer logo depois de apagar a luz?
+
+# lp-1929 · nível 2 · enunciado com 257 letras (até 160) · texto até 105 letras com esta pergunta
+# opções: Porque perdeu algumas peças. | Porque não conseguiu montar nada. | *Porque terminou de montar o jogo.
+# explicação: Ele sorriu e mostrou a imagem pronta porque conseguiu completar o quebra-cabeça.
+lp-1929 | texto=Heitor ganhou um quebra-cabeça de cem peças. Ele passou a tarde inteira na sala juntando as bordas e procurando as cores parecidas. No fim da tarde, ele sorriu e chamou os pais para ver a imagem pronta. | pergunta=Por que Heitor chamou os pais no fim da tarde?
+
+# lp-1930 · nível 2 · enunciado com 228 letras (até 160) · texto até 107 letras com esta pergunta
+# opções: Na quadra de esportes. | *Na biblioteca da escola. | Na cozinha da cantina.
+# explicação: Um lugar silencioso com estantes de livros para leitura é a biblioteca.
+lp-1930 | texto=A turma do 3º ano entrou em fila no lugar silencioso. Nas estantes altas havia centenas de histórias coloridas. Cada criança escolheu um volume para ler sentado nas almofadas. | pergunta=Em qual lugar da escola as crianças estavam?
+
+# lp-1931 · nível 2 · enunciado com 225 letras (até 160) · texto até 96 letras com esta pergunta
+# opções: *Para não sujar o tapete limpo. | Porque os sapatos estavam apertados. | Porque ela gosta de andar descalça.
+# explicação: Ela tirou os sapatos sujos de lama na porta para evitar sujar o tapete da sala.
+lp-1931 | texto=Laura chegou da rua com os sapatos cheios de lama. Antes de pisar no tapete limpo da sala, ela parou na porta e tirou os sapatos. Depois foi direto lavar os pés. | pergunta=Por que Laura tirou os sapatos antes de entrar na sala?
+
+# lp-1932 · nível 2 · enunciado com 232 letras (até 160) · texto até 109 letras com esta pergunta
+# opções: A chuva forte da manhã. | O sol quente da tarde. | *O vento forte da noite.
+# explicação: O texto conta que o vento balançou os galhos durante a noite.
+lp-1932 | texto=Durante a noite, o vento balançou os galhos das árvores com força. Pela manhã, o quintal estava coberto de folhas secas e alguns galhinhos caídos. O céu já estava azul e sem nuvens. | pergunta=O que derrubou as folhas secas no quintal?
+
+# lp-1933 · nível 2 · enunciado com 232 letras (até 160) · texto até 116 letras com esta pergunta
+# opções: Ele caiu da rede. | *Ele pegou no sono. | Ele leu um livro.
+# explicação: Fechar os olhos, ficar calmo e respirar devagar na rede mostra que ele dormiu.
+lp-1933 | texto=Rafael colocou a rede na varanda, deitou devagar e fechou os olhos. O balanço suave e o canto baixinho dos passarinhos deixaram o menino bem calmo. Logo ele começou a respirar bem devagar. | pergunta=O que aconteceu com Rafael na rede?
+
+# lp-1934 · nível 2 · enunciado com 246 letras (até 160) · texto até 111 letras com esta pergunta
+# opções: *Ela vai para a escola cedo. | Ela vai viajar de avião. | Ela vai dormir até tarde.
+# explicação: Arrumar mochila, caderno, uniforme e despertador mostra que terá aula no dia seguinte.
+lp-1934 | texto=Cecília preparou a mochila na noite anterior. Ela conferiu o estojo, colocou o caderno de Matemática e deixou o uniforme dobrado em cima da cadeira. Depois acertou o despertador para as seis horas. | pergunta=O que Cecília vai fazer no dia seguinte?
+
+# lp-1935 · nível 2 · enunciado com 222 letras (até 160) · texto até 111 letras com esta pergunta
+# opções: Ele ficou muito bravo. | Ele achou muito engraçado. | *Ele ficou muito triste.
+# explicação: Cara de choro e ombros caídos mostram que o menino ficou triste.
+lp-1935 | texto=O sorvete de morango caiu da casquinha de Miguel bem na calçada quente. O menino olhou para o chão com cara de choro e os ombros caídos. Sua tia logo prometeu comprar outro. | pergunta=Como Miguel ficou quando o sorvete caiu?
+
+# lp-1936 · nível 2 · enunciado com 239 letras (até 160) · texto até 97 letras com esta pergunta
+# opções: Porque o pano estava seco. | *Para não queimar as mãos. | Porque o leite não derramou.
+# explicação: Limpar um fogão quente logo após apagar o fogo pode queimar as mãos.
+lp-1936 | texto=Na cozinha, o leite ferveu rápido e derramou por cima do fogão. A mãe de Alice desligou o fogo na mesma hora e pegou um pano úmido. Ela esperou o fogão esfriar antes de limpar. | pergunta=Por que a mãe esperou o fogão esfriar antes de limpar?
+
+# lp-1937 · nível 2 · enunciado com 226 letras (até 160) · texto até 107 letras com esta pergunta
+# opções: *Para não manchar a mesa de tinta. | Para ler as notícias do jornal. | Para secar o pincel novo.
+# explicação: O jornal protege a mesa contra respingos de tinta guache.
+lp-1937 | texto=Davi ganhou uma caixa de tinta guache e um pincel novo. Ele forrou a mesa da cozinha com folhas de jornal velho antes de abrir os potes de tinta. Só depois começou a pintar. | pergunta=Por que Davi forrou a mesa com jornal velho?
+
+# lp-1938 · nível 2 · enunciado com 226 letras (até 160) · texto até 112 letras com esta pergunta
+# opções: Na porta do cinema. | No portão de casa. | *Na entrada da escola.
+# explicação: Ônibus escolar, lancheiras, diretora e sinal são pistas da chegada à escola.
+lp-1938 | texto=O ônibus escolar parou em frente ao portão azul. Os alunos desceram em fila, pegaram suas lancheiras e entraram no prédio onde a diretora esperava. O sinal tocou logo em seguida. | pergunta=Onde o ônibus escolar deixou os alunos?
+
+# lp-1939 · nível 2 · enunciado com 241 letras (até 160) · texto até 105 letras com esta pergunta
+# opções: Estava faltando cortar as folhas. | *Estava faltando água na terra. | Estava faltando trocar o vaso.
+# explicação: A terra seca e as folhas que melhoraram após regar mostram falta de água.
+lp-1939 | texto=A planta da sala estava com as folhas murchas e a terra do vaso bem seca e rachada. Clara pegou o regador e molhou a terra devagar. No dia seguinte, as folhas estavam verdinhas e firmes. | pergunta=O que estava faltando para a planta ficar bem?
+
+# lp-1940 · nível 2 · enunciado com 221 letras (até 160) · texto até 113 letras com esta pergunta
+# opções: *Para não acordar a irmãzinha. | Porque estava com dor no pé. | Porque o chão estava molhado.
+# explicação: Andar sem barulho perto do berço onde o bebê dorme evita acordá-lo.
+lp-1940 | texto=Felipe entrou no quarto na ponta dos pés, sem fazer nenhum barulho. A irmãzinha pequena estava deitada no berço com os olhos fechados. Ele pegou seu brinquedo e saiu devagar. | pergunta=Por que Felipe andou na ponta dos pés?
+
+# lp-1941 · nível 2 · enunciado com 230 letras (até 160) · texto até 102 letras com esta pergunta
+# opções: Porque a caixa estava rasgada. | Porque ele desistiu de comprar. | *Porque estava perto de vencer.
+# explicação: Olhar a data na embalagem e trocar por outra mostra cuidado com a validade.
+lp-1941 | texto=No mercado, papai pegou uma caixa de leite na prateleira. Ele olhou a data escrita na embalagem e colocou a caixa de volta no lugar. Depois pegou outra caixa mais no fundo. | pergunta=Por que papai devolveu a primeira caixa de leite?
+
+# lp-1942 · nível 2 · enunciado com 236 letras (até 160) · texto até 101 letras com esta pergunta
+# opções: Ela ficou feliz com o latido. | *Ela ficou com medo do cachorro. | Ela quis brincar com o cachorro.
+# explicação: Esconder-se dentro do casco diante de um barulho alto é reação de medo e proteção.
+lp-1942 | texto=A tartaruga Lili colocou a cabeça e as patinhas para dentro do casco quando ouviu o latido alto do cachorro. Ela ficou bem quietinha no canto do jardim até o cachorro ir embora. | pergunta=Como a tartaruga Lili se sentiu ao ouvir o latido?
+
+# lp-1943 · nível 2 · enunciado com 235 letras (até 160) · texto até 112 letras com esta pergunta
+# opções: *Porque era baixo para alcançar. | Porque estava cansado de ficar em pé. | Porque queria sentar para comer.
+# explicação: Ele precisou subir no banquinho para ficar mais alto e alcançar a prateleira.
+lp-1943 | texto=Samuel tentou alcançar o pote de biscoitos na prateleira mais alta do armário. Ele ficou na ponta dos pés e esticou o braço, mas ainda faltava um palmo. Então ele foi buscar um banquinho. | pergunta=Por que Samuel foi buscar um banquinho?
+
+# lp-1944 · nível 2 · enunciado com 233 letras (até 160) · texto até 106 letras com esta pergunta
+# opções: Da chuva fina e fria. | Do vento forte da noite. | *Do sol forte e quente.
+# explicação: Protetor solar, boné e guarda-sol em dia sem nuvens servem para proteger do sol.
+lp-1944 | texto=Na praia, Isabela passou bastante protetor solar no rosto e nos braços. Também colocou um boné e sentou embaixo do guarda-sol colorido. O dia estava bem claro e sem nenhuma nuvem. | pergunta=Do que Isabela estava se protegendo na praia?
+
+# lp-1945 · nível 2 · enunciado com 243 letras (até 160) · texto até 95 letras com esta pergunta
+# opções: Porque as mãos dele estavam sujas. | *Porque a forma estava muito quente. | Porque a padaria estava muito fria.
+# explicação: Luvas grossas protegem as mãos do calor da forma que acabou de sair do forno.
+lp-1945 | texto=O padeiro tirou a forma do forno usando luvas grossas de tecido. Os pães estavam dourados e soltavam um cheiro gostoso pela padaria inteira. Os clientes já faziam fila no balcão. | pergunta=Por que o padeiro usou luvas grossas para pegar a forma?
+
+# lp-1946 · nível 2 · enunciado com 238 letras (até 160) · texto até 113 letras com esta pergunta
+# opções: *Ele vai levar ao correio. | Ele vai levar à padaria. | Ele vai guardar na gaveta.
+# explicação: Envelope com endereço e selo serve para ser enviado pelo correio.
+lp-1946 | texto=Henrique escreveu uma carta com letra caprichada, dobrou o papel e colocou dentro de um envelope. Na frente, escreveu o nome e o endereço da tia que mora longe. Depois colou um selo no canto. | pergunta=Onde Henrique vai levar esse envelope?
+
+# lp-1947 · nível 2 · enunciado com 228 letras (até 160) · texto até 112 letras com esta pergunta
+# opções: Ele trocou o banco da bicicleta. | Ele pintou o quadro da bicicleta. | *Ele consertou o freio da roda.
+# explicação: Ajustar as borrachinhas até o barulho sumir significa consertar o freio.
+lp-1947 | texto=A bicicleta de Lorena fazia um barulho estridente toda vez que ela apertava o freio. O pai olhou a roda, pegou uma chave e ajustou as borrachinhas do freio. Depois o barulho sumiu. | pergunta=O que o pai de Lorena fez na bicicleta?
+
+# lp-1948 · nível 2 · enunciado com 250 letras (até 160) · texto até 107 letras com esta pergunta
+# opções: Porque o vestido encolheu na chuva. | *Porque Olívia cresceu bastante. | Porque a prima rasgou o vestido.
+# explicação: Quando a criança cresce, as roupas do ano passado ficam curtas e apertadas.
+lp-1948 | texto=Olívia abriu o guarda-roupa e experimentou seu vestido favorito do ano passado. A barra ficou bem acima do joelho e os botões da frente não fechavam mais. Ela entregou o vestido para a prima menor. | pergunta=Por que o vestido não servia mais em Olívia?
+
+# lp-1949 · nível 2 · enunciado com 228 letras (até 160) · texto até 100 letras com esta pergunta
+# opções: *Manda parar os carros. | Manda acelerar os carros. | Manda buzinar bem alto.
+# explicação: Quando o semáforo fica vermelho, os carros param para os pedestres passarem.
+lp-1949 | texto=O semáforo da avenida ficou vermelho para os carros. Todos os motoristas pararam antes da faixa branca pintada no chão. Os pedestres então atravessaram a rua com calma. | pergunta=O que o sinal vermelho manda os motoristas fazerem?
+
+# lp-1950 · nível 2 · enunciado com 232 letras (até 160) · texto até 116 letras com esta pergunta
+# opções: Ela está costurando um sapato. | Ela está pintando um quadro. | *Ela está tricotando um agasalho.
+# explicação: Usar novelo de lã e agulhas para preparar algo para o inverno é fazer tricô.
+lp-1950 | texto=Vovó pegou o novelo de lã azul, duas agulhas compridas e sentou no sofá. Ela foi passando os fios de um lado para o outro com cuidado. Disse que o presente ficaria pronto antes do inverno. | pergunta=O que a vovó está fazendo com a lã?
+
+# lp-1951 · nível 2 · enunciado com 342 letras (até 160) · texto até 79 letras com esta pergunta
+# opções: Porque ele quebrou o carrinho novo. | *Porque ele estava com muito sono. | Porque ele não gostava mais de brincar.
+# explicação: Bocejar várias vezes e ficar com os olhos fechando mostram que o menino precisava dormir.
+lp-1951 | texto=Bernardo adorava brincar de carrinho na sala depois do jantar. Naquela noite, porém, ele bocejou três vezes seguidas enquanto empurrava o carrinho. Sua mãe percebeu que os olhos do menino estavam quase fechando. Ela guardou os carrinhos e o levou para o quarto. | pergunta=Juntando as pistas do texto, por que a mãe levou Bernardo para o quarto?
+
+# lp-1952 · nível 2 · enunciado com 359 letras (até 160) · texto até 95 letras com esta pergunta
+# opções: *Porque estava chovendo forte lá fora. | Porque o parque estava fechado para obras. | Porque ninguém quis sair de casa.
+# explicação: A tempestade com raios e chuva impediu o passeio ao parque, levando o piquenique para a sala.
+lp-1952 | texto=A família de Alice planejou um piquenique no parque para domingo. No sábado à noite, o jornal da TV avisou que haveria tempestade no dia seguinte. Na manhã de domingo, Alice olhou pela janela e viu raios e chuva forte. A mãe então estendeu uma toalha no tapete da sala e colocou os lanches ali. | pergunta=Por que o piquenique foi feito na sala em vez do parque?
+
+# lp-1953 · nível 2 · enunciado com 336 letras (até 160) · texto até 87 letras com esta pergunta
+# opções: Porque o cofrinho quebrou sozinho. | Porque ganhou a bola de presente. | *Porque já tinha o valor da bola.
+# explicação: Ele começou com 2 moedas e juntou mais 8 em quatro sábados, completando as 10 moedas da bola.
+lp-1953 | texto=Caio ganhou duas moedas de seu avô e guardou tudo no cofrinho de barro. Ele queria muito comprar uma bola de futebol que custava dez moedas. Todo sábado, Caio colocava mais duas moedas no cofre. Depois de quatro sábados, ele contou tudo e foi sorrindo até a loja. | pergunta=Por que Caio foi sorrindo até a loja depois de contar as moedas?
+
+# lp-1954 · nível 2 · enunciado com 342 letras (até 160) · texto até 98 letras com esta pergunta
+# opções: Ela fez um suco de laranja. | *Ela fez uma salada de frutas. | Ela fez uma torta assada.
+# explicação: Lavar e picar várias frutas juntas numa tigela grande forma uma salada de frutas.
+lp-1954 | texto=Na escola, a professora pediu que todos trouxessem uma fruta para o lanche coletivo. Pedro trouxe três bananas maduras e Júlia trouxe um cacho de uvas. Na hora do recreio, a professora lavou as frutas e cortou tudo em uma tigela grande. Todos os alunos comeram juntos e repetiram. | pergunta=O que a professora preparou com as frutas dos alunos?
+
+# lp-1955 · nível 2 · enunciado com 356 letras (até 160) · texto até 95 letras com esta pergunta
+# opções: *Ele entrou quando a porta estava aberta. | Ele abriu a porta com a chave. | Ele sempre dorme dentro da gaveta.
+# explicação: O gato aproveitou uma porta aberta para se esconder nas toalhas e acabou ficando preso.
+lp-1955 | texto=O gatinho Bolinha sumiu dentro de casa logo depois do almoço. Mariana procurou debaixo da cama, atrás do sofá e dentro do quintal, mas não achou nada. De repente, ela ouviu um miado abafado vindo do quarto dos pais. Quando abriu a porta do guarda-roupa, viu Bolinha deitado sobre as toalhas. | pergunta=Como o gatinho Bolinha foi parar dentro do guarda-roupa?
+
+# lp-1956 · nível 2 · enunciado com 314 letras (até 160) · texto até 106 letras com esta pergunta
+# opções: Porque o suco estava muito quente. | Porque o copo estava furado. | *Porque o suco estava sem açúcar.
+# explicação: Dona Clara esqueceu de adoçar o suco de limão, deixando-o muito azedo.
+lp-1956 | texto=Dona Clara preparou uma jarra de suco de limão bem azedo. Ela se distraiu atendendo o telefone e esqueceu de colocar açúcar na jarra. Quando Diego deu o primeiro gole no copo, fez uma careta enorme e correu para beber água. Dona Clara riu e pegou o açucareiro. | pergunta=Por que Diego fez uma careta ao beber o suco?
+
+# lp-1957 · nível 2 · enunciado com 323 letras (até 160) · texto até 100 letras com esta pergunta
+# opções: Para as galinhas não comerem milho. | *Para proteger as galinhas à noite. | Porque todas as galinhas fugiram.
+# explicação: Guardar e trancar as galinhas à noite mantém os animais seguros enquanto dormem.
+lp-1957 | texto=No sítio do tio Marcos, as galinhas ficam soltas durante o dia ciscando no terreiro. Quando o sol começa a se esconder, tio Marcos bate uma lata com milho e chama bem alto. Todas as galinhas correm para dentro do galinheiro. Ele então fecha a portinha com trinco. | pergunta=Por que tio Marcos fecha o galinheiro ao anoitecer?
+
+# lp-1958 · nível 2 · enunciado com 333 letras (até 160) · texto até 106 letras com esta pergunta
+# opções: *Que ela é cuidadosa com o material. | Que ela não gosta de Ciências. | Que ela sempre perde seus cadernos.
+# explicação: Identificar o caderno, caprichar nas tarefas e não amassar folhas mostra muito cuidado.
+lp-1958 | texto=Luana ganhou um caderno novo com capa de estrelas para usar nas aulas de Ciências. No primeiro dia, ela escreveu seu nome na primeira folha e colou adesivos nas pontas. Durante o mês, fez todos os desenhos de plantas e animais com muito capricho. Nunca deixou uma folha amassada. | pergunta=O que as atitudes de Luana mostram sobre ela?
+
+# lp-1959 · nível 2 · enunciado com 327 letras (até 160) · texto até 113 letras com esta pergunta
+# opções: O jogo terminou empatado. | O time vizinho ganhou a partida. | *O time de Bruno venceu o jogo.
+# explicação: O jogo estava empatado e Bruno marcou no último minuto, garantindo a vitória do seu time.
+lp-1959 | texto=O time da rua de Bruno treinou passes e chutes a gol durante toda a semana. No sábado, enfrentou o time do bairro vizinho no campinho da praça. O jogo estava empatado até o último minuto, quando Bruno fez um gol de cabeça. A torcida invadiu o campo comemorando e abraçando o time. | pergunta=Qual foi o resultado final da partida?
+
+# lp-1960 · nível 2 · enunciado com 306 letras (até 160) · texto até 108 letras com esta pergunta
+# opções: Choveu dentro da sala de aula. | *A água vazou pela tampa frouxa. | Alguém derrubou suco no chão.
+# explicação: Como a tampa ficou mal fechada, a água escapou da garrafinha e molhou o chão.
+lp-1960 | texto=Patrícia esqueceu a garrafinha de água em cima da mesa da sala de aula antes do recreio. Quando voltou para a sala, a garrafa estava no mesmo lugar, mas o chão embaixo da mesa tinha uma poça d'água. Ao pegar a garrafa, viu que a tampa estava meio frouxa. | pergunta=De onde veio a poça d'água embaixo da mesa?
+
+# lp-1961 · nível 2 · enunciado com 339 letras (até 160) · texto até 118 letras com esta pergunta
+# opções: *Ele planta e vende verduras. | Ele conserta carros na oficina. | Ele ensina matemática na escola.
+# explicação: Cuidar da horta, colher hortaliças e vender na feira mostra que ele é horticultor e feirante.
+lp-1961 | texto=Seu Antônio acorda todos os dias antes de o sol nascer para cuidar da horta. Ele arranca os matinhos, rega os canteiros de alface e colhe os tomates bem vermelhos. Depois organiza tudo em caixas de madeira e leva para a barraca da feira. Os vizinhos adoram comprar ali porque tudo está fresquinho. | pergunta=Qual é o trabalho de Seu Antônio?
+
+# lp-3020 · nível 3 · enunciado com 207 letras (até 160) · texto até 102 letras com esta pergunta
+# opções: Ouvir uma música bonita na floresta. | Ajudar o corvo a cantar mais alto. | *Fazer ele abrir o bico e derrubar o queijo.
+# explicação: A raposa usou o elogio como truque para pegar o queijo que caiu.
+lp-3020 | texto=O corvo segurava um queijo no bico. A raposa disse que ele tinha uma voz linda e pediu para ouvir uma canção. Quando ele abriu o bico, o queijo caiu. | pergunta=Qual foi a intenção da raposa ao elogiar o corvo?
+
+# lp-3030 · nível 3 · enunciado com 216 letras (até 160) · texto até 109 letras com esta pergunta
+# opções: *Aquecendo o viajante com suavidade. | Soprando mais forte que o vento. | Fazendo chover sobre o viajante.
+# explicação: O calor suave do sol fez o viajante sentir calor e tirar o casaco.
+lp-3030 | texto=O vento norte e o sol apostaram quem tiraria o casaco de um viajante. O vento soprou forte e o homem se agasalhou mais. O sol brilhou suave e o homem tirou o casaco. | pergunta=Como o sol venceu a aposta contra o vento?
+
+# lp-3084 · nível 2 · enunciado com 215 letras (até 160) · texto até 98 letras com esta pergunta
+# opções: Porque a sopa estava sem tempero. | *Porque a sopa estava muito quente. | Porque ele não gostava de sopa.
+# explicação: A fumaça subindo e o ato de soprar mostram que a sopa estava muito quente.
+lp-3084 | texto=Lucas olhou para o prato de sopa e esperou um pouco. A fumaça branca subia devagar até o teto. Depois de soprar três vezes, ele deu a primeira colherada. | pergunta=Por que Lucas esperou e soprou a sopa antes de comer?
+
+# lp-3085 · nível 2 · enunciado com 216 letras (até 160) · texto até 110 letras com esta pergunta
+# opções: *O turno da manhã havia terminado. | A primeira aula ia começar. | Os alunos iam para o recreio.
+# explicação: O relógio marcando meio-dia, o sinal tocando e todos guardando o material indicam o fim da aula.
+lp-3085 | texto=Sofia guardou os cadernos na mochila e pegou o estojo. Na parede da sala, o relógio marcava meio-dia e o sinal tocou. Todos os colegas começaram a sair pelo corredor. | pergunta=O que estava acontecendo naquele momento?
+
+# lp-3086 · nível 2 · enunciado com 204 letras (até 160) · texto até 106 letras com esta pergunta
+# opções: Ele arranhou a porta da cozinha. | *Ele correu direto para o pote de água. | Mamãe nunca colocava água no pote.
+# explicação: Correr direto para o pote de água e beber tudo mostra que ele estava com sede.
+lp-3086 | texto=O gatinho Mingau arranhou a porta da cozinha e miou baixinho. Quando mamãe abriu a porta, ele correu direto para o pote de água. Bebeu tudo sem parar. | pergunta=Qual pista mostra que Mingau estava com sede?
+
+# lp-3087 · nível 2 · enunciado com 234 letras (até 160) · texto até 104 letras com esta pergunta
+# opções: Estava furado e rasgado no meio. | *Estava murcho e precisando de ar. | Estava duro e pronto para andar.
+# explicação: Se ele encheu o pneu até ficar firme, é porque antes estava murcho.
+lp-3087 | texto=Pedro pegou a bomba de ar e encaixou no pneu dianteiro da bicicleta. Ele apertou a alavanca várias vezes até a borracha ficar bem firme. Depois, guardou a bomba e saiu pedalando. | pergunta=Como estava o pneu antes de Pedro usar a bomba?
+
+# lp-3088 · nível 2 · enunciado com 234 letras (até 160) · texto até 114 letras com esta pergunta
+# opções: *Para não queimar as mãos na forma. | Para não sujar as mãos de farinha. | Para não deixar o pão esfriar.
+# explicação: Ao tirar uma forma do forno quente, as luvas protegem as mãos contra queimaduras.
+lp-3088 | texto=Tia Clara colocou luvas grossas nas mãos antes de abrir o forno. Ela retirou a forma dourada com muito cuidado e apoiou sobre uma tábua de madeira. O cheiro de pão doce espalhou pela casa. | pergunta=Por que Tia Clara usou luvas grossas?
+
+# lp-3089 · nível 2 · enunciado com 213 letras (até 160) · texto até 110 letras com esta pergunta
+# opções: Ela tinha recebido chuva demais. | Ela estava plantada no quintal. | *Ela estava precisando de água.
+# explicação: A terra seca e rachada e as folhas caídas mostram falta de água.
+lp-3089 | texto=No quintal, a terra do vaso estava clara e rachada. As folhas da samambaia estavam caídas para baixo. Assim que Júlia regou a planta, a terra ficou escura e úmida. | pergunta=O que estava acontecendo com a samambaia?
+
+# lp-3090 · nível 2 · enunciado com 211 letras (até 160) · texto até 116 letras com esta pergunta
+# opções: A chegada das férias escolares. | *O aniversário da avó de Beto. | O aniversário do próprio Beto.
+# explicação: O presente entregue à avó e o bolo com velas indicam o aniversário dela.
+lp-3090 | texto=Beto entrou na sala segurando um embrulho colorido com fita dourada. Ele entregou o pacote para a avó e deu um abraço apertado. Na mesa havia um bolo com velas acesas. | pergunta=O que a família estava comemorando?
+
+# lp-3092 · nível 2 · enunciado com 225 letras (até 160) · texto até 111 letras com esta pergunta
+# opções: *Porque a caixa estava muito pesada. | Porque a caixa estava quase vazia. | Porque ele não sabia onde ficava o quarto.
+# explicação: A caixa não sair do lugar quando ele tentou sozinho mostra que estava pesada.
+lp-3092 | texto=Caio tentou levantar a caixa de livros sozinho, mas ela não saiu do lugar. Ele chamou seu irmão mais velho para ajudar. Segurando um de cada lado, levaram a caixa até o quarto. | pergunta=Por que Caio chamou o irmão para ajudar?
+
+# lp-3093 · nível 2 · enunciado com 228 letras (até 160) · texto até 109 letras com esta pergunta
+# opções: Porque a aula já tinha terminado. | *Para a turma enxergar melhor as imagens. | Porque todos iam dormir na sala.
+# explicação: Apagar a luz deixa a sala escura para que a projeção na parede fique bem visível.
+lp-3093 | texto=A professora escreveu três palavras no quadro e apagou a luz da sala. Depois, ligou um aparelho que projetou imagens grandes na parede branca. Os alunos prestaram muita atenção. | pergunta=Por que a professora apagou a luz da sala?
+
+# lp-3094 · nível 2 · enunciado com 229 letras (até 160) · texto até 106 letras com esta pergunta
+# opções: *Jogar uma partida de futebol. | Correr uma maratona na praça. | Assistir a um jogo na arquibancada.
+# explicação: Chuteiras, caneleiras, coletes e apito são pistas de uma partida de futebol.
+lp-3094 | texto=Enzo calçou as chuteiras, colocou as caneleiras e pegou a garrafa de água. No campinho da praça, seus amigos já estavam dividindo os coletes de duas cores. O apito logo tocou. | pergunta=O que Enzo e os amigos iam fazer no campinho?
+
+# lp-3095 · nível 2 · enunciado com 211 letras (até 160) · texto até 106 letras com esta pergunta
+# opções: Uma salada de frutas gelada. | Um bolo já assado no forno. | *A massa de um bolo caseiro.
+# explicação: Ovos, leite, manteiga, farinha, açúcar e forma untada são ingredientes para fazer bolo.
+lp-3095 | texto=Dona Rosa abriu a geladeira e pegou ovos, leite e manteiga. Em cima da pia já estavam a farinha de trigo, o açúcar e uma forma untada. Ela ligou a batedeira. | pergunta=O que Dona Rosa estava preparando na cozinha?
+
+# lp-3096 · nível 2 · enunciado com 232 letras (até 160) · texto até 110 letras com esta pergunta
+# opções: Porque queria brincar de esconde-esconde. | Porque estava com sono depois do passeio. | *Porque ficou com medo dos trovões.
+# explicação: Estrondos no céu e relâmpagos indicam trovoada, que assustou o cachorro.
+lp-3096 | texto=O cachorro Thor correu para debaixo da cama assim que ouviu um estrondo alto vindo do céu. Ele ficou encolhido e com as orelhas abaixadas. Lá fora, os relâmpagos iluminavam a janela. | pergunta=Por que Thor se escondeu debaixo da cama?
+
+# lp-3097 · nível 2 · enunciado com 232 letras (até 160) · texto até 111 letras com esta pergunta
+# opções: Para a biblioteca ler livros novos. | Para o sítio do avô ver os bichos. | *Para a praia tomar sol e brincar.
+# explicação: Protetor solar, toalha, baldinho e viagem ao litoral mostram que ela ia à praia.
+lp-3097 | texto=Antes de entrar no carro, Bia passou protetor solar no rosto e nos braços. Na sacola ela levou toalha, óculos escuros e um baldinho de plástico. A viagem até o litoral durou uma hora. | pergunta=Para qual lugar Bia estava indo passear?
+
+# lp-3098 · nível 2 · enunciado com 226 letras (até 160) · texto até 108 letras com esta pergunta
+# opções: Contente por ver seu lanche favorito. | *Surpreso por ter esquecido o lanche. | Cansado de correr pelo pátio.
+# explicação: Franzir a testa ao ver a lancheira vazia mostra surpresa por ter esquecido o lanche em casa.
+lp-3098 | texto=Mateus abriu a lancheira na hora do recreio e franziu a testa. Só havia um guardanapo dobrado lá dentro. Ele lembrou que tinha deixado o sanduíche em cima da mesa da cozinha. | pergunta=Como Mateus se sentiu ao abrir a lancheira?
+
+# lp-3099 · nível 3 · enunciado com 290 letras (até 160) · texto até 119 letras com esta pergunta
+# opções: Ele é o jardineiro da praça. | *Ele é o padeiro do bairro. | Ele é um cliente da padaria.
+# explicação: Acender fornos cedo, assar massas e atender clientes com cheiro de pão mostra que ele é padeiro.
+lp-3099 | texto=Toda manhã, Seu Jorge abre a portinha de metal antes de o sol nascer. Ele acende os fornos grandes e prepara várias assadeiras de massa. Logo depois, um cheiro gostoso toma conta da rua inteira. Os primeiros clientes chegam trazendo sacolas de pano. | pergunta=Qual é a profissão de Seu Jorge?
+
+# lp-3100 · nível 3 · enunciado com 319 letras (até 160) · texto até 102 letras com esta pergunta
+# opções: Ela montou tudo em uma hora. | *Ela levou dois dias inteiros. | Ela nunca conseguiu terminar.
+# explicação: Ela começou no sábado e encaixou a última peça na noite de domingo, levando dois dias.
+lp-3100 | texto=Clara ganhou um quebra-cabeça de duzentas peças no sábado. Ela espalhou todas as peças na mesa da sala e separou primeiro as bordas retas. Trabalhou concentrada durante o sábado e o domingo. Na noite de domingo, encaixou a última peça e chamou os pais para ver. | pergunta=Quanto tempo Clara levou para montar o brinquedo?
+
+# lp-3101 · nível 3 · enunciado com 309 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: Plantar mudas de árvores novas. | *Fazer um piquenique na grama. | Participar de uma corrida de rua.
+# explicação: Cesta com comidas, toalha estendida na grama e sombra de árvore caracterizam um piquenique.
+lp-3101 | texto=No domingo, a família de Pedro arrumou cestas com frutas, sucos e sanduíches. Eles levaram também uma toalha xadrez bem grande e uma bola. Chegando ao parque, escolheram um lugar plano debaixo de uma árvore frondosa. Estenderam a toalha na grama e sentaram juntos. | pergunta=O que a família foi fazer no parque?
+
+# lp-3102 · nível 3 · enunciado com 322 letras (até 160) · texto até 97 letras com esta pergunta
+# opções: *Porque ficou envergonhado pelo que fez. | Porque estava dormindo em pé na sala. | Porque não ouviu a mãe descendo.
+# explicação: Quebrar o vaso brincando dentro de casa e ficar quieto mostra arrependimento e vergonha.
+lp-3102 | texto=Henrique pegou o guarda-chuva da mãe e usou como espada na sala. Sem querer, esbarrou no vaso de vidro que ficava na estante. O vaso caiu no tapete e quebrou em vários pedaços. Quando ouviu os passos da mãe na escada, Henrique abaixou a cabeça e ficou quieto. | pergunta=Por que Henrique abaixou a cabeça quando a mãe chegou?
+
+# lp-3103 · nível 3 · enunciado com 324 letras (até 160) · texto até 105 letras com esta pergunta
+# opções: O pneu traseiro estava furado. | O guidão estava torto na frente. | *A corrente estava seca e sem óleo.
+# explicação: Pingar óleo na corrente e o barulho sumir mostra que a corrente precisava de lubrificação.
+lp-3103 | texto=A bicicleta de Laura fazia um barulho estranho na corrente toda vez que ela pedalava. Seu pai virou a bicicleta de cabeça para baixo no quintal. Ele pegou uma latinha de óleo lubrificante e pingou algumas gotas nos elos de metal. Depois girou o pedal e o barulho sumiu. | pergunta=O que causava o barulho na bicicleta de Laura?
+
+# lp-3104 · nível 3 · enunciado com 318 letras (até 160) · texto até 112 letras com esta pergunta
+# opções: *A turma apresentou uma peça de teatro. | Os pais fizeram uma reunião de notas. | Os alunos pintaram os cenários juntos.
+# explicação: Ensaio de falas, cenários, palco, cortinas e plateia aplaudindo indicam uma peça teatral.
+lp-3104 | texto=Durante toda a semana, os alunos do 3º ano ensaiaram falas e músicas no palco da escola. A professora ajudou a pintar cenários de papelão com árvores e rios. No sábado, os pais sentaram nas cadeiras do auditório em silêncio. As cortinas se abriram e as palmas começaram. | pergunta=O que aconteceu no sábado no auditório?
+
+# lp-3105 · nível 3 · enunciado com 297 letras (até 160) · texto até 106 letras com esta pergunta
+# opções: Para passear no parque da cidade. | *Para o veterinário examinar Bob. | Para tomar banho no quintal de casa.
+# explicação: Cachorro quieto, sem comer e com focinho quente indica que estava doente e precisava de veterinário.
+lp-3105 | texto=O cachorro Bob adorava correr atrás da bolinha no quintal. Naquela tarde, porém, ele ficou deitado na casinha sem querer brincar. Não encostou na ração e tinha o focinho bem quente. A mãe de Tiago pegou a coleira e disse que iam sair de carro. | pergunta=Para onde a mãe de Tiago ia levar o cachorro?
+
+# lp-3106 · nível 3 · enunciado com 314 letras (até 160) · texto até 105 letras com esta pergunta
+# opções: *Porque havia frutas estragadas no fundo. | Porque a primeira caixa era mais cara. | Porque ela desistiu de comprar morangos.
+# explicação: Morangos amassados e úmidos no fundo mostram que estavam começando a estragar.
+lp-3106 | texto=No mercado, Dona Marta pegou duas caixas de morangos na prateleira. Antes de colocar no carrinho, ela virou a embalagem e olhou a parte de baixo. Viu que alguns morangos estavam amassados e úmidos. Ela devolveu aquela caixa e escolheu outra com frutas firmes. | pergunta=Por que Dona Marta trocou a caixa de morangos?
+
+# lp-3107 · nível 3 · enunciado com 278 letras (até 160) · texto até 113 letras com esta pergunta
+# opções: Porque esqueceu o balde na praia. | *Para não sujar o tapete limpo de areia. | Porque a porta do quarto estava trancada.
+# explicação: Olhar o tapete recém-lavado com os pés cheios de areia mostra que ele quis evitar sujá-lo.
+lp-3107 | texto=Gabriel entrou no quarto com os pés cheios de areia da praia. Ele olhou para o tapete branquinho que a mãe tinha acabado de lavar. Rapidamente, deu meia-volta, foi até a torneira do quintal e lavou os pés. Só depois entrou em casa. | pergunta=Por que Gabriel voltou para o quintal?
+
+# lp-3108 · nível 3 · enunciado com 324 letras (até 160) · texto até 106 letras com esta pergunta
+# opções: Que elas crescem melhor no escuro. | *Que elas precisam de luz para crescer bem. | Que o algodão não serve para plantar.
+# explicação: A diferença entre o feijão na janela e no armário prova que a luz do sol é essencial para a planta.
+lp-3108 | texto=Na aula de ciências, a turma plantou grãos de feijão em dois copinhos com algodão úmido. Um copo ficou perto da janela iluminada e o outro dentro de um armário escuro. Depois de uma semana, o feijão da janela cresceu verde e forte. O do armário ficou pálido e fraquinho. | pergunta=O que o experimento mostrou sobre as plantas?
+
+# lp-3109 · nível 3 · enunciado com 298 letras (até 160) · texto até 113 letras com esta pergunta
+# opções: Uma estante grande para a biblioteca. | Uma casinha pequena já pintada. | *Uma casinha nova para o cachorro Totó.
+# explicação: Uma casinha pequena de madeira com Totó abanando o rabo ao lado indica que era para o cachorro.
+lp-3109 | texto=Vovô Antônio pegou a caixa de ferramentas, uma trena e vários pregos. No quintal havia tábuas de madeira lixadas e uma lata de tinta azul. Ele mediu as tábuas e começou a pregá-las formando uma casinha pequena. Ao lado, o cachorro Totó abanava o rabo. | pergunta=O que Vovô Antônio estava construindo?
+
+# lp-3110 · nível 3 · enunciado com 264 letras (até 160) · texto até 109 letras com esta pergunta
+# opções: Porque ela comprou o adesivo na loja. | Porque era o dia do aniversário dela. | *Porque acertou e caprichou na tarefa.
+# explicação: O adesivo com mensagem de parabéns da professora no caderno mostra reconhecimento pelo bom trabalho.
+lp-3110 | texto=Luana abriu o caderno de matemática e viu um adesivo de estrela dourada colado na página. Ao lado, a professora tinha escrito uma mensagem de parabéns. Luana guardou o caderno sorrindo e correu para mostrar à mãe. | pergunta=Por que Luana recebeu uma estrela dourada?
+
+# lp-3111 · nível 3 · enunciado com 305 letras (até 160) · texto até 113 letras com esta pergunta
+# opções: Um ônibus quebrou no meio da avenida. | Ninguém respeitou o guarda de trânsito. | *O semáforo quebrou e atrapalhou o trânsito.
+# explicação: O semáforo apagar causou confusão até o guarda organizar a passagem dos carros.
+lp-3111 | texto=O semáforo da rua principal apagou de repente durante a chuva. Os carros começaram a buzinar e formar uma fila longa no cruzamento. Logo chegou um guarda de trânsito com capa amarela e apito. Ele fez sinais com as mãos e os carros voltaram a andar com calma. | pergunta=Qual problema aconteceu no cruzamento?
+
+# lp-3112 · nível 3 · enunciado com 307 letras (até 160) · texto até 108 letras com esta pergunta
+# opções: Porque o livro já tinha acabado na loja. | Porque ela perdeu o cofrinho no caminho. | *Porque ainda faltavam cinco reais.
+# explicação: O livro custava 30 reais e ela só tinha 25, então faltavam 5 reais para comprar.
+lp-3112 | texto=Sofia juntou moedas no cofrinho durante três meses para comprar um livro ilustrado. Na livraria, o vendedor disse que o livro custava trinta reais. Sofia contou suas moedas no balcão e deu vinte e cinco reais. Ela agradeceu e voltou para casa sem o livro. | pergunta=Por que Sofia voltou para casa sem o livro?
+
+# lp-3113 · nível 3 · enunciado com 303 letras (até 160) · texto até 104 letras com esta pergunta
+# opções: Porque as roupas ainda estavam molhadas. | Porque já estava na hora de dormir. | *Para as roupas não molharem na chuva.
+# explicação: Nuvens cinzentas e vento anunciavam chuva, por isso ele tirou as roupas secas do varal.
+lp-3113 | texto=No sítio, as galinhas entraram correndo no galinheiro no fim da tarde. O céu ficou coberto de nuvens cinzentas e o vento balançou as bananeiras. Tio Marcos recolheu rápido as roupas do varal. Poucos minutos depois, começaram a cair pingos grossos. | pergunta=Por que Tio Marcos recolheu as roupas depressa?
+
+# lp-3114 · nível 3 · enunciado com 276 letras (até 160) · texto até 103 letras com esta pergunta
+# opções: Porque a fechadura estava quebrada. | Porque a porta já estava destrancada. | *Porque Pedro usou a chave errada.
+# explicação: Ele tinha tentado com a chave da garagem em vez da chave da porta de casa.
+lp-3114 | texto=Pedro tentou abrir a porta de casa usando a chave, mas ela não girava na fechadura. Ele olhou bem para o chaveiro e percebeu que tinha pegado a chave da garagem. Trocou pela chave prateada menor e a porta abriu na hora. | pergunta=Por que a porta não abriu na primeira tentativa?
+
+# lp-3115 · nível 3 · enunciado com 279 letras (até 160) · texto até 109 letras com esta pergunta
+# opções: *Cada peixe pescado dava direito a um prêmio. | Os alunos pescavam peixes de verdade no rio. | Ninguém ganhava prêmios na barraca.
+# explicação: Pescar um peixinho com número e receber um pião mostra que o número indicava o prêmio.
+lp-3115 | texto=Na festa junina da escola, havia bandeirinhas coloridas penduradas no pátio. Os alunos usavam chapéus de palha e camisas xadrez. Na barraca da pescaria, Caio pescou um peixinho de plástico com número e ganhou um pião de madeira. | pergunta=Como funcionava a brincadeira da pescaria?
+
+# lp-3116 · nível 3 · enunciado com 256 letras (até 160) · texto até 111 letras com esta pergunta
+# opções: Porque estava dormindo em cima do muro. | *Porque ficou com medo da altura do muro. | Porque queria brincar com a escada.
+# explicação: Parar sem se mexer, miar alto e precisar de escada mostra que ela teve medo de pular.
+lp-3116 | texto=A gatinha Lili subiu no muro alto do quintal para perseguir uma borboleta. Quando olhou para baixo, ficou parada e começou a miar alto sem se mexer. Papai precisou pegar uma escada de alumínio para buscá-la. | pergunta=Por que Lili não desceu sozinha do muro?
+
+# lp-3117 · nível 3 · enunciado com 268 letras (até 160) · texto até 105 letras com esta pergunta
+# opções: *Para lancharem durante a viagem longa. | Para vender na estrada até a serra. | Porque não havia comida na casa dos avós.
+# explicação: Levar água e biscoitos na bolsa de mão serve para lanchar no caminho da viagem.
+lp-3117 | texto=Antes de viajar, a mãe de Lucas conferiu os pneus do carro e encheu o tanque de combustível. Também colocou uma garrafa de água e biscoitos na bolsa de mão. A estrada até a casa dos avós passava por muitas serras. | pergunta=Por que a mãe levou água e biscoitos no carro?
+
+# lp-3118 · nível 3 · enunciado com 271 letras (até 160) · texto até 109 letras com esta pergunta
+# opções: *Pegou o livro emprestado para ler em casa. | Comprou o livro com sua carteirinha. | Devolveu um livro que já tinha lido.
+# explicação: Apresentar carteirinha e anotar data de devolução significa fazer um empréstimo de livro.
+lp-3118 | texto=Na biblioteca, Tiago escolheu um livro grosso sobre dinossauros. Ele foi até o balcão, entregou sua carteirinha de estudante e a bibliotecária anotou a data da devolução. Tiago guardou o livro na mochila e foi para casa. | pergunta=O que Tiago fez com o livro na biblioteca?
+
+# lp-3119 · nível 3 · enunciado com 252 letras (até 160) · texto até 106 letras com esta pergunta
+# opções: *Porque ela esqueceu de colocar açúcar. | Porque a limonada estava muito doce. | Porque o suco estava quente demais.
+# explicação: Olhar para o açucareiro fechado depois das caretas mostra que o suco ficou azedo sem açúcar.
+lp-3119 | texto=Dona Clara preparou uma jarra de limonada e colocou bastante gelo. Quando todos provaram, fizeram careta e fecharam os olhos. Dona Clara olhou para o açucareiro fechado em cima da mesa e deu risada. | pergunta=Por que todos fizeram careta ao beber o suco?
+
+# lp-3120 · nível 3 · enunciado com 255 letras (até 160) · texto até 113 letras com esta pergunta
+# opções: Porque caiu uma chuva forte durante o jogo. | *Porque os meninos suaram muito no calor. | Porque eles entraram na piscina vestidos.
+# explicação: Correr sob o sol forte faz suar bastante, molhando a camiseta.
+lp-3120 | texto=O time de futebol da rua jogou sob o sol forte durante toda a manhã. Quando o jogo acabou, os meninos estavam com o rosto vermelho e a camiseta molhada de suor. Eles correram direto para o bebedouro da praça. | pergunta=Por que as camisetas estavam molhadas?
+
+# lp-3121 · nível 3 · enunciado com 266 letras (até 160) · texto até 108 letras com esta pergunta
+# opções: *Mariana aprendeu a equilibrar-se sozinha. | Mariana desistiu de andar de patins. | O pai precisou segurar a mão dela sempre.
+# explicação: Fazer curvas sozinha mostra que o treino deu equilíbrio e confiança a ela.
+lp-3121 | texto=Mariana ganhou um par de patins no Natal, mas nunca tinha andado antes. No primeiro dia, segurou na mão do pai e deu passos bem curtos na calçada. Depois de uma semana treinando toda tarde, já fazia curvas sozinha. | pergunta=O que mudou depois de uma semana de treino?
+
+# lp-3122 · nível 3 · enunciado com 260 letras (até 160) · texto até 98 letras com esta pergunta
+# opções: *Para abrir a panela com segurança. | Porque a comida ainda estava crua. | Porque ela tinha esquecido a panela.
+# explicação: Esperar a pressão sair completamente evita acidentes ao abrir a panela.
+lp-3122 | texto=Na cozinha, a panela de pressão começou a chiar bem alto no fogão. A mãe de Bia abaixou o fogo e esperou alguns minutos depois de desligar. Só quando o pino parou de fazer barulho ela abriu a tampa. | pergunta=Por que a mãe esperou o barulho parar antes de abrir?
+
+# lp-3123 · nível 3 · enunciado com 242 letras (até 160) · texto até 112 letras com esta pergunta
+# opções: *Foi entregue pelo carteiro pelo correio. | Foi enviada pela tela do computador. | O primo entregou pessoalmente na porta.
+# explicação: Envelope com selo carimbado e endereço escrito indica envio pelos Correios.
+lp-3123 | texto=Beto recebeu uma carta do primo que mora em outra cidade. No envelope havia um selo carimbado e o endereço escrito à mão. Dentro, o primo contava sobre a escola nova e mandava uma foto da praia. | pergunta=Como a carta chegou até a casa de Beto?
+
+# lp-3124 · nível 3 · enunciado com 285 letras (até 160) · texto até 99 letras com esta pergunta
+# opções: *Porque já sabia que era hora de comer. | Porque queria pular para fora da água. | Porque já tinha comido toda a ração.
+# explicação: Nadar na superfície e abrir a boca ao ver o pote mostra que ele estava esperando a ração.
+lp-3124 | texto=No aquário da sala, o peixinho dourado nadava rápido perto da superfície toda manhã. Assim que Lucas abria o potinho de ração, o peixe abria e fechava a boca sem parar. Bastava cair alguns flocos na água para ele comer tudo. | pergunta=Por que o peixe ficava perto da superfície de manhã?
+
+# lp-3125 · nível 3 · enunciado com 281 letras (até 160) · texto até 110 letras com esta pergunta
+# opções: *Porque os alunos trocaram brinquedos entre si. | Porque a escola deu brinquedos novos a todos. | Porque ninguém quis levar nenhum brinquedo.
+# explicação: Em uma feira de troca, cada pessoa dá um objeto e recebe outro sem usar dinheiro.
+lp-3125 | texto=A turma organizou uma feira de troca de brinquedos no pátio da escola. Cada aluno trouxe um jogo ou carrinho em bom estado que não usava mais. No final da manhã, todos voltaram para a sala com brinquedos diferentes sem gastar nada. | pergunta=Por que ninguém gastou dinheiro na feira?
+
+# lp-3126 · nível 3 · enunciado com 283 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: Porque as araras estavam dormindo na árvore. | Porque o visitante não tinha comprado ingresso. | *Porque comida humana faz mal às araras.
+# explicação: Salgadinhos não fazem parte da alimentação das aves e podem prejudicar a saúde delas.
+lp-3126 | texto=Durante o passeio no zoológico, os alunos viram uma placa perto do cercado das araras. A placa dizia para não oferecer alimentos aos animais. Mesmo assim, um visitante tirou um pacote de salgadinhos da mochila, mas o guia logo o orientou. | pergunta=Por que o guia orientou o visitante?
+
+# lp-3127 · nível 3 · enunciado com 255 letras (até 160) · texto até 111 letras com esta pergunta
+# opções: Porque perdeu o sono por causa do barulho. | *Porque ficou presa na leitura do livro. | Porque precisava terminar a lição de casa.
+# explicação: A história emocionante fez ela continuar lendo sem notar o horário.
+lp-3127 | texto=Camila começou a ler um livro de mistério depois do jantar. A história estava tão emocionante que ela nem percebeu o tempo passar. Quando olhou o relógio, já era meia-noite e todos na casa estavam dormindo. | pergunta=Por que Camila ficou acordada até tarde?
+
+# lp-3128 · nível 3 · enunciado com 269 letras (até 160) · texto até 110 letras com esta pergunta
+# opções: Estava fazendo calor intenso todo dia. | *Estava fazendo muito frio na cidade. | Estava sem vento na praça central.
+# explicação: Casacos pesados, cobertores, vento gelado e bebidas quentes são sinais de frio intenso.
+lp-3128 | texto=No inverno, os moradores da cidade tiraram casacos pesados e cobertores do guarda-roupa. Pela manhã, os vidros das janelas ficavam embaçados e o vento gelado soprava nas ruas. As pessoas preferiam tomar bebidas quentes. | pergunta=Como estava o clima naquela época do ano?
+
+# lp-3129 · nível 3 · enunciado com 267 letras (até 160) · texto até 99 letras com esta pergunta
+# opções: Porque a padaria estava fechada para reforma. | Porque estavam esperando o ônibus passar. | *Porque queriam comprar pão recém-saído do forno.
+# explicação: Esperar poucos minutos antes do horário anunciado mostra que queriam pão fresco e quente.
+lp-3129 | texto=O padeiro colocou uma placa na vitrine dizendo que os pães sairiam quentinhos às quatro da tarde. Às três e cinquenta, já havia uma fila pequena na calçada. Todos olhavam para o relógio esperando o horário. | pergunta=Por que as pessoas estavam na fila antes das quatro?
+
+# lp-3130 · nível 3 · enunciado com 268 letras (até 160) · texto até 109 letras com esta pergunta
+# opções: Para enfeitar o mural da sala de aula. | *Para ajudar Davi a achar a casa dele. | Para mostrar o caminho da praça.
+# explicação: Davi usou o mapa para localizar a casa azul sem se perder.
+lp-3130 | texto=Tiago desenhou um mapa do bairro para mostrar onde ficava sua casa. Ele marcou a praça, a padaria da esquina e pintou uma casa azul no fim da rua. Quando Davi seguiu o desenho, encontrou o portão azul sem dificuldade. | pergunta=Para que serviu o desenho feito por Tiago?
+
+# lp-3131 · nível 3 · enunciado com 275 letras (até 160) · texto até 101 letras com esta pergunta
+# opções: *Trabalhando juntos nos cuidados da horta. | Comprando todas as verduras no mercado. | Deixando a horta sem água o mês inteiro.
+# explicação: Cada um cumpriu uma tarefa na horta e depois repartiram a colheita.
+lp-3131 | texto=Na horta comunitária, cada vizinho cuidava de um canteiro diferente. Dona Rosa regava as alfaces, Seu Pedro podava os tomateiros e Bia tirava os matinhos. No fim do mês, todos dividiram as verduras frescas em cestas. | pergunta=Como os vizinhos conseguiram ter verduras frescas?
+
+# lp-3132 · nível 3 · enunciado com 262 letras (até 160) · texto até 105 letras com esta pergunta
+# opções: Porque queria morar dentro da sala. | Porque estava machucado e não voava. | *Porque não percebeu que o vidro estava lá.
+# explicação: O vidro transparente faz a ave achar que o caminho está livre até encostar nele.
+lp-3132 | texto=O passarinho azul bateu suavemente no vidro fechado da janela da sala. Ele ficou no parapeito olhando para dentro com a cabeça inclinada. Quando Ana abriu a janela, o passarinho voou rápido para a mangueira. | pergunta=Por que o passarinho bateu no vidro da janela?
+
+# lp-3133 · nível 3 · enunciado com 243 letras (até 160) · texto até 111 letras com esta pergunta
+# opções: Viajar de avião com a família. | Passar o dia inteiro dormindo. | *Acordar cedo para ir à escola.
+# explicação: Uniforme, tênis, mochila pronta e despertador cedo indicam dia de aula.
+lp-3133 | texto=Antes de dormir, Helena separou o uniforme limpo e deixou os tênis perto da porta. Conferiu se o estojo e os livros estavam dentro da mochila. Depois acertou o despertador para as seis da manhã. | pergunta=O que Helena ia fazer na manhã seguinte?
+
+# lp-3134 · nível 2 · enunciado com 232 letras (até 160) · texto até 110 letras com esta pergunta
+# opções: No sábado à tarde, no lago da praça. | *No domingo cedo, no rio perto do sítio. | No domingo, no rio perto da praia.
+# explicação: O texto informa logo na primeira frase que foi no domingo de manhã, no rio perto do sítio.
+lp-3134 | texto=No domingo de manhã, Pedro e seu tio foram pescar no rio perto do sítio. Eles levaram varas de bambu, iscas e um balde azul. Antes do almoço, voltaram trazendo três peixes prateados. | pergunta=Quando e onde Pedro foi pescar com o tio?
+
+# lp-3135 · nível 2 · enunciado com 250 letras (até 160) · texto até 102 letras com esta pergunta
+# opções: Numa caixa azul; desenhou uma casa. | Na mochila; desenhou passarinhos. | *Num estojo listrado; desenhou uma árvore.
+# explicação: O texto diz que ela guardou os lápis num estojo listrado e desenhou uma árvore com passarinhos.
+lp-3135 | texto=Sofia guardou seus lápis de cor dentro de um estojo listrado e colocou na mochila. Na sexta-feira, a turma teve aula de arte no pátio da escola. Sofia desenhou uma árvore cheia de passarinhos. | pergunta=Onde Sofia guardou os lápis e o que ela desenhou?
+
+# lp-3136 · nível 2 · enunciado com 238 letras (até 160) · texto até 111 letras com esta pergunta
+# opções: Mamãe, num prato azul da cozinha. | Tia Nina, num prato azul. | *Tia Nina, numa travessa branca.
+# explicação: O texto diz que Tia Nina preparou o bolo e colocou os pedaços numa travessa branca.
+lp-3136 | texto=Tia Nina preparou um bolo de cenoura com cobertura de chocolate na cozinha. Depois que esfriou, ela cortou em pedaços e colocou numa travessa branca. As crianças comeram no lanche da tarde. | pergunta=Quem fez o bolo e onde ele foi colocado?
+
+# lp-3137 · nível 2 · enunciado com 243 letras (até 160) · texto até 101 letras com esta pergunta
+# opções: Pedro; dentro da padaria da esquina. | *Seu Carlos; perto do banco na praça. | Seu Carlos; perto do portão aberto.
+# explicação: O texto conta que Bob estava perto do banco de madeira na praça e Seu Carlos o trouxe de volta.
+lp-3137 | texto=Na quarta-feira, o cachorro Bob escapou pelo portão aberto e correu até a praça. Ele ficou farejando perto do banco de madeira. O vizinho Seu Carlos reconheceu Bob e o trouxe de volta. | pergunta=Quem trouxe o cachorro de volta e onde ele estava?
+
+# lp-3138 · nível 2 · enunciado com 256 letras (até 160) · texto até 100 letras com esta pergunta
+# opções: *No quintal de casa; uma lanterna amarela. | No parque da cidade; uma vela branca. | No quintal de casa; uma vela branca.
+# explicação: O texto informa que a barraca foi montada no quintal e usaram uma lanterna amarela.
+lp-3138 | texto=Durante o feriado, Caio e seu pai montaram uma barraca verde no quintal de casa. À noite, eles usaram uma lanterna amarela para ler histórias de aventura. Dormiram dentro da barraca até amanhecer. | pergunta=Onde a barraca foi montada e o que usaram para ler?
+
+# lp-3139 · nível 2 · enunciado com 257 letras (até 160) · texto até 101 letras com esta pergunta
+# opções: O diretor; mudas de alface verde. | *A professora Lúcia; sementes de girassol. | A professora Lúcia; mudas de alface.
+# explicação: O texto diz que a professora Lúcia levou a turma e cada aluno plantou sementes de girassol.
+lp-3139 | texto=Na segunda-feira pela manhã, a professora Lúcia levou a turma até a horta da escola. Cada aluno plantou duas sementes de girassol em copinhos recicláveis. Depois, deixaram os copinhos perto do muro. | pergunta=Quem levou a turma à horta e o que eles plantaram?
+
+# lp-3140 · nível 2 · enunciado com 252 letras (até 160) · texto até 101 letras com esta pergunta
+# opções: Debaixo da mesa da sala; água gelada. | Atrás dos vasos da varanda; água gelada. | *Atrás dos vasos da varanda; leite morno.
+# explicação: O gatinho estava atrás dos vasos da varanda e bebeu leite morno num pires azul.
+lp-3140 | texto=Ontem à tarde, Mariana encontrou um gatinho cinza escondido atrás dos vasos da varanda. Ela deu leite morno em um pires azul e colocou uma almofada macia para ele. O gatinho dormiu logo depois. | pergunta=Onde o gatinho estava escondido e o que ele bebeu?
+
+# lp-3141 · nível 2 · enunciado com 235 letras (até 160) · texto até 99 letras com esta pergunta
+# opções: *No sábado cedo; melancia, banana e mel. | No domingo à tarde; laranja, maçã e pão. | No sábado cedo; apenas melancia e pão.
+# explicação: O texto diz que ele foi no sábado cedo e comprou melancia, bananas e mel.
+lp-3141 | texto=No sábado, Vovô Antônio foi à feira do bairro bem cedo. Ele comprou uma melancia grande, dois cachos de banana e um vidro de mel. Guardou tudo dentro de uma sacola reforçada. | pergunta=Quando Vovô Antônio foi à feira e o que ele comprou?
+
+# lp-3142 · nível 2 · enunciado com 244 letras (até 160) · texto até 105 letras com esta pergunta
+# opções: *Na quadra; equipe azul e equipe amarela. | No pátio; equipe verde e equipe branca. | Na quadra; equipe azul e equipe verde.
+# explicação: O texto afirma que o jogo foi na quadra entre a equipe azul e a equipe amarela.
+lp-3142 | texto=Na aula de educação física, o professor Bruno dividiu os alunos em duas equipes na quadra. A equipe azul jogou contra a equipe amarela usando uma bola de borracha. O jogo terminou empatado. | pergunta=Onde aconteceu o jogo e quais eram as equipes?
+
+# lp-3143 · nível 2 · enunciado com 258 letras (até 160) · texto até 97 letras com esta pergunta
+# opções: Com a prima Ana, na mesa da cozinha. | Com o irmão Davi, na mesa da cozinha. | *Com o irmão Davi, no sofá da sala.
+# explicação: O texto informa que ela sentou no sofá da sala com o irmão Davi.
+lp-3143 | texto=Bia ganhou um álbum de figurinhas de animais no dia do seu aniversário. Na terça-feira à noite, ela sentou no sofá da sala com o irmão Davi para colar os cromos. Juntos, completaram três páginas. | pergunta=Com quem Bia colou as figurinhas e onde eles sentaram?
+
+# lp-3144 · nível 2 · enunciado com 263 letras (até 160) · texto até 92 letras com esta pergunta
+# opções: *Vermelha; perto do lago do parque. | Azul; na porta da escola do bairro. | Vermelha; na entrada da escola.
+# explicação: Lucas tinha uma bicicleta vermelha e encontrou Henrique perto do lago.
+lp-3144 | texto=Logo após o almoço, Lucas pegou sua bicicleta vermelha e colocou o capacete. Ele pedalou pela ciclovia do parque até encontrar o amigo Henrique perto do lago. Os dois voltaram antes de escurecer. | pergunta=Qual era a cor da bicicleta e onde Lucas encontrou o amigo?
+
+# lp-3145 · nível 2 · enunciado com 268 letras (até 160) · texto até 88 letras com esta pergunta
+# opções: Numa sacola no quarto; às duas horas. | *Numa caixa no armário; às quatro horas. | Numa caixa no armário; às duas horas.
+# explicação: Os enfeites estavam numa caixa de papelão no armário e a festa começou às quatro horas.
+lp-3145 | texto=Dona Helena guardou os enfeites de festa dentro de uma caixa de papelão no armário. No domingo seguinte, ela tirou balões coloridos e fitas para decorar a varanda. A festa começou às quatro horas. | pergunta=Onde os enfeites estavam guardados e que horas começou a festa?
+
+# lp-3146 · nível 2 · enunciado com 264 letras (até 160) · texto até 99 letras com esta pergunta
+# opções: *Na sexta-feira; um chaveiro de golfinho. | No domingo; um livro de tubarões. | Na sexta-feira; um livro de tubarões.
+# explicação: A visita foi na sexta-feira pela manhã e ele ganhou um chaveiro de golfinho.
+lp-3146 | texto=Na sexta-feira, a família de Gabriel visitou o aquário municipal pela manhã. Todos admiraram os tubarões e as tartarugas marinhas nos tanques iluminados. Na saída, Gabriel ganhou um chaveiro de golfinho. | pergunta=Quando foi a visita e o que Gabriel ganhou na saída?
+
+# lp-3147 · nível 2 · enunciado com 254 letras (até 160) · texto até 97 letras com esta pergunta
+# opções: No sofá da sala; receita de bolo de fubá. | Na cadeira de balanço; uma história. | *Na cadeira de balanço; receita de pão.
+# explicação: Ela sentou na cadeira de balanço da varanda e procurou a receita de pão de milho.
+lp-3147 | texto=Vovó Marta sentou na cadeira de balanço da varanda com seus óculos de leitura. Ela abriu um livro de receitas antigas para procurar como fazer pão de milho. O gato Mingau dormia aos seus pés. | pergunta=Onde Vovó Marta sentou e o que ela procurava no livro?
+
+# lp-3148 · nível 2 · enunciado com 247 letras (até 160) · texto até 100 letras com esta pergunta
+# opções: Um sanduíche; na escada da biblioteca. | Biscoitos; na mesa do refeitório. | *Biscoitos; no banco sob a mangueira.
+# explicação: Laura dividiu biscoitos integrais e elas sentaram no banco debaixo da mangueira.
+lp-3148 | texto=No recreio de quinta-feira, Laura dividiu seu pacote de biscoitos integrais com a amiga Camila. As duas sentaram no banco debaixo da mangueira do pátio. Depois, beberam água no bebedouro. | pergunta=O que Laura dividiu e onde as duas amigas sentaram?
+
+# lp-3149 · nível 3 · enunciado com 332 letras (até 160) · texto até 99 letras com esta pergunta
+# opções: *Seu José; na terça-feira pela manhã. | Tiago; na segunda-feira à tarde. | Seu José; na segunda-feira à tarde.
+# explicação: O inspetor Seu José encontrou o caderno à tarde e Tiago o pegou de volta na terça-feira de manhã.
+lp-3149 | texto=Na segunda-feira, Tiago levou seu caderno de desenhos para a escola. Durante o recreio, ele deixou o caderno em cima do banco perto da cantina. À tarde, o inspetor Seu José encontrou o caderno e guardou na secretaria. Tiago recuperou o material na terça-feira pela manhã. | pergunta=Quem encontrou o caderno e quando Tiago o recuperou?
+
+# lp-3150 · nível 3 · enunciado com 309 letras (até 160) · texto até 101 letras com esta pergunta
+# opções: *De ônibus; andou a cavalo com o avô. | De carro; colheu jabuticabas no pomar. | De ônibus; colheu jabuticabas no pomar.
+# explicação: Elas viajaram de ônibus e na quarta-feira Clara andou a cavalo com o avô.
+lp-3150 | texto=No início das férias, Clara viajou de ônibus com a mãe para o sítio dos avós em Minas Gerais. No primeiro dia, elas colheram jabuticabas no pomar. Na quarta-feira, Clara andou a cavalo com o avô perto do riacho. Voltaram para casa no domingo à noite. | pergunta=Como Clara viajou e o que ela fez na quarta-feira?
+
+# lp-3151 · nível 3 · enunciado com 334 letras (até 160) · texto até 92 letras com esta pergunta
+# opções: Pintou os planetas; no pátio. | Colou as estrelas; no pátio da escola. | *Colou as estrelas; na biblioteca.
+# explicação: Sofia colou as estrelas no fundo preto e a maquete ficou exposta na biblioteca.
+lp-3151 | texto=Para a feira de ciências, Bruno, Sofia e Lucas montaram uma maquete do sistema solar. Bruno pintou os planetas de isopor, Sofia colou as estrelas no fundo preto e Lucas escreveu as etiquetas com os nomes. O trabalho ficou exposto na biblioteca durante toda a semana. | pergunta=O que Sofia fez na maquete e onde o trabalho ficou exposto?
+
+# lp-3152 · nível 3 · enunciado com 313 letras (até 160) · texto até 94 letras com esta pergunta
+# opções: *No forno a lenha; o filho Carlos. | Na cozinha da padaria; o vizinho Jorge. | No forno a lenha; Dona Marta.
+# explicação: Os pães são assados no forno a lenha do quintal e seu filho Carlos ajuda a levar até a praça.
+lp-3152 | texto=Toda sexta-feira à tarde, Dona Rosa prepara pães caseiros para vender na feira de sábado. Ela usa farinha especial, fermento e assa tudo no forno a lenha do quintal. Na manhã de sábado, seu filho Carlos ajuda a levar as cestas até a praça central. | pergunta=Onde os pães são assados e quem ajuda a levá-los à praça?
+
+# lp-3153 · nível 3 · enunciado com 276 letras (até 160) · texto até 109 letras com esta pergunta
+# opções: Perto do banco de pedra e na roseira. | *Atrás da roseira e no regador verde. | Dentro do regador verde e na varanda.
+# explicação: Pedro achou dois atrás da roseira e um dentro do regador verde; os do banco foram achados por Bia.
+lp-3153 | texto=No domingo de Páscoa, a tia Helena escondeu seis ovinhos de chocolate pelo jardim da casa. Pedro achou dois ovinhos atrás da roseira e um dentro do regador verde. Sua irmã Bia encontrou os outros três perto do banco de pedra. | pergunta=Onde Pedro encontrou os três ovinhos dele?
+
+# lp-3154 · nível 3 · enunciado com 324 letras (até 160) · texto até 95 letras com esta pergunta
+# opções: *Sessenta gibis; no dia cinco de novembro. | Oitenta livros; no mês de outubro. | Sessenta gibis; no mês de outubro.
+# explicação: Os meninos trouxeram sessenta gibis e a entrega ocorreu no dia cinco de novembro.
+lp-3154 | texto=A turma do 3º ano arrecadou livros usados durante o mês de outubro. As meninas juntaram oitenta livros de histórias e os meninos trouxeram sessenta gibis. No dia cinco de novembro, a professora entregou todas as caixas para a biblioteca comunitária do bairro. | pergunta=O que os meninos trouxeram e quando foi feita a entrega?
+
+# lp-3155 · nível 3 · enunciado com 306 letras (até 160) · texto até 90 letras com esta pergunta
+# opções: *Em copos na mesa; brincaram de sombras. | Em cima da geladeira; leram livros. | Em copos na mesa; leram livros.
+# explicação: As velas ficaram dentro de copos na mesa da sala e eles brincaram de sombras na parede.
+lp-3155 | texto=Ontem à noite, faltou energia elétrica na rua de Mateus por causa do vento forte. O pai acendeu duas velas grandes e colocou dentro de copos de vidro na mesa da sala. Enquanto esperavam a luz voltar, eles brincaram de sombras na parede. | pergunta=Onde as velas foram colocadas e o que eles fizeram no escuro?
+
+# lp-3156 · nível 3 · enunciado com 315 letras (até 160) · texto até 93 letras com esta pergunta
+# opções: A enfermeira; uma escova gigante. | Doutora Paula; uma escova gigante. | *Doutora Paula; kit com pasta e fio.
+# explicação: A dentista Doutora Paula visitou a escola e entregou um kit com pasta e fio dental.
+lp-3156 | texto=Na quarta-feira, a dentista Doutora Paula visitou a escola para conversar com as crianças. Ela mostrou uma escova gigante e ensinou como limpar bem todos os dentes após as refeições. No final, entregou um kit com pasta e fio dental para cada aluno. | pergunta=Quem visitou a escola e o que cada aluno recebeu no final?
+
+# lp-3157 · nível 3 · enunciado com 274 letras (até 160) · texto até 105 letras com esta pergunta
+# opções: Caminharam pela trilha das borboletas. | *Passearam no lago num pedalinho azul. | Foram embora para casa imediatamente.
+# explicação: Depois do lanche, alugaram um pedalinho azul para passear no lago grande.
+lp-3157 | texto=No sábado pela manhã, Papai levou Lucas e Igor ao parque ecológico. Primeiro eles caminharam pela trilha das borboletas até o mirante de madeira. Depois do lanche, alugaram um pedalinho azul para passear no lago grande. | pergunta=O que eles fizeram depois do lanche no parque?
+
+# lp-3158 · nível 3 · enunciado com 325 letras (até 160) · texto até 97 letras com esta pergunta
+# opções: *Na lavanderia; um filhote amarelo. | Na cozinha; um filhote branco e preto. | No quarto; dois filhotes amarelos.
+# explicação: Os filhotes nasceram na lavanderia e Júlia adotou um dos filhotes amarelos.
+lp-3158 | texto=A gatinha Mimi teve quatro filhotes dentro de uma caixa forrada com panos macios na lavanderia. Dois filhotes eram brancos com manchas pretas e os outros dois eram totalmente amarelos. Quando completaram dois meses, a prima Júlia adotou um dos filhotes amarelos. | pergunta=Onde os filhotes nasceram e qual filhote Júlia adotou?
+
+# lp-3159 · nível 3 · enunciado com 303 letras (até 160) · texto até 93 letras com esta pergunta
+# opções: Nas estantes verdes perto da janela. | *Nas prateleiras azuis ao lado da mesa. | No balcão da entrada da biblioteca.
+# explicação: Baleias são animais, e os livros de animais ficam nas prateleiras azuis ao lado da mesa.
+lp-3159 | texto=Na biblioteca da cidade, os livros de aventuras ficam nas estantes verdes perto da janela. Os livros de animais ficam nas prateleiras azuis ao lado da mesa de leitura. Na sexta-feira, Davi pegou um livro sobre baleias e sentou para ler. | pergunta=Em quais prateleiras Davi encontrou o livro sobre baleias?
+
+# lp-3160 · nível 3 · enunciado com 307 letras (até 160) · texto até 97 letras com esta pergunta
+# opções: Na sala redonda; foguetes de verdade. | *No salão principal; vídeo de planetas. | No salão principal; fotos de estrelas.
+# explicação: O esqueleto ficava no salão principal e na sala redonda assistiram a um vídeo sobre os planetas.
+lp-3160 | texto=Durante o passeio ao museu de ciências, a turma do 3º ano viu o esqueleto gigante de um dinossauro no salão principal. Em seguida, entraram em uma sala redonda com teto escuro para assistir a um vídeo sobre os planetas. Todos adoraram a sessão. | pergunta=Onde estava o esqueleto e o que viram na sala redonda?
+
+# lp-3161 · nível 3 · enunciado com 291 letras (até 160) · texto até 85 letras com esta pergunta
+# opções: Cinquenta laranjas numa caixa de madeira. | Trinta laranjas numa cesta de palha. | *Trinta laranjas num saco de rede.
+# explicação: O texto informa que ele separou trinta laranjas num saco de rede para Dona Marta.
+lp-3161 | texto=Tio Pedro colheu laranjas no sítio na manhã de domingo. Ele separou trinta laranjas doces em um saco de rede para dar à vizinha Dona Marta. As outras cinquenta laranjas ele levou para fazer suco no almoço da família. | pergunta=Quantas laranjas Tio Pedro deu à vizinha e como estavam guardadas?
+
+# lp-3162 · nível 3 · enunciado com 303 letras (até 160) · texto até 109 letras com esta pergunta
+# opções: *Um telefone de disco, do seu avô. | Uma moeda antiga, do seu pai. | Um telefone de disco, do seu pai.
+# explicação: Camila levou um telefone de disco preto que pertencia ao seu avô.
+lp-3162 | texto=Na quinta-feira, a professora Ana pediu que os alunos trouxessem objetos antigos para uma exposição na sala. Camila levou um telefone de disco preto do seu avô, e Pedro trouxe uma moeda de mil novecentos e oitenta. A exposição aconteceu na sexta-feira. | pergunta=O que Camila levou e de quem era o objeto?
+
+# lp-3163 · nível 3 · enunciado com 287 letras (até 160) · texto até 100 letras com esta pergunta
+# opções: *No refeitório; Helena venceu a final. | Na biblioteca; Pedro venceu a final. | No refeitório; todos ganharam ouro.
+# explicação: As partidas ocorreram no refeitório e Helena venceu a final na sexta-feira.
+lp-3163 | texto=No campeonato de xadrez da escola, participaram dezesseis alunos do 3º e do 4º ano. As partidas aconteceram no refeitório depois das aulas. Na final, disputada na sexta-feira, Helena venceu o jogo e ganhou uma medalha de prata. | pergunta=Onde aconteceram as partidas e quem venceu a final?
+
+# lp-3164 · nível 3 · enunciado com 310 letras (até 160) · texto até 81 letras com esta pergunta
+# opções: No sábado; eram peixinhos dourados. | *Na terça-feira; eram peixinhos laranjas. | Na terça-feira; eram peixinhos azuis.
+# explicação: Ela trouxe dois peixinhos laranjas da loja na terça-feira.
+lp-3164 | texto=Mamãe comprou um aquário retangular no sábado. No domingo, ela lavou as pedrinhas coloridas, colocou plantas artificiais e encheu com água tratada. Só na terça-feira ela trouxe dois peixinhos laranjas da loja para morar no aquário. | pergunta=Quando os peixinhos foram colocados no aquário e qual era a cor deles?
+
+# lp-3165 · nível 3 · enunciado com 308 letras (até 160) · texto até 94 letras com esta pergunta
+# opções: Uma ciranda com fitas; refrigerante. | Uma dança folclórica; refrigerante. | *Uma dança folclórica; suco de uva.
+# explicação: O 3º ano apresentou uma dança folclórica e todos beberam suco de uva.
+lp-3165 | texto=Na festa de encerramento do ano, cada turma apresentou uma dança no pátio coberto. O 2º ano dançou ciranda com fitas coloridas, e o 3º ano apresentou uma dança folclórica com chapéus de palha. No final, todos lancharam salgados e suco de uva. | pergunta=O que o 3º ano apresentou e o que todos beberam no final?
+
+# lp-3166 · nível 3 · enunciado com 283 letras (até 160) · texto até 98 letras com esta pergunta
+# opções: No quintal; uma pipa colorida. | *Na garagem; um carrinho de rolimã. | Na garagem; uma pipa colorida.
+# explicação: O baú ficava na garagem e Vovô ensinou Lucas a fazer um carrinho de rolimã.
+lp-3166 | texto=Vovô guardou suas ferramentas velhas em um baú de madeira na garagem. No sábado, Lucas ajudou a limpar as chaves de fenda e os martelos com um pano seco. Em agradecimento, Vovô ensinou Lucas a fazer um carrinho de rolimã. | pergunta=Onde ficava o baú e o que Vovô ensinou Lucas a fazer?
+
+# lp-3167 · nível 3 · enunciado com 309 letras (até 160) · texto até 86 letras com esta pergunta
+# opções: *Seu Antônio; cinco mudas por turma. | Os alunos; vinte mudas por turma. | Seu Antônio; vinte mudas por turma.
+# explicação: Seu Antônio ajudou a cavar e cada turma regava cinco mudas todas as manhãs.
+lp-3167 | texto=Durante a semana do meio ambiente, os alunos plantaram vinte mudas de árvores ao redor da praça do bairro. O jardineiro Seu Antônio ajudou a cavar os buracos na terra. Cada turma ficou responsável por regar cinco mudas todas as manhãs. | pergunta=Quem ajudou a cavar os buracos e quantas mudas cada turma regava?
+
+# lp-3168 · nível 3 · enunciado com 300 letras (até 160) · texto até 85 letras com esta pergunta
+# opções: O guarda-chuva; na segunda-feira. | *Uma capa azul; na quarta-feira. | Uma capa azul; no domingo.
+# explicação: Na segunda-feira ela usou a capa azul da mãe e recuperou seu guarda-chuva na quarta-feira.
+lp-3168 | texto=Bia esqueceu seu guarda-chuva amarelo na casa da tia Clara no domingo. Na segunda-feira choveu forte, então Bia foi para a escola usando uma capa azul da mãe. Na quarta-feira, tia Clara trouxe o guarda-chuva amarelo de volta. | pergunta=O que Bia usou na segunda-feira e quando recuperou o guarda-chuva?
+
+# lp-3169 · nível 3 · enunciado com 294 letras (até 160) · texto até 89 letras com esta pergunta
+# opções: Na frente da barraca; às seis horas. | *No meio da barraca; às sete horas. | No meio da barraca; às seis horas.
+# explicação: As bananas ficam no meio da barraca e Dona Lúcia chega às sete horas.
+lp-3169 | texto=No mercado municipal, a barraca de frutas do Seu Manuel abre às seis da manhã. Ele organiza maçãs vermelhas na frente, bananas no meio e abacaxis no fundo. Dona Lúcia sempre chega às sete horas para comprar bananas maduras. | pergunta=Onde ficam as bananas na barraca e que horas Dona Lúcia chega?
+
+# lp-3170 · nível 3 · enunciado com 298 letras (até 160) · texto até 91 letras com esta pergunta
+# opções: Do avô; da janela do quarto. | *Do padrinho; do terraço da casa. | Do padrinho; da janela do quarto.
+# explicação: Ele ganhou o telescópio do padrinho e observou o céu do terraço da casa.
+lp-3170 | texto=Rafael ganhou um telescópio pequeno de presente do padrinho no mês de julho. Na sexta-feira à noite, como o céu estava sem nuvens, eles subiram até o terraço da casa. Rafael conseguiu ver a Lua cheia e várias estrelas brilhantes. | pergunta=De quem Rafael ganhou o telescópio e de onde observou o céu?
+
+# lp-3171 · nível 3 · enunciado com 298 letras (até 160) · texto até 95 letras com esta pergunta
+# opções: Marina; com leite condensado. | *Caio; com suco de laranja. | Caio; com leite condensado.
+# explicação: Caio lavou os morangos e misturaram todas as frutas com suco de laranja.
+lp-3171 | texto=Na aula de culinária da escola, os alunos prepararam salada de frutas no refeitório. Marina cortou as bananas, Caio lavou os morangos e a professora picou os abacaxis. Depois, misturaram tudo com suco de laranja em uma tigela grande. | pergunta=Quem lavou os morangos e com o que misturaram as frutas?
+
+# lp-3172 · nível 3 · enunciado com 267 letras (até 160) · texto até 102 letras com esta pergunta
+# opções: Amarela; perto da roseira. | *Verde; ao lado da cerca do jardim. | Verde; perto da roseira do jardim.
+# explicação: A bolinha de tênis era verde e Rex a encontrou ao lado da cerca.
+lp-3172 | texto=O cachorro Rex enterrou sua bolinha de tênis verde perto da cerca do jardim. No dia seguinte, ele procurou perto da roseira e não achou nada. Só quando cavou ao lado da cerca encontrou a bolinha suja de terra. | pergunta=Qual era a cor da bolinha e onde Rex a encontrou?
+
+# lp-3173 · nível 3 · enunciado com 288 letras (até 160) · texto até 101 letras com esta pergunta
+# opções: Tambor; no pátio da escola. | Flauta doce; no auditório. | *Flauta doce; na avenida principal.
+# explicação: Sofia tocou flauta doce e o desfile foi na avenida principal.
+lp-3173 | texto=Na terça-feira, a banda da escola ensaiou no auditório para o desfile da cidade. Lucas tocou tambor, Sofia tocou flauta doce e Henrique segurou o estandarte da escola. O desfile aconteceu no domingo de manhã na avenida principal. | pergunta=Qual instrumento Sofia tocou e onde foi o desfile?
+
+# lp-3174 · nível 3 · enunciado com 271 letras (até 160) · texto até 103 letras com esta pergunta
+# opções: De pano vermelho; no pátio. | *De feltro preto; no ginásio. | De feltro preto; no pátio.
+# explicação: O tapa-olho foi feito de feltro preto e a festa ocorreu no ginásio.
+lp-3174 | texto=Dona Clara costurou uma fantasia de pirata para Pedro usar na festa da escola. Ela usou uma camisa listrada, um lenço vermelho na cabeça e fez um tapa-olho de feltro preto. A festa foi no sábado à tarde no ginásio. | pergunta=Do que era o tapa-olho e onde aconteceu a festa?
+
+# lp-3175 · nível 3 · enunciado com 289 letras (até 160) · texto até 96 letras com esta pergunta
+# opções: Perto do lago; sementes de girassol. | Na estufa de vidro; vasos de barro. | *Na estufa de vidro; mudas de hortelã.
+# explicação: As orquídeas ficavam na estufa de vidro e compraram mudas de hortelã na lojinha.
+lp-3175 | texto=No domingo, a família de Igor foi visitar o jardim botânico da cidade. Eles caminharam pela estufa de vidro cheia de orquídeas e depois viram vitórias-régias no lago. Antes de ir embora, compraram mudas de hortelã na lojinha. | pergunta=Onde estavam as orquídeas e o que compraram na lojinha?
+
+# lp-3176 · nível 3 · enunciado com 288 letras (até 160) · texto até 99 letras com esta pergunta
+# opções: *Espigas de milho; o tio Marcos. | Pães de queijo; o tio Marcos. | Espigas de milho; os primos.
+# explicação: Eles assaram espigas de milho na brasa enquanto o tio Marcos contava histórias.
+lp-3176 | texto=Durante o acampamento no sítio, os primos acenderam uma pequena fogueira longe das árvores. O tio Marcos contou histórias engraçadas enquanto assavam espigas de milho na brasa. Quando o fogo apagou, todos entraram nas barracas. | pergunta=O que eles assaram na brasa e quem contou histórias?
+
+# lp-3177 · nível 3 · enunciado com 307 letras (até 160) · texto até 88 letras com esta pergunta
+# opções: Perto da porta; duas almofadas. | No fundo da sala; duas almofadas. | *No fundo da sala; quatro almofadas.
+# explicação: O cantinho ficava no fundo da sala e tinha quatro almofadas grandes.
+lp-3177 | texto=A professora Paula organizou um cantinho da leitura no fundo da sala de aula. Ela colocou um tapete colorido, quatro almofadas grandes e uma caixa com gibis e livros de fábulas. Os alunos podiam ler lá sempre que terminavam as tarefas. | pergunta=Onde ficava o cantinho da leitura e quantas almofadas havia lá?
+
+# lp-3178 · nível 3 · enunciado com 302 letras (até 160) · texto até 92 letras com esta pergunta
+# opções: Para examinar os dentes; armação azul. | Para examinar os olhos; armação azul. | *Para examinar os olhos; armação lilás.
+# explicação: Ela foi examinar os olhos e escolheu óculos com armação lilás.
+lp-3178 | texto=Na sexta-feira, Papai levou Mariana ao consultório do Doutor Roberto para examinar os olhos. O médico pediu que ela lesse letras de vários tamanhos em um quadro iluminado. Na semana seguinte, Mariana escolheu óculos com armação lilás. | pergunta=Para que Mariana foi ao médico e qual era a cor dos óculos?
+
+# lp-3179 · nível 3 · enunciado com 286 letras (até 160) · texto até 93 letras com esta pergunta
+# opções: Às duas da tarde; roupas de inverno. | Por volta das dez; brinquedos. | *Por volta das dez; livros novos.
+# explicação: Seu Luiz passa por volta das dez da manhã e o pacote trazia livros novos.
+lp-3179 | texto=O carteiro Seu Luiz passa na rua de Helena todos os dias por volta das dez da manhã. Na quarta-feira, ele entregou um pacote quadrado endereçado à mãe de Helena. Dentro da caixa havia livros novos pedidos pela internet. | pergunta=Que horas o carteiro passa e o que havia dentro do pacote?
+
+# lp-3180 · nível 3 · enunciado com 271 letras (até 160) · texto até 104 letras com esta pergunta
+# opções: *Numa bacia com água; até a oficina. | Olhando com uma lupa; foram à loja. | Numa bacia com água; ficaram em casa.
+# explicação: Eles foram à oficina e o mecânico mergulhou a câmara numa bacia com água.
+lp-3180 | texto=No sábado, Tiago e seu pai foram até a oficina consertar o pneu da bicicleta. O mecânico mergulhou a câmara de ar em uma bacia com água para achar o furo. Depois de colar um remendo redondo, encheu o pneu novamente. | pergunta=Como o mecânico achou o furo e onde eles foram?
+
+# lp-3181 · nível 3 · enunciado com 282 letras (até 160) · texto até 96 letras com esta pergunta
+# opções: De tigre; na parede da sala. | De leão; na parede da sala. | *De leão; no varal do corredor.
+# explicação: Lucas fez uma máscara de leão e penduraram todas no varal do corredor.
+lp-3181 | texto=Na aula de arte, os alunos fizeram máscaras de animais usando pratos de papelão e tinta guache. Lucas fez uma máscara de leão com juba de lã amarela. No final da aula, penduraram todas as máscaras no varal do corredor. | pergunta=De que animal era a máscara de Lucas e onde penduraram?
+
+# lp-3182 · nível 3 · enunciado com 281 letras (até 160) · texto até 97 letras com esta pergunta
+# opções: No quarto; a filha Clara. | *Na sala; a neta Sofia. | Na sala; a filha Clara.
+# explicação: A máquina fica na sala e Vovó Nina deu a colcha para a neta Sofia.
+lp-3182 | texto=Vovó Nina costura colchas de retalhos na máquina antiga da sala. Na terça-feira, ela juntou quadrados de tecido azul, verde e florido para fazer uma manta. No domingo, deu a colcha pronta de presente para a neta Sofia. | pergunta=Onde fica a máquina de costura e quem ganhou a colcha?
+
+# lp-3183 · nível 3 · enunciado com 300 letras (até 160) · texto até 90 letras com esta pergunta
+# opções: *Na praia; cem pontos. | Na praça; cinquenta pontos. | Na praia; cinquenta pontos.
+# explicação: Eles recolheram as garrafas na praia pela manhã e ganharam cem pontos.
+lp-3183 | texto=Durante a gincana ecológica, a equipe Estrela recolheu garrafas plásticas na praia pela manhã. À tarde, os alunos lavaram as garrafas na escola e entregaram no posto de reciclagem do bairro. A equipe ganhou cem pontos pela tarefa. | pergunta=Onde recolheram as garrafas e quantos pontos a equipe ganhou?
+
+# lp-3225 · nível 2 · enunciado com 212 letras (até 160) · texto até 114 letras com esta pergunta
+# opções: *Lucas foi pescar no rio com o tio. | Lucas limpou o balde no quintal. | O tio comprou peixes na feira.
+# explicação: O texto junta a saída com vara e balde e a ida ao rio para mostrar que foram pescar.
+lp-3225 | texto=No domingo de manhã, Lucas pegou sua vara de pescar e um balde. Ele foi com o tio até a beira do rio. Os dois ficaram em silêncio esperando os peixes morderem a isca. | pergunta=Qual é a ideia principal desse texto?
+
+# lp-3226 · nível 2 · enunciado com 211 letras (até 160) · texto até 116 letras com esta pergunta
+# opções: *De uma menina que fez um brinquedo reciclado. | De uma turma que limpou o pátio da escola. | De uma loja que vende carrinhos novos.
+# explicação: Clara juntou materiais recicláveis e usou cola e tesoura para criar um brinquedo.
+lp-3226 | texto=Clara separou papelão, garrafas plásticas e tampinhas coloridas. Com cola e tesoura, ela montou um carrinho de brinquedo. Depois mostrou o resultado para toda a turma. | pergunta=Do que o texto fala principalmente?
+
+# lp-3227 · nível 2 · enunciado com 215 letras (até 160) · texto até 126 letras com esta pergunta
+# opções: *Dona Marta recolhendo roupas antes da chuva. | Dona Marta lavando roupas no tanque. | O vento derrubando as árvores da rua.
+# explicação: Ao ver os sinais de chuva, Dona Marta tirou as roupas do varal para não molharem.
+lp-3227 | texto=O céu ficou coberto de nuvens cinzentas e o vento balançou as árvores. Dona Marta correu para o quintal e recolheu todas as roupas do varal. Logo depois, caíram os primeiros pingos. | pergunta=Sobre o que o texto fala?
+
+# lp-3228 · nível 2 · enunciado com 212 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: *Téo brincando de marceneiro com suas ferramentas. | Téo consertando a porta velha da cozinha. | Téo guardando os brinquedos no armário.
+# explicação: O texto mostra Téo usando suas ferramentas de madeira para brincar de marceneiro.
+lp-3228 | texto=Téo ganhou uma caixa de ferramentas de madeira. Ele apertou parafusos de brinquedo e bateu com o martelinho na bancada. Passou a tarde inteira fingindo ser marceneiro. | pergunta=Qual é o assunto principal do texto?
+
+# lp-3229 · nível 2 · enunciado com 211 letras (até 160) · texto até 117 letras com esta pergunta
+# opções: *A família preparando o carro e lanches para viajar. | A família voltando cansada de um passeio. | Papai levando o carro para lavar no posto.
+# explicação: As ações do pai e da mãe mostram os preparativos da família antes da viagem.
+lp-3229 | texto=Antes de viajar, papai conferiu o óleo do carro e calibrou os pneus. Mamãe guardou água e lanches numa bolsa térmica. Todos queriam fazer uma viagem tranquila e segura. | pergunta=Qual é a ideia principal do texto?
+
+# lp-3231 · nível 2 · enunciado com 201 letras (até 160) · texto até 118 letras com esta pergunta
+# opções: *Uma brincadeira de acertar a bola no cesto. | Uma aula de pintura na sala de artes. | Uma corrida de bicicleta na praça.
+# explicação: O texto descreve as crianças jogando e comemorando pontos ao acertar a bola no cesto.
+lp-3231 | texto=No recreio, a turma formou duas filas no pátio. Cada criança tentava acertar a bola dentro do cesto colorido. Quando alguém marcava ponto, todos batiam palmas. | pergunta=Qual é o tema principal do texto?
+
+# lp-3233 · nível 2 · enunciado com 206 letras (até 160) · texto até 117 letras com esta pergunta
+# opções: *Nina montando uma pequena horta na varanda. | Nina colhendo frutas no quintal da avó. | Nina limpando as garrafas para reciclar.
+# explicação: Ao plantar temperos em garrafas na varanda, Nina criou uma pequena horta.
+lp-3233 | texto=Nina colocou terra adubada em três garrafas cortadas. Depois plantou mudinhas de hortelã, manjericão e cebolinha. Pendurou tudo na parede da varanda onde bate sol. | pergunta=Qual é a ideia principal do texto?
+
+# lp-3234 · nível 2 · enunciado com 220 letras (até 160) · texto até 116 letras com esta pergunta
+# opções: *Do trabalho do padeiro preparando pães cedo. | Dos clientes comprando bolos na padaria. | De uma família tomando café da manhã.
+# explicação: O texto relata as etapas feitas pelo padeiro desde a madrugada até assar os pães.
+lp-3234 | texto=O padeiro acordou ainda de madrugada e acendeu o forno. Misturou farinha, água, fermento e sovou a massa com força. Quando o dia clareou, o cheiro de pão quentinho tomou a rua. | pergunta=Do que o texto fala principalmente?
+
+# lp-3235 · nível 2 · enunciado com 208 letras (até 160) · texto até 125 letras com esta pergunta
+# opções: *Beto procurando e achando peças perdidas do jogo. | Beto vencendo uma partida difícil de dominó. | Beto ganhando um jogo novo de aniversário.
+# explicação: O texto conta como Beto notou a falta das peças, procurou pela sala e as encontrou.
+lp-3235 | texto=Beto abriu a caixa de jogos e percebeu que faltavam duas peças do dominó. Ele procurou debaixo da mesa e atrás da estante. Achou as peças perto do tapete e completou o jogo. | pergunta=Qual é o assunto do texto?
+
+# lp-3236 · nível 2 · enunciado com 212 letras (até 160) · texto até 126 letras com esta pergunta
+# opções: *Uma aula de geografia usando o globo terrestre. | Uma viagem de navio pelos grandes oceanos. | Um desenho dos planetas do sistema solar.
+# explicação: A professora usou o globo terrestre para ensinar sobre oceanos, continentes e países.
+lp-3236 | texto=A professora levou um globo terrestre para a sala de aula. Ela girou o globo e mostrou onde ficam os oceanos e os continentes. Os alunos fizeram várias perguntas sobre os países. | pergunta=Sobre o que fala o texto?
+
+# lp-3237 · nível 2 · enunciado com 214 letras (até 160) · texto até 117 letras com esta pergunta
+# opções: *Sofia preparando vitamina de morango para a família. | Sofia comprando frutas na feira do bairro. | Sofia lavando a louça depois do almoço.
+# explicação: Lavar morangos, bater com leite e servir mostram Sofia fazendo vitamina para a família.
+lp-3237 | texto=Sofia vestiu o avental e lavou bem os morangos. Ela bateu as frutas com leite no liquidificador e serviu em copos altos. O lanche refrescou toda a família na tarde quente. | pergunta=Qual é a ideia principal do texto?
+
+# lp-3238 · nível 2 · enunciado com 207 letras (até 160) · texto até 131 letras com esta pergunta
+# opções: *Da alegria de Totó ao receber o dono em casa. | De Totó latindo com medo de trovões. | De Totó passeando sozinho pela rua.
+# explicação: O rabo abanando, os latidos alegres e os pulos mostram a festa de Totó na chegada do dono.
+lp-3238 | texto=O cachorro Totó ficou sentado perto da porta balançando o rabo. Assim que ouviu passos no corredor, começou a latir alegre. Quando o dono abriu a porta, Totó pulou de felicidade. | pergunta=Do que o texto fala?
+
+# lp-3239 · nível 2 · enunciado com 217 letras (até 160) · texto até 112 letras com esta pergunta
+# opções: *Alunos observando pequenos detalhes com lupas. | Alunos coletando lixo no jardim da escola. | Alunos desenhando animais grandes no caderno.
+# explicação: O texto mostra os estudantes usando lupas para enxergar detalhes de elementos da natureza.
+lp-3239 | texto=Na aula de ciências, cada dupla recebeu uma lupa. As crianças observaram folhas secas, pedrinhas e asas de insetos. Todos ficaram admirados ao ver detalhes tão pequenos. | pergunta=Qual é o assunto principal desse texto?
+
+# lp-3240 · nível 2 · enunciado com 201 letras (até 160) · texto até 126 letras com esta pergunta
+# opções: *Davi economizando dinheiro para comprar um brinquedo. | Davi perdendo suas moedas no caminho da escola. | Davi ganhando um carrinho de presente do tio.
+# explicação: Davi guardou moedas por meses e usou sua economia para comprar o carrinho.
+lp-3240 | texto=Davi juntou moedas durante três meses dentro de uma lata. Na sexta-feira, contou tudo com a ajuda da mãe. Com o dinheiro guardado, comprou o carrinho que tanto queria. | pergunta=Sobre o que o texto fala?
+
+# lp-3241 · nível 2 · enunciado com 218 letras (até 160) · texto até 117 letras com esta pergunta
+# opções: *O sucesso da apresentação musical dos alunos. | A compra de novos instrumentos para a escola. | Uma aula silenciosa de leitura na biblioteca.
+# explicação: Os ensaios e os aplausos dos pais mostram o sucesso da apresentação musical da turma.
+lp-3241 | texto=A turma ensaiou uma música com flautas e chocalhos durante semanas. No dia da apresentação, os pais encheram o auditório. Ao final, todos aplaudiram de pé os pequenos músicos. | pergunta=Qual é a ideia principal do texto?
+
+# lp-3244 · nível 2 · enunciado com 217 letras (até 160) · texto até 126 letras com esta pergunta
+# opções: *Pai e filho construindo uma casinha para passarinhos. | Pai e filho consertando a cerca do quintal. | Um sabiá fazendo um ninho dentro da sala de casa.
+# explicação: Eles construíram, pintaram e penduraram na árvore uma casinha que atraiu um sabiá.
+lp-3244 | texto=Pedro e o pai cortaram ripas de madeira e pregaram tudo com cuidado. Pintaram a casinha de telhado vermelho e colocaram na árvore do quintal. Logo um sabiá veio visitar o novo abrigo. | pergunta=Sobre o que fala o texto?
+
+# lp-3245 · nível 2 · enunciado com 220 letras (até 160) · texto até 117 letras com esta pergunta
+# opções: *A organização dos novos gibis na biblioteca. | A venda de revistas usadas na feira. | A leitura de jornais antigos pelos professores.
+# explicação: Etiquetar e arrumar os gibis nas prateleiras preparou as revistas para os alunos lerem.
+lp-3245 | texto=A biblioteca recebeu uma caixa cheia de gibis novos. Os alunos ajudaram a colar etiquetas e arrumar as revistas nas prateleiras. No dia seguinte, todos já podiam ler no recreio. | pergunta=Qual é a ideia principal do texto?
+
+# lp-3247 · nível 2 · enunciado com 212 letras (até 160) · texto até 118 letras com esta pergunta
+# opções: *Moradores cuidando e limpando a praça do bairro. | Crianças jogando futebol no campo da escola. | A construção de um prédio novo na esquina.
+# explicação: Podar, pintar bancos e limpar mostram os moradores cuidando juntos da praça.
+lp-3247 | texto=No sábado, o bairro organizou um mutirão na praça. Moradores podaram galhos, pintaram os bancos e recolheram folhas secas. A praça ficou linda para as famílias passearem. | pergunta=Qual é o tema principal do texto?
+
+# lp-3249 · nível 2 · enunciado com 217 letras (até 160) · texto até 117 letras com esta pergunta
+# opções: *A rotina tranquila de Rui na hora de dormir. | Rui acordando atrasado para ir à escola. | Rui lendo um livro sozinho pela manhã.
+# explicação: Escovar os dentes, pôr pijama e ouvir história fazem parte da rotina de dormir de Rui.
+lp-3249 | texto=Antes de dormir, Rui escovou os dentes e vestiu o pijama. Deitou na cama e ouviu uma história contada pelo pai. Quando a história acabou, ele já estava com os olhos fechados. | pergunta=Qual é a ideia principal do texto?
+
+# lp-3250 · nível 3 · enunciado com 263 letras (até 160) · texto até 105 letras com esta pergunta
+# opções: *Ela foi feliz para a escola mesmo em dia chuvoso. | Ela voltou para casa porque esqueceu o guarda-chuva. | Ela ficou triste por causa das poças na calçada.
+# explicação: As ruas molhadas, galochas e capa mostram chuva, e o sorriso mostra que ela estava contente.
+lp-3250 | texto=Mariana olhou pela janela e viu as ruas molhadas. Calçou suas galochas amarelas e vestiu a capa impermeável. Pegou a mochila e saiu pulando as poças da calçada. Mesmo sem sol, ela sorria no caminho da escola. | pergunta=O que podemos entender sobre o dia de Mariana?
+
+# lp-3251 · nível 3 · enunciado com 263 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: *A comemoração de um gol decisivo no fim do jogo. | O treino silencioso dos jogadores antes da partida. | A tristeza da torcida com a derrota do time.
+# explicação: O gol marcado faltando um minuto desempatou o jogo e fez a torcida vibrar.
+lp-3251 | texto=O estádio estava lotado e a torcida cantava sem parar. Faltava apenas um minuto para o apito final e o placar marcava empate. O atacante chutou forte no canto e a bola entrou. Todos pularam abraçados nas arquibancadas. | pergunta=Qual é a ideia principal dessa cena?
+
+# lp-3252 · nível 3 · enunciado com 287 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: *O esforço de Téo nos estudos trouxe um bom resultado. | Téo achou a prova difícil e não conseguiu terminar. | O pai ajudou Téo a fazer as contas durante a aula.
+# explicação: Estudar a semana toda e ganhar uma estrela dourada indicam que Téo foi muito bem na atividade.
+lp-3252 | texto=Téo passou a semana inteira estudando as tabuadas com fichas coloridas. No dia da atividade, leu cada questão com calma e conferiu suas contas. Quando recebeu a folha corrigida, viu uma estrela dourada no topo. Ele correu para mostrar ao pai. | pergunta=O que o texto mostra principalmente?
+
+# lp-3253 · nível 3 · enunciado com 300 letras (até 160) · texto até 117 letras com esta pergunta
+# opções: *Bia preparou uma surpresa de aniversário para a mãe. | Bia sujou a cozinha e ficou de castigo sem sobremesa. | A mãe estava ensinando Bia a limpar o fogão.
+# explicação: O bolo assando, o presente escondido e o cartão de parabéns revelam uma festa surpresa para a mãe.
+lp-3253 | texto=Na cozinha, havia farinha espalhada na mesa e cascas de ovos perto da pia. O cheiro doce de chocolate saía do forno quentinho. Bia escondia um pacote embrulhado atrás das costas enquanto a mãe entrava. Na mesa estava escrito 'Parabéns, mamãe!' em um cartão. | pergunta=Qual é a ideia principal do texto?
+
+# lp-3254 · nível 3 · enunciado com 282 letras (até 160) · texto até 116 letras com esta pergunta
+# opções: *Da chegada do outono e do clima mais fresco. | De um dia muito quente de verão na praia. | De uma tempestade que derrubou todas as árvores.
+# explicação: Folhas caindo, vento fresco e fim do calor descrevem a chegada do outono.
+lp-3254 | texto=As folhas das árvores começaram a ficar amareladas e a cair pelo jardim. O vento soprava mais fresco no fim da tarde. As crianças tiraram os casacos leves do armário para brincar na praça. O calor forte dos últimos meses tinha ido embora. | pergunta=Do que o texto fala principalmente?
+
+# lp-3255 · nível 3 · enunciado com 281 letras (até 160) · texto até 111 letras com esta pergunta
+# opções: *Rafa e o pai salvaram um filhote de passarinho. | Rafa levou um passarinho para criar na gaiola. | O passarinho machucou a asa ao bater na janela.
+# explicação: Eles ajudaram o filhote indefeso a voltar em segurança para o ninho junto da mãe.
+lp-3255 | texto=Rafa viu um filhote de passarinho caído perto do arbusto. O bichinho piava baixinho e ainda não sabia voar. Com muito cuidado, Rafa pegou uma escada com o pai e devolveu o filhote ao ninho. A mãe passarinho logo pousou ao lado dele. | pergunta=Qual é a ideia principal dessa história?
+
+# lp-3256 · nível 3 · enunciado com 283 letras (até 160) · texto até 106 letras com esta pergunta
+# opções: *A amizade criada entre Dona Rosa e os passarinhos. | O trabalho de Dona Rosa limpando as janelas. | O barulho dos pássaros atrapalhando o sono dela.
+# explicação: Com paciência e alimento diário, Dona Rosa conquistou a confiança e a companhia dos pássaros.
+lp-3256 | texto=Toda manhã, Dona Rosa coloca alpiste na janela e água limpa na vasilha. No começo, os bem-te-vis ficavam longe, desconfiados. Hoje eles pousam bem pertinho e cantam enquanto ela toma café. A visita das aves alegra o dia da idosa. | pergunta=O que o texto transmite como ideia principal?
+
+# lp-3257 · nível 3 · enunciado com 286 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: *Lucas percebeu que esqueceu seu estojo em casa. | Lucas perdeu o estojo no recreio e nunca achou. | Um colega pegou o estojo de Lucas por engano.
+# explicação: Ao lembrar onde fez a lição, Lucas descobriu que havia deixado o estojo em casa.
+lp-3257 | texto=Lucas abriu o zíper da mochila e procurou em todos os bolsos. Olhou debaixo da carteira e perguntou aos colegas da fila. Sem encontrar o estojo, lembrou que tinha feito a lição na mesa da sala de casa. Suspirou aliviado ao saber onde estava. | pergunta=Qual é o assunto principal do texto?
+
+# lp-3258 · nível 3 · enunciado com 295 letras (até 160) · texto até 102 letras com esta pergunta
+# opções: *Como os castores constroem barreiras e abrigos nos rios. | Por que os castores gostam de nadar no mar salgado. | Como os peixes fogem dos castores durante a noite.
+# explicação: O texto explica os materiais e o motivo pelos quais os castores constroem represas.
+lp-3258 | texto=Os castores cortam galhos com seus dentes fortes e empilham tudo no rio. Eles usam lama e pedras para fechar os espaços entre os troncos. Assim constroem barreiras que formam lagos calmos. Dentro desses lagos ficam suas tocas protegidas. | pergunta=Qual é a ideia principal desse texto informativo?
+
+# lp-3259 · nível 3 · enunciado com 285 letras (até 160) · texto até 116 letras com esta pergunta
+# opções: *Do crescimento da mangueira ao longo do tempo. | Da derrubada das árvores velhas do quintal. | De uma receita de suco feito com mangas verdes.
+# explicação: O texto compara a árvore pequena do início com a árvore grande e frondosa de agora.
+lp-3259 | texto=No início do ano, o pé de manga do quintal era menor que o muro. Com sol, chuva e adubo, o tronco engrossou e novos galhos surgiram. Agora a copa faz uma sombra enorme onde a família arma redes. Todos esperam ansiosos pelas primeiras frutas. | pergunta=Do que o texto fala principalmente?
+
+# lp-3260 · nível 3 · enunciado com 281 letras (até 160) · texto até 117 letras com esta pergunta
+# opções: *Os cuidados para brincar na piscina com segurança. | Como aprender a nadar rápido em águas fundas. | A limpeza da água da piscina nos dias frios.
+# explicação: Protetor, boias, parte rasa e supervisão mostram medidas de segurança na piscina.
+lp-3260 | texto=Antes de entrar na piscina, as crianças passam pela ducha e passam protetor solar. Quem ainda não sabe nadar usa boias nos braços e fica na parte rasa. Um adulto sempre acompanha a brincadeira de perto. Assim todos se divertem sem perigo. | pergunta=Qual é a ideia principal do texto?
+
+# lp-3261 · nível 3 · enunciado com 289 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: *Camila aprendeu a andar de bicicleta com persistência. | Camila teve medo da bicicleta e guardou na garagem. | O pai comprou rodinhas novas para a bicicleta.
+# explicação: Mesmo caindo no começo, Camila insistiu nos treinos até conseguir pedalar sozinha.
+lp-3261 | texto=Camila ganhou uma bicicleta sem rodinhas no aniversário. Nos primeiros dias, desequilibrou várias vezes e precisou que o pai segurasse o banco. Ela não desistiu e treinou toda tarde na pracinha. No domingo, pedalou sozinha de uma ponta à outra. | pergunta=O que o texto mostra principalmente?
+
+# lp-3262 · nível 3 · enunciado com 301 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: *Guardas organizando o trânsito quando o sinal apagou. | Motoristas apostando corrida numa avenida vazia. | O conserto dos postes de luz durante a madrugada.
+# explicação: Sem os semáforos funcionando, os guardas assumiram o controle para o trânsito fluir.
+lp-3262 | texto=Os semáforos da avenida apagaram durante a falta de energia. Os carros começaram a buzinar e o trânsito ficou parado no cruzamento. Logo dois guardas chegaram e organizaram a passagem com apitos e gestos. Aos poucos, os veículos voltaram a andar com ordem. | pergunta=Qual é o assunto principal do texto?
+
+# lp-3263 · nível 3 · enunciado com 305 letras (até 160) · texto até 102 letras com esta pergunta
+# opções: *A cooperação ajuda a vencer tarefas difíceis. | As formigas preferem trabalhar sempre sozinhas. | Carregar peso demais faz as formigas desistirem.
+# explicação: Quando uma formiga ajudou a outra, o trabalho pesado foi concluído com sucesso.
+lp-3263 | texto=A formiga carregava uma migalha muito maior que o próprio corpo. Quando encontrava uma pedra, contornava com paciência sem soltar a carga. Outra formiga apareceu e ajudou a empurrar o alimento. Juntas, conseguiram levar a comida até o formigueiro. | pergunta=Qual ensinamento ou ideia principal o texto traz?
+
+# lp-3264 · nível 3 · enunciado com 262 letras (até 160) · texto até 124 letras com esta pergunta
+# opções: *Pedro recuperando seu casaco perdido na escola. | Pedro doando roupas antigas para a campanha. | A inspetora comprando casacos novos para a turma.
+# explicação: O casaco guardado nos achados e perdidos voltou para Pedro quando ele sentiu frio.
+lp-3264 | texto=Na caixa de achados e perdidos da escola havia um casaco azul sem nome. A inspetora passou nas salas perguntando de quem era a peça. Ninguém se lembrou até que Pedro sentiu frio na saída. Ele reconheceu seu casaco e agradeceu. | pergunta=Do que trata essa história?
+
+# lp-3265 · nível 3 · enunciado com 297 letras (até 160) · texto até 117 letras com esta pergunta
+# opções: *As habilidades e características dos pinguins. | Como os pinguins voam para lugares quentes. | Por que os pinguins vivem nas florestas tropicais.
+# explicação: O texto explica como os pinguins se movem na água e no gelo, mesmo sem voar.
+lp-3265 | texto=Os pinguins são aves que têm asas, mas não conseguem voar pelo céu. No entanto, dentro da água eles são nadadores muito velozes. Usam as asas como nadadeiras para mergulhar e caçar peixes. No gelo, caminham de um jeito engraçado para manter o equilíbrio. | pergunta=Qual é a ideia principal do texto?
+
+# lp-3266 · nível 3 · enunciado com 293 letras (até 160) · texto até 120 letras com esta pergunta
+# opções: *Ele mudou de hábito para economizar água. | Ele parou de escovar os dentes antes de dormir. | Ele esqueceu o que aprendeu na aula de ciências.
+# explicação: Depois de aprender sobre desperdício, Léo passou a fechar a torneira e ensinar o irmão.
+lp-3266 | texto=Léo sempre deixava a torneira aberta enquanto escovava os dentes. Um dia, aprendeu na escola que muita água limpa é desperdiçada assim. Desde então, ele fecha a torneira ao escovar e só abre para enxaguar. Agora ensina o irmão mais novo a fazer o mesmo. | pergunta=O que o texto mostra sobre Léo?
+
+# lp-3267 · nível 3 · enunciado com 278 letras (até 160) · texto até 116 letras com esta pergunta
+# opções: *Vovô contando histórias emocionantes aos netos. | Os netos procurando velas porque acabou a luz. | Vovô consertando uma lanterna quebrada no quarto.
+# explicação: A luz da lanterna e as vozes diferentes criaram um clima envolvente para a contação de histórias.
+lp-3267 | texto=A sala estava escura e apenas uma lanterna iluminava o rosto de vovô. Ele fazia vozes diferentes para cada personagem da lenda antiga. Os netos ouviam atentos debaixo dos cobertores. Quando a história terminou, todos pediram mais uma. | pergunta=Qual é o assunto principal da cena?
+
+# lp-3268 · nível 3 · enunciado com 300 letras (até 160) · texto até 117 letras com esta pergunta
+# opções: *A turma criou junto um mural sobre o Brasil. | Os alunos viajaram de avião por todo o país. | Cada aluno fez uma prova individual de história.
+# explicação: Os grupos reuniram pesquisas e desenhos em um único mapa para a feira cultural.
+lp-3268 | texto=Para fazer o mural da feira cultural, cada grupo pesquisou uma região do Brasil. Uns trouxeram fotos de comidas típicas, outros desenharam danças e roupas. No final, todos colaram os trabalhos num grande mapa. O painel ficou colorido e cheio de informações. | pergunta=Qual é a ideia principal do texto?
+
+# lp-3269 · nível 3 · enunciado com 270 letras (até 160) · texto até 126 letras com esta pergunta
+# opções: *Nina ajudando seu cachorro a perder o medo do barulho. | Bolt latindo bravo para os vizinhos na rua. | Nina ouvindo música alta para dançar no quarto.
+# explicação: Nina fechou a janela, pôs música suave e deu carinho para tranquilizar o cão assustado.
+lp-3269 | texto=O cachorrinho Bolt tinha medo dos fogos de artifício na noite de festa. Ele tremia e se escondia debaixo da cama do quarto. Nina fechou a janela, ligou uma música calma e ficou fazendo carinho nele. Aos poucos, Bolt se acalmou e dormiu. | pergunta=Sobre o que fala o texto?
+
+# lp-3270 · nível 3 · enunciado com 310 letras (até 160) · texto até 114 letras com esta pergunta
+# opções: *O respeito e os saberes indígenas sobre a natureza. | Como construir grandes cidades perto das florestas. | Por que as crianças não ouvem os mais velhos.
+# explicação: O texto destaca o respeito ambiental e a transmissão de saberes tradicionais dos indígenas.
+lp-3270 | texto=Os indígenas observam a natureza para saber a época certa de plantar e colher. Eles respeitam o tempo dos rios e das matas onde vivem. Muitos conhecimentos são passados dos mais velhos para as crianças por meio de histórias. Assim a cultura do povo permanece viva. | pergunta=Qual é a ideia principal desse texto?
+
+# lp-3271 · nível 3 · enunciado com 286 letras (até 160) · texto até 113 letras com esta pergunta
+# opções: *A biblioteca foi uma ótima solução para Sofia ler. | Sofia ficou sem ler porque não pôde comprar o livro. | A mãe comprou dois livros caros na livraria.
+# explicação: Mesmo com a livraria fechada, Sofia conseguiu ótimos livros emprestados na biblioteca.
+lp-3271 | texto=Sofia queria muito um livro novo, mas a livraria estava fechada no domingo. A mãe sugeriu irem à biblioteca pública do bairro. Lá Sofia encontrou várias histórias legais e emprestou duas de graça. Voltou para casa feliz com sua descoberta. | pergunta=O que podemos concluir dessa história?
+
+# lp-3272 · nível 3 · enunciado com 310 letras (até 160) · texto até 115 letras com esta pergunta
+# opções: *Como alguns animais descansam para vencer o inverno. | Por que os ursos preferem comer frutas no verão. | Como os animais fogem das florestas na primavera.
+# explicação: O texto explica a hibernação como forma de sobrevivência durante o inverno rigoroso.
+lp-3272 | texto=Durante o inverno, alguns animais como os ursos dormem por muitos dias seguidos. Antes disso, eles comem bastante para guardar energia no corpo. Quando o frio intenso passa e a primavera chega, eles despertam. Esse longo sono ajuda a sobreviver quando falta comida. | pergunta=Qual é o assunto principal do texto?
+
+# lp-3273 · nível 3 · enunciado com 268 letras (até 160) · texto até 117 letras com esta pergunta
+# opções: *Beto foi acolhido e fez amigos na escola nova. | Beto brigou com os colegas no primeiro dia. | Beto voltou para sua antiga escola no dia seguinte.
+# explicação: O convite dos colegas no recreio ajudou Beto a se integrar e fazer amizades.
+lp-3273 | texto=Beto trocou de escola e não conhecia ninguém na nova sala. No primeiro recreio, ficou sentado sozinho perto do banco. Dois meninos se aproximaram e o chamaram para jogar bola. No fim da aula, Beto já tinha feito novos amigos. | pergunta=Qual é a ideia principal do texto?
+
+# lp-3274 · nível 3 · enunciado com 341 letras (até 160) · texto até 111 letras com esta pergunta
+# opções: *Doar livros leva alegria a outras crianças. | Guardar livros velhos evita que eles estraguem. | Ana precisava comprar uma estante maior.
+# explicação: Ao doar seus livros já lidos, Ana proporcionou alegria às crianças da creche e sentiu-se feliz.
+lp-3274 | texto=Os livros usados que ficavam guardados na prateleira de Ana já tinham sido lidos várias vezes. Ela conversou com os pais e decidiu doar os exemplares para uma creche do bairro. As crianças pequenas ficaram encantadas com as figuras coloridas. Ana percebeu que compartilhar traz muita alegria. | pergunta=Qual é a mensagem principal desse texto?

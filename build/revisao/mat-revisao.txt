@@ -1,12 +1,222 @@
-mat-316 | *Um elefante | Uma formiga {contrario} | Uma pena {trocou_ideia} | explicacao=Um elefante é muito mais pesado que os outros dois.
-mat-317 | *Uma pena | Uma bola de ferro {contrario} | Um tijolo {trocou_ideia} | explicacao=Uma pena é o mais leve dos três.
-mat-318 | *Uma melancia | Um morango {contrario} | Uma uva {trocou_ideia} | explicacao=Uma melancia pesa mais que o morango e a uva.
-mat-319 | *Uma folha de papel | Um livro grosso {contrario} | Uma mochila cheia {trocou_ideia} | explicacao=Uma folha de papel quase não pesa nada.
-mat-320 | *Um saco de 2 quilos de arroz | Um saco de 1 quilo de arroz {contrario} | Um saco de 500 gramas de arroz {trocou_ideia} | explicacao=Um saco de 2 quilos de arroz pesa mais que 1 quilo e que 500 gramas.
-mat-321 | *Um pacote de 100 gramas | Um pacote de 1 quilo {contrario} | Um pacote de 3 quilos {trocou_ideia} | explicacao=Um pacote de 100 gramas é o menor peso dos três.
-mat-325 | *Um balde | Um copo {contrario} | Uma colher {trocou_ideia} | explicacao=Um balde é o maior e cabe mais água.
-mat-326 | *Uma colher | Uma jarra {contrario} | Uma banheira {trocou_ideia} | explicacao=Uma colher é a menor e cabe menos água.
-mat-331 | *⚽ Bola de futebol | 🎲 Dado de jogo {trocou_ideia} | 🥫 Lata de leite {contrario} | explicacao=⚽ Bola de futebol é redonda por todos os lados, como uma esfera.
-mat-332 | *🎲 Dado | ⚽ Bola {trocou_ideia} | 🥫 Lata {contrario} | explicacao=🎲 Dado tem 6 faces quadradas iguais: é um cubo.
-mat-333 | *🥫 Lata | ⚽ Bola {trocou_ideia} | 🎲 Dado {contrario} | explicacao=🥫 Lata é um cilindro: tem topo e fundo redondos.
-mat-334 | *🍦 Casquinha de sorvete | 🥫 Lata de leite {trocou_ideia} | ⚽ Bola de futebol {contrario} | explicacao=🍦 Casquinha de sorvete tem ponta em cima e fundo redondo: é um cone.
+# Folha de revisão (build/ajustar-mat.js). Cada linha já traz a sugestão de erradas; troque se quiser,
+# sem mudar a certa, e escreva o {tipo} onde estiver {?}. Depois: node build/ajustar-mat.js --aplicar build/revisao/mat-revisao.txt
+
+# mat-435 · Qual destes objetos lembra o formato de um cone? · opções agora: Caixa de leite, Chapéu de aniversário, Cubo mágico
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-435 | *Chapéu de aniversário | Caixa de leite {?} | Cubo mágico {?}
+
+# mat-442 · Um tijolo de construção lembra qual sólido geométrico? · opções agora: Cone, Esfera, Bloco retangular
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-442 | *Bloco retangular | Cone {?} | Esfera {?}
+
+# mat-444 · Qual é a diferença entre o cubo e o bloco retangular? · opções agora: O cubo rola e o bloco não, O cubo tem todos os lados quadrados iguais, O cubo tem base redonda
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-444 | *O cubo tem todos os lados quadrados iguais | O cubo rola e o bloco não {?} | O cubo tem base redonda {?}
+
+# mat-449 · Qual sólido geométrico tem 8 pontas (vértices) e 6 faces retangulares? · opções agora: Bloco retangular, Cone, Esfera
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-449 | *Bloco retangular | Cone {?} | Esfera {?}
+
+# mat-453 · Um livro fechado tem a forma parecida com qual sólido? · opções agora: Cone, Bloco retangular, Esfera
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-453 | *Bloco retangular | Cone {?} | Esfera {?}
+
+# mat-456 · Qual grupo tem apenas sólidos que rolam com facilidade? · opções agora: Cubo e pirâmide, Esfera, cone e cilindro, Bloco e cubo
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-456 | *Esfera, cone e cilindro | Cubo e pirâmide {?} | Bloco e cubo {?}
+
+# mat-457 · Uma caixa de creme dental fechada lembra qual sólido? · opções agora: Esfera, Cone, Bloco retangular
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-457 | *Bloco retangular | Esfera {?} | Cone {?}
+
+# mat-484 · Qual unidade usamos para medir o peso de uma pessoa? · opções agora: Quilograma (kg), Litro (L), Metro (m)
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-484 | *Quilograma (kg) | Litro (L) {?} | Metro (m) {?}
+
+# mat-485 · Qual destes produtos compramos por litro no mercado? · opções agora: Feijão, Suco de laranja, Banana
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-485 | *Suco de laranja | Feijão {?} | Banana {?}
+
+# mat-532 · Para achar o dobro de um número, o que devemos fazer? · opções agora: Tirar 2 dele, Somar 2 a ele, Somar o número com ele mesmo
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-532 | *Somar o número com ele mesmo | Tirar 2 dele {?} | Somar 2 a ele {?}
+
+# mat-624 · Qual conjunto de notas forma exatamente 35 reais? · opções agora: 1 nota de 20, 1 de 10 e 1 de 5, 2 notas de 20 reais, 3 notas de 10 reais
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-624 | *1 nota de 20, 1 de 10 e 1 de 5 | 2 notas de 20 reais {?} | 3 notas de 10 reais {?}
+
+# mat-837 · 7 + ___ = 15. Qual número falta? · opções agora: 8, 7, 9
+# problema: certa no meio, à mesma distância das erradas (7 e 9): dá para acertar sem a conta
+# erros que dá para calcular: um_a_mais=9, um_a_menos=7 · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-837 | *8 | 7 {?}
+
+# mat-838 · 9 + ___ = 14. Qual número falta? · opções agora: 5, 4, 6
+# problema: certa no meio, à mesma distância das erradas (4 e 6): dá para acertar sem a conta
+# erros que dá para calcular: um_a_mais=6, um_a_menos=4 · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-838 | *5 | 4 {?}
+
+# mat-839 · ___ + 6 = 13. Qual número falta? · opções agora: 7, 6, 8
+# problema: certa no meio, à mesma distância das erradas (6 e 8): dá para acertar sem a conta
+# erros que dá para calcular: um_a_mais=8, um_a_menos=6 · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-839 | *7 | 6 {?}
+
+# mat-842 · Para chegar a 20 saindo do 12, quanto falta? · opções agora: 8, 7, 9
+# problema: certa no meio, à mesma distância das erradas (7 e 9): dá para acertar sem a conta
+# erros que dá para calcular: um_a_mais=9, um_a_menos=7 · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-842 | *8 | 7 {?}
+
+# mat-993 · Qual soma é igual a 5 vezes o número 3? · opções agora: 5 + 3, 3 + 3 + 3 + 3 + 3, 3 + 3 + 3
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-993 | *3 + 3 + 3 + 3 + 3 | 5 + 3 {?} | 3 + 3 + 3 {?}
+
+# mat-995 · Qual soma é igual a 6 vezes o número 4? · opções agora: 4 + 4 + 4 + 4 + 4 + 4, 6 + 4, 4 + 4 + 4 + 4
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-995 | *4 + 4 + 4 + 4 + 4 + 4 | 6 + 4 {?} | 4 + 4 + 4 + 4 {?}
+
+# mat-1073 · Qual desses objetos lembra um cubo? · opções agora: canudo de suco, bloco de montar quadradinho, chapéu de palhaço
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-1073 | *bloco de montar quadradinho | canudo de suco {?} | chapéu de palhaço {?}
+
+# mat-1074 · Uma caixa de leite fechada lembra qual sólido geométrico? · opções agora: esfera, bloco retangular, cone
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-1074 | *bloco retangular | esfera {?} | cone {?}
+
+# mat-1079 · Uma esponja de lavar louça retangular lembra qual sólido? · opções agora: bloco retangular, esfera, cone
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-1079 | *bloco retangular | esfera {?} | cone {?}
+
+# mat-1084 · Uma caixa de fósforos fechada tem a forma de qual sólido? · opções agora: cone, esfera, bloco retangular
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-1084 | *bloco retangular | cone {?} | esfera {?}
+
+# mat-1089 · Um colchão de cama tem a forma parecida com qual sólido? · opções agora: esfera, bloco retangular, cone
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-1089 | *bloco retangular | esfera {?} | cone {?}
+
+# mat-1095 · Qual sólido tem faces retangulares, como uma caixa de sapatos? · opções agora: esfera, bloco retangular, cone
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-1095 | *bloco retangular | esfera {?} | cone {?}
+
+# mat-1105 · Qual destes sólidos NÃO rola na mesa? · opções agora: esfera, cilindro, bloco retangular
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-1105 | *bloco retangular | esfera {?} | cilindro {?}
+
+# mat-1124 · Qual sólido geométrico lembra uma caixa de lenços de papel? · opções agora: esfera, bloco retangular, cone
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-1124 | *bloco retangular | esfera {?} | cone {?}
+
+# mat-1128 · Qual sólido geométrico lembra um apagador de quadro branco? · opções agora: esfera, cone, bloco retangular
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-1128 | *bloco retangular | esfera {?} | cone {?}
+
+# mat-1133 · Uma caixa de sapato e um tijolo têm a forma de qual sólido? · opções agora: esfera, bloco retangular, pirâmide
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-1133 | *bloco retangular | esfera {?} | pirâmide {?}
+
+# mat-1332 · Qual recipiente cabe mais água? · opções agora: Uma xícara, Um copo, Uma piscina infantil
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-1332 | *Uma piscina infantil | Uma xícara {?} | Um copo {?}
+
+# mat-1342 · Qual destes itens NÃO compramos por quilo? · opções agora: Tomate, Refrigerante, Queijo
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-1342 | *Refrigerante | Tomate {?} | Queijo {?}
+
+# mat-1639 · Qual conta dá 9? · opções agora: 16 - 8, 17 - 8, 15 - 7
+# problema: a explicação não diz a certa
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-1639 | *17 - 8 | 16 - 8 {?} | 15 - 7 {?}
+
+# mat-1664 · Tabela: 1 sorvete = R$ 6,00; 1 picolé = R$ 4,00. Tiago comprou 2 sorvetes e 2 picolés. Pagou com R$ 20,00. Quanto recebeu de troco? · opções agora: R$ 10,00, R$ 0,00 (não houve troco), R$ 2,00
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-1664 | *R$ 0,00 (não houve troco) | R$ 10,00 {?} | R$ 2,00 {?}
+
+# mat-1847 · Qual conta dá 7? · opções agora: 15 - 7, 16 - 9, 14 - 8
+# problema: a explicação não diz a certa
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-1847 | *16 - 9 | 15 - 7 {?} | 14 - 8 {?}
+
+# mat-1862 · Qual desses objetos do dia a dia tem a forma parecida com uma pirâmide? · opções agora: telhado pontudo de quatro lados, bola de tênis, copo redondo
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-1862 | *telhado pontudo de quatro lados | bola de tênis {?} | copo redondo {?}
+
+# mat-2166 · Qual sólido tem todas as faces em forma de triângulo? · opções agora: Cubo, Pirâmide triangular, Cilindro
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-2166 | *Pirâmide triangular | Cubo {?} | Cilindro {?}
+
+# mat-2170 · Um pedaço de queijo em forma de triângulo grosso lembra qual sólido? · opções agora: Prisma triangular, Esfera, Cone
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-2170 | *Prisma triangular | Esfera {?} | Cone {?}
+
+# mat-2175 · Bia juntou 2 cubos iguais colando uma face na outra. Qual sólido ela formou? · opções agora: Um bloco retangular, Uma pirâmide, Um cilindro
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-2175 | *Um bloco retangular | Uma pirâmide {?} | Um cilindro {?}
+
+# mat-2177 · Qual sólido tem exatamente metade das faces planas de um cubo? · opções agora: Cone (1 face), Cilindro (2 faces), Prisma triangular (3 faces)
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-2177 | *Prisma triangular (3 faces) | Cone (1 face) {?} | Cilindro (2 faces) {?}
+
+# mat-2182 · Por que um cilindro rola se estiver deitado, mas não rola se estiver em pé? · opções agora: Porque em pé ele apoia na base plana circular, Porque ele tem 4 pontas, Porque ele é igual a um cubo
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-2182 | *Porque em pé ele apoia na base plana circular | Porque ele tem 4 pontas {?} | Porque ele é igual a um cubo {?}
+
+# mat-2183 · Qual sólido geométrico tem 6 vértices (pontas) e 5 faces planas? · opções agora: Cubo, Cilindro, Prisma de base triangular
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-2183 | *Prisma de base triangular | Cubo {?} | Cilindro {?}
+
+# mat-2189 · Qual é a principal diferença entre uma pirâmide e um cone? · opções agora: A pirâmide tem faces planas triangulares e o cone tem corpo curvo, O cone tem mais pontas, A pirâmide rola fácil
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-2189 | *A pirâmide tem faces planas triangulares e o cone tem corpo curvo | O cone tem mais pontas {?} | A pirâmide rola fácil {?}
+
+# mat-2190 · Um rolo de cozinha e um lápis apontado têm quais formas geométricas? · opções agora: Cubo e cone, Cilindro e cilindro com cone na ponta, Esfera e bloco
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-2190 | *Cilindro e cilindro com cone na ponta | Cubo e cone {?} | Esfera e bloco {?}
+
+# mat-2199 · Quantas faces de um bloco retangular são opostas e iguais entre si? · opções agora: Todas são diferentes, Nenhuma é igual, Os pares de lados opostos (frente e trás, cima e baixo, esquerda e direita)
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-2199 | *Os pares de lados opostos (frente e trás, cima e baixo, esquerda e direita) | Todas são diferentes {?} | Nenhuma é igual {?}
+
+# mat-2208 · Qual sólido geométrico tem 1 vértice a mais que uma pirâmide de base quadrada? · opções agora: Cubo, Prisma de base triangular, Cone
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-2208 | *Prisma de base triangular | Cubo {?} | Cone {?}
+
+# mat-2224 · Qual destas coisas tem o peso mais parecido com 500 gramas? · opções agora: Um carro, Uma formiga, Um pacote pequeno de café
+# problema: certa comprida perto das erradas
+# erros que dá para calcular: (nenhum) · perto = até 3 da certa · também: trocou_ideia, contrario
+mat-2224 | *Um pacote pequeno de café | Um carro {?} | Uma formiga {?}

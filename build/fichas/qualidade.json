@@ -24,6 +24,9 @@
   "ignorar": {
     "mat-076": [
       "figura_nao_bate"
+    ],
+    "lp-2272": [
+      "certa_mais_longa"
     ]
   }
 }
