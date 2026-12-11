@@ -8,7 +8,7 @@ LB.moldes.atividades = `
         <div class="card cartao-atividade" :class="g.materia" v-for="g in gruposAtividades" :key="g.chave" @click="abrirGrupo(g)" tabindex="0">
           <div class="cartao-emoji" aria-hidden="true">{{ g.materia === 'matematica' ? '🧮' : '📝' }}</div>
           <div class="card-titulo">{{ g.titulo }}</div>
-          <div class="card-meta" v-if="g.itens.length > 1">{{ g.feitos }} de {{ g.itens.length }}</div>
+          <div class="card-meta" v-if="g.feitos">{{ g.feitos }} feitas</div>
           <div class="selo-feito" v-if="g.feitos === g.itens.length">✓</div>
         </div>
       </div>
@@ -18,6 +18,7 @@ LB.moldes.atividades = `
     <div v-if="tela === 'atividade' && atividadeAtual">
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="voltar('atividades')">← Voltar</button></teleport>
       <h2>{{ atividadeAtual.materia === 'matematica' ? '🧮' : '📝' }} {{ atividadeAtual.titulo }}</h2>
+      <div class="card-meta" v-if="progresso">{{ progresso }}</div>
       <div class="enunciado">
         <button class="btn-ouvir redondo" @click="ouvir(textoPergunta(atividadeAtual))" aria-label="Ouvir a pergunta">🔊</button>
         <strong>{{ atividadeAtual.enunciado }}</strong>
