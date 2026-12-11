@@ -104,3 +104,4 @@ img{max-width:100%;height:auto;border-radius:var(--radius)}
 
 .titulo-com-icone{display:inline-flex;align-items:center;gap:8px;vertical-align:middle}
 .lb-icone{display:inline-block;vertical-align:middle;flex:none}
+.lb-emoji{display:inline-block;line-height:1;vertical-align:middle;flex:none}
