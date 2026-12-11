@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual palavra começa com o mesmo som inicial de 'chocolate'?",
+    "opcoes": [
+      "xarope",
+      "chupeta",
+      "sapato"
+    ],
+    "correta": 1,
+    "explicacao": "Chocolate e chupeta começam com a sílaba CHO, escrita com CH.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 2,
+    "enunciado": "Com qual sílaba começa a palavra 'princesa'?",
+    "opcoes": [
+      "PIN",
+      "PRI",
+      "PRIN"
+    ],
+    "correta": 2,
+    "explicacao": "A primeira sílaba de princesa é PRIN: prin-ce-sa.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "enunciado": "Qual palavra abaixo começa com o encontro de consoantes BR?",
+    "opcoes": [
+      "brinquedo",
+      "binóculo",
+      "barulho"
+    ],
+    "correta": 0,
+    "explicacao": "Brinquedo começa com BR: brin-que-do.",
+    "tiposErradas": [
+      "falta-letra",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 4,
+    "enunciado": "Complete a frase com uma palavra que começa com CL: 'Hoje o dia está muito ___.'",
+    "opcoes": [
+      "caro",
+      "claro",
+      "quente"
+    ],
+    "correta": 1,
+    "explicacao": "Claro começa com CL e faz sentido na frase.",
+    "tiposErradas": [
+      "falta-letra",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual palavra começa com a mesma sílaba inicial de 'travesseiro'?",
+    "opcoes": [
+      "tabuada",
+      "tartaruga",
+      "trabalho"
+    ],
+    "correta": 2,
+    "explicacao": "Travesseiro e trabalho começam com a sílaba TRA.",
+    "tiposErradas": [
+      "falta-letra",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "enunciado": "Com que letra começa o nome do alimento 'presunto'?",
+    "opcoes": [
+      "P",
+      "B",
+      "R"
+    ],
+    "correta": 0,
+    "explicacao": "Presunto começa com a letra P: pre-sun-to.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual destas palavras começa com a sílaba GUAR?",
+    "opcoes": [
+      "galinha",
+      "guarda-chuva",
+      "garrafa"
+    ],
+    "correta": 1,
+    "explicacao": "Guarda-chuva começa com a sílaba GUAR: guar-da-chu-va.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual palavra começa com o encontro de consoantes FL?",
+    "opcoes": [
+      "fogueira",
+      "folhagem",
+      "floresta"
+    ],
+    "correta": 2,
+    "explicacao": "Floresta começa com FL: flo-res-ta.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 9,
+    "enunciado": "Com qual sílaba começa a palavra 'cachoeira'?",
+    "opcoes": [
+      "CA",
+      "CHA",
+      "CO"
+    ],
+    "correta": 0,
+    "explicacao": "Cachoeira começa com CA: ca-cho-ei-ra.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual palavra completa a frase e começa com PR? 'A tia colocou o bolo no ___.'",
+    "opcoes": [
+      "pato",
+      "prato",
+      "pano"
+    ],
+    "correta": 1,
+    "explicacao": "Prato começa com PR e completa a frase corretamente.",
+    "tiposErradas": [
+      "falta-letra",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 11,
+    "enunciado": "Qual destas palavras começa com a sílaba CRI?",
+    "opcoes": [
+      "caneca",
+      "coruja",
+      "criança"
+    ],
+    "correta": 2,
+    "explicacao": "Criança começa com a sílaba CRI: cri-an-ça.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 12,
+    "enunciado": "Com qual sílaba começa a palavra 'escorregador'?",
+    "opcoes": [
+      "ES",
+      "IS",
+      "EX"
+    ],
+    "correta": 0,
+    "explicacao": "Escorregador começa com ES: es-cor-re-ga-dor.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual palavra começa com o mesmo som inicial de 'planeta'?",
+    "opcoes": [
+      "palha",
+      "planta",
+      "panela"
+    ],
+    "correta": 1,
+    "explicacao": "Planeta e planta começam com o encontro PL.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 14,
+    "enunciado": "Com que sílaba começa o nome do objeto 'chinelo'?",
+    "opcoes": [
+      "XI",
+      "CI",
+      "CHI"
+    ],
+    "correta": 2,
+    "explicacao": "Chinelo se escreve com CH e começa com CHI: chi-ne-lo.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 15,
+    "enunciado": "Qual palavra começa com a mesma sílaba de 'borracha'?",
+    "opcoes": [
+      "borboleta",
+      "boneca",
+      "bolacha"
+    ],
+    "correta": 0,
+    "explicacao": "Borracha e borboleta começam com a sílaba BOR.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 16,
+    "enunciado": "Complete a frase com uma palavra que começa com GR: 'O cachorro deitou na ___ verde.'",
+    "opcoes": [
+      "gama",
+      "grama",
+      "cama"
+    ],
+    "correta": 1,
+    "explicacao": "Grama começa com GR e combina com a frase.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 17,
+    "enunciado": "Com qual sílaba começa a palavra 'passarinho'?",
+    "opcoes": [
+      "PA",
+      "PAÇ",
+      "PAS"
+    ],
+    "correta": 2,
+    "explicacao": "Passarinho começa com PAS: pas-sa-ri-nho.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 18,
+    "enunciado": "Qual destas palavras começa com a sílaba LHA?",
+    "opcoes": [
+      "lhama",
+      "lama",
+      "lata"
+    ],
+    "correta": 0,
+    "explicacao": "Lhama começa com o dígrafo LH na sílaba LHA: lha-ma.",
+    "tiposErradas": [
+      "falta-letra",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual palavra começa com a mesma sílaba inicial de 'dragão'?",
+    "opcoes": [
+      "dado",
+      "dramático",
+      "dente"
+    ],
+    "correta": 1,
+    "explicacao": "Dragão e dramático começam com a sílaba DRA.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 20,
+    "enunciado": "Com qual sílaba começa a palavra 'chocalho'?",
+    "opcoes": [
+      "XO",
+      "CO",
+      "CHO"
+    ],
+    "correta": 2,
+    "explicacao": "Chocalho começa com CHO: cho-ca-lho.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual palavra completa a frase e começa com FR? 'Mamãe comprou ___ na feira.'",
+    "opcoes": [
+      "frutas",
+      "futas",
+      "folhas"
+    ],
+    "correta": 0,
+    "explicacao": "Frutas começa com FR: fru-tas.",
+    "tiposErradas": [
+      "falta-letra",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 22,
+    "enunciado": "Com qual sílaba começa a palavra 'tartaruga' sem erro?",
+    "opcoes": [
+      "TA",
+      "TAR",
+      "TRA"
+    ],
+    "correta": 1,
+    "explicacao": "Tartaruga começa com TAR: tar-ta-ru-ga.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 23,
+    "enunciado": "Qual destas palavras começa com a sílaba GLO?",
+    "opcoes": [
+      "golo",
+      "goma",
+      "globo"
+    ],
+    "correta": 2,
+    "explicacao": "Globo começa com o encontro GL na sílaba GLO: glo-bo.",
+    "tiposErradas": [
+      "falta-letra",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 24,
+    "enunciado": "Qual palavra começa com a mesma sílaba de 'presente'?",
+    "opcoes": [
+      "preguiça",
+      "peteca",
+      "pescoço"
+    ],
+    "correta": 0,
+    "explicacao": "Presente e preguiça começam com a sílaba PRE.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 25,
+    "enunciado": "Com qual sílaba começa a palavra 'cozinheiro'?",
+    "opcoes": [
+      "CU",
+      "CO",
+      "QUO"
+    ],
+    "correta": 1,
+    "explicacao": "Cozinheiro começa com CO: co-zi-nhei-ro.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 26,
+    "enunciado": "Na frase 'O ciclista pedalou na praça.', qual palavra começa com C com som de S?",
+    "opcoes": [
+      "calçada",
+      "corrida",
+      "ciclista"
+    ],
+    "correta": 2,
+    "explicacao": "Ciclista começa com CI, onde o C tem som de S.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "enunciado": "Complete a frase com uma palavra que começa com Z: 'O ___ da minha mochila emperrou.'",
+    "opcoes": [
+      "zíper",
+      "síper",
+      "ciper"
+    ],
+    "correta": 0,
+    "explicacao": "Zíper começa com a letra Z: zí-per.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "enunciado": "Na frase 'A professora corrigiu as atividades.', com qual sílaba começa 'atividades'?",
+    "opcoes": [
+      "AT",
+      "A",
+      "ATI"
+    ],
+    "correta": 1,
+    "explicacao": "A primeira sílaba de atividades é apenas A: a-ti-vi-da-des.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "enunciado": "Complete a frase com uma palavra que começa com S: 'No jantar, comi uma ___ de legumes.'",
+    "opcoes": [
+      "zopa",
+      "çopa",
+      "sopa"
+    ],
+    "correta": 2,
+    "explicacao": "Sopa começa com S, nunca com Ç ou Z.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "enunciado": "Na frase 'O bombeiro ajudou o gatinho.', com qual sílaba começa 'bombeiro'?",
+    "opcoes": [
+      "BOM",
+      "BON",
+      "BO"
+    ],
+    "correta": 0,
+    "explicacao": "Bombeiro começa com BOM, com M antes de B: bom-bei-ro.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "enunciado": "Complete a frase com uma palavra que começa com C com som de S: 'Comi uma ___ doce.'",
+    "opcoes": [
+      "sereja",
+      "cereja",
+      "zereja"
+    ],
+    "correta": 1,
+    "explicacao": "Cereja começa com CE (C com som de S): ce-re-ja.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "enunciado": "Na frase 'O motorista estacionou o caminhão.', com qual sílaba começa 'estacionou'?",
+    "opcoes": [
+      "IS",
+      "E",
+      "ES"
+    ],
+    "correta": 2,
+    "explicacao": "Estacionou começa com a sílaba ES: es-ta-ci-o-nou.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 33,
+    "enunciado": "Complete a frase com uma palavra escrita certa que começa com L: 'O gato bebeu ___.'",
+    "opcoes": [
+      "leite",
+      "ueite",
+      "reite"
+    ],
+    "correta": 0,
+    "explicacao": "Leite começa com L: lei-te.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 34,
+    "enunciado": "Na frase 'A ambulância passou rápido na avenida.', com qual sílaba começa 'ambulância'?",
+    "opcoes": [
+      "AN",
+      "AM",
+      "A"
+    ],
+    "correta": 1,
+    "explicacao": "Ambulância começa com AM (M antes de B): am-bu-lân-cia.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 35,
+    "enunciado": "Complete a frase com uma palavra que começa com R forte: 'O ___ do banheiro quebrou.'",
+    "opcoes": [
+      "rralo",
+      "lalo",
+      "ralo"
+    ],
+    "correta": 2,
+    "explicacao": "No começo da palavra usamos apenas um R para o som forte: ra-lo.",
+    "tiposErradas": [
+      "sobra-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "enunciado": "Na frase 'O cientista observou as estrelas.', com qual sílaba começa 'cientista'?",
+    "opcoes": [
+      "CI",
+      "SI",
+      "CE"
+    ],
+    "correta": 0,
+    "explicacao": "Cientista começa com CI: ci-en-tis-ta.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 37,
+    "enunciado": "Complete a frase com uma palavra que começa com S: 'A ___ do parque estava cheia.'",
+    "opcoes": [
+      "gangorra",
+      "semana",
+      "seringa"
+    ],
+    "correta": 1,
+    "explicacao": "Semana começa com S; na frase, usamos uma palavra iniciada por S.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "enunciado": "Na frase 'As crianças plantaram girassóis.', com qual sílaba começa 'girassóis'?",
+    "opcoes": [
+      "JI",
+      "GE",
+      "GI"
+    ],
+    "correta": 2,
+    "explicacao": "Girassóis começa com GI: gi-ras-sóis.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "enunciado": "Complete a frase com uma palavra que começa com M: 'A ___ da escola fica no segundo andar.'",
+    "opcoes": [
+      "merenda",
+      "biblioteca",
+      "diretoria"
+    ],
+    "correta": 0,
+    "explicacao": "Merenda começa com M e completa a frase com sentido.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "enunciado": "Na frase 'O restaurante serviu macarrão.', com qual sílaba começa 'restaurante'?",
+    "opcoes": [
+      "RE",
+      "RES",
+      "RRES"
+    ],
+    "correta": 1,
+    "explicacao": "Restaurante começa com RES: res-tau-ran-te.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 41,
+    "enunciado": "Complete a frase com uma palavra que começa com C com som de K: 'Guardei o livro na ___.'",
+    "opcoes": [
+      "estante",
+      "gaveta",
+      "caixa"
+    ],
+    "correta": 2,
+    "explicacao": "Caixa começa com CA (C com som de K): cai-xa.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "enunciado": "Na frase 'O telefone tocou na sala.', com qual sílaba começa 'telefone'?",
+    "opcoes": [
+      "TE",
+      "TI",
+      "TEL"
+    ],
+    "correta": 0,
+    "explicacao": "Telefone começa com TE: te-le-fo-ne.",
+    "tiposErradas": [
+      "troca-letra",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 43,
+    "enunciado": "Complete a frase com uma palavra que começa com CH: 'O ___ da fazenda cantou cedo.'",
+    "opcoes": [
+      "cachorro",
+      "chocalho",
+      "galo"
+    ],
+    "correta": 1,
+    "explicacao": "Chocalho começa com CH; o chocalho da fazenda fez barulho cedo.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "enunciado": "Na frase 'A enfermeira cuidou do menino.', com qual sílaba começa 'enfermeira'?",
+    "opcoes": [
+      "EM",
+      "E",
+      "EN"
+    ],
+    "correta": 2,
+    "explicacao": "Enfermeira começa com EN (N antes de F): en-fer-mei-ra.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 45,
+    "enunciado": "Complete a frase com uma palavra que começa com X: 'Vovó tomou chá na ___ azul.'",
+    "opcoes": [
+      "xícara",
+      "chícara",
+      "sícara"
+    ],
+    "correta": 0,
+    "explicacao": "Xícara se escreve com X no início: xí-ca-ra.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 46,
+    "enunciado": "Na frase 'O aniversário foi divertido.', com qual sílaba começa 'aniversário'?",
+    "opcoes": [
+      "AN",
+      "A",
+      "ANI"
+    ],
+    "correta": 1,
+    "explicacao": "Aniversário começa com a vogal A na primeira sílaba: a-ni-ver-sá-rio.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 47,
+    "enunciado": "Complete a frase com uma palavra que começa com N: 'O barco navegou na ___.'",
+    "opcoes": [
+      "nuvem",
+      "piscina",
+      "neblina"
+    ],
+    "correta": 2,
+    "explicacao": "Neblina começa com N: ne-bli-na.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 48,
+    "enunciado": "Na frase 'O supermercado estava lotado.', com qual sílaba começa 'supermercado'?",
+    "opcoes": [
+      "SU",
+      "SUP",
+      "ZU"
+    ],
+    "correta": 0,
+    "explicacao": "Supermercado começa com SU: su-per-mer-ca-do.",
+    "tiposErradas": [
+      "conta-errada",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "enunciado": "Complete a frase com uma palavra que começa com Z: 'O ___ listrado correu no campo.'",
+    "opcoes": [
+      "cavalo",
+      "zangão",
+      "macaco"
+    ],
+    "correta": 1,
+    "explicacao": "Zangão começa com Z: zan-gão.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 50,
+    "enunciado": "Na frase 'A televisão ficou ligada.', com qual sílaba começa 'televisão'?",
+    "opcoes": [
+      "TI",
+      "TEL",
+      "TE"
+    ],
+    "correta": 2,
+    "explicacao": "Televisão começa com TE: te-le-vi-são.",
+    "tiposErradas": [
+      "troca-letra",
+      "conta-errada"
+    ],
+    "nivel": 3
+  }
+]

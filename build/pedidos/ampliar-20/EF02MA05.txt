@@ -1,0 +1,47 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-20/EF02MA05.json por build/importar-mat.js (46 itens)
+14 + 5 | 🍓 | Na cesta havia 14 morangos e mamãe colocou mais 5. Quantos morangos ficaram na cesta? | Ficaram 19 morangos na cesta.
+18 - 6 | 🎈 | Lucas encheu 18 balões para a festa, mas 6 estouraram. Quantos balões sobraram? | Sobraram 12 balões.
+9 + 8 | 🐟 | No aquário nadavam 9 peixes laranjas e 8 peixes azuis. Quantos peixes havia ao todo? | Havia 17 peixes ao todo.
+16 - 8 | 🍪 | No prato havia 16 biscoitos e as crianças comeram 8 no lanche. Quantos biscoitos restaram? | Restaram 8 biscoitos.
+11 + 7 | ✏️ | Bia tinha 11 lápis de cor e ganhou mais 7 da tia. Com quantos lápis Bia ficou? | Bia ficou com 18 lápis.
+19 - 7 | 🐦 | Havia 19 passarinhos no galho e 7 voaram para longe. Quantos passarinhos ficaram no galho? | Ficaram 12 passarinhos no galho.
+8 + 8 | ⚽ | Na quadra da escola havia 8 bolas verdes e 8 bolas brancas. Quantas bolas havia no total? | Havia 16 bolas no total.
+17 - 9 | 🍎 | A fruteira tinha 17 maçãs e a família comeu 9 durante a semana. Quantas maçãs sobraram? | Sobraram 8 maçãs.
+12 + 8 | 🚗 | Davi estacionou 12 carrinhos na pista e 8 na garagem. Quantos carrinhos Davi tem? | Davi tem 20 carrinhos.
+15 - 9 | 🌸 | No jardim nasceram 15 flores e vovó colheu 9 para o vaso. Quantas flores ficaram no jardim? | Ficaram 6 flores no jardim.
+7 + 9 | 📚 | Clara leu 7 páginas ontem e 9 páginas hoje. Quantas páginas Clara leu nos dois dias? | Clara leu 16 páginas.
+20 - 6 | 🍬 | Pedro ganhou um pacote com 20 balas e deu 6 para o irmão. Com quantas balas Pedro ficou? | Pedro ficou com 14 balas.
+13 + 6 | 🐢 | Na lagoa havia 13 tartarugas na água e 6 tomando sol na pedra. Quantas tartarugas havia? | Havia 19 tartarugas.
+14 - 7 | 🥚 | A caixa tinha 14 ovos e papai usou 7 para fazer panquecas. Quantos ovos sobraram? | Sobraram 7 ovos.
+9 + 9 | 🦋 | No jardim voavam 9 borboletas amarelas e 9 borboletas azuis. Quantas borboletas havia? | Havia 18 borboletas.
+? 8 + ___ = 17. Qual número falta para completar a soma? | 8 | *9 | 11 | De 8 para chegar a 17 faltam 9 (8 + 9 = 17). | bncc=EF02MA05 | emoji=🧩 | nivel=3
+? 17 - ___ = 9. Qual número foi tirado de 17? | 9 | 6 | *8 | 17 - 8 = 9. | bncc=EF02MA05 | emoji=➖ | nivel=3
+25 + 14 | 🧱 | Ana empilhou 25 blocos azuis e 14 blocos vermelhos. Quantos blocos ela usou na torre? | Ela usou 39 blocos na torre.
+48 - 15 | 📖 | Um livro tem 48 páginas e Tiago já leu 15. Quantas páginas ainda faltam para terminar? | Faltam 33 páginas para terminar.
+? ___ + 9 = 18. Qual número deve ficar no espaço vazio? | 8 | 11 | *9 | 9 + 9 = 18. | bncc=EF02MA05 | emoji=🧩 | nivel=3
+34 + 23 | 🌻 | Vovô plantou 34 sementes de girassol e 23 sementes de margarida. Quantas sementes plantou? | Vovô plantou 57 sementes.
+56 - 24 | 🃏 | Caio tinha 56 figurinhas e trocou 24 repetidas com amigos. Com quantas figurinhas ficou? | Caio ficou com 32 figurinhas.
+42 + 35 | 🎨 | Na caixa grande há 42 gizes de cera e na pequena há 35. Quantos gizes há nas duas caixas? | Há 77 gizes nas duas caixas.
+69 - 35 | 🍇 | Havia 69 uvas no cacho e as crianças comeram 35 na sobremesa. Quantas uvas sobraram? | Sobraram 34 uvas.
+? Qual conta abaixo tem o resultado igual a 17? | 8 + 8 | 9 + 9 | *9 + 8 | 9 + 8 = 17. | bncc=EF02MA05 | emoji=🔢 | nivel=3
+53 + 26 | 🎈 | Foram enchidos 53 balões verdes e 26 balões brancos para a escola. Quantos balões há? | Há 79 balões ao todo.
+87 - 42 | 🍒 | Na cesta havia 87 cerejas e tia Carla usou 42 para decorar bolos. Quantas sobraram? | Sobraram 45 cerejas.
+? 19 - ___ = 11. Qual número falta nesta subtração? | 9 | 6 | *8 | 19 - 8 = 11. | bncc=EF02MA05 | emoji=➖ | nivel=3
+61 + 28 | 🐚 | Na praia, Sofia juntou 61 conchinhas e Léo juntou 28. Quantas conchinhas juntaram juntos? | Juntaram 89 conchinhas.
+78 - 36 | 🥜 | O esquilo guardou 78 nozes no tronco e comeu 36 no inverno. Quantas nozes restaram? | Restaram 42 nozes.
+? 7 + ___ = 16. Qual número completa essa conta? | 8 | 11 | *9 | 7 + 9 = 16. | bncc=EF02MA05 | emoji=🧩 | nivel=3
+45 + 43 | 🌼 | No canteiro da frente há 45 flores e no dos fundos há 43. Quantas flores há no jardim? | Há 88 flores no jardim.
+95 - 51 | 📌 | A caixa tinha 95 clipes e a professora usou 51 nos trabalhos. Quantos clipes restaram? | Restaram 44 clipes.
+37 + 52 | 🦋 | No parque foram vistas 37 borboletas de manhã e 52 à tarde. Quantas foram vistas no dia? | Foram vistas 89 borboletas.
+84 - 61 | 🍓 | Mamãe comprou 84 morangos e usou 61 para fazer geleia. Quantos morangos sobraram? | Sobraram 23 morangos.
+? ___ + 7 = 16. Qual número falta para completar a soma? | 8 | 11 | *9 | 9 + 7 = 16. | bncc=EF02MA05 | emoji=🧩 | nivel=3
+64 + 32 | 🧩 | Um quebra-cabeça tem 64 peças montadas e 32 na caixa. Quantas peças ele tem ao todo? | Ele tem 96 peças ao todo.
+79 - 47 | 🍎 | O feirante levou 79 maçãs e vendeu 47 pela manhã. Quantas maçãs ainda ficaram na banca? | Ficaram 32 maçãs na banca.
+51 + 38 | 🖍️ | Na sala do 2º ano há 51 lápis pretos e 38 lápis coloridos. Quantos lápis há no total? | Há 89 lápis no total.
+96 - 64 | 🍪 | A padaria assou 96 biscoitos e vendeu 64 até o lanche. Quantos biscoitos ainda restam? | Restam 32 biscoitos.
+? 15 - ___ = 6. Qual número foi tirado de 15? | 8 | 11 | *9 | 15 - 9 = 6. | bncc=EF02MA05 | emoji=➖ | nivel=3
+41 + 57 | 📚 | A estante de cima tem 41 livros e a de baixo tem 57. Quantos livros há na estante? | Há 98 livros na estante.
+88 - 53 | 🎈 | Havia 88 balões na decoração e 53 foram entregues às crianças. Quantos balões sobraram? | Sobraram 35 balões.
+62 + 37 | 🌰 | Pedro juntou 62 castanhas e sua irmã juntou 37. Quantas castanhas eles têm juntos? | Eles têm 99 castanhas juntos.
+99 - 75 | 🐟 | No lago havia 99 peixinhos e 75 nadaram para o riacho. Quantos peixinhos ficaram no lago? | Ficaram 24 peixinhos no lago.
+? 9 + ___ = 18. Qual número completa essa soma? | 8 | 11 | *9 | 9 + 9 = 18. | bncc=EF02MA05 | emoji=🧩 | nivel=3

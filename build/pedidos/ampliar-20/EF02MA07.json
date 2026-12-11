@@ -1,0 +1,902 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Em 7 pacotes há 6 figurinhas dentro. Quantas figurinhas são ao todo?",
+    "opcoes": [
+      "36",
+      "42",
+      "49"
+    ],
+    "correta": 1,
+    "explicacao": "7 vezes 6 é igual a 42 figurinhas.",
+    "bncc": "EF02MA07",
+    "emoji": "🃏",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 2,
+    "enunciado": "Na horta há 8 fileiras com 6 pés de tomate. Quantos pés de tomate há?",
+    "opcoes": [
+      "48",
+      "42",
+      "56"
+    ],
+    "correta": 0,
+    "explicacao": "8 vezes 6 é igual a 48 pés de tomate.",
+    "bncc": "EF02MA07",
+    "emoji": "🍅",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "enunciado": "Vovô arrumou 9 grupos de 4 laranjas na cesta. Quantas laranjas há?",
+    "opcoes": [
+      "32",
+      "41",
+      "36"
+    ],
+    "correta": 2,
+    "explicacao": "9 vezes 4 é igual a 36 laranjas.",
+    "bncc": "EF02MA07",
+    "emoji": "🍊",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual soma mostra o mesmo resultado que 7 vezes o número 6?",
+    "opcoes": [
+      "6 + 6 + 6 + 6 + 6 + 6",
+      "6 + 6 + 6 + 6 + 6 + 6 + 6",
+      "7 + 6"
+    ],
+    "correta": 1,
+    "explicacao": "7 vezes 6 é somar o 6 sete vezes. Resposta: 6 + 6 + 6 + 6 + 6 + 6 + 6.",
+    "bncc": "EF02MA07",
+    "emoji": "➕",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "trocou_por_soma"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual multiplicação dá o mesmo que 8 + 8 + 8 + 8 + 8 + 8?",
+    "opcoes": [
+      "6 vezes 8",
+      "5 vezes 8",
+      "8 + 6"
+    ],
+    "correta": 0,
+    "explicacao": "O número 8 aparece 6 vezes na soma. Resposta: 6 vezes 8.",
+    "bncc": "EF02MA07",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "trocou_por_soma"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "enunciado": "Tia Clara fez 7 bandejas com 7 pãezinhos assados. Quantos pãezinhos são?",
+    "opcoes": [
+      "42",
+      "54",
+      "49"
+    ],
+    "correta": 2,
+    "explicacao": "7 vezes 7 é igual a 49 pãezinhos.",
+    "bncc": "EF02MA07",
+    "emoji": "🥖",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 7,
+    "enunciado": "No álbum cabem 8 fileiras de 5 adesivos. Quantos adesivos cabem ao todo?",
+    "opcoes": [
+      "35",
+      "40",
+      "48"
+    ],
+    "correta": 1,
+    "explicacao": "8 vezes 5 é igual a 40 adesivos.",
+    "bncc": "EF02MA07",
+    "emoji": "⭐",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "enunciado": "Lucas montou 9 grupos de 5 blocos de montar. Quantos blocos ele usou?",
+    "opcoes": [
+      "45",
+      "40",
+      "54"
+    ],
+    "correta": 0,
+    "explicacao": "9 vezes 5 é igual a 45 blocos.",
+    "bncc": "EF02MA07",
+    "emoji": "🧱",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 9,
+    "enunciado": "Qual conta mostra 9 grupos de 3 conchinhas da praia?",
+    "opcoes": [
+      "9 + 3",
+      "8 vezes 3",
+      "9 vezes 3"
+    ],
+    "correta": 2,
+    "explicacao": "9 grupos de 3 são representados por 9 vezes 3.",
+    "bncc": "EF02MA07",
+    "emoji": "🐚",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_menos"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 10,
+    "enunciado": "Na caixa há 6 pacotes com 7 lápis de cor. Quantos lápis há na caixa?",
+    "opcoes": [
+      "49",
+      "42",
+      "36"
+    ],
+    "correta": 1,
+    "explicacao": "6 vezes 7 é igual a 42 lápis.",
+    "bncc": "EF02MA07",
+    "emoji": "🖍️",
+    "tiposErradas": [
+      "um_grupo_a_mais",
+      "um_grupo_a_menos"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 11,
+    "enunciado": "Bia colou 5 fileiras de 9 estrelas douradas no mural. Quantas estrelas são?",
+    "opcoes": [
+      "45",
+      "36",
+      "50"
+    ],
+    "correta": 0,
+    "explicacao": "5 vezes 9 é igual a 45 estrelas.",
+    "bncc": "EF02MA07",
+    "emoji": "🌟",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 12,
+    "enunciado": "No quintal há 8 grupos de 4 vasinhos de violeta. Quantos vasinhos há?",
+    "opcoes": [
+      "28",
+      "37",
+      "32"
+    ],
+    "correta": 2,
+    "explicacao": "8 vezes 4 é igual a 32 vasinhos.",
+    "bncc": "EF02MA07",
+    "emoji": "🪴",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual soma é igual a 8 vezes o número 5?",
+    "opcoes": [
+      "5 + 5 + 5 + 5 + 5 + 5 + 5",
+      "5 + 5 + 5 + 5 + 5 + 5 + 5 + 5",
+      "8 + 5"
+    ],
+    "correta": 1,
+    "explicacao": "8 vezes 5 significa somar o 5 oito vezes. Resposta: 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5.",
+    "bncc": "EF02MA07",
+    "emoji": "🧮",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "trocou_por_soma"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 14,
+    "enunciado": "Papai comprou 7 pacotes com 4 pilhas pequenas. Quantas pilhas ele comprou?",
+    "opcoes": [
+      "28",
+      "24",
+      "35"
+    ],
+    "correta": 0,
+    "explicacao": "7 vezes 4 é igual a 28 pilhas.",
+    "bncc": "EF02MA07",
+    "emoji": "🔋",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 15,
+    "enunciado": "Na prateleira há 6 fileiras de 8 potes de tinta. Quantos potes são ao todo?",
+    "opcoes": [
+      "40",
+      "54",
+      "48"
+    ],
+    "correta": 2,
+    "explicacao": "6 vezes 8 é igual a 48 potes.",
+    "bncc": "EF02MA07",
+    "emoji": "🎨",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 16,
+    "enunciado": "Em uma parede há 9 fileiras de 7 azulejos. Quantos azulejos há na parede?",
+    "opcoes": [
+      "56",
+      "63",
+      "73"
+    ],
+    "correta": 1,
+    "explicacao": "9 vezes 7 é igual a 63 azulejos.",
+    "bncc": "EF02MA07",
+    "emoji": "🟦",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 17,
+    "enunciado": "Na loja há 8 caixas com 8 carrinhos dentro. Quantos carrinhos há ao todo?",
+    "opcoes": [
+      "64",
+      "56",
+      "73"
+    ],
+    "correta": 0,
+    "explicacao": "8 vezes 8 é igual a 64 carrinhos.",
+    "bncc": "EF02MA07",
+    "emoji": "🚗",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 18,
+    "enunciado": "No auditório há 9 fileiras de 8 cadeiras. Quantas cadeiras estão arrumadas?",
+    "opcoes": [
+      "64",
+      "81",
+      "72"
+    ],
+    "correta": 2,
+    "explicacao": "9 vezes 8 é igual a 72 cadeiras.",
+    "bncc": "EF02MA07",
+    "emoji": "🪑",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 19,
+    "enunciado": "Uma caixa guarda 9 pacotes de 9 cartinhas. Quantas cartinhas há na caixa?",
+    "opcoes": [
+      "72",
+      "81",
+      "91"
+    ],
+    "correta": 1,
+    "explicacao": "9 vezes 9 é igual a 81 cartinhas.",
+    "bncc": "EF02MA07",
+    "emoji": "🃏",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 20,
+    "enunciado": "Tia Rosa fez 10 pacotes com 8 biscoitos caseiros. Quantos biscoitos ela fez?",
+    "opcoes": [
+      "80",
+      "70",
+      "91"
+    ],
+    "correta": 0,
+    "explicacao": "10 vezes 8 é igual a 80 biscoitos.",
+    "bncc": "EF02MA07",
+    "emoji": "🍪",
+    "tiposErradas": [
+      "dez_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 21,
+    "enunciado": "Na biblioteca há 7 estantes com 9 livros de história. Quantos livros são?",
+    "opcoes": [
+      "54",
+      "73",
+      "63"
+    ],
+    "correta": 2,
+    "explicacao": "7 vezes 9 é igual a 63 livros.",
+    "bncc": "EF02MA07",
+    "emoji": "📚",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 22,
+    "enunciado": "Pedro juntou 8 grupos de 7 tampinhas e achou mais 4 soltas. Quantas tem?",
+    "opcoes": [
+      "56",
+      "60",
+      "65"
+    ],
+    "correta": 1,
+    "explicacao": "8 vezes 7 dá 56, e 56 mais 4 dá 60 tampinhas.",
+    "bncc": "EF02MA07",
+    "emoji": "🔵",
+    "tiposErradas": [
+      "trocou_por_subtracao",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 23,
+    "enunciado": "Ana fez 6 pacotes de 9 balas, mas deu 4 balas ao irmão. Quantas sobraram?",
+    "opcoes": [
+      "50",
+      "54",
+      "59"
+    ],
+    "correta": 0,
+    "explicacao": "6 vezes 9 dá 54, tirando 4 sobram 50 balas.",
+    "bncc": "EF02MA07",
+    "emoji": "🍬",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 24,
+    "enunciado": "Léo tem 7 pacotes de 8 figurinhas e Caio tem 60. Quem tem mais figurinhas?",
+    "opcoes": [
+      "Os dois têm igual",
+      "Léo tem mais",
+      "Caio tem mais"
+    ],
+    "correta": 2,
+    "explicacao": "Léo tem 7 vezes 8, que é 56; Caio tem 60, então Caio tem mais.",
+    "bncc": "EF02MA07",
+    "emoji": "🏆",
+    "tiposErradas": [
+      "contrario",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 25,
+    "enunciado": "Para completar 70 adesivos, Bia já colou 8 fileiras de 8. Quantos faltam?",
+    "opcoes": [
+      "10",
+      "6",
+      "14"
+    ],
+    "correta": 1,
+    "explicacao": "8 vezes 8 dá 64; de 64 para 70 faltam 6 adesivos.",
+    "bncc": "EF02MA07",
+    "emoji": "⭐",
+    "tiposErradas": [
+      "perto",
+      "um_grupo_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 26,
+    "enunciado": "Na bandeja havia 9 grupos de 6 docinhos. Comeram 5 docinhos. Quantos ficaram?",
+    "opcoes": [
+      "49",
+      "54",
+      "60"
+    ],
+    "correta": 0,
+    "explicacao": "9 vezes 6 dá 54; tirando 5, ficaram 49 docinhos.",
+    "bncc": "EF02MA07",
+    "emoji": "🧁",
+    "tiposErradas": [
+      "um_grupo_a_mais",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "enunciado": "Vovô plantou 10 fileiras de 9 mudas de milho. Quantas mudas ele plantou?",
+    "opcoes": [
+      "80",
+      "91",
+      "90"
+    ],
+    "correta": 2,
+    "explicacao": "10 vezes 9 é igual a 90 mudas.",
+    "bncc": "EF02MA07",
+    "emoji": "🌽",
+    "tiposErradas": [
+      "dez_a_menos",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "enunciado": "Em 7 cestas há 8 maçãs e em outra cesta há 9 maçãs. Quantas maçãs são?",
+    "opcoes": [
+      "56",
+      "65",
+      "63"
+    ],
+    "correta": 1,
+    "explicacao": "7 vezes 8 dá 56; somando 9, temos 65 maçãs.",
+    "bncc": "EF02MA07",
+    "emoji": "🍎",
+    "tiposErradas": [
+      "trocou_por_subtracao",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "enunciado": "Quantos pacotes de 10 lápis são necessários para juntar 100 lápis?",
+    "opcoes": [
+      "10 pacotes",
+      "9 pacotes",
+      "7 pacotes"
+    ],
+    "correta": 0,
+    "explicacao": "10 vezes 10 é igual a 100 lápis. Resposta: 10 pacotes.",
+    "bncc": "EF02MA07",
+    "emoji": "✏️",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "enunciado": "Davi montou 8 grupos de 6 peças e depois mais 2 grupos de 6. Quantas peças?",
+    "opcoes": [
+      "48",
+      "54",
+      "60"
+    ],
+    "correta": 2,
+    "explicacao": "Ao todo são 10 grupos de 6, que dá 60 peças.",
+    "bncc": "EF02MA07",
+    "emoji": "🧩",
+    "tiposErradas": [
+      "perto",
+      "um_grupo_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "enunciado": "Qual destas multiplicações tem o resultado maior que 60?",
+    "opcoes": [
+      "7 vezes 8",
+      "8 vezes 8",
+      "9 vezes 6"
+    ],
+    "correta": 1,
+    "explicacao": "8 vezes 8 é 64, que é maior que 60 (7 vezes 8 é 56 e 9 vezes 6 é 54).",
+    "bncc": "EF02MA07",
+    "emoji": "📊",
+    "tiposErradas": [
+      "perto",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "enunciado": "Qual destas multiplicações tem o mesmo resultado que 6 vezes 6?",
+    "opcoes": [
+      "4 vezes 9",
+      "5 vezes 7",
+      "4 vezes 8"
+    ],
+    "correta": 0,
+    "explicacao": "6 vezes 6 é 36, e 4 vezes 9 também é 36.",
+    "bncc": "EF02MA07",
+    "emoji": "⚖️",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 33,
+    "enunciado": "No jardim há 9 grupos de 6 flores amarelas e 6 flores brancas. Quantas flores há?",
+    "opcoes": [
+      "54",
+      "67",
+      "60"
+    ],
+    "correta": 2,
+    "explicacao": "9 vezes 6 dá 54; mais 6 brancas dá 60 flores.",
+    "bncc": "EF02MA07",
+    "emoji": "🌻",
+    "tiposErradas": [
+      "trocou_por_subtracao",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 34,
+    "enunciado": "Sofia precisa de 80 contas para fazer colares. Ela tem 9 pacotes de 8. Quanto falta?",
+    "opcoes": [
+      "12",
+      "8",
+      "16"
+    ],
+    "correta": 1,
+    "explicacao": "9 vezes 8 dá 72; de 72 para 80 faltam 8 contas.",
+    "bncc": "EF02MA07",
+    "emoji": "📿",
+    "tiposErradas": [
+      "perto",
+      "um_grupo_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 35,
+    "enunciado": "Em um jogo, a rodada vale 7 pontos. Quanto faz quem vence 9 rodadas e ganha 5 bônus?",
+    "opcoes": [
+      "68",
+      "63",
+      "59"
+    ],
+    "correta": 0,
+    "explicacao": "9 vezes 7 é 63; com mais 5 pontos de bônus dá 68.",
+    "bncc": "EF02MA07",
+    "emoji": "🎮",
+    "tiposErradas": [
+      "trocou_por_subtracao",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "enunciado": "No estacionamento há 10 fileiras de 7 carros. Saíram 10 carros. Quantos ficaram?",
+    "opcoes": [
+      "70",
+      "51",
+      "60"
+    ],
+    "correta": 2,
+    "explicacao": "10 vezes 7 é 70; saindo 10 carros, ficam 60.",
+    "bncc": "EF02MA07",
+    "emoji": "🚙",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 37,
+    "enunciado": "Quantos pés têm 9 aranhas juntas, sabendo que uma aranha tem 8 pés?",
+    "opcoes": [
+      "64",
+      "72",
+      "81"
+    ],
+    "correta": 1,
+    "explicacao": "9 vezes 8 é igual a 72 pés.",
+    "bncc": "EF02MA07",
+    "emoji": "🕷️",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "enunciado": "Uma caixa tem 8 fileiras de 9 bombons. Foram comidos 2 bombons. Quantos restam?",
+    "opcoes": [
+      "70",
+      "72",
+      "75"
+    ],
+    "correta": 0,
+    "explicacao": "8 vezes 9 é 72; tirando 2 bombons, restam 70.",
+    "bncc": "EF02MA07",
+    "emoji": "🍫",
+    "tiposErradas": [
+      "trocou_por_subtracao",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "enunciado": "Clara tem 6 pacotes de 9 botões e Nina tem 7 pacotes de 8. Quem tem mais?",
+    "opcoes": [
+      "Nina tem mais",
+      "Clara tem mais",
+      "Têm a mesma quantidade"
+    ],
+    "correta": 0,
+    "explicacao": "Clara tem 54 (6 vezes 9) e Nina tem 56 (7 vezes 8). Resposta: Nina tem mais.",
+    "bncc": "EF02MA07",
+    "emoji": "🔘",
+    "tiposErradas": [
+      "contrario",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "enunciado": "Para juntar 90 tampinhas, Igor fez 8 grupos de 10. Quantas tampinhas ainda faltam?",
+    "opcoes": [
+      "20",
+      "10",
+      "5"
+    ],
+    "correta": 1,
+    "explicacao": "8 vezes 10 dá 80; para chegar em 90 faltam 10 tampinhas.",
+    "bncc": "EF02MA07",
+    "emoji": "🧢",
+    "tiposErradas": [
+      "dez_a_mais",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 41,
+    "enunciado": "Na quadra há 7 times com 7 crianças jogando e 6 esperando no banco. Quantas são?",
+    "opcoes": [
+      "49",
+      "44",
+      "55"
+    ],
+    "correta": 2,
+    "explicacao": "7 vezes 7 é 49; mais 6 crianças no banco dá 55.",
+    "bncc": "EF02MA07",
+    "emoji": "⚽",
+    "tiposErradas": [
+      "trocou_por_subtracao",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "enunciado": "Quantas patas têm 10 joaninhas juntas, se uma joaninha tem 6 patas?",
+    "opcoes": [
+      "54",
+      "60",
+      "67"
+    ],
+    "correta": 1,
+    "explicacao": "10 vezes 6 é igual a 60 patas.",
+    "bncc": "EF02MA07",
+    "emoji": "🐞",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 43,
+    "enunciado": "Qual conta mostra o total de 9 grupos de 7 pedrinhas?",
+    "opcoes": [
+      "9 vezes 7",
+      "9 + 7",
+      "8 vezes 7"
+    ],
+    "correta": 0,
+    "explicacao": "9 grupos de 7 são representados por 9 vezes 7.",
+    "bncc": "EF02MA07",
+    "emoji": "🪨",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "enunciado": "Tio Beto guardou 8 caixas com 7 ferramentas, mas emprestou 6. Com quantas ficou?",
+    "opcoes": [
+      "56",
+      "63",
+      "50"
+    ],
+    "correta": 2,
+    "explicacao": "8 vezes 7 dá 56; emprestando 6, ficou com 50 ferramentas.",
+    "bncc": "EF02MA07",
+    "emoji": "🧰",
+    "tiposErradas": [
+      "trocou_por_subtracao",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 45,
+    "enunciado": "Em um prédio há 9 andares com 6 janelas na frente. Quantas janelas são na frente?",
+    "opcoes": [
+      "48",
+      "54",
+      "61"
+    ],
+    "correta": 1,
+    "explicacao": "9 vezes 6 é igual a 54 janelas.",
+    "bncc": "EF02MA07",
+    "emoji": "🏢",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 46,
+    "enunciado": "Beto fez 7 pacotes de 10 balas e deu 1 pacote para Ana. Com quantas balas ficou?",
+    "opcoes": [
+      "60",
+      "70",
+      "51"
+    ],
+    "correta": 0,
+    "explicacao": "7 pacotes de 10 são 70; dando 1 pacote de 10, ficam 60 balas.",
+    "bncc": "EF02MA07",
+    "emoji": "🍭",
+    "tiposErradas": [
+      "trocou_por_subtracao",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 47,
+    "enunciado": "Qual multiplicação dá 72 como resultado?",
+    "opcoes": [
+      "8 vezes 8",
+      "7 vezes 9",
+      "8 vezes 9"
+    ],
+    "correta": 2,
+    "explicacao": "8 vezes 9 é igual a 72.",
+    "bncc": "EF02MA07",
+    "emoji": "🎯",
+    "tiposErradas": [
+      "perto",
+      "um_grupo_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 48,
+    "enunciado": "Na festa há 9 mesas com 7 balões presos e 7 balões na entrada. Quantos balões há?",
+    "opcoes": [
+      "63",
+      "70",
+      "78"
+    ],
+    "correta": 1,
+    "explicacao": "9 vezes 7 é 63; mais 7 na entrada dá 70 balões.",
+    "bncc": "EF02MA07",
+    "emoji": "🎈",
+    "tiposErradas": [
+      "trocou_por_subtracao",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "enunciado": "Marina quer ter 100 figurinhas. Ela já tem 9 pacotes de 10. Quantas faltam?",
+    "opcoes": [
+      "10",
+      "20",
+      "9"
+    ],
+    "correta": 0,
+    "explicacao": "9 pacotes de 10 são 90; para 100 faltam 10 figurinhas.",
+    "bncc": "EF02MA07",
+    "emoji": "📒",
+    "tiposErradas": [
+      "dez_a_mais",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 50,
+    "enunciado": "Quanto é 8 grupos de 9 bolinhas menos 2 bolinhas?",
+    "opcoes": [
+      "72",
+      "67",
+      "70"
+    ],
+    "correta": 2,
+    "explicacao": "8 vezes 9 é 72; tirando 2 bolinhas, sobram 70.",
+    "bncc": "EF02MA07",
+    "emoji": "🔮",
+    "tiposErradas": [
+      "trocou_por_subtracao",
+      "perto"
+    ],
+    "nivel": 3
+  }
+]

@@ -1,0 +1,497 @@
+[
+  {
+    "id": 1,
+    "conta": "14 + 5",
+    "resposta": 19,
+    "emoji": "🍓",
+    "enunciado": "Na cesta havia 14 morangos e mamãe colocou mais 5. Quantos morangos ficaram na cesta?",
+    "fraseFinal": "Ficaram 19 morangos na cesta.",
+    "nivel": 2
+  },
+  {
+    "id": 2,
+    "conta": "18 - 6",
+    "resposta": 12,
+    "emoji": "🎈",
+    "enunciado": "Lucas encheu 18 balões para a festa, mas 6 estouraram. Quantos balões sobraram?",
+    "fraseFinal": "Sobraram 12 balões.",
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "conta": "9 + 8",
+    "resposta": 17,
+    "emoji": "🐟",
+    "enunciado": "No aquário nadavam 9 peixes laranjas e 8 peixes azuis. Quantos peixes havia ao todo?",
+    "fraseFinal": "Havia 17 peixes ao todo.",
+    "nivel": 2
+  },
+  {
+    "id": 4,
+    "conta": "16 - 8",
+    "resposta": 8,
+    "emoji": "🍪",
+    "enunciado": "No prato havia 16 biscoitos e as crianças comeram 8 no lanche. Quantos biscoitos restaram?",
+    "fraseFinal": "Restaram 8 biscoitos.",
+    "nivel": 2
+  },
+  {
+    "id": 5,
+    "conta": "11 + 7",
+    "resposta": 18,
+    "emoji": "✏️",
+    "enunciado": "Bia tinha 11 lápis de cor e ganhou mais 7 da tia. Com quantos lápis Bia ficou?",
+    "fraseFinal": "Bia ficou com 18 lápis.",
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "conta": "19 - 7",
+    "resposta": 12,
+    "emoji": "🐦",
+    "enunciado": "Havia 19 passarinhos no galho e 7 voaram para longe. Quantos passarinhos ficaram no galho?",
+    "fraseFinal": "Ficaram 12 passarinhos no galho.",
+    "nivel": 2
+  },
+  {
+    "id": 7,
+    "conta": "8 + 8",
+    "resposta": 16,
+    "emoji": "⚽",
+    "enunciado": "Na quadra da escola havia 8 bolas verdes e 8 bolas brancas. Quantas bolas havia no total?",
+    "fraseFinal": "Havia 16 bolas no total.",
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "conta": "17 - 9",
+    "resposta": 8,
+    "emoji": "🍎",
+    "enunciado": "A fruteira tinha 17 maçãs e a família comeu 9 durante a semana. Quantas maçãs sobraram?",
+    "fraseFinal": "Sobraram 8 maçãs.",
+    "nivel": 2
+  },
+  {
+    "id": 9,
+    "conta": "12 + 8",
+    "resposta": 20,
+    "emoji": "🚗",
+    "enunciado": "Davi estacionou 12 carrinhos na pista e 8 na garagem. Quantos carrinhos Davi tem?",
+    "fraseFinal": "Davi tem 20 carrinhos.",
+    "nivel": 2
+  },
+  {
+    "id": 10,
+    "conta": "15 - 9",
+    "resposta": 6,
+    "emoji": "🌸",
+    "enunciado": "No jardim nasceram 15 flores e vovó colheu 9 para o vaso. Quantas flores ficaram no jardim?",
+    "fraseFinal": "Ficaram 6 flores no jardim.",
+    "nivel": 2
+  },
+  {
+    "id": 11,
+    "conta": "7 + 9",
+    "resposta": 16,
+    "emoji": "📚",
+    "enunciado": "Clara leu 7 páginas ontem e 9 páginas hoje. Quantas páginas Clara leu nos dois dias?",
+    "fraseFinal": "Clara leu 16 páginas.",
+    "nivel": 2
+  },
+  {
+    "id": 12,
+    "conta": "20 - 6",
+    "resposta": 14,
+    "emoji": "🍬",
+    "enunciado": "Pedro ganhou um pacote com 20 balas e deu 6 para o irmão. Com quantas balas Pedro ficou?",
+    "fraseFinal": "Pedro ficou com 14 balas.",
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "conta": "13 + 6",
+    "resposta": 19,
+    "emoji": "🐢",
+    "enunciado": "Na lagoa havia 13 tartarugas na água e 6 tomando sol na pedra. Quantas tartarugas havia?",
+    "fraseFinal": "Havia 19 tartarugas.",
+    "nivel": 2
+  },
+  {
+    "id": 14,
+    "conta": "14 - 7",
+    "resposta": 7,
+    "emoji": "🥚",
+    "enunciado": "A caixa tinha 14 ovos e papai usou 7 para fazer panquecas. Quantos ovos sobraram?",
+    "fraseFinal": "Sobraram 7 ovos.",
+    "nivel": 2
+  },
+  {
+    "id": 15,
+    "conta": "9 + 9",
+    "resposta": 18,
+    "emoji": "🦋",
+    "enunciado": "No jardim voavam 9 borboletas amarelas e 9 borboletas azuis. Quantas borboletas havia?",
+    "fraseFinal": "Havia 18 borboletas.",
+    "nivel": 2
+  },
+  {
+    "id": 16,
+    "enunciado": "8 + ___ = 17. Qual número falta para completar a soma?",
+    "opcoes": [
+      "8",
+      "9",
+      "11"
+    ],
+    "correta": 1,
+    "explicacao": "De 8 para chegar a 17 faltam 9 (8 + 9 = 17).",
+    "bncc": "EF02MA05",
+    "emoji": "🧩",
+    "tiposErradas": [
+      "um_a_menos",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 17,
+    "enunciado": "17 - ___ = 9. Qual número foi tirado de 17?",
+    "opcoes": [
+      "9",
+      "6",
+      "8"
+    ],
+    "correta": 2,
+    "explicacao": "17 - 8 = 9.",
+    "bncc": "EF02MA05",
+    "emoji": "➖",
+    "tiposErradas": [
+      "um_a_mais",
+      "um_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 18,
+    "conta": "25 + 14",
+    "resposta": 39,
+    "emoji": "🧱",
+    "enunciado": "Ana empilhou 25 blocos azuis e 14 blocos vermelhos. Quantos blocos ela usou na torre?",
+    "fraseFinal": "Ela usou 39 blocos na torre.",
+    "nivel": 3
+  },
+  {
+    "id": 19,
+    "conta": "48 - 15",
+    "resposta": 33,
+    "emoji": "📖",
+    "enunciado": "Um livro tem 48 páginas e Tiago já leu 15. Quantas páginas ainda faltam para terminar?",
+    "fraseFinal": "Faltam 33 páginas para terminar.",
+    "nivel": 3
+  },
+  {
+    "id": 20,
+    "enunciado": "___ + 9 = 18. Qual número deve ficar no espaço vazio?",
+    "opcoes": [
+      "8",
+      "11",
+      "9"
+    ],
+    "correta": 2,
+    "explicacao": "9 + 9 = 18.",
+    "bncc": "EF02MA05",
+    "emoji": "🧩",
+    "tiposErradas": [
+      "um_a_menos",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 21,
+    "conta": "34 + 23",
+    "resposta": 57,
+    "emoji": "🌻",
+    "enunciado": "Vovô plantou 34 sementes de girassol e 23 sementes de margarida. Quantas sementes plantou?",
+    "fraseFinal": "Vovô plantou 57 sementes.",
+    "nivel": 3
+  },
+  {
+    "id": 22,
+    "conta": "56 - 24",
+    "resposta": 32,
+    "emoji": "🃏",
+    "enunciado": "Caio tinha 56 figurinhas e trocou 24 repetidas com amigos. Com quantas figurinhas ficou?",
+    "fraseFinal": "Caio ficou com 32 figurinhas.",
+    "nivel": 3
+  },
+  {
+    "id": 24,
+    "conta": "42 + 35",
+    "resposta": 77,
+    "emoji": "🎨",
+    "enunciado": "Na caixa grande há 42 gizes de cera e na pequena há 35. Quantos gizes há nas duas caixas?",
+    "fraseFinal": "Há 77 gizes nas duas caixas.",
+    "nivel": 3
+  },
+  {
+    "id": 25,
+    "conta": "69 - 35",
+    "resposta": 34,
+    "emoji": "🍇",
+    "enunciado": "Havia 69 uvas no cacho e as crianças comeram 35 na sobremesa. Quantas uvas sobraram?",
+    "fraseFinal": "Sobraram 34 uvas.",
+    "nivel": 3
+  },
+  {
+    "id": 26,
+    "enunciado": "Qual conta abaixo tem o resultado igual a 17?",
+    "opcoes": [
+      "8 + 8",
+      "9 + 9",
+      "9 + 8"
+    ],
+    "correta": 2,
+    "explicacao": "9 + 8 = 17.",
+    "bncc": "EF02MA05",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "um_a_menos",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "conta": "53 + 26",
+    "resposta": 79,
+    "emoji": "🎈",
+    "enunciado": "Foram enchidos 53 balões verdes e 26 balões brancos para a escola. Quantos balões há?",
+    "fraseFinal": "Há 79 balões ao todo.",
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "conta": "87 - 42",
+    "resposta": 45,
+    "emoji": "🍒",
+    "enunciado": "Na cesta havia 87 cerejas e tia Carla usou 42 para decorar bolos. Quantas sobraram?",
+    "fraseFinal": "Sobraram 45 cerejas.",
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "enunciado": "19 - ___ = 11. Qual número falta nesta subtração?",
+    "opcoes": [
+      "9",
+      "6",
+      "8"
+    ],
+    "correta": 2,
+    "explicacao": "19 - 8 = 11.",
+    "bncc": "EF02MA05",
+    "emoji": "➖",
+    "tiposErradas": [
+      "um_a_mais",
+      "um_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "conta": "61 + 28",
+    "resposta": 89,
+    "emoji": "🐚",
+    "enunciado": "Na praia, Sofia juntou 61 conchinhas e Léo juntou 28. Quantas conchinhas juntaram juntos?",
+    "fraseFinal": "Juntaram 89 conchinhas.",
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "conta": "78 - 36",
+    "resposta": 42,
+    "emoji": "🥜",
+    "enunciado": "O esquilo guardou 78 nozes no tronco e comeu 36 no inverno. Quantas nozes restaram?",
+    "fraseFinal": "Restaram 42 nozes.",
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "enunciado": "7 + ___ = 16. Qual número completa essa conta?",
+    "opcoes": [
+      "8",
+      "11",
+      "9"
+    ],
+    "correta": 2,
+    "explicacao": "7 + 9 = 16.",
+    "bncc": "EF02MA05",
+    "emoji": "🧩",
+    "tiposErradas": [
+      "um_a_menos",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 33,
+    "conta": "45 + 43",
+    "resposta": 88,
+    "emoji": "🌼",
+    "enunciado": "No canteiro da frente há 45 flores e no dos fundos há 43. Quantas flores há no jardim?",
+    "fraseFinal": "Há 88 flores no jardim.",
+    "nivel": 3
+  },
+  {
+    "id": 34,
+    "conta": "95 - 51",
+    "resposta": 44,
+    "emoji": "📌",
+    "enunciado": "A caixa tinha 95 clipes e a professora usou 51 nos trabalhos. Quantos clipes restaram?",
+    "fraseFinal": "Restaram 44 clipes.",
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "conta": "37 + 52",
+    "resposta": 89,
+    "emoji": "🦋",
+    "enunciado": "No parque foram vistas 37 borboletas de manhã e 52 à tarde. Quantas foram vistas no dia?",
+    "fraseFinal": "Foram vistas 89 borboletas.",
+    "nivel": 3
+  },
+  {
+    "id": 37,
+    "conta": "84 - 61",
+    "resposta": 23,
+    "emoji": "🍓",
+    "enunciado": "Mamãe comprou 84 morangos e usou 61 para fazer geleia. Quantos morangos sobraram?",
+    "fraseFinal": "Sobraram 23 morangos.",
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "enunciado": "___ + 7 = 16. Qual número falta para completar a soma?",
+    "opcoes": [
+      "8",
+      "11",
+      "9"
+    ],
+    "correta": 2,
+    "explicacao": "9 + 7 = 16.",
+    "bncc": "EF02MA05",
+    "emoji": "🧩",
+    "tiposErradas": [
+      "um_a_menos",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "conta": "64 + 32",
+    "resposta": 96,
+    "emoji": "🧩",
+    "enunciado": "Um quebra-cabeça tem 64 peças montadas e 32 na caixa. Quantas peças ele tem ao todo?",
+    "fraseFinal": "Ele tem 96 peças ao todo.",
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "conta": "79 - 47",
+    "resposta": 32,
+    "emoji": "🍎",
+    "enunciado": "O feirante levou 79 maçãs e vendeu 47 pela manhã. Quantas maçãs ainda ficaram na banca?",
+    "fraseFinal": "Ficaram 32 maçãs na banca.",
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "conta": "51 + 38",
+    "resposta": 89,
+    "emoji": "🖍️",
+    "enunciado": "Na sala do 2º ano há 51 lápis pretos e 38 lápis coloridos. Quantos lápis há no total?",
+    "fraseFinal": "Há 89 lápis no total.",
+    "nivel": 3
+  },
+  {
+    "id": 43,
+    "conta": "96 - 64",
+    "resposta": 32,
+    "emoji": "🍪",
+    "enunciado": "A padaria assou 96 biscoitos e vendeu 64 até o lanche. Quantos biscoitos ainda restam?",
+    "fraseFinal": "Restam 32 biscoitos.",
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "enunciado": "15 - ___ = 6. Qual número foi tirado de 15?",
+    "opcoes": [
+      "8",
+      "11",
+      "9"
+    ],
+    "correta": 2,
+    "explicacao": "15 - 9 = 6.",
+    "bncc": "EF02MA05",
+    "emoji": "➖",
+    "tiposErradas": [
+      "um_a_menos",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 45,
+    "conta": "41 + 57",
+    "resposta": 98,
+    "emoji": "📚",
+    "enunciado": "A estante de cima tem 41 livros e a de baixo tem 57. Quantos livros há na estante?",
+    "fraseFinal": "Há 98 livros na estante.",
+    "nivel": 3
+  },
+  {
+    "id": 46,
+    "conta": "88 - 53",
+    "resposta": 35,
+    "emoji": "🎈",
+    "enunciado": "Havia 88 balões na decoração e 53 foram entregues às crianças. Quantos balões sobraram?",
+    "fraseFinal": "Sobraram 35 balões.",
+    "nivel": 3
+  },
+  {
+    "id": 48,
+    "conta": "62 + 37",
+    "resposta": 99,
+    "emoji": "🌰",
+    "enunciado": "Pedro juntou 62 castanhas e sua irmã juntou 37. Quantas castanhas eles têm juntos?",
+    "fraseFinal": "Eles têm 99 castanhas juntos.",
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "conta": "99 - 75",
+    "resposta": 24,
+    "emoji": "🐟",
+    "enunciado": "No lago havia 99 peixinhos e 75 nadaram para o riacho. Quantos peixinhos ficaram no lago?",
+    "fraseFinal": "Ficaram 24 peixinhos no lago.",
+    "nivel": 3
+  },
+  {
+    "id": 50,
+    "enunciado": "9 + ___ = 18. Qual número completa essa soma?",
+    "opcoes": [
+      "8",
+      "11",
+      "9"
+    ],
+    "correta": 2,
+    "explicacao": "9 + 9 = 18.",
+    "bncc": "EF02MA05",
+    "emoji": "🧩",
+    "tiposErradas": [
+      "um_a_menos",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  }
+]

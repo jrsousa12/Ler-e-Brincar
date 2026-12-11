@@ -1,0 +1,902 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Bia comprou 4 pacotes de 500 gramas de café. Quantos quilos ela comprou ao todo?",
+    "opcoes": [
+      "4 quilos",
+      "2 quilos",
+      "5 quilos"
+    ],
+    "correta": 1,
+    "explicacao": "Dois pacotes de 500 g formam 1 kg; então 4 pacotes formam 2 quilos.",
+    "bncc": "EF02MA17",
+    "emoji": "☕",
+    "tiposErradas": [
+      "trocou_ideia",
+      "um_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 2,
+    "enunciado": "Um garrafão tem 20 litros de água. Quantas garrafas de 2 litros podemos encher?",
+    "opcoes": [
+      "10 garrafas",
+      "8 garrafas",
+      "13 garrafas"
+    ],
+    "correta": 0,
+    "explicacao": "10 garrafas de 2 litros somam 20 litros.",
+    "bncc": "EF02MA17",
+    "emoji": "💧",
+    "tiposErradas": [
+      "perto",
+      "um_grupo_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "enunciado": "O que pesa mais: 1 pacote de 2 quilos ou 3 pacotes de 500 gramas?",
+    "opcoes": [
+      "3 pacotes de 500 gramas",
+      "Têm o mesmo peso",
+      "1 pacote de 2 quilos"
+    ],
+    "correta": 2,
+    "explicacao": "3 pacotes de 500 g dão 1 quilo e meio, que é menos que 2 quilos. Resposta: 1 pacote de 2 quilos.",
+    "bncc": "EF02MA17",
+    "emoji": "⚖️",
+    "tiposErradas": [
+      "contrario",
+      "trocou_ideia"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 4,
+    "enunciado": "Uma jarra tem 3 litros de suco. Quantos copos de meio litro (500 mL) ela enche?",
+    "opcoes": [
+      "3 copos",
+      "6 copos",
+      "4 copos"
+    ],
+    "correta": 1,
+    "explicacao": "Em 1 litro cabem 2 copos de meio litro; em 3 litros cabem 6 copos.",
+    "bncc": "EF02MA17",
+    "emoji": "🧃",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 5,
+    "enunciado": "Lucas pesa 29 quilos e subiu na balança segurando um cachorro de 8 quilos. Quanto marcou?",
+    "opcoes": [
+      "37 quilos",
+      "21 quilos",
+      "35 quilos"
+    ],
+    "correta": 0,
+    "explicacao": "29 + 8 = 37 quilos.",
+    "bncc": "EF02MA17",
+    "emoji": "🐕",
+    "tiposErradas": [
+      "trocou_por_subtracao",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "enunciado": "Em um balde cabem 12 litros. Pedro já colocou 4 jarros de 2 litros. Quantos litros faltam?",
+    "opcoes": [
+      "8 litros",
+      "6 litros",
+      "4 litros"
+    ],
+    "correta": 2,
+    "explicacao": "4 jarros de 2 litros dão 8 litros; de 8 para 12 faltam 4 litros.",
+    "bncc": "EF02MA17",
+    "emoji": "🪣",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual destes conjuntos pesa exatamente 1 quilo?",
+    "opcoes": [
+      "2 pacotes de 400 g",
+      "4 pacotes de 250 g",
+      "3 pacotes de 300 g"
+    ],
+    "correta": 1,
+    "explicacao": "250 g + 250 g + 250 g + 250 g = 1000 g, que é 1 quilo. Resposta: 4 pacotes de 250 g.",
+    "bncc": "EF02MA17",
+    "emoji": "⚖️",
+    "tiposErradas": [
+      "perto",
+      "um_grupo_a_menos"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "enunciado": "Vovó fez 18 litros de refresco e guardou em garrafas de 3 litros. Quantas garrafas usou?",
+    "opcoes": [
+      "6 garrafas",
+      "5 garrafas",
+      "9 garrafas"
+    ],
+    "correta": 0,
+    "explicacao": "6 vezes 3 litros é igual a 18 litros. Resposta: 6 garrafas.",
+    "bncc": "EF02MA17",
+    "emoji": "🍋",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "trocou_ideia"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 9,
+    "enunciado": "Uma caixa tem 8 pacotes de 5 quilos de arroz. Quantos quilos há na caixa?",
+    "opcoes": [
+      "35 quilos",
+      "46 quilos",
+      "40 quilos"
+    ],
+    "correta": 2,
+    "explicacao": "8 vezes 5 quilos é igual a 40 quilos.",
+    "bncc": "EF02MA17",
+    "emoji": "🍚",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual medida combina melhor com o peso de uma mochila escolar cheia de livros?",
+    "opcoes": [
+      "50 gramas",
+      "4 quilos",
+      "50 quilos"
+    ],
+    "correta": 1,
+    "explicacao": "Uma mochila com livros pesa cerca de 4 quilos.",
+    "bncc": "EF02MA17",
+    "emoji": "🎒",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 11,
+    "enunciado": "Para fazer um bolo grande, mamãe usou 250 gramas de manteiga e 500 gramas de farinha. Quantos gramas são?",
+    "opcoes": [
+      "750 gramas",
+      "250 gramas",
+      "850 gramas"
+    ],
+    "correta": 0,
+    "explicacao": "250 + 500 = 750 gramas.",
+    "bncc": "EF02MA17",
+    "emoji": "🍰",
+    "tiposErradas": [
+      "trocou_por_subtracao",
+      "dez_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 12,
+    "enunciado": "No aquário havia 35 litros de água. Tiraram 12 litros para limpar e puseram 5 litros limpos. Quanto ficou?",
+    "opcoes": [
+      "23 litros",
+      "30 litros",
+      "28 litros"
+    ],
+    "correta": 2,
+    "explicacao": "35 - 12 = 23; 23 + 5 = 28 litros.",
+    "bncc": "EF02MA17",
+    "emoji": "🐠",
+    "tiposErradas": [
+      "perto",
+      "trocou_por_soma"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual recipiente guarda mais líquido: 3 jarras de 2 litros ou 5 garrafas de 1 litro?",
+    "opcoes": [
+      "5 garrafas de 1 litro",
+      "3 jarras de 2 litros",
+      "Guardam a mesma quantidade"
+    ],
+    "correta": 1,
+    "explicacao": "3 jarras de 2 L dão 6 litros; 5 garrafas de 1 L dão 5 litros. Resposta: 3 jarras de 2 litros.",
+    "bncc": "EF02MA17",
+    "emoji": "🫗",
+    "tiposErradas": [
+      "contrario",
+      "trocou_ideia"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 14,
+    "enunciado": "Um saco de ração tem 15 quilos. O cachorro come 3 quilos por semana. Em quantas semanas acaba?",
+    "opcoes": [
+      "5 semanas",
+      "4 semanas",
+      "7 semanas"
+    ],
+    "correta": 0,
+    "explicacao": "5 vezes 3 quilos é igual a 15 quilos. Resposta: 5 semanas.",
+    "bncc": "EF02MA17",
+    "emoji": "🐶",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 15,
+    "enunciado": "Qual destas coisas tem o peso mais parecido com 500 gramas?",
+    "opcoes": [
+      "Um carro",
+      "Uma formiga",
+      "Um pacote pequeno de café"
+    ],
+    "correta": 2,
+    "explicacao": "Um pacote padrão de café pesa 500 gramas (meio quilo). Resposta: Um pacote pequeno de café.",
+    "bncc": "EF02MA17",
+    "emoji": "📦",
+    "tiposErradas": [
+      "trocou_ideia",
+      "contrario"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 16,
+    "enunciado": "Na balança de dois pratos, de um lado há 1 melancia de 6 quilos e do outro há 2 abóboras iguais equilibrando. Quanto pesa uma abóbora?",
+    "opcoes": [
+      "2 quilos",
+      "3 quilos",
+      "5 quilos"
+    ],
+    "correta": 1,
+    "explicacao": "Os pratos estão iguais, então as 2 abóboras pesam 6 quilos; a metade é 3 quilos.",
+    "bncc": "EF02MA17",
+    "emoji": "🍉",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 17,
+    "enunciado": "Um reservatório tem 80 litros de água. De manhã usaram 25 litros e à tarde 30 litros. Quantos litros sobraram?",
+    "opcoes": [
+      "25 litros",
+      "55 litros",
+      "35 litros"
+    ],
+    "correta": 0,
+    "explicacao": "Usaram 25 + 30 = 55 litros; de 80 sobram 25 litros.",
+    "bncc": "EF02MA17",
+    "emoji": "🚰",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 18,
+    "enunciado": "Papai comprou 6 pacotes de 500 gramas de feijão e 2 quilos de arroz. Quantos quilos ele comprou ao todo?",
+    "opcoes": [
+      "8 quilos",
+      "4 quilos",
+      "5 quilos"
+    ],
+    "correta": 2,
+    "explicacao": "6 pacotes de 500 g formam 3 quilos; 3 + 2 = 5 quilos.",
+    "bncc": "EF02MA17",
+    "emoji": "🛒",
+    "tiposErradas": [
+      "trocou_ideia",
+      "um_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 19,
+    "enunciado": "Para encher uma piscina infantil de 90 litros, Léo usou 7 baldes de 10 litros. Quantos litros ainda faltam?",
+    "opcoes": [
+      "10 litros",
+      "20 litros",
+      "31 litros"
+    ],
+    "correta": 1,
+    "explicacao": "7 baldes de 10 L são 70 litros; de 70 para 90 faltam 20 litros.",
+    "bncc": "EF02MA17",
+    "emoji": "🏊",
+    "tiposErradas": [
+      "dez_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 20,
+    "enunciado": "Na balança, 1 caixa de maçãs e 1 pacote de 4 quilos pesam juntos 19 quilos. Quanto pesa só a caixa de maçãs?",
+    "opcoes": [
+      "15 quilos",
+      "23 quilos",
+      "14 quilos"
+    ],
+    "correta": 0,
+    "explicacao": "19 - 4 = 15 quilos.",
+    "bncc": "EF02MA17",
+    "emoji": "🍎",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 21,
+    "enunciado": "Uma vaca bebe 40 litros de água por dia. Quantos litros ela bebe em 2 dias?",
+    "opcoes": [
+      "60 litros",
+      "90 litros",
+      "80 litros"
+    ],
+    "correta": 2,
+    "explicacao": "O dobro de 40 é 40 + 40 = 80 litros.",
+    "bncc": "EF02MA17",
+    "emoji": "🐄",
+    "tiposErradas": [
+      "perto",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 22,
+    "enunciado": "Ana pesa 27 quilos, Bia pesa 31 quilos e Caio pesa 28 quilos. Qual é o peso dos três juntos?",
+    "opcoes": [
+      "76 quilos",
+      "86 quilos",
+      "97 quilos"
+    ],
+    "correta": 1,
+    "explicacao": "27 + 31 = 58; 58 + 28 = 86 quilos.",
+    "bncc": "EF02MA17",
+    "emoji": "⚖️",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 23,
+    "enunciado": "Em uma festa havia 48 litros de suco. Beberam a metade e derramaram 4 litros. Quantos litros sobraram?",
+    "opcoes": [
+      "20 litros",
+      "24 litros",
+      "28 litros"
+    ],
+    "correta": 0,
+    "explicacao": "Metade de 48 é 24; tirando 4 derramados, sobraram 20 litros.",
+    "bncc": "EF02MA17",
+    "emoji": "🧃",
+    "tiposErradas": [
+      "trocou_ideia",
+      "trocou_por_soma"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 24,
+    "enunciado": "Quantos pacotes de 200 gramas de queijo são necessários para formar 1 quilo (1000 gramas)?",
+    "opcoes": [
+      "4 pacotes",
+      "7 pacotes",
+      "5 pacotes"
+    ],
+    "correta": 2,
+    "explicacao": "200 + 200 + 200 + 200 + 200 = 1000 gramas (5 pacotes).",
+    "bncc": "EF02MA17",
+    "emoji": "🧀",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 25,
+    "enunciado": "Um elevador aguenta até 100 quilos. Subiram duas crianças de 35 quilos e 38 quilos. Quantos quilos ainda cabem?",
+    "opcoes": [
+      "37 quilos",
+      "27 quilos",
+      "73 quilos"
+    ],
+    "correta": 1,
+    "explicacao": "35 + 38 = 73 quilos; de 73 para 100 ainda cabem 27 quilos.",
+    "bncc": "EF02MA17",
+    "emoji": "🛗",
+    "tiposErradas": [
+      "perto",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 26,
+    "enunciado": "No mercado há 9 garrafões de 5 litros de água. Vendem 15 litros. Quantos litros ficam na loja?",
+    "opcoes": [
+      "30 litros",
+      "45 litros",
+      "61 litros"
+    ],
+    "correta": 0,
+    "explicacao": "9 vezes 5 L dá 45 litros; tirando 15 L, ficam 30 litros.",
+    "bncc": "EF02MA17",
+    "emoji": "💧",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "enunciado": "O que pesa mais: 4 sacos de 10 quilos ou 7 sacos de 5 quilos?",
+    "opcoes": [
+      "7 sacos de 5 quilos",
+      "Pesam o mesmo",
+      "4 sacos de 10 quilos"
+    ],
+    "correta": 2,
+    "explicacao": "4 sacos de 10 kg dão 40 kg; 7 sacos de 5 kg dão 35 kg. Resposta: 4 sacos de 10 quilos.",
+    "bncc": "EF02MA17",
+    "emoji": "🏋️",
+    "tiposErradas": [
+      "contrario",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "enunciado": "Uma caixa vazia pesa 2 quilos. Cheia de livros ela pesa 16 quilos. Quanto pesam só os livros?",
+    "opcoes": [
+      "18 quilos",
+      "14 quilos",
+      "12 quilos"
+    ],
+    "correta": 1,
+    "explicacao": "16 - 2 = 14 quilos.",
+    "bncc": "EF02MA17",
+    "emoji": "📚",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "enunciado": "Vovô encheu 8 galões de 5 litros e 6 garrafas de 2 litros com água da chuva. Quantos litros guardou?",
+    "opcoes": [
+      "52 litros",
+      "40 litros",
+      "48 litros"
+    ],
+    "correta": 0,
+    "explicacao": "8 vezes 5 L = 40 L; 6 vezes 2 L = 12 L; 40 + 12 = 52 litros.",
+    "bncc": "EF02MA17",
+    "emoji": "🌧️",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "enunciado": "Pedro tem um pacote de 1 quilo de açúcar e usou 350 gramas no doce. Quantos gramas sobraram?",
+    "opcoes": [
+      "750 gramas",
+      "540 gramas",
+      "650 gramas"
+    ],
+    "correta": 2,
+    "explicacao": "1 quilo tem 1000 gramas; 1000 - 350 = 650 gramas.",
+    "bncc": "EF02MA17",
+    "emoji": "🍰",
+    "tiposErradas": [
+      "dez_a_mais",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "enunciado": "Em um prato da balança há 12 quilos e no outro há 5 quilos. Quantos quilos precisamos pôr no lado mais leve para equilibrar?",
+    "opcoes": [
+      "17 quilos",
+      "7 quilos",
+      "6 quilos"
+    ],
+    "correta": 1,
+    "explicacao": "Para 5 chegar em 12 faltam 12 - 5 = 7 quilos.",
+    "bncc": "EF02MA17",
+    "emoji": "⚖️",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "enunciado": "Uma mangueira solta 6 litros de água por minuto. Quantos litros ela solta em 9 minutos?",
+    "opcoes": [
+      "54 litros",
+      "48 litros",
+      "61 litros"
+    ],
+    "correta": 0,
+    "explicacao": "9 vezes 6 litros é igual a 54 litros.",
+    "bncc": "EF02MA17",
+    "emoji": "🚿",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 33,
+    "enunciado": "Dona Rosa comprou 3 caixas com 4 pacotes de 1 quilo de sal. Quantos quilos de sal ela comprou?",
+    "opcoes": [
+      "7 quilos",
+      "16 quilos",
+      "12 quilos"
+    ],
+    "correta": 2,
+    "explicacao": "3 vezes 4 pacotes = 12 pacotes de 1 quilo, que dá 12 quilos.",
+    "bncc": "EF02MA17",
+    "emoji": "🧂",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_grupo_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 34,
+    "enunciado": "Um tanque tinha 65 litros de combustível. Gastaram 28 litros na viagem. Quantos litros sobraram?",
+    "opcoes": [
+      "43 litros",
+      "37 litros",
+      "47 litros"
+    ],
+    "correta": 1,
+    "explicacao": "65 - 28 = 37 litros.",
+    "bncc": "EF02MA17",
+    "emoji": "⛽",
+    "tiposErradas": [
+      "subtraiu_ao_contrario",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 35,
+    "enunciado": "Quantos copos de 250 mL (um quarto de litro) são necessários para encher uma garrafa de 2 litros?",
+    "opcoes": [
+      "8 copos",
+      "4 copos",
+      "6 copos"
+    ],
+    "correta": 0,
+    "explicacao": "Em 1 litro cabem 4 copos de 250 mL; em 2 litros cabem 8 copos.",
+    "bncc": "EF02MA17",
+    "emoji": "🥤",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "enunciado": "Um cachorro pesa 18 quilos e seu filhote pesa a metade. Quanto pesam os dois juntos?",
+    "opcoes": [
+      "9 quilos",
+      "24 quilos",
+      "27 quilos"
+    ],
+    "correta": 2,
+    "explicacao": "O filhote pesa 9 quilos (metade de 18); 18 + 9 = 27 quilos.",
+    "bncc": "EF02MA17",
+    "emoji": "🐕",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 37,
+    "enunciado": "No caminhão há 7 caixas de 9 quilos de laranja. Quantos quilos de laranja há no caminhão?",
+    "opcoes": [
+      "56 quilos",
+      "63 quilos",
+      "73 quilos"
+    ],
+    "correta": 1,
+    "explicacao": "7 vezes 9 quilos é igual a 63 quilos.",
+    "bncc": "EF02MA17",
+    "emoji": "🚚",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "enunciado": "Para fazer 3 litros de vitamina, Bia usa 500 gramas de banana por litro. Quantos gramas ela usa ao todo?",
+    "opcoes": [
+      "1500 gramas",
+      "1000 gramas",
+      "500 gramas"
+    ],
+    "correta": 0,
+    "explicacao": "3 vezes 500 gramas é 1500 gramas (1 quilo e meio).",
+    "bncc": "EF02MA17",
+    "emoji": "🍌",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "enunciado": "Um garrafão cheio pesa 21 quilos. Quando está vazio, pesa 1 quilo. Quanto pesa só a água dentro dele?",
+    "opcoes": [
+      "22 quilos",
+      "19 quilos",
+      "20 quilos"
+    ],
+    "correta": 2,
+    "explicacao": "21 - 1 = 20 quilos de água.",
+    "bncc": "EF02MA17",
+    "emoji": "💧",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "enunciado": "Lucas encheu 9 garrafas de 3 litros e sobraram 3 litros na jarra. Quantos litros havia no começo?",
+    "opcoes": [
+      "27 litros",
+      "30 litros",
+      "24 litros"
+    ],
+    "correta": 1,
+    "explicacao": "9 vezes 3 L = 27 L; mais 3 L que sobraram = 30 litros.",
+    "bncc": "EF02MA17",
+    "emoji": "🫗",
+    "tiposErradas": [
+      "trocou_ideia",
+      "trocou_por_subtracao"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 41,
+    "enunciado": "Qual destas cargas é mais pesada: 3 caixas de 25 quilos ou 1 caixa de 80 quilos?",
+    "opcoes": [
+      "1 caixa de 80 quilos",
+      "3 caixas de 25 quilos",
+      "Têm o mesmo peso"
+    ],
+    "correta": 0,
+    "explicacao": "3 caixas de 25 kg dão 75 quilos, que é menos que 80 quilos. Resposta: 1 caixa de 80 quilos.",
+    "bncc": "EF02MA17",
+    "emoji": "📦",
+    "tiposErradas": [
+      "contrario",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "enunciado": "Em uma caixa d'água havia 100 litros. Usaram 35 litros no banho e 25 litros na roupa. Quanto restou?",
+    "opcoes": [
+      "60 litros",
+      "51 litros",
+      "40 litros"
+    ],
+    "correta": 2,
+    "explicacao": "35 + 25 = 60 litros gastos; 100 - 60 = 40 litros.",
+    "bncc": "EF02MA17",
+    "emoji": "🏠",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 43,
+    "enunciado": "Uma receita pede 400 gramas de farinha. Vovó quer fazer o dobro da receita. Quantos gramas vai usar?",
+    "opcoes": [
+      "600 gramas",
+      "800 gramas",
+      "1050 gramas"
+    ],
+    "correta": 1,
+    "explicacao": "O dobro de 400 é 400 + 400 = 800 gramas.",
+    "bncc": "EF02MA17",
+    "emoji": "🥧",
+    "tiposErradas": [
+      "perto",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "enunciado": "Tia Clara tem 600 gramas de chocolate e precisa de 1 quilo (1000 gramas) para os ovos de Páscoa. Quanto falta?",
+    "opcoes": [
+      "400 gramas",
+      "600 gramas",
+      "500 gramas"
+    ],
+    "correta": 0,
+    "explicacao": "1000 - 600 = 400 gramas.",
+    "bncc": "EF02MA17",
+    "emoji": "🍫",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 45,
+    "enunciado": "Um balde tem 14 litros e outro tem o dobro. Quantos litros os dois baldes têm juntos?",
+    "opcoes": [
+      "28 litros",
+      "32 litros",
+      "42 litros"
+    ],
+    "correta": 2,
+    "explicacao": "O segundo balde tem 28 litros; 14 + 28 = 42 litros.",
+    "bncc": "EF02MA17",
+    "emoji": "🪣",
+    "tiposErradas": [
+      "trocou_ideia",
+      "esqueceu_vai_um"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 46,
+    "enunciado": "Na feira, papai comprou 8 quilos de batata, 6 quilos de cebola e 5 quilos de tomate. Quantos quilos carregou?",
+    "opcoes": [
+      "18 quilos",
+      "19 quilos",
+      "21 quilos"
+    ],
+    "correta": 1,
+    "explicacao": "8 + 6 + 5 = 19 quilos.",
+    "bncc": "EF02MA17",
+    "emoji": "🥔",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 47,
+    "enunciado": "Um tambor tem 72 litros de óleo. Tiraram a metade pela manhã. Quantos litros ficaram no tambor?",
+    "opcoes": [
+      "36 litros",
+      "34 litros",
+      "39 litros"
+    ],
+    "correta": 0,
+    "explicacao": "A metade de 72 é 36 litros.",
+    "bncc": "EF02MA17",
+    "emoji": "🛢️",
+    "tiposErradas": [
+      "perto",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 48,
+    "enunciado": "Quantos pacotes de 5 quilos de açúcar são necessários para juntar 45 quilos?",
+    "opcoes": [
+      "8 pacotes",
+      "11 pacotes",
+      "9 pacotes"
+    ],
+    "correta": 2,
+    "explicacao": "9 vezes 5 quilos é igual a 45 quilos. Resposta: 9 pacotes.",
+    "bncc": "EF02MA17",
+    "emoji": "🍬",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "enunciado": "Beto pesa 34 quilos. Seu irmão mais velho pesa o dobro menos 8 quilos. Quanto pesa o irmão?",
+    "opcoes": [
+      "68 quilos",
+      "60 quilos",
+      "76 quilos"
+    ],
+    "correta": 1,
+    "explicacao": "O dobro de 34 é 68; 68 - 8 = 60 quilos.",
+    "bncc": "EF02MA17",
+    "emoji": "👦",
+    "tiposErradas": [
+      "trocou_ideia",
+      "trocou_por_soma"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 50,
+    "enunciado": "Uma jarra tem 4 litros de suco. Quantos litros há em 10 jarras iguais?",
+    "opcoes": [
+      "40 litros",
+      "14 litros",
+      "44 litros"
+    ],
+    "correta": 0,
+    "explicacao": "10 vezes 4 litros é igual a 40 litros.",
+    "bncc": "EF02MA17",
+    "emoji": "🍹",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "perto"
+    ],
+    "nivel": 3
+  }
+]

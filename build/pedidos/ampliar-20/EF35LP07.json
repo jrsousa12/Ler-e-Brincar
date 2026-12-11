@@ -1,0 +1,658 @@
+[
+  {
+    "id": 1,
+    "nivel": 2,
+    "enunciado": "Qual palavra completa a frase 'O ___ da fazenda canta bem cedo.'?",
+    "opcoes": [
+      "galinho",
+      "galino",
+      "galiho"
+    ],
+    "correta": 0,
+    "explicacao": "Galinho se escreve com o dígrafo NH: ga-li-nho.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 2,
+    "nivel": 2,
+    "enunciado": "Qual palavra está escrita do jeito certo?",
+    "opcoes": [
+      "chupeta",
+      "xupeta",
+      "chupetta"
+    ],
+    "correta": 0,
+    "explicacao": "Chupeta começa com CH: chu-pe-ta.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 3,
+    "nivel": 2,
+    "enunciado": "Complete a frase com a palavra correta: 'A menina ganhou uma ___ nova.'",
+    "opcoes": [
+      "blusa",
+      "busa",
+      "bluza"
+    ],
+    "correta": 0,
+    "explicacao": "Blusa tem o encontro BL e se escreve com S entre vogais: blu-sa.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 4,
+    "nivel": 2,
+    "enunciado": "Qual palavra completa a frase 'O ___ verde pulou na folha.'?",
+    "opcoes": [
+      "grilo",
+      "guilo",
+      "grilos"
+    ],
+    "correta": 0,
+    "explicacao": "Grilo tem o encontro GR e está no singular: gri-lo.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 5,
+    "nivel": 2,
+    "enunciado": "Qual é o jeito certo de escrever?",
+    "opcoes": [
+      "palhaço",
+      "paliasso",
+      "palhaso"
+    ],
+    "correta": 0,
+    "explicacao": "Palhaço se escreve com LH e Ç: pa-lha-ço.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 6,
+    "nivel": 2,
+    "enunciado": "Complete a frase: 'O ___ da casa está aberto.'",
+    "opcoes": [
+      "portão",
+      "portao",
+      "poutão"
+    ],
+    "correta": 0,
+    "explicacao": "Portão recebe til no A: por-tão.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 7,
+    "nivel": 2,
+    "enunciado": "Qual palavra está escrita sem erros?",
+    "opcoes": [
+      "chinelo",
+      "xinelo",
+      "chinelos"
+    ],
+    "correta": 0,
+    "explicacao": "Chinelo começa com CH e está no singular: chi-ne-lo.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 8,
+    "nivel": 2,
+    "enunciado": "Qual palavra completa a frase 'Mamãe usou um ___ branco na receita.'?",
+    "opcoes": [
+      "prato",
+      "pato",
+      "pratu"
+    ],
+    "correta": 0,
+    "explicacao": "Prato tem o encontro PR e termina com O: pra-to.",
+    "tiposErradas": [
+      "parecida",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 9,
+    "nivel": 2,
+    "enunciado": "Como se escreve o nome do objeto que abre a porta?",
+    "opcoes": [
+      "chave",
+      "xave",
+      "chaves"
+    ],
+    "correta": 0,
+    "explicacao": "Chave começa com CH e está no singular: cha-ve.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 10,
+    "nivel": 2,
+    "enunciado": "Complete a frase: 'O ___ do jardim estava bem cheiroso.'",
+    "opcoes": [
+      "cravo",
+      "cavo",
+      "cravu"
+    ],
+    "correta": 0,
+    "explicacao": "Cravo tem o encontro CR e termina com O: cra-vo.",
+    "tiposErradas": [
+      "parecida",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 13,
+    "nivel": 2,
+    "enunciado": "Complete a frase: 'Vovó fez um ___ gostoso de milho.'",
+    "opcoes": [
+      "bolinho",
+      "bolino",
+      "boliho"
+    ],
+    "correta": 0,
+    "explicacao": "Bolinho se escreve com NH: bo-li-nho.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 14,
+    "nivel": 2,
+    "enunciado": "Qual palavra está no plural e escrita corretamente?",
+    "opcoes": [
+      "estrelas",
+      "estelas",
+      "estrelaz"
+    ],
+    "correta": 0,
+    "explicacao": "Estrelas tem o encontro TR e termina com S no plural: es-tre-las.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 15,
+    "nivel": 2,
+    "enunciado": "Complete a frase: 'A ___ de futebol da escola foi pintada.'",
+    "opcoes": [
+      "quadra",
+      "quada",
+      "cadra"
+    ],
+    "correta": 0,
+    "explicacao": "Quadra tem QU e o encontro DR: qua-dra.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 17,
+    "nivel": 3,
+    "enunciado": "Complete a frase corretamente: 'O ___ da escola tocou na hora do recreio.'",
+    "opcoes": [
+      "sinal",
+      "sinau",
+      "sinals"
+    ],
+    "correta": 0,
+    "explicacao": "Sinal começa com S e termina com L: si-nal.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 18,
+    "nivel": 3,
+    "enunciado": "Qual palavra completa a frase 'A ___ guardou os cadernos na mochila.'?",
+    "opcoes": [
+      "professora",
+      "profesora",
+      "profecora"
+    ],
+    "correta": 0,
+    "explicacao": "Professora tem SS no meio para manter o som forte: pro-fes-so-ra.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 19,
+    "nivel": 3,
+    "enunciado": "Qual é o plural certo da frase 'O animal selvagem correu.'?",
+    "opcoes": [
+      "Os animais selvagens correram.",
+      "Os animals selvagems correram.",
+      "Os animais selvagens correu."
+    ],
+    "correta": 0,
+    "explicacao": "Animal vira animais, selvagem vira selvagens (com N antes do S) e correu vira correram.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 20,
+    "nivel": 3,
+    "enunciado": "Complete a frase com a ortografia certa: 'Comprei uma ___ bem docinha na feira.'",
+    "opcoes": [
+      "melancia",
+      "melansia",
+      "melançia"
+    ],
+    "correta": 0,
+    "explicacao": "Melancia se escreve com CI (sem cedilha antes de I): me-lan-ci-a.",
+    "tiposErradas": [
+      "troca-letra",
+      "sinal-errado"
+    ]
+  },
+  {
+    "id": 21,
+    "nivel": 3,
+    "enunciado": "Qual frase está escrita totalmente correta?",
+    "opcoes": [
+      "O cachorro enterrou o osso no quintal.",
+      "O cachoro enterou o oso no quintal.",
+      "O cachorro enterrou o osso no quintau."
+    ],
+    "correta": 0,
+    "explicacao": "Cachorro, enterrou e osso usam RR e SS; quintal termina com L.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 22,
+    "nivel": 3,
+    "enunciado": "Complete a frase: 'Os alunos ___ a apresentação com muita alegria.'",
+    "opcoes": [
+      "aplaudiram",
+      "aplaudirão",
+      "aplaudirã"
+    ],
+    "correta": 0,
+    "explicacao": "Como a ação já aconteceu, usa-se aplaudiram com M no final.",
+    "tiposErradas": [
+      "parecida",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 23,
+    "nivel": 3,
+    "enunciado": "Qual palavra completa a frase 'O ___ de dente está perto da pia.'?",
+    "opcoes": [
+      "creme",
+      "queme",
+      "cremes"
+    ],
+    "correta": 0,
+    "explicacao": "Creme tem o encontro CR e está no singular: cre-me.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 24,
+    "nivel": 3,
+    "enunciado": "Qual frase está escrita sem nenhum erro?",
+    "opcoes": [
+      "A criança desenhou um coração colorido.",
+      "A criansa desenhou um corassão colorido.",
+      "A criança desenhou um coracao colorido."
+    ],
+    "correta": 0,
+    "explicacao": "Criança e coração usam Ç e til; desenhou usa S entre vogais.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 25,
+    "nivel": 3,
+    "enunciado": "Complete a frase corretamente: 'Na festa junina comemos ___ e paçoca.'",
+    "opcoes": [
+      "canjica",
+      "cangica",
+      "canjiqua"
+    ],
+    "correta": 0,
+    "explicacao": "Canjica se escreve com J e CA no final: can-ji-ca.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 26,
+    "nivel": 3,
+    "enunciado": "Qual é o plural correto de 'O jardim florido encantou.'?",
+    "opcoes": [
+      "Os jardins floridos encantaram.",
+      "Os jardims floridos encantaram.",
+      "Os jardins florido encantou."
+    ],
+    "correta": 0,
+    "explicacao": "Antes de S no plural, o M de jardim vira N: jardins.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 27,
+    "nivel": 3,
+    "enunciado": "Complete a frase: 'O ___ subiu rápido pelo tronco da árvore.'",
+    "opcoes": [
+      "esquilo",
+      "isquilo",
+      "esquilos"
+    ],
+    "correta": 0,
+    "explicacao": "Esquilo começa com E, tem QU e está no singular: es-qui-lo.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 29,
+    "nivel": 3,
+    "enunciado": "Complete a frase com a palavra certa: 'Mamãe temperou a salada com ___.'",
+    "opcoes": [
+      "azeite",
+      "aseite",
+      "azeites"
+    ],
+    "correta": 0,
+    "explicacao": "Azeite se escreve com Z e está no singular: a-zei-te.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 30,
+    "nivel": 3,
+    "enunciado": "Qual palavra completa a frase 'O ___ da bicicleta precisou de conserto.'?",
+    "opcoes": [
+      "pedal",
+      "pedau",
+      "pedall"
+    ],
+    "correta": 0,
+    "explicacao": "Pedal termina com a letra L: pe-dal.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 32,
+    "nivel": 3,
+    "enunciado": "Complete a frase: 'Vovô comprou um ___ bem maduro na quitanda.'",
+    "opcoes": [
+      "abacaxi",
+      "abacachi",
+      "abacaxí"
+    ],
+    "correta": 0,
+    "explicacao": "Abacaxi se escreve com X e não leva acento no I final: a-ba-ca-xi.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 33,
+    "nivel": 3,
+    "enunciado": "Qual é o plural certo de 'O papel azul caiu.'?",
+    "opcoes": [
+      "Os papéis azuis caíram.",
+      "Os papeis azuls caíram.",
+      "Os papéis azuis caírram."
+    ],
+    "correta": 0,
+    "explicacao": "Papel vira papéis e azul vira azuis no plural.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 34,
+    "nivel": 3,
+    "enunciado": "Complete a frase: 'A ___ da praça estava cheia de crianças.'",
+    "opcoes": [
+      "calçada",
+      "calsada",
+      "calçadas"
+    ],
+    "correta": 0,
+    "explicacao": "Calçada tem L depois do A e Ç antes do A: cal-ça-da.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 36,
+    "nivel": 3,
+    "enunciado": "Complete a frase: 'O ___ colorido pousou na flor do jardim.'",
+    "opcoes": [
+      "besouro",
+      "bezouro",
+      "besoro"
+    ],
+    "correta": 0,
+    "explicacao": "Besouro se escreve com S entre vogais e ditongo OU: be-sou-ro.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 37,
+    "nivel": 3,
+    "enunciado": "Qual palavra completa a frase 'A professora escreveu na ___ verde.'?",
+    "opcoes": [
+      "lousa",
+      "louza",
+      "loza"
+    ],
+    "correta": 0,
+    "explicacao": "Lousa se escreve com OU e S: lou-sa.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 38,
+    "nivel": 3,
+    "enunciado": "Qual frase tem a concordância certa?",
+    "opcoes": [
+      "Meus primos viajaram nas férias de julho.",
+      "Meus primo viajaram nas férias de julho.",
+      "Meus primos viajou nas férias de julho."
+    ],
+    "correta": 0,
+    "explicacao": "O sujeito meus primos está no plural e combina com o verbo viajaram.",
+    "tiposErradas": [
+      "falta-letra",
+      "parecida"
+    ]
+  },
+  {
+    "id": 39,
+    "nivel": 3,
+    "enunciado": "Complete a frase: 'O ___ do circo fez todo mundo rir muito.'",
+    "opcoes": [
+      "mágico",
+      "májico",
+      "magico"
+    ],
+    "correta": 0,
+    "explicacao": "Mágico se escreve com G antes de I e tem acento agudo no A: má-gi-co.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 41,
+    "nivel": 3,
+    "enunciado": "Complete a frase: 'As meninas estavam ___ com o passeio.'",
+    "opcoes": [
+      "animadas",
+      "animada",
+      "animados"
+    ],
+    "correta": 0,
+    "explicacao": "Animadas concorda no feminino e no plural com as meninas.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 43,
+    "nivel": 3,
+    "enunciado": "Complete a frase: 'O ___ da cozinha estava brilhando de limpo.'",
+    "opcoes": [
+      "azulejo",
+      "asulejo",
+      "azuleijo"
+    ],
+    "correta": 0,
+    "explicacao": "Azulejo se escreve com Z e J: a-zu-le-jo.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 44,
+    "nivel": 3,
+    "enunciado": "Qual é o plural correto de 'O jornal chegou cedo.'?",
+    "opcoes": [
+      "Os jornais chegaram cedo.",
+      "Os jornals chegaram cedo.",
+      "Os jornais chegou cedo."
+    ],
+    "correta": 0,
+    "explicacao": "Palavras terminadas em AL fazem o plural em AIS: jornais.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 45,
+    "nivel": 3,
+    "enunciado": "Complete a frase: 'Papai guardou as ferramentas na ___.'",
+    "opcoes": [
+      "garagem",
+      "garajem",
+      "garagems"
+    ],
+    "correta": 0,
+    "explicacao": "Garagem termina com GEM e M no final: ga-ra-gem.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ]
+  },
+  {
+    "id": 47,
+    "nivel": 3,
+    "enunciado": "Complete a frase: 'O ___ de morango ficou geladinho na geladeira.'",
+    "opcoes": [
+      "iogurte",
+      "iogute",
+      "yogurte"
+    ],
+    "correta": 0,
+    "explicacao": "Iogurte começa com I e tem R antes do T: i-o-gur-te.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ]
+  },
+  {
+    "id": 48,
+    "nivel": 3,
+    "enunciado": "Qual palavra completa a frase 'A ___ do livro contava uma linda história.'?",
+    "opcoes": [
+      "página",
+      "pájina",
+      "pagina"
+    ],
+    "correta": 0,
+    "explicacao": "Página se escreve com G e leva acento agudo no primeiro A: pá-gi-na.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  },
+  {
+    "id": 49,
+    "nivel": 3,
+    "enunciado": "Complete a frase: 'Os colegas ___ a sala antes de ir embora.'",
+    "opcoes": [
+      "organizaram",
+      "organisaram",
+      "organizarão"
+    ],
+    "correta": 0,
+    "explicacao": "Organizaram se escreve com Z e termina com M por estar no passado.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ]
+  },
+  {
+    "id": 50,
+    "nivel": 3,
+    "enunciado": "Qual frase está escrita com a ortografia e concordância certas?",
+    "opcoes": [
+      "Comprei duas dúzias de bananas maduras.",
+      "Comprei duas dúsias de bananas maduras.",
+      "Comprei duas dúzias de bananas madura."
+    ],
+    "correta": 0,
+    "explicacao": "Dúzias se escreve com Z e acento no U, e bananas maduras concorda no plural.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ]
+  }
+]

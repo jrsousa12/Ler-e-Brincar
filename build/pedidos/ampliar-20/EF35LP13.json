@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual palavra começa com a letra H mudo e está escrita corretamente?",
+    "opcoes": [
+      "orizonte",
+      "horisonte",
+      "horizonte"
+    ],
+    "correta": 2,
+    "explicacao": "Horizonte começa com H e se escreve com Z: ho-ri-zon-te.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 2,
+    "enunciado": "Complete a frase com a palavra escrita certa: 'O ___ da escola fica perto da entrada.'",
+    "opcoes": [
+      "hidrante",
+      "idrante",
+      "hidranti"
+    ],
+    "correta": 0,
+    "explicacao": "Hidrante começa com H e tem o encontro DR: hi-dran-te.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "enunciado": "Qual é o jeito certo de escrever o nome da flor grande e colorida de jardim?",
+    "opcoes": [
+      "hibisco",
+      "ibisco",
+      "hibissco"
+    ],
+    "correta": 0,
+    "explicacao": "Hibisco começa com H e se escreve com um S: hi-bis-co.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 4,
+    "enunciado": "Na frase 'O hóspede chegou cedo ao sítio.', qual palavra tem H no começo e acento agudo?",
+    "opcoes": [
+      "hóspede",
+      "chegou",
+      "hospede"
+    ],
+    "correta": 0,
+    "explicacao": "Hóspede começa com H e leva acento agudo no Ó: hós-pe-de.",
+    "tiposErradas": [
+      "parecida",
+      "falta-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual palavra de grafia difícil com CH está escrita corretamente?",
+    "opcoes": [
+      "xaminé",
+      "chaminé",
+      "chamine"
+    ],
+    "correta": 1,
+    "explicacao": "Chaminé se escreve com CH no início e acento agudo no É: cha-mi-né.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "enunciado": "Complete a frase: 'A ___ da cidade cresceu bastante nos últimos anos.'",
+    "opcoes": [
+      "abitação",
+      "habitassão",
+      "habitação"
+    ],
+    "correta": 2,
+    "explicacao": "Habitação começa com H e termina com ÇÃO: ha-bi-ta-ção.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual palavra tem 3 sílabas e começa com H?",
+    "opcoes": [
+      "homenagem",
+      "humilde",
+      "honra"
+    ],
+    "correta": 1,
+    "explicacao": "Humilde tem 3 sílabas (hu-mil-de); honra tem 2 e homenagem tem 4.",
+    "tiposErradas": [
+      "conta-errada",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual é o jeito certo de escrever a palavra com LH que nomeia um tempero branco?",
+    "opcoes": [
+      "alio",
+      "alho",
+      "alhos"
+    ],
+    "correta": 1,
+    "explicacao": "Alho se escreve com LH e termina com O: a-lho.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 9,
+    "enunciado": "Complete a frase com a ortografia correta: 'O ___ da piscina ajuda a manter a água limpa.'",
+    "opcoes": [
+      "croro",
+      "cloros",
+      "cloro"
+    ],
+    "correta": 2,
+    "explicacao": "Cloro tem o encontro CL e termina com O: clo-ro.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual destas palavras começa com H e tem o dígrafo NH?",
+    "opcoes": [
+      "herminha",
+      "hieninha",
+      "harpinha"
+    ],
+    "correta": 1,
+    "explicacao": "Hieninha (filhote de hiena) começa com H e tem NH: hi-e-ni-nha.",
+    "tiposErradas": [
+      "parecida",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 11,
+    "enunciado": "Qual é o jeito certo de escrever a palavra que indica paz e união?",
+    "opcoes": [
+      "armonia",
+      "harmonía",
+      "harmonia"
+    ],
+    "correta": 2,
+    "explicacao": "Harmonia começa com H e não leva acento no I: har-mo-ni-a.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 12,
+    "enunciado": "Complete a frase: 'O menino guardou o ___ no bolso da calça.'",
+    "opcoes": [
+      "lenço",
+      "lenso",
+      "lenços"
+    ],
+    "correta": 0,
+    "explicacao": "Lenço se escreve com Ç e termina com O: len-ço.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual palavra começa com H mudo e significa o contrário de desumano?",
+    "opcoes": [
+      "umano",
+      "humanos",
+      "humano"
+    ],
+    "correta": 2,
+    "explicacao": "Humano começa com H e termina com O: hu-ma-no.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 14,
+    "enunciado": "Qual é o jeito certo de escrever o nome do doce de leite com coco?",
+    "opcoes": [
+      "quocada",
+      "cocadda",
+      "cocada"
+    ],
+    "correta": 2,
+    "explicacao": "Cocada se escreve com C e um D: co-ca-da.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 15,
+    "enunciado": "Complete a frase: 'A ___ do relógio quebrou e precisou de conserto.'",
+    "opcoes": [
+      "engrenajem",
+      "engrenagem",
+      "engrenagens"
+    ],
+    "correta": 1,
+    "explicacao": "Engrenagem termina com GEM com G e M: en-gre-na-gem.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 16,
+    "enunciado": "Complete a frase com a ortografia correta: 'Os alunos prestaram uma linda ___ à professora.'",
+    "opcoes": [
+      "homenagem",
+      "omenagem",
+      "homenajem"
+    ],
+    "correta": 0,
+    "explicacao": "Homenagem começa com H e termina com GEM com G: ho-me-na-gem.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 17,
+    "enunciado": "Leia: 'O helicóptero sobrevoou o horizonte no fim da tarde.' Quais palavras começam com H?",
+    "opcoes": [
+      "helicóptero e horizonte",
+      "sobrevoou e horizonte",
+      "elicóptero e horizonte"
+    ],
+    "correta": 0,
+    "explicacao": "Tanto 'helicóptero' quanto 'horizonte' começam com a letra H.",
+    "tiposErradas": [
+      "parecida",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 18,
+    "enunciado": "Complete a frase: 'A criança teve muita ___ para responder ao enigma difícil.'",
+    "opcoes": [
+      "habilidade",
+      "abilidade",
+      "habilidadi"
+    ],
+    "correta": 0,
+    "explicacao": "Habilidade começa com H e termina com E: ha-bi-li-da-de.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual palavra completa corretamente: 'O ___ da fazenda regou todas as hortaliças.'?",
+    "opcoes": [
+      "orticultor",
+      "horticultor",
+      "horticultores"
+    ],
+    "correta": 1,
+    "explicacao": "Horticultor vem de horta, começa com H e tem L antes do T: hor-ti-cul-tor.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 20,
+    "enunciado": "Complete a frase com a escrita certa: 'Mamãe comprou ___ fresquinhas na feira livre.'",
+    "opcoes": [
+      "hortaliças",
+      "ortalissas",
+      "hortalissas"
+    ],
+    "correta": 0,
+    "explicacao": "Hortaliças começa com H e se escreve com Ç: hor-ta-li-ças.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual é o jeito certo de escrever a palavra que completa: 'O ___ da escola organizou os livros antigos.'?",
+    "opcoes": [
+      "istoriador",
+      "historeador",
+      "historiador"
+    ],
+    "correta": 2,
+    "explicacao": "Historiador começa com H e se escreve com I: his-to-ri-a-dor.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 22,
+    "enunciado": "Complete a frase: 'Todos os convidados elogiaram a ___ da família.'",
+    "opcoes": [
+      "ospitalidade",
+      "hospitalidade",
+      "hospitalidadi"
+    ],
+    "correta": 1,
+    "explicacao": "Hospitalidade começa com H e termina com E: hos-pi-ta-li-da-de.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 23,
+    "enunciado": "Leia: 'O hipopótamo mergulhou no lago bem devagar.' Como se separa 'hipopótamo'?",
+    "opcoes": [
+      "hi-po-pó-ta-mo",
+      "hip-o-pó-ta-mo",
+      "ipopótamo"
+    ],
+    "correta": 0,
+    "explicacao": "Hipopótamo tem 5 sílabas: hi-po-pó-ta-mo.",
+    "tiposErradas": [
+      "junta-separa",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 24,
+    "enunciado": "Complete a frase com a ortografia correta: 'A turma fez uma ___ de livros na biblioteca.'",
+    "opcoes": [
+      "esposição",
+      "exposições",
+      "exposição"
+    ],
+    "correta": 2,
+    "explicacao": "Exposição se escreve com X, S com som de Z e ÇÃO: ex-po-si-ção.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual palavra completa corretamente: 'O ___ da festa preparou sucos e lanches.'?",
+    "opcoes": [
+      "anfitriam",
+      "afitrião",
+      "anfitrião"
+    ],
+    "correta": 2,
+    "explicacao": "Anfitrião tem N antes de F e termina com ÃO: an-fi-tri-ão.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 26,
+    "enunciado": "Complete a frase: 'Vovó guardou os documentos antigos em uma ___ de madeira.'",
+    "opcoes": [
+      "cachinha",
+      "caixinha",
+      "caixina"
+    ],
+    "correta": 1,
+    "explicacao": "Caixinha se escreve com X e NH: cai-xi-nha.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "enunciado": "Qual é o jeito certo de escrever a palavra que completa: 'O ___ da escola limpa o pátio todas as manhãs.'?",
+    "opcoes": [
+      "faxineiro",
+      "fachineiro",
+      "faxinero"
+    ],
+    "correta": 0,
+    "explicacao": "Faxineiro se escreve com X e EI: fa-xi-nei-ro.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "enunciado": "Complete a frase com a escrita certa: 'O menino agiu com muita ___ ao devolver o brinquedo.'",
+    "opcoes": [
+      "onestidade",
+      "honestidade",
+      "honestidadi"
+    ],
+    "correta": 1,
+    "explicacao": "Honestidade começa com H e termina com E: ho-nes-ti-da-de.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "enunciado": "Leia: 'A hiena deu uma gargalhada engraçada no desenho.' Qual palavra tem H no início?",
+    "opcoes": [
+      "hiena",
+      "gargalhada",
+      "iena"
+    ],
+    "correta": 0,
+    "explicacao": "Hiena começa com H mudo: hi-e-na.",
+    "tiposErradas": [
+      "parecida",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "enunciado": "Complete a frase: 'A professora pediu para sublinhar as palavras com ___.'",
+    "opcoes": [
+      "exceção",
+      "essessão",
+      "exessão"
+    ],
+    "correta": 0,
+    "explicacao": "Exceção se escreve com XC e ÇÃO: ex-ce-ção.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "enunciado": "Qual palavra completa corretamente: 'O ___ do navio apontava para o horizonte.'?",
+    "opcoes": [
+      "comamdante",
+      "comandantes",
+      "comandante"
+    ],
+    "correta": 2,
+    "explicacao": "Comandante usa N antes de D e termina com E: co-man-dan-te.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "enunciado": "Complete a frase com a ortografia correta: 'As crianças brincaram com ___ no parque.'",
+    "opcoes": [
+      "entusiasmo",
+      "entuziasmo",
+      "entusiasmos"
+    ],
+    "correta": 0,
+    "explicacao": "Entusiasmo se escreve com S com som de Z e termina com O: en-tu-si-as-mo.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 33,
+    "enunciado": "Qual é o jeito certo de escrever a palavra que completa: 'A ___ da casa ficou iluminada pelo sol.'?",
+    "opcoes": [
+      "varamda",
+      "varanda",
+      "varandas"
+    ],
+    "correta": 1,
+    "explicacao": "Varanda usa N antes de D e começa com V: va-ran-da.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 34,
+    "enunciado": "Complete a frase: 'O ___ da fazenda cuidou do jardim com muita dedicação.'",
+    "opcoes": [
+      "jardinero",
+      "gardineiro",
+      "jardineiro"
+    ],
+    "correta": 2,
+    "explicacao": "Jardineiro começa com J e tem EI: jar-di-nei-ro.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 35,
+    "enunciado": "Leia: 'O horário do ônibus mudou hoje pela manhã.' Quais palavras começam com H?",
+    "opcoes": [
+      "ônibus e hoje",
+      "horário e hoje",
+      "orário e hoje"
+    ],
+    "correta": 1,
+    "explicacao": "Horário e hoje começam com a letra H.",
+    "tiposErradas": [
+      "parecida",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "enunciado": "Complete a frase com a escrita certa: 'O atleta recebeu uma ___ de ouro na corrida.'",
+    "opcoes": [
+      "medalha",
+      "medalia",
+      "medalhia"
+    ],
+    "correta": 0,
+    "explicacao": "Medalha se escreve com LH: me-da-lha.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 37,
+    "enunciado": "Qual palavra completa corretamente: 'A ___ do sítio tinha muitas árvores frutíferas.'?",
+    "opcoes": [
+      "paizagem",
+      "paisagem",
+      "paisagens"
+    ],
+    "correta": 1,
+    "explicacao": "Paisagem se escreve com S com som de Z e termina com GEM: pai-sa-gem.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "enunciado": "Complete a frase: 'O menino guardou o dinheiro no ___ de barro.'",
+    "opcoes": [
+      "mealhero",
+      "mealheiro",
+      "mialheiro"
+    ],
+    "correta": 1,
+    "explicacao": "Mealheiro se escreve com E, LH e EI: me-a-lhei-ro.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "enunciado": "Qual é o jeito certo de escrever a palavra que completa: 'A ___ da escola organizou a feira de ciências.'?",
+    "opcoes": [
+      "coordenação",
+      "cordenação",
+      "coordenassão"
+    ],
+    "correta": 0,
+    "explicacao": "Coordenação tem dois O no início e termina com ÇÃO: co-or-de-na-ção.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "enunciado": "Complete a frase com a ortografia correta: 'O ___ da história salvou todos os moradores.'",
+    "opcoes": [
+      "eroísmo",
+      "heroísmo",
+      "heroismo"
+    ],
+    "correta": 1,
+    "explicacao": "Heroísmo começa com H e leva acento agudo no Í: he-ro-ís-mo.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 41,
+    "enunciado": "Leia: 'O homem honesto devolveu a carteira perdida.' Quantas palavras da frase começam com H?",
+    "opcoes": [
+      "1 palavra",
+      "3 palavras",
+      "2 palavras"
+    ],
+    "correta": 2,
+    "explicacao": "São 2 palavras: 'homem' e 'honesto'.",
+    "tiposErradas": [
+      "conta-errada",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "enunciado": "Complete a frase: 'Vovô comprou um ___ novo para medir o tempo.'",
+    "opcoes": [
+      "cronometro",
+      "cronómetro",
+      "cronômetro"
+    ],
+    "correta": 2,
+    "explicacao": "Cronômetro tem o encontro CR e acento circunflexo no Ô: cro-nô-me-tro.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 43,
+    "enunciado": "Qual palavra completa corretamente: 'A ___ da festa estava cheia de doces e salgados.'?",
+    "opcoes": [
+      "bamdeja",
+      "bandeija",
+      "bandeja"
+    ],
+    "correta": 2,
+    "explicacao": "Bandeja usa N antes de D e não tem I antes do J: ban-de-ja.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "enunciado": "Complete a frase com a escrita certa: 'O ___ da cozinha estava brilhando depois da limpeza.'",
+    "opcoes": [
+      "azulejo",
+      "asulejo",
+      "azuleijo"
+    ],
+    "correta": 0,
+    "explicacao": "Azulejo se escreve com Z e J, sem I antes do J: a-zu-le-jo.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 45,
+    "enunciado": "Qual é o jeito certo de escrever a palavra que completa: 'A ___ do parque estava cheia de flores.'?",
+    "opcoes": [
+      "jardinajem",
+      "gardinagem",
+      "jardinagem"
+    ],
+    "correta": 2,
+    "explicacao": "Jardinagem começa com J e termina com GEM: jar-di-na-gem.",
+    "tiposErradas": [
+      "troca-letra",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 46,
+    "enunciado": "Complete a frase: 'Os alunos fizeram uma ___ sobre os animais da Amazônia.'",
+    "opcoes": [
+      "pesquiza",
+      "pesquisa",
+      "pesquissa"
+    ],
+    "correta": 1,
+    "explicacao": "Pesquisa se escreve com S com som de Z: pes-qui-sa.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 47,
+    "enunciado": "Leia: 'A higiene bucal é muito importante todos os dias.' Qual palavra começa com H?",
+    "opcoes": [
+      "muito",
+      "igiene",
+      "higiene"
+    ],
+    "correta": 2,
+    "explicacao": "Higiene começa com H mudo: hi-gi-e-ne.",
+    "tiposErradas": [
+      "parecida",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 48,
+    "enunciado": "Complete a frase com a ortografia correta: 'O ___ do circo equilibrava pratos coloridos.'",
+    "opcoes": [
+      "malabarissta",
+      "malabarista",
+      "malabarizta"
+    ],
+    "correta": 1,
+    "explicacao": "Malabarista se escreve com um S antes do T: ma-la-ba-ris-ta.",
+    "tiposErradas": [
+      "sobra-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "enunciado": "Qual palavra completa corretamente: 'A ___ do livro falava sobre viagens espaciais.'?",
+    "opcoes": [
+      "aventura",
+      "avemtura",
+      "aventurra"
+    ],
+    "correta": 0,
+    "explicacao": "Aventura usa N antes de T e um R: a-ven-tu-ra.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 50,
+    "enunciado": "Complete a frase com a escrita certa: 'O ___ da escola recebeu os novos estudantes com alegria.'",
+    "opcoes": [
+      "ospedeiro",
+      "hospedeiro",
+      "hospedero"
+    ],
+    "correta": 1,
+    "explicacao": "Hospedeiro começa com H e tem EI: hos-pe-dei-ro.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ],
+    "nivel": 3
+  }
+]

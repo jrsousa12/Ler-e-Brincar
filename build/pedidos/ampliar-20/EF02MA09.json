@@ -1,0 +1,866 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Na sequência de 2 em 2 começando em 3: 3, 5, 7, __. Qual número vem agora?",
+    "opcoes": [
+      "8",
+      "9",
+      "11"
+    ],
+    "correta": 1,
+    "explicacao": "Pulando de 2 em 2 a partir do 7, chegamos ao 9.",
+    "bncc": "EF02MA09",
+    "emoji": "🐇",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 2,
+    "enunciado": "Qual número completa a sequência de 5 em 5: 4, 9, 14, __?",
+    "opcoes": [
+      "19",
+      "18",
+      "24"
+    ],
+    "correta": 0,
+    "explicacao": "De 14 somando 5 chegamos ao 19.",
+    "bncc": "EF02MA09",
+    "emoji": "🐸",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "enunciado": "Na sequência de 10 em 10 começando em 8: 8, 18, 28, __. Qual é o próximo?",
+    "opcoes": [
+      "29",
+      "48",
+      "38"
+    ],
+    "correta": 2,
+    "explicacao": "De 28 somando 10 chegamos ao 38.",
+    "bncc": "EF02MA09",
+    "emoji": "🦘",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual número falta na sequência regressiva de 2 em 2: 36, 34, __, 30?",
+    "opcoes": [
+      "33",
+      "32",
+      "35"
+    ],
+    "correta": 1,
+    "explicacao": "Voltando de 2 em 2 a partir de 34, o número é 32.",
+    "bncc": "EF02MA09",
+    "emoji": "⬅️",
+    "tiposErradas": [
+      "um_a_mais",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual número completa a sequência regressiva de 5 em 5: 45, 40, __, 30?",
+    "opcoes": [
+      "35",
+      "36",
+      "25"
+    ],
+    "correta": 0,
+    "explicacao": "Diminuindo de 5 em 5 a partir de 40, chegamos ao 35.",
+    "bncc": "EF02MA09",
+    "emoji": "📉",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_menos"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "enunciado": "Na trilha de 2 em 2: 19, 21, 23, __. Onde o peão vai parar?",
+    "opcoes": [
+      "24",
+      "27",
+      "25"
+    ],
+    "correta": 2,
+    "explicacao": "23 mais 2 é igual a 25.",
+    "bncc": "EF02MA09",
+    "emoji": "🎲",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual número falta na sequência de 5 em 5: 6, 11, 16, __, 26?",
+    "opcoes": [
+      "20",
+      "21",
+      "23"
+    ],
+    "correta": 1,
+    "explicacao": "16 mais 5 é igual a 21.",
+    "bncc": "EF02MA09",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual número vem antes na sequência de 10 em 10: __, 23, 33, 43?",
+    "opcoes": [
+      "13",
+      "22",
+      "3"
+    ],
+    "correta": 0,
+    "explicacao": "Antes de 23, tirando 10, vem o 13.",
+    "bncc": "EF02MA09",
+    "emoji": "🔍",
+    "tiposErradas": [
+      "um_a_menos",
+      "dez_a_menos"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 9,
+    "enunciado": "Bia contou de 2 em 2 para trás: 48, 46, 44, __. Qual número ela falou?",
+    "opcoes": [
+      "43",
+      "40",
+      "42"
+    ],
+    "correta": 2,
+    "explicacao": "Tirando 2 de 44, chegamos ao 42.",
+    "bncc": "EF02MA09",
+    "emoji": "👧",
+    "tiposErradas": [
+      "um_a_mais",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 12,
+    "enunciado": "Na sequência 31, 33, 35, 37, os números aumentam de quanto em quanto?",
+    "opcoes": [
+      "De 5 em 5",
+      "De 10 em 10",
+      "De 2 em 2"
+    ],
+    "correta": 2,
+    "explicacao": "De 31 para 33 aumenta 2, e assim por diante. Resposta: De 2 em 2.",
+    "bncc": "EF02MA09",
+    "emoji": "📏",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual número NÃO pertence à sequência de 5 em 5: 9, 14, 19, 23, 29?",
+    "opcoes": [
+      "23",
+      "19",
+      "14"
+    ],
+    "correta": 0,
+    "explicacao": "Depois de 19 vem 19 + 5 = 24, então o 23 não pertence.",
+    "bncc": "EF02MA09",
+    "emoji": "🚫",
+    "tiposErradas": [
+      "perto",
+      "trocou_ideia"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 14,
+    "enunciado": "Se começarmos no 4 e pularmos 4 vezes de 2 em 2, em qual número chegamos?",
+    "opcoes": [
+      "10",
+      "12",
+      "15"
+    ],
+    "correta": 1,
+    "explicacao": "Pulando de 2 em 2: 6, 8, 10, 12. Chegamos ao 12.",
+    "bncc": "EF02MA09",
+    "emoji": "🦘",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 15,
+    "enunciado": "Qual número completa a sequência regressiva de 10 em 10: 49, 39, 29, __?",
+    "opcoes": [
+      "19",
+      "28",
+      "9"
+    ],
+    "correta": 0,
+    "explicacao": "Voltando de 10 em 10 a partir de 29, chegamos ao 19.",
+    "bncc": "EF02MA09",
+    "emoji": "⏪",
+    "tiposErradas": [
+      "um_a_menos",
+      "dez_a_menos"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 16,
+    "enunciado": "Qual número falta na sequência de 2 em 2: 57, 59, __, 63, 65?",
+    "opcoes": [
+      "60",
+      "61",
+      "63"
+    ],
+    "correta": 1,
+    "explicacao": "59 mais 2 é igual a 61.",
+    "bncc": "EF02MA09",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 17,
+    "enunciado": "Na sequência de 5 em 5 começando em 53: 53, 58, 63, __. Qual vem depois?",
+    "opcoes": [
+      "68",
+      "67",
+      "73"
+    ],
+    "correta": 0,
+    "explicacao": "63 mais 5 é igual a 68.",
+    "bncc": "EF02MA09",
+    "emoji": "🐸",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 18,
+    "enunciado": "Qual número completa a sequência de 10 em 10: 56, 66, 76, __?",
+    "opcoes": [
+      "77",
+      "96",
+      "86"
+    ],
+    "correta": 2,
+    "explicacao": "76 mais 10 é igual a 86.",
+    "bncc": "EF02MA09",
+    "emoji": "🚀",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual número falta na sequência regressiva de 2 em 2: 83, 81, __, 77?",
+    "opcoes": [
+      "80",
+      "79",
+      "77"
+    ],
+    "correta": 1,
+    "explicacao": "Voltando de 2 em 2 a partir de 81, temos 79.",
+    "bncc": "EF02MA09",
+    "emoji": "⬅️",
+    "tiposErradas": [
+      "um_a_mais",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 20,
+    "enunciado": "Qual número completa a sequência regressiva de 5 em 5: 87, 82, 77, __?",
+    "opcoes": [
+      "72",
+      "75",
+      "67"
+    ],
+    "correta": 0,
+    "explicacao": "Tirando 5 de 77, chegamos ao 72.",
+    "bncc": "EF02MA09",
+    "emoji": "📉",
+    "tiposErradas": [
+      "perto",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual número falta na sequência regressiva de 10 em 10: 94, 84, __, 64?",
+    "opcoes": [
+      "75",
+      "64",
+      "74"
+    ],
+    "correta": 2,
+    "explicacao": "Tirando 10 de 84, chegamos ao 74.",
+    "bncc": "EF02MA09",
+    "emoji": "⏪",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 22,
+    "enunciado": "Se começarmos no 50 e pularmos 5 vezes de 5 em 5 para frente, onde chegamos?",
+    "opcoes": [
+      "70",
+      "75",
+      "81"
+    ],
+    "correta": 1,
+    "explicacao": "50 + 5 = 55, 60, 65, 70, 75. Chegamos ao 75.",
+    "bncc": "EF02MA09",
+    "emoji": "🎯",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 23,
+    "enunciado": "Se começarmos no 90 e voltarmos 4 vezes de 2 em 2, em qual número paramos?",
+    "opcoes": [
+      "82",
+      "84",
+      "79"
+    ],
+    "correta": 0,
+    "explicacao": "Voltando de 2 em 2: 88, 86, 84, 82.",
+    "bncc": "EF02MA09",
+    "emoji": "🐇",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 24,
+    "enunciado": "Na sequência 95, 85, 75, 65, os números estão aumentando ou diminuindo?",
+    "opcoes": [
+      "Aumentando de 10 em 10",
+      "Diminuindo de 5 em 5",
+      "Diminuindo de 10 em 10"
+    ],
+    "correta": 2,
+    "explicacao": "De um número para o próximo fica 10 menor, então diminuem de 10 em 10. Resposta: Diminuindo de 10 em 10.",
+    "bncc": "EF02MA09",
+    "emoji": "📊",
+    "tiposErradas": [
+      "contrario",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual número NÃO pertence à sequência de 2 em 2: 67, 69, 71, 74, 75?",
+    "opcoes": [
+      "71",
+      "74",
+      "75"
+    ],
+    "correta": 1,
+    "explicacao": "A sequência é de ímpares de 2 em 2 (71 + 2 = 73), então o 74 está errado.",
+    "bncc": "EF02MA09",
+    "emoji": "🚫",
+    "tiposErradas": [
+      "perto",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 26,
+    "enunciado": "Qual número NÃO pertence à sequência de 5 em 5: 48, 53, 58, 62, 68?",
+    "opcoes": [
+      "62",
+      "58",
+      "68"
+    ],
+    "correta": 0,
+    "explicacao": "58 mais 5 é 63, por isso o 62 não pertence à sequência.",
+    "bncc": "EF02MA09",
+    "emoji": "❌",
+    "tiposErradas": [
+      "perto",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "enunciado": "Qual número NÃO pertence à sequência de 10 em 10: 29, 39, 49, 58, 69?",
+    "opcoes": [
+      "49",
+      "69",
+      "58"
+    ],
+    "correta": 2,
+    "explicacao": "49 mais 10 é 59, então o 58 está fora da sequência.",
+    "bncc": "EF02MA09",
+    "emoji": "⚠️",
+    "tiposErradas": [
+      "perto",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "enunciado": "Lucas está na casa 40 e avança 3 casas de 10 em 10. Depois volta 1 casa de 5. Onde para?",
+    "opcoes": [
+      "70",
+      "65",
+      "61"
+    ],
+    "correta": 1,
+    "explicacao": "40 + 30 = 70; voltando 5, ele para na casa 65.",
+    "bncc": "EF02MA09",
+    "emoji": "🎲",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "enunciado": "Quantos pulos de 10 em 10 precisamos dar para ir do 30 até o 90?",
+    "opcoes": [
+      "6 pulos",
+      "5 pulos",
+      "8 pulos"
+    ],
+    "correta": 0,
+    "explicacao": "De 30 para 90 são 40, 50, 60, 70, 80, 90: são 6 pulos.",
+    "bncc": "EF02MA09",
+    "emoji": "🦘",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "enunciado": "Quantos pulos de 5 em 5 precisamos dar para ir do 60 até o 85?",
+    "opcoes": [
+      "4 pulos",
+      "7 pulos",
+      "5 pulos"
+    ],
+    "correta": 2,
+    "explicacao": "65, 70, 75, 80, 85: são 5 pulos de 5.",
+    "bncc": "EF02MA09",
+    "emoji": "🐸",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "enunciado": "Qual número vem dois passos depois do 76 na sequência de 2 em 2?",
+    "opcoes": [
+      "78",
+      "80",
+      "83"
+    ],
+    "correta": 1,
+    "explicacao": "Um passo vai para 78 e dois passos vão para 80.",
+    "bncc": "EF02MA09",
+    "emoji": "👣",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "enunciado": "Qual número vem dois passos antes do 95 na sequência de 5 em 5?",
+    "opcoes": [
+      "85",
+      "90",
+      "79"
+    ],
+    "correta": 0,
+    "explicacao": "Um passo antes é 90 e dois passos antes é 85.",
+    "bncc": "EF02MA09",
+    "emoji": "🔙",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 33,
+    "enunciado": "Na sequência de 10 em 10: __, __, 71, 81. Qual número fica no primeiro espaço?",
+    "opcoes": [
+      "61",
+      "40",
+      "51"
+    ],
+    "correta": 2,
+    "explicacao": "Antes de 71 vem 61, e antes de 61 vem 51.",
+    "bncc": "EF02MA09",
+    "emoji": "🧩",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 34,
+    "enunciado": "Na sequência de 2 em 2: __, __, 88, 90. Qual número fica no primeiro espaço?",
+    "opcoes": [
+      "86",
+      "84",
+      "81"
+    ],
+    "correta": 1,
+    "explicacao": "Antes de 88 vem 86, e antes de 86 vem 84.",
+    "bncc": "EF02MA09",
+    "emoji": "🔎",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 35,
+    "enunciado": "Bia conta de 5 em 5 a partir do 55 e Ana conta de 10 em 10 a partir do 50. Em qual número as duas falam igual?",
+    "opcoes": [
+      "70",
+      "65",
+      "60"
+    ],
+    "correta": 0,
+    "explicacao": "Bia fala 55, 60, 65, 70; Ana fala 50, 60, 70. Ambas falam 70.",
+    "bncc": "EF02MA09",
+    "emoji": "🗣️",
+    "tiposErradas": [
+      "perto",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "enunciado": "Qual é o próximo número da sequência regressiva de 2 em 2: 100, 98, 96, 94, __?",
+    "opcoes": [
+      "90",
+      "92",
+      "93"
+    ],
+    "correta": 1,
+    "explicacao": "Tirando 2 de 94, chegamos ao 92.",
+    "bncc": "EF02MA09",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 37,
+    "enunciado": "Na sequência de 5 em 5: 61, 66, 71, 76, __. Qual é o próximo número?",
+    "opcoes": [
+      "81",
+      "80",
+      "86"
+    ],
+    "correta": 0,
+    "explicacao": "76 mais 5 é igual a 81.",
+    "bncc": "EF02MA09",
+    "emoji": "⭐",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "enunciado": "Qual sequência diminui de 5 em 5 corretamente?",
+    "opcoes": [
+      "90, 85, 80, 70",
+      "90, 85, 75, 70",
+      "90, 85, 80, 75"
+    ],
+    "correta": 2,
+    "explicacao": "De 90 para 85, 80 e 75 diminui sempre 5. Resposta: 90, 85, 80, 75.",
+    "bncc": "EF02MA09",
+    "emoji": "✅",
+    "tiposErradas": [
+      "perto",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "enunciado": "Qual sequência diminui de 2 em 2 corretamente?",
+    "opcoes": [
+      "79, 77, 74, 72",
+      "79, 77, 75, 73",
+      "79, 78, 77, 76"
+    ],
+    "correta": 1,
+    "explicacao": "De 79 para 77, 75 e 73 diminui sempre 2. Resposta: 79, 77, 75, 73.",
+    "bncc": "EF02MA09",
+    "emoji": "🎯",
+    "tiposErradas": [
+      "perto",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "enunciado": "Se você está no 45 e soma 10 três vezes seguidas, em qual número chega?",
+    "opcoes": [
+      "75",
+      "65",
+      "86"
+    ],
+    "correta": 0,
+    "explicacao": "45 + 10 = 55, + 10 = 65, + 10 = 75.",
+    "bncc": "EF02MA09",
+    "emoji": "➕",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 41,
+    "enunciado": "Qual número completa a sequência de 2 em 2: 73, 75, 77, __?",
+    "opcoes": [
+      "78",
+      "81",
+      "79"
+    ],
+    "correta": 2,
+    "explicacao": "77 mais 2 é igual a 79.",
+    "bncc": "EF02MA09",
+    "emoji": "🐇",
+    "tiposErradas": [
+      "um_a_menos",
+      "um_grupo_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "enunciado": "Qual número falta na sequência regressiva de 5 em 5: 100, 95, __, 85, 80?",
+    "opcoes": [
+      "80",
+      "90",
+      "88"
+    ],
+    "correta": 1,
+    "explicacao": "Tirando 5 de 95, chegamos ao 90.",
+    "bncc": "EF02MA09",
+    "emoji": "📉",
+    "tiposErradas": [
+      "dez_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 43,
+    "enunciado": "Na sequência 38, 48, 58, 68, 78, o algarismo das unidades muda ou fica igual?",
+    "opcoes": [
+      "Fica igual (sempre 8)",
+      "Muda de 1 em 1",
+      "Aumenta de 2 em 2"
+    ],
+    "correta": 0,
+    "explicacao": "Quando contamos de 10 em 10, só a dezena muda e a unidade fica sempre 8. Resposta: Fica igual (sempre 8).",
+    "bncc": "EF02MA09",
+    "emoji": "💡",
+    "tiposErradas": [
+      "contrario",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "enunciado": "Qual número completa a sequência de 10 em 10: 62, 72, 82, __?",
+    "opcoes": [
+      "84",
+      "90",
+      "92"
+    ],
+    "correta": 2,
+    "explicacao": "82 mais 10 é igual a 92.",
+    "bncc": "EF02MA09",
+    "emoji": "🦘",
+    "tiposErradas": [
+      "perto",
+      "um_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 45,
+    "enunciado": "Pedro pulou de 2 em 2 do 60 até o 70. Quantos números ele falou depois do 60?",
+    "opcoes": [
+      "6 números",
+      "5 números",
+      "3 números"
+    ],
+    "correta": 1,
+    "explicacao": "Depois do 60 ele falou 62, 64, 66, 68 e 70: são 5 números.",
+    "bncc": "EF02MA09",
+    "emoji": "🗣️",
+    "tiposErradas": [
+      "um_a_mais",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 46,
+    "enunciado": "Qual número vem antes na sequência de 5 em 5: __, 74, 79, 84?",
+    "opcoes": [
+      "69",
+      "64",
+      "70"
+    ],
+    "correta": 0,
+    "explicacao": "Tirando 5 de 74, chegamos ao 69.",
+    "bncc": "EF02MA09",
+    "emoji": "⬅️",
+    "tiposErradas": [
+      "perto",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 47,
+    "enunciado": "Qual número vem antes na sequência de 10 em 10: __, 77, 87, 97?",
+    "opcoes": [
+      "57",
+      "66",
+      "67"
+    ],
+    "correta": 2,
+    "explicacao": "Tirando 10 de 77, chegamos ao 67.",
+    "bncc": "EF02MA09",
+    "emoji": "🔍",
+    "tiposErradas": [
+      "dez_a_menos",
+      "um_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 48,
+    "enunciado": "Na trilha de 5 em 5, Caio saiu do 35 e deu 6 pulos para frente. Onde parou?",
+    "opcoes": [
+      "60",
+      "65",
+      "71"
+    ],
+    "correta": 1,
+    "explicacao": "6 pulos de 5 são 30; 35 + 30 = 65.",
+    "bncc": "EF02MA09",
+    "emoji": "🎲",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "enunciado": "Qual número falta na sequência de 2 em 2: 89, 91, __, 95, 97?",
+    "opcoes": [
+      "93",
+      "92",
+      "95"
+    ],
+    "correta": 0,
+    "explicacao": "91 mais 2 é igual a 93.",
+    "bncc": "EF02MA09",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 50,
+    "enunciado": "Se começarmos no 98 e voltarmos de 10 em 10 três vezes, em qual número paramos?",
+    "opcoes": [
+      "78",
+      "57",
+      "68"
+    ],
+    "correta": 2,
+    "explicacao": "98 - 10 = 88, - 10 = 78, - 10 = 68.",
+    "bncc": "EF02MA09",
+    "emoji": "⏪",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Como escrevemos com algarismos o número 'quatrocentos e noventa e seis'?",
+    "opcoes": [
+      "469",
+      "496",
+      "486"
+    ],
+    "correta": 1,
+    "explicacao": "Quatrocentos (400) + noventa (90) + seis (6) forma o número 496.",
+    "bncc": "EF03MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "dez_a_menos"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 2,
+    "enunciado": "Qual número é formado por 3 centenas, 0 dezenas e 8 unidades?",
+    "opcoes": [
+      "308",
+      "380",
+      "318"
+    ],
+    "correta": 0,
+    "explicacao": "Com 3 centenas (300), nenhuma dezena (0) e 8 unidades (8), temos o 308.",
+    "bncc": "EF03MA01",
+    "emoji": "🧩",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "dez_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "enunciado": "Como se lê o número 435?",
+    "opcoes": [
+      "Quatrocentos e trinta e cinco",
+      "Quatrocentos e cinquenta e três",
+      "Trezentos e quarenta e cinco"
+    ],
+    "correta": 0,
+    "explicacao": "O algarismo 4 vale 400, o 3 vale 30 e o 5 vale 5: quatrocentos e trinta e cinco.",
+    "bncc": "EF03MA01",
+    "emoji": "📖",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual é o número que vem logo antes de 450?",
+    "opcoes": [
+      "449",
+      "451",
+      "440"
+    ],
+    "correta": 0,
+    "explicacao": "O antecessor de 450 é o número que vem imediatamente antes: 449.",
+    "bncc": "EF03MA01",
+    "emoji": "⬅️",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_menos"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 5,
+    "enunciado": "No número 482, quanto vale o algarismo 8?",
+    "opcoes": [
+      "81",
+      "90",
+      "80"
+    ],
+    "correta": 2,
+    "explicacao": "O algarismo 8 está na ordem das dezenas, por isso vale 80.",
+    "bncc": "EF03MA01",
+    "emoji": "🎯",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "enunciado": "Qual é a decomposição correta do número 269?",
+    "opcoes": [
+      "200 + 90 + 6",
+      "200 + 60 + 9",
+      "20 + 60 + 9"
+    ],
+    "correta": 1,
+    "explicacao": "O número 269 tem 2 centenas (200), 6 dezenas (60) e 9 unidades (9). Resposta: 200 + 60 + 9.",
+    "bncc": "EF03MA01",
+    "emoji": "🧱",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "dez_a_menos"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual é o MAIOR número de três algarismos diferentes que podemos formar com 1, 4 e 2?",
+    "opcoes": [
+      "412",
+      "421",
+      "241"
+    ],
+    "correta": 1,
+    "explicacao": "Colocando o maior algarismo na centena e o próximo na dezena, formamos 421.",
+    "bncc": "EF03MA01",
+    "emoji": "🏆",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual número é igual a 300 + 90 + 4?",
+    "opcoes": [
+      "349",
+      "394",
+      "493"
+    ],
+    "correta": 1,
+    "explicacao": "Somando 300 + 90 + 4, encontramos o número 394.",
+    "bncc": "EF03MA01",
+    "emoji": "➕",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 9,
+    "enunciado": "Na fila do cinema, Lucas pegou a senha 289. Qual é o número da senha seguinte?",
+    "opcoes": [
+      "288",
+      "299",
+      "290"
+    ],
+    "correta": 2,
+    "explicacao": "Logo depois do 289 vem o 290.",
+    "bncc": "EF03MA01",
+    "emoji": "🎟️",
+    "tiposErradas": [
+      "um_a_menos",
+      "dez_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual é a ordem do menor para o maior: 372, 327 e 273?",
+    "opcoes": [
+      "273, 327 e 372",
+      "327, 273 e 372",
+      "372, 327 e 273"
+    ],
+    "correta": 0,
+    "explicacao": "Comparando as centenas e dezenas, a ordem crescente é 273, 327 e 372.",
+    "bncc": "EF03MA01",
+    "emoji": "📶",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "contrario"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 11,
+    "enunciado": "Como escrevemos 'cento e quatro' usando algarismos?",
+    "opcoes": [
+      "104",
+      "140",
+      "114"
+    ],
+    "correta": 0,
+    "explicacao": "Cento (100) e quatro (4) não tem dezenas, então escrevemos 104.",
+    "bncc": "EF03MA01",
+    "emoji": "✏️",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "dez_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 12,
+    "enunciado": "Qual número tem o algarismo 4 na ordem das centenas e 7 nas unidades?",
+    "opcoes": [
+      "471",
+      "417",
+      "418"
+    ],
+    "correta": 1,
+    "explicacao": "Em 417, o 4 ocupa as centenas e o 7 ocupa as unidades.",
+    "bncc": "EF03MA01",
+    "emoji": "🔎",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "um_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "enunciado": "Bia contou 415 conchinhas na praia e Pedro contou 451. Quem contou mais conchinhas?",
+    "opcoes": [
+      "Pedro (451)",
+      "Bia (415)",
+      "Contaram a mesma quantidade"
+    ],
+    "correta": 0,
+    "explicacao": "Os dois números têm 4 centenas, mas 451 tem 5 dezenas e 415 tem só 1 dezena. Resposta: Pedro (451).",
+    "bncc": "EF03MA01",
+    "emoji": "🐚",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 14,
+    "enunciado": "Como se lê o número 192?",
+    "opcoes": [
+      "Cento e noventa e dois",
+      "Cento e vinte e nove",
+      "Duzentos e noventa e dois"
+    ],
+    "correta": 0,
+    "explicacao": "O número 192 se lê cento e noventa e dois.",
+    "bncc": "EF03MA01",
+    "emoji": "🗣️",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 15,
+    "enunciado": "Qual número está entre 360 e 370?",
+    "opcoes": [
+      "358",
+      "369",
+      "375"
+    ],
+    "correta": 1,
+    "explicacao": "O número 369 é maior que 360 e menor que 370.",
+    "bncc": "EF03MA01",
+    "emoji": "📍",
+    "tiposErradas": [
+      "dez_a_menos",
+      "dez_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 16,
+    "enunciado": "Como escrevemos com algarismos o número 'oitocentos e setenta e nove'?",
+    "opcoes": [
+      "897",
+      "879",
+      "789"
+    ],
+    "correta": 1,
+    "explicacao": "Oitocentos (800) + setenta (70) + nove (9) forma o número 879.",
+    "bncc": "EF03MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 17,
+    "enunciado": "Um álbum tem 600 figurinhas e Caio já colou 598. Quantas figurinhas faltam para completar o álbum?",
+    "opcoes": [
+      "12 figurinhas",
+      "2 figurinhas",
+      "1 figurinha"
+    ],
+    "correta": 1,
+    "explicacao": "Depois do 598 vêm o 599 e o 600, então faltam 2 figurinhas.",
+    "bncc": "EF03MA01",
+    "emoji": "📒",
+    "tiposErradas": [
+      "dez_a_mais",
+      "um_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 18,
+    "enunciado": "Qual número é formado por 9 centenas, 0 dezenas e 4 unidades?",
+    "opcoes": [
+      "940",
+      "914",
+      "904"
+    ],
+    "correta": 2,
+    "explicacao": "Com 9 centenas (900), 0 dezenas e 4 unidades, escrevemos 904.",
+    "bncc": "EF03MA01",
+    "emoji": "🧩",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 19,
+    "enunciado": "No jogo de pontos, Ana fez 740 pontos, Leo fez 704 e Mia fez 744. Quem ficou em segundo lugar?",
+    "opcoes": [
+      "Mia (744)",
+      "Ana (740)",
+      "Leo (704)"
+    ],
+    "correta": 1,
+    "explicacao": "Do maior para o menor temos: 744 (1º), 740 (2º) e 704 (3º). Ana ficou em segundo. Resposta: Ana (740).",
+    "bncc": "EF03MA01",
+    "emoji": "🥈",
+    "tiposErradas": [
+      "trocou_ideia",
+      "inverteu_algarismos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 20,
+    "enunciado": "Como se lê o número 863?",
+    "opcoes": [
+      "Oitocentos e trinta e seis",
+      "Seiscentos e oitenta e três",
+      "Oitocentos e sessenta e três"
+    ],
+    "correta": 2,
+    "explicacao": "O 8 vale 800, o 6 vale 60 e o 3 vale 3: oitocentos e sessenta e três.",
+    "bncc": "EF03MA01",
+    "emoji": "📖",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual é o número que vem imediatamente antes de 910?",
+    "opcoes": [
+      "911",
+      "909",
+      "900"
+    ],
+    "correta": 1,
+    "explicacao": "O antecessor de 910 é 909.",
+    "bncc": "EF03MA01",
+    "emoji": "⬅️",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 22,
+    "enunciado": "Qual é o MENOR número de três algarismos diferentes que podemos formar com 8, 0 e 5?",
+    "opcoes": [
+      "580",
+      "508",
+      "509"
+    ],
+    "correta": 1,
+    "explicacao": "O número não começa com zero, então colocamos o 5 na centena e o 0 na dezena: 508.",
+    "bncc": "EF03MA01",
+    "emoji": "🔍",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 23,
+    "enunciado": "Uma caixa guarda 5 pacotes de 100 folhas e 3 pacotes de 10 folhas. Quantas folhas há ao todo?",
+    "opcoes": [
+      "503 folhas",
+      "530 folhas",
+      "350 folhas"
+    ],
+    "correta": 1,
+    "explicacao": "5 centenas (500) + 3 dezenas (30) = 530 folhas.",
+    "bncc": "EF03MA01",
+    "emoji": "📄",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 24,
+    "enunciado": "Qual é a ordem do maior para o menor: 895, 985 e 859?",
+    "opcoes": [
+      "985, 895 e 859",
+      "985, 859 e 895",
+      "859, 895 e 985"
+    ],
+    "correta": 0,
+    "explicacao": "985 é o maior (9 centenas), seguido de 895 e depois 859. Resposta: 985, 895 e 859.",
+    "bncc": "EF03MA01",
+    "emoji": "📉",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "contrario"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 25,
+    "enunciado": "No número 658, se trocarmos de lugar o algarismo das centenas com o das unidades, qual número formamos?",
+    "opcoes": [
+      "685",
+      "568",
+      "856"
+    ],
+    "correta": 2,
+    "explicacao": "Trocando o 6 (centena) e o 8 (unidade) de lugar, o 5 fica no meio e formamos 856.",
+    "bncc": "EF03MA01",
+    "emoji": "🔄",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 26,
+    "enunciado": "Qual número representa 'setecentos e noventa e dois'?",
+    "opcoes": [
+      "729",
+      "972",
+      "792"
+    ],
+    "correta": 2,
+    "explicacao": "Setecentos (700) + noventa (90) + dois (2) = 792.",
+    "bncc": "EF03MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "enunciado": "Pedro estava na página 698 do livro e leu mais 3 páginas. Em qual página ele parou?",
+    "opcoes": [
+      "701",
+      "700",
+      "711"
+    ],
+    "correta": 0,
+    "explicacao": "Contando 3 páginas depois de 698: 699, 700 e 701.",
+    "bncc": "EF03MA01",
+    "emoji": "📚",
+    "tiposErradas": [
+      "um_a_menos",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "enunciado": "Qual é a decomposição correta do número 947?",
+    "opcoes": [
+      "900 + 70 + 4",
+      "90 + 40 + 7",
+      "900 + 40 + 7"
+    ],
+    "correta": 2,
+    "explicacao": "947 tem 9 centenas (900), 4 dezenas (40) e 7 unidades (7). Resposta: 900 + 40 + 7.",
+    "bncc": "EF03MA01",
+    "emoji": "🧱",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "enunciado": "Na escola há 428 meninas e 482 meninos. Qual grupo tem mais alunos?",
+    "opcoes": [
+      "As meninas (428)",
+      "Os meninos (482)",
+      "Os dois têm a mesma quantidade"
+    ],
+    "correta": 1,
+    "explicacao": "482 é maior que 428 porque tem 8 dezenas contra 2 dezenas. Resposta: Os meninos (482).",
+    "bncc": "EF03MA01",
+    "emoji": "🏫",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "enunciado": "Como se lê o número 906?",
+    "opcoes": [
+      "Novecentos e sessenta",
+      "Seiscentos e nove",
+      "Novecentos e seis"
+    ],
+    "correta": 2,
+    "explicacao": "Com 9 centenas e 6 unidades (zero dezenas), lemos novecentos e seis.",
+    "bncc": "EF03MA01",
+    "emoji": "🗣️",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "enunciado": "Qual número vem logo depois de 799?",
+    "opcoes": [
+      "800",
+      "798",
+      "810"
+    ],
+    "correta": 0,
+    "explicacao": "O sucessor de 799 é 800.",
+    "bncc": "EF03MA01",
+    "emoji": "➡️",
+    "tiposErradas": [
+      "um_a_menos",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "enunciado": "Quantas dezenas inteiras existem no número 600?",
+    "opcoes": [
+      "6 dezenas",
+      "60 dezenas",
+      "600 dezenas"
+    ],
+    "correta": 1,
+    "explicacao": "Uma centena vale 10 dezenas, então 6 centenas (600) formam 60 dezenas.",
+    "bncc": "EF03MA01",
+    "emoji": "📦",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 33,
+    "enunciado": "Qual é a ordem do menor para o maior: 950, 905 e 590?",
+    "opcoes": [
+      "590, 905 e 950",
+      "905, 590 e 950",
+      "950, 905 e 590"
+    ],
+    "correta": 0,
+    "explicacao": "590 é o menor (5 centenas), depois vem 905 e por último 950. Resposta: 590, 905 e 950.",
+    "bncc": "EF03MA01",
+    "emoji": "📶",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "contrario"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 34,
+    "enunciado": "Qual número é igual a 800 + 4?",
+    "opcoes": [
+      "840",
+      "814",
+      "804"
+    ],
+    "correta": 2,
+    "explicacao": "8 centenas (800) mais 4 unidades (4) resulta em 804.",
+    "bncc": "EF03MA01",
+    "emoji": "➕",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 35,
+    "enunciado": "Uma trilha tem 1000 metros. Se Júlia já caminhou 995 metros, quantos metros faltam para o final?",
+    "opcoes": [
+      "15 metros",
+      "4 metros",
+      "5 metros"
+    ],
+    "correta": 2,
+    "explicacao": "De 995 até 1000 faltam 5 metros (996, 997, 998, 999, 1000).",
+    "bncc": "EF03MA01",
+    "emoji": "🥾",
+    "tiposErradas": [
+      "dez_a_mais",
+      "um_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "enunciado": "Qual é o MAIOR número de três algarismos diferentes formado por 6, 9 e 1?",
+    "opcoes": [
+      "961",
+      "916",
+      "691"
+    ],
+    "correta": 0,
+    "explicacao": "Colocando os algarismos do maior para o menor (9, 6 e 1), formamos 961.",
+    "bncc": "EF03MA01",
+    "emoji": "🏆",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 37,
+    "enunciado": "Como escrevemos 'seiscentos e setenta e oito' em algarismos?",
+    "opcoes": [
+      "687",
+      "768",
+      "678"
+    ],
+    "correta": 2,
+    "explicacao": "Seiscentos (600) + setenta (70) + oito (8) = 678.",
+    "bncc": "EF03MA01",
+    "emoji": "✏️",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "enunciado": "No número 835, qual algarismo ocupa a ordem das dezenas?",
+    "opcoes": [
+      "8",
+      "3",
+      "5"
+    ],
+    "correta": 1,
+    "explicacao": "Em 835, o 8 é centena, o 3 é dezena e o 5 é unidade.",
+    "bncc": "EF03MA01",
+    "emoji": "🎯",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "enunciado": "Qual número está entre 715 e 725 e termina com o algarismo 9?",
+    "opcoes": [
+      "719",
+      "729",
+      "791"
+    ],
+    "correta": 0,
+    "explicacao": "O número 719 fica entre 715 e 725 e tem 9 nas unidades.",
+    "bncc": "EF03MA01",
+    "emoji": "📍",
+    "tiposErradas": [
+      "dez_a_mais",
+      "inverteu_algarismos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "enunciado": "Como se lê o número 549?",
+    "opcoes": [
+      "Quinhentos e noventa e quatro",
+      "Quatrocentos e cinquenta e nove",
+      "Quinhentos e quarenta e nove"
+    ],
+    "correta": 2,
+    "explicacao": "O número 549 se lê quinhentos e quarenta e nove.",
+    "bncc": "EF03MA01",
+    "emoji": "📖",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 41,
+    "enunciado": "Em uma gincana, a equipe Azul fez 860 pontos e a equipe Verde fez 806. Qual equipe fez MENOS pontos?",
+    "opcoes": [
+      "Equipe Azul (860)",
+      "Equipe Verde (806)",
+      "Empataram"
+    ],
+    "correta": 1,
+    "explicacao": "806 tem 0 dezenas e 860 tem 6 dezenas, então 806 é menor. Resposta: Equipe Verde (806).",
+    "bncc": "EF03MA01",
+    "emoji": "🏁",
+    "tiposErradas": [
+      "trocou_ideia",
+      "inverteu_algarismos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "enunciado": "Qual é o antecessor de 900?",
+    "opcoes": [
+      "899",
+      "890",
+      "901"
+    ],
+    "correta": 0,
+    "explicacao": "O número que vem imediatamente antes de 900 é 899.",
+    "bncc": "EF03MA01",
+    "emoji": "⬅️",
+    "tiposErradas": [
+      "dez_a_menos",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 43,
+    "enunciado": "Qual número é formado por 7 centenas, 8 dezenas e 3 unidades?",
+    "opcoes": [
+      "738",
+      "873",
+      "783"
+    ],
+    "correta": 2,
+    "explicacao": "7 centenas (700) + 8 dezenas (80) + 3 unidades (3) = 783.",
+    "bncc": "EF03MA01",
+    "emoji": "🧩",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "enunciado": "Um pacote tem 8 grupos de 100 adesivos. Quantos adesivos há no pacote?",
+    "opcoes": [
+      "80 adesivos",
+      "800 adesivos",
+      "808 adesivos"
+    ],
+    "correta": 1,
+    "explicacao": "8 grupos de 100 (8 centenas) correspondem a 800 adesivos.",
+    "bncc": "EF03MA01",
+    "emoji": "⭐",
+    "tiposErradas": [
+      "dez_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 45,
+    "enunciado": "Qual é a ordem do maior para o menor: 670, 760 e 607?",
+    "opcoes": [
+      "760, 670 e 607",
+      "760, 607 e 670",
+      "607, 670 e 760"
+    ],
+    "correta": 0,
+    "explicacao": "Do maior para o menor: 760 (7 centenas), 670 (6 centenas e 7 dezenas) e 607. Resposta: 760, 670 e 607.",
+    "bncc": "EF03MA01",
+    "emoji": "📉",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "contrario"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 46,
+    "enunciado": "Como escrevemos 'novecentos e setenta e cinco' com algarismos?",
+    "opcoes": [
+      "957",
+      "795",
+      "975"
+    ],
+    "correta": 2,
+    "explicacao": "Novecentos (900) + setenta (70) + cinco (5) = 975.",
+    "bncc": "EF03MA01",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 47,
+    "enunciado": "Se você tem o número 589 e soma 1 dezena (10), qual número obtém?",
+    "opcoes": [
+      "689",
+      "590",
+      "599"
+    ],
+    "correta": 2,
+    "explicacao": "Somando 10 a 589, aumentamos 1 na casa das dezenas e chegamos a 599.",
+    "bncc": "EF03MA01",
+    "emoji": "➕",
+    "tiposErradas": [
+      "perto",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 48,
+    "enunciado": "Qual destas placas mostra um número MENOR que 640?",
+    "opcoes": [
+      "638",
+      "645",
+      "650"
+    ],
+    "correta": 0,
+    "explicacao": "638 tem 3 dezenas, por isso é menor que 640 (que tem 4 dezenas).",
+    "bncc": "EF03MA01",
+    "emoji": "🪧",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "enunciado": "Como se lê o número 718?",
+    "opcoes": [
+      "Setecentos e oitenta e um",
+      "Oitocentos e dezessete",
+      "Setecentos e dezoito"
+    ],
+    "correta": 2,
+    "explicacao": "O 7 vale 700 e o 18 se lê dezoito: setecentos e dezoito.",
+    "bncc": "EF03MA01",
+    "emoji": "🗣️",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 50,
+    "enunciado": "Qual número vem logo depois de 998?",
+    "opcoes": [
+      "999",
+      "1000",
+      "989"
+    ],
+    "correta": 0,
+    "explicacao": "O sucessor de 998 é 999 (que vem logo antes de 1000).",
+    "bncc": "EF03MA01",
+    "emoji": "➡️",
+    "tiposErradas": [
+      "um_a_mais",
+      "inverteu_algarismos"
+    ],
+    "nivel": 3
+  }
+]

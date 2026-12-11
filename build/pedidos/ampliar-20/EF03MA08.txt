@@ -1,0 +1,51 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-20/EF03MA08.json por build/importar-mat.js (50 itens)
+96 / 3 | 📚 | A professora repartiu 96 livros igualmente em 3 caixas. Quantos livros ficaram em cada caixa? | Ficaram 32 livros em cada caixa.
+84 / 4 | 🖍️ | Na escola foram divididos 84 gizes de cera igualmente entre 4 turmas. Quantos gizes cada turma ganhou? | Cada turma ganhou 21 gizes.
+75 / 5 | 🍬 | Vovó repartiu 75 balas igualmente em 5 potinhos. Quantas balas ela colocou em cada potinho? | Ela colocou 15 balas em cada potinho.
+96 / 6 | 🧁 | A confeiteira dividiu 96 docinhos igualmente em 6 bandejas. Quantos docinhos ficaram em cada bandeja? | Ficaram 16 docinhos em cada bandeja.
+108 / 4 | 🌱 | O jardineiro plantou 108 mudas divididas igualmente em 4 canteiros. Quantas mudas há em cada canteiro? | Há 27 mudas em cada canteiro.
+126 / 6 | 🥚 | O feirante repartiu 126 ovos igualmente em 6 caixas. Quantos ovos ficaram em cada caixa? | Ficaram 21 ovos em cada caixa.
+135 / 5 | 🎈 | Bia dividiu 135 balões igualmente em 5 pacotes. Quantos balões ela colocou em cada pacote? | Ela colocou 27 balões em cada pacote.
+144 / 8 | 🧱 | Pedro repartiu 144 blocos de montar igualmente entre 8 crianças. Quantos blocos cada criança recebeu? | Cada criança recebeu 18 blocos.
+162 / 9 | 🍊 | Tio João dividiu 162 laranjas igualmente em 9 sacolas. Quantas laranjas ficaram em cada sacola? | Ficaram 18 laranjas em cada sacola.
+168 / 7 | 🌻 | No parque foram plantados 168 girassóis divididos igualmente em 7 fileiras. Quantos há em cada fila? | Há 24 girassóis em cada fila.
+192 / 8 | 📎 | A secretária repartiu 192 clipes igualmente em 8 caixinhas. Quantos clipes ficaram em cada caixinha? | Ficaram 24 clipes em cada caixinha.
+216 / 6 | 🍪 | Dona Marta dividiu 216 biscoitos igualmente em 6 latas. Quantos biscoitos colocou em cada lata? | Ela colocou 36 biscoitos em cada lata.
+224 / 7 | 🐠 | O aquarista repartiu 224 peixinhos igualmente em 7 tanques. Quantos peixinhos ficaram em cada tanque? | Ficaram 32 peixinhos em cada tanque.
+245 / 5 | 🃏 | Lucas dividiu 245 cartas igualmente entre 5 amigos. Quantas cartas cada amigo recebeu? | Cada amigo recebeu 49 cartas.
+252 / 9 | 🪑 | No auditório foram arrumadas 252 cadeiras igualmente em 9 fileiras. Quantas cadeiras há em cada fila? | Há 28 cadeiras em cada fila.
+272 / 8 | 📖 | A biblioteca repartiu 272 revistas igualmente em 8 prateleiras. Quantas revistas ficaram em cada uma? | Ficaram 34 revistas em cada prateleira.
+288 / 9 | 🍓 | Mamãe dividiu 288 morangos igualmente em 9 tigelas. Quantos morangos ela colocou em cada tigela? | Ela colocou 32 morangos em cada tigela.
+315 / 7 | 📦 | O almoxarife repartiu 315 cadernos igualmente em 7 caixas. Quantos cadernos ficaram em cada caixa? | Ficaram 45 cadernos em cada caixa.
+336 / 8 | 🍎 | A merendeira dividiu 336 maçãs igualmente em 8 cestas. Quantas maçãs ficaram em cada cesta? | Ficaram 42 maçãs em cada cesta.
+360 / 9 | 🎟️ | A diretora repartiu 360 convites igualmente entre 9 salas. Quantos convites cada sala recebeu? | Cada sala recebeu 40 convites.
+384 / 6 | 📄 | O professor dividiu 384 folhas de desenho igualmente em 6 pastas. Quantas folhas há em cada pasta? | Há 64 folhas em cada pasta.
+420 / 7 | 🚌 | Para a excursão, 420 alunos foram divididos igualmente em 7 ônibus. Quantos alunos foram em cada ônibus? | Foram 60 alunos em cada ônibus.
+432 / 8 | 🌺 | A florista repartiu 432 rosas igualmente em 8 vasos grandes. Quantas rosas ficaram em cada vaso? | Ficaram 54 rosas em cada vaso.
+? Se 8 x 14 = 112, qual é o resultado da divisão 112 / 8? | 17 | 12 | *14 | A divisão é o inverso da multiplicação: se 8 x 14 = 112, então 112 / 8 = 14. | bncc=EF03MA08 | emoji=🔄 | nivel=2
+? Qual divisão exata tem como resultado o número 25? | 140 / 6 | *150 / 6 | 125 / 6 | 6 x 25 = 150, por isso 150 dividido por 6 dá exatamente 25. Resposta: 150 / 6. | bncc=EF03MA08 | emoji=🎯 | nivel=2
+504 / 6 | 📦 | O depósito repartiu 504 garrafas igualmente em 6 caixotes. Quantas garrafas ficaram em cada caixote? | Ficaram 84 garrafas em cada caixote.
+576 / 8 | 🧱 | Na obra foram divididos 576 tijolos igualmente em 8 pilhas. Quantos tijolos há em cada pilha? | Há 72 tijolos em cada pilha.
+648 / 9 | 📚 | A livraria repartiu 648 livros igualmente em 9 estantes. Quantos livros ficaram em cada estante? | Ficaram 72 livros em cada estante.
+672 / 7 | 🥭 | O sítio dividiu 672 mangas igualmente em 7 caixas grandes. Quantas mangas ficaram em cada caixa? | Ficaram 96 mangas em cada caixa.
+738 / 6 | 📄 | A gráfica repartiu 738 folhetos igualmente em 6 pacotes. Quantos folhetos ficaram em cada pacote? | Ficaram 123 folhetos em cada pacote.
+840 / 7 | 🌱 | No viveiro foram divididas 840 mudas igualmente em 7 canteiros. Quantas mudas há em cada canteiro? | Há 120 mudas em cada canteiro.
+864 / 8 | 📎 | A escola repartiu 864 clipes igualmente em 8 potes. Quantos clipes ficaram em cada pote? | Ficaram 108 clipes em cada pote.
+945 / 9 | 🎟️ | O teatro dividiu 945 ingressos igualmente entre 9 bilheterias. Quantos ingressos cada uma recebeu? | Cada bilheteria recebeu 105 ingressos.
+960 / 8 | 🥛 | A cooperativa repartiu 960 litros de leite igualmente em 8 galões. Quantos litros há em cada galão? | Há 120 litros em cada galão.
+972 / 9 | 🍪 | A fábrica dividiu 972 biscoitos igualmente em 9 caixas. Quantos biscoitos ficaram em cada caixa? | Ficaram 108 biscoitos em cada caixa.
+? Bia tem 53 figurinhas e quer repartir igualmente entre 6 amigas. Quantas figurinhas cada amiga recebe e quantas sobram? | 9 cada e sobra 1 | *8 cada e sobram 5 | 7 cada e sobram 11 | 6 x 8 = 48 figurinhas distribuídas, e sobram 53 - 48 = 5 figurinhas. Resposta: 8 cada e sobram 5. | bncc=EF03MA08 | emoji=🃏 | nivel=3
+? O padeiro fez 68 pãezinhos e vai embalar 8 em cada pacote. Quantos pacotes completos ele monta e quantos pãezinhos restam? | 9 pacotes e restam 4 | 8 pacotes e restam 2 | *8 pacotes e restam 4 | 8 x 8 = 64 pãezinhos embalados em 8 pacotes, restando 68 - 64 = 4 pãezinhos. Resposta: 8 pacotes e restam 4. | bncc=EF03MA08 | emoji=🥖 | nivel=3
+? Havia 145 laranjas em um cesto e mais 95 em outro. Tudo foi repartido igualmente em 8 sacolas. Quantas laranjas ficaram em cada sacola? | 31 | *30 | 25 | Ao todo são 145 + 95 = 240 laranjas; dividindo por 8, ficam 240 / 8 = 30 em cada sacola. | bncc=EF03MA08 | emoji=🍊 | nivel=3
+? A turma juntou 250 tampinhas, mas 34 estavam amassadas. O restante foi dividido igualmente em 6 caixas. Quantas ficaram em cada caixa? | 37 | 41 | *36 | Sobraram 250 - 34 = 216 tampinhas boas; dividindo por 6, ficam 36 em cada caixa. | bncc=EF03MA08 | emoji=🔵 | nivel=3
+? Vovô colheu 83 mangas e repartiu igualmente entre 9 netos. Quantas mangas cada neto ganhou e quantas sobraram? | 8 cada e sobram 11 | *9 cada e sobram 2 | 9 cada e sobra 1 | 9 x 9 = 81 mangas divididas entre os netos, sobrando 83 - 81 = 2 mangas. Resposta: 9 cada e sobram 2. | bncc=EF03MA08 | emoji=🥭 | nivel=3
+? Na escola havia 186 cadernos e chegaram mais 138. Todos foram repartidos igualmente entre 9 turmas. Quantos cadernos cada turma recebeu? | *36 | 37 | 34 | Juntando os cadernos temos 186 + 138 = 324; dividindo por 9, cada turma recebe 36. | bncc=EF03MA08 | emoji=📓 | nivel=3
+? Uma caixa tinha 410 lápis. Foram tirados 58 para a secretaria e o resto foi dividido igualmente em 8 estojos grandes. Quantos ficaram em cada? | 45 | *44 | 46 | Restaram 410 - 58 = 352 lápis; dividindo por 8, ficam 44 lápis em cada estojo. | bncc=EF03MA08 | emoji=✏️ | nivel=3
+? Para organizar 74 alunos em equipes de 8 crianças, quantas equipes completas são formadas e quantos alunos ficam de fora? | 8 equipes e sobram 10 | 9 equipes e sobra 1 | *9 equipes e sobram 2 | 9 x 8 = 72 alunos em 9 equipes completas, e ficam 74 - 72 = 2 alunos de fora. Resposta: 9 equipes e sobram 2. | bncc=EF03MA08 | emoji=⚽ | nivel=3
+? Dona Clara fez 195 empadas de queijo e 165 de frango. Repartiu tudo igualmente em 9 bandejas. Quantas empadas ficaram em cada bandeja? | *40 | 41 | 35 | Ao todo são 195 + 165 = 360 empadas; dividindo por 9, ficam 40 empadas por bandeja. | bncc=EF03MA08 | emoji=🥧 | nivel=3
+? Em uma divisão por 7, qual é o maior resto possível que pode sobrar sem dar para formar mais um grupo? | 7 | 9 | *6 | O resto da divisão é sempre menor que o divisor: como dividimos por 7, o maior resto é 6. | bncc=EF03MA08 | emoji=🧩 | nivel=3
+? O sítio produziu 520 litros de leite e vendeu 136 litros. O restante foi dividido igualmente em 6 latões. Quantos litros há em cada latão? | *64 | 65 | 62 | Sobraram 520 - 136 = 384 litros; dividindo por 6, há 64 litros em cada latão. | bncc=EF03MA08 | emoji=🥛 | nivel=3
+? Caio tem 67 bolinhas de gude e quer guardar 9 em cada saquinho. Quantos saquinhos ele enche e quantas bolinhas sobram? | *7 saquinhos e sobram 4 | 8 saquinhos e sobram 5 | 7 saquinhos e sobra 1 | 7 x 9 = 63 bolinhas nos saquinhos, sobrando 67 - 63 = 4 bolinhas. Resposta: 7 saquinhos e sobram 4. | bncc=EF03MA08 | emoji=🔮 | nivel=3
+? Na horta foram colhidos 245 pés de alface na sexta e 235 no sábado. Tudo foi dividido igualmente em 8 caixotes. Quantos ficaram em cada caixote? | *60 | 61 | 55 | Foram colhidos 245 + 235 = 480 pés; dividindo por 8, ficam 60 pés em cada caixote. | bncc=EF03MA08 | emoji=🥬 | nivel=3
+? Uma fábrica fez 600 docinhos, mas 48 quebraram. Os docinhos inteiros foram repartidos igualmente em 8 caixas. Quantos ficaram em cada caixa? | *69 | 79 | 68 | Ficaram 600 - 48 = 552 docinhos inteiros; dividindo por 8, são 69 por caixa. | bncc=EF03MA08 | emoji=🍫 | nivel=3
+? A bibliotecária recebeu 318 livros novos e juntou com 222 que já tinha. Repartiu tudo igualmente em 9 estantes. Quantos livros há em cada estante? | 61 | *60 | 58 | Ao todo são 318 + 222 = 540 livros; dividindo por 9, ficam 60 livros em cada estante. | bncc=EF03MA08 | emoji=📚 | nivel=3

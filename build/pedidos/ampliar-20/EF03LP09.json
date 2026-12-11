@@ -1,0 +1,738 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Na frase 'O filhote brincalhão correu pelo quintal.', qual palavra é o adjetivo?",
+    "opcoes": [
+      "filhote",
+      "quintal",
+      "brincalhão"
+    ],
+    "correta": 2,
+    "explicacao": "Brincalhão diz como é o filhote, por isso é um adjetivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 2,
+    "enunciado": "Qual adjetivo está escrito corretamente para completar: 'A criança foi muito ___ com o colega.'?",
+    "opcoes": [
+      "caprichoza",
+      "caprichosa",
+      "capricho"
+    ],
+    "correta": 1,
+    "explicacao": "Caprichosa é um adjetivo e se escreve com CH e S com som de Z.",
+    "tiposErradas": [
+      "troca-letra",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "enunciado": "Em 'O chuveiro quentinho ajudou no banho frio.', quais são os dois adjetivos?",
+    "opcoes": [
+      "chuveiro e banho",
+      "ajudou e banho",
+      "quentinho e frio"
+    ],
+    "correta": 2,
+    "explicacao": "Quentinho (como é o chuveiro) e frio (como é o banho) são adjetivos.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 5,
+    "enunciado": "Na frase 'A blusa listrada ficou guardada na gaveta.', qual palavra diz como é a blusa?",
+    "opcoes": [
+      "listrada",
+      "gaveta",
+      "guardada"
+    ],
+    "correta": 0,
+    "explicacao": "Listrada indica uma característica da blusa, sendo um adjetivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "enunciado": "Complete a frase com um adjetivo escrito corretamente: 'O biscoito estava bem ___.'",
+    "opcoes": [
+      "crocanti",
+      "crocante",
+      "crocar"
+    ],
+    "correta": 1,
+    "explicacao": "Crocante é um adjetivo que diz como é o biscoito e termina com E.",
+    "tiposErradas": [
+      "troca-letra",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual grupo apresenta apenas adjetivos?",
+    "opcoes": [
+      "corajoso, gentil e alegre",
+      "coragem, gentileza e alegria",
+      "correr, pular e sorrir"
+    ],
+    "correta": 0,
+    "explicacao": "Corajoso, gentil e alegre indicam qualidades de pessoas ou bichos.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "enunciado": "Na frase 'O caminho pedregoso levava até a cachoeira.', qual palavra é o adjetivo?",
+    "opcoes": [
+      "caminho",
+      "pedregoso",
+      "cachoeira"
+    ],
+    "correta": 1,
+    "explicacao": "Pedregoso diz como era o caminho (cheio de pedras), por isso é adjetivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 9,
+    "enunciado": "Qual destas palavras é um adjetivo que combina com 'cobertor'?",
+    "opcoes": [
+      "aconchegar",
+      "aconchegante",
+      "travesseiro"
+    ],
+    "correta": 1,
+    "explicacao": "Aconchegante diz como é o cobertor, por isso é um adjetivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 10,
+    "enunciado": "Em 'O passarinho barulhento acordou todos cedo.', qual palavra é o adjetivo?",
+    "opcoes": [
+      "barulhento",
+      "passarinho",
+      "acordou"
+    ],
+    "correta": 0,
+    "explicacao": "Barulhento diz como é o passarinho, por isso é um adjetivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 11,
+    "enunciado": "Complete a frase com um adjetivo: 'A galinha ___ cuidava dos seus pintinhos.'",
+    "opcoes": [
+      "proteger",
+      "galinheiro",
+      "protetora"
+    ],
+    "correta": 2,
+    "explicacao": "Protetora indica uma qualidade da galinha (adjetivo).",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 12,
+    "enunciado": "Na frase 'O prato raso quebrou na pia.', qual palavra é o adjetivo?",
+    "opcoes": [
+      "raso",
+      "prato",
+      "quebrou"
+    ],
+    "correta": 0,
+    "explicacao": "Raso diz como é o prato, por isso é um adjetivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual palavra abaixo é um adjetivo que indica tamanho?",
+    "opcoes": [
+      "gigante",
+      "gigantesco",
+      "crescer"
+    ],
+    "correta": 1,
+    "explicacao": "Gigantesco diz como é algo muito grande (adjetivo).",
+    "tiposErradas": [
+      "parecida",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 14,
+    "enunciado": "Em 'A toalha cheirosa estava dobrada no armário.', qual palavra diz como é a toalha?",
+    "opcoes": [
+      "toalha",
+      "armário",
+      "cheirosa"
+    ],
+    "correta": 2,
+    "explicacao": "Cheirosa indica uma característica da toalha, sendo um adjetivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 15,
+    "enunciado": "Qual par de palavras tem somente adjetivos?",
+    "opcoes": [
+      "brilhante e colorido",
+      "brilho e cor",
+      "brilhar e colorir"
+    ],
+    "correta": 0,
+    "explicacao": "Brilhante e colorido são adjetivos porque indicam características.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 16,
+    "enunciado": "Leia: 'O astronauta corajoso explorou o planeta desconhecido.' Quais são os dois adjetivos da frase?",
+    "opcoes": [
+      "corajoso e desconhecido",
+      "astronauta e planeta",
+      "explorou e desconhecido"
+    ],
+    "correta": 0,
+    "explicacao": "Corajoso (como é o astronauta) e desconhecido (como é o planeta) são adjetivos.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 17,
+    "enunciado": "Complete a frase com o adjetivo escrito corretamente: 'A menina sempre foi muito ___ com os animais.'",
+    "opcoes": [
+      "cuidadoza",
+      "cuidar",
+      "cuidadosa"
+    ],
+    "correta": 2,
+    "explicacao": "Cuidadosa é um adjetivo e se escreve com S com som de Z.",
+    "tiposErradas": [
+      "troca-letra",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 18,
+    "enunciado": "Leia: 'A melancia suculenta e gelada refrescou toda a família.' Quais palavras são adjetivos?",
+    "opcoes": [
+      "melancia e família",
+      "suculenta e gelada",
+      "refrescou e gelada"
+    ],
+    "correta": 1,
+    "explicacao": "Suculenta e gelada dizem como estava a melancia (adjetivos).",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual palavra completa corretamente: 'O espetáculo do circo foi ___ para todas as crianças.'?",
+    "opcoes": [
+      "inesquecivel",
+      "inesquecível",
+      "esquecer"
+    ],
+    "correta": 1,
+    "explicacao": "Inesquecível é um adjetivo (como foi o espetáculo) e leva acento agudo no Í.",
+    "tiposErradas": [
+      "falta-letra",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 20,
+    "enunciado": "Leia: 'O cachorrinho obediente esperou sentado perto da porta.' Qual palavra diz como é o cachorrinho?",
+    "opcoes": [
+      "cachorrinho",
+      "esperou",
+      "obediente"
+    ],
+    "correta": 2,
+    "explicacao": "Obediente indica uma qualidade do cachorrinho, por isso é adjetivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 22,
+    "enunciado": "Complete a frase com a ortografia certa: 'O desenho da criança ficou muito ___.'",
+    "opcoes": [
+      "caprichado",
+      "caprixado",
+      "caprichadu"
+    ],
+    "correta": 0,
+    "explicacao": "Caprichado é um adjetivo e se escreve com CH e O no final.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 23,
+    "enunciado": "Leia: 'As nuvens carregadas anunciavam uma chuva passageira.' Quais são os dois adjetivos?",
+    "opcoes": [
+      "nuvens e chuva",
+      "carregadas e passageira",
+      "anunciavam e passageira"
+    ],
+    "correta": 1,
+    "explicacao": "Carregadas (como são as nuvens) e passageira (como é a chuva) são adjetivos.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 24,
+    "enunciado": "Qual destas palavras é um adjetivo que combina com 'sorvete'?",
+    "opcoes": [
+      "cremoso",
+      "cremozo",
+      "derreter"
+    ],
+    "correta": 0,
+    "explicacao": "Cremoso diz como é o sorvete e se escreve com S com som de Z.",
+    "tiposErradas": [
+      "troca-letra",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 25,
+    "enunciado": "Leia: 'O caminho estreito e escorregadio exigia atenção.' Quais palavras são adjetivos?",
+    "opcoes": [
+      "caminho e atenção",
+      "exigia e estreito",
+      "estreito e escorregadio"
+    ],
+    "correta": 2,
+    "explicacao": "Estreito e escorregadio dão características ao caminho (adjetivos).",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 26,
+    "enunciado": "Complete a frase com um adjetivo escrito corretamente: 'A sala ficou ___ depois da pintura.'",
+    "opcoes": [
+      "espassosa",
+      "espaçoza",
+      "espaçosa"
+    ],
+    "correta": 2,
+    "explicacao": "Espaçosa se escreve com Ç e S com som de Z.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "enunciado": "Leia: 'O leão majestoso descansava debaixo da árvore frondosa.' Quais são os dois adjetivos?",
+    "opcoes": [
+      "majestoso e frondosa",
+      "leão e árvore",
+      "descansava e frondosa"
+    ],
+    "correta": 0,
+    "explicacao": "Majestoso (como é o leão) e frondosa (como é a árvore) são adjetivos.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "enunciado": "Qual grupo apresenta somente adjetivos escritos corretamente?",
+    "opcoes": [
+      "charmoso, estudioso e teimoso",
+      "charmozo, estudiozo e teimozo",
+      "charme, estudo e teimosia"
+    ],
+    "correta": 0,
+    "explicacao": "Charmoso, estudioso e teimoso são adjetivos terminados em -OSO com S.",
+    "tiposErradas": [
+      "troca-letra",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "enunciado": "Leia: 'A professora elogiou o trabalho caprichado da turma.' Qual palavra diz como foi o trabalho?",
+    "opcoes": [
+      "trabalho",
+      "caprichado",
+      "professora"
+    ],
+    "correta": 1,
+    "explicacao": "Caprichado indica uma qualidade do trabalho, por isso é um adjetivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "enunciado": "Complete a frase com um adjetivo: 'O pêssego estava bem ___ e doce.'",
+    "opcoes": [
+      "amadurecer",
+      "pomar",
+      "maduro"
+    ],
+    "correta": 2,
+    "explicacao": "Maduro diz como estava o pêssego, por isso é um adjetivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "enunciado": "Leia: 'O mar agitado formava ondas gigantescas.' Quais palavras são adjetivos?",
+    "opcoes": [
+      "agitado e gigantescas",
+      "mar e ondas",
+      "formava e gigantescas"
+    ],
+    "correta": 0,
+    "explicacao": "Agitado (como está o mar) e gigantescas (como são as ondas) são adjetivos.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "enunciado": "Qual palavra completa corretamente: 'O menino ficou ___ ao descobrir a resposta do enigma.'?",
+    "opcoes": [
+      "orgulioso",
+      "orgulhoso",
+      "orgulho"
+    ],
+    "correta": 1,
+    "explicacao": "Orgulhoso é um adjetivo e se escreve com LH e S.",
+    "tiposErradas": [
+      "troca-letra",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 33,
+    "enunciado": "Leia: 'A bicicleta brilhante chamou a atenção das crianças.' Qual palavra é o adjetivo?",
+    "opcoes": [
+      "brilhante",
+      "bicicleta",
+      "atenção"
+    ],
+    "correta": 0,
+    "explicacao": "Brilhante diz como é a bicicleta, sendo um adjetivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 35,
+    "enunciado": "Complete a frase com um adjetivo escrito do jeito certo: 'A sopa de legumes ficou ___.'",
+    "opcoes": [
+      "nutritiba",
+      "nutrir",
+      "nutritiva"
+    ],
+    "correta": 2,
+    "explicacao": "Nutritiva é um adjetivo que diz como ficou a sopa.",
+    "tiposErradas": [
+      "troca-letra",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "enunciado": "Leia: 'O gatinho assustado se escondeu embaixo da cama.' Qual palavra diz como estava o gatinho?",
+    "opcoes": [
+      "assustado",
+      "gatinho",
+      "escondeu"
+    ],
+    "correta": 0,
+    "explicacao": "Assustado indica o estado/característica do gatinho (adjetivo).",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 37,
+    "enunciado": "Qual par apresenta apenas adjetivos que indicam qualidades de uma pessoa?",
+    "opcoes": [
+      "honestidade e generosidade",
+      "honesto e generoso",
+      "ajudar e respeitar"
+    ],
+    "correta": 1,
+    "explicacao": "Honesto e generoso dizem como uma pessoa é, por isso são adjetivos.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "enunciado": "Leia: 'O castelo misterioso ficava no alto da montanha.' Qual palavra é o adjetivo?",
+    "opcoes": [
+      "misterioso",
+      "castelo",
+      "montanha"
+    ],
+    "correta": 0,
+    "explicacao": "Misterioso diz como é o castelo, sendo um adjetivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "enunciado": "Complete a frase com um adjetivo: 'A água da cachoeira era muito ___.'",
+    "opcoes": [
+      "refrescante",
+      "refrescar",
+      "cachoeira"
+    ],
+    "correta": 0,
+    "explicacao": "Refrescante diz como era a água, por isso é um adjetivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "enunciado": "Leia: 'Os alunos participativos responderam todas as perguntas.' Qual palavra é o adjetivo?",
+    "opcoes": [
+      "alunos",
+      "participativos",
+      "perguntas"
+    ],
+    "correta": 1,
+    "explicacao": "Participativos diz como são os alunos (adjetivo).",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 41,
+    "enunciado": "Qual destas palavras é um adjetivo que combina com 'almofada'?",
+    "opcoes": [
+      "aveludar",
+      "sofá",
+      "aveludada"
+    ],
+    "correta": 2,
+    "explicacao": "Aveludada diz como é o tecido da almofada, sendo um adjetivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "enunciado": "Leia: 'O palhaço atrapalhado tropeçou no próprio sapato.' Qual palavra diz como é o palhaço?",
+    "opcoes": [
+      "palhaço",
+      "atrapalhado",
+      "tropeçou"
+    ],
+    "correta": 1,
+    "explicacao": "Atrapalhado indica uma característica do palhaço (adjetivo).",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 43,
+    "enunciado": "Complete a frase com o adjetivo escrito corretamente: 'O bolo de chocolate ficou muito ___.'",
+    "opcoes": [
+      "apetitozo",
+      "apetite",
+      "apetitoso"
+    ],
+    "correta": 2,
+    "explicacao": "Apetitoso é um adjetivo e se escreve com S com som de Z.",
+    "tiposErradas": [
+      "troca-letra",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "enunciado": "Leia: 'A floresta silenciosa escondia animais curiosos.' Quais são os dois adjetivos?",
+    "opcoes": [
+      "floresta e animais",
+      "silenciosa e curiosos",
+      "escondia e curiosos"
+    ],
+    "correta": 1,
+    "explicacao": "Silenciosa (como é a floresta) e curiosos (como são os animais) são adjetivos.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 46,
+    "enunciado": "Leia: 'O vento forte balançou as árvores frondosas.' Quais palavras são adjetivos?",
+    "opcoes": [
+      "vento e árvores",
+      "forte e frondosas",
+      "balançou e forte"
+    ],
+    "correta": 1,
+    "explicacao": "Forte (como é o vento) e frondosas (como são as árvores) são adjetivos.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 47,
+    "enunciado": "Complete a frase com um adjetivo: 'O cachorro ___ encontrou o caminho de volta.'",
+    "opcoes": [
+      "inteligente",
+      "inteligência",
+      "farejar"
+    ],
+    "correta": 0,
+    "explicacao": "Inteligente diz como é o cachorro, por isso é um adjetivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 48,
+    "enunciado": "Leia: 'A menina talentosa pintou um quadro maravilhoso.' Quais são os dois adjetivos?",
+    "opcoes": [
+      "menina e quadro",
+      "pintou e maravilhoso",
+      "talentosa e maravilhoso"
+    ],
+    "correta": 2,
+    "explicacao": "Talentosa (como é a menina) e maravilhoso (como é o quadro) são adjetivos.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "enunciado": "Qual destas palavras é um adjetivo que indica temperatura?",
+    "opcoes": [
+      "ferver",
+      "calor",
+      "fervente"
+    ],
+    "correta": 2,
+    "explicacao": "Fervente diz como está um líquido muito quente (adjetivo).",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 50,
+    "enunciado": "Leia: 'O passeio agradável deixou toda a turma animada.' Quais são os dois adjetivos?",
+    "opcoes": [
+      "passeio e turma",
+      "agradável e animada",
+      "deixou e animada"
+    ],
+    "correta": 1,
+    "explicacao": "Agradável (como foi o passeio) e animada (como ficou a turma) são adjetivos.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  }
+]

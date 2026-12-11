@@ -16,8 +16,8 @@ const { novaPagina, abrirApp } = require('./_navegador');
     const lista = A.figurinhas({}, []);
     return {
       vazio: A.dominada({}, 'EF01LP08'),
-      umNivel: A.dominada({ EF01LP08: { n: 1, u: 'CCCCCCCC' } }, 'EF01LP08'),
-      tres: A.dominada({ EF01LP08: { n: 1, u: 'ECCE' } }, 'EF01LP08'),
+      umNivel: A.dominada({ EF01LP08: { n: 3, u: 'CCCCCCCC' } }, 'EF01LP08'),
+      tres: A.dominada({ EF01LP08: { n: 3, u: 'ECCE' } }, 'EF01LP08'),
       naoTopo: A.dominada({ EF02LP10: { n: 2, u: 'CCCCCCCCCC' } }, 'EF02LP10'),
       topo: A.dominada({ EF02LP10: { n: 3, u: 'CCECCCCCC' } }, 'EF02LP10'),
       total: lista.length, lp: lista.filter(f => f.materia === 'portugues').length,
@@ -25,10 +25,10 @@ const { novaPagina, abrirApp } = require('./_navegador');
       semNome: lista.filter(f => f.nome === f.habilidade).map(f => f.habilidade),
       semEmoji: lista.filter(f => f.emoji === '⭐').map(f => f.habilidade),
       guardada: A.figurinhas({}, ['figurinha:EF02MA05']).find(f => f.habilidade === 'EF02MA05').colada,
-      festas: A.festas({ EF01LP08: { n: 1, u: 'CCCCCCCCCE' } }).map(f => f.id).join()
+      festas: A.festas({ EF01LP08: { n: 3, u: 'CCCCCCCCCE' } }).map(f => f.id).join()
     };
   });
-  ok(!r.vazio && r.umNivel && !r.tres, 'habilidade de um nível só: ganha com 4 acertos de primeira');
+  ok(!r.vazio && r.umNivel && !r.tres, 'no nível mais alto: ganha com 4 acertos de primeira');
   ok(!r.naoTopo && r.topo, 'só ganha no nível mais alto');
   ok(r.total === 39 && r.lp === 22 && r.ordem, '39 figurinhas, Português primeiro, numeradas');
   ok(!r.semNome.length, 'toda figurinha tem nome: ' + r.semNome.join());
@@ -37,7 +37,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
   ok(r.festas === 'figurinha:EF01LP08', 'festa da figurinha dominada');
 
   // Festa: dominar uma habilidade mostra "Figurinha nova!" e guarda nos vistos
-  await p.evaluate(() => { LB.app.caderno = { ...LB.app.caderno, niv: { EF01LP08: { n: 1, u: 'CCCCCCCC' } } }; });
+  await p.evaluate(() => { LB.app.caderno = { ...LB.app.caderno, niv: { EF01LP08: { n: 3, u: 'CCCCCCCC' } } }; });
   await espera(1300);
   ok((await p.locator('#selo-titulo').textContent().catch(() => '')).includes('Figurinha nova'), 'dominar faz festa da figurinha');
   await p.click('.caixa-selo >> text=Oba');
@@ -60,7 +60,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
   ok((await p.locator('.figurinha').first().innerText()).includes('nível'), 'vazia mostra o nível de agora');
 
   // App atualizado (lista sem a marca 'album'): habilidades já dominadas não fazem festa atrasada
-  await p.evaluate(() => LB.app.aplicarEstado({ selosVistos: ['jornada'], caderno: { itens: {}, hab: {}, niv: { EF12LP07: { n: 1, u: 'CCCCCCCCCC' } } } }));
+  await p.evaluate(() => LB.app.aplicarEstado({ selosVistos: ['jornada'], caderno: { itens: {}, hab: {}, niv: { EF12LP07: { n: 3, u: 'CCCCCCCCCC' } } } }));
   await espera(1300);
   ok(await p.locator('.caixa-selo').count() === 0, 'atualização: figurinhas antigas não fazem festa');
   ok(await p.evaluate(() => LB.app.selosVistos.includes('figurinha:EF12LP07')), 'atualização: figurinha antiga fica colada');

@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual palavra escrita corretamente rima com 'chocalho'?",
+    "opcoes": [
+      "trabalo",
+      "trabalho",
+      "espelho"
+    ],
+    "correta": 1,
+    "explicacao": "Trabalho termina com -alho como 'chocalho' e se escreve com LH.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 2,
+    "enunciado": "Complete a quadrinha com a palavra que rima: 'O passarinho voou bem alto, pousou no galho da ___.'",
+    "opcoes": [
+      "laranja",
+      "manguera",
+      "mangueira"
+    ],
+    "correta": 2,
+    "explicacao": "Mangueira rima com o som final -eira e se escreve com GU e EI.",
+    "tiposErradas": [
+      "parecida",
+      "falta-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "enunciado": "Qual par de palavras com encontro de consoantes forma uma rima?",
+    "opcoes": [
+      "prato e colher",
+      "estrela e flanela",
+      "estrelas e flanela"
+    ],
+    "correta": 1,
+    "explicacao": "Estrela e flanela terminam com o mesmo som (-ela), formando uma rima.",
+    "tiposErradas": [
+      "parecida",
+      "sobra-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 4,
+    "enunciado": "Na cantiga 'O cravo brigou com a rosa', qual palavra abaixo rima com 'cravo'?",
+    "opcoes": [
+      "escravo",
+      "cravinho",
+      "escravu"
+    ],
+    "correta": 0,
+    "explicacao": "Escravo termina com -avo como 'cravo' e se escreve com O no final.",
+    "tiposErradas": [
+      "parecida",
+      "troca-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual palavra com NH está escrita corretamente e rima com 'sobrinho'?",
+    "opcoes": [
+      "caminho",
+      "camino",
+      "caminhão"
+    ],
+    "correta": 0,
+    "explicacao": "Caminho termina com -inho como 'sobrinho' e se escreve com NH.",
+    "tiposErradas": [
+      "falta-letra",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "enunciado": "Complete o verso da quadrinha: 'Plantei um pé de alecrim, nasceu uma flor no ___.'",
+    "opcoes": [
+      "canteiro",
+      "capin",
+      "capim"
+    ],
+    "correta": 2,
+    "explicacao": "Capim rima com 'alecrim' (ambas terminam em -im) e usa M no final.",
+    "tiposErradas": [
+      "parecida",
+      "troca-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual palavra NÃO rima com 'travesseiro'?",
+    "opcoes": [
+      "brigadeiro",
+      "marinheiro",
+      "almofada"
+    ],
+    "correta": 2,
+    "explicacao": "Brigadeiro e marinheiro terminam em -eiro como travesseiro; almofada termina em -ada.",
+    "tiposErradas": [
+      "parecida",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual palavra com CH está escrita certa e rima com 'capricho'?",
+    "opcoes": [
+      "bixo",
+      "bicho",
+      "bichinho"
+    ],
+    "correta": 1,
+    "explicacao": "Bicho se escreve com CH e rima com o som final -icho de 'capricho'.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 9,
+    "enunciado": "No trava-língua 'O sabiá não sabia que o sábio sabia assobiar', qual palavra rima com 'assobiar'?",
+    "opcoes": [
+      "cantar",
+      "sabiá",
+      "sábio"
+    ],
+    "correta": 0,
+    "explicacao": "Cantar termina em -ar como 'assobiar', formando uma rima.",
+    "tiposErradas": [
+      "parecida",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual par de palavras com LH forma uma rima?",
+    "opcoes": [
+      "folha e bolha",
+      "galho e folha",
+      "folhas e bolha"
+    ],
+    "correta": 0,
+    "explicacao": "Folha e bolha terminam com -olha, por isso rimam entre si.",
+    "tiposErradas": [
+      "parecida",
+      "sobra-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 11,
+    "enunciado": "Complete a quadrinha: 'Subi na roseira, colhi um botão, guardei com carinho no meu ___.'",
+    "opcoes": [
+      "coração",
+      "corassão",
+      "bolso"
+    ],
+    "correta": 0,
+    "explicacao": "Coração rima com 'botão' e se escreve com Ç e ÃO.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 12,
+    "enunciado": "Qual palavra escrita corretamente rima com 'brincadeira'?",
+    "opcoes": [
+      "cadera",
+      "cadeira",
+      "brinquedo"
+    ],
+    "correta": 1,
+    "explicacao": "Cadeira termina em -eira como 'brincadeira' e se escreve com EI.",
+    "tiposErradas": [
+      "falta-letra",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "enunciado": "Na parlenda 'Pisei na pedrinha, a pedrinha rolou', qual palavra abaixo rima com 'rolou'?",
+    "opcoes": [
+      "rolar",
+      "pulol",
+      "pulou"
+    ],
+    "correta": 2,
+    "explicacao": "Pulou termina com -ou como 'rolou' e se escreve com U no final.",
+    "tiposErradas": [
+      "outra-classe",
+      "troca-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 14,
+    "enunciado": "Qual palavra com encontro de consoantes rima com 'bicicleta'?",
+    "opcoes": [
+      "triciclo",
+      "borboleta",
+      "borboletas"
+    ],
+    "correta": 1,
+    "explicacao": "Borboleta e bicicleta terminam com o mesmo som (-eta).",
+    "tiposErradas": [
+      "parecida",
+      "sobra-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 15,
+    "enunciado": "Complete a quadrinha com a palavra escrita certa: 'Na beira do rio canta o sabiá, no alto da serra canta o ___.'",
+    "opcoes": [
+      "maracuja",
+      "maracujá",
+      "tucano"
+    ],
+    "correta": 1,
+    "explicacao": "Maracujá rima com 'sabiá' e leva acento agudo no Á final.",
+    "tiposErradas": [
+      "falta-letra",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 16,
+    "enunciado": "Qual palavra NÃO rima com 'chocolate'?",
+    "opcoes": [
+      "abacate",
+      "tomate",
+      "bolacha"
+    ],
+    "correta": 2,
+    "explicacao": "Abacate e tomate rimam com chocolate (-ate); bolacha termina em -acha.",
+    "tiposErradas": [
+      "parecida",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 17,
+    "enunciado": "Qual palavra com NH está escrita corretamente e rima com 'vizinha'?",
+    "opcoes": [
+      "andorina",
+      "passarinho",
+      "andorinha"
+    ],
+    "correta": 2,
+    "explicacao": "Andorinha termina em -inha como 'vizinha' e se escreve com NH.",
+    "tiposErradas": [
+      "falta-letra",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 18,
+    "enunciado": "No trava-língua 'Num prato de trigo comem três tigres tristes', qual palavra rima com 'trigo'?",
+    "opcoes": [
+      "tigre",
+      "umbigo",
+      "prato"
+    ],
+    "correta": 1,
+    "explicacao": "Umbigo termina com -igo como 'trigo', formando uma rima.",
+    "tiposErradas": [
+      "parecida",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual par de palavras tem a mesma terminação sonora (rima)?",
+    "opcoes": [
+      "planeta e cometa",
+      "planeta e estrela",
+      "planetas e cometa"
+    ],
+    "correta": 0,
+    "explicacao": "Planeta e cometa terminam com -eta, por isso rimam.",
+    "tiposErradas": [
+      "parecida",
+      "sobra-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 20,
+    "enunciado": "Complete a quadrinha: 'Quem cochicha o rabo espicha, quem escuta o rabo ___.'",
+    "opcoes": [
+      "encurta-se",
+      "encurta",
+      "encurtar"
+    ],
+    "correta": 1,
+    "explicacao": "Encurta rima com 'escuta' pelo som final parecido nos versos da parlenda.",
+    "tiposErradas": [
+      "sobra-letra",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual palavra escrita corretamente rima com 'espelho'?",
+    "opcoes": [
+      "vermelio",
+      "vermelho",
+      "amarelo"
+    ],
+    "correta": 1,
+    "explicacao": "Vermelho termina com -elho como 'espelho' e se escreve com LH.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 22,
+    "enunciado": "Na cantiga 'Pombinha branca que está fazendo', qual palavra rima com 'fazendo'?",
+    "opcoes": [
+      "lavando",
+      "correndo",
+      "correr"
+    ],
+    "correta": 1,
+    "explicacao": "Correndo termina com -endo como 'fazendo', formando rima.",
+    "tiposErradas": [
+      "parecida",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 23,
+    "enunciado": "Qual palavra com encontro de consoantes rima com 'dragão'?",
+    "opcoes": [
+      "dragoa",
+      "trovão",
+      "trovões"
+    ],
+    "correta": 1,
+    "explicacao": "Trovão tem o encontro TR e rima com 'dragão' (-ão).",
+    "tiposErradas": [
+      "parecida",
+      "sobra-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 24,
+    "enunciado": "Complete o verso: 'O macaco subiu no coqueiro, pegou um coco e jogou no ___.'",
+    "opcoes": [
+      "terrerio",
+      "terreiro",
+      "quintal"
+    ],
+    "correta": 1,
+    "explicacao": "Terreiro rima com 'coqueiro' (-eiro) e se escreve com RR.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual palavra NÃO rima com 'pirulito'?",
+    "opcoes": [
+      "sorvete",
+      "cabrito",
+      "palito"
+    ],
+    "correta": 0,
+    "explicacao": "Cabrito e palito terminam em -ito como pirulito; sorvete termina em -ete.",
+    "tiposErradas": [
+      "parecida",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 26,
+    "enunciado": "Complete a quadrinha com a palavra escrita corretamente que rima com 'natureza': 'Cuidar das flores é uma linda ___.'",
+    "opcoes": [
+      "beleza",
+      "belesa",
+      "belezura"
+    ],
+    "correta": 0,
+    "explicacao": "Beleza se escreve com Z e rima com 'natureza' (-eza).",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "enunciado": "Leia a frase: 'A borboleta colorida pousou na margarida.' Quais duas palavras da frase rimam entre si?",
+    "opcoes": [
+      "colorida e margarida",
+      "borboleta e colorida",
+      "pousou e margarida"
+    ],
+    "correta": 0,
+    "explicacao": "Colorida e margarida terminam com o mesmo som (-ida).",
+    "tiposErradas": [
+      "parecida",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "enunciado": "Complete o verso com a escrita certa para rimar com 'carrossel': 'O menino olhou para o azul do ___.'",
+    "opcoes": [
+      "cél",
+      "ceu",
+      "céu"
+    ],
+    "correta": 2,
+    "explicacao": "Céu rima com 'carrossel' no som final e leva acento agudo no É.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "enunciado": "Qual palavra de 4 sílabas está escrita corretamente e rima com 'fantasia'?",
+    "opcoes": [
+      "alegria",
+      "alegría",
+      "melodia"
+    ],
+    "correta": 0,
+    "explicacao": "Alegria tem 4 sílabas (a-le-gri-a), não leva acento no I e rima com 'fantasia'.",
+    "tiposErradas": [
+      "sobra-letra",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "enunciado": "Complete a quadrinha: 'O elefante elegante passeava no jardim, encontrou uma formiga tocando ___.'",
+    "opcoes": [
+      "bandolin",
+      "bandolim",
+      "violão"
+    ],
+    "correta": 1,
+    "explicacao": "Bandolim rima com 'jardim' (-im) e se escreve com M no final.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "enunciado": "Leia: 'O jacaré passeou pela lagoa e encontrou uma canoa.' Qual palavra rima com 'lagoa'?",
+    "opcoes": [
+      "carroça",
+      "garoas",
+      "garoa"
+    ],
+    "correta": 2,
+    "explicacao": "Garoa rima com 'lagoa' e 'canoa' (-oa), no singular.",
+    "tiposErradas": [
+      "parecida",
+      "sobra-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "enunciado": "Complete o verso com a ortografia correta para rimar com 'passarela': 'A menina abriu a cortina da ___.'",
+    "opcoes": [
+      "janela",
+      "janella",
+      "portão"
+    ],
+    "correta": 0,
+    "explicacao": "Janela se escreve com apenas um L e rima com 'passarela' (-ela).",
+    "tiposErradas": [
+      "sobra-letra",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 33,
+    "enunciado": "Qual palavra escrita corretamente rima com 'aventuras'?",
+    "opcoes": [
+      "pinturras",
+      "mistura",
+      "pinturas"
+    ],
+    "correta": 2,
+    "explicacao": "Pinturas se escreve com um R e rima no plural com 'aventuras' (-uras).",
+    "tiposErradas": [
+      "sobra-letra",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 34,
+    "enunciado": "Leia: 'O astronauta viajou no foguete e encontrou um capacete.' Quais palavras rimam na frase?",
+    "opcoes": [
+      "foguete e capacete",
+      "astronauta e foguete",
+      "viajou e capacete"
+    ],
+    "correta": 0,
+    "explicacao": "Foguete e capacete terminam com -ete, formando uma rima.",
+    "tiposErradas": [
+      "parecida",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 35,
+    "enunciado": "Complete a quadrinha com a palavra escrita certa: 'Na cozinha da vovó tem cheiro de canela, e um doce gostoso fervendo na ___.'",
+    "opcoes": [
+      "panela",
+      "panella",
+      "tigela"
+    ],
+    "correta": 0,
+    "explicacao": "Panela se escreve com um L e rima com 'canela' (-ela).",
+    "tiposErradas": [
+      "sobra-letra",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "enunciado": "Qual palavra de 4 sílabas está escrita corretamente e rima com 'tartaruga'?",
+    "opcoes": [
+      "madrugada",
+      "sanguessugga",
+      "sanguessuga"
+    ],
+    "correta": 2,
+    "explicacao": "Sanguessuga tem 4 sílabas (san-gues-su-ga), SS no meio e rima com 'tartaruga'.",
+    "tiposErradas": [
+      "parecida",
+      "sobra-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 37,
+    "enunciado": "Complete o verso: 'O menino corajoso atravessou o ribeirão, levando uma lanterna bem firme na ___.'",
+    "opcoes": [
+      "mãon",
+      "mão",
+      "braço"
+    ],
+    "correta": 1,
+    "explicacao": "Mão rima com 'ribeirão' (-ão) e se escreve com til sobre o A.",
+    "tiposErradas": [
+      "sobra-letra",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "enunciado": "Leia: 'A joaninha pequenina passeava na campina.' Qual palavra da frase rima com 'joaninha'?",
+    "opcoes": [
+      "pequenina",
+      "campinas",
+      "nenhuma delas"
+    ],
+    "correta": 2,
+    "explicacao": "Pequenina e campina terminam em -ina, então nenhuma termina em -inha como joaninha.",
+    "tiposErradas": [
+      "parecida",
+      "sobra-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "enunciado": "Complete a quadrinha com a escrita certa: 'O girassol amarelo olhou para o quintal, e viu uma abelha fazendo seu ___.'",
+    "opcoes": [
+      "mél",
+      "mel",
+      "meu"
+    ],
+    "correta": 1,
+    "explicacao": "Mel termina com L (sem acento) e rima no som final com 'quintal'.",
+    "tiposErradas": [
+      "sobra-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "enunciado": "Qual palavra escrita corretamente rima com 'esperança'?",
+    "opcoes": [
+      "criança",
+      "criansa",
+      "crianças"
+    ],
+    "correta": 0,
+    "explicacao": "Criança se escreve com Ç e rima no singular com 'esperança' (-ança).",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 41,
+    "enunciado": "Leia: 'O caramujo subiu devagar no muro e comeu um figo maduro.' Quais palavras rimam na frase?",
+    "opcoes": [
+      "muro e maduro",
+      "caramujo e muro",
+      "devagar e maduro"
+    ],
+    "correta": 0,
+    "explicacao": "Muro e maduro terminam com -uro, formando a rima da frase.",
+    "tiposErradas": [
+      "parecida",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "enunciado": "Complete o verso com a escrita correta: 'A bailarina elegante rodopiou no salão, ao som de uma música tocada no ___.'",
+    "opcoes": [
+      "violam",
+      "piano",
+      "violão"
+    ],
+    "correta": 2,
+    "explicacao": "Violão rima com 'salão' (-ão) e termina com ÃO.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 43,
+    "enunciado": "Qual palavra de 4 sílabas está escrita corretamente e rima com 'geladeira'?",
+    "opcoes": [
+      "bananera",
+      "bananinha",
+      "bananeira"
+    ],
+    "correta": 2,
+    "explicacao": "Bananeira tem 4 sílabas (ba-na-nei-ra), usa EI e rima com 'geladeira'.",
+    "tiposErradas": [
+      "falta-letra",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "enunciado": "Complete a quadrinha: 'O cachorro brincalhão correu pelo gramado, mas voltou para casa todo ___.'",
+    "opcoes": [
+      "moliado",
+      "molhado",
+      "molhada"
+    ],
+    "correta": 1,
+    "explicacao": "Molhado rima com 'gramado' (-ado) e se escreve com LH e O no final.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 45,
+    "enunciado": "Leia: 'A professora caprichosa trouxe uma rosa cheirosa.' Quantas palavras da frase rimam com 'rosa'?",
+    "opcoes": [
+      "1 palavra",
+      "3 palavras",
+      "2 palavras"
+    ],
+    "correta": 2,
+    "explicacao": "Duas palavras rimam com 'rosa': 'caprichosa' e 'cheirosa' (todas terminam em -osa).",
+    "tiposErradas": [
+      "conta-errada",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 46,
+    "enunciado": "Complete o verso com a escrita certa: 'No meio da floresta canta o bem-te-vi, respondendo ao chamado do pequeno ___.'",
+    "opcoes": [
+      "sagui",
+      "saguim",
+      "saguis"
+    ],
+    "correta": 0,
+    "explicacao": "Sagui termina com I no singular e rima com 'bem-te-vi'.",
+    "tiposErradas": [
+      "sobra-letra",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 47,
+    "enunciado": "Qual palavra escrita corretamente rima com 'paciência'?",
+    "opcoes": [
+      "siência",
+      "ciencias",
+      "ciência"
+    ],
+    "correta": 2,
+    "explicacao": "Ciência se escreve com C no início e no meio, rimando com 'paciência' (-ência).",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 48,
+    "enunciado": "Leia: 'O equilibrista entrou na pista e encantou o artista.' Quais palavras rimam entre si?",
+    "opcoes": [
+      "entrou e encantou",
+      "equilibrista, pista e artista",
+      "pista e entrou"
+    ],
+    "correta": 1,
+    "explicacao": "Equilibrista, pista e artista terminam com -ista, formando três rimas.",
+    "tiposErradas": [
+      "parecida",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "enunciado": "Complete a quadrinha: 'Plantei uma semente no fundo do quintal, reguei todo dia com água ___.'",
+    "opcoes": [
+      "natural",
+      "naturau",
+      "limpa"
+    ],
+    "correta": 0,
+    "explicacao": "Natural se escreve com L no final e rima com 'quintal' (-al).",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 50,
+    "enunciado": "Qual palavra de 4 sílabas está escrita corretamente e rima com 'melancia'?",
+    "opcoes": [
+      "padaría",
+      "quitanda",
+      "padaria"
+    ],
+    "correta": 2,
+    "explicacao": "Padaria tem 4 sílabas (pa-da-ri-a), não leva acento e rima com 'melancia' (-ia).",
+    "tiposErradas": [
+      "sobra-letra",
+      "parecida"
+    ],
+    "nivel": 3
+  }
+]

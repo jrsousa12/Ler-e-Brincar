@@ -1,0 +1,722 @@
+[
+  {
+    "id": 2,
+    "enunciado": "Complete a frase com a palavra escrita certa: 'O ___ da fazenda cantou.'",
+    "opcoes": [
+      "cabito",
+      "cablito",
+      "cabrito"
+    ],
+    "correta": 2,
+    "explicacao": "Cabrito se escreve com BR: ca-bri-to.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "enunciado": "Qual é o jeito certo de escrever o nome do instrumento de sopro?",
+    "opcoes": [
+      "flauta",
+      "fauta",
+      "frauta"
+    ],
+    "correta": 0,
+    "explicacao": "Flauta se escreve com FL: flau-ta.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 4,
+    "enunciado": "Escolha a palavra com PR escrita corretamente:",
+    "opcoes": [
+      "pincesa",
+      "princesa",
+      "plincesa"
+    ],
+    "correta": 1,
+    "explicacao": "Princesa começa com PR: prin-ce-sa.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 5,
+    "enunciado": "Complete a frase: 'A ___ de papel voou com o vento.'",
+    "opcoes": [
+      "plipa",
+      "pripa",
+      "pipa"
+    ],
+    "correta": 2,
+    "explicacao": "Pipa não tem encontro de consoantes: pi-pa.",
+    "tiposErradas": [
+      "sobra-letra",
+      "sobra-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "enunciado": "Qual palavra com CL está escrita do jeito certo?",
+    "opcoes": [
+      "clube",
+      "cube",
+      "crube"
+    ],
+    "correta": 0,
+    "explicacao": "Clube começa com CL: clu-be.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "enunciado": "Complete a frase: 'O ___ azul estava no céu.'",
+    "opcoes": [
+      "bralão",
+      "blalão",
+      "balão"
+    ],
+    "correta": 2,
+    "explicacao": "Balão começa com BA simples: ba-lão.",
+    "tiposErradas": [
+      "sobra-letra",
+      "sobra-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 11,
+    "enunciado": "Qual é o jeito certo de escrever o nome do doce de chocolate?",
+    "opcoes": [
+      "bigadeiro",
+      "bligadeiro",
+      "brigadeiro"
+    ],
+    "correta": 2,
+    "explicacao": "Brigadeiro começa com BR: bri-ga-dei-ro.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 12,
+    "enunciado": "Complete a frase: 'A ___ do mar estava gelada.'",
+    "opcoes": [
+      "água",
+      "águia",
+      "árgua"
+    ],
+    "correta": 0,
+    "explicacao": "Água se escreve á-gua.",
+    "tiposErradas": [
+      "parecida",
+      "sobra-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "enunciado": "Escolha a palavra com CR escrita corretamente:",
+    "opcoes": [
+      "cistal",
+      "cristal",
+      "clistal"
+    ],
+    "correta": 1,
+    "explicacao": "Cristal começa com CR: cris-tal.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 14,
+    "enunciado": "Qual palavra com FR está escrita do jeito certo?",
+    "opcoes": [
+      "falda",
+      "flalda",
+      "fralda"
+    ],
+    "correta": 2,
+    "explicacao": "Fralda começa com FR: fral-da.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 15,
+    "enunciado": "Complete a frase: 'O ___ da escola é muito bonito.'",
+    "opcoes": [
+      "jardim",
+      "jardin",
+      "jardil"
+    ],
+    "correta": 0,
+    "explicacao": "Jardim termina com M: jar-dim.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 16,
+    "enunciado": "Complete a frase com a palavra escrita corretamente: 'O ___ do parque gira rápido.'",
+    "opcoes": [
+      "carosel",
+      "carrossel",
+      "carrosseu"
+    ],
+    "correta": 1,
+    "explicacao": "Carrossel se escreve com RR, SS e termina com L.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 17,
+    "enunciado": "Qual palavra está escrita do jeito certo na frase 'Comprei uma ___ nova.'?",
+    "opcoes": [
+      "calsa",
+      "cauça",
+      "calça"
+    ],
+    "correta": 2,
+    "explicacao": "Calça se escreve com L e Ç: cal-ça.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 18,
+    "enunciado": "Complete a frase: 'A ___ da cozinha estava limpa.'",
+    "opcoes": [
+      "vasilha",
+      "vazilha",
+      "vasilia"
+    ],
+    "correta": 0,
+    "explicacao": "Vasilha se escreve com S e LH: va-si-lha.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual é o jeito certo de escrever a palavra que completa: 'O ___ do time fez gol.'?",
+    "opcoes": [
+      "artilieiro",
+      "artilheiro",
+      "autilheiro"
+    ],
+    "correta": 1,
+    "explicacao": "Artilheiro se escreve com R e LH: ar-ti-lhei-ro.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 20,
+    "enunciado": "Complete a frase: 'O ___ da fazenda tem muitos bichos.'",
+    "opcoes": [
+      "cural",
+      "currau",
+      "curral"
+    ],
+    "correta": 2,
+    "explicacao": "Curral se escreve com RR e termina com L: cur-ral.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual palavra está escrita corretamente: 'A menina comeu uma ___ doce.'?",
+    "opcoes": [
+      "ameixa",
+      "ameicha",
+      "ameisa"
+    ],
+    "correta": 0,
+    "explicacao": "Ameixa se escreve com X: a-mei-xa.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 22,
+    "enunciado": "Complete a frase com a forma certa: 'O ___ do carro acendeu na estrada.'",
+    "opcoes": [
+      "farou",
+      "farol",
+      "farrol"
+    ],
+    "correta": 1,
+    "explicacao": "Farol se escreve com um R no meio e L no final: fa-rol.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 23,
+    "enunciado": "Qual é o jeito certo de escrever: 'O ___ construiu a parede.'?",
+    "opcoes": [
+      "pedeiro",
+      "pedleiro",
+      "pedreiro"
+    ],
+    "correta": 2,
+    "explicacao": "Pedreiro se escreve com DR: pe-drei-ro.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 24,
+    "enunciado": "Complete a frase: 'A ___ de aniversário estava deliciosa.'",
+    "opcoes": [
+      "sobremesa",
+      "sobremeza",
+      "soblemesa"
+    ],
+    "correta": 0,
+    "explicacao": "Sobremesa se escreve com BR e S com som de Z: so-bre-me-sa.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual palavra está escrita do jeito certo: 'Guardei o brinquedo na ___.'?",
+    "opcoes": [
+      "graveta",
+      "gaveta",
+      "gavetá"
+    ],
+    "correta": 1,
+    "explicacao": "Gaveta se escreve ga-ve-ta.",
+    "tiposErradas": [
+      "sobra-letra",
+      "sinal-errado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 26,
+    "enunciado": "Complete a frase: 'O ___ da festa tocou músicas alegres.'",
+    "opcoes": [
+      "samfoneiro",
+      "sanfoneiru",
+      "sanfoneiro"
+    ],
+    "correta": 2,
+    "explicacao": "Sanfoneiro usa N antes de F: san-fo-nei-ro.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "enunciado": "Qual é o jeito certo de escrever: 'A ___ voou perto da lagoa.'?",
+    "opcoes": [
+      "libélula",
+      "libérula",
+      "libéluia"
+    ],
+    "correta": 0,
+    "explicacao": "Libélula se escreve com L e acento no E: li-bé-lu-la.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "enunciado": "Complete a frase: 'O ___ do navio usava chapéu branco.'",
+    "opcoes": [
+      "marinieiro",
+      "marinheiro",
+      "marrinheiro"
+    ],
+    "correta": 1,
+    "explicacao": "Marinheiro se escreve com um R e NH: ma-ri-nhei-ro.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "enunciado": "Qual palavra está escrita corretamente: 'O menino tomou ___ de laranja.'?",
+    "opcoes": [
+      "refesco",
+      "lefresco",
+      "refresco"
+    ],
+    "correta": 2,
+    "explicacao": "Refresco tem FR: re-fres-co.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "enunciado": "Complete a frase: 'A ___ da escola tem muitas árvores.'",
+    "opcoes": [
+      "vizinhança",
+      "visinhança",
+      "vizinhansa"
+    ],
+    "correta": 0,
+    "explicacao": "Vizinhança se escreve com Z, NH e Ç: vi-zi-nhan-ça.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "enunciado": "Qual é o jeito certo de escrever: 'O ___ da aula foi muito legal.'?",
+    "opcoes": [
+      "asunto",
+      "assunto",
+      "açunto"
+    ],
+    "correta": 1,
+    "explicacao": "Assunto se escreve com SS: as-sun-to.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "enunciado": "Complete a frase: 'O ___ de futebol estava lotado.'",
+    "opcoes": [
+      "estádeo",
+      "istádio",
+      "estádio"
+    ],
+    "correta": 2,
+    "explicacao": "Estádio começa com E e termina com IO: es-tá-dio.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 33,
+    "enunciado": "Qual palavra está escrita do jeito certo: 'A ___ costurou o vestido.'?",
+    "opcoes": [
+      "costureira",
+      "costuleira",
+      "coztureira"
+    ],
+    "correta": 0,
+    "explicacao": "Costureira se escreve com S e R: cos-tu-rei-ra.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 34,
+    "enunciado": "Complete a frase: 'O ___ do circo fez todo mundo rir.'",
+    "opcoes": [
+      "paliasso",
+      "palhaço",
+      "palhaso"
+    ],
+    "correta": 1,
+    "explicacao": "Palhaço se escreve com LH e Ç: pa-lha-ço.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 35,
+    "enunciado": "Qual é o jeito certo de escrever: 'Vovó fez ___ de milho.'?",
+    "opcoes": [
+      "mingal",
+      "mingao",
+      "mingau"
+    ],
+    "correta": 2,
+    "explicacao": "Mingau termina com U: min-gau.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "enunciado": "Complete a frase: 'O ___ da cozinha estava brilhando.'",
+    "opcoes": [
+      "azulejo",
+      "asulejo",
+      "azuleiro"
+    ],
+    "correta": 0,
+    "explicacao": "Azulejo se escreve com Z e J: a-zu-le-jo.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 37,
+    "enunciado": "Qual palavra está escrita corretamente: 'O cachorro dormiu na ___.'?",
+    "opcoes": [
+      "cazinha",
+      "casinha",
+      "casina"
+    ],
+    "correta": 1,
+    "explicacao": "Casinha se escreve com S e NH: ca-si-nha.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "enunciado": "Complete a frase: 'A ___ da janela deixou entrar sol.'",
+    "opcoes": [
+      "coltina",
+      "curtina",
+      "cortina"
+    ],
+    "correta": 2,
+    "explicacao": "Cortina se escreve com O e R: cor-ti-na.",
+    "tiposErradas": [
+      "troca-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "enunciado": "Qual é o jeito certo de escrever: 'O ___ da cidade tem muitos carros.'?",
+    "opcoes": [
+      "trânsito",
+      "trânzito",
+      "tânsito"
+    ],
+    "correta": 0,
+    "explicacao": "Trânsito começa com TR e tem S com som de Z: trân-si-to.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "enunciado": "Complete a frase: 'O ___ do bolo ficou bem fofinho.'",
+    "opcoes": [
+      "rexeio",
+      "recheio",
+      "rrecheio"
+    ],
+    "correta": 1,
+    "explicacao": "Recheio começa com um R e usa CH: re-chei-o.",
+    "tiposErradas": [
+      "troca-letra",
+      "sobra-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 41,
+    "enunciado": "Qual palavra está escrita do jeito certo: 'Ganhei um ___ colorido.'?",
+    "opcoes": [
+      "guarda-sou",
+      "garda-sol",
+      "guarda-sol"
+    ],
+    "correta": 2,
+    "explicacao": "Guarda-sol se escreve com GUA e termina com L.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "enunciado": "Complete a frase: 'O ___ da sala estava macio.'",
+    "opcoes": [
+      "almofadão",
+      "aumofadão",
+      "almofadao"
+    ],
+    "correta": 0,
+    "explicacao": "Almofadão se escreve com L e til: al-mo-fa-dão.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 43,
+    "enunciado": "Qual é o jeito certo de escrever: 'O ___ da floresta é bem alto.'?",
+    "opcoes": [
+      "coquero",
+      "coqueiro",
+      "cuqueiro"
+    ],
+    "correta": 1,
+    "explicacao": "Coqueiro se escreve com QUEI: co-quei-ro.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "enunciado": "Complete a frase: 'A ___ da menina estava penteada.'",
+    "opcoes": [
+      "tansa",
+      "transa",
+      "trança"
+    ],
+    "correta": 2,
+    "explicacao": "Trança começa com TR e usa Ç: tran-ça.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 45,
+    "enunciado": "Qual palavra está escrita corretamente: 'O ___ nadou no aquário.'?",
+    "opcoes": [
+      "peixinho",
+      "peichinho",
+      "peixino"
+    ],
+    "correta": 0,
+    "explicacao": "Peixinho se escreve com X e NH: pei-xi-nho.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 47,
+    "enunciado": "Qual é o jeito certo de escrever: 'Comemos ___ no almoço de domingo.'?",
+    "opcoes": [
+      "xurrasco",
+      "churasco",
+      "churrasco"
+    ],
+    "correta": 2,
+    "explicacao": "Churrasco se escreve com CH e RR: chur-ras-co.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 48,
+    "enunciado": "Complete a frase: 'A ___ de leite estava na geladeira.'",
+    "opcoes": [
+      "garrafa",
+      "garafa",
+      "galafa"
+    ],
+    "correta": 0,
+    "explicacao": "Garrafa se escreve com RR: gar-ra-fa.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "enunciado": "Qual palavra está escrita do jeito certo: 'O ___ voou sobre as nuvens.'?",
+    "opcoes": [
+      "elicóptero",
+      "helicóptero",
+      "helicópitero"
+    ],
+    "correta": 1,
+    "explicacao": "Helicóptero começa com H: he-li-cóp-te-ro.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 50,
+    "enunciado": "Complete a frase: 'O ___ da rua acendeu à noite.'",
+    "opcoes": [
+      "póste",
+      "postre",
+      "poste"
+    ],
+    "correta": 2,
+    "explicacao": "Poste se escreve pos-te, sem acento e sem R.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sobra-letra"
+    ],
+    "nivel": 3
+  }
+]

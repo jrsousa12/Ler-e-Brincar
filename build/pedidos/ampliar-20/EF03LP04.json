@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual palavra tem acento circunflexo (^) porque tem o som fechado na sílaba forte?",
+    "opcoes": [
+      "crochê",
+      "crachá",
+      "chulé"
+    ],
+    "correta": 0,
+    "explicacao": "A palavra 'crochê' leva acento circunflexo no E final: cro-chê.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 2,
+    "enunciado": "Qual é o jeito certo de escrever o nome da peça de roupa usada no pescoço no frio?",
+    "opcoes": [
+      "suéter",
+      "cachecol",
+      "suêter"
+    ],
+    "correta": 0,
+    "explicacao": "Suéter tem som aberto no E e leva acento agudo: su-é-ter.",
+    "tiposErradas": [
+      "parecida",
+      "sinal-errado"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "enunciado": "Complete a frase com a palavra acentuada corretamente: 'O ___ da escola tocou para o lanche.'",
+    "opcoes": [
+      "sinal",
+      "relôgio",
+      "relógio"
+    ],
+    "correta": 2,
+    "explicacao": "Relógio leva acento agudo no Ó porque o som é aberto: re-ló-gio.",
+    "tiposErradas": [
+      "parecida",
+      "sinal-errado"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 4,
+    "enunciado": "Na frase 'O colégio fica perto da praça.', qual acento está na palavra 'colégio'?",
+    "opcoes": [
+      "acento circunflexo",
+      "acento agudo",
+      "nenhum acento"
+    ],
+    "correta": 1,
+    "explicacao": "Colégio tem som aberto no É, por isso usa acento agudo.",
+    "tiposErradas": [
+      "sinal-errado",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual é o jeito certo de escrever o nome do doce feito de açúcar derretido?",
+    "opcoes": [
+      "pirulito",
+      "fondue",
+      "caramelo"
+    ],
+    "correta": 2,
+    "explicacao": "Caramelo não leva acento gráfico: ca-ra-me-lo.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "enunciado": "Qual palavra precisa de acento circunflexo (^) na escrita correta?",
+    "opcoes": [
+      "plástico",
+      "trânsito",
+      "príncipe"
+    ],
+    "correta": 1,
+    "explicacao": "Trânsito tem som nasal fechado no Â e leva circunflexo: trân-si-to.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 7,
+    "enunciado": "Complete a frase: 'O menino guardou os lápis dentro do ___.'",
+    "opcoes": [
+      "armário",
+      "estojo",
+      "armârio"
+    ],
+    "correta": 0,
+    "explicacao": "Armário tem som aberto no Á e leva acento agudo: ar-má-rio.",
+    "tiposErradas": [
+      "parecida",
+      "sinal-errado"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual é o jeito certo de escrever o nome do animal que vive no gelo e não voa?",
+    "opcoes": [
+      "pingüim",
+      "pínguim",
+      "pinguim"
+    ],
+    "correta": 2,
+    "explicacao": "Na ortografia atual, 'pinguim' não tem trema nem acento: pin-guim.",
+    "tiposErradas": [
+      "sobra-letra",
+      "sobra-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 9,
+    "enunciado": "Na frase 'A criança bebeu água de coco.', qual palavra leva acento agudo?",
+    "opcoes": [
+      "criança",
+      "coco",
+      "água"
+    ],
+    "correta": 2,
+    "explicacao": "Água tem acento agudo no Á inicial: á-gua.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual palavra tem o som fechado no O e por isso leva acento circunflexo (^)?",
+    "opcoes": [
+      "camelô",
+      "paletó",
+      "dominó"
+    ],
+    "correta": 0,
+    "explicacao": "Camelô tem o som fechado no Ô final e usa acento circunflexo.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 11,
+    "enunciado": "Qual é o jeito certo de escrever o nome do alimento feito de leite coalhado?",
+    "opcoes": [
+      "requeijão",
+      "iogurte",
+      "coalhada"
+    ],
+    "correta": 1,
+    "explicacao": "Iogurte não leva acento gráfico: i-o-gur-te.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 12,
+    "enunciado": "Complete a frase: 'O ___ da fazenda acordou antes do sol nascer.'",
+    "opcoes": [
+      "trator",
+      "vaqueiro",
+      "peão"
+    ],
+    "correta": 2,
+    "explicacao": "Peão usa til no ÃO, não acento agudo nem circunflexo: pe-ão.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual palavra abaixo está escrita com o acento agudo no lugar certo?",
+    "opcoes": [
+      "príncepe",
+      "príncipe",
+      "princípe"
+    ],
+    "correta": 1,
+    "explicacao": "Príncipe tem a primeira sílaba mais forte com acento agudo: prín-ci-pe.",
+    "tiposErradas": [
+      "troca-letra",
+      "sinal-errado"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 14,
+    "enunciado": "Na frase 'O bônus do jogo deu vida extra.', qual acento há em 'bônus'?",
+    "opcoes": [
+      "acento circunflexo",
+      "acento agudo",
+      "til"
+    ],
+    "correta": 0,
+    "explicacao": "Bônus tem som fechado no Ô e usa acento circunflexo.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 15,
+    "enunciado": "Qual par de palavras tem duas palavras com acento agudo (´)?",
+    "opcoes": [
+      "tênis e óculos",
+      "vovô e café",
+      "lápis e régua"
+    ],
+    "correta": 2,
+    "explicacao": "Tanto 'lápis' quanto 'régua' usam acento agudo.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 16,
+    "enunciado": "Complete a frase com a palavra escrita corretamente: 'A professora organizou o ___ de ciências.'",
+    "opcoes": [
+      "laboratório",
+      "laboratôrio",
+      "laboratorio"
+    ],
+    "correta": 0,
+    "explicacao": "Laboratório tem som aberto no Ó e leva acento agudo: la-bo-ra-tó-rio.",
+    "tiposErradas": [
+      "sinal-errado",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 17,
+    "enunciado": "Leia: 'O automóvel parou na faixa de pedestres.' Qual acento está na palavra 'automóvel'?",
+    "opcoes": [
+      "acento agudo",
+      "acento circunflexo",
+      "nenhum acento"
+    ],
+    "correta": 0,
+    "explicacao": "Automóvel tem som aberto no Ó e leva acento agudo: au-to-mó-vel.",
+    "tiposErradas": [
+      "sinal-errado",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 18,
+    "enunciado": "Complete a frase: 'O ___ da cidade ficou iluminado para a festa.'",
+    "opcoes": [
+      "ginázio",
+      "ginásio",
+      "ginâsio"
+    ],
+    "correta": 1,
+    "explicacao": "Ginásio se escreve com S e leva acento agudo no Á: gi-ná-sio.",
+    "tiposErradas": [
+      "troca-letra",
+      "sinal-errado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual palavra completa corretamente: 'A menina ganhou um ___ de aniversário.'?",
+    "opcoes": [
+      "aquário",
+      "aquario",
+      "aquârio"
+    ],
+    "correta": 0,
+    "explicacao": "Aquário leva acento agudo no Á: a-quá-rio.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 20,
+    "enunciado": "Leia: 'O pêssego e a ameixa estavam na fruteira.' Por que 'pêssego' usa acento circunflexo?",
+    "opcoes": [
+      "porque o E tem som aberto",
+      "porque o E tem som fechado",
+      "porque termina com O"
+    ],
+    "correta": 1,
+    "explicacao": "O acento circunflexo marca o som fechado do Ê em pês-se-go.",
+    "tiposErradas": [
+      "sinal-errado",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 21,
+    "enunciado": "Complete a frase com a ortografia certa: 'O ___ do parque gira bem devagar.'",
+    "opcoes": [
+      "carossel",
+      "carrossel",
+      "carrossél"
+    ],
+    "correta": 1,
+    "explicacao": "Carrossel se escreve com RR, SS e não leva acento no E: car-ros-sel.",
+    "tiposErradas": [
+      "falta-letra",
+      "sobra-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 22,
+    "enunciado": "Qual é o jeito certo de escrever a palavra que completa: 'Vovô leu a ___ no jornal.'?",
+    "opcoes": [
+      "notícia",
+      "notissia",
+      "notîcia"
+    ],
+    "correta": 0,
+    "explicacao": "Notícia se escreve com C e acento agudo no Í: no-tí-cia.",
+    "tiposErradas": [
+      "troca-letra",
+      "sinal-errado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 23,
+    "enunciado": "Leia: 'O espetáculo de circo encantou a plateia.' Qual acento aparece em 'espetáculo'?",
+    "opcoes": [
+      "acento agudo",
+      "acento circunflexo",
+      "acento grave"
+    ],
+    "correta": 0,
+    "explicacao": "Espetáculo leva acento agudo na sílaba TÁ: es-pe-tá-cu-lo.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 24,
+    "enunciado": "Complete a frase: 'A professora pediu silêncio na ___ da escola.'",
+    "opcoes": [
+      "secretária",
+      "secretaria",
+      "secretâria"
+    ],
+    "correta": 1,
+    "explicacao": "O lugar da escola é 'secretaria', sem acento agudo: se-cre-ta-ri-a.",
+    "tiposErradas": [
+      "parecida",
+      "sobra-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual opção traz a palavra escrita corretamente para: 'O ___ de futebol foi emocionante.'?",
+    "opcoes": [
+      "estadio",
+      "estádio",
+      "estâdio"
+    ],
+    "correta": 1,
+    "explicacao": "Estádio leva acento agudo no Á: es-tá-dio.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 26,
+    "enunciado": "Complete a frase: 'O menino guardou a foto no ___ da família.'",
+    "opcoes": [
+      "album",
+      "álbun",
+      "álbum"
+    ],
+    "correta": 2,
+    "explicacao": "Álbum leva acento agudo no Á e termina com M: ál-bum.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "enunciado": "Leia: 'A ambulância passou com a sirene ligada.' Qual palavra da frase tem acento circunflexo?",
+    "opcoes": [
+      "sirene",
+      "ambulância",
+      "ligada"
+    ],
+    "correta": 1,
+    "explicacao": "Ambulância tem acento circunflexo no Â: am-bu-lân-cia.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "enunciado": "Qual palavra completa corretamente: 'A ___ de matemática tinha cinco questões.'?",
+    "opcoes": [
+      "pagina",
+      "página",
+      "pâgina"
+    ],
+    "correta": 1,
+    "explicacao": "Página tem som aberto no Á e leva acento agudo: pá-gi-na.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "enunciado": "Complete a frase com a escrita certa: 'O ___ do jardim estava cheio de rosas.'",
+    "opcoes": [
+      "perímetro",
+      "canteiro",
+      "perimetro"
+    ],
+    "correta": 0,
+    "explicacao": "Perímetro tem acento agudo no Í: pe-rí-me-tro.",
+    "tiposErradas": [
+      "parecida",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "enunciado": "Qual é o jeito certo de escrever a palavra que completa: 'Mamãe comprou ___ para o lanche.'?",
+    "opcoes": [
+      "sanduiche",
+      "sanduîche",
+      "sanduíche"
+    ],
+    "correta": 2,
+    "explicacao": "Sanduíche leva acento agudo no Í: san-du-í-che.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "enunciado": "Leia: 'O trânsito ficou lento perto do viaduto.' Qual palavra tem acento circunflexo?",
+    "opcoes": [
+      "trânsito",
+      "viaduto",
+      "lento"
+    ],
+    "correta": 0,
+    "explicacao": "Trânsito leva acento circunflexo no Â: trân-si-to.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "enunciado": "Complete a frase: 'A criança resolveu o ___ com muita atenção.'",
+    "opcoes": [
+      "exercissio",
+      "exercício",
+      "exercîcio"
+    ],
+    "correta": 1,
+    "explicacao": "Exercício se escreve com X, C e acento agudo no Í: e-xer-cí-cio.",
+    "tiposErradas": [
+      "troca-letra",
+      "sinal-errado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 33,
+    "enunciado": "Qual palavra completa corretamente: 'O ___ da história era um dragão amigável.'?",
+    "opcoes": [
+      "príncipe",
+      "personagem",
+      "principe"
+    ],
+    "correta": 0,
+    "explicacao": "Príncipe leva acento agudo no primeiro Í: prín-ci-pe.",
+    "tiposErradas": [
+      "parecida",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 34,
+    "enunciado": "Leia: 'A lâmpada da cozinha acendeu quando apertei o botão.' Quantas palavras têm acento agudo ou circunflexo?",
+    "opcoes": [
+      "2 palavras",
+      "3 palavras",
+      "1 palavra"
+    ],
+    "correta": 2,
+    "explicacao": "Apenas 'lâmpada' tem acento circunflexo; 'botão' tem til.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 35,
+    "enunciado": "Complete a frase: 'O ___ da escola apresentou a peça de teatro.'",
+    "opcoes": [
+      "auditorio",
+      "auditório",
+      "auditôrio"
+    ],
+    "correta": 1,
+    "explicacao": "Auditório leva acento agudo no Ó: au-di-tó-rio.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "enunciado": "Qual é o jeito certo de escrever a palavra que completa: 'O ___ do bolo era de morango.'?",
+    "opcoes": [
+      "pêssego",
+      "recheio",
+      "confeito"
+    ],
+    "correta": 0,
+    "explicacao": "Pêssego se escreve com SS e acento circunflexo no Ê: pês-se-go.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 37,
+    "enunciado": "Complete a frase com a ortografia certa: 'A menina ganhou um ___ de pelúcia.'",
+    "opcoes": [
+      "pônei",
+      "ponei",
+      "pónei"
+    ],
+    "correta": 0,
+    "explicacao": "Pônei tem som fechado no Ô e usa acento circunflexo: pô-nei.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "enunciado": "Leia: 'O plástico deve ser jogado na lixeira certa.' Por que 'plástico' tem acento agudo?",
+    "opcoes": [
+      "porque tem o som aberto no Á",
+      "porque termina com O",
+      "porque tem encontro PL"
+    ],
+    "correta": 0,
+    "explicacao": "Plástico tem a antepenúltima sílaba forte com som aberto no Á: plás-ti-co.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "enunciado": "Complete a frase: 'O ___ da sala marcava vinte e cinco graus.'",
+    "opcoes": [
+      "termómetro",
+      "termometro",
+      "termômetro"
+    ],
+    "correta": 2,
+    "explicacao": "No Brasil, 'termômetro' tem som fechado no Ô e usa acento circunflexo.",
+    "tiposErradas": [
+      "sinal-errado",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "enunciado": "Qual palavra completa corretamente: 'A ___ do livro falava sobre dinossauros.'?",
+    "opcoes": [
+      "istória",
+      "histôria",
+      "história"
+    ],
+    "correta": 2,
+    "explicacao": "História começa com H e leva acento agudo no Ó: his-tó-ria.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 41,
+    "enunciado": "Complete a frase: 'O ___ da festa tocou músicas alegres.'",
+    "opcoes": [
+      "musico",
+      "mûsico",
+      "músico"
+    ],
+    "correta": 2,
+    "explicacao": "Músico leva acento agudo no Ú: mú-si-co.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "enunciado": "Leia: 'A criança sentiu cócegas na barriga.' Qual acento está na palavra 'cócegas'?",
+    "opcoes": [
+      "acento circunflexo",
+      "acento agudo",
+      "til"
+    ],
+    "correta": 1,
+    "explicacao": "Cócegas tem som aberto no Ó e leva acento agudo: có-ce-gas.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 43,
+    "enunciado": "Complete a frase: 'Vovó guardou os remédios no ___ do banheiro.'",
+    "opcoes": [
+      "armario",
+      "armário",
+      "armârio"
+    ],
+    "correta": 1,
+    "explicacao": "Armário leva acento agudo no Á: ar-má-rio.",
+    "tiposErradas": [
+      "falta-letra",
+      "sinal-errado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "enunciado": "Qual palavra tem acento circunflexo (^) na segunda sílaba?",
+    "opcoes": [
+      "pássaro",
+      "árvore",
+      "silêncio"
+    ],
+    "correta": 2,
+    "explicacao": "Silêncio tem acento circunflexo na segunda sílaba: si-lên-cio.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 45,
+    "enunciado": "Complete a frase: 'O ___ do circo equilibrava pratos coloridos.'",
+    "opcoes": [
+      "equilibrista",
+      "mágico",
+      "magico"
+    ],
+    "correta": 1,
+    "explicacao": "Mágico leva acento agudo no Á: má-gi-co.",
+    "tiposErradas": [
+      "parecida",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 46,
+    "enunciado": "Leia: 'O bebê ganhou um chocalho de plástico.' Qual palavra tem acento agudo?",
+    "opcoes": [
+      "bebê",
+      "plástico",
+      "chocalho"
+    ],
+    "correta": 1,
+    "explicacao": "Plástico leva acento agudo; 'bebê' leva circunflexo e 'chocalho' não tem acento.",
+    "tiposErradas": [
+      "sinal-errado",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 47,
+    "enunciado": "Complete a frase: 'A ___ do sítio tinha muitas árvores frutíferas.'",
+    "opcoes": [
+      "xácara",
+      "châcara",
+      "chácara"
+    ],
+    "correta": 2,
+    "explicacao": "Chácara começa com CH e leva acento agudo no primeiro Á: chá-ca-ra.",
+    "tiposErradas": [
+      "troca-letra",
+      "sinal-errado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 48,
+    "enunciado": "Qual é o jeito certo de escrever a palavra que completa: 'O ___ ajudou a atravessar a rua.'?",
+    "opcoes": [
+      "semáforo",
+      "guarda",
+      "semaforo"
+    ],
+    "correta": 0,
+    "explicacao": "Semáforo leva acento agudo no Á: se-má-fo-ro.",
+    "tiposErradas": [
+      "parecida",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "enunciado": "Leia: 'O avô comprou pêssegos e abóboras na feira.' Quais acentos aparecem nessas duas frutas?",
+    "opcoes": [
+      "dois acentos agudos",
+      "dois circunflexos",
+      "circunflexo e agudo"
+    ],
+    "correta": 2,
+    "explicacao": "Pêssegos usa acento circunflexo (^) e abóboras usa acento agudo (´).",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 50,
+    "enunciado": "Complete a frase com a escrita correta: 'O ___ da escola fica aberto na hora do recreio.'",
+    "opcoes": [
+      "portão",
+      "ginasio",
+      "ginásio"
+    ],
+    "correta": 2,
+    "explicacao": "Ginásio se escreve com S e acento agudo no Á: gi-ná-sio.",
+    "tiposErradas": [
+      "parecida",
+      "falta-letra"
+    ],
+    "nivel": 3
+  }
+]

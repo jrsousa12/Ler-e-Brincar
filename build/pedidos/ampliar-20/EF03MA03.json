@@ -1,0 +1,596 @@
+[
+  {
+    "id": 1,
+    "nivel": 2,
+    "conta": "7 x 8",
+    "resposta": 56,
+    "emoji": "🐝",
+    "enunciado": "Num apiário há 7 colmeias com 8 abelhas rainhas jovens em cada uma. Quantas são ao todo?",
+    "fraseFinal": "São 56 abelhas rainhas jovens ao todo."
+  },
+  {
+    "id": 2,
+    "nivel": 2,
+    "conta": "6 x 9",
+    "resposta": 54,
+    "emoji": "🍓",
+    "enunciado": "Mamãe preparou 6 espetinhos com 9 uvas verdes em cada um. Quantas uvas ela usou?",
+    "fraseFinal": "Mamãe usou 54 uvas verdes."
+  },
+  {
+    "id": 3,
+    "nivel": 2,
+    "conta": "8 x 4",
+    "resposta": 32,
+    "emoji": "🦋",
+    "enunciado": "No álbum de ciências há 8 páginas com 4 borboletas coladas em cada página. Quantas são?",
+    "fraseFinal": "São 32 borboletas coladas."
+  },
+  {
+    "id": 4,
+    "nivel": 2,
+    "conta": "9 x 7",
+    "resposta": 63,
+    "emoji": "🍪",
+    "enunciado": "A padaria arrumou 9 bandejas com 7 pães de queijo em cada bandeja. Quantos pães há?",
+    "fraseFinal": "Há 63 pães de queijo."
+  },
+  {
+    "id": 5,
+    "nivel": 2,
+    "conta": "4 x 7",
+    "resposta": 28,
+    "emoji": "🖍️",
+    "enunciado": "Lia separou 4 potes com 7 canetinhas coloridas em cada pote. Quantas canetinhas são?",
+    "fraseFinal": "São 28 canetinhas coloridas."
+  },
+  {
+    "id": 6,
+    "nivel": 2,
+    "conta": "8 x 9",
+    "resposta": 72,
+    "emoji": "🧱",
+    "enunciado": "Davi montou 8 castelos usando 9 blocos de madeira em cada castelo. Quantos blocos usou?",
+    "fraseFinal": "Davi usou 72 blocos de madeira."
+  },
+  {
+    "id": 7,
+    "nivel": 2,
+    "conta": "5 x 9",
+    "resposta": 45,
+    "emoji": "🌼",
+    "enunciado": "No jardim da avó há 5 canteiros com 9 rosas vermelhas em cada canteiro. Quantas rosas há?",
+    "fraseFinal": "Há 45 rosas vermelhas."
+  },
+  {
+    "id": 8,
+    "nivel": 2,
+    "conta": "6 x 7",
+    "resposta": 42,
+    "emoji": "🐠",
+    "enunciado": "Na loja há 6 aquários com 7 peixinhos dourados em cada aquário. Quantos peixes são?",
+    "fraseFinal": "São 42 peixinhos dourados."
+  },
+  {
+    "id": 9,
+    "nivel": 2,
+    "conta": "3 x 8",
+    "resposta": 24,
+    "emoji": "🧁",
+    "enunciado": "Tia Bia decorou 3 caixas com 8 cupcakes de morango em cada caixa. Quantos cupcakes são?",
+    "fraseFinal": "São 24 cupcakes de morango."
+  },
+  {
+    "id": 10,
+    "nivel": 2,
+    "conta": "7 x 9",
+    "resposta": 63,
+    "emoji": "📚",
+    "enunciado": "Na biblioteca há 7 estantes baixas com 9 gibis em cada estante. Quantos gibis há?",
+    "fraseFinal": "Há 63 gibis nas estantes."
+  },
+  {
+    "id": 11,
+    "nivel": 2,
+    "conta": "9 x 8",
+    "resposta": 72,
+    "emoji": "🍊",
+    "enunciado": "O feirante encheu 9 sacolas com 8 mexericas em cada sacola. Quantas mexericas são?",
+    "fraseFinal": "São 72 mexericas ao todo."
+  },
+  {
+    "id": 12,
+    "nivel": 2,
+    "conta": "4 x 8",
+    "resposta": 32,
+    "emoji": "🎈",
+    "enunciado": "Para o aniversário, papai amarrou 4 cachos com 8 balões em cada cacho. Quantos balões há?",
+    "fraseFinal": "Há 32 balões amarrados."
+  },
+  {
+    "id": 13,
+    "nivel": 2,
+    "conta": "6 x 8",
+    "resposta": 48,
+    "emoji": "🚗",
+    "enunciado": "Caio guardou 6 caixas com 8 carrinhos de metal em cada caixa. Quantos carrinhos ele tem?",
+    "fraseFinal": "Caio tem 48 carrinhos de metal."
+  },
+  {
+    "id": 14,
+    "nivel": 2,
+    "conta": "8 x 6",
+    "resposta": 48,
+    "emoji": "🖍️",
+    "enunciado": "A escola comprou 8 caixas com 6 pincéis largos em cada caixa. Quantos pincéis chegaram?",
+    "fraseFinal": "Chegaram 48 pincéis largos."
+  },
+  {
+    "id": 15,
+    "nivel": 2,
+    "conta": "9 x 6",
+    "resposta": 54,
+    "emoji": "🍬",
+    "enunciado": "Nina preparou 9 saquinhos de festa com 6 pirulitos em cada saquinho. Quantos pirulitos são?",
+    "fraseFinal": "São 54 pirulitos ao todo."
+  },
+  {
+    "id": 16,
+    "nivel": 2,
+    "conta": "7 x 4",
+    "resposta": 28,
+    "emoji": "🐢",
+    "enunciado": "No lago do parque há 7 pedras com 4 tartarugas em cada pedra. Quantas tartarugas há?",
+    "fraseFinal": "Há 28 tartarugas nas pedras."
+  },
+  {
+    "id": 17,
+    "nivel": 2,
+    "conta": "12 x 4",
+    "resposta": 48,
+    "emoji": "🥚",
+    "enunciado": "A granja entregou 4 caixas com 12 ovos brancos em cada caixa. Quantos ovos foram entregues?",
+    "fraseFinal": "Foram entregues 48 ovos brancos."
+  },
+  {
+    "id": 18,
+    "nivel": 2,
+    "conta": "15 x 3",
+    "resposta": 45,
+    "emoji": "⚽",
+    "enunciado": "Num campeonato, 3 times inscreveram 15 jogadores cada um. Quantos jogadores participam?",
+    "fraseFinal": "Participam 45 jogadores."
+  },
+  {
+    "id": 19,
+    "nivel": 2,
+    "conta": "14 x 2",
+    "resposta": 28,
+    "emoji": "🚲",
+    "enunciado": "Na bicicletaria há 14 bicicletas estacionadas, cada uma com 2 rodas. Quantas rodas há?",
+    "fraseFinal": "Há 28 rodas ao todo."
+  },
+  {
+    "id": 20,
+    "nivel": 2,
+    "conta": "11 x 7",
+    "resposta": 77,
+    "emoji": "🏅",
+    "enunciado": "Em uma gincana, 7 equipes ganharam 11 pontos cada uma. Quantos pontos somaram juntas?",
+    "fraseFinal": "Somaram 77 pontos juntas."
+  },
+  {
+    "id": 21,
+    "nivel": 2,
+    "conta": "12 x 5",
+    "resposta": 60,
+    "emoji": "⏰",
+    "enunciado": "Uma hora tem 60 minutos. Quantos minutos têm 12 blocos de 5 minutos cada?",
+    "fraseFinal": "12 blocos de 5 minutos têm 60 minutos."
+  },
+  {
+    "id": 22,
+    "nivel": 2,
+    "conta": "25 x 2",
+    "resposta": 50,
+    "emoji": "📖",
+    "enunciado": "Pedro leu 25 páginas ontem e 25 páginas hoje. Quantas páginas ele leu nos 2 dias?",
+    "fraseFinal": "Pedro leu 50 páginas nos 2 dias."
+  },
+  {
+    "id": 23,
+    "nivel": 2,
+    "enunciado": "Qual multiplicação tem o mesmo resultado de 6 x 4?",
+    "opcoes": [
+      "8 x 3",
+      "7 x 3",
+      "9 x 3"
+    ],
+    "correta": 0,
+    "explicacao": "6 x 4 é igual a 24, e 8 x 3 também é igual a 24.",
+    "bncc": "EF03MA03",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "um_grupo_a_mais"
+    ]
+  },
+  {
+    "id": 24,
+    "nivel": 2,
+    "enunciado": "Quanto é 7 x 6?",
+    "opcoes": [
+      "36",
+      "42",
+      "49"
+    ],
+    "correta": 1,
+    "explicacao": "Somando 6 sete vezes (6 + 6 + 6 + 6 + 6 + 6 + 6), chegamos a 42.",
+    "bncc": "EF03MA03",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "um_grupo_a_mais"
+    ]
+  },
+  {
+    "id": 25,
+    "nivel": 2,
+    "enunciado": "Qual conta dá 56?",
+    "opcoes": [
+      "7 x 8",
+      "6 x 9",
+      "8 x 8"
+    ],
+    "correta": 0,
+    "explicacao": "Na tabuada, 7 vezes 8 é igual a 56. Resposta: 7 x 8.",
+    "bncc": "EF03MA03",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "perto",
+      "um_grupo_a_mais"
+    ]
+  },
+  {
+    "id": 26,
+    "nivel": 3,
+    "conta": "15 x 6",
+    "resposta": 90,
+    "emoji": "📦",
+    "enunciado": "A papelaria recebeu 6 caixas com 15 cadernos de desenho em cada caixa. Quantos cadernos são?",
+    "fraseFinal": "São 90 cadernos de desenho."
+  },
+  {
+    "id": 27,
+    "nivel": 3,
+    "conta": "24 x 4",
+    "resposta": 96,
+    "emoji": "🥤",
+    "enunciado": "Para a festa, papai comprou 4 fardos com 24 garrafas de água em cada um. Quantas garrafas há?",
+    "fraseFinal": "Há 96 garrafas de água."
+  },
+  {
+    "id": 28,
+    "nivel": 3,
+    "conta": "35 x 4",
+    "resposta": 140,
+    "emoji": "🧱",
+    "enunciado": "Beto empilhou 4 caixas com 35 peças de montar em cada caixa. Quantas peças ele empilhou?",
+    "fraseFinal": "Beto empilhou 140 peças."
+  },
+  {
+    "id": 29,
+    "nivel": 3,
+    "conta": "45 x 4",
+    "resposta": 180,
+    "emoji": "⏱️",
+    "enunciado": "Cada partida de futebol dura 45 minutos. Quantos minutos duram 4 tempos inteiros?",
+    "fraseFinal": "4 tempos inteiros duram 180 minutos."
+  },
+  {
+    "id": 30,
+    "nivel": 3,
+    "conta": "60 x 5",
+    "resposta": 300,
+    "emoji": "🚌",
+    "enunciado": "A escola contratou 5 ônibus com 60 lugares em cada ônibus. Quantos lugares há no total?",
+    "fraseFinal": "Há 300 lugares no total."
+  },
+  {
+    "id": 31,
+    "nivel": 3,
+    "conta": "75 x 4",
+    "resposta": 300,
+    "emoji": "📚",
+    "enunciado": "Cada caixa da doação guarda 75 livros infantis. Quantos livros há em 4 caixas iguais?",
+    "fraseFinal": "Há 300 livros infantis."
+  },
+  {
+    "id": 32,
+    "nivel": 3,
+    "conta": "120 x 3",
+    "resposta": 360,
+    "emoji": "🎟️",
+    "enunciado": "O cinema vendeu 120 ingressos por sessão em 3 sessões seguidas. Quantos ingressos vendeu?",
+    "fraseFinal": "O cinema vendeu 360 ingressos."
+  },
+  {
+    "id": 33,
+    "nivel": 3,
+    "conta": "150 x 4",
+    "resposta": 600,
+    "emoji": "📄",
+    "enunciado": "A secretaria usou 4 pacotes com 150 folhas coloridas em cada um. Quantas folhas usou?",
+    "fraseFinal": "A secretaria usou 600 folhas coloridas."
+  },
+  {
+    "id": 34,
+    "nivel": 3,
+    "conta": "250 x 4",
+    "resposta": 1000,
+    "emoji": "🧃",
+    "enunciado": "Cada caixinha tem 250 mililitros de suco. Quantos mililitros há em 4 caixinhas iguais?",
+    "fraseFinal": "Há 1000 mililitros de suco."
+  },
+  {
+    "id": 35,
+    "nivel": 3,
+    "conta": "180 + 240",
+    "resposta": 420,
+    "emoji": "🌻",
+    "enunciado": "No viveiro havia 180 mudas de girassol e chegaram mais 240 mudas. Quantas mudas há agora?",
+    "fraseFinal": "Há 420 mudas de girassol agora."
+  },
+  {
+    "id": 36,
+    "nivel": 3,
+    "conta": "370 + 280",
+    "resposta": 650,
+    "emoji": "🧱",
+    "enunciado": "O pedreiro assentou 370 tijolos pela manhã e 280 à tarde. Quantos tijolos assentou no dia?",
+    "fraseFinal": "O pedreiro assentou 650 tijolos no dia."
+  },
+  {
+    "id": 37,
+    "nivel": 3,
+    "conta": "490 + 360",
+    "resposta": 850,
+    "emoji": "🌽",
+    "enunciado": "Na colheita, o sítio juntou 490 espigas de milho no sábado e 360 no domingo. Quantas foram?",
+    "fraseFinal": "Foram 850 espigas de milho."
+  },
+  {
+    "id": 38,
+    "nivel": 3,
+    "enunciado": "A professora levou 6 caixas com 8 lápis cada e ainda tinha 12 lápis soltos. Quantos lápis são?",
+    "opcoes": [
+      "54 lápis",
+      "60 lápis",
+      "68 lápis"
+    ],
+    "correta": 1,
+    "explicacao": "6 x 8 = 48 lápis nas caixas. Somando os 12 lápis soltos, temos 60 lápis.",
+    "bncc": "EF03MA03",
+    "emoji": "✏️",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ]
+  },
+  {
+    "id": 39,
+    "nivel": 3,
+    "enunciado": "Beto colou 7 fileiras com 9 figurinhas e deu 8 repetidas ao amigo. Com quantas ficou?",
+    "opcoes": [
+      "55 figurinhas",
+      "63 figurinhas",
+      "71 figurinhas"
+    ],
+    "correta": 0,
+    "explicacao": "7 x 9 = 63 figurinhas. Tirando 8 figurinhas repetidas, sobraram 55. Resposta: 55 figurinhas.",
+    "bncc": "EF03MA03",
+    "emoji": "🃏",
+    "tiposErradas": [
+      "trocou_ideia",
+      "trocou_por_soma"
+    ]
+  },
+  {
+    "id": 40,
+    "nivel": 3,
+    "enunciado": "Vovó assou 8 formas com 6 pãezinhos cada. Para chegar a 60 pãezinhos, quantos ainda faltam?",
+    "opcoes": [
+      "8 pãezinhos",
+      "12 pãezinhos",
+      "18 pãezinhos"
+    ],
+    "correta": 1,
+    "explicacao": "8 x 6 = 48 pãezinhos assados. De 48 para 60 faltam 12 pãezinhos.",
+    "bncc": "EF03MA03",
+    "emoji": "🥖",
+    "tiposErradas": [
+      "perto",
+      "um_grupo_a_menos"
+    ]
+  },
+  {
+    "id": 41,
+    "nivel": 3,
+    "enunciado": "Na sala há 5 fileiras com 7 carteiras e mais 4 carteiras perto da porta. Quantas carteiras há?",
+    "opcoes": [
+      "35 carteiras",
+      "39 carteiras",
+      "42 carteiras"
+    ],
+    "correta": 1,
+    "explicacao": "5 x 7 = 35 carteiras nas fileiras. Somando 4 perto da porta, há 39 carteiras.",
+    "bncc": "EF03MA03",
+    "emoji": "🪑",
+    "tiposErradas": [
+      "trocou_ideia",
+      "um_grupo_a_mais"
+    ]
+  },
+  {
+    "id": 42,
+    "nivel": 3,
+    "enunciado": "Qual conta tem o MAIOR resultado: 8 x 9, 7 x 10 ou 9 x 9?",
+    "opcoes": [
+      "8 x 9",
+      "7 x 10",
+      "9 x 9"
+    ],
+    "correta": 2,
+    "explicacao": "8 x 9 = 72, 7 x 10 = 70 e 9 x 9 = 81. O maior resultado é 9 x 9.",
+    "bncc": "EF03MA03",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "perto",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 43,
+    "nivel": 3,
+    "enunciado": "Lia comprou 4 pacotes com 9 balas e 3 pacotes com 8 balas. Quantas balas ela comprou?",
+    "opcoes": [
+      "52 balas",
+      "60 balas",
+      "64 balas"
+    ],
+    "correta": 1,
+    "explicacao": "4 x 9 = 36 balas e 3 x 8 = 24 balas. Somando 36 + 24, ela comprou 60 balas.",
+    "bncc": "EF03MA03",
+    "emoji": "🍬",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ]
+  },
+  {
+    "id": 44,
+    "nivel": 3,
+    "enunciado": "Para completar um álbum de 100 cromos, Rafa já colou 9 pacotes com 8 cromos cada. Quantos faltam?",
+    "opcoes": [
+      "18 cromos",
+      "28 cromos",
+      "34 cromos"
+    ],
+    "correta": 1,
+    "explicacao": "9 x 8 = 72 cromos colados. De 72 para 100 faltam 28 cromos.",
+    "bncc": "EF03MA03",
+    "emoji": "📒",
+    "tiposErradas": [
+      "dez_a_menos",
+      "perto"
+    ]
+  },
+  {
+    "id": 45,
+    "nivel": 3,
+    "enunciado": "Um jardineiro plantou 6 canteiros com 8 mudas e 5 canteiros com 6 mudas. Quantas mudas plantou?",
+    "opcoes": [
+      "72 mudas",
+      "78 mudas",
+      "88 mudas"
+    ],
+    "correta": 1,
+    "explicacao": "6 x 8 = 48 mudas e 5 x 6 = 30 mudas. Juntando 48 + 30, ele plantou 78 mudas.",
+    "bncc": "EF03MA03",
+    "emoji": "🌱",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "dez_a_mais"
+    ]
+  },
+  {
+    "id": 46,
+    "nivel": 3,
+    "enunciado": "Quanto falta para 7 x 8 chegar a 100?",
+    "opcoes": [
+      "34",
+      "44",
+      "48"
+    ],
+    "correta": 1,
+    "explicacao": "7 x 8 é 56. De 56 para 100 faltam 44.",
+    "bncc": "EF03MA03",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "dez_a_menos",
+      "perto"
+    ]
+  },
+  {
+    "id": 47,
+    "nivel": 3,
+    "enunciado": "Na biblioteca há 9 prateleiras com 9 livros cada. Se 11 livros foram emprestados, quantos ficaram?",
+    "opcoes": [
+      "70 livros",
+      "81 livros",
+      "92 livros"
+    ],
+    "correta": 0,
+    "explicacao": "9 x 9 = 81 livros. Tirando 11 livros emprestados, ficaram 70 livros.",
+    "bncc": "EF03MA03",
+    "emoji": "📚",
+    "tiposErradas": [
+      "trocou_ideia",
+      "trocou_por_soma"
+    ]
+  },
+  {
+    "id": 48,
+    "nivel": 3,
+    "enunciado": "Cada caixa guarda 50 blocos. Quantas caixas são necessárias para guardar 450 blocos?",
+    "opcoes": [
+      "8 caixas",
+      "9 caixas",
+      "12 caixas"
+    ],
+    "correta": 1,
+    "explicacao": "9 vezes 50 é igual a 450 blocos. Resposta: 9 caixas.",
+    "bncc": "EF03MA03",
+    "emoji": "📦",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ]
+  },
+  {
+    "id": 49,
+    "nivel": 3,
+    "enunciado": "Tio Leo caminhou 250 metros de manhã e o dobro disso à tarde. Quantos metros caminhou ao todo?",
+    "opcoes": [
+      "500 metros",
+      "750 metros",
+      "900 metros"
+    ],
+    "correta": 1,
+    "explicacao": "O dobro de 250 é 500 metros. Somando 250 + 500, ele caminhou 750 metros.",
+    "bncc": "EF03MA03",
+    "emoji": "👟",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  },
+  {
+    "id": 50,
+    "nivel": 3,
+    "enunciado": "Qual par de contas tem a soma dos resultados igual a 100?",
+    "opcoes": [
+      "6 x 8 e 4 x 13",
+      "7 x 7 e 6 x 8",
+      "8 x 8 e 5 x 6"
+    ],
+    "correta": 0,
+    "explicacao": "6 x 8 = 48 e 4 x 13 = 52. Somando 48 + 52, obtemos 100. Resposta: 6 x 8 e 4 x 13.",
+    "bncc": "EF03MA03",
+    "emoji": "🎯",
+    "tiposErradas": [
+      "perto",
+      "um_grupo_a_menos"
+    ]
+  }
+]

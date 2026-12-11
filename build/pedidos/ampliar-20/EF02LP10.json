@@ -1,0 +1,658 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual palavra tem o mesmo sentido de 'brilhante'?",
+    "opcoes": [
+      "apagado",
+      "reluzente",
+      "escuro"
+    ],
+    "correta": 1,
+    "explicacao": "Brilhante e reluzente são sinônimos (têm o mesmo sentido).",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "enunciado": "Na frase 'O cachorrinho é muito esperto.', qual palavra substitui 'esperto' sem mudar o sentido?",
+    "opcoes": [
+      "sabido",
+      "lento",
+      "preguiçoso"
+    ],
+    "correta": 0,
+    "explicacao": "Esperto e sabido têm significados semelhantes.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual é o contrário de 'barulhento'?",
+    "opcoes": [
+      "agitado",
+      "silencioso",
+      "falante"
+    ],
+    "correta": 1,
+    "explicacao": "Quem não faz barulho é silencioso, o contrário de barulhento.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual palavra significa o mesmo que 'fragância' ou 'cheiro bom'?",
+    "opcoes": [
+      "fumaça",
+      "poeira",
+      "perfume"
+    ],
+    "correta": 2,
+    "explicacao": "Perfume tem o mesmo sentido de cheiro bom.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "enunciado": "Qual é o contrário de 'vazio'?",
+    "opcoes": [
+      "lotado",
+      "oco",
+      "limpo"
+    ],
+    "correta": 0,
+    "explicacao": "O contrário de vazio é cheio ou lotado.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 7,
+    "enunciado": "Na frase 'A princesa morava num castelo enorme.', qual palavra significa o mesmo que 'enorme'?",
+    "opcoes": [
+      "minúsculo",
+      "imenso",
+      "estreito"
+    ],
+    "correta": 1,
+    "explicacao": "Enorme e imenso são sinônimos.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual é o contrário de 'corajoso'?",
+    "opcoes": [
+      "valente",
+      "forte",
+      "medroso"
+    ],
+    "correta": 2,
+    "explicacao": "O contrário de corajoso é medroso.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 9,
+    "enunciado": "Qual palavra tem o mesmo sentido de 'encontrar'?",
+    "opcoes": [
+      "achar",
+      "perder",
+      "esconder"
+    ],
+    "correta": 0,
+    "explicacao": "Encontrar e achar têm o mesmo significado.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual é o contrário de 'áspero'?",
+    "opcoes": [
+      "duro",
+      "liso",
+      "grosso"
+    ],
+    "correta": 1,
+    "explicacao": "O contrário de áspero é liso ou macio.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 11,
+    "enunciado": "Na frase 'O menino ficou contente com o presente.', qual palavra tem o mesmo sentido de 'contente'?",
+    "opcoes": [
+      "triste",
+      "zangado",
+      "satisfeito"
+    ],
+    "correta": 2,
+    "explicacao": "Contente e satisfeito expressam alegria.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 12,
+    "enunciado": "Qual é o contrário de 'antigo'?",
+    "opcoes": [
+      "moderno",
+      "velho",
+      "usado"
+    ],
+    "correta": 0,
+    "explicacao": "O contrário de antigo é moderno ou novo.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual palavra significa o mesmo que 'auxiliar'?",
+    "opcoes": [
+      "atrapalhar",
+      "ajudar",
+      "impedir"
+    ],
+    "correta": 1,
+    "explicacao": "Auxiliar e ajudar são sinônimos.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 14,
+    "enunciado": "Qual é o contrário de 'pesado'?",
+    "opcoes": [
+      "grande",
+      "cheio",
+      "leve"
+    ],
+    "correta": 2,
+    "explicacao": "O contrário de pesado é leve.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 15,
+    "enunciado": "Na frase 'A tartaruga caminhava lentamente.', qual palavra significa o mesmo que 'lentamente'?",
+    "opcoes": [
+      "devagar",
+      "depressa",
+      "correndo"
+    ],
+    "correta": 0,
+    "explicacao": "Lentamente e devagar têm o mesmo sentido.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 17,
+    "enunciado": "Qual palavra tem o mesmo sentido de 'distante'?",
+    "opcoes": [
+      "perto",
+      "vizinho",
+      "longe"
+    ],
+    "correta": 2,
+    "explicacao": "Distante e longe são sinônimos.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 18,
+    "enunciado": "Qual é o contrário de 'estreito'?",
+    "opcoes": [
+      "largo",
+      "curto",
+      "fino"
+    ],
+    "correta": 0,
+    "explicacao": "O contrário de estreito é largo.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 19,
+    "enunciado": "Na frase 'O bolo ficou muito saboroso.', qual palavra pode substituir 'saboroso'?",
+    "opcoes": [
+      "salgado",
+      "delicioso",
+      "queimado"
+    ],
+    "correta": 1,
+    "explicacao": "Saboroso e delicioso têm o mesmo sentido.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 20,
+    "enunciado": "Qual é o contrário de 'acordado'?",
+    "opcoes": [
+      "desperto",
+      "atento",
+      "adormecido"
+    ],
+    "correta": 2,
+    "explicacao": "O contrário de acordado é adormecido (dormindo).",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual palavra significa o mesmo que 'iniciar'?",
+    "opcoes": [
+      "começar",
+      "terminar",
+      "parar"
+    ],
+    "correta": 0,
+    "explicacao": "Iniciar e começar são sinônimos.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 26,
+    "enunciado": "Na frase 'A água do riacho era cristalina.', qual palavra tem o mesmo sentido de 'cristalina'?",
+    "opcoes": [
+      "barrenta",
+      "escura",
+      "transparente"
+    ],
+    "correta": 2,
+    "explicacao": "Cristalina e transparente significam que dá para ver através da água.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "enunciado": "Qual é o contrário (antônimo) de 'economizar'?",
+    "opcoes": [
+      "desperdiçar",
+      "guardar",
+      "poupar"
+    ],
+    "correta": 0,
+    "explicacao": "Quem não economiza acaba gastando ou desperdiçando.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "enunciado": "Na frase 'O ciclista era muito cauteloso na descida.', qual palavra significa o mesmo que 'cauteloso'?",
+    "opcoes": [
+      "apressado",
+      "cuidadoso",
+      "distraído"
+    ],
+    "correta": 1,
+    "explicacao": "Cauteloso e cuidadoso são sinônimos.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "enunciado": "Qual é o contrário de 'aparecer' na frase 'O sol vai aparecer atrás das nuvens.'?",
+    "opcoes": [
+      "surgir",
+      "brilhar",
+      "desaparecer"
+    ],
+    "correta": 2,
+    "explicacao": "O antônimo de aparecer é desaparecer.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "enunciado": "Na frase 'O astronauta observou o planeta distante.', qual palavra substitui 'observou' sem mudar o sentido?",
+    "opcoes": [
+      "avistou",
+      "esqueceu",
+      "desenhou"
+    ],
+    "correta": 0,
+    "explicacao": "Observar e avistar ou olhar têm sentido semelhante.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "enunciado": "Qual é o contrário de 'aceitar' um convite?",
+    "opcoes": [
+      "receber",
+      "recusar",
+      "aprovar"
+    ],
+    "correta": 1,
+    "explicacao": "O contrário de aceitar é recusar.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "enunciado": "Na frase 'A vizinhança era muito tranquila.', qual palavra tem o mesmo sentido de 'tranquila'?",
+    "opcoes": [
+      "agitada",
+      "barulhenta",
+      "sossegada"
+    ],
+    "correta": 2,
+    "explicacao": "Tranquila e sossegada são sinônimos.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 34,
+    "enunciado": "Na frase 'O bombeiro foi ágil no resgate.', qual palavra significa o mesmo que 'ágil'?",
+    "opcoes": [
+      "devagar",
+      "veloz",
+      "cansado"
+    ],
+    "correta": 1,
+    "explicacao": "Ágil e veloz ou rápido são sinônimos.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 35,
+    "enunciado": "Qual é o contrário de 'amarrar' os cadarços?",
+    "opcoes": [
+      "prender",
+      "atar",
+      "desamarrar"
+    ],
+    "correta": 2,
+    "explicacao": "O prefixo 'des-' forma o contrário: desamarrar.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "enunciado": "Na frase 'O quarto estava todo organizado.', qual palavra substitui 'organizado' sem mudar o sentido?",
+    "opcoes": [
+      "arrumado",
+      "bagunçado",
+      "sujo"
+    ],
+    "correta": 0,
+    "explicacao": "Organizado e arrumado são sinônimos.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "enunciado": "Na frase 'A professora elogiou o trabalho.', qual palavra significa o mesmo que 'elogiou'?",
+    "opcoes": [
+      "reclamou",
+      "corrigiu",
+      "aplaudiu"
+    ],
+    "correta": 2,
+    "explicacao": "Elogiar e aplaudir têm sentido positivo semelhante.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "enunciado": "Qual é o contrário de 'juntar' os brinquedos?",
+    "opcoes": [
+      "espalhar",
+      "reunir",
+      "agrupar"
+    ],
+    "correta": 0,
+    "explicacao": "O contrário de juntar é separar ou espalhar.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "enunciado": "Na frase 'O caminho pela floresta era extenso.', qual palavra significa o mesmo que 'extenso'?",
+    "opcoes": [
+      "curto",
+      "comprido",
+      "pequeno"
+    ],
+    "correta": 1,
+    "explicacao": "Extenso e comprido são sinônimos.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 41,
+    "enunciado": "Qual é o contrário de 'lembrar' o nome do amigo?",
+    "opcoes": [
+      "recordar",
+      "decorar",
+      "esquecer"
+    ],
+    "correta": 2,
+    "explicacao": "O antônimo de lembrar é esquecer.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "enunciado": "Na frase 'O artista construiu uma escultura linda.', qual palavra substitui 'construiu'?",
+    "opcoes": [
+      "ergueu",
+      "quebrou",
+      "derrubou"
+    ],
+    "correta": 0,
+    "explicacao": "Construir e erguer têm o mesmo sentido.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 43,
+    "enunciado": "Qual é o contrário de 'entrada' no teatro?",
+    "opcoes": [
+      "portão",
+      "saída",
+      "chegada"
+    ],
+    "correta": 1,
+    "explicacao": "O antônimo de entrada é saída.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "enunciado": "Na frase 'O cachorro parecia assustado com o trovão.', qual palavra significa o mesmo que 'assustado'?",
+    "opcoes": [
+      "calmo",
+      "valente",
+      "amedrontado"
+    ],
+    "correta": 2,
+    "explicacao": "Assustado e amedrontado são sinônimos.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 45,
+    "enunciado": "Qual é o contrário de 'ligar' a televisão?",
+    "opcoes": [
+      "desligar",
+      "conectar",
+      "acender"
+    ],
+    "correta": 0,
+    "explicacao": "O contrário de ligar é desligar.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 46,
+    "enunciado": "Na frase 'A menina dividiu o lanche com a colega.', qual palavra significa o mesmo que 'dividiu'?",
+    "opcoes": [
+      "guardou",
+      "repartiu",
+      "escondeu"
+    ],
+    "correta": 1,
+    "explicacao": "Dividir e repartir são sinônimos.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 47,
+    "enunciado": "Qual é o contrário de 'raso' na piscina?",
+    "opcoes": [
+      "baixo",
+      "plano",
+      "fundo"
+    ],
+    "correta": 2,
+    "explicacao": "O contrário de raso é fundo.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 48,
+    "enunciado": "Na frase 'O palhaço era muito engraçado.', qual palavra substitui 'engraçado' sem mudar o sentido?",
+    "opcoes": [
+      "divertido",
+      "sério",
+      "triste"
+    ],
+    "correta": 0,
+    "explicacao": "Engraçado e divertido são sinônimos.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "enunciado": "Qual é o contrário de 'vencer' o campeonato?",
+    "opcoes": [
+      "ganhar",
+      "perder",
+      "triunfar"
+    ],
+    "correta": 1,
+    "explicacao": "O contrário de vencer é perder.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  }
+]

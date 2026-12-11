@@ -1,0 +1,770 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Quantas sílabas tem a palavra 'chocalho' e como ela se classifica?",
+    "opcoes": [
+      "4 sílabas, polissílaba",
+      "3 sílabas, trissílaba",
+      "2 sílabas, dissílaba"
+    ],
+    "correta": 1,
+    "explicacao": "Chocalho tem 3 sílabas (cho-ca-lho), por isso é trissílaba.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 2,
+    "enunciado": "Qual destas palavras com encontro de consoantes é dissílaba?",
+    "opcoes": [
+      "bicicleta",
+      "estrela",
+      "prato"
+    ],
+    "correta": 2,
+    "explicacao": "Prato tem 2 sílabas (pra-to), então é dissílaba.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "enunciado": "Na frase 'O grilo cantou perto da planta.', qual palavra é monossílaba?",
+    "opcoes": [
+      "grilo",
+      "da",
+      "perto"
+    ],
+    "correta": 1,
+    "explicacao": "A palavra 'da' tem apenas 1 sílaba, por isso é monossílaba.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 4,
+    "enunciado": "Como se separa corretamente a palavra 'sobrinho' e quantas sílabas ela tem?",
+    "opcoes": [
+      "so-bri-nho (3 sílabas)",
+      "sob-ri-nho (3 sílabas)",
+      "so-bri-n-ho (4 sílabas)"
+    ],
+    "correta": 0,
+    "explicacao": "O encontro BR e o dígrafo NH não se separam: so-bri-nho, com 3 sílabas.",
+    "tiposErradas": [
+      "junta-separa",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual palavra abaixo tem 3 sílabas (trissílaba) e possui o dígrafo CH?",
+    "opcoes": [
+      "chuva",
+      "chaminezinha",
+      "chinelo"
+    ],
+    "correta": 2,
+    "explicacao": "Chinelo tem 3 sílabas (chi-ne-lo), por isso é trissílaba.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "enunciado": "Complete a frase com uma palavra trissílaba: 'A criança guardou o brinquedo no ___.'",
+    "opcoes": [
+      "baú",
+      "armário",
+      "bolso"
+    ],
+    "correta": 1,
+    "explicacao": "Armário tem 3 sílabas (ar-má-rio), por isso é trissílaba.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual destas palavras com LH é dissílaba?",
+    "opcoes": [
+      "ovelha",
+      "milho",
+      "abelhinha"
+    ],
+    "correta": 1,
+    "explicacao": "Milho tem 2 sílabas (mi-lho), então é dissílaba.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "enunciado": "Na frase 'Clara trouxe flores brancas.', qual palavra é trissílaba?",
+    "opcoes": [
+      "flores",
+      "nenhuma delas",
+      "brancas"
+    ],
+    "correta": 1,
+    "explicacao": "Todas têm 2 sílabas: Cla-ra, trou-xe, flo-res e bran-cas.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 9,
+    "enunciado": "Como se classifica a palavra 'travesseiro', que tem 4 sílabas?",
+    "opcoes": [
+      "polissílaba",
+      "trissílaba",
+      "dissílaba"
+    ],
+    "correta": 0,
+    "explicacao": "Travesseiro tem 4 sílabas (tra-ves-sei-ro), por isso é polissílaba.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 11,
+    "enunciado": "Qual é a separação de sílabas certa da palavra 'espelho'?",
+    "opcoes": [
+      "e-spel-ho",
+      "es-pe-lho",
+      "es-pel-ho"
+    ],
+    "correta": 1,
+    "explicacao": "O dígrafo LH fica junto na última sílaba: es-pe-lho.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 12,
+    "enunciado": "Quantas sílabas tem a palavra 'trem' e qual é a sua classificação?",
+    "opcoes": [
+      "1 sílaba, monossílaba",
+      "2 sílabas, dissílaba",
+      "3 sílabas, trissílaba"
+    ],
+    "correta": 0,
+    "explicacao": "Trem é falada de uma só vez, tendo 1 sílaba (monossílaba).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "enunciado": "Complete a frase com uma palavra polissílaba: 'O ___ do circo fez mágica.'",
+    "opcoes": [
+      "palhaço",
+      "ilusionista",
+      "mágico"
+    ],
+    "correta": 1,
+    "explicacao": "Ilusionista tem 5 sílabas (i-lu-si-o-nis-ta), sendo polissílaba.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 14,
+    "enunciado": "Qual palavra tem a mesma quantidade de sílabas que 'broche'?",
+    "opcoes": [
+      "criança",
+      "pluma",
+      "bicicleta"
+    ],
+    "correta": 1,
+    "explicacao": "Broche (bro-che) e pluma (plu-ma) têm 2 sílabas cada.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 15,
+    "enunciado": "Na frase 'O cachorro latiu no quintal.', qual palavra é trissílaba?",
+    "opcoes": [
+      "latiu",
+      "cachorro",
+      "quintal"
+    ],
+    "correta": 1,
+    "explicacao": "Cachorro tem 3 sílabas (ca-chor-ro); latiu e quintal têm 2.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 16,
+    "enunciado": "Leia: 'A professora organizou a biblioteca da escola.' Qual palavra da frase é polissílaba?",
+    "opcoes": [
+      "biblioteca",
+      "escola",
+      "turma"
+    ],
+    "correta": 0,
+    "explicacao": "Biblioteca tem 5 sílabas (bi-bli-o-te-ca), por isso é polissílaba.",
+    "tiposErradas": [
+      "conta-errada",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 17,
+    "enunciado": "Quantas sílabas tem a palavra 'rinoceronte' e como ela se classifica?",
+    "opcoes": [
+      "5 sílabas, polissílaba",
+      "4 sílabas, polissílaba",
+      "3 sílabas, trissílaba"
+    ],
+    "correta": 0,
+    "explicacao": "Rinoceronte tem 5 sílabas (ri-no-ce-ron-te), portanto é polissílaba.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 18,
+    "enunciado": "Leia: 'O astronauta viajou até a lua.' Qual palavra da frase tem 4 sílabas?",
+    "opcoes": [
+      "viajou",
+      "astronauta",
+      "lua"
+    ],
+    "correta": 1,
+    "explicacao": "Astronauta tem 4 sílabas (as-tro-nau-ta); viajou tem 3 e lua tem 2.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 19,
+    "enunciado": "Como se separa corretamente a palavra 'passarela' e qual é a sua classificação?",
+    "opcoes": [
+      "pa-ssa-re-la (polissílaba)",
+      "pas-sa-re-la (trissílaba)",
+      "pas-sa-re-la (polissílaba)"
+    ],
+    "correta": 2,
+    "explicacao": "Os dois S se separam: pas-sa-re-la, com 4 sílabas (polissílaba).",
+    "tiposErradas": [
+      "junta-separa",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 20,
+    "enunciado": "Complete a frase com uma palavra polissílaba escrita corretamente: 'O ___ apagou o incêndio.'",
+    "opcoes": [
+      "bombeiro",
+      "eletricista",
+      "eletrisista"
+    ],
+    "correta": 1,
+    "explicacao": "Eletricista tem 5 sílabas (e-le-tri-cis-ta) e se escreve com C.",
+    "tiposErradas": [
+      "conta-errada",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 21,
+    "enunciado": "Leia: 'Os passarinhos cantam alegremente na manhã ensolarada.' Quantas palavras polissílabas há na frase?",
+    "opcoes": [
+      "2 palavras",
+      "4 palavras",
+      "3 palavras"
+    ],
+    "correta": 2,
+    "explicacao": "São 3 polissílabas: 'passarinhos' (4), 'alegremente' (5) e 'ensolarada' (5).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 22,
+    "enunciado": "Qual palavra abaixo é trissílaba e está escrita do jeito certo?",
+    "opcoes": [
+      "vassoura",
+      "vasoura",
+      "vassourinha"
+    ],
+    "correta": 0,
+    "explicacao": "Vassoura tem 3 sílabas (vas-sou-ra) e se escreve com SS.",
+    "tiposErradas": [
+      "falta-letra",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 23,
+    "enunciado": "Leia: 'O crocodilo descansava perto da cachoeira.' Como se separa 'cachoeira'?",
+    "opcoes": [
+      "ca-cho-ei-ra",
+      "ca-choei-ra",
+      "cac-ho-ei-ra"
+    ],
+    "correta": 0,
+    "explicacao": "Cachoeira tem 4 sílabas: ca-cho-ei-ra (polissílaba).",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 24,
+    "enunciado": "Qual par apresenta duas palavras polissílabas?",
+    "opcoes": [
+      "tartaruga e crocodilo",
+      "jacaré e serpente",
+      "macaco e girafa"
+    ],
+    "correta": 0,
+    "explicacao": "Tartaruga (tar-ta-ru-ga) e crocodilo (cro-co-di-lo) têm 4 sílabas cada.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 25,
+    "enunciado": "Leia: 'O menino guardou a tesoura sem ponta no estojo.' Qual palavra tem 2 sílabas?",
+    "opcoes": [
+      "tesoura",
+      "estojo",
+      "ponta"
+    ],
+    "correta": 2,
+    "explicacao": "Ponta tem 2 sílabas (pon-ta); tesoura e estojo têm 3.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 26,
+    "enunciado": "Complete a frase com uma palavra trissílaba escrita corretamente: 'O ___ da fazenda relinchou.'",
+    "opcoes": [
+      "passarinho",
+      "cavalo",
+      "cavalinho"
+    ],
+    "correta": 1,
+    "explicacao": "Cavalo tem 3 sílabas (ca-va-lo), enquanto passarinho e cavalinho têm 4.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "enunciado": "Quantas sílabas tem a palavra 'caranguejo' e como ela é classificada?",
+    "opcoes": [
+      "3 sílabas, trissílaba",
+      "5 sílabas, polissílaba",
+      "4 sílabas, polissílaba"
+    ],
+    "correta": 2,
+    "explicacao": "Caranguejo tem 4 sílabas (ca-ran-gue-jo), por isso é polissílaba.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "enunciado": "Leia: 'O farmacêutico entregou o remédio para a vovó.' Qual palavra tem 5 sílabas?",
+    "opcoes": [
+      "entregou",
+      "remédio",
+      "farmacêutico"
+    ],
+    "correta": 2,
+    "explicacao": "Farmacêutico tem 5 sílabas: far-ma-cêu-ti-co.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "enunciado": "Qual palavra abaixo é polissílaba e está escrita corretamente?",
+    "opcoes": [
+      "escoregador",
+      "escorregador",
+      "escorrega"
+    ],
+    "correta": 1,
+    "explicacao": "Escorregador se escreve com RR e tem 5 sílabas: es-cor-re-ga-dor.",
+    "tiposErradas": [
+      "falta-letra",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "enunciado": "Leia: 'O semáforo ficou verde para os carros passarem.' Quantas sílabas tem 'semáforo'?",
+    "opcoes": [
+      "4 sílabas",
+      "3 sílabas",
+      "5 sílabas"
+    ],
+    "correta": 0,
+    "explicacao": "Semáforo tem 4 sílabas (se-má-fo-ro), sendo polissílaba.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "enunciado": "Como se separa corretamente a palavra 'brincadeira'?",
+    "opcoes": [
+      "brin-ca-de-i-ra",
+      "bri-nca-dei-ra",
+      "brin-ca-dei-ra"
+    ],
+    "correta": 2,
+    "explicacao": "O ditongo EI fica na mesma sílaba: brin-ca-dei-ra (4 sílabas).",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "enunciado": "Leia: 'Minha tia comprou cenoura e beterraba na feira.' Qual palavra da frase é polissílaba?",
+    "opcoes": [
+      "beterraba",
+      "cenoura",
+      "feira"
+    ],
+    "correta": 0,
+    "explicacao": "Beterraba tem 4 sílabas (be-ter-ra-ba); cenoura tem 3 e feira tem 2.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 33,
+    "enunciado": "Qual palavra tem o mesmo número de sílabas que 'borboleta'?",
+    "opcoes": [
+      "abelha",
+      "formiga",
+      "joaninha"
+    ],
+    "correta": 2,
+    "explicacao": "Borboleta (bor-bo-le-ta) e joaninha (jo-a-ni-nha) têm 4 sílabas cada.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 34,
+    "enunciado": "Complete a frase com uma palavra dissílaba escrita corretamente: 'O ___ nadou no aquário.'",
+    "opcoes": [
+      "peiche",
+      "peixinho",
+      "peixe"
+    ],
+    "correta": 2,
+    "explicacao": "Peixe se escreve com X e tem 2 sílabas: pei-xe (dissílaba).",
+    "tiposErradas": [
+      "troca-letra",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 35,
+    "enunciado": "Leia: 'O carteiro entregou uma encomenda grande.' Qual palavra é trissílaba?",
+    "opcoes": [
+      "encomenda",
+      "carteiro",
+      "grande"
+    ],
+    "correta": 1,
+    "explicacao": "Carteiro tem 3 sílabas (car-tei-ro); encomenda tem 4 e grande tem 2.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "enunciado": "Qual opção mostra uma palavra polissílaba escrita corretamente?",
+    "opcoes": [
+      "travesseiro",
+      "traveseiro",
+      "travesseirinho"
+    ],
+    "correta": 0,
+    "explicacao": "Travesseiro se escreve com SS e tem 4 sílabas: tra-ves-sei-ro.",
+    "tiposErradas": [
+      "falta-letra",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 37,
+    "enunciado": "Leia: 'A televisão da sala estava desligada.' Quantas sílabas tem 'televisão'?",
+    "opcoes": [
+      "3 sílabas",
+      "4 sílabas",
+      "5 sílabas"
+    ],
+    "correta": 1,
+    "explicacao": "Televisão tem 4 sílabas (te-le-vi-são), por isso é polissílaba.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "enunciado": "Como se separa corretamente a palavra 'chocolate'?",
+    "opcoes": [
+      "choc-o-la-te",
+      "cho-co-la-te",
+      "cho-co-lat-e"
+    ],
+    "correta": 1,
+    "explicacao": "Cada consoante inicia uma sílaba: cho-co-la-te (4 sílabas).",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "enunciado": "Leia: 'O jardineiro regou as margaridas do canteiro.' Quais palavras são polissílabas?",
+    "opcoes": [
+      "canteiro e regou",
+      "jardineiro e canteiro",
+      "jardineiro e margaridas"
+    ],
+    "correta": 2,
+    "explicacao": "Jardineiro (jar-di-nei-ro) e margaridas (mar-ga-ri-das) têm 4 sílabas cada.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "enunciado": "Qual palavra abaixo é monossílaba e está escrita corretamente?",
+    "opcoes": [
+      "pês",
+      "nós",
+      "nosso"
+    ],
+    "correta": 1,
+    "explicacao": "Nós tem 1 sílaba e leva acento agudo: monossílaba.",
+    "tiposErradas": [
+      "sobra-letra",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 41,
+    "enunciado": "Complete a frase com uma palavra trissílaba: 'Vovó fez um suco de ___ gelado.'",
+    "opcoes": [
+      "goiaba",
+      "acerola",
+      "limão"
+    ],
+    "correta": 0,
+    "explicacao": "Goiaba tem 3 sílabas (goi-a-ba); limão tem 2 e acerola tem 4.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "enunciado": "Leia: 'O ventilador refrescou toda a sala.' Quantas sílabas tem 'ventilador'?",
+    "opcoes": [
+      "3 sílabas",
+      "5 sílabas",
+      "4 sílabas"
+    ],
+    "correta": 2,
+    "explicacao": "Ventilador tem 4 sílabas (ven-ti-la-dor), sendo polissílaba.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "enunciado": "Leia: 'O motorista dirigiu com muito cuidado.' Qual palavra da frase tem 4 sílabas?",
+    "opcoes": [
+      "dirigiu",
+      "cuidado",
+      "motorista"
+    ],
+    "correta": 2,
+    "explicacao": "Motorista tem 4 sílabas (mo-to-ris-ta); dirigiu e cuidado têm 3.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 45,
+    "enunciado": "Como se separa corretamente a palavra 'amiguinho'?",
+    "opcoes": [
+      "a-mi-gui-nho",
+      "a-mig-ui-nho",
+      "a-mi-gu-i-nho"
+    ],
+    "correta": 0,
+    "explicacao": "O dígrafo GU antes de I e o NH não se separam: a-mi-gui-nho (4 sílabas).",
+    "tiposErradas": [
+      "junta-separa",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 46,
+    "enunciado": "Complete a frase com uma palavra polissílaba escrita corretamente: 'O ___ da escola é grande.'",
+    "opcoes": [
+      "refeitorio",
+      "pátio",
+      "refeitório"
+    ],
+    "correta": 2,
+    "explicacao": "Refeitório tem 4 sílabas (re-fei-tó-rio) e leva acento agudo no Ó.",
+    "tiposErradas": [
+      "falta-letra",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 47,
+    "enunciado": "Leia: 'A lagartixa subiu rápido pela parede.' Qual palavra tem 4 sílabas?",
+    "opcoes": [
+      "lagartixa",
+      "parede",
+      "rápido"
+    ],
+    "correta": 0,
+    "explicacao": "Lagartixa tem 4 sílabas (la-gar-ti-xa); parede e rápido têm 3.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 48,
+    "enunciado": "Qual palavra abaixo é polissílaba e tem a escrita correta?",
+    "opcoes": [
+      "passarino",
+      "pássaro",
+      "passarinho"
+    ],
+    "correta": 2,
+    "explicacao": "Passarinho se escreve com SS e NH e tem 4 sílabas: pas-sa-ri-nho.",
+    "tiposErradas": [
+      "falta-letra",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "enunciado": "Leia: 'O supermercado fica perto da praça.' Quantas sílabas tem 'supermercado'?",
+    "opcoes": [
+      "5 sílabas",
+      "4 sílabas",
+      "6 sílabas"
+    ],
+    "correta": 0,
+    "explicacao": "Supermercado tem 5 sílabas: su-per-mer-ca-do.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 50,
+    "enunciado": "Qual par apresenta uma palavra monossílaba e uma palavra polissílaba?",
+    "opcoes": [
+      "sol e borboleta",
+      "lua e estrela",
+      "flor e jardim"
+    ],
+    "correta": 0,
+    "explicacao": "Sol tem 1 sílaba (monossílaba) e borboleta tem 4 sílabas (polissílaba).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  }
+]

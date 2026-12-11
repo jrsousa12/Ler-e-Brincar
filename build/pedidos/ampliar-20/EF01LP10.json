@@ -1,0 +1,770 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual palavra vem primeiro na ordem alfabética: 'brinquedo', 'blusa' ou 'braço'?",
+    "opcoes": [
+      "braço",
+      "blusa",
+      "brinquedo"
+    ],
+    "correta": 1,
+    "explicacao": "Todas começam com B, mas BL vem antes de BR no alfabeto.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 2,
+    "enunciado": "Escolha a lista de palavras com dígrafos que está em ordem alfabética:",
+    "opcoes": [
+      "cachorro, abelha, galinha",
+      "galinha, cachorro, abelha",
+      "abelha, cachorro, galinha"
+    ],
+    "correta": 2,
+    "explicacao": "A vem antes de C, que vem antes de G.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "enunciado": "Entre 'chupeta', 'chinelo' e 'chocolate', qual vem primeiro no dicionário?",
+    "opcoes": [
+      "chinelo",
+      "chocolate",
+      "chupeta"
+    ],
+    "correta": 0,
+    "explicacao": "Olhando a terceira letra após CH: I (chinelo) vem antes de O e U.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual lista está organizada na ordem alfabética correta?",
+    "opcoes": [
+      "preto, claro, branco",
+      "branco, claro, preto",
+      "claro, branco, preto"
+    ],
+    "correta": 1,
+    "explicacao": "B (branco) vem antes de C (claro) e P (preto).",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 5,
+    "enunciado": "Entre 'prato', 'prego' e 'primo', qual palavra aparece primeiro no dicionário?",
+    "opcoes": [
+      "prego",
+      "primo",
+      "prato"
+    ],
+    "correta": 2,
+    "explicacao": "Após PR, a vogal A (prato) vem antes de E (prego) e I (primo).",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "enunciado": "Qual palavra vem antes de 'travesseiro' na ordem alfabética?",
+    "opcoes": [
+      "trabalho",
+      "triângulo",
+      "troféu"
+    ],
+    "correta": 0,
+    "explicacao": "TRAB vem antes de TRAV porque B vem antes de V.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "enunciado": "Entre 'ninho', 'nuvem' e 'navio', qual palavra vem primeiro?",
+    "opcoes": [
+      "ninho",
+      "nuvem",
+      "navio"
+    ],
+    "correta": 2,
+    "explicacao": "NA vem antes de NI e NU na ordem alfabética.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 9,
+    "enunciado": "Qual palavra vem por último na ordem alfabética: 'globo', 'grama' ou 'galho'?",
+    "opcoes": [
+      "grama",
+      "globo",
+      "galho"
+    ],
+    "correta": 0,
+    "explicacao": "GA vem antes de GL, que vem antes de GR (grama).",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 10,
+    "enunciado": "Se organizarmos 'planeta', 'placa' e 'pluma' em ordem alfabética, qual vem primeiro?",
+    "opcoes": [
+      "planeta",
+      "placa",
+      "pluma"
+    ],
+    "correta": 1,
+    "explicacao": "PLAC vem antes de PLAN porque C vem antes de N.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 11,
+    "enunciado": "Qual lista de palavras com CH está em ordem alfabética?",
+    "opcoes": [
+      "chuva, chave, cheiro",
+      "cheiro, chuva, chave",
+      "chave, cheiro, chuva"
+    ],
+    "correta": 2,
+    "explicacao": "CHA, CHE e CHU seguem a ordem das vogais A, E, U.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 12,
+    "enunciado": "Entre 'foguete', 'formiga' e 'flauta', qual palavra vem primeiro?",
+    "opcoes": [
+      "flauta",
+      "foguete",
+      "formiga"
+    ],
+    "correta": 0,
+    "explicacao": "FL vem antes de FO no alfabeto, pois L vem antes de O.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual palavra vem antes de 'palhaço' no dicionário?",
+    "opcoes": [
+      "panelinha",
+      "pacote",
+      "passarinho"
+    ],
+    "correta": 1,
+    "explicacao": "PAC vem antes de PAL porque C vem antes de L.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 14,
+    "enunciado": "Escolha a sequência que está em ordem alfabética:",
+    "opcoes": [
+      "estrela, espelho, escada",
+      "espelho, escada, estrela",
+      "escada, espelho, estrela"
+    ],
+    "correta": 2,
+    "explicacao": "ESC vem antes de ESP, que vem antes de EST.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 15,
+    "enunciado": "Entre 'dragão', 'desenho' e 'dinheiro', qual vem primeiro?",
+    "opcoes": [
+      "desenho",
+      "dinheiro",
+      "dragão"
+    ],
+    "correta": 0,
+    "explicacao": "DE vem antes de DI e DR no alfabeto.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 16,
+    "enunciado": "Qual palavra vem primeiro: 'cravo', 'criança' ou 'creme'?",
+    "opcoes": [
+      "creme",
+      "cravo",
+      "criança"
+    ],
+    "correta": 1,
+    "explicacao": "CRA vem antes de CRE e CRI.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 17,
+    "enunciado": "Qual lista de comida está em ordem alfabética?",
+    "opcoes": [
+      "chocolate, bolacha, farinha",
+      "farinha, chocolate, bolacha",
+      "bolacha, chocolate, farinha"
+    ],
+    "correta": 2,
+    "explicacao": "B (bolacha), C (chocolate) e F (farinha) estão na ordem certa.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 18,
+    "enunciado": "Entre 'caminhão', 'cachorro' e 'caderno', qual palavra vem primeiro?",
+    "opcoes": [
+      "cachorro",
+      "caderno",
+      "caminhão"
+    ],
+    "correta": 0,
+    "explicacao": "CAC vem antes de CAD e CAM.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual palavra vem depois de 'borboleta' na ordem alfabética?",
+    "opcoes": [
+      "banheiro",
+      "bota",
+      "bicicleta"
+    ],
+    "correta": 1,
+    "explicacao": "BO vem depois de BA e BI; BOT vem depois de BOR.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 20,
+    "enunciado": "Escolha a lista em ordem alfabética:",
+    "opcoes": [
+      "tigre, tesoura, tartaruga",
+      "tesoura, tartaruga, tigre",
+      "tartaruga, tesoura, tigre"
+    ],
+    "correta": 2,
+    "explicacao": "TA, TE e TI seguem a ordem das vogais.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 21,
+    "enunciado": "Entre 'palmeira', 'passarinho' e 'patinete', qual vem primeiro?",
+    "opcoes": [
+      "palmeira",
+      "passarinho",
+      "patinete"
+    ],
+    "correta": 0,
+    "explicacao": "PAL vem antes de PAS e PAT.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 22,
+    "enunciado": "Qual palavra vem primeiro na chamada: 'Clarice', 'Camila' ou 'Cecília'?",
+    "opcoes": [
+      "Cecília",
+      "Camila",
+      "Clarice"
+    ],
+    "correta": 1,
+    "explicacao": "CA vem antes de CE e CL.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 23,
+    "enunciado": "Entre 'garrafa', 'galinha' e 'gaveta', qual palavra vem primeiro?",
+    "opcoes": [
+      "garrafa",
+      "gaveta",
+      "galinha"
+    ],
+    "correta": 2,
+    "explicacao": "GAL vem antes de GAR e GAV.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 24,
+    "enunciado": "Qual lista de bichos está em ordem alfabética?",
+    "opcoes": [
+      "abelha, formiga, joaninha",
+      "joaninha, formiga, abelha",
+      "formiga, abelha, joaninha"
+    ],
+    "correta": 0,
+    "explicacao": "A, F e J estão na sequência do alfabeto.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 25,
+    "enunciado": "Entre 'montanha', 'mochila' e 'morango', qual palavra vem primeiro?",
+    "opcoes": [
+      "montanha",
+      "mochila",
+      "morango"
+    ],
+    "correta": 1,
+    "explicacao": "MOC vem antes de MON e MOR.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 26,
+    "enunciado": "Na frase 'A professora corrigiu os cadernos.', qual palavra vem primeiro na ordem alfabética?",
+    "opcoes": [
+      "cadernos",
+      "corrigiu",
+      "A"
+    ],
+    "correta": 2,
+    "explicacao": "A letra A é a primeira letra do alfabeto, vindo antes de todas.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "enunciado": "Na frase 'O bombeiro salvou o cachorrinho.', qual palavra vem por último na ordem alfabética?",
+    "opcoes": [
+      "salvou",
+      "bombeiro",
+      "cachorrinho"
+    ],
+    "correta": 0,
+    "explicacao": "S (salvou) vem depois de B, C e O no alfabeto.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "enunciado": "Qual lista com palavras parecidas está em ordem alfabética?",
+    "opcoes": [
+      "casamento, calçada, camiseta",
+      "calçada, camiseta, casamento",
+      "camiseta, casamento, calçada"
+    ],
+    "correta": 1,
+    "explicacao": "CAL, CAM e CAS seguem a ordem L, M, S.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "enunciado": "Na frase 'Os ciclistas pedalaram rápido.', qual palavra vem primeiro no dicionário?",
+    "opcoes": [
+      "pedalaram",
+      "rápido",
+      "ciclistas"
+    ],
+    "correta": 2,
+    "explicacao": "C (ciclistas) vem antes de O, P e R.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "enunciado": "Entre 'ampulheta', 'ambulância' e 'amizade', qual palavra vem primeiro?",
+    "opcoes": [
+      "ambulância",
+      "amizade",
+      "ampulheta"
+    ],
+    "correta": 0,
+    "explicacao": "AMB vem antes de AMI e AMP.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "enunciado": "Na frase 'Minha irmã comprou melancia.', qual palavra vem primeiro na ordem alfabética?",
+    "opcoes": [
+      "irmã",
+      "comprou",
+      "melancia"
+    ],
+    "correta": 1,
+    "explicacao": "C (comprou) vem antes de I e M.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "enunciado": "Qual destas listas está na ordem alfabética correta?",
+    "opcoes": [
+      "escova, enxada, espelho",
+      "espelho, escova, enxada",
+      "enxada, escova, espelho"
+    ],
+    "correta": 2,
+    "explicacao": "EN vem antes de ES no alfabeto.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 33,
+    "enunciado": "Na frase 'O jardineiro regou as plantas.', qual palavra vem antes no dicionário?",
+    "opcoes": [
+      "as",
+      "jardineiro",
+      "plantas"
+    ],
+    "correta": 0,
+    "explicacao": "AS começa com A, vindo antes de J, O, P e R.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 34,
+    "enunciado": "Entre 'serpente', 'semente' e 'semana', qual palavra vem primeiro?",
+    "opcoes": [
+      "semente",
+      "semana",
+      "serpente"
+    ],
+    "correta": 1,
+    "explicacao": "SEMA vem antes de SEME e SERP.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 35,
+    "enunciado": "Na frase 'O elefante balançou a tromba.', qual palavra vem por último na ordem alfabética?",
+    "opcoes": [
+      "elefante",
+      "balançou",
+      "tromba"
+    ],
+    "correta": 2,
+    "explicacao": "T (tromba) vem depois de A, B, E e O.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "enunciado": "Qual lista de palavras com R e RR está em ordem alfabética?",
+    "opcoes": [
+      "cara, carro, carta",
+      "carro, cara, carta",
+      "carta, carro, cara"
+    ],
+    "correta": 0,
+    "explicacao": "CARA, CARRO e CARTA: A vem antes de R, que vem antes de T.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 37,
+    "enunciado": "Na frase 'As crianças brincaram na praça.', qual palavra vem primeiro na ordem alfabética?",
+    "opcoes": [
+      "brincaram",
+      "As",
+      "crianças"
+    ],
+    "correta": 1,
+    "explicacao": "AS começa com A e vem primeiro.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "enunciado": "Entre 'melancia', 'melão' e 'merenda', qual palavra vem primeiro?",
+    "opcoes": [
+      "melão",
+      "merenda",
+      "melancia"
+    ],
+    "correta": 2,
+    "explicacao": "MELA vem antes de MELÃ e MERE.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "enunciado": "Na frase 'O motorista ligou o caminhão.', qual palavra vem primeiro no dicionário?",
+    "opcoes": [
+      "caminhão",
+      "ligou",
+      "motorista"
+    ],
+    "correta": 0,
+    "explicacao": "C (caminhão) vem antes de L, M e O.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "enunciado": "Qual lista está em ordem alfabética certa?",
+    "opcoes": [
+      "almofada, alface, altura",
+      "alface, almofada, altura",
+      "altura, alface, almofada"
+    ],
+    "correta": 1,
+    "explicacao": "ALF vem antes de ALM, que vem antes de ALT.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 41,
+    "enunciado": "Na frase 'Vovó preparou biscoitos gostosos.', qual palavra vem primeiro na ordem alfabética?",
+    "opcoes": [
+      "gostosos",
+      "preparou",
+      "biscoitos"
+    ],
+    "correta": 2,
+    "explicacao": "B (biscoitos) vem antes de G, P e V.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "enunciado": "Entre 'cenoura', 'cebola' e 'cereja', qual palavra vem primeiro?",
+    "opcoes": [
+      "cebola",
+      "cenoura",
+      "cereja"
+    ],
+    "correta": 0,
+    "explicacao": "CEB vem antes de CEN e CER.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 43,
+    "enunciado": "Na frase 'O passarinho cantou na janela.', qual palavra vem por último no dicionário?",
+    "opcoes": [
+      "janela",
+      "passarinho",
+      "cantou"
+    ],
+    "correta": 1,
+    "explicacao": "P (passarinho) vem depois de C, J, N e O.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "enunciado": "Qual lista de palavras de 4 sílabas está em ordem alfabética?",
+    "opcoes": [
+      "bicicleta, abacaxi, elefante",
+      "elefante, bicicleta, abacaxi",
+      "abacaxi, bicicleta, elefante"
+    ],
+    "correta": 2,
+    "explicacao": "A, B e E estão na ordem do alfabeto.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 45,
+    "enunciado": "Na frase 'O astronauta viajou no foguete.', qual palavra vem primeiro na ordem alfabética?",
+    "opcoes": [
+      "astronauta",
+      "foguete",
+      "viajou"
+    ],
+    "correta": 0,
+    "explicacao": "A (astronauta) vem antes de F, N, O e V.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 46,
+    "enunciado": "Entre 'sapato', 'sacola' e 'salada', qual palavra vem primeiro?",
+    "opcoes": [
+      "salada",
+      "sacola",
+      "sapato"
+    ],
+    "correta": 1,
+    "explicacao": "SAC vem antes de SAL e SAP.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 47,
+    "enunciado": "Na frase 'A borboleta pousou na margarida.', qual palavra vem por último no dicionário?",
+    "opcoes": [
+      "margarida",
+      "borboleta",
+      "pousou"
+    ],
+    "correta": 2,
+    "explicacao": "P (pousou) vem depois de A, B, M e N.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "enunciado": "Na frase 'O cozinheiro temperou a salada.', qual palavra vem primeiro na ordem alfabética?",
+    "opcoes": [
+      "cozinheiro",
+      "a",
+      "salada"
+    ],
+    "correta": 1,
+    "explicacao": "A letra A vem antes de todas as outras palavras da frase.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 50,
+    "enunciado": "Entre 'tigela', 'tijolo' e 'tesoura', qual palavra vem primeiro?",
+    "opcoes": [
+      "tigela",
+      "tijolo",
+      "tesoura"
+    ],
+    "correta": 2,
+    "explicacao": "TE vem antes de TI; TIG vem antes de TIJ.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  }
+]

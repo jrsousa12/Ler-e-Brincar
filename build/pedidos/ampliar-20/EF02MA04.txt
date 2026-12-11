@@ -1,0 +1,51 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-20/EF02MA04.json por build/importar-mat.js (50 itens)
+? Qual número é formado por 4 dezenas e 2 unidades? | 24 | *42 | 40 | 4 dezenas (40) + 2 unidades (2) = 42. | bncc=EF02MA04 | emoji=🧱 | nivel=2
+? Como decompomos o número 36 em dezenas e unidades? | 6 dezenas e 3 unidades | 3 dezenas e 3 unidades | *3 dezenas e 6 unidades | 36 tem 3 dezenas e 6 unidades. | bncc=EF02MA04 | emoji=🔢 | nivel=2
+? Na barraca há 2 caixas com 10 maçãs e 7 maçãs soltas. Quantas maçãs há ao todo? | *27 | 28 | 20 | 2 grupos de 10 (20) + 7 = 27 maçãs. | bncc=EF02MA04 | emoji=🍎 | nivel=2
+? No número 47, qual é o valor do algarismo 4? | 41 | *40 | 50 | O 4 está na casa das dezenas, então vale 40. | bncc=EF02MA04 | emoji=🔢 | nivel=2
+? Qual soma representa o número 39? | 3 + 9 | 90 + 3 | *30 + 9 | 39 é formado por 30 + 9. | bncc=EF02MA04 | emoji=➕ | nivel=2
+? Quantas unidades valem 4 dezenas? | *40 | 41 | 50 | Cada dezena vale 10, então 4 dezenas valem 40 unidades. | bncc=EF02MA04 | emoji=🧱 | nivel=2
+? Qual número equivale a 10 + 10 + 10 + 4? | 43 | *34 | 24 | Três dezenas (30) mais 4 unidades = 34. | bncc=EF02MA04 | emoji=🔢 | nivel=2
+? Pedro juntou 30 tampinhas em grupos de 10. Quantos grupos de 10 ele formou? | 4 | 10 | *3 | 30 unidades formam 3 grupos de 10. | bncc=EF02MA04 | emoji=🔴 | nivel=2
+? Qual número tem 2 dezenas e 8 unidades? | *28 | 29 | 20 | 2 dezenas (20) + 8 unidades = 28. | bncc=EF02MA04 | emoji=🔢 | nivel=2
+? Se somarmos 1 dezena ao número 35, qual número obtemos? | 36 | *45 | 25 | 35 + 10 = 45. | bncc=EF02MA04 | emoji=➕ | nivel=2
+? No número 43, qual algarismo ocupa a casa das unidades? | 4 | 13 | *3 | Na direita fica a casa das unidades, ocupada pelo 3. | bncc=EF02MA04 | emoji=🔢 | nivel=2
+? Qual número completa a soma: 20 + ___ = 26? | *6 | 2 | 16 | 20 + 6 = 26. | bncc=EF02MA04 | emoji=🧩 | nivel=2
+? Bia tem 4 pacotes com 10 adesivos e 1 adesivo solto. Quantos adesivos ela tem? | 51 | *41 | 40 | 4 grupos de 10 (40) + 1 = 41. | bncc=EF02MA04 | emoji=⭐ | nivel=2
+? Se tirarmos 1 dezena do número 48, qual número sobra? | 47 | 28 | *38 | 48 - 10 = 38. | bncc=EF02MA04 | emoji=➖ | nivel=2
+? Qual número é igual a 10 + 10 + 9? | *29 | 30 | 19 | 20 + 9 = 29. | bncc=EF02MA04 | emoji=🔢 | nivel=2
+? Na feira havia 6 caixas com 10 laranjas e 14 laranjas soltas. Quantas laranjas havia ao todo? | 64 | *74 | 85 | 6 caixas de 10 dão 60; somando 14 soltas, temos 74 laranjas. | bncc=EF02MA04 | emoji=🍊 | nivel=3
+? Qual número é formado por 7 dezenas e 15 unidades? | 75 | 71 | *85 | 7 dezenas (70) + 15 unidades = 85. | bncc=EF02MA04 | emoji=🧱 | nivel=3
+? Lucas contou 86 figurinhas. Quantos pacotes completos de 10 figurinhas ele consegue montar? | *8 | 6 | 9 | Em 86 há 8 dezenas inteiras, formando 8 pacotes de 10 (sobram 6). | bncc=EF02MA04 | emoji=🃏 | nivel=3
+? Se tirarmos 3 dezenas do número 94, qual número encontramos? | 91 | *64 | 54 | 94 - 30 = 64. | bncc=EF02MA04 | emoji=➖ | nivel=3
+? Qual decomposição NÃO representa o número 72? | 70 + 2 | 60 + 12 | *60 + 2 | 60 + 2 dá 62, enquanto 70 + 2 e 60 + 12 dão 72. | bncc=EF02MA04 | emoji=🧩 | nivel=3
+? A professora tem 5 pacotes com 10 lápis e ganhou mais 2 pacotes de 10 e 3 lápis soltos. Quantos lápis tem agora? | *73 | 53 | 84 | 5 pacotes + 2 pacotes = 7 pacotes (70), mais 3 soltos = 73. | bncc=EF02MA04 | emoji=✏️ | nivel=3
+? No número 98, quanto dá o valor do algarismo 9 mais o valor do algarismo 8? | 99 | *98 | 89 | O 9 vale 90 e o 8 vale 8; 90 + 8 = 98. | bncc=EF02MA04 | emoji=🔢 | nivel=3
+? Qual número tem 2 dezenas a mais que 67? | 69 | 47 | *87 | 67 + 20 = 87. | bncc=EF02MA04 | emoji=➕ | nivel=3
+? Em uma caixa há 93 botões. Se guardarmos em saquinhos de 10, quantos botões ficarão soltos? | *3 | 9 | 13 | 93 tem 9 grupos de 10 (90) e sobram 3 unidades soltas. | bncc=EF02MA04 | emoji=🔘 | nivel=3
+? Qual número é igual a 40 + 30 + 6? | 67 | *76 | 86 | 40 + 30 = 70; 70 + 6 = 76. | bncc=EF02MA04 | emoji=➕ | nivel=3
+? Se somarmos 4 dezenas ao número 51, qual número obtemos? | 55 | 81 | *91 | 51 + 40 = 91. | bncc=EF02MA04 | emoji=➕ | nivel=3
+? Qual número é formado por 5 dezenas e 18 unidades? | *68 | 58 | 79 | 50 + 18 = 68. | bncc=EF02MA04 | emoji=🧱 | nivel=3
+? Bia tinha 82 palitos e usou 2 dezenas para fazer um trabalho. Quantos palitos sobraram? | 80 | *62 | 72 | 82 - 20 = 62 palitos. | bncc=EF02MA04 | emoji=🥢 | nivel=3
+? Qual número tem 8 unidades e 9 dezenas? | 89 | 90 | *98 | 9 dezenas (90) + 8 unidades = 98. | bncc=EF02MA04 | emoji=🔢 | nivel=3
+? Na biblioteca chegaram 4 caixas com 10 livros e 3 caixas com 10 livros. Quantos livros chegaram ao todo? | *70 | 43 | 60 | 4 dezenas + 3 dezenas = 7 dezenas, que são 70 livros. | bncc=EF02MA04 | emoji=📚 | nivel=3
+? Quanto falta para 60 + ___ ser igual a 75? | 5 | *15 | 16 | De 60 para 75 faltam 15 unidades. | bncc=EF02MA04 | emoji=🧩 | nivel=3
+? Qual número está entre 70 e 80 e tem 6 unidades? | 67 | 86 | *76 | 7 dezenas e 6 unidades formam 76. | bncc=EF02MA04 | emoji=🎯 | nivel=3
+? Se trocarmos de lugar os algarismos do número 69, quanto o novo número aumenta? | *27 | 30 | 17 | Trocando 69 vira 96; de 69 para 96 aumenta 27. | bncc=EF02MA04 | emoji=🔄 | nivel=3
+? Vovô colheu 65 mangas e colocou em cestas de 10. Quantas mangas faltam para completar mais uma cesta cheia? | 6 | *5 | 15 | Com 65 mangas ele enche 6 cestas (60) e sobram 5; faltam 5 para chegar a 70. | bncc=EF02MA04 | emoji=🥭 | nivel=3
+? Qual soma NÃO dá 84? | 80 + 4 | 70 + 14 | *80 + 14 | 80 + 14 dá 94, enquanto 80 + 4 e 70 + 14 dão 84. | bncc=EF02MA04 | emoji=➕ | nivel=3
+? Um número tem 6 dezenas. Se tirarmos 4 unidades dele, qual número fica? | *56 | 64 | 57 | 6 dezenas é 60; 60 - 4 = 56. | bncc=EF02MA04 | emoji=➖ | nivel=3
+? Na festa havia 8 bandejas com 10 docinhos e 9 docinhos no prato. Depois comeram 1 bandeja inteira. Quantos ficaram? | 88 | *79 | 68 | Havia 89 docinhos; tirando 10 (1 bandeja), ficaram 79. | bncc=EF02MA04 | emoji=🍬 | nivel=3
+? Qual número é formado por 3 dezenas + 4 dezenas + 9 unidades? | 97 | 69 | *79 | 30 + 40 + 9 = 79. | bncc=EF02MA04 | emoji=🧱 | nivel=3
+? No número 81, quantas unidades faltam para completar 9 dezenas? | *9 | 1 | 19 | 9 dezenas são 90; de 81 para 90 faltam 9 unidades. | bncc=EF02MA04 | emoji=🎯 | nivel=3
+? Caio tem 7 pacotes de 10 cartas e 4 cartas soltas. Bia tem 6 pacotes de 10 cartas e 18 cartas soltas. Quem tem MAIS cartas? | Caio (74) | *Bia (78) | Têm a mesma quantidade | Caio tem 74 cartas e Bia tem 60 + 18 = 78 cartas. Resposta: Bia (78). | bncc=EF02MA04 | emoji=🃏 | nivel=3
+? Qual número tem 1 unidade a menos que 8 dezenas? | 81 | 70 | *79 | 8 dezenas = 80; 80 - 1 = 79. | bncc=EF02MA04 | emoji=🔢 | nivel=3
+? Se juntarmos 5 dezenas com 45 unidades, qual número formamos? | *95 | 50 | 85 | 50 + 45 = 95. | bncc=EF02MA04 | emoji=➕ | nivel=3
+? Em um álbum cabem 100 figurinhas. Ana já colou 8 dezenas e 3 unidades. Quantas figurinhas faltam para completar? | 27 | *17 | 18 | Ana colou 83; de 83 para 100 faltam 17 figurinhas. | bncc=EF02MA04 | emoji=📒 | nivel=3
+? Qual número tem o algarismo 6 valendo 60? | 36 | 64 | *63 | Em 63, o 6 está nas dezenas e vale 60. | bncc=EF02MA04 | emoji=🔢 | nivel=3
+? Pedro tinha 97 bolinhas e perdeu 4 dezenas no jogo. Com quantas bolinhas ficou? | *57 | 58 | 47 | 97 - 40 = 57 bolinhas. | bncc=EF02MA04 | emoji=🔮 | nivel=3
+? Qual número equivale a 20 + 20 + 20 + 20 + 5? | 65 | *85 | 95 | Quatro vezes 20 dá 80; 80 + 5 = 85. | bncc=EF02MA04 | emoji=➕ | nivel=3
+? Quantas dezenas inteiras existem no número 99? | 19 | 10 | *9 | 99 = 90 + 9, ou seja, 9 dezenas inteiras e 9 unidades. | bncc=EF02MA04 | emoji=🧱 | nivel=3
+? Uma caixa tem 50 lápis. Se colocarmos mais 3 dezenas e 8 unidades, quantos lápis haverá? | *88 | 58 | 99 | 50 + 38 = 88 lápis. | bncc=EF02MA04 | emoji=✏️ | nivel=3
+? Qual é a diferença entre 7 dezenas e 4 dezenas? | 31 | *30 | 40 | 70 - 40 = 30. | bncc=EF02MA04 | emoji=➖ | nivel=3
+? Sofia escreveu um número maior que 85, menor que 92 e que tem 0 unidades. Que número é esse? | 80 | 88 | *90 | Entre 85 e 92, o único número terminado em 0 é 90. | bncc=EF02MA04 | emoji=🎯 | nivel=3

@@ -1,0 +1,852 @@
+[
+  {
+    "id": 1,
+    "nivel": 2,
+    "textoBase": "No domingo de manhã, Lucas pegou sua vara de pescar e um balde. Ele foi com o tio até a beira do rio. Os dois ficaram em silêncio esperando os peixes morderem a isca.",
+    "enunciado": "Qual é a ideia principal desse texto?",
+    "opcoes": [
+      "Lucas foi pescar no rio com o tio.",
+      "Lucas limpou o balde no quintal.",
+      "O tio comprou peixes na feira."
+    ],
+    "correta": 0,
+    "explicacao": "O texto junta a saída com vara e balde e a ida ao rio para mostrar que foram pescar.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ]
+  },
+  {
+    "id": 2,
+    "nivel": 2,
+    "textoBase": "Clara separou papelão, garrafas plásticas e tampinhas coloridas. Com cola e tesoura, ela montou um carrinho de brinquedo. Depois mostrou o resultado para toda a turma.",
+    "enunciado": "Do que o texto fala principalmente?",
+    "opcoes": [
+      "De uma menina que fez um brinquedo reciclado.",
+      "De uma turma que limpou o pátio da escola.",
+      "De uma loja que vende carrinhos novos."
+    ],
+    "correta": 0,
+    "explicacao": "Clara juntou materiais recicláveis e usou cola e tesoura para criar um brinquedo.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ]
+  },
+  {
+    "id": 3,
+    "nivel": 2,
+    "textoBase": "O céu ficou coberto de nuvens cinzentas e o vento balançou as árvores. Dona Marta correu para o quintal e recolheu todas as roupas do varal. Logo depois, caíram os primeiros pingos.",
+    "enunciado": "Sobre o que o texto fala?",
+    "opcoes": [
+      "Dona Marta recolhendo roupas antes da chuva.",
+      "Dona Marta lavando roupas no tanque.",
+      "O vento derrubando as árvores da rua."
+    ],
+    "correta": 0,
+    "explicacao": "Ao ver os sinais de chuva, Dona Marta tirou as roupas do varal para não molharem.",
+    "tiposErradas": [
+      "troca",
+      "contrario"
+    ]
+  },
+  {
+    "id": 4,
+    "nivel": 2,
+    "textoBase": "Téo ganhou uma caixa de ferramentas de madeira. Ele apertou parafusos de brinquedo e bateu com o martelinho na bancada. Passou a tarde inteira fingindo ser marceneiro.",
+    "enunciado": "Qual é o assunto principal do texto?",
+    "opcoes": [
+      "Téo brincando de marceneiro com suas ferramentas.",
+      "Téo consertando a porta velha da cozinha.",
+      "Téo guardando os brinquedos no armário."
+    ],
+    "correta": 0,
+    "explicacao": "O texto mostra Téo usando suas ferramentas de madeira para brincar de marceneiro.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ]
+  },
+  {
+    "id": 5,
+    "nivel": 2,
+    "textoBase": "Antes de viajar, papai conferiu o óleo do carro e calibrou os pneus. Mamãe guardou água e lanches numa bolsa térmica. Todos queriam fazer uma viagem tranquila e segura.",
+    "enunciado": "Qual é a ideia principal do texto?",
+    "opcoes": [
+      "A família preparando o carro e lanches para viajar.",
+      "A família voltando cansada de um passeio.",
+      "Papai levando o carro para lavar no posto."
+    ],
+    "correta": 0,
+    "explicacao": "As ações do pai e da mãe mostram os preparativos da família antes da viagem.",
+    "tiposErradas": [
+      "contrario",
+      "troca"
+    ]
+  },
+  {
+    "id": 6,
+    "nivel": 2,
+    "textoBase": "A gata Lili subiu devagar na poltrona da sala. Ela amassou a almofada com as patinhas e se enrolou toda. Em poucos minutos, começou a ronronar de olhos fechados.",
+    "enunciado": "Do que fala esse texto?",
+    "opcoes": [
+      "Da gata Lili se ajeitando para dormir na poltrona.",
+      "Da gata Lili brincando com um novelo de lã.",
+      "Da gata Lili pedindo comida na cozinha."
+    ],
+    "correta": 0,
+    "explicacao": "Amassar a almofada, enrolar-se e fechar os olhos mostram que Lili foi dormir.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ]
+  },
+  {
+    "id": 7,
+    "nivel": 2,
+    "textoBase": "No recreio, a turma formou duas filas no pátio. Cada criança tentava acertar a bola dentro do cesto colorido. Quando alguém marcava ponto, todos batiam palmas.",
+    "enunciado": "Qual é o tema principal do texto?",
+    "opcoes": [
+      "Uma brincadeira de acertar a bola no cesto.",
+      "Uma aula de pintura na sala de artes.",
+      "Uma corrida de bicicleta na praça."
+    ],
+    "correta": 0,
+    "explicacao": "O texto descreve as crianças jogando e comemorando pontos ao acertar a bola no cesto.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ]
+  },
+  {
+    "id": 8,
+    "nivel": 2,
+    "textoBase": "Vovô pegou uma lupa e abriu um álbum antigo na mesa. Ele mostrou selos de vários países para os netos. As crianças adoraram ver os desenhos e carimbos diferentes.",
+    "enunciado": "Sobre o que o texto trata?",
+    "opcoes": [
+      "Vovô mostrando sua coleção de selos aos netos.",
+      "Vovô escrevendo cartas para amigos distantes.",
+      "Os netos desenhando mapas no caderno."
+    ],
+    "correta": 0,
+    "explicacao": "Com a lupa e o álbum, o avô apresentou os selos de vários países às crianças.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ]
+  },
+  {
+    "id": 9,
+    "nivel": 2,
+    "textoBase": "Nina colocou terra adubada em três garrafas cortadas. Depois plantou mudinhas de hortelã, manjericão e cebolinha. Pendurou tudo na parede da varanda onde bate sol.",
+    "enunciado": "Qual é a ideia principal do texto?",
+    "opcoes": [
+      "Nina montando uma pequena horta na varanda.",
+      "Nina colhendo frutas no quintal da avó.",
+      "Nina limpando as garrafas para reciclar."
+    ],
+    "correta": 0,
+    "explicacao": "Ao plantar temperos em garrafas na varanda, Nina criou uma pequena horta.",
+    "tiposErradas": [
+      "troca",
+      "trecho"
+    ]
+  },
+  {
+    "id": 10,
+    "nivel": 2,
+    "textoBase": "O padeiro acordou ainda de madrugada e acendeu o forno. Misturou farinha, água, fermento e sovou a massa com força. Quando o dia clareou, o cheiro de pão quentinho tomou a rua.",
+    "enunciado": "Do que o texto fala principalmente?",
+    "opcoes": [
+      "Do trabalho do padeiro preparando pães cedo.",
+      "Dos clientes comprando bolos na padaria.",
+      "De uma família tomando café da manhã."
+    ],
+    "correta": 0,
+    "explicacao": "O texto relata as etapas feitas pelo padeiro desde a madrugada até assar os pães.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ]
+  },
+  {
+    "id": 11,
+    "nivel": 2,
+    "textoBase": "Beto abriu a caixa de jogos e percebeu que faltavam duas peças do dominó. Ele procurou debaixo da mesa e atrás da estante. Achou as peças perto do tapete e completou o jogo.",
+    "enunciado": "Qual é o assunto do texto?",
+    "opcoes": [
+      "Beto procurando e achando peças perdidas do jogo.",
+      "Beto vencendo uma partida difícil de dominó.",
+      "Beto ganhando um jogo novo de aniversário."
+    ],
+    "correta": 0,
+    "explicacao": "O texto conta como Beto notou a falta das peças, procurou pela sala e as encontrou.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ]
+  },
+  {
+    "id": 12,
+    "nivel": 2,
+    "textoBase": "A professora levou um globo terrestre para a sala de aula. Ela girou o globo e mostrou onde ficam os oceanos e os continentes. Os alunos fizeram várias perguntas sobre os países.",
+    "enunciado": "Sobre o que fala o texto?",
+    "opcoes": [
+      "Uma aula de geografia usando o globo terrestre.",
+      "Uma viagem de navio pelos grandes oceanos.",
+      "Um desenho dos planetas do sistema solar."
+    ],
+    "correta": 0,
+    "explicacao": "A professora usou o globo terrestre para ensinar sobre oceanos, continentes e países.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ]
+  },
+  {
+    "id": 13,
+    "nivel": 2,
+    "textoBase": "Sofia vestiu o avental e lavou bem os morangos. Ela bateu as frutas com leite no liquidificador e serviu em copos altos. O lanche refrescou toda a família na tarde quente.",
+    "enunciado": "Qual é a ideia principal do texto?",
+    "opcoes": [
+      "Sofia preparando vitamina de morango para a família.",
+      "Sofia comprando frutas na feira do bairro.",
+      "Sofia lavando a louça depois do almoço."
+    ],
+    "correta": 0,
+    "explicacao": "Lavar morangos, bater com leite e servir mostram Sofia fazendo vitamina para a família.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ]
+  },
+  {
+    "id": 14,
+    "nivel": 2,
+    "textoBase": "O cachorro Totó ficou sentado perto da porta balançando o rabo. Assim que ouviu passos no corredor, começou a latir alegre. Quando o dono abriu a porta, Totó pulou de felicidade.",
+    "enunciado": "Do que o texto fala?",
+    "opcoes": [
+      "Da alegria de Totó ao receber o dono em casa.",
+      "De Totó latindo com medo de trovões.",
+      "De Totó passeando sozinho pela rua."
+    ],
+    "correta": 0,
+    "explicacao": "O rabo abanando, os latidos alegres e os pulos mostram a festa de Totó na chegada do dono.",
+    "tiposErradas": [
+      "contrario",
+      "inventado"
+    ]
+  },
+  {
+    "id": 15,
+    "nivel": 2,
+    "textoBase": "Na aula de ciências, cada dupla recebeu uma lupa. As crianças observaram folhas secas, pedrinhas e asas de insetos. Todos ficaram admirados ao ver detalhes tão pequenos.",
+    "enunciado": "Qual é o assunto principal desse texto?",
+    "opcoes": [
+      "Alunos observando pequenos detalhes com lupas.",
+      "Alunos coletando lixo no jardim da escola.",
+      "Alunos desenhando animais grandes no caderno."
+    ],
+    "correta": 0,
+    "explicacao": "O texto mostra os estudantes usando lupas para enxergar detalhes de elementos da natureza.",
+    "tiposErradas": [
+      "inventado",
+      "contrario"
+    ]
+  },
+  {
+    "id": 16,
+    "nivel": 2,
+    "textoBase": "Davi juntou moedas durante três meses dentro de uma lata. Na sexta-feira, contou tudo com a ajuda da mãe. Com o dinheiro guardado, comprou o carrinho que tanto queria.",
+    "enunciado": "Sobre o que o texto fala?",
+    "opcoes": [
+      "Davi economizando dinheiro para comprar um brinquedo.",
+      "Davi perdendo suas moedas no caminho da escola.",
+      "Davi ganhando um carrinho de presente do tio."
+    ],
+    "correta": 0,
+    "explicacao": "Davi guardou moedas por meses e usou sua economia para comprar o carrinho.",
+    "tiposErradas": [
+      "contrario",
+      "troca"
+    ]
+  },
+  {
+    "id": 17,
+    "nivel": 2,
+    "textoBase": "A turma ensaiou uma música com flautas e chocalhos durante semanas. No dia da apresentação, os pais encheram o auditório. Ao final, todos aplaudiram de pé os pequenos músicos.",
+    "enunciado": "Qual é a ideia principal do texto?",
+    "opcoes": [
+      "O sucesso da apresentação musical dos alunos.",
+      "A compra de novos instrumentos para a escola.",
+      "Uma aula silenciosa de leitura na biblioteca."
+    ],
+    "correta": 0,
+    "explicacao": "Os ensaios e os aplausos dos pais mostram o sucesso da apresentação musical da turma.",
+    "tiposErradas": [
+      "inventado",
+      "contrario"
+    ]
+  },
+  {
+    "id": 18,
+    "nivel": 2,
+    "textoBase": "Lia pegou um pano úmido e limpou a poeira da estante. Depois organizou os brinquedos dentro dos cestos e varreu o chão. O quarto ficou cheiroso e bem arrumado.",
+    "enunciado": "Do que trata o texto?",
+    "opcoes": [
+      "De Lia limpando e arrumando o próprio quarto.",
+      "De Lia decorando a sala para uma festa.",
+      "De Lia procurando um livro perdido na estante."
+    ],
+    "correta": 0,
+    "explicacao": "Limpar a poeira, guardar brinquedos e varrer mostram Lia arrumando seu quarto.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ]
+  },
+  {
+    "id": 19,
+    "nivel": 2,
+    "textoBase": "No sítio, o galo cantou bem antes de o sol nascer. Logo os patos saíram em fila para a lagoa e as galinhas foram ciscar no terreiro. O dia estava apenas começando.",
+    "enunciado": "Qual é o assunto do texto?",
+    "opcoes": [
+      "O começo da manhã com os bichos do sítio.",
+      "A hora de dormir dos animais na fazenda.",
+      "Uma tempestade forte assustando as aves."
+    ],
+    "correta": 0,
+    "explicacao": "O canto do galo antes do sol e a saída das aves mostram o início do dia no sítio.",
+    "tiposErradas": [
+      "contrario",
+      "inventado"
+    ]
+  },
+  {
+    "id": 20,
+    "nivel": 2,
+    "textoBase": "Pedro e o pai cortaram ripas de madeira e pregaram tudo com cuidado. Pintaram a casinha de telhado vermelho e colocaram na árvore do quintal. Logo um sabiá veio visitar o novo abrigo.",
+    "enunciado": "Sobre o que fala o texto?",
+    "opcoes": [
+      "Pai e filho construindo uma casinha para passarinhos.",
+      "Pai e filho consertando a cerca do quintal.",
+      "Um sabiá fazendo um ninho dentro da sala de casa."
+    ],
+    "correta": 0,
+    "explicacao": "Eles construíram, pintaram e penduraram na árvore uma casinha que atraiu um sabiá.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ]
+  },
+  {
+    "id": 21,
+    "nivel": 2,
+    "textoBase": "A biblioteca recebeu uma caixa cheia de gibis novos. Os alunos ajudaram a colar etiquetas e arrumar as revistas nas prateleiras. No dia seguinte, todos já podiam ler no recreio.",
+    "enunciado": "Qual é a ideia principal do texto?",
+    "opcoes": [
+      "A organização dos novos gibis na biblioteca.",
+      "A venda de revistas usadas na feira.",
+      "A leitura de jornais antigos pelos professores."
+    ],
+    "correta": 0,
+    "explicacao": "Etiquetar e arrumar os gibis nas prateleiras preparou as revistas para os alunos lerem.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ]
+  },
+  {
+    "id": 22,
+    "nivel": 2,
+    "textoBase": "Bia sentiu dor de garganta e ficou com o corpo quente. A mãe mediu a temperatura e preparou um chá morno. Depois do remédio e de bastante descanso, Bia acordou bem melhor.",
+    "enunciado": "Do que o texto fala?",
+    "opcoes": [
+      "Dos cuidados da mãe quando Bia ficou doente.",
+      "De um passeio de Bia no parque da cidade.",
+      "De Bia preparando chá para as bonecas."
+    ],
+    "correta": 0,
+    "explicacao": "O texto mostra a mãe cuidando de Bia com chá, remédio e descanso até ela melhorar.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ]
+  },
+  {
+    "id": 23,
+    "nivel": 2,
+    "textoBase": "No sábado, o bairro organizou um mutirão na praça. Moradores podaram galhos, pintaram os bancos e recolheram folhas secas. A praça ficou linda para as famílias passearem.",
+    "enunciado": "Qual é o tema principal do texto?",
+    "opcoes": [
+      "Moradores cuidando e limpando a praça do bairro.",
+      "Crianças jogando futebol no campo da escola.",
+      "A construção de um prédio novo na esquina."
+    ],
+    "correta": 0,
+    "explicacao": "Podar, pintar bancos e limpar mostram os moradores cuidando juntos da praça.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ]
+  },
+  {
+    "id": 24,
+    "nivel": 2,
+    "textoBase": "Caio misturou tinta azul com tinta amarela no godê. Ficou surpreso ao ver surgir um verde bem vivo. Depois testou vermelho com branco e criou um rosa claro.",
+    "enunciado": "Sobre o que o texto fala?",
+    "opcoes": [
+      "Caio descobrindo novas cores ao misturar tintas.",
+      "Caio limpando os pincéis sujos na torneira.",
+      "Caio comprando lápis de cor na papelaria."
+    ],
+    "correta": 0,
+    "explicacao": "Ao juntar diferentes tintas, Caio observou como novas cores são formadas.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ]
+  },
+  {
+    "id": 25,
+    "nivel": 2,
+    "textoBase": "Antes de dormir, Rui escovou os dentes e vestiu o pijama. Deitou na cama e ouviu uma história contada pelo pai. Quando a história acabou, ele já estava com os olhos fechados.",
+    "enunciado": "Qual é a ideia principal do texto?",
+    "opcoes": [
+      "A rotina tranquila de Rui na hora de dormir.",
+      "Rui acordando atrasado para ir à escola.",
+      "Rui lendo um livro sozinho pela manhã."
+    ],
+    "correta": 0,
+    "explicacao": "Escovar os dentes, pôr pijama e ouvir história fazem parte da rotina de dormir de Rui.",
+    "tiposErradas": [
+      "contrario",
+      "troca"
+    ]
+  },
+  {
+    "id": 26,
+    "nivel": 3,
+    "textoBase": "Mariana olhou pela janela e viu as ruas molhadas. Calçou suas galochas amarelas e vestiu a capa impermeável. Pegou a mochila e saiu pulando as poças da calçada. Mesmo sem sol, ela sorria no caminho da escola.",
+    "enunciado": "O que podemos entender sobre o dia de Mariana?",
+    "opcoes": [
+      "Ela foi feliz para a escola mesmo em dia chuvoso.",
+      "Ela voltou para casa porque esqueceu o guarda-chuva.",
+      "Ela ficou triste por causa das poças na calçada."
+    ],
+    "correta": 0,
+    "explicacao": "As ruas molhadas, galochas e capa mostram chuva, e o sorriso mostra que ela estava contente.",
+    "tiposErradas": [
+      "inventado",
+      "contrario"
+    ]
+  },
+  {
+    "id": 27,
+    "nivel": 3,
+    "textoBase": "O estádio estava lotado e a torcida cantava sem parar. Faltava apenas um minuto para o apito final e o placar marcava empate. O atacante chutou forte no canto e a bola entrou. Todos pularam abraçados nas arquibancadas.",
+    "enunciado": "Qual é a ideia principal dessa cena?",
+    "opcoes": [
+      "A comemoração de um gol decisivo no fim do jogo.",
+      "O treino silencioso dos jogadores antes da partida.",
+      "A tristeza da torcida com a derrota do time."
+    ],
+    "correta": 0,
+    "explicacao": "O gol marcado faltando um minuto desempatou o jogo e fez a torcida vibrar.",
+    "tiposErradas": [
+      "troca",
+      "contrario"
+    ]
+  },
+  {
+    "id": 28,
+    "nivel": 3,
+    "textoBase": "Téo passou a semana inteira estudando as tabuadas com fichas coloridas. No dia da atividade, leu cada questão com calma e conferiu suas contas. Quando recebeu a folha corrigida, viu uma estrela dourada no topo. Ele correu para mostrar ao pai.",
+    "enunciado": "O que o texto mostra principalmente?",
+    "opcoes": [
+      "O esforço de Téo nos estudos trouxe um bom resultado.",
+      "Téo achou a prova difícil e não conseguiu terminar.",
+      "O pai ajudou Téo a fazer as contas durante a aula."
+    ],
+    "correta": 0,
+    "explicacao": "Estudar a semana toda e ganhar uma estrela dourada indicam que Téo foi muito bem na atividade.",
+    "tiposErradas": [
+      "contrario",
+      "inventado"
+    ]
+  },
+  {
+    "id": 29,
+    "nivel": 3,
+    "textoBase": "Na cozinha, havia farinha espalhada na mesa e cascas de ovos perto da pia. O cheiro doce de chocolate saía do forno quentinho. Bia escondia um pacote embrulhado atrás das costas enquanto a mãe entrava. Na mesa estava escrito 'Parabéns, mamãe!' em um cartão.",
+    "enunciado": "Qual é a ideia principal do texto?",
+    "opcoes": [
+      "Bia preparou uma surpresa de aniversário para a mãe.",
+      "Bia sujou a cozinha e ficou de castigo sem sobremesa.",
+      "A mãe estava ensinando Bia a limpar o fogão."
+    ],
+    "correta": 0,
+    "explicacao": "O bolo assando, o presente escondido e o cartão de parabéns revelam uma festa surpresa para a mãe.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ]
+  },
+  {
+    "id": 30,
+    "nivel": 3,
+    "textoBase": "As folhas das árvores começaram a ficar amareladas e a cair pelo jardim. O vento soprava mais fresco no fim da tarde. As crianças tiraram os casacos leves do armário para brincar na praça. O calor forte dos últimos meses tinha ido embora.",
+    "enunciado": "Do que o texto fala principalmente?",
+    "opcoes": [
+      "Da chegada do outono e do clima mais fresco.",
+      "De um dia muito quente de verão na praia.",
+      "De uma tempestade que derrubou todas as árvores."
+    ],
+    "correta": 0,
+    "explicacao": "Folhas caindo, vento fresco e fim do calor descrevem a chegada do outono.",
+    "tiposErradas": [
+      "contrario",
+      "exagero"
+    ]
+  },
+  {
+    "id": 31,
+    "nivel": 3,
+    "textoBase": "Rafa viu um filhote de passarinho caído perto do arbusto. O bichinho piava baixinho e ainda não sabia voar. Com muito cuidado, Rafa pegou uma escada com o pai e devolveu o filhote ao ninho. A mãe passarinho logo pousou ao lado dele.",
+    "enunciado": "Qual é a ideia principal dessa história?",
+    "opcoes": [
+      "Rafa e o pai salvaram um filhote de passarinho.",
+      "Rafa levou um passarinho para criar na gaiola.",
+      "O passarinho machucou a asa ao bater na janela."
+    ],
+    "correta": 0,
+    "explicacao": "Eles ajudaram o filhote indefeso a voltar em segurança para o ninho junto da mãe.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ]
+  },
+  {
+    "id": 32,
+    "nivel": 3,
+    "textoBase": "Toda manhã, Dona Rosa coloca alpiste na janela e água limpa na vasilha. No começo, os bem-te-vis ficavam longe, desconfiados. Hoje eles pousam bem pertinho e cantam enquanto ela toma café. A visita das aves alegra o dia da idosa.",
+    "enunciado": "O que o texto transmite como ideia principal?",
+    "opcoes": [
+      "A amizade criada entre Dona Rosa e os passarinhos.",
+      "O trabalho de Dona Rosa limpando as janelas.",
+      "O barulho dos pássaros atrapalhando o sono dela."
+    ],
+    "correta": 0,
+    "explicacao": "Com paciência e alimento diário, Dona Rosa conquistou a confiança e a companhia dos pássaros.",
+    "tiposErradas": [
+      "trecho",
+      "contrario"
+    ]
+  },
+  {
+    "id": 33,
+    "nivel": 3,
+    "textoBase": "Lucas abriu o zíper da mochila e procurou em todos os bolsos. Olhou debaixo da carteira e perguntou aos colegas da fila. Sem encontrar o estojo, lembrou que tinha feito a lição na mesa da sala de casa. Suspirou aliviado ao saber onde estava.",
+    "enunciado": "Qual é o assunto principal do texto?",
+    "opcoes": [
+      "Lucas percebeu que esqueceu seu estojo em casa.",
+      "Lucas perdeu o estojo no recreio e nunca achou.",
+      "Um colega pegou o estojo de Lucas por engano."
+    ],
+    "correta": 0,
+    "explicacao": "Ao lembrar onde fez a lição, Lucas descobriu que havia deixado o estojo em casa.",
+    "tiposErradas": [
+      "contrario",
+      "inventado"
+    ]
+  },
+  {
+    "id": 34,
+    "nivel": 3,
+    "textoBase": "Os castores cortam galhos com seus dentes fortes e empilham tudo no rio. Eles usam lama e pedras para fechar os espaços entre os troncos. Assim constroem barreiras que formam lagos calmos. Dentro desses lagos ficam suas tocas protegidas.",
+    "enunciado": "Qual é a ideia principal desse texto informativo?",
+    "opcoes": [
+      "Como os castores constroem barreiras e abrigos nos rios.",
+      "Por que os castores gostam de nadar no mar salgado.",
+      "Como os peixes fogem dos castores durante a noite."
+    ],
+    "correta": 0,
+    "explicacao": "O texto explica os materiais e o motivo pelos quais os castores constroem represas.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ]
+  },
+  {
+    "id": 35,
+    "nivel": 3,
+    "textoBase": "No início do ano, o pé de manga do quintal era menor que o muro. Com sol, chuva e adubo, o tronco engrossou e novos galhos surgiram. Agora a copa faz uma sombra enorme onde a família arma redes. Todos esperam ansiosos pelas primeiras frutas.",
+    "enunciado": "Do que o texto fala principalmente?",
+    "opcoes": [
+      "Do crescimento da mangueira ao longo do tempo.",
+      "Da derrubada das árvores velhas do quintal.",
+      "De uma receita de suco feito com mangas verdes."
+    ],
+    "correta": 0,
+    "explicacao": "O texto compara a árvore pequena do início com a árvore grande e frondosa de agora.",
+    "tiposErradas": [
+      "contrario",
+      "inventado"
+    ]
+  },
+  {
+    "id": 36,
+    "nivel": 3,
+    "textoBase": "Antes de entrar na piscina, as crianças passam pela ducha e passam protetor solar. Quem ainda não sabe nadar usa boias nos braços e fica na parte rasa. Um adulto sempre acompanha a brincadeira de perto. Assim todos se divertem sem perigo.",
+    "enunciado": "Qual é a ideia principal do texto?",
+    "opcoes": [
+      "Os cuidados para brincar na piscina com segurança.",
+      "Como aprender a nadar rápido em águas fundas.",
+      "A limpeza da água da piscina nos dias frios."
+    ],
+    "correta": 0,
+    "explicacao": "Protetor, boias, parte rasa e supervisão mostram medidas de segurança na piscina.",
+    "tiposErradas": [
+      "contrario",
+      "troca"
+    ]
+  },
+  {
+    "id": 37,
+    "nivel": 3,
+    "textoBase": "Camila ganhou uma bicicleta sem rodinhas no aniversário. Nos primeiros dias, desequilibrou várias vezes e precisou que o pai segurasse o banco. Ela não desistiu e treinou toda tarde na pracinha. No domingo, pedalou sozinha de uma ponta à outra.",
+    "enunciado": "O que o texto mostra principalmente?",
+    "opcoes": [
+      "Camila aprendeu a andar de bicicleta com persistência.",
+      "Camila teve medo da bicicleta e guardou na garagem.",
+      "O pai comprou rodinhas novas para a bicicleta."
+    ],
+    "correta": 0,
+    "explicacao": "Mesmo caindo no começo, Camila insistiu nos treinos até conseguir pedalar sozinha.",
+    "tiposErradas": [
+      "contrario",
+      "inventado"
+    ]
+  },
+  {
+    "id": 38,
+    "nivel": 3,
+    "textoBase": "Os semáforos da avenida apagaram durante a falta de energia. Os carros começaram a buzinar e o trânsito ficou parado no cruzamento. Logo dois guardas chegaram e organizaram a passagem com apitos e gestos. Aos poucos, os veículos voltaram a andar com ordem.",
+    "enunciado": "Qual é o assunto principal do texto?",
+    "opcoes": [
+      "Guardas organizando o trânsito quando o sinal apagou.",
+      "Motoristas apostando corrida numa avenida vazia.",
+      "O conserto dos postes de luz durante a madrugada."
+    ],
+    "correta": 0,
+    "explicacao": "Sem os semáforos funcionando, os guardas assumiram o controle para o trânsito fluir.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ]
+  },
+  {
+    "id": 39,
+    "nivel": 3,
+    "textoBase": "A formiga carregava uma migalha muito maior que o próprio corpo. Quando encontrava uma pedra, contornava com paciência sem soltar a carga. Outra formiga apareceu e ajudou a empurrar o alimento. Juntas, conseguiram levar a comida até o formigueiro.",
+    "enunciado": "Qual ensinamento ou ideia principal o texto traz?",
+    "opcoes": [
+      "A cooperação ajuda a vencer tarefas difíceis.",
+      "As formigas preferem trabalhar sempre sozinhas.",
+      "Carregar peso demais faz as formigas desistirem."
+    ],
+    "correta": 0,
+    "explicacao": "Quando uma formiga ajudou a outra, o trabalho pesado foi concluído com sucesso.",
+    "tiposErradas": [
+      "exagero",
+      "contrario"
+    ]
+  },
+  {
+    "id": 40,
+    "nivel": 3,
+    "textoBase": "Na caixa de achados e perdidos da escola havia um casaco azul sem nome. A inspetora passou nas salas perguntando de quem era a peça. Ninguém se lembrou até que Pedro sentiu frio na saída. Ele reconheceu seu casaco e agradeceu.",
+    "enunciado": "Do que trata essa história?",
+    "opcoes": [
+      "Pedro recuperando seu casaco perdido na escola.",
+      "Pedro doando roupas antigas para a campanha.",
+      "A inspetora comprando casacos novos para a turma."
+    ],
+    "correta": 0,
+    "explicacao": "O casaco guardado nos achados e perdidos voltou para Pedro quando ele sentiu frio.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ]
+  },
+  {
+    "id": 41,
+    "nivel": 3,
+    "textoBase": "Os pinguins são aves que têm asas, mas não conseguem voar pelo céu. No entanto, dentro da água eles são nadadores muito velozes. Usam as asas como nadadeiras para mergulhar e caçar peixes. No gelo, caminham de um jeito engraçado para manter o equilíbrio.",
+    "enunciado": "Qual é a ideia principal do texto?",
+    "opcoes": [
+      "As habilidades e características dos pinguins.",
+      "Como os pinguins voam para lugares quentes.",
+      "Por que os pinguins vivem nas florestas tropicais."
+    ],
+    "correta": 0,
+    "explicacao": "O texto explica como os pinguins se movem na água e no gelo, mesmo sem voar.",
+    "tiposErradas": [
+      "contrario",
+      "inventado"
+    ]
+  },
+  {
+    "id": 42,
+    "nivel": 3,
+    "textoBase": "Léo sempre deixava a torneira aberta enquanto escovava os dentes. Um dia, aprendeu na escola que muita água limpa é desperdiçada assim. Desde então, ele fecha a torneira ao escovar e só abre para enxaguar. Agora ensina o irmão mais novo a fazer o mesmo.",
+    "enunciado": "O que o texto mostra sobre Léo?",
+    "opcoes": [
+      "Ele mudou de hábito para economizar água.",
+      "Ele parou de escovar os dentes antes de dormir.",
+      "Ele esqueceu o que aprendeu na aula de ciências."
+    ],
+    "correta": 0,
+    "explicacao": "Depois de aprender sobre desperdício, Léo passou a fechar a torneira e ensinar o irmão.",
+    "tiposErradas": [
+      "inventado",
+      "contrario"
+    ]
+  },
+  {
+    "id": 43,
+    "nivel": 3,
+    "textoBase": "A sala estava escura e apenas uma lanterna iluminava o rosto de vovô. Ele fazia vozes diferentes para cada personagem da lenda antiga. Os netos ouviam atentos debaixo dos cobertores. Quando a história terminou, todos pediram mais uma.",
+    "enunciado": "Qual é o assunto principal da cena?",
+    "opcoes": [
+      "Vovô contando histórias emocionantes aos netos.",
+      "Os netos procurando velas porque acabou a luz.",
+      "Vovô consertando uma lanterna quebrada no quarto."
+    ],
+    "correta": 0,
+    "explicacao": "A luz da lanterna e as vozes diferentes criaram um clima envolvente para a contação de histórias.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ]
+  },
+  {
+    "id": 44,
+    "nivel": 3,
+    "textoBase": "Para fazer o mural da feira cultural, cada grupo pesquisou uma região do Brasil. Uns trouxeram fotos de comidas típicas, outros desenharam danças e roupas. No final, todos colaram os trabalhos num grande mapa. O painel ficou colorido e cheio de informações.",
+    "enunciado": "Qual é a ideia principal do texto?",
+    "opcoes": [
+      "A turma criou junto um mural sobre o Brasil.",
+      "Os alunos viajaram de avião por todo o país.",
+      "Cada aluno fez uma prova individual de história."
+    ],
+    "correta": 0,
+    "explicacao": "Os grupos reuniram pesquisas e desenhos em um único mapa para a feira cultural.",
+    "tiposErradas": [
+      "inventado",
+      "contrario"
+    ]
+  },
+  {
+    "id": 45,
+    "nivel": 3,
+    "textoBase": "O cachorrinho Bolt tinha medo dos fogos de artifício na noite de festa. Ele tremia e se escondia debaixo da cama do quarto. Nina fechou a janela, ligou uma música calma e ficou fazendo carinho nele. Aos poucos, Bolt se acalmou e dormiu.",
+    "enunciado": "Sobre o que fala o texto?",
+    "opcoes": [
+      "Nina ajudando seu cachorro a perder o medo do barulho.",
+      "Bolt latindo bravo para os vizinhos na rua.",
+      "Nina ouvindo música alta para dançar no quarto."
+    ],
+    "correta": 0,
+    "explicacao": "Nina fechou a janela, pôs música suave e deu carinho para tranquilizar o cão assustado.",
+    "tiposErradas": [
+      "contrario",
+      "parcial"
+    ]
+  },
+  {
+    "id": 46,
+    "nivel": 3,
+    "textoBase": "Os indígenas observam a natureza para saber a época certa de plantar e colher. Eles respeitam o tempo dos rios e das matas onde vivem. Muitos conhecimentos são passados dos mais velhos para as crianças por meio de histórias. Assim a cultura do povo permanece viva.",
+    "enunciado": "Qual é a ideia principal desse texto?",
+    "opcoes": [
+      "O respeito e os saberes indígenas sobre a natureza.",
+      "Como construir grandes cidades perto das florestas.",
+      "Por que as crianças não ouvem os mais velhos."
+    ],
+    "correta": 0,
+    "explicacao": "O texto destaca o respeito ambiental e a transmissão de saberes tradicionais dos indígenas.",
+    "tiposErradas": [
+      "inventado",
+      "contrario"
+    ]
+  },
+  {
+    "id": 47,
+    "nivel": 3,
+    "textoBase": "Sofia queria muito um livro novo, mas a livraria estava fechada no domingo. A mãe sugeriu irem à biblioteca pública do bairro. Lá Sofia encontrou várias histórias legais e emprestou duas de graça. Voltou para casa feliz com sua descoberta.",
+    "enunciado": "O que podemos concluir dessa história?",
+    "opcoes": [
+      "A biblioteca foi uma ótima solução para Sofia ler.",
+      "Sofia ficou sem ler porque não pôde comprar o livro.",
+      "A mãe comprou dois livros caros na livraria."
+    ],
+    "correta": 0,
+    "explicacao": "Mesmo com a livraria fechada, Sofia conseguiu ótimos livros emprestados na biblioteca.",
+    "tiposErradas": [
+      "contrario",
+      "inventado"
+    ]
+  },
+  {
+    "id": 48,
+    "nivel": 3,
+    "textoBase": "Durante o inverno, alguns animais como os ursos dormem por muitos dias seguidos. Antes disso, eles comem bastante para guardar energia no corpo. Quando o frio intenso passa e a primavera chega, eles despertam. Esse longo sono ajuda a sobreviver quando falta comida.",
+    "enunciado": "Qual é o assunto principal do texto?",
+    "opcoes": [
+      "Como alguns animais descansam para vencer o inverno.",
+      "Por que os ursos preferem comer frutas no verão.",
+      "Como os animais fogem das florestas na primavera."
+    ],
+    "correta": 0,
+    "explicacao": "O texto explica a hibernação como forma de sobrevivência durante o inverno rigoroso.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ]
+  },
+  {
+    "id": 49,
+    "nivel": 3,
+    "textoBase": "Beto trocou de escola e não conhecia ninguém na nova sala. No primeiro recreio, ficou sentado sozinho perto do banco. Dois meninos se aproximaram e o chamaram para jogar bola. No fim da aula, Beto já tinha feito novos amigos.",
+    "enunciado": "Qual é a ideia principal do texto?",
+    "opcoes": [
+      "Beto foi acolhido e fez amigos na escola nova.",
+      "Beto brigou com os colegas no primeiro dia.",
+      "Beto voltou para sua antiga escola no dia seguinte."
+    ],
+    "correta": 0,
+    "explicacao": "O convite dos colegas no recreio ajudou Beto a se integrar e fazer amizades.",
+    "tiposErradas": [
+      "contrario",
+      "inventado"
+    ]
+  },
+  {
+    "id": 50,
+    "nivel": 3,
+    "textoBase": "Os livros usados que ficavam guardados na prateleira de Ana já tinham sido lidos várias vezes. Ela conversou com os pais e decidiu doar os exemplares para uma creche do bairro. As crianças pequenas ficaram encantadas com as figuras coloridas. Ana percebeu que compartilhar traz muita alegria.",
+    "enunciado": "Qual é a mensagem principal desse texto?",
+    "opcoes": [
+      "Doar livros leva alegria a outras crianças.",
+      "Guardar livros velhos evita que eles estraguem.",
+      "Ana precisava comprar uma estante maior."
+    ],
+    "correta": 0,
+    "explicacao": "Ao doar seus livros já lidos, Ana proporcionou alegria às crianças da creche e sentiu-se feliz.",
+    "tiposErradas": [
+      "contrario",
+      "inventado"
+    ]
+  }
+]

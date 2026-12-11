@@ -1,0 +1,902 @@
+[
+  {
+    "id": 1,
+    "enunciado": "No parque ecológico entraram 248 visitantes pela manhã e 137 à tarde. Quantos visitantes foram ao parque nesse dia?",
+    "opcoes": [
+      "375",
+      "385",
+      "392"
+    ],
+    "correta": 1,
+    "explicacao": "Somando 248 + 137, encontramos 385 visitantes ao todo.",
+    "bncc": "EF03MA06",
+    "emoji": "🌳",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 2,
+    "enunciado": "Uma caixa tinha 415 tampinhas coloridas. A professora usou 168 na aula de arte. Quantas tampinhas sobraram na caixa?",
+    "opcoes": [
+      "353",
+      "257",
+      "247"
+    ],
+    "correta": 2,
+    "explicacao": "Tirando 168 de 415 (415 - 168), sobram 247 tampinhas.",
+    "bncc": "EF03MA06",
+    "emoji": "🎨",
+    "tiposErradas": [
+      "subtraiu_ao_contrario",
+      "dez_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "enunciado": "No álbum de animais cabem 320 figurinhas e Caio já colou 185. Quantas figurinhas faltam para completar o álbum?",
+    "opcoes": [
+      "136",
+      "145",
+      "135"
+    ],
+    "correta": 2,
+    "explicacao": "De 185 até 320 faltam 135 figurinhas (320 - 185 = 135).",
+    "bncc": "EF03MA06",
+    "emoji": "🦁",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 4,
+    "enunciado": "Helena leu 184 páginas de um livro e seu primo leu 139 páginas. Quantas páginas Helena leu a mais que o primo?",
+    "opcoes": [
+      "45",
+      "55",
+      "46"
+    ],
+    "correta": 0,
+    "explicacao": "Comparando 184 e 139, fazemos 184 - 139 = 45 páginas a mais.",
+    "bncc": "EF03MA06",
+    "emoji": "📚",
+    "tiposErradas": [
+      "subtraiu_ao_contrario",
+      "um_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 5,
+    "enunciado": "Na barraca da quermesse foram vendidos 196 copos de suco de caju e 158 de acerola. Quantos copos de suco foram vendidos ao todo?",
+    "opcoes": [
+      "344",
+      "354",
+      "362"
+    ],
+    "correta": 1,
+    "explicacao": "Juntando 196 + 158, temos 354 copos de suco vendidos.",
+    "bncc": "EF03MA06",
+    "emoji": "🥤",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "enunciado": "O padeiro assou 460 pães de queijo e vendeu 285 até o meio-dia. Quantos pães de queijo ainda restam?",
+    "opcoes": [
+      "225",
+      "175",
+      "185"
+    ],
+    "correta": 1,
+    "explicacao": "Subtraindo 285 de 460 (460 - 285), restam 175 pães de queijo.",
+    "bncc": "EF03MA06",
+    "emoji": "🧀",
+    "tiposErradas": [
+      "subtraiu_ao_contrario",
+      "dez_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 7,
+    "enunciado": "A pista de corrida tem 450 metros e Lucas já correu 275 metros. Quantos metros faltam para ele cruzar a chegada?",
+    "opcoes": [
+      "225",
+      "175",
+      "165"
+    ],
+    "correta": 1,
+    "explicacao": "Para completar 450 metros a partir de 275, faltam 175 metros (450 - 275).",
+    "bncc": "EF03MA06",
+    "emoji": "🏃",
+    "tiposErradas": [
+      "subtraiu_ao_contrario",
+      "dez_a_menos"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "enunciado": "Na coleção de selos, Sofia tem 234 selos e Marina tem 178. Quantos selos Marina tem a menos que Sofia?",
+    "opcoes": [
+      "56",
+      "57",
+      "66"
+    ],
+    "correta": 0,
+    "explicacao": "A diferença entre 234 e 178 é 56 selos (234 - 178 = 56).",
+    "bncc": "EF03MA06",
+    "emoji": "✉️",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 9,
+    "enunciado": "Em um viveiro havia 167 mudas de ipê e chegaram mais 246 mudas. Com quantas mudas o viveiro ficou?",
+    "opcoes": [
+      "413",
+      "403",
+      "313"
+    ],
+    "correta": 0,
+    "explicacao": "Somando 167 + 246, o viveiro ficou com 413 mudas.",
+    "bncc": "EF03MA06",
+    "emoji": "🌱",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 10,
+    "enunciado": "O ônibus interestadual percorreu 218 quilômetros de manhã e 195 quilômetros à tarde. Quantos quilômetros ele andou no total?",
+    "opcoes": [
+      "403",
+      "413",
+      "421"
+    ],
+    "correta": 1,
+    "explicacao": "Somando 218 + 195, o ônibus percorreu 413 quilômetros.",
+    "bncc": "EF03MA06",
+    "emoji": "🚌",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 11,
+    "enunciado": "Havia 382 folhas de cartolina no armário da escola. Foram usadas 194 na feira cultural. Quantas folhas sobraram?",
+    "opcoes": [
+      "188",
+      "212",
+      "198"
+    ],
+    "correta": 0,
+    "explicacao": "Fazendo 382 - 194, sobraram 188 folhas de cartolina.",
+    "bncc": "EF03MA06",
+    "emoji": "📄",
+    "tiposErradas": [
+      "subtraiu_ao_contrario",
+      "dez_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 12,
+    "enunciado": "Para encher um tanque são necessários 400 litros de água. Já foram colocados 235 litros. Quantos litros ainda faltam?",
+    "opcoes": [
+      "235",
+      "165",
+      "175"
+    ],
+    "correta": 1,
+    "explicacao": "De 235 para 400 faltam 165 litros (400 - 235 = 165).",
+    "bncc": "EF03MA06",
+    "emoji": "💧",
+    "tiposErradas": [
+      "subtraiu_ao_contrario",
+      "dez_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "enunciado": "Na partida de basquete, a equipe Laranja fez 126 pontos e a equipe Roxa fez 98. Quantos pontos a equipe Laranja fez a mais?",
+    "opcoes": [
+      "32",
+      "28",
+      "38"
+    ],
+    "correta": 1,
+    "explicacao": "Subtraindo 98 de 126 (126 - 98), a diferença é de 28 pontos.",
+    "bncc": "EF03MA06",
+    "emoji": "🏀",
+    "tiposErradas": [
+      "subtraiu_ao_contrario",
+      "dez_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 14,
+    "enunciado": "Tio Carlos colheu 257 cajuás no sábado e 189 no domingo. Quantos cajuás ele colheu nos dois dias juntos?",
+    "opcoes": [
+      "436",
+      "446",
+      "346"
+    ],
+    "correta": 1,
+    "explicacao": "Somando 257 + 189, tio Carlos colheu 446 cajuás.",
+    "bncc": "EF03MA06",
+    "emoji": "🥭",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 15,
+    "enunciado": "Na loja de esportes havia 430 bolas de vôlei. Foram vendidas 265 no mês. Quantas bolas ficaram na loja?",
+    "opcoes": [
+      "235",
+      "155",
+      "165"
+    ],
+    "correta": 2,
+    "explicacao": "Tirando 265 de 430 (430 - 265), ficaram 165 bolas.",
+    "bncc": "EF03MA06",
+    "emoji": "🏐",
+    "tiposErradas": [
+      "subtraiu_ao_contrario",
+      "dez_a_menos"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 16,
+    "enunciado": "A biblioteca tinha 540 livros. Chegaram 185 livros novos e 95 foram emprestados. Quantos livros ficaram na biblioteca?",
+    "opcoes": [
+      "725",
+      "620",
+      "630"
+    ],
+    "correta": 2,
+    "explicacao": "Primeiro juntamos 540 + 185 = 725 livros; depois tiramos 95 emprestados: 725 - 95 = 630.",
+    "bncc": "EF03MA06",
+    "emoji": "📖",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 17,
+    "enunciado": "No armazém havia 485 sacos de farinha. Venderam 210 pela manhã e 135 à tarde. Quantos sacos sobraram no armazém?",
+    "opcoes": [
+      "140",
+      "141",
+      "150"
+    ],
+    "correta": 0,
+    "explicacao": "Foram vendidos 210 + 135 = 345 sacos. Sobraram 485 - 345 = 140 sacos.",
+    "bncc": "EF03MA06",
+    "emoji": "🌾",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 18,
+    "enunciado": "A escola precisa arrecadar 850 agasalhos na campanha. Já conseguiu 380 na primeira semana e 295 na segunda. Quantos agasalhos faltam?",
+    "opcoes": [
+      "175",
+      "176",
+      "185"
+    ],
+    "correta": 0,
+    "explicacao": "Já foram arrecadados 380 + 295 = 675 agasalhos. Faltam 850 - 675 = 175.",
+    "bncc": "EF03MA06",
+    "emoji": "🧥",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 19,
+    "enunciado": "No campeonato, Pedro fez 485 pontos e Lucas fez 348 pontos. Quantos pontos Lucas precisa fazer para alcançar Pedro?",
+    "opcoes": [
+      "143",
+      "138",
+      "137"
+    ],
+    "correta": 2,
+    "explicacao": "Para alcançar 485 saindo de 348, faltam 485 - 348 = 137 pontos.",
+    "bncc": "EF03MA06",
+    "emoji": "🎮",
+    "tiposErradas": [
+      "subtraiu_ao_contrario",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 20,
+    "enunciado": "Um caminhão transportava 620 caixas de leite. Deixou 245 no mercado A e 180 no mercado B. Quantas caixas ainda estão no caminhão?",
+    "opcoes": [
+      "196",
+      "205",
+      "195"
+    ],
+    "correta": 2,
+    "explicacao": "Foram entregues 245 + 180 = 425 caixas. Ainda restam 620 - 425 = 195 caixas.",
+    "bncc": "EF03MA06",
+    "emoji": "🚚",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 21,
+    "enunciado": "Na escola estudam 468 alunos no turno da manhã e 385 no turno da tarde. Quantos alunos estudam na escola nos dois turnos?",
+    "opcoes": [
+      "853",
+      "843",
+      "753"
+    ],
+    "correta": 0,
+    "explicacao": "Somando 468 + 385, encontramos 853 alunos ao todo.",
+    "bncc": "EF03MA06",
+    "emoji": "🏫",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 22,
+    "enunciado": "Dona Marta fez 320 salgados pela manhã e 290 à tarde. Se já vendeu 475 salgados, quantos ainda faltam vender?",
+    "opcoes": [
+      "136",
+      "145",
+      "135"
+    ],
+    "correta": 2,
+    "explicacao": "Ela fez 320 + 290 = 610 salgados. Tirando os 475 vendidos, faltam 135.",
+    "bncc": "EF03MA06",
+    "emoji": "🥟",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 23,
+    "enunciado": "Um tanque comporta 900 litros de água. Tinha 540 litros e recebeu mais 215 litros. Quantos litros faltam para encher o tanque?",
+    "opcoes": [
+      "146",
+      "145",
+      "155"
+    ],
+    "correta": 1,
+    "explicacao": "O tanque ficou com 540 + 215 = 755 litros. Para 900 litros faltam 900 - 755 = 145.",
+    "bncc": "EF03MA06",
+    "emoji": "🚰",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 24,
+    "enunciado": "No museu passaram 734 visitantes no sábado e 589 no domingo. Quantos visitantes o museu recebeu a mais no sábado?",
+    "opcoes": [
+      "146",
+      "145",
+      "155"
+    ],
+    "correta": 1,
+    "explicacao": "Comparando os dois dias, fazemos 734 - 589 = 145 visitantes a mais no sábado.",
+    "bncc": "EF03MA06",
+    "emoji": "🏛️",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 25,
+    "enunciado": "Mariana tinha 345 adesivos. Ganhou 128 da tia e deu 95 para sua irmã. Com quantos adesivos Mariana ficou?",
+    "opcoes": [
+      "473",
+      "378",
+      "368"
+    ],
+    "correta": 1,
+    "explicacao": "Mariana ficou com 345 + 128 = 473 adesivos; depois deu 95: 473 - 95 = 378.",
+    "bncc": "EF03MA06",
+    "emoji": "⭐",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 26,
+    "enunciado": "O auditório tem 800 lugares. Já foram vendidos 435 ingressos pela internet e 240 na bilheteria. Quantos lugares ainda estão livres?",
+    "opcoes": [
+      "125",
+      "126",
+      "135"
+    ],
+    "correta": 0,
+    "explicacao": "Foram vendidos 435 + 240 = 675 ingressos. Sobram 800 - 675 = 125 lugares.",
+    "bncc": "EF03MA06",
+    "emoji": "🎭",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "enunciado": "Na fazenda foram colhidos 576 abacaxis na segunda-feira e 368 na terça-feira. Quantos abacaxis foram colhidos ao todo?",
+    "opcoes": [
+      "944",
+      "934",
+      "844"
+    ],
+    "correta": 0,
+    "explicacao": "Juntando 576 + 368, foram colhidos 944 abacaxis.",
+    "bncc": "EF03MA06",
+    "emoji": "🍍",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "enunciado": "Havia 750 tijolos na construção. Os pedreiros usaram 385 no muro e depois chegaram mais 160 tijolos. Quantos tijolos há agora?",
+    "opcoes": [
+      "365",
+      "525",
+      "515"
+    ],
+    "correta": 1,
+    "explicacao": "Sobraram 750 - 385 = 365 tijolos; com mais 160, ficaram 365 + 160 = 525.",
+    "bncc": "EF03MA06",
+    "emoji": "🧱",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "enunciado": "Um álbum completo tem 720 figurinhas. Igor já tem 465 e ganhou um pacote com 85 figurinhas novas. Quantas ainda faltam?",
+    "opcoes": [
+      "170",
+      "171",
+      "180"
+    ],
+    "correta": 0,
+    "explicacao": "Igor passou a ter 465 + 85 = 550 figurinhas. Faltam 720 - 550 = 170 figurinhas.",
+    "bncc": "EF03MA06",
+    "emoji": "📒",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "enunciado": "Na maratona infantil, Bia correu 640 metros e Clara correu 485 metros. Quantos metros Clara correu a menos que Bia?",
+    "opcoes": [
+      "155",
+      "156",
+      "165"
+    ],
+    "correta": 0,
+    "explicacao": "Subtraindo 485 de 640 (640 - 485), Clara correu 155 metros a menos.",
+    "bncc": "EF03MA06",
+    "emoji": "🏅",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "enunciado": "O trem partiu com 512 passageiros. Na primeira estação desceram 145 e subiram 98. Quantos passageiros seguiram viagem?",
+    "opcoes": [
+      "465",
+      "367",
+      "475"
+    ],
+    "correta": 0,
+    "explicacao": "Ficaram 512 - 145 = 367 passageiros; com os 98 que subiram, são 367 + 98 = 465.",
+    "bncc": "EF03MA06",
+    "emoji": "🚆",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "enunciado": "A gráfica imprimiu 920 folhetos e entregou 648 para a escola. Quantos folhetos ainda ficaram na gráfica?",
+    "opcoes": [
+      "328",
+      "272",
+      "282"
+    ],
+    "correta": 1,
+    "explicacao": "Subtraindo 648 de 920 (920 - 648), ficaram 272 folhetos.",
+    "bncc": "EF03MA06",
+    "emoji": "🖨️",
+    "tiposErradas": [
+      "subtraiu_ao_contrario",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 33,
+    "enunciado": "Para uma festa foram comprados 350 balões azuis e 280 balões brancos. Durante a decoração estouraram 45. Quantos balões sobraram?",
+    "opcoes": [
+      "630",
+      "575",
+      "585"
+    ],
+    "correta": 2,
+    "explicacao": "Havia 350 + 280 = 630 balões; tirando os 45 que estouraram, sobraram 585.",
+    "bncc": "EF03MA06",
+    "emoji": "🎈",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 34,
+    "enunciado": "Uma enciclopédia tem 950 páginas. Tiago já leu 375 páginas no mês passado e 285 neste mês. Quantas páginas faltam ler?",
+    "opcoes": [
+      "290",
+      "291",
+      "300"
+    ],
+    "correta": 0,
+    "explicacao": "Tiago já leu 375 + 285 = 660 páginas. Faltam 950 - 660 = 290 páginas.",
+    "bncc": "EF03MA06",
+    "emoji": "📘",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 35,
+    "enunciado": "No pomar do sítio há 487 laranjeiras e 395 limoeiros. Quantas árvores frutíferas há ao todo nesse pomar?",
+    "opcoes": [
+      "882",
+      "872",
+      "782"
+    ],
+    "correta": 0,
+    "explicacao": "Somando 487 + 395, encontramos 882 árvores ao todo.",
+    "bncc": "EF03MA06",
+    "emoji": "🍊",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "enunciado": "Davi tinha 520 pontos no jogo. Perdeu 175 pontos em uma fase e ganhou 230 na fase seguinte. Com quantos pontos ele ficou?",
+    "opcoes": [
+      "345",
+      "575",
+      "565"
+    ],
+    "correta": 1,
+    "explicacao": "Após perder 175, ficou com 520 - 175 = 345 pontos; ganhando 230, foi para 575.",
+    "bncc": "EF03MA06",
+    "emoji": "🕹️",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 37,
+    "enunciado": "A meta da reciclagem é juntar 1000 latinhas. A turma A juntou 435 e a turma B juntou 390. Quantas latinhas faltam para a meta?",
+    "opcoes": [
+      "176",
+      "175",
+      "185"
+    ],
+    "correta": 1,
+    "explicacao": "As duas turmas juntaram 435 + 390 = 825 latinhas. Faltam 1000 - 825 = 175.",
+    "bncc": "EF03MA06",
+    "emoji": "♻️",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "enunciado": "No supermercado havia 842 pacotes de biscoito. Foram vendidos 567 no fim de semana. Quantos pacotes restaram?",
+    "opcoes": [
+      "325",
+      "275",
+      "285"
+    ],
+    "correta": 1,
+    "explicacao": "Tirando 567 de 842 (842 - 567), restaram 275 pacotes de biscoito.",
+    "bncc": "EF03MA06",
+    "emoji": "🍪",
+    "tiposErradas": [
+      "subtraiu_ao_contrario",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "enunciado": "Luana tem 615 conchinhas e sua prima tem 478. Quantas conchinhas a prima precisa juntar para ficar com a mesma quantidade de Luana?",
+    "opcoes": [
+      "137",
+      "138",
+      "147"
+    ],
+    "correta": 0,
+    "explicacao": "A diferença entre 615 e 478 é 137 conchinhas (615 - 478 = 137).",
+    "bncc": "EF03MA06",
+    "emoji": "🐚",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "enunciado": "Em uma caixa havia 430 botões. Mamãe colocou mais 285 botões e depois usou 190 para costurar. Quantos botões ficaram na caixa?",
+    "opcoes": [
+      "715",
+      "535",
+      "525"
+    ],
+    "correta": 2,
+    "explicacao": "Havia 430 + 285 = 715 botões; usando 190, ficaram 715 - 190 = 525 botões.",
+    "bncc": "EF03MA06",
+    "emoji": "🧵",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 41,
+    "enunciado": "Na feira do livro foram vendidos 469 livros infantis e 374 livros de aventuras. Quantos livros foram vendidos ao todo?",
+    "opcoes": [
+      "833",
+      "743",
+      "843"
+    ],
+    "correta": 2,
+    "explicacao": "Somando 469 + 374, foram vendidos 843 livros ao todo.",
+    "bncc": "EF03MA06",
+    "emoji": "📕",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "enunciado": "O caminhão de entrega saiu com 680 garrafas de água. Entregou 295 na escola e 210 no clube. Quantas garrafas ainda sobraram?",
+    "opcoes": [
+      "175",
+      "176",
+      "185"
+    ],
+    "correta": 0,
+    "explicacao": "Foram entregues 295 + 210 = 505 garrafas. Sobraram 680 - 505 = 175 garrafas.",
+    "bncc": "EF03MA06",
+    "emoji": "🧴",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 43,
+    "enunciado": "Para construir uma maquete são necessários 700 palitos. Gabriel já tem 285 e ganhou 240 do amigo. Quantos palitos ainda faltam?",
+    "opcoes": [
+      "176",
+      "165",
+      "175"
+    ],
+    "correta": 2,
+    "explicacao": "Gabriel tem 285 + 240 = 525 palitos. Para 700 palitos faltam 700 - 525 = 175.",
+    "bncc": "EF03MA06",
+    "emoji": "🏠",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "enunciado": "Na gincana escolar, a equipe Sol marcou 815 pontos e a equipe Lua marcou 648. Quantos pontos a equipe Sol fez a mais?",
+    "opcoes": [
+      "233",
+      "177",
+      "167"
+    ],
+    "correta": 2,
+    "explicacao": "Subtraindo 648 de 815 (815 - 648), a equipe Sol fez 167 pontos a mais.",
+    "bncc": "EF03MA06",
+    "emoji": "☀️",
+    "tiposErradas": [
+      "subtraiu_ao_contrario",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 45,
+    "enunciado": "Havia 590 mudas no viveiro. Foram plantadas 245 na praça e chegaram 180 mudas novas. Quantas mudas há no viveiro agora?",
+    "opcoes": [
+      "525",
+      "345",
+      "515"
+    ],
+    "correta": 0,
+    "explicacao": "Após plantar 245, sobraram 590 - 245 = 345 mudas; com mais 180, ficaram 525.",
+    "bncc": "EF03MA06",
+    "emoji": "🌲",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 46,
+    "enunciado": "O reservatório tinha 960 litros de água. Foram gastos 385 litros pela manhã e 290 à tarde. Quantos litros restaram?",
+    "opcoes": [
+      "286",
+      "295",
+      "285"
+    ],
+    "correta": 2,
+    "explicacao": "Foram gastos 385 + 290 = 675 litros. Restaram 960 - 675 = 285 litros.",
+    "bncc": "EF03MA06",
+    "emoji": "💦",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 47,
+    "enunciado": "Na coleção de tampinhas, Enzo juntou 548 tampinhas e Rafaela juntou 389. Quantas tampinhas eles juntaram juntos?",
+    "opcoes": [
+      "927",
+      "837",
+      "937"
+    ],
+    "correta": 2,
+    "explicacao": "Somando 548 + 389, eles juntaram 937 tampinhas ao todo.",
+    "bncc": "EF03MA06",
+    "emoji": "🔵",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 48,
+    "enunciado": "A loja recebeu 850 cadernos. Vendeu 375 na segunda-feira e 290 na terça-feira. Quantos cadernos ainda faltam vender?",
+    "opcoes": [
+      "186",
+      "195",
+      "185"
+    ],
+    "correta": 2,
+    "explicacao": "Foram vendidos 375 + 290 = 665 cadernos. Faltam vender 850 - 665 = 185.",
+    "bncc": "EF03MA06",
+    "emoji": "📓",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "enunciado": "Uma estrada tem 900 quilômetros. O ônibus já percorreu 465 quilômetros e depois mais 260. Quantos quilômetros faltam para o destino?",
+    "opcoes": [
+      "176",
+      "185",
+      "175"
+    ],
+    "correta": 2,
+    "explicacao": "O ônibus já andou 465 + 260 = 725 quilômetros. Faltam 900 - 725 = 175 quilômetros.",
+    "bncc": "EF03MA06",
+    "emoji": "🛣️",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 50,
+    "enunciado": "No início do dia havia 640 pães na padaria. Foram vendidos 485 e assados mais 230. Com quantos pães a padaria ficou?",
+    "opcoes": [
+      "386",
+      "385",
+      "375"
+    ],
+    "correta": 1,
+    "explicacao": "Sobraram 640 - 485 = 155 pães; com mais 230 assados, ficaram 155 + 230 = 385 pães.",
+    "bncc": "EF03MA06",
+    "emoji": "🥖",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  }
+]

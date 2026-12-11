@@ -1,0 +1,722 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é a separação de sílabas correta da palavra 'borboleta'?",
+    "opcoes": [
+      "bo-rbo-le-ta",
+      "bor-bo-le-ta",
+      "bor-bo-let-a"
+    ],
+    "correta": 1,
+    "explicacao": "Borboleta tem 4 sílabas: bor-bo-le-ta.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 2,
+    "enunciado": "Quantas sílabas tem a palavra 'chocalho'?",
+    "opcoes": [
+      "4",
+      "2",
+      "3"
+    ],
+    "correta": 2,
+    "explicacao": "Chocalho tem 3 sílabas: cho-ca-lho.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "enunciado": "Qual é a separação de sílabas certa de 'princesa'?",
+    "opcoes": [
+      "prin-ce-sa",
+      "pri-nce-sa",
+      "prin-ces-a"
+    ],
+    "correta": 0,
+    "explicacao": "Princesa separa-se assim: prin-ce-sa.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 4,
+    "enunciado": "Se trocarmos 'bri' por 'fa' na palavra 'brilha', qual palavra formamos?",
+    "opcoes": [
+      "filha",
+      "falha",
+      "folha"
+    ],
+    "correta": 1,
+    "explicacao": "Trocando BRI por FA em brilha, formamos falha.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "enunciado": "Quantas sílabas tem a palavra 'brinquedo'?",
+    "opcoes": [
+      "3",
+      "4",
+      "2"
+    ],
+    "correta": 0,
+    "explicacao": "Brinquedo tem 3 sílabas: brin-que-do.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 7,
+    "enunciado": "Juntando as sílabas 'flo' + 'res' + 'ta', qual palavra formamos?",
+    "opcoes": [
+      "florestal",
+      "floresta",
+      "floreta"
+    ],
+    "correta": 1,
+    "explicacao": "Juntando flo-res-ta formamos floresta.",
+    "tiposErradas": [
+      "sobra-letra",
+      "falta-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual é a separação de sílabas correta de 'cachoeira'?",
+    "opcoes": [
+      "ca-choe-i-ra",
+      "cach-o-ei-ra",
+      "ca-cho-ei-ra"
+    ],
+    "correta": 2,
+    "explicacao": "Cachoeira tem 4 sílabas: ca-cho-ei-ra.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 9,
+    "enunciado": "Se tirarmos a sílaba 'es' do início de 'espelho', o que sobra?",
+    "opcoes": [
+      "pelho",
+      "elho",
+      "espe"
+    ],
+    "correta": 0,
+    "explicacao": "Tirando ES de es-pe-lho, sobra pelho.",
+    "tiposErradas": [
+      "conta-errada",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual é a sílaba do meio da palavra 'galinheiro'?",
+    "opcoes": [
+      "nho",
+      "nhei",
+      "li"
+    ],
+    "correta": 1,
+    "explicacao": "Na palavra ga-li-nhei-ro, a sílaba NHEI fica no meio.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 12,
+    "enunciado": "Qual é a separação de sílabas certa de 'presunto'?",
+    "opcoes": [
+      "pre-sun-to",
+      "pres-un-to",
+      "pre-su-nto"
+    ],
+    "correta": 0,
+    "explicacao": "Presunto se separa em pre-sun-to.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "enunciado": "Trocando 'cho' por 'ra' em 'chato', qual palavra formamos?",
+    "opcoes": [
+      "pato",
+      "rato",
+      "gato"
+    ],
+    "correta": 1,
+    "explicacao": "Trocando CHA por RA em chato, nasce rato.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 14,
+    "enunciado": "Quantas sílabas tem a palavra 'travesseiro'?",
+    "opcoes": [
+      "3",
+      "5",
+      "4"
+    ],
+    "correta": 2,
+    "explicacao": "Travesseiro tem 4 sílabas: tra-ves-sei-ro (SS se separa).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 15,
+    "enunciado": "Qual é a separação correta de 'planta'?",
+    "opcoes": [
+      "plan-ta",
+      "pla-nta",
+      "p-lan-ta"
+    ],
+    "correta": 0,
+    "explicacao": "Planta tem 2 sílabas: plan-ta.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 16,
+    "enunciado": "Se juntarmos 'co' + 'zi' + 'nha', qual palavra formamos?",
+    "opcoes": [
+      "cozina",
+      "cozinha",
+      "cosinha"
+    ],
+    "correta": 1,
+    "explicacao": "Co-zi-nha forma a palavra cozinha.",
+    "tiposErradas": [
+      "falta-letra",
+      "troca-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 18,
+    "enunciado": "Quantas sílabas tem a palavra 'estrela'?",
+    "opcoes": [
+      "3",
+      "2",
+      "4"
+    ],
+    "correta": 0,
+    "explicacao": "Estrela tem 3 sílabas: es-tre-la.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual é a última sílaba da palavra 'borracha'?",
+    "opcoes": [
+      "ra",
+      "cha",
+      "bor"
+    ],
+    "correta": 1,
+    "explicacao": "Em bor-ra-cha, a última sílaba é CHA.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 20,
+    "enunciado": "Qual é a separação de sílabas certa de 'gramado'?",
+    "opcoes": [
+      "gr-a-ma-do",
+      "gram-a-do",
+      "gra-ma-do"
+    ],
+    "correta": 2,
+    "explicacao": "Gramado tem 3 sílabas: gra-ma-do.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 21,
+    "enunciado": "Se trocarmos 'ma' por 'pa' na palavra 'manha', qual palavra formamos?",
+    "opcoes": [
+      "panha",
+      "palha",
+      "pata"
+    ],
+    "correta": 0,
+    "explicacao": "Trocando MA por PA em manha, formamos panha.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 22,
+    "enunciado": "Quantas sílabas tem a palavra 'dragão'?",
+    "opcoes": [
+      "3",
+      "2",
+      "1"
+    ],
+    "correta": 1,
+    "explicacao": "Dragão tem 2 sílabas: dra-gão.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 24,
+    "enunciado": "Qual é a separação correta de 'flauta'?",
+    "opcoes": [
+      "flau-ta",
+      "fla-u-ta",
+      "f-lau-ta"
+    ],
+    "correta": 0,
+    "explicacao": "Flauta tem 2 sílabas: flau-ta.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 25,
+    "enunciado": "Juntando 'ca' + 'mi' + 'nhão', formamos qual palavra?",
+    "opcoes": [
+      "caminão",
+      "caminhão",
+      "caminhao"
+    ],
+    "correta": 1,
+    "explicacao": "Ca-mi-nhão forma caminhão, com NH e til.",
+    "tiposErradas": [
+      "falta-letra",
+      "falta-letra"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 26,
+    "enunciado": "Na frase 'O passarinho cantou na janela.', qual é a separação certa de 'passarinho'?",
+    "opcoes": [
+      "pa-ssa-ri-nho",
+      "pas-sa-rin-ho",
+      "pas-sa-ri-nho"
+    ],
+    "correta": 2,
+    "explicacao": "As letras SS ficam em sílabas diferentes e NH fica junto: pas-sa-ri-nho.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "enunciado": "Na frase 'A professora escreveu no quadro.', quantas sílabas tem 'professora'?",
+    "opcoes": [
+      "4",
+      "3",
+      "5"
+    ],
+    "correta": 0,
+    "explicacao": "Professora tem 4 sílabas: pro-fes-so-ra.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "enunciado": "Qual é a separação correta de 'carroça'?",
+    "opcoes": [
+      "ca-rro-ça",
+      "car-ro-ça",
+      "car-roç-a"
+    ],
+    "correta": 1,
+    "explicacao": "RR se separa na divisão silábica: car-ro-ça.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "enunciado": "Na frase 'O bombeiro apagou o incêndio.', qual é a separação certa de 'bombeiro'?",
+    "opcoes": [
+      "bo-mbei-ro",
+      "bom-be-i-ro",
+      "bom-bei-ro"
+    ],
+    "correta": 2,
+    "explicacao": "Bombeiro tem 3 sílabas: bom-bei-ro.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "enunciado": "Quantas sílabas tem a palavra 'bicicleta' na frase 'Pedalei minha bicicleta.'?",
+    "opcoes": [
+      "4",
+      "3",
+      "5"
+    ],
+    "correta": 0,
+    "explicacao": "Bicicleta tem 4 sílabas: bi-ci-cle-ta.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "enunciado": "Qual palavra de 4 sílabas está separada corretamente?",
+    "opcoes": [
+      "am-a-re-lo",
+      "a-ma-re-lo",
+      "a-ma-rel-o"
+    ],
+    "correta": 1,
+    "explicacao": "Amarelo tem 4 sílabas: a-ma-re-lo.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "enunciado": "Na frase 'O ciclista usou capacete.', qual é a separação certa de 'capacete'?",
+    "opcoes": [
+      "cap-a-ce-te",
+      "ca-pa-cet-e",
+      "ca-pa-ce-te"
+    ],
+    "correta": 2,
+    "explicacao": "Capacete tem 4 sílabas: ca-pa-ce-te.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 33,
+    "enunciado": "Se trocarmos 'car' por 'bar' em 'carroça', qual palavra nova formamos?",
+    "opcoes": [
+      "barroça",
+      "barata",
+      "barraca"
+    ],
+    "correta": 0,
+    "explicacao": "Trocando CAR por BAR em carroça, formamos barroça.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 34,
+    "enunciado": "Na frase 'Comemos melancia gelada.', qual é a separação correta de 'melancia'?",
+    "opcoes": [
+      "me-lan-cia",
+      "me-lan-ci-a",
+      "mel-an-ci-a"
+    ],
+    "correta": 1,
+    "explicacao": "Melancia tem 4 sílabas: me-lan-ci-a.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 35,
+    "enunciado": "Quantas sílabas tem a palavra 'escorregador'?",
+    "opcoes": [
+      "4",
+      "6",
+      "5"
+    ],
+    "correta": 2,
+    "explicacao": "Escorregador tem 5 sílabas: es-cor-re-ga-dor.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "enunciado": "Qual é a separação correta da palavra 'piscina'?",
+    "opcoes": [
+      "pis-ci-na",
+      "pi-sci-na",
+      "pis-cin-a"
+    ],
+    "correta": 0,
+    "explicacao": "O S e o C ficam separados: pis-ci-na.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 37,
+    "enunciado": "Na frase 'A criança ganhou um presente.', qual é a separação certa de 'criança'?",
+    "opcoes": [
+      "crian-ça",
+      "cri-an-ça",
+      "cri-a-nça"
+    ],
+    "correta": 1,
+    "explicacao": "Criança tem 3 sílabas: cri-an-ça.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "enunciado": "Quantas sílabas tem a palavra 'tartaruga' na frase 'A tartaruga nadou.'?",
+    "opcoes": [
+      "3",
+      "5",
+      "4"
+    ],
+    "correta": 2,
+    "explicacao": "Tartaruga tem 4 sílabas: tar-ta-ru-ga.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "enunciado": "Qual é a separação certa de 'girassol'?",
+    "opcoes": [
+      "gi-ras-sol",
+      "gi-ra-ssol",
+      "gir-as-sol"
+    ],
+    "correta": 0,
+    "explicacao": "As letras SS se separam: gi-ras-sol.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "enunciado": "Na frase 'O astronauta olhou a Lua.', quantas sílabas tem 'astronauta'?",
+    "opcoes": [
+      "3",
+      "4",
+      "5"
+    ],
+    "correta": 1,
+    "explicacao": "Astronauta tem 4 sílabas: as-tro-nau-ta.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "enunciado": "Na frase 'O helicóptero voou alto.', qual é a separação certa de 'helicóptero'?",
+    "opcoes": [
+      "he-li-cóp-te-ro",
+      "he-li-có-pte-ro",
+      "hel-i-cóp-te-ro"
+    ],
+    "correta": 0,
+    "explicacao": "Helicóptero tem 5 sílabas: he-li-cóp-te-ro.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 43,
+    "enunciado": "Quantas sílabas tem a palavra 'dinossauro'?",
+    "opcoes": [
+      "3",
+      "4",
+      "5"
+    ],
+    "correta": 1,
+    "explicacao": "Dinossauro tem 4 sílabas: di-nos-sau-ro.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "enunciado": "Qual é a separação correta de 'cachorro'?",
+    "opcoes": [
+      "ca-cho-rro",
+      "cach-or-ro",
+      "ca-chor-ro"
+    ],
+    "correta": 2,
+    "explicacao": "CH fica junto e RR se separa: ca-chor-ro.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 45,
+    "enunciado": "Na frase 'A borboleta pousou na flor.', quantas sílabas tem 'pousou'?",
+    "opcoes": [
+      "2",
+      "3",
+      "1"
+    ],
+    "correta": 0,
+    "explicacao": "Pousou tem 2 sílabas: pou-sou.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 46,
+    "enunciado": "Qual palavra de 4 sílabas está separada do jeito certo?",
+    "opcoes": [
+      "tel-e-fo-ne",
+      "te-le-fo-ne",
+      "te-le-fon-e"
+    ],
+    "correta": 1,
+    "explicacao": "Telefone tem 4 sílabas: te-le-fo-ne.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 47,
+    "enunciado": "Na frase 'O supermercado abre cedo.', qual é a separação certa de 'supermercado'?",
+    "opcoes": [
+      "sup-er-mer-ca-do",
+      "su-per-mer-cad-o",
+      "su-per-mer-ca-do"
+    ],
+    "correta": 2,
+    "explicacao": "Supermercado tem 5 sílabas: su-per-mer-ca-do.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 48,
+    "enunciado": "Quantas sílabas tem a palavra 'passarela'?",
+    "opcoes": [
+      "4",
+      "3",
+      "5"
+    ],
+    "correta": 0,
+    "explicacao": "Passarela tem 4 sílabas: pas-sa-re-la.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "enunciado": "Qual é a separação correta de 'palhaçada'?",
+    "opcoes": [
+      "pal-ha-ça-da",
+      "pa-lha-ça-da",
+      "pa-lha-çad-a"
+    ],
+    "correta": 1,
+    "explicacao": "O dígrafo LH não se separa: pa-lha-ça-da.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 50,
+    "enunciado": "Na frase 'O jacaré nadou no rio.', quantas sílabas tem 'jacaré'?",
+    "opcoes": [
+      "2",
+      "4",
+      "3"
+    ],
+    "correta": 2,
+    "explicacao": "Jacaré tem 3 sílabas: ja-ca-ré.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  }
+]

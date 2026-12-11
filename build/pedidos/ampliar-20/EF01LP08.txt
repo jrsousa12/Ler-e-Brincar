@@ -1,0 +1,51 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-20/EF01LP08.json por build/importar-lp.js (50 itens)
+escolha | Qual palavra começa com o mesmo som inicial de 'chocolate'? | xarope | *chupeta | sapato | Chocolate e chupeta começam com a sílaba CHO, escrita com CH. | titulo=Sons e letras | nivel=2 | bncc=EF01LP08
+escolha | Com qual sílaba começa a palavra 'princesa'? | PIN | PRI | *PRIN | A primeira sílaba de princesa é PRIN: prin-ce-sa. | titulo=Sons e letras | nivel=2 | bncc=EF01LP08
+escolha | Qual palavra abaixo começa com o encontro de consoantes BR? | *brinquedo | binóculo | barulho | Brinquedo começa com BR: brin-que-do. | titulo=Sons e letras | nivel=2 | bncc=EF01LP08
+escolha | Complete a frase com uma palavra que começa com CL: 'Hoje o dia está muito ___.' | caro | *claro | quente | Claro começa com CL e faz sentido na frase. | titulo=Sons e letras | nivel=2 | bncc=EF01LP08
+escolha | Qual palavra começa com a mesma sílaba inicial de 'travesseiro'? | tabuada | tartaruga | *trabalho | Travesseiro e trabalho começam com a sílaba TRA. | titulo=Sons e letras | nivel=2 | bncc=EF01LP08
+escolha | Com que letra começa o nome do alimento 'presunto'? | *P | B | R | Presunto começa com a letra P: pre-sun-to. | titulo=Sons e letras | nivel=2 | bncc=EF01LP08
+escolha | Qual destas palavras começa com a sílaba GUAR? | galinha | *guarda-chuva | garrafa | Guarda-chuva começa com a sílaba GUAR: guar-da-chu-va. | titulo=Sons e letras | nivel=2 | bncc=EF01LP08
+escolha | Qual palavra começa com o encontro de consoantes FL? | fogueira | folhagem | *floresta | Floresta começa com FL: flo-res-ta. | titulo=Sons e letras | nivel=2 | bncc=EF01LP08
+escolha | Com qual sílaba começa a palavra 'cachoeira'? | *CA | CHA | CO | Cachoeira começa com CA: ca-cho-ei-ra. | titulo=Sons e letras | nivel=2 | bncc=EF01LP08
+escolha | Qual palavra completa a frase e começa com PR? 'A tia colocou o bolo no ___.' | pato | *prato | pano | Prato começa com PR e completa a frase corretamente. | titulo=Sons e letras | nivel=2 | bncc=EF01LP08
+escolha | Qual destas palavras começa com a sílaba CRI? | caneca | coruja | *criança | Criança começa com a sílaba CRI: cri-an-ça. | titulo=Sons e letras | nivel=2 | bncc=EF01LP08
+escolha | Com qual sílaba começa a palavra 'escorregador'? | *ES | IS | EX | Escorregador começa com ES: es-cor-re-ga-dor. | titulo=Sons e letras | nivel=2 | bncc=EF01LP08
+escolha | Qual palavra começa com o mesmo som inicial de 'planeta'? | palha | *planta | panela | Planeta e planta começam com o encontro PL. | titulo=Sons e letras | nivel=2 | bncc=EF01LP08
+escolha | Com que sílaba começa o nome do objeto 'chinelo'? | XI | CI | *CHI | Chinelo se escreve com CH e começa com CHI: chi-ne-lo. | titulo=Sons e letras | nivel=2 | bncc=EF01LP08
+escolha | Qual palavra começa com a mesma sílaba de 'borracha'? | *borboleta | boneca | bolacha | Borracha e borboleta começam com a sílaba BOR. | titulo=Sons e letras | nivel=2 | bncc=EF01LP08
+escolha | Complete a frase com uma palavra que começa com GR: 'O cachorro deitou na ___ verde.' | gama | *grama | cama | Grama começa com GR e combina com a frase. | titulo=Sons e letras | nivel=2 | bncc=EF01LP08
+escolha | Com qual sílaba começa a palavra 'passarinho'? | PA | PAÇ | *PAS | Passarinho começa com PAS: pas-sa-ri-nho. | titulo=Sons e letras | nivel=2 | bncc=EF01LP08
+escolha | Qual destas palavras começa com a sílaba LHA? | *lhama | lama | lata | Lhama começa com o dígrafo LH na sílaba LHA: lha-ma. | titulo=Sons e letras | nivel=2 | bncc=EF01LP08
+escolha | Qual palavra começa com a mesma sílaba inicial de 'dragão'? | dado | *dramático | dente | Dragão e dramático começam com a sílaba DRA. | titulo=Sons e letras | nivel=2 | bncc=EF01LP08
+escolha | Com qual sílaba começa a palavra 'chocalho'? | XO | CO | *CHO | Chocalho começa com CHO: cho-ca-lho. | titulo=Sons e letras | nivel=2 | bncc=EF01LP08
+escolha | Qual palavra completa a frase e começa com FR? 'Mamãe comprou ___ na feira.' | *frutas | futas | folhas | Frutas começa com FR: fru-tas. | titulo=Sons e letras | nivel=2 | bncc=EF01LP08
+escolha | Com qual sílaba começa a palavra 'tartaruga' sem erro? | TA | *TAR | TRA | Tartaruga começa com TAR: tar-ta-ru-ga. | titulo=Sons e letras | nivel=2 | bncc=EF01LP08
+escolha | Qual destas palavras começa com a sílaba GLO? | golo | goma | *globo | Globo começa com o encontro GL na sílaba GLO: glo-bo. | titulo=Sons e letras | nivel=2 | bncc=EF01LP08
+escolha | Qual palavra começa com a mesma sílaba de 'presente'? | *preguiça | peteca | pescoço | Presente e preguiça começam com a sílaba PRE. | titulo=Sons e letras | nivel=2 | bncc=EF01LP08
+escolha | Com qual sílaba começa a palavra 'cozinheiro'? | CU | *CO | QUO | Cozinheiro começa com CO: co-zi-nhei-ro. | titulo=Sons e letras | nivel=2 | bncc=EF01LP08
+escolha | Na frase 'O ciclista pedalou na praça.', qual palavra começa com C com som de S? | calçada | corrida | *ciclista | Ciclista começa com CI, onde o C tem som de S. | titulo=Sons e letras | nivel=3 | bncc=EF01LP08
+escolha | Complete a frase com uma palavra que começa com Z: 'O ___ da minha mochila emperrou.' | *zíper | síper | ciper | Zíper começa com a letra Z: zí-per. | titulo=Sons e letras | nivel=3 | bncc=EF01LP08
+escolha | Na frase 'A professora corrigiu as atividades.', com qual sílaba começa 'atividades'? | AT | *A | ATI | A primeira sílaba de atividades é apenas A: a-ti-vi-da-des. | titulo=Sons e letras | nivel=3 | bncc=EF01LP08
+escolha | Complete a frase com uma palavra que começa com S: 'No jantar, comi uma ___ de legumes.' | zopa | çopa | *sopa | Sopa começa com S, nunca com Ç ou Z. | titulo=Sons e letras | nivel=3 | bncc=EF01LP08
+escolha | Na frase 'O bombeiro ajudou o gatinho.', com qual sílaba começa 'bombeiro'? | *BOM | BON | BO | Bombeiro começa com BOM, com M antes de B: bom-bei-ro. | titulo=Sons e letras | nivel=3 | bncc=EF01LP08
+escolha | Complete a frase com uma palavra que começa com C com som de S: 'Comi uma ___ doce.' | sereja | *cereja | zereja | Cereja começa com CE (C com som de S): ce-re-ja. | titulo=Sons e letras | nivel=3 | bncc=EF01LP08
+escolha | Na frase 'O motorista estacionou o caminhão.', com qual sílaba começa 'estacionou'? | IS | E | *ES | Estacionou começa com a sílaba ES: es-ta-ci-o-nou. | titulo=Sons e letras | nivel=3 | bncc=EF01LP08
+escolha | Complete a frase com uma palavra escrita certa que começa com L: 'O gato bebeu ___.' | *leite | ueite | reite | Leite começa com L: lei-te. | titulo=Sons e letras | nivel=3 | bncc=EF01LP08
+escolha | Na frase 'A ambulância passou rápido na avenida.', com qual sílaba começa 'ambulância'? | AN | *AM | A | Ambulância começa com AM (M antes de B): am-bu-lân-cia. | titulo=Sons e letras | nivel=3 | bncc=EF01LP08
+escolha | Complete a frase com uma palavra que começa com R forte: 'O ___ do banheiro quebrou.' | rralo | lalo | *ralo | No começo da palavra usamos apenas um R para o som forte: ra-lo. | titulo=Sons e letras | nivel=3 | bncc=EF01LP08
+escolha | Na frase 'O cientista observou as estrelas.', com qual sílaba começa 'cientista'? | *CI | SI | CE | Cientista começa com CI: ci-en-tis-ta. | titulo=Sons e letras | nivel=3 | bncc=EF01LP08
+escolha | Complete a frase com uma palavra que começa com S: 'A ___ do parque estava cheia.' | gangorra | *semana | seringa | Semana começa com S; na frase, usamos uma palavra iniciada por S. | titulo=Sons e letras | nivel=3 | bncc=EF01LP08
+escolha | Na frase 'As crianças plantaram girassóis.', com qual sílaba começa 'girassóis'? | JI | GE | *GI | Girassóis começa com GI: gi-ras-sóis. | titulo=Sons e letras | nivel=3 | bncc=EF01LP08
+escolha | Complete a frase com uma palavra que começa com M: 'A ___ da escola fica no segundo andar.' | *merenda | biblioteca | diretoria | Merenda começa com M e completa a frase com sentido. | titulo=Sons e letras | nivel=3 | bncc=EF01LP08
+escolha | Na frase 'O restaurante serviu macarrão.', com qual sílaba começa 'restaurante'? | RE | *RES | RRES | Restaurante começa com RES: res-tau-ran-te. | titulo=Sons e letras | nivel=3 | bncc=EF01LP08
+escolha | Complete a frase com uma palavra que começa com C com som de K: 'Guardei o livro na ___.' | estante | gaveta | *caixa | Caixa começa com CA (C com som de K): cai-xa. | titulo=Sons e letras | nivel=3 | bncc=EF01LP08
+escolha | Na frase 'O telefone tocou na sala.', com qual sílaba começa 'telefone'? | *TE | TI | TEL | Telefone começa com TE: te-le-fo-ne. | titulo=Sons e letras | nivel=3 | bncc=EF01LP08
+escolha | Complete a frase com uma palavra que começa com CH: 'O ___ da fazenda cantou cedo.' | cachorro | *chocalho | galo | Chocalho começa com CH; o chocalho da fazenda fez barulho cedo. | titulo=Sons e letras | nivel=3 | bncc=EF01LP08
+escolha | Na frase 'A enfermeira cuidou do menino.', com qual sílaba começa 'enfermeira'? | EM | E | *EN | Enfermeira começa com EN (N antes de F): en-fer-mei-ra. | titulo=Sons e letras | nivel=3 | bncc=EF01LP08
+escolha | Complete a frase com uma palavra que começa com X: 'Vovó tomou chá na ___ azul.' | *xícara | chícara | sícara | Xícara se escreve com X no início: xí-ca-ra. | titulo=Sons e letras | nivel=3 | bncc=EF01LP08
+escolha | Na frase 'O aniversário foi divertido.', com qual sílaba começa 'aniversário'? | AN | *A | ANI | Aniversário começa com a vogal A na primeira sílaba: a-ni-ver-sá-rio. | titulo=Sons e letras | nivel=3 | bncc=EF01LP08
+escolha | Complete a frase com uma palavra que começa com N: 'O barco navegou na ___.' | nuvem | piscina | *neblina | Neblina começa com N: ne-bli-na. | titulo=Sons e letras | nivel=3 | bncc=EF01LP08
+escolha | Na frase 'O supermercado estava lotado.', com qual sílaba começa 'supermercado'? | *SU | SUP | ZU | Supermercado começa com SU: su-per-mer-ca-do. | titulo=Sons e letras | nivel=3 | bncc=EF01LP08
+escolha | Complete a frase com uma palavra que começa com Z: 'O ___ listrado correu no campo.' | cavalo | *zangão | macaco | Zangão começa com Z: zan-gão. | titulo=Sons e letras | nivel=3 | bncc=EF01LP08
+escolha | Na frase 'A televisão ficou ligada.', com qual sílaba começa 'televisão'? | TI | TEL | *TE | Televisão começa com TE: te-le-vi-são. | titulo=Sons e letras | nivel=3 | bncc=EF01LP08

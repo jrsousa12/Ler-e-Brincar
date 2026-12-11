@@ -1,0 +1,848 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é o dobro de 15?",
+    "opcoes": [
+      "25",
+      "30",
+      "36"
+    ],
+    "correta": 1,
+    "explicacao": "O dobro de 15 é 15 + 15, que dá 30.",
+    "bncc": "EF02MA08",
+    "emoji": "✖️",
+    "tiposErradas": [
+      "perto",
+      "um_grupo_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 2,
+    "enunciado": "Qual é a metade de 32?",
+    "opcoes": [
+      "16",
+      "14",
+      "19"
+    ],
+    "correta": 0,
+    "explicacao": "A metade de 32 é 16, pois 16 + 16 = 32.",
+    "bncc": "EF02MA08",
+    "emoji": "✂️",
+    "tiposErradas": [
+      "perto",
+      "um_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "enunciado": "Lucas colheu 16 mangas e Tito colheu o dobro. Quantas mangas Tito colheu?",
+    "opcoes": [
+      "26",
+      "36",
+      "32"
+    ],
+    "correta": 2,
+    "explicacao": "O dobro de 16 é 16 + 16 = 32 mangas.",
+    "bncc": "EF02MA08",
+    "emoji": "🥭",
+    "tiposErradas": [
+      "dez_a_menos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 4,
+    "enunciado": "No pote havia 46 balas e comeram a metade. Quantas balas comeram?",
+    "opcoes": [
+      "21",
+      "23",
+      "26"
+    ],
+    "correta": 1,
+    "explicacao": "A metade de 46 é 23 balas.",
+    "bncc": "EF02MA08",
+    "emoji": "🍬",
+    "tiposErradas": [
+      "perto",
+      "um_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual é o dobro de 23?",
+    "opcoes": [
+      "46",
+      "43",
+      "36"
+    ],
+    "correta": 0,
+    "explicacao": "O dobro de 23 é 23 + 23 = 46.",
+    "bncc": "EF02MA08",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "perto",
+      "dez_a_menos"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "enunciado": "Bia tem 25 anos e sua tia tem o dobro da idade dela. Quantos anos a tia tem?",
+    "opcoes": [
+      "45",
+      "56",
+      "50"
+    ],
+    "correta": 2,
+    "explicacao": "O dobro de 25 é 25 + 25 = 50 anos.",
+    "bncc": "EF02MA08",
+    "emoji": "🎂",
+    "tiposErradas": [
+      "perto",
+      "dez_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 7,
+    "enunciado": "Na cesta havia 34 laranjas. Usaram a metade no suco. Quantas laranjas usaram?",
+    "opcoes": [
+      "16",
+      "17",
+      "19"
+    ],
+    "correta": 1,
+    "explicacao": "A metade de 34 é 17 laranjas.",
+    "bncc": "EF02MA08",
+    "emoji": "🍊",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual é o dobro de 18?",
+    "opcoes": [
+      "36",
+      "28",
+      "38"
+    ],
+    "correta": 0,
+    "explicacao": "O dobro de 18 é 18 + 18 = 36.",
+    "bncc": "EF02MA08",
+    "emoji": "🎲",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 9,
+    "enunciado": "Em uma caixa havia 42 lápis. A metade quebrou a ponta. Quantos lápis quebraram?",
+    "opcoes": [
+      "20",
+      "24",
+      "21"
+    ],
+    "correta": 2,
+    "explicacao": "A metade de 42 é 21 lápis.",
+    "bncc": "EF02MA08",
+    "emoji": "✏️",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual é a metade de 26?",
+    "opcoes": [
+      "12",
+      "13",
+      "16"
+    ],
+    "correta": 1,
+    "explicacao": "A metade de 26 é 13, pois 13 + 13 = 26.",
+    "bncc": "EF02MA08",
+    "emoji": "🧩",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 11,
+    "enunciado": "Vovô fez 24 pães e vovó fez o dobro. Quantos pães vovó fez?",
+    "opcoes": [
+      "48",
+      "44",
+      "38"
+    ],
+    "correta": 0,
+    "explicacao": "O dobro de 24 é 24 + 24 = 48 pães.",
+    "bncc": "EF02MA08",
+    "emoji": "🥖",
+    "tiposErradas": [
+      "perto",
+      "dez_a_menos"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 12,
+    "enunciado": "No lago havia 48 patos. A metade saiu da água. Quantos patos saíram?",
+    "opcoes": [
+      "22",
+      "28",
+      "24"
+    ],
+    "correta": 2,
+    "explicacao": "A metade de 48 é 24 patos.",
+    "bncc": "EF02MA08",
+    "emoji": "🦆",
+    "tiposErradas": [
+      "perto",
+      "um_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual é o dobro de 16?",
+    "opcoes": [
+      "22",
+      "32",
+      "36"
+    ],
+    "correta": 1,
+    "explicacao": "O dobro de 16 é 16 + 16 = 32.",
+    "bncc": "EF02MA08",
+    "emoji": "🌟",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 14,
+    "enunciado": "Para achar a metade de 30, qual número somado com ele mesmo dá 30?",
+    "opcoes": [
+      "15",
+      "10",
+      "21"
+    ],
+    "correta": 0,
+    "explicacao": "15 + 15 = 30, então a metade de 30 é 15.",
+    "bncc": "EF02MA08",
+    "emoji": "🧮",
+    "tiposErradas": [
+      "dez_a_menos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 17,
+    "enunciado": "Qual é a metade de 78?",
+    "opcoes": [
+      "39",
+      "34",
+      "38"
+    ],
+    "correta": 0,
+    "explicacao": "A metade de 78 é 39, pois 39 + 39 = 78.",
+    "bncc": "EF02MA08",
+    "emoji": "✂️",
+    "tiposErradas": [
+      "perto",
+      "um_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 18,
+    "enunciado": "Caio tem 18 figurinhas e Léo tem o dobro. Quantas figurinhas os dois têm juntos?",
+    "opcoes": [
+      "36",
+      "48",
+      "54"
+    ],
+    "correta": 2,
+    "explicacao": "Léo tem 36 (dobro de 18); juntos têm 18 + 36 = 54.",
+    "bncc": "EF02MA08",
+    "emoji": "🃏",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 19,
+    "enunciado": "Na caixa havia 68 botões. Usaram a metade e depois mais 4. Quantos botões usaram?",
+    "opcoes": [
+      "34",
+      "38",
+      "31"
+    ],
+    "correta": 1,
+    "explicacao": "A metade de 68 é 34; somando 4, usaram 38 botões.",
+    "bncc": "EF02MA08",
+    "emoji": "🔘",
+    "tiposErradas": [
+      "trocou_por_subtracao",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual é a metade de 92?",
+    "opcoes": [
+      "41",
+      "48",
+      "46"
+    ],
+    "correta": 2,
+    "explicacao": "A metade de 92 é 46, pois 46 + 46 = 92.",
+    "bncc": "EF02MA08",
+    "emoji": "📐",
+    "tiposErradas": [
+      "perto",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 22,
+    "enunciado": "Ana tinha 80 adesivos, deu a metade para Bia e ganhou 5. Com quantos ficou?",
+    "opcoes": [
+      "40",
+      "45",
+      "36"
+    ],
+    "correta": 1,
+    "explicacao": "A metade de 80 é 40; ganhando 5, ficou com 45 adesivos.",
+    "bncc": "EF02MA08",
+    "emoji": "⭐",
+    "tiposErradas": [
+      "trocou_por_subtracao",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 23,
+    "enunciado": "O dobro de um número é 64. Que número é esse?",
+    "opcoes": [
+      "32",
+      "34",
+      "28"
+    ],
+    "correta": 0,
+    "explicacao": "Se o dobro é 64, o número é a metade de 64, que é 32.",
+    "bncc": "EF02MA08",
+    "emoji": "🤔",
+    "tiposErradas": [
+      "perto",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 24,
+    "enunciado": "A metade de um número é 35. Que número é esse?",
+    "opcoes": [
+      "60",
+      "76",
+      "70"
+    ],
+    "correta": 2,
+    "explicacao": "Se a metade é 35, o número inteiro é 35 + 35 = 70.",
+    "bncc": "EF02MA08",
+    "emoji": "💡",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual é a metade de 82?",
+    "opcoes": [
+      "42",
+      "41",
+      "44"
+    ],
+    "correta": 1,
+    "explicacao": "A metade de 82 é 41, pois 41 + 41 = 82.",
+    "bncc": "EF02MA08",
+    "emoji": "🍎",
+    "tiposErradas": [
+      "um_a_mais",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 26,
+    "enunciado": "Pedro fez 29 pontos e Rui fez o dobro. Quantos pontos Rui fez a mais que Pedro?",
+    "opcoes": [
+      "29",
+      "30",
+      "39"
+    ],
+    "correta": 0,
+    "explicacao": "O dobro de 29 é 58; Rui fez 58 - 29 = 29 pontos a mais.",
+    "bncc": "EF02MA08",
+    "emoji": "🏀",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "enunciado": "Qual é o dobro de 49?",
+    "opcoes": [
+      "88",
+      "96",
+      "98"
+    ],
+    "correta": 2,
+    "explicacao": "O dobro de 49 é 49 + 49 = 98.",
+    "bncc": "EF02MA08",
+    "emoji": "🚀",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "enunciado": "No tanque havia 96 peixes. Tiraram a metade. Quantos peixes ficaram no tanque?",
+    "opcoes": [
+      "46",
+      "48",
+      "44"
+    ],
+    "correta": 1,
+    "explicacao": "A metade de 96 é 48 peixes.",
+    "bncc": "EF02MA08",
+    "emoji": "🐟",
+    "tiposErradas": [
+      "perto",
+      "um_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "enunciado": "O que é maior: o dobro de 26 ou a metade de 100?",
+    "opcoes": [
+      "O dobro de 26",
+      "A metade de 100",
+      "Os dois são iguais"
+    ],
+    "correta": 0,
+    "explicacao": "O dobro de 26 é 52 e a metade de 100 é 50; 52 é maior.",
+    "bncc": "EF02MA08",
+    "emoji": "⚖️",
+    "tiposErradas": [
+      "contrario",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "enunciado": "O que é maior: o dobro de 35 ou a metade de 90?",
+    "opcoes": [
+      "A metade de 90",
+      "São iguais",
+      "O dobro de 35"
+    ],
+    "correta": 2,
+    "explicacao": "O dobro de 35 é 70 e a metade de 90 é 45; 70 é maior.",
+    "bncc": "EF02MA08",
+    "emoji": "📊",
+    "tiposErradas": [
+      "contrario",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "enunciado": "Qual é a metade de 94?",
+    "opcoes": [
+      "42",
+      "47",
+      "49"
+    ],
+    "correta": 1,
+    "explicacao": "A metade de 94 é 47, pois 47 + 47 = 94.",
+    "bncc": "EF02MA08",
+    "emoji": "🍉",
+    "tiposErradas": [
+      "perto",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "enunciado": "Tia Nina fez 39 cocadas pela manhã e o dobro à tarde. Quantas fez à tarde?",
+    "opcoes": [
+      "78",
+      "68",
+      "76"
+    ],
+    "correta": 0,
+    "explicacao": "O dobro de 39 é 39 + 39 = 78 cocadas.",
+    "bncc": "EF02MA08",
+    "emoji": "🥥",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 33,
+    "enunciado": "Em um álbum há 88 figurinhas. Metade é de bichos e metade é de plantas. Quantas são de bichos?",
+    "opcoes": [
+      "42",
+      "48",
+      "44"
+    ],
+    "correta": 2,
+    "explicacao": "A metade de 88 é 44 figurinhas.",
+    "bncc": "EF02MA08",
+    "emoji": "🌿",
+    "tiposErradas": [
+      "perto",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 34,
+    "enunciado": "Lucas tem 40 carrinhos. Se ele ganhar a metade do que já tem, com quantos fica?",
+    "opcoes": [
+      "61",
+      "60",
+      "81"
+    ],
+    "correta": 1,
+    "explicacao": "A metade de 40 é 20; 40 + 20 = 60 carrinhos.",
+    "bncc": "EF02MA08",
+    "emoji": "🏎️",
+    "tiposErradas": [
+      "um_a_mais",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 35,
+    "enunciado": "Qual é a metade do dobro de 37?",
+    "opcoes": [
+      "37",
+      "38",
+      "47"
+    ],
+    "correta": 0,
+    "explicacao": "O dobro de 37 é 74, e a metade de 74 volta a ser 37.",
+    "bncc": "EF02MA08",
+    "emoji": "🔄",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "enunciado": "Qual é o dobro da metade de 66?",
+    "opcoes": [
+      "33",
+      "67",
+      "66"
+    ],
+    "correta": 2,
+    "explicacao": "A metade de 66 é 33, e o dobro de 33 volta a ser 66.",
+    "bncc": "EF02MA08",
+    "emoji": "🔁",
+    "tiposErradas": [
+      "trocou_ideia",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 37,
+    "enunciado": "Bia leu 27 páginas ontem e hoje leu o dobro. Quantas páginas leu nos dois dias?",
+    "opcoes": [
+      "54",
+      "81",
+      "71"
+    ],
+    "correta": 1,
+    "explicacao": "Hoje leu 54 (dobro de 27); ao todo leu 27 + 54 = 81 páginas.",
+    "bncc": "EF02MA08",
+    "emoji": "📖",
+    "tiposErradas": [
+      "trocou_ideia",
+      "esqueceu_vai_um"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "enunciado": "Qual é a metade de 98?",
+    "opcoes": [
+      "49",
+      "44",
+      "48"
+    ],
+    "correta": 0,
+    "explicacao": "A metade de 98 é 49, pois 49 + 49 = 98.",
+    "bncc": "EF02MA08",
+    "emoji": "🎈",
+    "tiposErradas": [
+      "perto",
+      "um_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "enunciado": "No pomar havia 76 maçãs. Colheram a metade e caíram 3 no chão. Quantas saíram da árvore?",
+    "opcoes": [
+      "38",
+      "35",
+      "41"
+    ],
+    "correta": 2,
+    "explicacao": "A metade de 76 é 38; com mais 3 que caíram, saíram 41.",
+    "bncc": "EF02MA08",
+    "emoji": "🍎",
+    "tiposErradas": [
+      "trocou_por_subtracao",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "enunciado": "O dobro de 45 menos 10 é igual a quanto?",
+    "opcoes": [
+      "90",
+      "80",
+      "79"
+    ],
+    "correta": 1,
+    "explicacao": "O dobro de 45 é 90; tirando 10, fica 80.",
+    "bncc": "EF02MA08",
+    "emoji": "➖",
+    "tiposErradas": [
+      "trocou_por_subtracao",
+      "um_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 41,
+    "enunciado": "A metade de 100 mais 15 é igual a quanto?",
+    "opcoes": [
+      "65",
+      "50",
+      "36"
+    ],
+    "correta": 0,
+    "explicacao": "A metade de 100 é 50; somando 15, dá 65.",
+    "bncc": "EF02MA08",
+    "emoji": "➕",
+    "tiposErradas": [
+      "trocou_por_subtracao",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "enunciado": "Davi juntou 36 tampinhas e quer ter o dobro. Quantas tampinhas ainda faltam?",
+    "opcoes": [
+      "37",
+      "26",
+      "36"
+    ],
+    "correta": 2,
+    "explicacao": "O dobro de 36 é 72; como ele já tem 36, faltam 36 tampinhas.",
+    "bncc": "EF02MA08",
+    "emoji": "🔵",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 43,
+    "enunciado": "Qual número tem o dobro igual a 86?",
+    "opcoes": [
+      "42",
+      "43",
+      "46"
+    ],
+    "correta": 1,
+    "explicacao": "A metade de 86 é 43, pois 43 + 43 = 86.",
+    "bncc": "EF02MA08",
+    "emoji": "🔍",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "enunciado": "Qual número tem a metade igual a 48?",
+    "opcoes": [
+      "96",
+      "86",
+      "97"
+    ],
+    "correta": 0,
+    "explicacao": "O dobro de 48 é 48 + 48 = 96.",
+    "bncc": "EF02MA08",
+    "emoji": "🧩",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 45,
+    "enunciado": "Na festa havia 64 balões. Metade era azul, 10 eram verdes e o resto era amarelo. Quantos eram amarelos?",
+    "opcoes": [
+      "32",
+      "23",
+      "22"
+    ],
+    "correta": 2,
+    "explicacao": "Metade de 64 é 32 azuis; sobram 32, tirando 10 verdes ficam 22 amarelos.",
+    "bncc": "EF02MA08",
+    "emoji": "🎉",
+    "tiposErradas": [
+      "trocou_ideia",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 46,
+    "enunciado": "Qual é o dobro de 28 mais 4?",
+    "opcoes": [
+      "56",
+      "60",
+      "51"
+    ],
+    "correta": 1,
+    "explicacao": "O dobro de 28 é 56; somando 4, dá 60.",
+    "bncc": "EF02MA08",
+    "emoji": "🎲",
+    "tiposErradas": [
+      "trocou_por_subtracao",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 47,
+    "enunciado": "Qual é a metade de 58?",
+    "opcoes": [
+      "29",
+      "24",
+      "28"
+    ],
+    "correta": 0,
+    "explicacao": "A metade de 58 é 29, pois 29 + 29 = 58.",
+    "bncc": "EF02MA08",
+    "emoji": "🍓",
+    "tiposErradas": [
+      "perto",
+      "um_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 48,
+    "enunciado": "Se a metade de uma caixa tem 39 lápis, quantos lápis há na caixa inteira?",
+    "opcoes": [
+      "68",
+      "89",
+      "78"
+    ],
+    "correta": 2,
+    "explicacao": "A caixa inteira tem o dobro de 39, que é 39 + 39 = 78 lápis.",
+    "bncc": "EF02MA08",
+    "emoji": "🖍️",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "enunciado": "Clara tem 34 anos e sua mãe tem o dobro. Qual é a diferença entre as idades delas?",
+    "opcoes": [
+      "35",
+      "34",
+      "24"
+    ],
+    "correta": 1,
+    "explicacao": "A mãe tem 68 anos; 68 - 34 = 34 anos de diferença.",
+    "bncc": "EF02MA08",
+    "emoji": "👩‍👧",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 50,
+    "enunciado": "Qual é a metade de 74?",
+    "opcoes": [
+      "37",
+      "32",
+      "36"
+    ],
+    "correta": 0,
+    "explicacao": "A metade de 74 é 37, pois 37 + 37 = 74.",
+    "bncc": "EF02MA08",
+    "emoji": "🍋",
+    "tiposErradas": [
+      "perto",
+      "um_a_menos"
+    ],
+    "nivel": 3
+  }
+]

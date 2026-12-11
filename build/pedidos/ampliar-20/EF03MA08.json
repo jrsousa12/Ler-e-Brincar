@@ -1,0 +1,605 @@
+[
+  {
+    "id": 1,
+    "conta": "96 / 3",
+    "resposta": 32,
+    "emoji": "📚",
+    "enunciado": "A professora repartiu 96 livros igualmente em 3 caixas. Quantos livros ficaram em cada caixa?",
+    "fraseFinal": "Ficaram 32 livros em cada caixa.",
+    "nivel": 2
+  },
+  {
+    "id": 2,
+    "conta": "84 / 4",
+    "resposta": 21,
+    "emoji": "🖍️",
+    "enunciado": "Na escola foram divididos 84 gizes de cera igualmente entre 4 turmas. Quantos gizes cada turma ganhou?",
+    "fraseFinal": "Cada turma ganhou 21 gizes.",
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "conta": "75 / 5",
+    "resposta": 15,
+    "emoji": "🍬",
+    "enunciado": "Vovó repartiu 75 balas igualmente em 5 potinhos. Quantas balas ela colocou em cada potinho?",
+    "fraseFinal": "Ela colocou 15 balas em cada potinho.",
+    "nivel": 2
+  },
+  {
+    "id": 4,
+    "conta": "96 / 6",
+    "resposta": 16,
+    "emoji": "🧁",
+    "enunciado": "A confeiteira dividiu 96 docinhos igualmente em 6 bandejas. Quantos docinhos ficaram em cada bandeja?",
+    "fraseFinal": "Ficaram 16 docinhos em cada bandeja.",
+    "nivel": 2
+  },
+  {
+    "id": 5,
+    "conta": "108 / 4",
+    "resposta": 27,
+    "emoji": "🌱",
+    "enunciado": "O jardineiro plantou 108 mudas divididas igualmente em 4 canteiros. Quantas mudas há em cada canteiro?",
+    "fraseFinal": "Há 27 mudas em cada canteiro.",
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "conta": "126 / 6",
+    "resposta": 21,
+    "emoji": "🥚",
+    "enunciado": "O feirante repartiu 126 ovos igualmente em 6 caixas. Quantos ovos ficaram em cada caixa?",
+    "fraseFinal": "Ficaram 21 ovos em cada caixa.",
+    "nivel": 2
+  },
+  {
+    "id": 7,
+    "conta": "135 / 5",
+    "resposta": 27,
+    "emoji": "🎈",
+    "enunciado": "Bia dividiu 135 balões igualmente em 5 pacotes. Quantos balões ela colocou em cada pacote?",
+    "fraseFinal": "Ela colocou 27 balões em cada pacote.",
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "conta": "144 / 8",
+    "resposta": 18,
+    "emoji": "🧱",
+    "enunciado": "Pedro repartiu 144 blocos de montar igualmente entre 8 crianças. Quantos blocos cada criança recebeu?",
+    "fraseFinal": "Cada criança recebeu 18 blocos.",
+    "nivel": 2
+  },
+  {
+    "id": 9,
+    "conta": "162 / 9",
+    "resposta": 18,
+    "emoji": "🍊",
+    "enunciado": "Tio João dividiu 162 laranjas igualmente em 9 sacolas. Quantas laranjas ficaram em cada sacola?",
+    "fraseFinal": "Ficaram 18 laranjas em cada sacola.",
+    "nivel": 2
+  },
+  {
+    "id": 10,
+    "conta": "168 / 7",
+    "resposta": 24,
+    "emoji": "🌻",
+    "enunciado": "No parque foram plantados 168 girassóis divididos igualmente em 7 fileiras. Quantos há em cada fila?",
+    "fraseFinal": "Há 24 girassóis em cada fila.",
+    "nivel": 2
+  },
+  {
+    "id": 11,
+    "conta": "192 / 8",
+    "resposta": 24,
+    "emoji": "📎",
+    "enunciado": "A secretária repartiu 192 clipes igualmente em 8 caixinhas. Quantos clipes ficaram em cada caixinha?",
+    "fraseFinal": "Ficaram 24 clipes em cada caixinha.",
+    "nivel": 2
+  },
+  {
+    "id": 12,
+    "conta": "216 / 6",
+    "resposta": 36,
+    "emoji": "🍪",
+    "enunciado": "Dona Marta dividiu 216 biscoitos igualmente em 6 latas. Quantos biscoitos colocou em cada lata?",
+    "fraseFinal": "Ela colocou 36 biscoitos em cada lata.",
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "conta": "224 / 7",
+    "resposta": 32,
+    "emoji": "🐠",
+    "enunciado": "O aquarista repartiu 224 peixinhos igualmente em 7 tanques. Quantos peixinhos ficaram em cada tanque?",
+    "fraseFinal": "Ficaram 32 peixinhos em cada tanque.",
+    "nivel": 2
+  },
+  {
+    "id": 14,
+    "conta": "245 / 5",
+    "resposta": 49,
+    "emoji": "🃏",
+    "enunciado": "Lucas dividiu 245 cartas igualmente entre 5 amigos. Quantas cartas cada amigo recebeu?",
+    "fraseFinal": "Cada amigo recebeu 49 cartas.",
+    "nivel": 2
+  },
+  {
+    "id": 15,
+    "conta": "252 / 9",
+    "resposta": 28,
+    "emoji": "🪑",
+    "enunciado": "No auditório foram arrumadas 252 cadeiras igualmente em 9 fileiras. Quantas cadeiras há em cada fila?",
+    "fraseFinal": "Há 28 cadeiras em cada fila.",
+    "nivel": 2
+  },
+  {
+    "id": 16,
+    "conta": "272 / 8",
+    "resposta": 34,
+    "emoji": "📖",
+    "enunciado": "A biblioteca repartiu 272 revistas igualmente em 8 prateleiras. Quantas revistas ficaram em cada uma?",
+    "fraseFinal": "Ficaram 34 revistas em cada prateleira.",
+    "nivel": 2
+  },
+  {
+    "id": 17,
+    "conta": "288 / 9",
+    "resposta": 32,
+    "emoji": "🍓",
+    "enunciado": "Mamãe dividiu 288 morangos igualmente em 9 tigelas. Quantos morangos ela colocou em cada tigela?",
+    "fraseFinal": "Ela colocou 32 morangos em cada tigela.",
+    "nivel": 2
+  },
+  {
+    "id": 18,
+    "conta": "315 / 7",
+    "resposta": 45,
+    "emoji": "📦",
+    "enunciado": "O almoxarife repartiu 315 cadernos igualmente em 7 caixas. Quantos cadernos ficaram em cada caixa?",
+    "fraseFinal": "Ficaram 45 cadernos em cada caixa.",
+    "nivel": 2
+  },
+  {
+    "id": 19,
+    "conta": "336 / 8",
+    "resposta": 42,
+    "emoji": "🍎",
+    "enunciado": "A merendeira dividiu 336 maçãs igualmente em 8 cestas. Quantas maçãs ficaram em cada cesta?",
+    "fraseFinal": "Ficaram 42 maçãs em cada cesta.",
+    "nivel": 2
+  },
+  {
+    "id": 20,
+    "conta": "360 / 9",
+    "resposta": 40,
+    "emoji": "🎟️",
+    "enunciado": "A diretora repartiu 360 convites igualmente entre 9 salas. Quantos convites cada sala recebeu?",
+    "fraseFinal": "Cada sala recebeu 40 convites.",
+    "nivel": 2
+  },
+  {
+    "id": 21,
+    "conta": "384 / 6",
+    "resposta": 64,
+    "emoji": "📄",
+    "enunciado": "O professor dividiu 384 folhas de desenho igualmente em 6 pastas. Quantas folhas há em cada pasta?",
+    "fraseFinal": "Há 64 folhas em cada pasta.",
+    "nivel": 2
+  },
+  {
+    "id": 22,
+    "conta": "420 / 7",
+    "resposta": 60,
+    "emoji": "🚌",
+    "enunciado": "Para a excursão, 420 alunos foram divididos igualmente em 7 ônibus. Quantos alunos foram em cada ônibus?",
+    "fraseFinal": "Foram 60 alunos em cada ônibus.",
+    "nivel": 2
+  },
+  {
+    "id": 23,
+    "conta": "432 / 8",
+    "resposta": 54,
+    "emoji": "🌺",
+    "enunciado": "A florista repartiu 432 rosas igualmente em 8 vasos grandes. Quantas rosas ficaram em cada vaso?",
+    "fraseFinal": "Ficaram 54 rosas em cada vaso.",
+    "nivel": 2
+  },
+  {
+    "id": 24,
+    "enunciado": "Se 8 x 14 = 112, qual é o resultado da divisão 112 / 8?",
+    "opcoes": [
+      "17",
+      "12",
+      "14"
+    ],
+    "correta": 2,
+    "explicacao": "A divisão é o inverso da multiplicação: se 8 x 14 = 112, então 112 / 8 = 14.",
+    "bncc": "EF03MA08",
+    "emoji": "🔄",
+    "tiposErradas": [
+      "perto",
+      "um_a_menos"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual divisão exata tem como resultado o número 25?",
+    "opcoes": [
+      "140 / 6",
+      "150 / 6",
+      "125 / 6"
+    ],
+    "correta": 1,
+    "explicacao": "6 x 25 = 150, por isso 150 dividido por 6 dá exatamente 25. Resposta: 150 / 6.",
+    "bncc": "EF03MA08",
+    "emoji": "🎯",
+    "tiposErradas": [
+      "perto",
+      "trocou_ideia"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 26,
+    "conta": "504 / 6",
+    "resposta": 84,
+    "emoji": "📦",
+    "enunciado": "O depósito repartiu 504 garrafas igualmente em 6 caixotes. Quantas garrafas ficaram em cada caixote?",
+    "fraseFinal": "Ficaram 84 garrafas em cada caixote.",
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "conta": "576 / 8",
+    "resposta": 72,
+    "emoji": "🧱",
+    "enunciado": "Na obra foram divididos 576 tijolos igualmente em 8 pilhas. Quantos tijolos há em cada pilha?",
+    "fraseFinal": "Há 72 tijolos em cada pilha.",
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "conta": "648 / 9",
+    "resposta": 72,
+    "emoji": "📚",
+    "enunciado": "A livraria repartiu 648 livros igualmente em 9 estantes. Quantos livros ficaram em cada estante?",
+    "fraseFinal": "Ficaram 72 livros em cada estante.",
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "conta": "672 / 7",
+    "resposta": 96,
+    "emoji": "🥭",
+    "enunciado": "O sítio dividiu 672 mangas igualmente em 7 caixas grandes. Quantas mangas ficaram em cada caixa?",
+    "fraseFinal": "Ficaram 96 mangas em cada caixa.",
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "conta": "738 / 6",
+    "resposta": 123,
+    "emoji": "📄",
+    "enunciado": "A gráfica repartiu 738 folhetos igualmente em 6 pacotes. Quantos folhetos ficaram em cada pacote?",
+    "fraseFinal": "Ficaram 123 folhetos em cada pacote.",
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "conta": "840 / 7",
+    "resposta": 120,
+    "emoji": "🌱",
+    "enunciado": "No viveiro foram divididas 840 mudas igualmente em 7 canteiros. Quantas mudas há em cada canteiro?",
+    "fraseFinal": "Há 120 mudas em cada canteiro.",
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "conta": "864 / 8",
+    "resposta": 108,
+    "emoji": "📎",
+    "enunciado": "A escola repartiu 864 clipes igualmente em 8 potes. Quantos clipes ficaram em cada pote?",
+    "fraseFinal": "Ficaram 108 clipes em cada pote.",
+    "nivel": 3
+  },
+  {
+    "id": 33,
+    "conta": "945 / 9",
+    "resposta": 105,
+    "emoji": "🎟️",
+    "enunciado": "O teatro dividiu 945 ingressos igualmente entre 9 bilheterias. Quantos ingressos cada uma recebeu?",
+    "fraseFinal": "Cada bilheteria recebeu 105 ingressos.",
+    "nivel": 3
+  },
+  {
+    "id": 34,
+    "conta": "960 / 8",
+    "resposta": 120,
+    "emoji": "🥛",
+    "enunciado": "A cooperativa repartiu 960 litros de leite igualmente em 8 galões. Quantos litros há em cada galão?",
+    "fraseFinal": "Há 120 litros em cada galão.",
+    "nivel": 3
+  },
+  {
+    "id": 35,
+    "conta": "972 / 9",
+    "resposta": 108,
+    "emoji": "🍪",
+    "enunciado": "A fábrica dividiu 972 biscoitos igualmente em 9 caixas. Quantos biscoitos ficaram em cada caixa?",
+    "fraseFinal": "Ficaram 108 biscoitos em cada caixa.",
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "enunciado": "Bia tem 53 figurinhas e quer repartir igualmente entre 6 amigas. Quantas figurinhas cada amiga recebe e quantas sobram?",
+    "opcoes": [
+      "9 cada e sobra 1",
+      "8 cada e sobram 5",
+      "7 cada e sobram 11"
+    ],
+    "correta": 1,
+    "explicacao": "6 x 8 = 48 figurinhas distribuídas, e sobram 53 - 48 = 5 figurinhas. Resposta: 8 cada e sobram 5.",
+    "bncc": "EF03MA08",
+    "emoji": "🃏",
+    "tiposErradas": [
+      "um_grupo_a_mais",
+      "um_grupo_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 37,
+    "enunciado": "O padeiro fez 68 pãezinhos e vai embalar 8 em cada pacote. Quantos pacotes completos ele monta e quantos pãezinhos restam?",
+    "opcoes": [
+      "9 pacotes e restam 4",
+      "8 pacotes e restam 2",
+      "8 pacotes e restam 4"
+    ],
+    "correta": 2,
+    "explicacao": "8 x 8 = 64 pãezinhos embalados em 8 pacotes, restando 68 - 64 = 4 pãezinhos. Resposta: 8 pacotes e restam 4.",
+    "bncc": "EF03MA08",
+    "emoji": "🥖",
+    "tiposErradas": [
+      "um_grupo_a_mais",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "enunciado": "Havia 145 laranjas em um cesto e mais 95 em outro. Tudo foi repartido igualmente em 8 sacolas. Quantas laranjas ficaram em cada sacola?",
+    "opcoes": [
+      "31",
+      "30",
+      "25"
+    ],
+    "correta": 1,
+    "explicacao": "Ao todo são 145 + 95 = 240 laranjas; dividindo por 8, ficam 240 / 8 = 30 em cada sacola.",
+    "bncc": "EF03MA08",
+    "emoji": "🍊",
+    "tiposErradas": [
+      "um_a_mais",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "enunciado": "A turma juntou 250 tampinhas, mas 34 estavam amassadas. O restante foi dividido igualmente em 6 caixas. Quantas ficaram em cada caixa?",
+    "opcoes": [
+      "37",
+      "41",
+      "36"
+    ],
+    "correta": 2,
+    "explicacao": "Sobraram 250 - 34 = 216 tampinhas boas; dividindo por 6, ficam 36 em cada caixa.",
+    "bncc": "EF03MA08",
+    "emoji": "🔵",
+    "tiposErradas": [
+      "um_a_mais",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "enunciado": "Vovô colheu 83 mangas e repartiu igualmente entre 9 netos. Quantas mangas cada neto ganhou e quantas sobraram?",
+    "opcoes": [
+      "8 cada e sobram 11",
+      "9 cada e sobram 2",
+      "9 cada e sobra 1"
+    ],
+    "correta": 1,
+    "explicacao": "9 x 9 = 81 mangas divididas entre os netos, sobrando 83 - 81 = 2 mangas. Resposta: 9 cada e sobram 2.",
+    "bncc": "EF03MA08",
+    "emoji": "🥭",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 41,
+    "enunciado": "Na escola havia 186 cadernos e chegaram mais 138. Todos foram repartidos igualmente entre 9 turmas. Quantos cadernos cada turma recebeu?",
+    "opcoes": [
+      "36",
+      "37",
+      "34"
+    ],
+    "correta": 0,
+    "explicacao": "Juntando os cadernos temos 186 + 138 = 324; dividindo por 9, cada turma recebe 36.",
+    "bncc": "EF03MA08",
+    "emoji": "📓",
+    "tiposErradas": [
+      "um_a_mais",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "enunciado": "Uma caixa tinha 410 lápis. Foram tirados 58 para a secretaria e o resto foi dividido igualmente em 8 estojos grandes. Quantos ficaram em cada?",
+    "opcoes": [
+      "45",
+      "44",
+      "46"
+    ],
+    "correta": 1,
+    "explicacao": "Restaram 410 - 58 = 352 lápis; dividindo por 8, ficam 44 lápis em cada estojo.",
+    "bncc": "EF03MA08",
+    "emoji": "✏️",
+    "tiposErradas": [
+      "um_a_mais",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 43,
+    "enunciado": "Para organizar 74 alunos em equipes de 8 crianças, quantas equipes completas são formadas e quantos alunos ficam de fora?",
+    "opcoes": [
+      "8 equipes e sobram 10",
+      "9 equipes e sobra 1",
+      "9 equipes e sobram 2"
+    ],
+    "correta": 2,
+    "explicacao": "9 x 8 = 72 alunos em 9 equipes completas, e ficam 74 - 72 = 2 alunos de fora. Resposta: 9 equipes e sobram 2.",
+    "bncc": "EF03MA08",
+    "emoji": "⚽",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "enunciado": "Dona Clara fez 195 empadas de queijo e 165 de frango. Repartiu tudo igualmente em 9 bandejas. Quantas empadas ficaram em cada bandeja?",
+    "opcoes": [
+      "40",
+      "41",
+      "35"
+    ],
+    "correta": 0,
+    "explicacao": "Ao todo são 195 + 165 = 360 empadas; dividindo por 9, ficam 40 empadas por bandeja.",
+    "bncc": "EF03MA08",
+    "emoji": "🥧",
+    "tiposErradas": [
+      "um_a_mais",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 45,
+    "enunciado": "Em uma divisão por 7, qual é o maior resto possível que pode sobrar sem dar para formar mais um grupo?",
+    "opcoes": [
+      "7",
+      "9",
+      "6"
+    ],
+    "correta": 2,
+    "explicacao": "O resto da divisão é sempre menor que o divisor: como dividimos por 7, o maior resto é 6.",
+    "bncc": "EF03MA08",
+    "emoji": "🧩",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 46,
+    "enunciado": "O sítio produziu 520 litros de leite e vendeu 136 litros. O restante foi dividido igualmente em 6 latões. Quantos litros há em cada latão?",
+    "opcoes": [
+      "64",
+      "65",
+      "62"
+    ],
+    "correta": 0,
+    "explicacao": "Sobraram 520 - 136 = 384 litros; dividindo por 6, há 64 litros em cada latão.",
+    "bncc": "EF03MA08",
+    "emoji": "🥛",
+    "tiposErradas": [
+      "um_a_mais",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 47,
+    "enunciado": "Caio tem 67 bolinhas de gude e quer guardar 9 em cada saquinho. Quantos saquinhos ele enche e quantas bolinhas sobram?",
+    "opcoes": [
+      "7 saquinhos e sobram 4",
+      "8 saquinhos e sobram 5",
+      "7 saquinhos e sobra 1"
+    ],
+    "correta": 0,
+    "explicacao": "7 x 9 = 63 bolinhas nos saquinhos, sobrando 67 - 63 = 4 bolinhas. Resposta: 7 saquinhos e sobram 4.",
+    "bncc": "EF03MA08",
+    "emoji": "🔮",
+    "tiposErradas": [
+      "um_grupo_a_mais",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 48,
+    "enunciado": "Na horta foram colhidos 245 pés de alface na sexta e 235 no sábado. Tudo foi dividido igualmente em 8 caixotes. Quantos ficaram em cada caixote?",
+    "opcoes": [
+      "60",
+      "61",
+      "55"
+    ],
+    "correta": 0,
+    "explicacao": "Foram colhidos 245 + 235 = 480 pés; dividindo por 8, ficam 60 pés em cada caixote.",
+    "bncc": "EF03MA08",
+    "emoji": "🥬",
+    "tiposErradas": [
+      "um_a_mais",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "enunciado": "Uma fábrica fez 600 docinhos, mas 48 quebraram. Os docinhos inteiros foram repartidos igualmente em 8 caixas. Quantos ficaram em cada caixa?",
+    "opcoes": [
+      "69",
+      "79",
+      "68"
+    ],
+    "correta": 0,
+    "explicacao": "Ficaram 600 - 48 = 552 docinhos inteiros; dividindo por 8, são 69 por caixa.",
+    "bncc": "EF03MA08",
+    "emoji": "🍫",
+    "tiposErradas": [
+      "dez_a_mais",
+      "um_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 50,
+    "enunciado": "A bibliotecária recebeu 318 livros novos e juntou com 222 que já tinha. Repartiu tudo igualmente em 9 estantes. Quantos livros há em cada estante?",
+    "opcoes": [
+      "61",
+      "60",
+      "58"
+    ],
+    "correta": 1,
+    "explicacao": "Ao todo são 318 + 222 = 540 livros; dividindo por 9, ficam 60 livros em cada estante.",
+    "bncc": "EF03MA08",
+    "emoji": "📚",
+    "tiposErradas": [
+      "um_a_mais",
+      "perto"
+    ],
+    "nivel": 3
+  }
+]

@@ -1,0 +1,852 @@
+[
+  {
+    "id": 1,
+    "textoBase": "Lucas olhou para o prato de sopa e esperou um pouco. A fumaça branca subia devagar até o teto. Depois de soprar três vezes, ele deu a primeira colherada.",
+    "enunciado": "Por que Lucas esperou e soprou a sopa antes de comer?",
+    "opcoes": [
+      "Porque a sopa estava sem tempero.",
+      "Porque a sopa estava muito quente.",
+      "Porque ele não gostava de sopa."
+    ],
+    "correta": 1,
+    "explicacao": "A fumaça subindo e o ato de soprar mostram que a sopa estava muito quente.",
+    "tiposErradas": [
+      "inventado",
+      "contrario"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 2,
+    "textoBase": "Sofia guardou os cadernos na mochila e pegou o estojo. Na parede da sala, o relógio marcava meio-dia e o sinal tocou. Todos os colegas começaram a sair pelo corredor.",
+    "enunciado": "O que estava acontecendo naquele momento?",
+    "opcoes": [
+      "O turno da manhã havia terminado.",
+      "A primeira aula ia começar.",
+      "Os alunos iam para o recreio."
+    ],
+    "correta": 0,
+    "explicacao": "O relógio marcando meio-dia, o sinal tocando e todos guardando o material indicam o fim da aula.",
+    "tiposErradas": [
+      "contrario",
+      "troca"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "textoBase": "O gatinho Mingau arranhou a porta da cozinha e miou baixinho. Quando mamãe abriu a porta, ele correu direto para o pote de água. Bebeu tudo sem parar.",
+    "enunciado": "Qual pista mostra que Mingau estava com sede?",
+    "opcoes": [
+      "Ele arranhou a porta da cozinha.",
+      "Ele correu direto para o pote de água.",
+      "Mamãe nunca colocava água no pote."
+    ],
+    "correta": 1,
+    "explicacao": "Correr direto para o pote de água e beber tudo mostra que ele estava com sede.",
+    "tiposErradas": [
+      "trecho",
+      "inventado"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 4,
+    "textoBase": "Pedro pegou a bomba de ar e encaixou no pneu dianteiro da bicicleta. Ele apertou a alavanca várias vezes até a borracha ficar bem firme. Depois, guardou a bomba e saiu pedalando.",
+    "enunciado": "Como estava o pneu antes de Pedro usar a bomba?",
+    "opcoes": [
+      "Estava furado e rasgado no meio.",
+      "Estava murcho e precisando de ar.",
+      "Estava duro e pronto para andar."
+    ],
+    "correta": 1,
+    "explicacao": "Se ele encheu o pneu até ficar firme, é porque antes estava murcho.",
+    "tiposErradas": [
+      "inventado",
+      "contrario"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 5,
+    "textoBase": "Tia Clara colocou luvas grossas nas mãos antes de abrir o forno. Ela retirou a forma dourada com muito cuidado e apoiou sobre uma tábua de madeira. O cheiro de pão doce espalhou pela casa.",
+    "enunciado": "Por que Tia Clara usou luvas grossas?",
+    "opcoes": [
+      "Para não queimar as mãos na forma.",
+      "Para não sujar as mãos de farinha.",
+      "Para não deixar o pão esfriar."
+    ],
+    "correta": 0,
+    "explicacao": "Ao tirar uma forma do forno quente, as luvas protegem as mãos contra queimaduras.",
+    "tiposErradas": [
+      "troca",
+      "contrario"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "textoBase": "No quintal, a terra do vaso estava clara e rachada. As folhas da samambaia estavam caídas para baixo. Assim que Júlia regou a planta, a terra ficou escura e úmida.",
+    "enunciado": "O que estava acontecendo com a samambaia?",
+    "opcoes": [
+      "Ela tinha recebido chuva demais.",
+      "Ela estava plantada no quintal.",
+      "Ela estava precisando de água."
+    ],
+    "correta": 2,
+    "explicacao": "A terra seca e rachada e as folhas caídas mostram falta de água.",
+    "tiposErradas": [
+      "contrario",
+      "trecho"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 7,
+    "textoBase": "Beto entrou na sala segurando um embrulho colorido com fita dourada. Ele entregou o pacote para a avó e deu um abraço apertado. Na mesa havia um bolo com velas acesas.",
+    "enunciado": "O que a família estava comemorando?",
+    "opcoes": [
+      "A chegada das férias escolares.",
+      "O aniversário da avó de Beto.",
+      "O aniversário do próprio Beto."
+    ],
+    "correta": 1,
+    "explicacao": "O presente entregue à avó e o bolo com velas indicam o aniversário dela.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "textoBase": "Mariana olhou pela janela e viu que os carros estavam com os faróis acesos. As estrelas já brilhavam no céu escuro. Mamãe chamou todos para o jantar.",
+    "enunciado": "Em qual período do dia essa cena acontece?",
+    "opcoes": [
+      "Bem cedo, logo ao amanhecer.",
+      "No meio da tarde ensolarada.",
+      "À noite, na hora do jantar."
+    ],
+    "correta": 2,
+    "explicacao": "Faróis acesos, estrelas no céu escuro e o jantar mostram que já era noite.",
+    "tiposErradas": [
+      "contrario",
+      "troca"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 9,
+    "textoBase": "Caio tentou levantar a caixa de livros sozinho, mas ela não saiu do lugar. Ele chamou seu irmão mais velho para ajudar. Segurando um de cada lado, levaram a caixa até o quarto.",
+    "enunciado": "Por que Caio chamou o irmão para ajudar?",
+    "opcoes": [
+      "Porque a caixa estava muito pesada.",
+      "Porque a caixa estava quase vazia.",
+      "Porque ele não sabia onde ficava o quarto."
+    ],
+    "correta": 0,
+    "explicacao": "A caixa não sair do lugar quando ele tentou sozinho mostra que estava pesada.",
+    "tiposErradas": [
+      "contrario",
+      "inventado"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 10,
+    "textoBase": "A professora escreveu três palavras no quadro e apagou a luz da sala. Depois, ligou um aparelho que projetou imagens grandes na parede branca. Os alunos prestaram muita atenção.",
+    "enunciado": "Por que a professora apagou a luz da sala?",
+    "opcoes": [
+      "Porque a aula já tinha terminado.",
+      "Para a turma enxergar melhor as imagens.",
+      "Porque todos iam dormir na sala."
+    ],
+    "correta": 1,
+    "explicacao": "Apagar a luz deixa a sala escura para que a projeção na parede fique bem visível.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 11,
+    "textoBase": "Enzo calçou as chuteiras, colocou as caneleiras e pegou a garrafa de água. No campinho da praça, seus amigos já estavam dividindo os coletes de duas cores. O apito logo tocou.",
+    "enunciado": "O que Enzo e os amigos iam fazer no campinho?",
+    "opcoes": [
+      "Jogar uma partida de futebol.",
+      "Correr uma maratona na praça.",
+      "Assistir a um jogo na arquibancada."
+    ],
+    "correta": 0,
+    "explicacao": "Chuteiras, caneleiras, coletes e apito são pistas de uma partida de futebol.",
+    "tiposErradas": [
+      "troca",
+      "contrario"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 12,
+    "textoBase": "Dona Rosa abriu a geladeira e pegou ovos, leite e manteiga. Em cima da pia já estavam a farinha de trigo, o açúcar e uma forma untada. Ela ligou a batedeira.",
+    "enunciado": "O que Dona Rosa estava preparando na cozinha?",
+    "opcoes": [
+      "Uma salada de frutas gelada.",
+      "Um bolo já assado no forno.",
+      "A massa de um bolo caseiro."
+    ],
+    "correta": 2,
+    "explicacao": "Ovos, leite, manteiga, farinha, açúcar e forma untada são ingredientes para fazer bolo.",
+    "tiposErradas": [
+      "troca",
+      "contrario"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "textoBase": "O cachorro Thor correu para debaixo da cama assim que ouviu um estrondo alto vindo do céu. Ele ficou encolhido e com as orelhas abaixadas. Lá fora, os relâmpagos iluminavam a janela.",
+    "enunciado": "Por que Thor se escondeu debaixo da cama?",
+    "opcoes": [
+      "Porque queria brincar de esconde-esconde.",
+      "Porque estava com sono depois do passeio.",
+      "Porque ficou com medo dos trovões."
+    ],
+    "correta": 2,
+    "explicacao": "Estrondos no céu e relâmpagos indicam trovoada, que assustou o cachorro.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 14,
+    "textoBase": "Antes de entrar no carro, Bia passou protetor solar no rosto e nos braços. Na sacola ela levou toalha, óculos escuros e um baldinho de plástico. A viagem até o litoral durou uma hora.",
+    "enunciado": "Para qual lugar Bia estava indo passear?",
+    "opcoes": [
+      "Para a biblioteca ler livros novos.",
+      "Para o sítio do avô ver os bichos.",
+      "Para a praia tomar sol e brincar."
+    ],
+    "correta": 2,
+    "explicacao": "Protetor solar, toalha, baldinho e viagem ao litoral mostram que ela ia à praia.",
+    "tiposErradas": [
+      "troca",
+      "contrario"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 15,
+    "textoBase": "Mateus abriu a lancheira na hora do recreio e franziu a testa. Só havia um guardanapo dobrado lá dentro. Ele lembrou que tinha deixado o sanduíche em cima da mesa da cozinha.",
+    "enunciado": "Como Mateus se sentiu ao abrir a lancheira?",
+    "opcoes": [
+      "Contente por ver seu lanche favorito.",
+      "Surpreso por ter esquecido o lanche.",
+      "Cansado de correr pelo pátio."
+    ],
+    "correta": 1,
+    "explicacao": "Franzir a testa ao ver a lancheira vazia mostra surpresa por ter esquecido o lanche em casa.",
+    "tiposErradas": [
+      "contrario",
+      "inventado"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 16,
+    "textoBase": "Toda manhã, Seu Jorge abre a portinha de metal antes de o sol nascer. Ele acende os fornos grandes e prepara várias assadeiras de massa. Logo depois, um cheiro gostoso toma conta da rua inteira. Os primeiros clientes chegam trazendo sacolas de pano.",
+    "enunciado": "Qual é a profissão de Seu Jorge?",
+    "opcoes": [
+      "Ele é o jardineiro da praça.",
+      "Ele é o padeiro do bairro.",
+      "Ele é um cliente da padaria."
+    ],
+    "correta": 1,
+    "explicacao": "Acender fornos cedo, assar massas e atender clientes com cheiro de pão mostra que ele é padeiro.",
+    "tiposErradas": [
+      "troca",
+      "contrario"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 17,
+    "textoBase": "Clara ganhou um quebra-cabeça de duzentas peças no sábado. Ela espalhou todas as peças na mesa da sala e separou primeiro as bordas retas. Trabalhou concentrada durante o sábado e o domingo. Na noite de domingo, encaixou a última peça e chamou os pais para ver.",
+    "enunciado": "Quanto tempo Clara levou para montar o brinquedo?",
+    "opcoes": [
+      "Ela montou tudo em uma hora.",
+      "Ela levou dois dias inteiros.",
+      "Ela nunca conseguiu terminar."
+    ],
+    "correta": 1,
+    "explicacao": "Ela começou no sábado e encaixou a última peça na noite de domingo, levando dois dias.",
+    "tiposErradas": [
+      "inventado",
+      "exagero"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 18,
+    "textoBase": "No domingo, a família de Pedro arrumou cestas com frutas, sucos e sanduíches. Eles levaram também uma toalha xadrez bem grande e uma bola. Chegando ao parque, escolheram um lugar plano debaixo de uma árvore frondosa. Estenderam a toalha na grama e sentaram juntos.",
+    "enunciado": "O que a família foi fazer no parque?",
+    "opcoes": [
+      "Plantar mudas de árvores novas.",
+      "Fazer um piquenique na grama.",
+      "Participar de uma corrida de rua."
+    ],
+    "correta": 1,
+    "explicacao": "Cesta com comidas, toalha estendida na grama e sombra de árvore caracterizam um piquenique.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 19,
+    "textoBase": "Henrique pegou o guarda-chuva da mãe e usou como espada na sala. Sem querer, esbarrou no vaso de vidro que ficava na estante. O vaso caiu no tapete e quebrou em vários pedaços. Quando ouviu os passos da mãe na escada, Henrique abaixou a cabeça e ficou quieto.",
+    "enunciado": "Por que Henrique abaixou a cabeça quando a mãe chegou?",
+    "opcoes": [
+      "Porque ficou envergonhado pelo que fez.",
+      "Porque estava dormindo em pé na sala.",
+      "Porque não ouviu a mãe descendo."
+    ],
+    "correta": 0,
+    "explicacao": "Quebrar o vaso brincando dentro de casa e ficar quieto mostra arrependimento e vergonha.",
+    "tiposErradas": [
+      "inventado",
+      "contrario"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 20,
+    "textoBase": "A bicicleta de Laura fazia um barulho estranho na corrente toda vez que ela pedalava. Seu pai virou a bicicleta de cabeça para baixo no quintal. Ele pegou uma latinha de óleo lubrificante e pingou algumas gotas nos elos de metal. Depois girou o pedal e o barulho sumiu.",
+    "enunciado": "O que causava o barulho na bicicleta de Laura?",
+    "opcoes": [
+      "O pneu traseiro estava furado.",
+      "O guidão estava torto na frente.",
+      "A corrente estava seca e sem óleo."
+    ],
+    "correta": 2,
+    "explicacao": "Pingar óleo na corrente e o barulho sumir mostra que a corrente precisava de lubrificação.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 21,
+    "textoBase": "Durante toda a semana, os alunos do 3º ano ensaiaram falas e músicas no palco da escola. A professora ajudou a pintar cenários de papelão com árvores e rios. No sábado, os pais sentaram nas cadeiras do auditório em silêncio. As cortinas se abriram e as palmas começaram.",
+    "enunciado": "O que aconteceu no sábado no auditório?",
+    "opcoes": [
+      "A turma apresentou uma peça de teatro.",
+      "Os pais fizeram uma reunião de notas.",
+      "Os alunos pintaram os cenários juntos."
+    ],
+    "correta": 0,
+    "explicacao": "Ensaio de falas, cenários, palco, cortinas e plateia aplaudindo indicam uma peça teatral.",
+    "tiposErradas": [
+      "inventado",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 22,
+    "textoBase": "O cachorro Bob adorava correr atrás da bolinha no quintal. Naquela tarde, porém, ele ficou deitado na casinha sem querer brincar. Não encostou na ração e tinha o focinho bem quente. A mãe de Tiago pegou a coleira e disse que iam sair de carro.",
+    "enunciado": "Para onde a mãe de Tiago ia levar o cachorro?",
+    "opcoes": [
+      "Para passear no parque da cidade.",
+      "Para o veterinário examinar Bob.",
+      "Para tomar banho no quintal de casa."
+    ],
+    "correta": 1,
+    "explicacao": "Cachorro quieto, sem comer e com focinho quente indica que estava doente e precisava de veterinário.",
+    "tiposErradas": [
+      "troca",
+      "contrario"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 23,
+    "textoBase": "No mercado, Dona Marta pegou duas caixas de morangos na prateleira. Antes de colocar no carrinho, ela virou a embalagem e olhou a parte de baixo. Viu que alguns morangos estavam amassados e úmidos. Ela devolveu aquela caixa e escolheu outra com frutas firmes.",
+    "enunciado": "Por que Dona Marta trocou a caixa de morangos?",
+    "opcoes": [
+      "Porque havia frutas estragadas no fundo.",
+      "Porque a primeira caixa era mais cara.",
+      "Porque ela desistiu de comprar morangos."
+    ],
+    "correta": 0,
+    "explicacao": "Morangos amassados e úmidos no fundo mostram que estavam começando a estragar.",
+    "tiposErradas": [
+      "inventado",
+      "contrario"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 24,
+    "textoBase": "Gabriel entrou no quarto com os pés cheios de areia da praia. Ele olhou para o tapete branquinho que a mãe tinha acabado de lavar. Rapidamente, deu meia-volta, foi até a torneira do quintal e lavou os pés. Só depois entrou em casa.",
+    "enunciado": "Por que Gabriel voltou para o quintal?",
+    "opcoes": [
+      "Porque esqueceu o balde na praia.",
+      "Para não sujar o tapete limpo de areia.",
+      "Porque a porta do quarto estava trancada."
+    ],
+    "correta": 1,
+    "explicacao": "Olhar o tapete recém-lavado com os pés cheios de areia mostra que ele quis evitar sujá-lo.",
+    "tiposErradas": [
+      "inventado",
+      "contrario"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 25,
+    "textoBase": "Na aula de ciências, a turma plantou grãos de feijão em dois copinhos com algodão úmido. Um copo ficou perto da janela iluminada e o outro dentro de um armário escuro. Depois de uma semana, o feijão da janela cresceu verde e forte. O do armário ficou pálido e fraquinho.",
+    "enunciado": "O que o experimento mostrou sobre as plantas?",
+    "opcoes": [
+      "Que elas crescem melhor no escuro.",
+      "Que elas precisam de luz para crescer bem.",
+      "Que o algodão não serve para plantar."
+    ],
+    "correta": 1,
+    "explicacao": "A diferença entre o feijão na janela e no armário prova que a luz do sol é essencial para a planta.",
+    "tiposErradas": [
+      "contrario",
+      "exagero"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 26,
+    "textoBase": "Vovô Antônio pegou a caixa de ferramentas, uma trena e vários pregos. No quintal havia tábuas de madeira lixadas e uma lata de tinta azul. Ele mediu as tábuas e começou a pregá-las formando uma casinha pequena. Ao lado, o cachorro Totó abanava o rabo.",
+    "enunciado": "O que Vovô Antônio estava construindo?",
+    "opcoes": [
+      "Uma estante grande para a biblioteca.",
+      "Uma casinha pequena já pintada.",
+      "Uma casinha nova para o cachorro Totó."
+    ],
+    "correta": 2,
+    "explicacao": "Uma casinha pequena de madeira com Totó abanando o rabo ao lado indica que era para o cachorro.",
+    "tiposErradas": [
+      "troca",
+      "contrario"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "textoBase": "Luana abriu o caderno de matemática e viu um adesivo de estrela dourada colado na página. Ao lado, a professora tinha escrito uma mensagem de parabéns. Luana guardou o caderno sorrindo e correu para mostrar à mãe.",
+    "enunciado": "Por que Luana recebeu uma estrela dourada?",
+    "opcoes": [
+      "Porque ela comprou o adesivo na loja.",
+      "Porque era o dia do aniversário dela.",
+      "Porque acertou e caprichou na tarefa."
+    ],
+    "correta": 2,
+    "explicacao": "O adesivo com mensagem de parabéns da professora no caderno mostra reconhecimento pelo bom trabalho.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "textoBase": "O semáforo da rua principal apagou de repente durante a chuva. Os carros começaram a buzinar e formar uma fila longa no cruzamento. Logo chegou um guarda de trânsito com capa amarela e apito. Ele fez sinais com as mãos e os carros voltaram a andar com calma.",
+    "enunciado": "Qual problema aconteceu no cruzamento?",
+    "opcoes": [
+      "Um ônibus quebrou no meio da avenida.",
+      "Ninguém respeitou o guarda de trânsito.",
+      "O semáforo quebrou e atrapalhou o trânsito."
+    ],
+    "correta": 2,
+    "explicacao": "O semáforo apagar causou confusão até o guarda organizar a passagem dos carros.",
+    "tiposErradas": [
+      "inventado",
+      "contrario"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "textoBase": "Sofia juntou moedas no cofrinho durante três meses para comprar um livro ilustrado. Na livraria, o vendedor disse que o livro custava trinta reais. Sofia contou suas moedas no balcão e deu vinte e cinco reais. Ela agradeceu e voltou para casa sem o livro.",
+    "enunciado": "Por que Sofia voltou para casa sem o livro?",
+    "opcoes": [
+      "Porque o livro já tinha acabado na loja.",
+      "Porque ela perdeu o cofrinho no caminho.",
+      "Porque ainda faltavam cinco reais."
+    ],
+    "correta": 2,
+    "explicacao": "O livro custava 30 reais e ela só tinha 25, então faltavam 5 reais para comprar.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "textoBase": "No sítio, as galinhas entraram correndo no galinheiro no fim da tarde. O céu ficou coberto de nuvens cinzentas e o vento balançou as bananeiras. Tio Marcos recolheu rápido as roupas do varal. Poucos minutos depois, começaram a cair pingos grossos.",
+    "enunciado": "Por que Tio Marcos recolheu as roupas depressa?",
+    "opcoes": [
+      "Porque as roupas ainda estavam molhadas.",
+      "Porque já estava na hora de dormir.",
+      "Para as roupas não molharem na chuva."
+    ],
+    "correta": 2,
+    "explicacao": "Nuvens cinzentas e vento anunciavam chuva, por isso ele tirou as roupas secas do varal.",
+    "tiposErradas": [
+      "contrario",
+      "inventado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "textoBase": "Pedro tentou abrir a porta de casa usando a chave, mas ela não girava na fechadura. Ele olhou bem para o chaveiro e percebeu que tinha pegado a chave da garagem. Trocou pela chave prateada menor e a porta abriu na hora.",
+    "enunciado": "Por que a porta não abriu na primeira tentativa?",
+    "opcoes": [
+      "Porque a fechadura estava quebrada.",
+      "Porque a porta já estava destrancada.",
+      "Porque Pedro usou a chave errada."
+    ],
+    "correta": 2,
+    "explicacao": "Ele tinha tentado com a chave da garagem em vez da chave da porta de casa.",
+    "tiposErradas": [
+      "inventado",
+      "contrario"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "textoBase": "Na festa junina da escola, havia bandeirinhas coloridas penduradas no pátio. Os alunos usavam chapéus de palha e camisas xadrez. Na barraca da pescaria, Caio pescou um peixinho de plástico com número e ganhou um pião de madeira.",
+    "enunciado": "Como funcionava a brincadeira da pescaria?",
+    "opcoes": [
+      "Cada peixe pescado dava direito a um prêmio.",
+      "Os alunos pescavam peixes de verdade no rio.",
+      "Ninguém ganhava prêmios na barraca."
+    ],
+    "correta": 0,
+    "explicacao": "Pescar um peixinho com número e receber um pião mostra que o número indicava o prêmio.",
+    "tiposErradas": [
+      "troca",
+      "exagero"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 33,
+    "textoBase": "A gatinha Lili subiu no muro alto do quintal para perseguir uma borboleta. Quando olhou para baixo, ficou parada e começou a miar alto sem se mexer. Papai precisou pegar uma escada de alumínio para buscá-la.",
+    "enunciado": "Por que Lili não desceu sozinha do muro?",
+    "opcoes": [
+      "Porque estava dormindo em cima do muro.",
+      "Porque ficou com medo da altura do muro.",
+      "Porque queria brincar com a escada."
+    ],
+    "correta": 1,
+    "explicacao": "Parar sem se mexer, miar alto e precisar de escada mostra que ela teve medo de pular.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 34,
+    "textoBase": "Antes de viajar, a mãe de Lucas conferiu os pneus do carro e encheu o tanque de combustível. Também colocou uma garrafa de água e biscoitos na bolsa de mão. A estrada até a casa dos avós passava por muitas serras.",
+    "enunciado": "Por que a mãe levou água e biscoitos no carro?",
+    "opcoes": [
+      "Para lancharem durante a viagem longa.",
+      "Para vender na estrada até a serra.",
+      "Porque não havia comida na casa dos avós."
+    ],
+    "correta": 0,
+    "explicacao": "Levar água e biscoitos na bolsa de mão serve para lanchar no caminho da viagem.",
+    "tiposErradas": [
+      "inventado",
+      "exagero"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 35,
+    "textoBase": "Na biblioteca, Tiago escolheu um livro grosso sobre dinossauros. Ele foi até o balcão, entregou sua carteirinha de estudante e a bibliotecária anotou a data da devolução. Tiago guardou o livro na mochila e foi para casa.",
+    "enunciado": "O que Tiago fez com o livro na biblioteca?",
+    "opcoes": [
+      "Pegou o livro emprestado para ler em casa.",
+      "Comprou o livro com sua carteirinha.",
+      "Devolveu um livro que já tinha lido."
+    ],
+    "correta": 0,
+    "explicacao": "Apresentar carteirinha e anotar data de devolução significa fazer um empréstimo de livro.",
+    "tiposErradas": [
+      "troca",
+      "contrario"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "textoBase": "Dona Clara preparou uma jarra de limonada e colocou bastante gelo. Quando todos provaram, fizeram careta e fecharam os olhos. Dona Clara olhou para o açucareiro fechado em cima da mesa e deu risada.",
+    "enunciado": "Por que todos fizeram careta ao beber o suco?",
+    "opcoes": [
+      "Porque ela esqueceu de colocar açúcar.",
+      "Porque a limonada estava muito doce.",
+      "Porque o suco estava quente demais."
+    ],
+    "correta": 0,
+    "explicacao": "Olhar para o açucareiro fechado depois das caretas mostra que o suco ficou azedo sem açúcar.",
+    "tiposErradas": [
+      "contrario",
+      "troca"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 37,
+    "textoBase": "O time de futebol da rua jogou sob o sol forte durante toda a manhã. Quando o jogo acabou, os meninos estavam com o rosto vermelho e a camiseta molhada de suor. Eles correram direto para o bebedouro da praça.",
+    "enunciado": "Por que as camisetas estavam molhadas?",
+    "opcoes": [
+      "Porque caiu uma chuva forte durante o jogo.",
+      "Porque os meninos suaram muito no calor.",
+      "Porque eles entraram na piscina vestidos."
+    ],
+    "correta": 1,
+    "explicacao": "Correr sob o sol forte faz suar bastante, molhando a camiseta.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "textoBase": "Mariana ganhou um par de patins no Natal, mas nunca tinha andado antes. No primeiro dia, segurou na mão do pai e deu passos bem curtos na calçada. Depois de uma semana treinando toda tarde, já fazia curvas sozinha.",
+    "enunciado": "O que mudou depois de uma semana de treino?",
+    "opcoes": [
+      "Mariana aprendeu a equilibrar-se sozinha.",
+      "Mariana desistiu de andar de patins.",
+      "O pai precisou segurar a mão dela sempre."
+    ],
+    "correta": 0,
+    "explicacao": "Fazer curvas sozinha mostra que o treino deu equilíbrio e confiança a ela.",
+    "tiposErradas": [
+      "contrario",
+      "exagero"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "textoBase": "Na cozinha, a panela de pressão começou a chiar bem alto no fogão. A mãe de Bia abaixou o fogo e esperou alguns minutos depois de desligar. Só quando o pino parou de fazer barulho ela abriu a tampa.",
+    "enunciado": "Por que a mãe esperou o barulho parar antes de abrir?",
+    "opcoes": [
+      "Para abrir a panela com segurança.",
+      "Porque a comida ainda estava crua.",
+      "Porque ela tinha esquecido a panela."
+    ],
+    "correta": 0,
+    "explicacao": "Esperar a pressão sair completamente evita acidentes ao abrir a panela.",
+    "tiposErradas": [
+      "inventado",
+      "contrario"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "textoBase": "Beto recebeu uma carta do primo que mora em outra cidade. No envelope havia um selo carimbado e o endereço escrito à mão. Dentro, o primo contava sobre a escola nova e mandava uma foto da praia.",
+    "enunciado": "Como a carta chegou até a casa de Beto?",
+    "opcoes": [
+      "Foi entregue pelo carteiro pelo correio.",
+      "Foi enviada pela tela do computador.",
+      "O primo entregou pessoalmente na porta."
+    ],
+    "correta": 0,
+    "explicacao": "Envelope com selo carimbado e endereço escrito indica envio pelos Correios.",
+    "tiposErradas": [
+      "troca",
+      "contrario"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 41,
+    "textoBase": "No aquário da sala, o peixinho dourado nadava rápido perto da superfície toda manhã. Assim que Lucas abria o potinho de ração, o peixe abria e fechava a boca sem parar. Bastava cair alguns flocos na água para ele comer tudo.",
+    "enunciado": "Por que o peixe ficava perto da superfície de manhã?",
+    "opcoes": [
+      "Porque já sabia que era hora de comer.",
+      "Porque queria pular para fora da água.",
+      "Porque já tinha comido toda a ração."
+    ],
+    "correta": 0,
+    "explicacao": "Nadar na superfície e abrir a boca ao ver o pote mostra que ele estava esperando a ração.",
+    "tiposErradas": [
+      "inventado",
+      "contrario"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "textoBase": "A turma organizou uma feira de troca de brinquedos no pátio da escola. Cada aluno trouxe um jogo ou carrinho em bom estado que não usava mais. No final da manhã, todos voltaram para a sala com brinquedos diferentes sem gastar nada.",
+    "enunciado": "Por que ninguém gastou dinheiro na feira?",
+    "opcoes": [
+      "Porque os alunos trocaram brinquedos entre si.",
+      "Porque a escola deu brinquedos novos a todos.",
+      "Porque ninguém quis levar nenhum brinquedo."
+    ],
+    "correta": 0,
+    "explicacao": "Em uma feira de troca, cada pessoa dá um objeto e recebe outro sem usar dinheiro.",
+    "tiposErradas": [
+      "troca",
+      "exagero"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 43,
+    "textoBase": "Durante o passeio no zoológico, os alunos viram uma placa perto do cercado das araras. A placa dizia para não oferecer alimentos aos animais. Mesmo assim, um visitante tirou um pacote de salgadinhos da mochila, mas o guia logo o orientou.",
+    "enunciado": "Por que o guia orientou o visitante?",
+    "opcoes": [
+      "Porque as araras estavam dormindo na árvore.",
+      "Porque o visitante não tinha comprado ingresso.",
+      "Porque comida humana faz mal às araras."
+    ],
+    "correta": 2,
+    "explicacao": "Salgadinhos não fazem parte da alimentação das aves e podem prejudicar a saúde delas.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "textoBase": "Camila começou a ler um livro de mistério depois do jantar. A história estava tão emocionante que ela nem percebeu o tempo passar. Quando olhou o relógio, já era meia-noite e todos na casa estavam dormindo.",
+    "enunciado": "Por que Camila ficou acordada até tarde?",
+    "opcoes": [
+      "Porque perdeu o sono por causa do barulho.",
+      "Porque ficou presa na leitura do livro.",
+      "Porque precisava terminar a lição de casa."
+    ],
+    "correta": 1,
+    "explicacao": "A história emocionante fez ela continuar lendo sem notar o horário.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 45,
+    "textoBase": "No inverno, os moradores da cidade tiraram casacos pesados e cobertores do guarda-roupa. Pela manhã, os vidros das janelas ficavam embaçados e o vento gelado soprava nas ruas. As pessoas preferiam tomar bebidas quentes.",
+    "enunciado": "Como estava o clima naquela época do ano?",
+    "opcoes": [
+      "Estava fazendo calor intenso todo dia.",
+      "Estava fazendo muito frio na cidade.",
+      "Estava sem vento na praça central."
+    ],
+    "correta": 1,
+    "explicacao": "Casacos pesados, cobertores, vento gelado e bebidas quentes são sinais de frio intenso.",
+    "tiposErradas": [
+      "contrario",
+      "inventado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 46,
+    "textoBase": "O padeiro colocou uma placa na vitrine dizendo que os pães sairiam quentinhos às quatro da tarde. Às três e cinquenta, já havia uma fila pequena na calçada. Todos olhavam para o relógio esperando o horário.",
+    "enunciado": "Por que as pessoas estavam na fila antes das quatro?",
+    "opcoes": [
+      "Porque a padaria estava fechada para reforma.",
+      "Porque estavam esperando o ônibus passar.",
+      "Porque queriam comprar pão recém-saído do forno."
+    ],
+    "correta": 2,
+    "explicacao": "Esperar poucos minutos antes do horário anunciado mostra que queriam pão fresco e quente.",
+    "tiposErradas": [
+      "contrario",
+      "troca"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 47,
+    "textoBase": "Tiago desenhou um mapa do bairro para mostrar onde ficava sua casa. Ele marcou a praça, a padaria da esquina e pintou uma casa azul no fim da rua. Quando Davi seguiu o desenho, encontrou o portão azul sem dificuldade.",
+    "enunciado": "Para que serviu o desenho feito por Tiago?",
+    "opcoes": [
+      "Para enfeitar o mural da sala de aula.",
+      "Para ajudar Davi a achar a casa dele.",
+      "Para mostrar o caminho da praça."
+    ],
+    "correta": 1,
+    "explicacao": "Davi usou o mapa para localizar a casa azul sem se perder.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 48,
+    "textoBase": "Na horta comunitária, cada vizinho cuidava de um canteiro diferente. Dona Rosa regava as alfaces, Seu Pedro podava os tomateiros e Bia tirava os matinhos. No fim do mês, todos dividiram as verduras frescas em cestas.",
+    "enunciado": "Como os vizinhos conseguiram ter verduras frescas?",
+    "opcoes": [
+      "Trabalhando juntos nos cuidados da horta.",
+      "Comprando todas as verduras no mercado.",
+      "Deixando a horta sem água o mês inteiro."
+    ],
+    "correta": 0,
+    "explicacao": "Cada um cumpriu uma tarefa na horta e depois repartiram a colheita.",
+    "tiposErradas": [
+      "troca",
+      "contrario"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "textoBase": "O passarinho azul bateu suavemente no vidro fechado da janela da sala. Ele ficou no parapeito olhando para dentro com a cabeça inclinada. Quando Ana abriu a janela, o passarinho voou rápido para a mangueira.",
+    "enunciado": "Por que o passarinho bateu no vidro da janela?",
+    "opcoes": [
+      "Porque queria morar dentro da sala.",
+      "Porque estava machucado e não voava.",
+      "Porque não percebeu que o vidro estava lá."
+    ],
+    "correta": 2,
+    "explicacao": "O vidro transparente faz a ave achar que o caminho está livre até encostar nele.",
+    "tiposErradas": [
+      "inventado",
+      "contrario"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 50,
+    "textoBase": "Antes de dormir, Helena separou o uniforme limpo e deixou os tênis perto da porta. Conferiu se o estojo e os livros estavam dentro da mochila. Depois acertou o despertador para as seis da manhã.",
+    "enunciado": "O que Helena ia fazer na manhã seguinte?",
+    "opcoes": [
+      "Viajar de avião com a família.",
+      "Passar o dia inteiro dormindo.",
+      "Acordar cedo para ir à escola."
+    ],
+    "correta": 2,
+    "explicacao": "Uniforme, tênis, mochila pronta e despertador cedo indicam dia de aula.",
+    "tiposErradas": [
+      "troca",
+      "contrario"
+    ],
+    "nivel": 3
+  }
+]

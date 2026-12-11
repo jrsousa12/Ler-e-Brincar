@@ -1,0 +1,46 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-20/EF02LP05.json por build/importar-lp.js (45 itens)
+escolha | Complete a palavra com M ou N: 'O ca___po de morangos está florido.' | n | *m | nh | Antes de P e B usamos sempre a letra M: campo. | titulo=Til, M e N | nivel=2 | bncc=EF02LP05
+escolha | Complete a frase com a palavra escrita certa: 'O ___ da festa estava cheio de doces.' | *balcão | balcao | baucão | Balcão leva til (~) no A: bal-cão. | titulo=Til, M e N | nivel=2 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'O bo___beiro chegou depressa.' | n | l | *m | Antes da letra B usamos M: bom-bei-ro. | titulo=Til, M e N | nivel=2 | bncc=EF02LP05
+escolha | Qual é o jeito certo de escrever o nome do bicho que pula no brejo? | *rã | ra | ran | Rã leva til (~) no A para ter som nasal. | titulo=Til, M e N | nivel=2 | bncc=EF02LP05
+escolha | Complete a frase: 'O ___ de chocolate derreteu no sol.' | bonbom | *bombom | bobom | Bombom usa M antes de B e M no final: bom-bom. | titulo=Til, M e N | nivel=2 | bncc=EF02LP05
+escolha | Qual palavra usa N antes da letra D? | morango | tampa | *fazenda | Fazenda usa N antes de D: fa-zen-da. | titulo=Til, M e N | nivel=2 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'A lá___pada da cozinha é branca.' | *m | n | r | Antes de P escrevemos M: lâm-pa-da. | titulo=Til, M e N | nivel=2 | bncc=EF02LP05
+escolha | Qual palavra leva til (~) na última sílaba? | violao | *violão | violam | Violão leva til (~) no A: vi-o-lão. | titulo=Til, M e N | nivel=2 | bncc=EF02LP05
+escolha | Complete a frase com a palavra escrita corretamente: 'O ___ da sala é macio.' | almofadao | anmofadão | *almofadão | Almofadão leva til (~) no final: al-mo-fa-dão. | titulo=Til, M e N | nivel=2 | bncc=EF02LP05
+escolha | Qual palavra está escrita certa com M antes de B? | *cachimbo | cachinbo | cachibo | Cachimbo usa M antes de B: ca-chim-bo. | titulo=Til, M e N | nivel=2 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'O pe___te da menina é rosa.' | m | *n | l | Antes de T usamos N: pen-te. | titulo=Til, M e N | nivel=2 | bncc=EF02LP05
+escolha | Complete a frase: 'O ___ da janela bateu com o vento.' | *trinco | trimco | trico | Trinco usa N antes de C: trin-co. | titulo=Til, M e N | nivel=2 | bncc=EF02LP05
+escolha | Qual palavra usa M no final da sílaba antes de P? | linpeza | *limpeza | lipeza | Limpeza usa M antes de P: lim-pe-za. | titulo=Til, M e N | nivel=2 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'O ca___garu pulou bem alto.' | m | r | *n | Antes de G usamos N: can-ga-ru. | titulo=Til, M e N | nivel=2 | bncc=EF02LP05
+escolha | Complete a frase: 'O ___ da bicicleta furou na rua.' | pnel | *pneu | peneu | Pneu se escreve pneu. | titulo=Til, M e N | nivel=2 | bncc=EF02LP05
+escolha | Qual palavra está escrita corretamente com N antes de S? | momstro | mostro | *monstro | Monstro usa N antes de S: mons-tro. | titulo=Til, M e N | nivel=2 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'O ta___bor fez um som forte.' | *m | n | l | Antes de B usamos M: tam-bor. | titulo=Til, M e N | nivel=2 | bncc=EF02LP05
+escolha | Qual é o jeito certo de escrever o nome da fruta vermelha? | roma | *romã | roman | Romã leva til (~) no A final: ro-mã. | titulo=Til, M e N | nivel=2 | bncc=EF02LP05
+escolha | Complete a frase: 'A ___ de aniversário tinha velinhas.' | tomta | tonta | *torta | Torta se escreve com R: tor-ta. | titulo=Til, M e N | nivel=2 | bncc=EF02LP05
+escolha | Complete a palavra com M ou N: 'O le___ço da cama está limpo.' | m | *n | r | Antes de Ç usamos N: len-ço. | titulo=Til, M e N | nivel=2 | bncc=EF02LP05
+escolha | Na frase 'O campeão levantou o troféu.', por que 'campeão' se escreve com M? | Porque vem antes de T | Porque está no início | *Porque vem antes de P | Usamos M antes de P e B, como em cam-pe-ão. | titulo=Til, M e N | nivel=3 | bncc=EF02LP05
+escolha | Complete a frase com a palavra escrita corretamente: 'A ___ da escola tem livros novos.' | *estante | estamte | estate | Estante usa N antes de T: es-tan-te. | titulo=Til, M e N | nivel=3 | bncc=EF02LP05
+escolha | Na frase 'O caminhão descarregou frutas.', qual palavra tem til (~)? | descarregou | *caminhão | frutas | Caminhão leva til (~) no A: ca-mi-nhão. | titulo=Til, M e N | nivel=3 | bncc=EF02LP05
+escolha | Complete a frase com a forma certa: 'O menino guardou o lanche na ___.' | lamcheira | lacheira | *lancheira | Lancheira usa N antes de CH: lan-chei-ra. | titulo=Til, M e N | nivel=3 | bncc=EF02LP05
+escolha | Na frase 'A ambulância ligou a sirene.', qual palavra usa M antes de B? | *ambulância | ligou | sirene | Ambulância se escreve com M antes de B: am-bu-lân-cia. | titulo=Til, M e N | nivel=3 | bncc=EF02LP05
+escolha | Complete a frase: 'O ___ da casa foi pintado de amarelo.' | portao | *portão | poutrão | Portão se escreve com R e til (~) no A: por-tão. | titulo=Til, M e N | nivel=3 | bncc=EF02LP05
+escolha | Qual palavra na frase 'As crianças brincaram no parquinho.' usa N antes de Ç? | brincaram | parquinho | *crianças | Crianças usa N antes de Ç: cri-an-ças. | titulo=Til, M e N | nivel=3 | bncc=EF02LP05
+escolha | Complete a frase com a palavra escrita certa: 'O ___ do circo equilibrava pratos.' | *malabarista | manabarista | malabalista | Malabarista se escreve ma-la-ba-ris-ta. | titulo=Til, M e N | nivel=3 | bncc=EF02LP05
+escolha | Na frase 'O elefante bebeu água na lagoa.', qual palavra usa N antes de T? | bebeu | *elefante | lagoa | Elefante usa N antes de T: e-le-fan-te. | titulo=Til, M e N | nivel=3 | bncc=EF02LP05
+escolha | Complete a frase: 'A ___ de queijo saiu quentinha do forno.' | enpadinha | empadina | *empadinha | Empadinha usa M antes de P e NH: em-pa-di-nha. | titulo=Til, M e N | nivel=3 | bncc=EF02LP05
+escolha | Na frase 'Mamãe comprou maçãs maduras.', qual palavra tem dois sinais de til (~)? | *Mamãe | maçãs | maduras | Na frase, Mamãe e maçãs têm til, mas Mamãe é a primeira. | titulo=Til, M e N | nivel=3 | bncc=EF02LP05
+escolha | Complete a frase: 'O ___ da fazenda acordou antes do sol.' | fazemdeiro | *fazendeiro | fasendeiro | Fazendeiro se escreve com Z e N antes de D: fa-zen-dei-ro. | titulo=Til, M e N | nivel=3 | bncc=EF02LP05
+escolha | Na frase 'O brinquedo quebrou ontem.', qual palavra termina com M? | quebrou | brinquedo | *ontem | Ontem termina com M: on-tem. | titulo=Til, M e N | nivel=3 | bncc=EF02LP05
+escolha | Complete a frase com a forma certa: 'A ___ da chuva molhou a calçada.' | *enxurrada | emxurrada | enchurrada | Enxurrada usa N antes de X e RR: en-xur-ra-da. | titulo=Til, M e N | nivel=3 | bncc=EF02LP05
+escolha | Na frase 'A criança cantou uma canção.', qual palavra leva til (~)? | criança | *canção | cantou | Canção leva til (~) no A final: can-ção. | titulo=Til, M e N | nivel=3 | bncc=EF02LP05
+escolha | Complete a frase: 'O ___ da praia estava bem limpinho.' | chao | xão | *chão | Chão se escreve com CH e til (~): chão. | titulo=Til, M e N | nivel=3 | bncc=EF02LP05
+escolha | Na frase 'A tempestade assustou o cachorro.', qual palavra usa M antes de P? | *tempestade | assustou | cachorro | Tempestade usa M antes de P: tem-pes-ta-de. | titulo=Til, M e N | nivel=3 | bncc=EF02LP05
+escolha | Complete a frase: 'O ___ do navio olhou pelo binóculo.' | comamdamte | *comandante | comandate | Comandante usa N antes de D e de T: co-man-dan-te. | titulo=Til, M e N | nivel=3 | bncc=EF02LP05
+escolha | Na frase 'Comemos pudim de leite na sobremesa.', qual palavra termina com M? | leite | sobremesa | *pudim | Pudim termina com M: pu-dim. | titulo=Til, M e N | nivel=3 | bncc=EF02LP05
+escolha | Complete a frase: 'O ___ da escola organizou a fila.' | *inspetor | imspetor | ispetor | Inspetor usa N antes de S: ins-pe-tor. | titulo=Til, M e N | nivel=3 | bncc=EF02LP05
+escolha | Na frase 'O balão colorido subiu no céu.', qual palavra leva til (~)? | colorido | *balão | subiu | Balão leva til (~) no A: ba-lão. | titulo=Til, M e N | nivel=3 | bncc=EF02LP05
+escolha | Complete a frase: 'A ___ da bicicleta estava cheia.' | cânara | camara | *câmara | Câmara usa M e acento circunflexo: câ-ma-ra. | titulo=Til, M e N | nivel=3 | bncc=EF02LP05
+escolha | Na frase 'O jardim da vovó tem muitas flores.', qual palavra termina com M? | *jardim | vovó | flores | Jardim termina com M: jar-dim. | titulo=Til, M e N | nivel=3 | bncc=EF02LP05
+escolha | Complete a frase: 'O ___ da cidade fica perto da praça.' | restauramte | *restaurante | rrestaurante | Restaurante usa N antes de T: res-tau-ran-te. | titulo=Til, M e N | nivel=3 | bncc=EF02LP05
+escolha | Na frase 'Meu irmão ganhou um violão.', quantas palavras têm til (~)? | 1 | 3 | *2 | Duas palavras têm til (~): irmão e violão. | titulo=Til, M e N | nivel=3 | bncc=EF02LP05

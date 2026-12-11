@@ -14,8 +14,8 @@ Quantas de cada tipo: [NÍVEIS].
 
 Responda SOMENTE com as linhas abaixo, uma palavra por linha, sem numerar e sem texto antes ou depois:
 
-MO-CHI-LA | 🎒 | Levo nas costas para a escola.
-FO-CA | 🦭 | Nada no mar e bate palmas.
+CO-QUEI-RO | 🌴 | Árvore alta da praia que dá coco.
+SA-PA-TI-LHA | 🩰 | Calçado macio de quem dança balé.
 
 - 1º campo: a palavra em LETRAS MAIÚSCULAS, separada em sílabas por "-", do jeito que se separa na escola.
 - 2º campo: UM emoji que mostra a palavra (a criança precisa reconhecer só pelo desenho).

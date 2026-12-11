@@ -1,0 +1,767 @@
+[
+  {
+    "id": 1,
+    "conta": "100 - 58",
+    "resposta": 42,
+    "emoji": "🪙",
+    "enunciado": "Dona Clara pagou uma compra de 58 reais na farmácia com uma nota de 100 reais. Quanto recebeu de troco?",
+    "fraseFinal": "Ela recebeu 42 reais de troco.",
+    "nivel": 2
+  },
+  {
+    "id": 2,
+    "conta": "200 - 135",
+    "resposta": 65,
+    "emoji": "🪙",
+    "enunciado": "Papai comprou uma mochila de 135 reais e pagou com 200 reais. Quanto ele recebeu de troco?",
+    "fraseFinal": "Ele recebeu 65 reais de troco.",
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "conta": "100 - 74",
+    "resposta": 26,
+    "emoji": "🪙",
+    "enunciado": "Tia Lúcia gastou 74 reais na feira e pagou com uma nota de 100 reais. Qual foi o troco?",
+    "fraseFinal": "O troco foi de 26 reais.",
+    "nivel": 2
+  },
+  {
+    "id": 4,
+    "conta": "150 - 88",
+    "resposta": 62,
+    "emoji": "🪙",
+    "enunciado": "Vovô comprou um par de sapatos por 88 reais e pagou com 150 reais. Quanto sobrou de troco?",
+    "fraseFinal": "Sobraram 62 reais de troco.",
+    "nivel": 2
+  },
+  {
+    "id": 5,
+    "conta": "200 - 164",
+    "resposta": 36,
+    "emoji": "🪙",
+    "enunciado": "Mamãe pagou uma conta de 164 reais usando 200 reais. Quanto ela recebeu de troco?",
+    "fraseFinal": "Ela recebeu 36 reais de troco.",
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "conta": "120 - 85",
+    "resposta": 35,
+    "emoji": "🪙",
+    "enunciado": "Bia comprou um jogo de tabuleiro de 85 reais e pagou com 120 reais. Quanto recebeu de troco?",
+    "fraseFinal": "Ela recebeu 35 reais de troco.",
+    "nivel": 2
+  },
+  {
+    "id": 7,
+    "conta": "300 - 245",
+    "resposta": 55,
+    "emoji": "🪙",
+    "enunciado": "Tio Pedro comprou uma bicicleta infantil por 245 reais e pagou com 300 reais. Qual foi o troco?",
+    "fraseFinal": "O troco foi de 55 reais.",
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "conta": "100 - 67",
+    "resposta": 33,
+    "emoji": "🪙",
+    "enunciado": "Lucas gastou 67 reais na livraria e pagou com uma nota de 100 reais. Quanto recebeu de troco?",
+    "fraseFinal": "Ele recebeu 33 reais de troco.",
+    "nivel": 2
+  },
+  {
+    "id": 9,
+    "conta": "250 - 175",
+    "resposta": 75,
+    "emoji": "🪙",
+    "enunciado": "A escola comprou bolas novas por 175 reais e pagou com 250 reais. Quanto recebeu de troco?",
+    "fraseFinal": "A escola recebeu 75 reais de troco.",
+    "nivel": 2
+  },
+  {
+    "id": 10,
+    "conta": "400 - 328",
+    "resposta": 72,
+    "emoji": "🪙",
+    "enunciado": "Papai pagou uma ferramenta de 328 reais com 400 reais. Quanto ele recebeu de troco?",
+    "fraseFinal": "Ele recebeu 72 reais de troco.",
+    "nivel": 2
+  },
+  {
+    "id": 11,
+    "conta": "100 - 46",
+    "resposta": 54,
+    "emoji": "🪙",
+    "enunciado": "Sofia comprou uma jaqueta de 46 reais e pagou com uma nota de 100 reais. Qual foi o troco?",
+    "fraseFinal": "O troco foi de 54 reais.",
+    "nivel": 2
+  },
+  {
+    "id": 12,
+    "conta": "180 - 125",
+    "resposta": 55,
+    "emoji": "🪙",
+    "enunciado": "Dona Rosa gastou 125 reais no armazém e pagou com 180 reais. Quanto recebeu de troco?",
+    "fraseFinal": "Ela recebeu 55 reais de troco.",
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "conta": "500 - 365",
+    "resposta": 135,
+    "emoji": "🪙",
+    "enunciado": "O clube comprou redes de gol por 365 reais e pagou com 500 reais. Quanto sobrou de troco?",
+    "fraseFinal": "Sobraram 135 reais de troco.",
+    "nivel": 2
+  },
+  {
+    "id": 14,
+    "conta": "150 - 93",
+    "resposta": 57,
+    "emoji": "🪙",
+    "enunciado": "Caio comprou um capacete de 93 reais e pagou com 150 reais. Quanto ele recebeu de troco?",
+    "fraseFinal": "Ele recebeu 57 reais de troco.",
+    "nivel": 2
+  },
+  {
+    "id": 15,
+    "conta": "200 - 118",
+    "resposta": 82,
+    "emoji": "🪙",
+    "enunciado": "Vovó pagou uma compra de 118 reais usando 200 reais em dinheiro. Quanto recebeu de troco?",
+    "fraseFinal": "Ela recebeu 82 reais de troco.",
+    "nivel": 2
+  },
+  {
+    "id": 16,
+    "enunciado": "Na papelaria, a mochila custa 68 reais e o estojo custa 24 reais. Mariana comprou os dois e pagou com uma nota de 100 reais. Quanto recebeu de troco?",
+    "opcoes": [
+      "8 reais",
+      "92 reais",
+      "18 reais"
+    ],
+    "correta": 0,
+    "explicacao": "A compra deu 68 + 24 = 92 reais; pagando com 100 reais, o troco é 100 - 92 = 8 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🎒",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 17,
+    "enunciado": "Tabela de preços: camiseta = 35 reais; bermuda = 28 reais; boné = 19 reais. Pedro comprou 1 camiseta e 1 bermuda, pagando com 100 reais. Qual foi o troco?",
+    "opcoes": [
+      "63 reais",
+      "47 reais",
+      "37 reais"
+    ],
+    "correta": 2,
+    "explicacao": "Camiseta e bermuda custam 35 + 28 = 63 reais; o troco para 100 reais é 37 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "👕",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 18,
+    "enunciado": "Um patinete custa 185 reais. Lucas já economizou 95 reais e ganhou 45 reais de seu avô. Quantos reais ainda faltam para comprar o patinete?",
+    "opcoes": [
+      "45 reais",
+      "140 reais",
+      "55 reais"
+    ],
+    "correta": 0,
+    "explicacao": "Lucas juntou 95 + 45 = 140 reais; para 185 reais faltam 185 - 140 = 45 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🛴",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 19,
+    "enunciado": "Na loja de brinquedos, o carrinho de controle custa 46 reais e a pista custa 38 reais. Caio comprou 2 carrinhos e pagou com 100 reais. Quanto recebeu de troco?",
+    "opcoes": [
+      "92 reais",
+      "8 reais",
+      "16 reais"
+    ],
+    "correta": 1,
+    "explicacao": "Dois carrinhos custam 46 + 46 = 92 reais; pagando com 100 reais, sobram 8 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🏎️",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 20,
+    "enunciado": "Tabela: bola de futebol = 42 reais; chuteira = 75 reais; meião = 18 reais. Papai comprou 1 chuteira e 1 meião, pagando com 100 reais. Qual foi o troco?",
+    "opcoes": [
+      "7 reais",
+      "93 reais",
+      "17 reais"
+    ],
+    "correta": 0,
+    "explicacao": "Chuteira e meião somam 75 + 18 = 93 reais; o troco para 100 reais é 7 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "⚽",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 21,
+    "enunciado": "Bia pagou uma compra de 65 reais com uma nota de 100 reais e recebeu 3 notas de troco. Quais notas ela recebeu?",
+    "opcoes": [
+      "1 nota de 20, 1 de 10 e 1 de 2",
+      "1 nota de 20, 1 de 5 e 1 de 2",
+      "1 nota de 20, 1 de 10 e 1 de 5"
+    ],
+    "correta": 2,
+    "explicacao": "O troco é 100 - 65 = 35 reais, que pode ser formado por 20 + 10 + 5 em 3 notas. Resposta: 1 nota de 20, 1 de 10 e 1 de 5.",
+    "bncc": "EF03MA24",
+    "emoji": "💵",
+    "tiposErradas": [
+      "perto",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 22,
+    "enunciado": "Na padaria, um bolo inteiro custa 28 reais e a torta custa 34 reais. Vovó comprou 2 bolos e pagou com uma nota de 100 reais. Quanto recebeu de troco?",
+    "opcoes": [
+      "56 reais",
+      "34 reais",
+      "44 reais"
+    ],
+    "correta": 2,
+    "explicacao": "Dois bolos custam 28 + 28 = 56 reais; pagando com 100 reais, o troco é 44 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🎂",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 23,
+    "enunciado": "Tabela: 1 ingresso adulto = 36 reais; 1 ingresso infantil = 18 reais; 1 combo pipoca = 22 reais. Mamãe comprou 1 adulto, 1 infantil e 1 combo. Quanto gastou?",
+    "opcoes": [
+      "76 reais",
+      "66 reais",
+      "84 reais"
+    ],
+    "correta": 0,
+    "explicacao": "Somando 36 + 18 + 22, mamãe gastou 76 reais ao todo.",
+    "bncc": "EF03MA24",
+    "emoji": "🍿",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 24,
+    "enunciado": "Um violão infantil custa 240 reais. Sofia tem 155 reais no cofrinho e ganhou 50 reais de aniversário. Quantos reais ainda faltam para comprar o violão?",
+    "opcoes": [
+      "205 reais",
+      "35 reais",
+      "45 reais"
+    ],
+    "correta": 1,
+    "explicacao": "Sofia tem 155 + 50 = 205 reais; para 240 reais faltam 240 - 205 = 35 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🎸",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 25,
+    "enunciado": "Na feira de artesanato, o chapéu custa 38 reais e a bolsa custa 49 reais. Tia Clara comprou os dois e pagou com 100 reais. Quanto sobrou de troco?",
+    "opcoes": [
+      "87 reais",
+      "13 reais",
+      "23 reais"
+    ],
+    "correta": 1,
+    "explicacao": "Chapéu e bolsa custam 38 + 49 = 87 reais; pagando com 100 reais, sobram 13 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "👒",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 26,
+    "enunciado": "Tabela: 1 pacote de fraldas = 48 reais; 1 lenço umedecido = 14 reais; 1 pomada = 23 reais. Papai comprou 1 pacote de fraldas e 2 lenços. Quanto pagou?",
+    "opcoes": [
+      "62 reais",
+      "76 reais",
+      "86 reais"
+    ],
+    "correta": 1,
+    "explicacao": "Dois lenços custam 14 + 14 = 28 reais; somando 48 reais das fraldas, dá 76 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🍼",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "enunciado": "Dona Helena comprou 3 caixas de bombom a 18 reais cada caixa. Pagou com uma nota de 100 reais. Quanto ela recebeu de troco?",
+    "opcoes": [
+      "54 reais",
+      "36 reais",
+      "46 reais"
+    ],
+    "correta": 2,
+    "explicacao": "Três caixas custam 3 x 18 = 54 reais; pagando com 100 reais, o troco é 46 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🍫",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "enunciado": "Tabela: livro de ciências = 44 reais; atlas = 52 reais; dicionário = 39 reais. A escola comprou o livro de ciências e o atlas com 100 reais. Qual foi o troco?",
+    "opcoes": [
+      "96 reais",
+      "4 reais",
+      "14 reais"
+    ],
+    "correta": 1,
+    "explicacao": "Os dois livros custam 44 + 52 = 96 reais; pagando com 100 reais, sobram 4 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🌍",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "enunciado": "Um aquário completo custa 320 reais. Pedro juntou 185 reais e seu pai completou com 90 reais. Quantos reais ainda faltam para comprar o aquário?",
+    "opcoes": [
+      "45 reais",
+      "275 reais",
+      "55 reais"
+    ],
+    "correta": 0,
+    "explicacao": "Eles têm 185 + 90 = 275 reais; para 320 reais faltam 320 - 275 = 45 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🐠",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "enunciado": "Na lanchonete da família, o prato feito custa 24 reais e o suco natural custa 7 reais. Tio Rui comprou 3 pratos feitos e 2 sucos. Quanto gastou?",
+    "opcoes": [
+      "72 reais",
+      "79 reais",
+      "86 reais"
+    ],
+    "correta": 2,
+    "explicacao": "3 pratos custam 3 x 24 = 72 reais e 2 sucos custam 14 reais; ao todo são 86 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🍽️",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "enunciado": "Tabela: vaso = 36 reais; saco de terra = 15 reais; muda de rosa = 12 reais. Vovó comprou 1 vaso, 1 saco de terra e 2 mudas. Pagou com 100 reais. Qual o troco?",
+    "opcoes": [
+      "75 reais",
+      "37 reais",
+      "25 reais"
+    ],
+    "correta": 2,
+    "explicacao": "A compra deu 36 + 15 + 24 = 75 reais; pagando com 100 reais, o troco é 25 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🌹",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "enunciado": "No mercado A um liquidificador custa 148 reais e no mercado B custa 175 reais. Quanto a menos paga quem compra no mercado A?",
+    "opcoes": [
+      "33 reais",
+      "37 reais",
+      "27 reais"
+    ],
+    "correta": 2,
+    "explicacao": "A diferença entre 175 e 148 é 27 reais (175 - 148 = 27).",
+    "bncc": "EF03MA24",
+    "emoji": "🏷️",
+    "tiposErradas": [
+      "subtraiu_ao_contrario",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 33,
+    "enunciado": "Tabela: 1 lanterna = 29 reais; 1 barraca = 135 reais; 1 cantil = 24 reais. Papai comprou 1 barraca e 1 lanterna, pagando com 200 reais. Quanto recebeu de troco?",
+    "opcoes": [
+      "164 reais",
+      "36 reais",
+      "46 reais"
+    ],
+    "correta": 1,
+    "explicacao": "Barraca e lanterna custam 135 + 29 = 164 reais; o troco para 200 reais é 36 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "⛺",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 34,
+    "enunciado": "Ana quer comprar um patins de 260 reais. Ela tem 3 notas de 50 reais e 4 notas de 20 reais. Quantos reais ainda faltam?",
+    "opcoes": [
+      "230 reais",
+      "30 reais",
+      "40 reais"
+    ],
+    "correta": 1,
+    "explicacao": "Ana tem 150 + 80 = 230 reais; para 260 reais faltam 260 - 230 = 30 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "⛸️",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 35,
+    "enunciado": "Na floricultura, o buquê de margaridas custa 38 reais e o arranjo de lírios custa 54 reais. Lucas comprou os dois e pagou com 100 reais. Qual foi o troco?",
+    "opcoes": [
+      "8 reais",
+      "92 reais",
+      "18 reais"
+    ],
+    "correta": 0,
+    "explicacao": "Os dois juntos custam 38 + 54 = 92 reais; o troco para 100 reais é 8 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "💐",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "enunciado": "Tabela: 1 kg de castanha = 45 reais; 1 vidro de mel = 26 reais; 1 queijo = 32 reais. Tio João comprou 2 kg de castanha e 1 vidro de mel. Quanto gastou?",
+    "opcoes": [
+      "71 reais",
+      "106 reais",
+      "116 reais"
+    ],
+    "correta": 2,
+    "explicacao": "2 kg de castanha custam 90 reais; somando 26 reais do mel, temos 116 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🍯",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 37,
+    "enunciado": "Dona Marta comprou 4 pacotes de café a 19 reais cada um. Pagou com uma nota de 100 reais. Quanto ela recebeu de troco?",
+    "opcoes": [
+      "24 reais",
+      "76 reais",
+      "34 reais"
+    ],
+    "correta": 0,
+    "explicacao": "Quatro pacotes custam 4 x 19 = 76 reais; pagando com 100 reais, o troco é 24 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "☕",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "enunciado": "Tabela: 1 globo terrestre = 85 reais; 1 lupa = 27 reais; 1 mapa = 19 reais. A professora comprou 1 globo e 2 mapas, pagando com 150 reais. Quanto sobrou?",
+    "opcoes": [
+      "27 reais",
+      "123 reais",
+      "37 reais"
+    ],
+    "correta": 0,
+    "explicacao": "Globo e 2 mapas custam 85 + 38 = 123 reais; pagando com 150 reais, sobram 27 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🌐",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "enunciado": "Um telescopinho infantil custa 290 reais. Igor tem 175 reais e ganhou 80 reais de seus avós. Quantos reais ainda faltam para comprar o brinquedo?",
+    "opcoes": [
+      "255 reais",
+      "35 reais",
+      "45 reais"
+    ],
+    "correta": 1,
+    "explicacao": "Igor tem 175 + 80 = 255 reais; para 290 reais faltam 290 - 255 = 35 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🔭",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "enunciado": "Na loja de calçados, a sandália custa 56 reais e a sapatilha custa 68 reais. Tia Bia comprou os dois pares e pagou com 150 reais. Quanto recebeu de troco?",
+    "opcoes": [
+      "26 reais",
+      "124 reais",
+      "36 reais"
+    ],
+    "correta": 0,
+    "explicacao": "Os dois pares custam 56 + 68 = 124 reais; pagando com 150 reais, o troco é 26 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "👡",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 41,
+    "enunciado": "Tabela: morangos = 14 reais a bandeja; creme = 12 reais; suspiros = 16 reais. Mamãe comprou 2 bandejas e 1 creme. Pagou com 50 reais. Qual foi o troco?",
+    "opcoes": [
+      "10 reais",
+      "40 reais",
+      "20 reais"
+    ],
+    "correta": 0,
+    "explicacao": "Duas bandejas (28) mais o creme (12) dão 40 reais; o troco para 50 reais é 10 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🍓",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "enunciado": "Papai abastecendo o carro gastou 145 reais no sábado e 138 reais no domingo. Pagou tudo com 300 reais. Quanto recebeu de troco?",
+    "opcoes": [
+      "283 reais",
+      "17 reais",
+      "27 reais"
+    ],
+    "correta": 1,
+    "explicacao": "O gasto total foi 145 + 138 = 283 reais; o troco para 300 reais foi 17 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "⛽",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 43,
+    "enunciado": "Tabela: 1 pacote de ração = 64 reais; 1 coleira = 22 reais; 1 tigela = 18 reais. Davi comprou 1 ração e 1 coleira com 100 reais. Quanto recebeu de troco?",
+    "opcoes": [
+      "14 reais",
+      "86 reais",
+      "24 reais"
+    ],
+    "correta": 0,
+    "explicacao": "Ração e coleira custam 64 + 22 = 86 reais; pagando com 100 reais, o troco é 14 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🐶",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "enunciado": "Uma caixa de som portátil custa 215 reais. Clara juntou 4 notas de 20 reais e 2 notas de 50 reais. Quantos reais ainda faltam para comprar a caixa?",
+    "opcoes": [
+      "180 reais",
+      "25 reais",
+      "35 reais"
+    ],
+    "correta": 2,
+    "explicacao": "Clara juntou 80 + 100 = 180 reais; para 215 reais faltam 215 - 180 = 35 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🔊",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 45,
+    "enunciado": "Na papelaria, 1 caixa de aquarela custa 34 reais e 1 bloco de pintura custa 23 reais. Sofia comprou 2 caixas de aquarela e 1 bloco. Quanto gastou?",
+    "opcoes": [
+      "57 reais",
+      "81 reais",
+      "91 reais"
+    ],
+    "correta": 2,
+    "explicacao": "Duas aquarelas custam 68 reais; somando 23 reais do bloco, Sofia gastou 91 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🎨",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 46,
+    "enunciado": "Tabela: 1 ingresso zoológico = 28 reais; 1 passeio de trenzinho = 15 reais; 1 foto lembrança = 12 reais. Vovô comprou 2 ingressos e 2 passeios. Quanto pagou?",
+    "opcoes": [
+      "43 reais",
+      "76 reais",
+      "86 reais"
+    ],
+    "correta": 2,
+    "explicacao": "Dois ingressos (56) mais dois passeios (30) somam 86 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🦁",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 47,
+    "enunciado": "Dona Lúcia comprou um liquidificador de 138 reais e uma torradeira de 94 reais. Pagou com 250 reais. Quanto recebeu de troco?",
+    "opcoes": [
+      "232 reais",
+      "18 reais",
+      "28 reais"
+    ],
+    "correta": 1,
+    "explicacao": "Os dois aparelhos custam 138 + 94 = 232 reais; o troco para 250 reais é 18 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🍞",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 48,
+    "enunciado": "No armazém, 1 saco de ração para aves custa 47 reais e 1 comedouro custa 29 reais. Tio Marcos comprou 2 sacos de ração e pagou com 100 reais. Qual foi o troco?",
+    "opcoes": [
+      "94 reais",
+      "6 reais",
+      "16 reais"
+    ],
+    "correta": 1,
+    "explicacao": "Dois sacos custam 47 + 47 = 94 reais; pagando com 100 reais, o troco é 6 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🐔",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "enunciado": "Um jogo de construção custa 175 reais. Henrique tem 90 reais e sua irmã emprestou 55 reais. Quantos reais ainda faltam para comprar o jogo?",
+    "opcoes": [
+      "145 reais",
+      "30 reais",
+      "40 reais"
+    ],
+    "correta": 1,
+    "explicacao": "Eles reuniram 90 + 55 = 145 reais; para 175 reais faltam 175 - 145 = 30 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🏗️",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 50,
+    "enunciado": "Tabela: cesta de frutas = 65 reais; bombons = 38 reais; cartão = 12 reais. Papai comprou os três e pagou com 150 reais. Quanto sobrou?",
+    "opcoes": [
+      "35 reais",
+      "115 reais",
+      "45 reais"
+    ],
+    "correta": 0,
+    "explicacao": "A compra somou 65 + 38 + 12 = 115 reais; pagando com 150 reais, sobraram 35 reais.",
+    "bncc": "EF03MA24",
+    "emoji": "🧺",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  }
+]

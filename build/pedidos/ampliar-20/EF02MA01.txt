@@ -1,0 +1,49 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-20/EF02MA01.json por build/importar-mat.js (48 itens)
+? Qual número vem imediatamente antes do 30? | 31 | *29 | 20 | O antecessor de 30 é o 29. | bncc=EF02MA01 | emoji=🔢 | nivel=2
+? Qual é a ordem do menor para o maior: 42, 19 e 35? | 42, 35 e 19 | 35, 19 e 42 | *19, 35 e 42 | Começando pelo menor: 19, depois 35 e por último 42. Resposta: 19, 35 e 42. | bncc=EF02MA01 | emoji=📊 | nivel=2
+? Qual número está entre 24 e 31? | *28 | 22 | 35 | O 28 é maior que 24 e menor que 31. | bncc=EF02MA01 | emoji=🎯 | nivel=2
+? Qual é o sucessor (vem logo depois) de 49? | 48 | *50 | 59 | Depois do 49 vem o número 50. | bncc=EF02MA01 | emoji=🔢 | nivel=2
+? Entre 37, 29 e 41, qual é o MAIOR número? | 37 | 29 | *41 | 41 tem 4 dezenas, sendo maior que 37 e 29. | bncc=EF02MA01 | emoji=🏆 | nivel=2
+? Qual é a ordem do maior para o menor: 16, 48 e 32? | *48, 32 e 16 | 16, 32 e 48 | 48, 16 e 32 | Do maior para o menor: 48, 32 e 16. | bncc=EF02MA01 | emoji=📉 | nivel=2
+? Como escrevemos o número ordinal '4º' por extenso? | Quatro | *Quarto | Quinto | O símbolo 4º lê-se quarto. | bncc=EF02MA01 | emoji=🏅 | nivel=2
+? Qual número é MENOR que 23? | 25 | 19 | *18 | 18 vem antes de 23, portanto é menor. | bncc=EF02MA01 | emoji=🔎 | nivel=2
+? Na fila da biblioteca, Ana é a oitava. Como escrevemos isso em número ordinal? | *8º | 8 | 18º | Oitava corresponde ao número ordinal 8º. | bncc=EF02MA01 | emoji=📚 | nivel=2
+? Qual é o MAIOR número de dois algarismos que podemos formar com 2 e 4? | 24 | *42 | 44 | Colocando o 4 na dezena formamos 42, que é maior que 24. | bncc=EF02MA01 | emoji=🎲 | nivel=2
+? Qual número vem logo antes de 41? | 42 | 31 | *40 | O antecessor de 41 é 40. | bncc=EF02MA01 | emoji=🔢 | nivel=2
+? Qual é a ordem do menor para o maior: 50, 25 e 40? | *25, 40 e 50 | 50, 40 e 25 | 40, 25 e 50 | Crescente: 25, 40 e 50. | bncc=EF02MA01 | emoji=📈 | nivel=2
+? Entre 14, 41 e 31, qual é o MENOR número? | 15 | *14 | 24 | 14 tem apenas 1 dezena, sendo o menor dos três. | bncc=EF02MA01 | emoji=🔍 | nivel=2
+? Qual número está exatamente entre 38 e 40? | 37 | 42 | *39 | Entre 38 e 40 está o número 39. | bncc=EF02MA01 | emoji=🎯 | nivel=2
+? Como se lê o número ordinal '7º'? | *Sétimo | Sete | Sexto | 7º lê-se sétimo. | bncc=EF02MA01 | emoji=🏅 | nivel=2
+? Qual é a ordem do menor para o maior: 86, 68 e 78? | 86, 78 e 68 | *68, 78 e 86 | 68, 86 e 78 | Comparando as dezenas: 68 (6 dezenas), 78 (7 dezenas) e 86 (8 dezenas). Resposta: 68, 78 e 86. | bncc=EF02MA01 | emoji=📊 | nivel=3
+? Bia fez 74 pontos, Caio fez 92 e Davi fez 85. Quem ficou em 1º lugar (mais pontos)? | Davi (85) | Bia (74) | *Caio (92) | 92 é maior que 85 e 74, então Caio ficou em 1º lugar. Resposta: Caio (92). | bncc=EF02MA01 | emoji=🏆 | nivel=3
+? Qual número é MAIOR que 79 e MENOR que 84? | *82 | 77 | 86 | 82 está entre 79 e 84. | bncc=EF02MA01 | emoji=🎯 | nivel=3
+? Qual é a ordem do maior para o menor: 59, 95 e 65? | 59, 65 e 95 | *95, 65 e 59 | 95, 59 e 65 | Do maior para o menor: 95, 65 e 59. | bncc=EF02MA01 | emoji=📉 | nivel=3
+? Qual é o antecessor (vem logo antes) de 90? | *89 | 91 | 80 | Antes do 90 vem o número 89. | bncc=EF02MA01 | emoji=🔢 | nivel=3
+? Na gincana, a turma A fez 67 pontos, a B fez 62 e a C fez 69. Qual é a ordem do menor para o maior? | 69, 67 e 62 | *62, 67 e 69 | 67, 62 e 69 | Todas têm 6 dezenas; olhando as unidades: 2, 7 e 9. Resposta: 62, 67 e 69. | bncc=EF02MA01 | emoji=📊 | nivel=3
+? Qual é o MAIOR número de dois algarismos diferentes que podemos formar com 5, 8 e 3? | 58 | 88 | *85 | Escolhendo os dois maiores algarismos diferentes (8 e 5), formamos 85. | bncc=EF02MA01 | emoji=🎲 | nivel=3
+? Qual é o MENOR número de dois algarismos diferentes formado com 7, 2 e 9? | *27 | 28 | 22 | Com os dois menores algarismos diferentes (2 e 7), formamos 27. | bncc=EF02MA01 | emoji=🎲 | nivel=3
+? Qual número vem imediatamente depois de 99? | 98 | *100 | 90 | O sucessor de 99 é 100. | bncc=EF02MA01 | emoji=💯 | nivel=3
+? Qual é a ordem da temperatura mais baixa para a mais alta: 29 °C, 18 °C e 34 °C? | 34 °C, 29 °C e 18 °C | 29 °C, 18 °C e 34 °C | *18 °C, 29 °C e 34 °C | Do menor para o maior: 18 °C, 29 °C e 34 °C. | bncc=EF02MA01 | emoji=🌡️ | nivel=3
+? Qual número está entre 88 e 93? | *91 | 86 | 95 | 91 é maior que 88 e menor que 93. | bncc=EF02MA01 | emoji=🎯 | nivel=3
+? Na corrida, Léo chegou em 5º lugar e Pedro chegou duas posições depois dele. Em que lugar Pedro chegou? | 6º lugar | *7º lugar | 3º lugar | Duas posições depois do 5º lugar é o 7º lugar (5 + 2 = 7). | bncc=EF02MA01 | emoji=🏃 | nivel=3
+? Qual é a ordem do maior para o menor: 73, 37 e 70? | 37, 70 e 73 | 70, 73 e 37 | *73, 70 e 37 | 73 é maior que 70, que é maior que 37. Resposta: 73, 70 e 37. | bncc=EF02MA01 | emoji=📉 | nivel=3
+? Qual é o sucessor de 79? | 78 | *80 | 89 | Depois de 79 vem 80. | bncc=EF02MA01 | emoji=🔢 | nivel=3
+? Lucas tem 84 figurinhas, Sofia tem 79 e Tiago tem 88. Quem tem MENOS figurinhas? | Lucas (84) | Tiago (88) | *Sofia (79) | 79 tem 7 dezenas, sendo menor que 84 e 88. Resposta: Sofia (79). | bncc=EF02MA01 | emoji=🃏 | nivel=3
+? Qual é a ordem do menor para o maior: 98, 89 e 91? | *89, 91 e 98 | 98, 91 e 89 | 91, 89 e 98 | 89 é o menor; entre 91 e 98, o 91 vem antes. Resposta: 89, 91 e 98. | bncc=EF02MA01 | emoji=📊 | nivel=3
+? Qual número é MENOR que 62 e MAIOR que 56? | 64 | *59 | 55 | 59 fica entre 56 e 62. | bncc=EF02MA01 | emoji=🎯 | nivel=3
+? Como escrevemos 'décimo primeiro' em número ordinal? | 10º | 12º | *11º | Décimo primeiro é 11º. | bncc=EF02MA01 | emoji=🏅 | nivel=3
+? Qual é a ordem do maior para o menor: 64, 96 e 84? | *96, 84 e 64 | 64, 84 e 96 | 84, 96 e 64 | Comparando as dezenas: 96, 84 e 64. | bncc=EF02MA01 | emoji=📉 | nivel=3
+? Qual número vem logo antes de 80? | 81 | *79 | 70 | O antecessor de 80 é 79. | bncc=EF02MA01 | emoji=🔢 | nivel=3
+? Na prateleira há 65 livros de aventura, 56 de animais e 61 de poesia. Qual coleção tem MAIS livros? | De poesia (61) | De animais (56) | *De aventura (65) | 65 é maior que 61 e 56. Resposta: De aventura (65). | bncc=EF02MA01 | emoji=📚 | nivel=3
+? Qual é a ordem do menor para o maior: 75, 57 e 67? | *57, 67 e 75 | 75, 67 e 57 | 67, 57 e 75 | 57 (5 dezenas), 67 (6 dezenas) e 75 (7 dezenas). Resposta: 57, 67 e 75. | bncc=EF02MA01 | emoji=📈 | nivel=3
+? Qual número está logo antes de 100? | 98 | *99 | 90 | O antecessor de 100 é 99. | bncc=EF02MA01 | emoji=💯 | nivel=3
+? Na fila do ônibus, Clara é a 9ª e Mateus está logo na frente dela. Qual é a posição de Mateus? | 10º lugar | 7º lugar | *8º lugar | Quem está logo na frente do 9º ocupa o 8º lugar. | bncc=EF02MA01 | emoji=🚌 | nivel=3
+? Qual é a ordem do maior para o menor: 82, 94 e 89? | *94, 89 e 82 | 82, 89 e 94 | 89, 94 e 82 | 94 é o maior; entre 89 e 82, o 89 é maior. Resposta: 94, 89 e 82. | bncc=EF02MA01 | emoji=📉 | nivel=3
+? Qual número é MAIOR que 92 e MENOR que 97? | 90 | *95 | 99 | 95 fica entre 92 e 97. | bncc=EF02MA01 | emoji=🎯 | nivel=3
+? Qual destas placas mostra o MAIOR número: 87, 78 ou 89? | 87 | 78 | *89 | Entre 87 e 89, 89 tem mais unidades. | bncc=EF02MA01 | emoji=🪧 | nivel=3
+? Qual é a ordem do menor para o maior: 93, 39 e 63? | *39, 63 e 93 | 93, 63 e 39 | 63, 39 e 93 | 39, 63 e 93 estão em ordem crescente. | bncc=EF02MA01 | emoji=📊 | nivel=3
+? Qual número vem logo depois de 69? | 68 | *70 | 79 | O sucessor de 69 é 70. | bncc=EF02MA01 | emoji=🔢 | nivel=3
+? Qual é o MAIOR número de dois algarismos que podemos formar com 4 e 9? | 49 | 99 | *94 | Com 9 na dezena e 4 na unidade formamos 94. | bncc=EF02MA01 | emoji=🎲 | nivel=3
+? Qual é a ordem do maior para o menor: 51, 91 e 71? | *91, 71 e 51 | 51, 71 e 91 | 71, 91 e 51 | 91, 71 e 51 estão do maior para o menor. | bncc=EF02MA01 | emoji=📉 | nivel=3
+? Qual número está entre 66 e 71? | 64 | *69 | 73 | 69 está entre 66 e 71. | bncc=EF02MA01 | emoji=🎯 | nivel=3
+? No torneio, Ana fez 81 pontos, Bia fez 78 e Carla fez 85. Qual é a ordem do menor para o maior? | 85, 81 e 78 | 81, 78 e 85 | *78, 81 e 85 | 78 é menor que 81, que é menor que 85. Resposta: 78, 81 e 85. | bncc=EF02MA01 | emoji=🏅 | nivel=3

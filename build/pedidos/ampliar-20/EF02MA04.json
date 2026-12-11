@@ -1,0 +1,902 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual número é formado por 4 dezenas e 2 unidades?",
+    "opcoes": [
+      "24",
+      "42",
+      "40"
+    ],
+    "correta": 1,
+    "explicacao": "4 dezenas (40) + 2 unidades (2) = 42.",
+    "bncc": "EF02MA04",
+    "emoji": "🧱",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "um_a_menos"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 2,
+    "enunciado": "Como decompomos o número 36 em dezenas e unidades?",
+    "opcoes": [
+      "6 dezenas e 3 unidades",
+      "3 dezenas e 3 unidades",
+      "3 dezenas e 6 unidades"
+    ],
+    "correta": 2,
+    "explicacao": "36 tem 3 dezenas e 6 unidades.",
+    "bncc": "EF02MA04",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "enunciado": "Na barraca há 2 caixas com 10 maçãs e 7 maçãs soltas. Quantas maçãs há ao todo?",
+    "opcoes": [
+      "27",
+      "28",
+      "20"
+    ],
+    "correta": 0,
+    "explicacao": "2 grupos de 10 (20) + 7 = 27 maçãs.",
+    "bncc": "EF02MA04",
+    "emoji": "🍎",
+    "tiposErradas": [
+      "um_a_mais",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 4,
+    "enunciado": "No número 47, qual é o valor do algarismo 4?",
+    "opcoes": [
+      "41",
+      "40",
+      "50"
+    ],
+    "correta": 1,
+    "explicacao": "O 4 está na casa das dezenas, então vale 40.",
+    "bncc": "EF02MA04",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual soma representa o número 39?",
+    "opcoes": [
+      "3 + 9",
+      "90 + 3",
+      "30 + 9"
+    ],
+    "correta": 2,
+    "explicacao": "39 é formado por 30 + 9.",
+    "bncc": "EF02MA04",
+    "emoji": "➕",
+    "tiposErradas": [
+      "trocou_ideia",
+      "inverteu_algarismos"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "enunciado": "Quantas unidades valem 4 dezenas?",
+    "opcoes": [
+      "40",
+      "41",
+      "50"
+    ],
+    "correta": 0,
+    "explicacao": "Cada dezena vale 10, então 4 dezenas valem 40 unidades.",
+    "bncc": "EF02MA04",
+    "emoji": "🧱",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual número equivale a 10 + 10 + 10 + 4?",
+    "opcoes": [
+      "43",
+      "34",
+      "24"
+    ],
+    "correta": 1,
+    "explicacao": "Três dezenas (30) mais 4 unidades = 34.",
+    "bncc": "EF02MA04",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "dez_a_menos"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "enunciado": "Pedro juntou 30 tampinhas em grupos de 10. Quantos grupos de 10 ele formou?",
+    "opcoes": [
+      "4",
+      "10",
+      "3"
+    ],
+    "correta": 2,
+    "explicacao": "30 unidades formam 3 grupos de 10.",
+    "bncc": "EF02MA04",
+    "emoji": "🔴",
+    "tiposErradas": [
+      "um_a_mais",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 9,
+    "enunciado": "Qual número tem 2 dezenas e 8 unidades?",
+    "opcoes": [
+      "28",
+      "29",
+      "20"
+    ],
+    "correta": 0,
+    "explicacao": "2 dezenas (20) + 8 unidades = 28.",
+    "bncc": "EF02MA04",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "um_a_mais",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 10,
+    "enunciado": "Se somarmos 1 dezena ao número 35, qual número obtemos?",
+    "opcoes": [
+      "36",
+      "45",
+      "25"
+    ],
+    "correta": 1,
+    "explicacao": "35 + 10 = 45.",
+    "bncc": "EF02MA04",
+    "emoji": "➕",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_menos"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 11,
+    "enunciado": "No número 43, qual algarismo ocupa a casa das unidades?",
+    "opcoes": [
+      "4",
+      "13",
+      "3"
+    ],
+    "correta": 2,
+    "explicacao": "Na direita fica a casa das unidades, ocupada pelo 3.",
+    "bncc": "EF02MA04",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 12,
+    "enunciado": "Qual número completa a soma: 20 + ___ = 26?",
+    "opcoes": [
+      "6",
+      "2",
+      "16"
+    ],
+    "correta": 0,
+    "explicacao": "20 + 6 = 26.",
+    "bncc": "EF02MA04",
+    "emoji": "🧩",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "enunciado": "Bia tem 4 pacotes com 10 adesivos e 1 adesivo solto. Quantos adesivos ela tem?",
+    "opcoes": [
+      "51",
+      "41",
+      "40"
+    ],
+    "correta": 1,
+    "explicacao": "4 grupos de 10 (40) + 1 = 41.",
+    "bncc": "EF02MA04",
+    "emoji": "⭐",
+    "tiposErradas": [
+      "dez_a_mais",
+      "um_a_menos"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 14,
+    "enunciado": "Se tirarmos 1 dezena do número 48, qual número sobra?",
+    "opcoes": [
+      "47",
+      "28",
+      "38"
+    ],
+    "correta": 2,
+    "explicacao": "48 - 10 = 38.",
+    "bncc": "EF02MA04",
+    "emoji": "➖",
+    "tiposErradas": [
+      "um_a_menos",
+      "dez_a_menos"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 15,
+    "enunciado": "Qual número é igual a 10 + 10 + 9?",
+    "opcoes": [
+      "29",
+      "30",
+      "19"
+    ],
+    "correta": 0,
+    "explicacao": "20 + 9 = 29.",
+    "bncc": "EF02MA04",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_menos"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 16,
+    "enunciado": "Na feira havia 6 caixas com 10 laranjas e 14 laranjas soltas. Quantas laranjas havia ao todo?",
+    "opcoes": [
+      "64",
+      "74",
+      "85"
+    ],
+    "correta": 1,
+    "explicacao": "6 caixas de 10 dão 60; somando 14 soltas, temos 74 laranjas.",
+    "bncc": "EF02MA04",
+    "emoji": "🍊",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 17,
+    "enunciado": "Qual número é formado por 7 dezenas e 15 unidades?",
+    "opcoes": [
+      "75",
+      "71",
+      "85"
+    ],
+    "correta": 2,
+    "explicacao": "7 dezenas (70) + 15 unidades = 85.",
+    "bncc": "EF02MA04",
+    "emoji": "🧱",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 18,
+    "enunciado": "Lucas contou 86 figurinhas. Quantos pacotes completos de 10 figurinhas ele consegue montar?",
+    "opcoes": [
+      "8",
+      "6",
+      "9"
+    ],
+    "correta": 0,
+    "explicacao": "Em 86 há 8 dezenas inteiras, formando 8 pacotes de 10 (sobram 6).",
+    "bncc": "EF02MA04",
+    "emoji": "🃏",
+    "tiposErradas": [
+      "trocou_ideia",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 19,
+    "enunciado": "Se tirarmos 3 dezenas do número 94, qual número encontramos?",
+    "opcoes": [
+      "91",
+      "64",
+      "54"
+    ],
+    "correta": 1,
+    "explicacao": "94 - 30 = 64.",
+    "bncc": "EF02MA04",
+    "emoji": "➖",
+    "tiposErradas": [
+      "um_a_menos",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 20,
+    "enunciado": "Qual decomposição NÃO representa o número 72?",
+    "opcoes": [
+      "70 + 2",
+      "60 + 12",
+      "60 + 2"
+    ],
+    "correta": 2,
+    "explicacao": "60 + 2 dá 62, enquanto 70 + 2 e 60 + 12 dão 72.",
+    "bncc": "EF02MA04",
+    "emoji": "🧩",
+    "tiposErradas": [
+      "dez_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 21,
+    "enunciado": "A professora tem 5 pacotes com 10 lápis e ganhou mais 2 pacotes de 10 e 3 lápis soltos. Quantos lápis tem agora?",
+    "opcoes": [
+      "73",
+      "53",
+      "84"
+    ],
+    "correta": 0,
+    "explicacao": "5 pacotes + 2 pacotes = 7 pacotes (70), mais 3 soltos = 73.",
+    "bncc": "EF02MA04",
+    "emoji": "✏️",
+    "tiposErradas": [
+      "dez_a_menos",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 22,
+    "enunciado": "No número 98, quanto dá o valor do algarismo 9 mais o valor do algarismo 8?",
+    "opcoes": [
+      "99",
+      "98",
+      "89"
+    ],
+    "correta": 1,
+    "explicacao": "O 9 vale 90 e o 8 vale 8; 90 + 8 = 98.",
+    "bncc": "EF02MA04",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "um_a_mais",
+      "inverteu_algarismos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 23,
+    "enunciado": "Qual número tem 2 dezenas a mais que 67?",
+    "opcoes": [
+      "69",
+      "47",
+      "87"
+    ],
+    "correta": 2,
+    "explicacao": "67 + 20 = 87.",
+    "bncc": "EF02MA04",
+    "emoji": "➕",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 24,
+    "enunciado": "Em uma caixa há 93 botões. Se guardarmos em saquinhos de 10, quantos botões ficarão soltos?",
+    "opcoes": [
+      "3",
+      "9",
+      "13"
+    ],
+    "correta": 0,
+    "explicacao": "93 tem 9 grupos de 10 (90) e sobram 3 unidades soltas.",
+    "bncc": "EF02MA04",
+    "emoji": "🔘",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual número é igual a 40 + 30 + 6?",
+    "opcoes": [
+      "67",
+      "76",
+      "86"
+    ],
+    "correta": 1,
+    "explicacao": "40 + 30 = 70; 70 + 6 = 76.",
+    "bncc": "EF02MA04",
+    "emoji": "➕",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 26,
+    "enunciado": "Se somarmos 4 dezenas ao número 51, qual número obtemos?",
+    "opcoes": [
+      "55",
+      "81",
+      "91"
+    ],
+    "correta": 2,
+    "explicacao": "51 + 40 = 91.",
+    "bncc": "EF02MA04",
+    "emoji": "➕",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "enunciado": "Qual número é formado por 5 dezenas e 18 unidades?",
+    "opcoes": [
+      "68",
+      "58",
+      "79"
+    ],
+    "correta": 0,
+    "explicacao": "50 + 18 = 68.",
+    "bncc": "EF02MA04",
+    "emoji": "🧱",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "enunciado": "Bia tinha 82 palitos e usou 2 dezenas para fazer um trabalho. Quantos palitos sobraram?",
+    "opcoes": [
+      "80",
+      "62",
+      "72"
+    ],
+    "correta": 1,
+    "explicacao": "82 - 20 = 62 palitos.",
+    "bncc": "EF02MA04",
+    "emoji": "🥢",
+    "tiposErradas": [
+      "um_a_menos",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "enunciado": "Qual número tem 8 unidades e 9 dezenas?",
+    "opcoes": [
+      "89",
+      "90",
+      "98"
+    ],
+    "correta": 2,
+    "explicacao": "9 dezenas (90) + 8 unidades = 98.",
+    "bncc": "EF02MA04",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "enunciado": "Na biblioteca chegaram 4 caixas com 10 livros e 3 caixas com 10 livros. Quantos livros chegaram ao todo?",
+    "opcoes": [
+      "70",
+      "43",
+      "60"
+    ],
+    "correta": 0,
+    "explicacao": "4 dezenas + 3 dezenas = 7 dezenas, que são 70 livros.",
+    "bncc": "EF02MA04",
+    "emoji": "📚",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "enunciado": "Quanto falta para 60 + ___ ser igual a 75?",
+    "opcoes": [
+      "5",
+      "15",
+      "16"
+    ],
+    "correta": 1,
+    "explicacao": "De 60 para 75 faltam 15 unidades.",
+    "bncc": "EF02MA04",
+    "emoji": "🧩",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "enunciado": "Qual número está entre 70 e 80 e tem 6 unidades?",
+    "opcoes": [
+      "67",
+      "86",
+      "76"
+    ],
+    "correta": 2,
+    "explicacao": "7 dezenas e 6 unidades formam 76.",
+    "bncc": "EF02MA04",
+    "emoji": "🎯",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 33,
+    "enunciado": "Se trocarmos de lugar os algarismos do número 69, quanto o novo número aumenta?",
+    "opcoes": [
+      "27",
+      "30",
+      "17"
+    ],
+    "correta": 0,
+    "explicacao": "Trocando 69 vira 96; de 69 para 96 aumenta 27.",
+    "bncc": "EF02MA04",
+    "emoji": "🔄",
+    "tiposErradas": [
+      "perto",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 34,
+    "enunciado": "Vovô colheu 65 mangas e colocou em cestas de 10. Quantas mangas faltam para completar mais uma cesta cheia?",
+    "opcoes": [
+      "6",
+      "5",
+      "15"
+    ],
+    "correta": 1,
+    "explicacao": "Com 65 mangas ele enche 6 cestas (60) e sobram 5; faltam 5 para chegar a 70.",
+    "bncc": "EF02MA04",
+    "emoji": "🥭",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 35,
+    "enunciado": "Qual soma NÃO dá 84?",
+    "opcoes": [
+      "80 + 4",
+      "70 + 14",
+      "80 + 14"
+    ],
+    "correta": 2,
+    "explicacao": "80 + 14 dá 94, enquanto 80 + 4 e 70 + 14 dão 84.",
+    "bncc": "EF02MA04",
+    "emoji": "➕",
+    "tiposErradas": [
+      "perto",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "enunciado": "Um número tem 6 dezenas. Se tirarmos 4 unidades dele, qual número fica?",
+    "opcoes": [
+      "56",
+      "64",
+      "57"
+    ],
+    "correta": 0,
+    "explicacao": "6 dezenas é 60; 60 - 4 = 56.",
+    "bncc": "EF02MA04",
+    "emoji": "➖",
+    "tiposErradas": [
+      "trocou_por_soma",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 37,
+    "enunciado": "Na festa havia 8 bandejas com 10 docinhos e 9 docinhos no prato. Depois comeram 1 bandeja inteira. Quantos ficaram?",
+    "opcoes": [
+      "88",
+      "79",
+      "68"
+    ],
+    "correta": 1,
+    "explicacao": "Havia 89 docinhos; tirando 10 (1 bandeja), ficaram 79.",
+    "bncc": "EF02MA04",
+    "emoji": "🍬",
+    "tiposErradas": [
+      "um_a_menos",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "enunciado": "Qual número é formado por 3 dezenas + 4 dezenas + 9 unidades?",
+    "opcoes": [
+      "97",
+      "69",
+      "79"
+    ],
+    "correta": 2,
+    "explicacao": "30 + 40 + 9 = 79.",
+    "bncc": "EF02MA04",
+    "emoji": "🧱",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "enunciado": "No número 81, quantas unidades faltam para completar 9 dezenas?",
+    "opcoes": [
+      "9",
+      "1",
+      "19"
+    ],
+    "correta": 0,
+    "explicacao": "9 dezenas são 90; de 81 para 90 faltam 9 unidades.",
+    "bncc": "EF02MA04",
+    "emoji": "🎯",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "enunciado": "Caio tem 7 pacotes de 10 cartas e 4 cartas soltas. Bia tem 6 pacotes de 10 cartas e 18 cartas soltas. Quem tem MAIS cartas?",
+    "opcoes": [
+      "Caio (74)",
+      "Bia (78)",
+      "Têm a mesma quantidade"
+    ],
+    "correta": 1,
+    "explicacao": "Caio tem 74 cartas e Bia tem 60 + 18 = 78 cartas. Resposta: Bia (78).",
+    "bncc": "EF02MA04",
+    "emoji": "🃏",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 41,
+    "enunciado": "Qual número tem 1 unidade a menos que 8 dezenas?",
+    "opcoes": [
+      "81",
+      "70",
+      "79"
+    ],
+    "correta": 2,
+    "explicacao": "8 dezenas = 80; 80 - 1 = 79.",
+    "bncc": "EF02MA04",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "trocou_ideia",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "enunciado": "Se juntarmos 5 dezenas com 45 unidades, qual número formamos?",
+    "opcoes": [
+      "95",
+      "50",
+      "85"
+    ],
+    "correta": 0,
+    "explicacao": "50 + 45 = 95.",
+    "bncc": "EF02MA04",
+    "emoji": "➕",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 43,
+    "enunciado": "Em um álbum cabem 100 figurinhas. Ana já colou 8 dezenas e 3 unidades. Quantas figurinhas faltam para completar?",
+    "opcoes": [
+      "27",
+      "17",
+      "18"
+    ],
+    "correta": 1,
+    "explicacao": "Ana colou 83; de 83 para 100 faltam 17 figurinhas.",
+    "bncc": "EF02MA04",
+    "emoji": "📒",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "enunciado": "Qual número tem o algarismo 6 valendo 60?",
+    "opcoes": [
+      "36",
+      "64",
+      "63"
+    ],
+    "correta": 2,
+    "explicacao": "Em 63, o 6 está nas dezenas e vale 60.",
+    "bncc": "EF02MA04",
+    "emoji": "🔢",
+    "tiposErradas": [
+      "inverteu_algarismos",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 45,
+    "enunciado": "Pedro tinha 97 bolinhas e perdeu 4 dezenas no jogo. Com quantas bolinhas ficou?",
+    "opcoes": [
+      "57",
+      "58",
+      "47"
+    ],
+    "correta": 0,
+    "explicacao": "97 - 40 = 57 bolinhas.",
+    "bncc": "EF02MA04",
+    "emoji": "🔮",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 46,
+    "enunciado": "Qual número equivale a 20 + 20 + 20 + 20 + 5?",
+    "opcoes": [
+      "65",
+      "85",
+      "95"
+    ],
+    "correta": 1,
+    "explicacao": "Quatro vezes 20 dá 80; 80 + 5 = 85.",
+    "bncc": "EF02MA04",
+    "emoji": "➕",
+    "tiposErradas": [
+      "dez_a_menos",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 47,
+    "enunciado": "Quantas dezenas inteiras existem no número 99?",
+    "opcoes": [
+      "19",
+      "10",
+      "9"
+    ],
+    "correta": 2,
+    "explicacao": "99 = 90 + 9, ou seja, 9 dezenas inteiras e 9 unidades.",
+    "bncc": "EF02MA04",
+    "emoji": "🧱",
+    "tiposErradas": [
+      "dez_a_mais",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 48,
+    "enunciado": "Uma caixa tem 50 lápis. Se colocarmos mais 3 dezenas e 8 unidades, quantos lápis haverá?",
+    "opcoes": [
+      "88",
+      "58",
+      "99"
+    ],
+    "correta": 0,
+    "explicacao": "50 + 38 = 88 lápis.",
+    "bncc": "EF02MA04",
+    "emoji": "✏️",
+    "tiposErradas": [
+      "esqueceu_vai_um",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "enunciado": "Qual é a diferença entre 7 dezenas e 4 dezenas?",
+    "opcoes": [
+      "31",
+      "30",
+      "40"
+    ],
+    "correta": 1,
+    "explicacao": "70 - 40 = 30.",
+    "bncc": "EF02MA04",
+    "emoji": "➖",
+    "tiposErradas": [
+      "um_a_mais",
+      "dez_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 50,
+    "enunciado": "Sofia escreveu um número maior que 85, menor que 92 e que tem 0 unidades. Que número é esse?",
+    "opcoes": [
+      "80",
+      "88",
+      "90"
+    ],
+    "correta": 2,
+    "explicacao": "Entre 85 e 92, o único número terminado em 0 é 90.",
+    "bncc": "EF02MA04",
+    "emoji": "🎯",
+    "tiposErradas": [
+      "dez_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  }
+]

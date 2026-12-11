@@ -1,0 +1,3 @@
+# Questões tiradas por repetir uma que já existe (o tema volta numa próxima rodada com o que faltar)
+- Qual número tem o algarismo da dezena MAIOR que o da unidade?
+- Qual número tem o algarismo da dezena MENOR que o da unidade?

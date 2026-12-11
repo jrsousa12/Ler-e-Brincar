@@ -1,0 +1,46 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-20/EF02LP02.json por build/importar-lp.js (45 itens)
+escolha | Qual é a separação de sílabas correta da palavra 'borboleta'? | bo-rbo-le-ta | *bor-bo-le-ta | bor-bo-let-a | Borboleta tem 4 sílabas: bor-bo-le-ta. | titulo=Sílabas | nivel=2 | bncc=EF02LP02
+escolha | Quantas sílabas tem a palavra 'chocalho'? | 4 | 2 | *3 | Chocalho tem 3 sílabas: cho-ca-lho. | titulo=Sílabas | nivel=2 | bncc=EF02LP02
+escolha | Qual é a separação de sílabas certa de 'princesa'? | *prin-ce-sa | pri-nce-sa | prin-ces-a | Princesa separa-se assim: prin-ce-sa. | titulo=Sílabas | nivel=2 | bncc=EF02LP02
+escolha | Se trocarmos 'bri' por 'fa' na palavra 'brilha', qual palavra formamos? | filha | *falha | folha | Trocando BRI por FA em brilha, formamos falha. | titulo=Sílabas | nivel=2 | bncc=EF02LP02
+escolha | Quantas sílabas tem a palavra 'brinquedo'? | *3 | 4 | 2 | Brinquedo tem 3 sílabas: brin-que-do. | titulo=Sílabas | nivel=2 | bncc=EF02LP02
+escolha | Juntando as sílabas 'flo' + 'res' + 'ta', qual palavra formamos? | florestal | *floresta | floreta | Juntando flo-res-ta formamos floresta. | titulo=Sílabas | nivel=2 | bncc=EF02LP02
+escolha | Qual é a separação de sílabas correta de 'cachoeira'? | ca-choe-i-ra | cach-o-ei-ra | *ca-cho-ei-ra | Cachoeira tem 4 sílabas: ca-cho-ei-ra. | titulo=Sílabas | nivel=2 | bncc=EF02LP02
+escolha | Se tirarmos a sílaba 'es' do início de 'espelho', o que sobra? | *pelho | elho | espe | Tirando ES de es-pe-lho, sobra pelho. | titulo=Sílabas | nivel=2 | bncc=EF02LP02
+escolha | Qual é a sílaba do meio da palavra 'galinheiro'? | nho | *nhei | li | Na palavra ga-li-nhei-ro, a sílaba NHEI fica no meio. | titulo=Sílabas | nivel=2 | bncc=EF02LP02
+escolha | Qual é a separação de sílabas certa de 'presunto'? | *pre-sun-to | pres-un-to | pre-su-nto | Presunto se separa em pre-sun-to. | titulo=Sílabas | nivel=2 | bncc=EF02LP02
+escolha | Trocando 'cho' por 'ra' em 'chato', qual palavra formamos? | pato | *rato | gato | Trocando CHA por RA em chato, nasce rato. | titulo=Sílabas | nivel=2 | bncc=EF02LP02
+escolha | Quantas sílabas tem a palavra 'travesseiro'? | 3 | 5 | *4 | Travesseiro tem 4 sílabas: tra-ves-sei-ro (SS se separa). | titulo=Sílabas | nivel=2 | bncc=EF02LP02
+escolha | Qual é a separação correta de 'planta'? | *plan-ta | pla-nta | p-lan-ta | Planta tem 2 sílabas: plan-ta. | titulo=Sílabas | nivel=2 | bncc=EF02LP02
+escolha | Se juntarmos 'co' + 'zi' + 'nha', qual palavra formamos? | cozina | *cozinha | cosinha | Co-zi-nha forma a palavra cozinha. | titulo=Sílabas | nivel=2 | bncc=EF02LP02
+escolha | Quantas sílabas tem a palavra 'estrela'? | *3 | 2 | 4 | Estrela tem 3 sílabas: es-tre-la. | titulo=Sílabas | nivel=2 | bncc=EF02LP02
+escolha | Qual é a última sílaba da palavra 'borracha'? | ra | *cha | bor | Em bor-ra-cha, a última sílaba é CHA. | titulo=Sílabas | nivel=2 | bncc=EF02LP02
+escolha | Qual é a separação de sílabas certa de 'gramado'? | gr-a-ma-do | gram-a-do | *gra-ma-do | Gramado tem 3 sílabas: gra-ma-do. | titulo=Sílabas | nivel=2 | bncc=EF02LP02
+escolha | Se trocarmos 'ma' por 'pa' na palavra 'manha', qual palavra formamos? | *panha | palha | pata | Trocando MA por PA em manha, formamos panha. | titulo=Sílabas | nivel=2 | bncc=EF02LP02
+escolha | Quantas sílabas tem a palavra 'dragão'? | 3 | *2 | 1 | Dragão tem 2 sílabas: dra-gão. | titulo=Sílabas | nivel=2 | bncc=EF02LP02
+escolha | Qual é a separação correta de 'flauta'? | *flau-ta | fla-u-ta | f-lau-ta | Flauta tem 2 sílabas: flau-ta. | titulo=Sílabas | nivel=2 | bncc=EF02LP02
+escolha | Juntando 'ca' + 'mi' + 'nhão', formamos qual palavra? | caminão | *caminhão | caminhao | Ca-mi-nhão forma caminhão, com NH e til. | titulo=Sílabas | nivel=2 | bncc=EF02LP02
+escolha | Na frase 'O passarinho cantou na janela.', qual é a separação certa de 'passarinho'? | pa-ssa-ri-nho | pas-sa-rin-ho | *pas-sa-ri-nho | As letras SS ficam em sílabas diferentes e NH fica junto: pas-sa-ri-nho. | titulo=Sílabas | nivel=3 | bncc=EF02LP02
+escolha | Na frase 'A professora escreveu no quadro.', quantas sílabas tem 'professora'? | *4 | 3 | 5 | Professora tem 4 sílabas: pro-fes-so-ra. | titulo=Sílabas | nivel=3 | bncc=EF02LP02
+escolha | Qual é a separação correta de 'carroça'? | ca-rro-ça | *car-ro-ça | car-roç-a | RR se separa na divisão silábica: car-ro-ça. | titulo=Sílabas | nivel=3 | bncc=EF02LP02
+escolha | Na frase 'O bombeiro apagou o incêndio.', qual é a separação certa de 'bombeiro'? | bo-mbei-ro | bom-be-i-ro | *bom-bei-ro | Bombeiro tem 3 sílabas: bom-bei-ro. | titulo=Sílabas | nivel=3 | bncc=EF02LP02
+escolha | Quantas sílabas tem a palavra 'bicicleta' na frase 'Pedalei minha bicicleta.'? | *4 | 3 | 5 | Bicicleta tem 4 sílabas: bi-ci-cle-ta. | titulo=Sílabas | nivel=3 | bncc=EF02LP02
+escolha | Qual palavra de 4 sílabas está separada corretamente? | am-a-re-lo | *a-ma-re-lo | a-ma-rel-o | Amarelo tem 4 sílabas: a-ma-re-lo. | titulo=Sílabas | nivel=3 | bncc=EF02LP02
+escolha | Na frase 'O ciclista usou capacete.', qual é a separação certa de 'capacete'? | cap-a-ce-te | ca-pa-cet-e | *ca-pa-ce-te | Capacete tem 4 sílabas: ca-pa-ce-te. | titulo=Sílabas | nivel=3 | bncc=EF02LP02
+escolha | Se trocarmos 'car' por 'bar' em 'carroça', qual palavra nova formamos? | *barroça | barata | barraca | Trocando CAR por BAR em carroça, formamos barroça. | titulo=Sílabas | nivel=3 | bncc=EF02LP02
+escolha | Na frase 'Comemos melancia gelada.', qual é a separação correta de 'melancia'? | me-lan-cia | *me-lan-ci-a | mel-an-ci-a | Melancia tem 4 sílabas: me-lan-ci-a. | titulo=Sílabas | nivel=3 | bncc=EF02LP02
+escolha | Quantas sílabas tem a palavra 'escorregador'? | 4 | 6 | *5 | Escorregador tem 5 sílabas: es-cor-re-ga-dor. | titulo=Sílabas | nivel=3 | bncc=EF02LP02
+escolha | Qual é a separação correta da palavra 'piscina'? | *pis-ci-na | pi-sci-na | pis-cin-a | O S e o C ficam separados: pis-ci-na. | titulo=Sílabas | nivel=3 | bncc=EF02LP02
+escolha | Na frase 'A criança ganhou um presente.', qual é a separação certa de 'criança'? | crian-ça | *cri-an-ça | cri-a-nça | Criança tem 3 sílabas: cri-an-ça. | titulo=Sílabas | nivel=3 | bncc=EF02LP02
+escolha | Quantas sílabas tem a palavra 'tartaruga' na frase 'A tartaruga nadou.'? | 3 | 5 | *4 | Tartaruga tem 4 sílabas: tar-ta-ru-ga. | titulo=Sílabas | nivel=3 | bncc=EF02LP02
+escolha | Qual é a separação certa de 'girassol'? | *gi-ras-sol | gi-ra-ssol | gir-as-sol | As letras SS se separam: gi-ras-sol. | titulo=Sílabas | nivel=3 | bncc=EF02LP02
+escolha | Na frase 'O astronauta olhou a Lua.', quantas sílabas tem 'astronauta'? | 3 | *4 | 5 | Astronauta tem 4 sílabas: as-tro-nau-ta. | titulo=Sílabas | nivel=3 | bncc=EF02LP02
+escolha | Na frase 'O helicóptero voou alto.', qual é a separação certa de 'helicóptero'? | *he-li-cóp-te-ro | he-li-có-pte-ro | hel-i-cóp-te-ro | Helicóptero tem 5 sílabas: he-li-cóp-te-ro. | titulo=Sílabas | nivel=3 | bncc=EF02LP02
+escolha | Quantas sílabas tem a palavra 'dinossauro'? | 3 | *4 | 5 | Dinossauro tem 4 sílabas: di-nos-sau-ro. | titulo=Sílabas | nivel=3 | bncc=EF02LP02
+escolha | Qual é a separação correta de 'cachorro'? | ca-cho-rro | cach-or-ro | *ca-chor-ro | CH fica junto e RR se separa: ca-chor-ro. | titulo=Sílabas | nivel=3 | bncc=EF02LP02
+escolha | Na frase 'A borboleta pousou na flor.', quantas sílabas tem 'pousou'? | *2 | 3 | 1 | Pousou tem 2 sílabas: pou-sou. | titulo=Sílabas | nivel=3 | bncc=EF02LP02
+escolha | Qual palavra de 4 sílabas está separada do jeito certo? | tel-e-fo-ne | *te-le-fo-ne | te-le-fon-e | Telefone tem 4 sílabas: te-le-fo-ne. | titulo=Sílabas | nivel=3 | bncc=EF02LP02
+escolha | Na frase 'O supermercado abre cedo.', qual é a separação certa de 'supermercado'? | sup-er-mer-ca-do | su-per-mer-cad-o | *su-per-mer-ca-do | Supermercado tem 5 sílabas: su-per-mer-ca-do. | titulo=Sílabas | nivel=3 | bncc=EF02LP02
+escolha | Quantas sílabas tem a palavra 'passarela'? | *4 | 3 | 5 | Passarela tem 4 sílabas: pas-sa-re-la. | titulo=Sílabas | nivel=3 | bncc=EF02LP02
+escolha | Qual é a separação correta de 'palhaçada'? | pal-ha-ça-da | *pa-lha-ça-da | pa-lha-çad-a | O dígrafo LH não se separa: pa-lha-ça-da. | titulo=Sílabas | nivel=3 | bncc=EF02LP02
+escolha | Na frase 'O jacaré nadou no rio.', quantas sílabas tem 'jacaré'? | 2 | 4 | *3 | Jacaré tem 3 sílabas: ja-ca-ré. | titulo=Sílabas | nivel=3 | bncc=EF02LP02

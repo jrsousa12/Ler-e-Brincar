@@ -1,0 +1,754 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Na frase 'O golfinho mergulhou na onda azul.', qual palavra é o verbo (ação)?",
+    "opcoes": [
+      "golfinho",
+      "onda",
+      "mergulhou"
+    ],
+    "correta": 2,
+    "explicacao": "Mergulhou indica a ação feita pelo golfinho, por isso é um verbo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 2,
+    "enunciado": "Em 'A bruxinha preparou uma poção mágica.', qual palavra é o substantivo que nomeia a personagem?",
+    "opcoes": [
+      "bruxinha",
+      "preparou",
+      "mágica"
+    ],
+    "correta": 0,
+    "explicacao": "Bruxinha é um substantivo comum porque dá nome à personagem.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "enunciado": "Complete a frase com um verbo escrito corretamente: 'O menino ___ o caderno na mochila.'",
+    "opcoes": [
+      "guardol",
+      "guardou",
+      "caderno"
+    ],
+    "correta": 1,
+    "explicacao": "Guardou é um verbo (indica ação) e termina com U.",
+    "tiposErradas": [
+      "troca-letra",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual destas palavras é um substantivo próprio (nome de cidade do Brasil)?",
+    "opcoes": [
+      "capital",
+      "Fortaleza",
+      "cidade"
+    ],
+    "correta": 1,
+    "explicacao": "Fortaleza, escrito com letra maiúscula, é um substantivo próprio.",
+    "tiposErradas": [
+      "outra-classe",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 5,
+    "enunciado": "Na frase 'O cachorrinho abanou o rabo feliz.', qual palavra indica a ação?",
+    "opcoes": [
+      "cachorrinho",
+      "abanou",
+      "feliz"
+    ],
+    "correta": 1,
+    "explicacao": "Abanou é o verbo da frase, pois mostra o que o cachorrinho fez.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "enunciado": "Complete a frase com um substantivo: 'O ___ da escola tocou na hora da entrada.'",
+    "opcoes": [
+      "tocou",
+      "sino",
+      "alegre"
+    ],
+    "correta": 1,
+    "explicacao": "Sino é um substantivo que dá nome ao objeto que faz o som.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual grupo tem apenas verbos (palavras que indicam ações)?",
+    "opcoes": [
+      "brincar, desenhar e cantar",
+      "lápis, borracha e régua",
+      "bonito, alegre e rápido"
+    ],
+    "correta": 0,
+    "explicacao": "Brincar, desenhar e cantar são ações, por isso são verbos.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "enunciado": "Em 'Clara recolheu as conchinhas na praia.', quais palavras são substantivos?",
+    "opcoes": [
+      "Clara, conchinhas e praia",
+      "recolheu e praia",
+      "Clara e recolheu"
+    ],
+    "correta": 0,
+    "explicacao": "Clara (pessoa), conchinhas (objetos) e praia (lugar) são substantivos.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 10,
+    "enunciado": "Na frase 'O grilo saltou sobre a folha seca.', qual palavra é o verbo?",
+    "opcoes": [
+      "grilo",
+      "folha",
+      "saltou"
+    ],
+    "correta": 2,
+    "explicacao": "Saltou indica a ação do grilo, por isso é o verbo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 11,
+    "enunciado": "Complete a frase com um verbo: 'As crianças ___ pipas coloridas no campo.'",
+    "opcoes": [
+      "empinão",
+      "coloridas",
+      "empinam"
+    ],
+    "correta": 2,
+    "explicacao": "Empinam é o verbo que indica a ação no presente e termina com M.",
+    "tiposErradas": [
+      "troca-letra",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 12,
+    "enunciado": "Qual destas palavras é um substantivo comum (nome de fruta)?",
+    "opcoes": [
+      "saborear",
+      "docinha",
+      "jabuticaba"
+    ],
+    "correta": 2,
+    "explicacao": "Jabuticaba dá nome a uma fruta, por isso é um substantivo comum.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "enunciado": "Em 'O palhaço equilibrava a bola no nariz.', qual palavra é o verbo?",
+    "opcoes": [
+      "equilibrava",
+      "palhaço",
+      "nariz"
+    ],
+    "correta": 0,
+    "explicacao": "Equilibrava mostra a ação realizada pelo palhaço (verbo).",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 14,
+    "enunciado": "Qual grupo apresenta somente substantivos (nomes de bichos)?",
+    "opcoes": [
+      "voar, nadar e correr",
+      "peludo, colorido e grande",
+      "tamanduá, capivara e tucano"
+    ],
+    "correta": 2,
+    "explicacao": "Tamanduá, capivara e tucano dão nome a animais, sendo substantivos.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 15,
+    "enunciado": "Na frase 'Mamãe embrulhou o presente com fita.', qual é o verbo e qual é um substantivo?",
+    "opcoes": [
+      "fita (verbo) e mamãe (substantivo)",
+      "presente (verbo) e fita (substantivo)",
+      "embrulhou (verbo) e presente (substantivo)"
+    ],
+    "correta": 2,
+    "explicacao": "Embrulhou indica a ação (verbo) e presente dá nome ao objeto (substantivo).",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 16,
+    "enunciado": "Leia: 'O carpinteiro consertou a cadeira quebrada da cozinha.' Qual palavra da frase é o verbo?",
+    "opcoes": [
+      "consertou",
+      "carpinteiro",
+      "quebrada"
+    ],
+    "correta": 0,
+    "explicacao": "Consertou indica a ação feita pelo carpinteiro, por isso é o verbo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 17,
+    "enunciado": "Complete a frase com um verbo escrito corretamente: 'Os alunos ___ a sala depois da festa.'",
+    "opcoes": [
+      "organizaram",
+      "organisaram",
+      "organizarão"
+    ],
+    "correta": 0,
+    "explicacao": "Organizaram se escreve com Z e termina com M porque a ação já aconteceu.",
+    "tiposErradas": [
+      "troca-letra",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 18,
+    "enunciado": "Leia: 'A bibliotecária organizou os livros na prateleira.' Quais são os três substantivos da frase?",
+    "opcoes": [
+      "organizou, livros e prateleira",
+      "bibliotecária e organizou",
+      "bibliotecária, livros e prateleira"
+    ],
+    "correta": 2,
+    "explicacao": "Bibliotecária (pessoa), livros (objetos) e prateleira (móvel) são substantivos.",
+    "tiposErradas": [
+      "outra-classe",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual palavra completa corretamente: 'O ___ do circo apresentou um número incrível.'?",
+    "opcoes": [
+      "malabarista",
+      "malabarissta",
+      "apresentar"
+    ],
+    "correta": 0,
+    "explicacao": "Malabarista é um substantivo que nomeia o artista e se escreve com um S.",
+    "tiposErradas": [
+      "sobra-letra",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 20,
+    "enunciado": "Leia: 'O esquilo atravessou o galho e escondeu a avelã.' Quais são os dois verbos da frase?",
+    "opcoes": [
+      "esquilo e galho",
+      "atravessou e escondeu",
+      "galho e avelã"
+    ],
+    "correta": 1,
+    "explicacao": "Atravessou e escondeu indicam as duas ações praticadas pelo esquilo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual destas opções traz apenas substantivos próprios?",
+    "opcoes": [
+      "cidade, menino e capital",
+      "Brasil, escola e caderno",
+      "Pernambuco, Lucas e Brasília"
+    ],
+    "correta": 2,
+    "explicacao": "Pernambuco (estado), Lucas (pessoa) e Brasília (cidade) são nomes próprios.",
+    "tiposErradas": [
+      "outra-classe",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 22,
+    "enunciado": "Complete a frase com um verbo: 'O veterinário ___ a patinha do cachorro com cuidado.'",
+    "opcoes": [
+      "echaminou",
+      "examinou",
+      "curativo"
+    ],
+    "correta": 1,
+    "explicacao": "Examinou é o verbo que indica a ação e se escreve com X.",
+    "tiposErradas": [
+      "troca-letra",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 23,
+    "enunciado": "Leia: 'A costura da fantasia ficou pronta ontem.' Qual palavra é o substantivo que nomeia a roupa?",
+    "opcoes": [
+      "pronta",
+      "ontem",
+      "fantasia"
+    ],
+    "correta": 2,
+    "explicacao": "Fantasia dá nome à roupa especial usada na festa, sendo um substantivo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 25,
+    "enunciado": "Leia: 'O astronauta flutuou dentro da nave espacial.' Qual palavra é o verbo da frase?",
+    "opcoes": [
+      "flutuou",
+      "astronauta",
+      "espacial"
+    ],
+    "correta": 0,
+    "explicacao": "Flutuou indica a ação do astronauta, por isso é o verbo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 26,
+    "enunciado": "Complete a frase com um substantivo escrito corretamente: 'A ___ de abacaxi estava geladinha.'",
+    "opcoes": [
+      "sobremeza",
+      "sobremesa",
+      "saborear"
+    ],
+    "correta": 1,
+    "explicacao": "Sobremesa é um substantivo e se escreve com S com som de Z.",
+    "tiposErradas": [
+      "troca-letra",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "enunciado": "Leia: 'Os pescadores recolheram as redes antes da tempestade.' Qual palavra indica a ação?",
+    "opcoes": [
+      "recolheram",
+      "pescadores",
+      "tempestade"
+    ],
+    "correta": 0,
+    "explicacao": "Recolheram é o verbo que mostra a ação feita pelos pescadores.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "enunciado": "Qual grupo tem apenas verbos escritos corretamente?",
+    "opcoes": [
+      "pascear, dezenhar e viajer",
+      "passeio, desenho e viagem",
+      "passear, desenhar e viajar"
+    ],
+    "correta": 2,
+    "explicacao": "Passear, desenhar e viajar são verbos (ações) e estão com a grafia oficial.",
+    "tiposErradas": [
+      "troca-letra",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "enunciado": "Leia: 'A professora explicou a atividade no quadro.' Qual palavra é um substantivo que nomeia a tarefa?",
+    "opcoes": [
+      "explicou",
+      "professora",
+      "atividade"
+    ],
+    "correta": 2,
+    "explicacao": "Atividade é o substantivo que dá nome à tarefa escolar.",
+    "tiposErradas": [
+      "outra-classe",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "enunciado": "Complete a frase com um verbo: 'O cachorro ___ o buraco perto da cerca.'",
+    "opcoes": [
+      "cavol",
+      "cavou",
+      "buraco"
+    ],
+    "correta": 1,
+    "explicacao": "Cavou é um verbo (indica ação no passado) e termina com U.",
+    "tiposErradas": [
+      "troca-letra",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "enunciado": "Leia: 'Vovô colheu jabuticabas e laranjas no pomar.' Quantos substantivos comuns há na frase?",
+    "opcoes": [
+      "4 substantivos",
+      "2 substantivos",
+      "3 substantivos"
+    ],
+    "correta": 0,
+    "explicacao": "Os 4 substantivos comuns são: vovô, jabuticabas, laranjas e pomar.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "enunciado": "Qual palavra completa corretamente: 'A ___ do parque estava cheia de crianças.'?",
+    "opcoes": [
+      "lanxonete",
+      "lanchar",
+      "lanchonete"
+    ],
+    "correta": 2,
+    "explicacao": "Lanchonete é um substantivo (nome de lugar) e se escreve com CH.",
+    "tiposErradas": [
+      "troca-letra",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 33,
+    "enunciado": "Leia: 'O gatinho escalou a cortina da sala.' Qual palavra é o verbo da frase?",
+    "opcoes": [
+      "gatinho",
+      "escalou",
+      "cortina"
+    ],
+    "correta": 1,
+    "explicacao": "Escalou indica a ação feita pelo gatinho (verbo).",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 34,
+    "enunciado": "Qual destas palavras é um substantivo próprio (nome de planeta)?",
+    "opcoes": [
+      "Saturno",
+      "planeta",
+      "estrela"
+    ],
+    "correta": 0,
+    "explicacao": "Saturno é o nome específico de um planeta, por isso é substantivo próprio.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 35,
+    "enunciado": "Complete a frase com um verbo: 'Nós ___ muitas fotografias durante o passeio.'",
+    "opcoes": [
+      "tiramos",
+      "fotografias",
+      "passeio"
+    ],
+    "correta": 0,
+    "explicacao": "Tiramos indica a ação realizada por nós, por isso é o verbo.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "enunciado": "Leia: 'O eletricista trocou a lâmpada queimada.' Qual palavra é o substantivo que nomeia o profissional?",
+    "opcoes": [
+      "trocou",
+      "eletricista",
+      "queimada"
+    ],
+    "correta": 1,
+    "explicacao": "Eletricista é um substantivo comum que dá nome ao profissional.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 37,
+    "enunciado": "Qual grupo apresenta somente substantivos (nomes de instrumentos musicais)?",
+    "opcoes": [
+      "violão, flauta e tambor",
+      "tocar, soprar e bater",
+      "melodia, sonoro e alto"
+    ],
+    "correta": 0,
+    "explicacao": "Violão, flauta e tambor dão nome a objetos musicais, sendo substantivos.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "enunciado": "Leia: 'As borboletas pousaram nas margaridas amarelas.' Qual palavra é o verbo?",
+    "opcoes": [
+      "pousaram",
+      "borboletas",
+      "margaridas"
+    ],
+    "correta": 0,
+    "explicacao": "Pousaram mostra a ação das borboletas (verbo).",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "enunciado": "Complete a frase com um substantivo escrito do jeito certo: 'O ___ da escola é muito limpo.'",
+    "opcoes": [
+      "coredor",
+      "corredor",
+      "correr"
+    ],
+    "correta": 1,
+    "explicacao": "Corredor é um substantivo (lugar) e se escreve com RR.",
+    "tiposErradas": [
+      "falta-letra",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "enunciado": "Leia: 'O mergulhador encontrou uma concha brilhante no fundo do mar.' Qual palavra é o verbo?",
+    "opcoes": [
+      "encontrou",
+      "mergulhador",
+      "brilhante"
+    ],
+    "correta": 0,
+    "explicacao": "Encontrou é o único verbo da frase e indica a ação do mergulhador.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "enunciado": "Leia: 'A tempestade derrubou alguns galhos no quintal.' Quais são os três substantivos da frase?",
+    "opcoes": [
+      "derrubou, galhos e quintal",
+      "tempestade, galhos e quintal",
+      "tempestade e derrubou"
+    ],
+    "correta": 1,
+    "explicacao": "Tempestade, galhos e quintal são substantivos; derrubou é verbo.",
+    "tiposErradas": [
+      "outra-classe",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 43,
+    "enunciado": "Complete a frase com um verbo: 'A cozinheira ___ os ingredientes antes de fazer o bolo.'",
+    "opcoes": [
+      "misturol",
+      "misturou",
+      "ingredientes"
+    ],
+    "correta": 1,
+    "explicacao": "Misturou é um verbo (indica ação) e termina com U.",
+    "tiposErradas": [
+      "troca-letra",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "enunciado": "Leia: 'O cachorro de Pedro se chama Bolinha.' Quais são os dois substantivos próprios da frase?",
+    "opcoes": [
+      "cachorro e Pedro",
+      "cachorro e Bolinha",
+      "Pedro e Bolinha"
+    ],
+    "correta": 2,
+    "explicacao": "Pedro (nome da pessoa) e Bolinha (nome do cachorro) são substantivos próprios.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 45,
+    "enunciado": "Qual palavra completa corretamente: 'O ___ da fazenda cuidou das ovelhas.'?",
+    "opcoes": [
+      "pastorear",
+      "pastor",
+      "lanoso"
+    ],
+    "correta": 1,
+    "explicacao": "Pastor é o substantivo que nomeia quem cuida das ovelhas.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 46,
+    "enunciado": "Leia: 'Os turistas visitaram o museu histórico.' Qual palavra é o verbo?",
+    "opcoes": [
+      "turistas",
+      "visitaram",
+      "museu"
+    ],
+    "correta": 1,
+    "explicacao": "Visitaram indica a ação realizada pelos turistas (verbo).",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 47,
+    "enunciado": "Complete a frase com um substantivo: 'A ___ da bicicleta quebrou durante o passeio.'",
+    "opcoes": [
+      "corente",
+      "corrente",
+      "pedalar"
+    ],
+    "correta": 1,
+    "explicacao": "Corrente é o substantivo que nomeia a peça da bicicleta e se escreve com RR.",
+    "tiposErradas": [
+      "falta-letra",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 48,
+    "enunciado": "Leia: 'A bailarina girou rápido no palco iluminado.' Qual é o verbo e qual é um substantivo?",
+    "opcoes": [
+      "iluminado (verbo) e bailarina (substantivo)",
+      "palco (verbo) e bailarina (substantivo)",
+      "girou (verbo) e palco (substantivo)"
+    ],
+    "correta": 2,
+    "explicacao": "Girou mostra a ação (verbo) e palco dá nome ao lugar (substantivo).",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "enunciado": "Qual grupo tem apenas verbos (ações ligadas aos estudos)?",
+    "opcoes": [
+      "ler, escrever e pesquisar",
+      "livro, caderno e caneta",
+      "estudioso, atento e caprichoso"
+    ],
+    "correta": 0,
+    "explicacao": "Ler, escrever e pesquisar são ações, por isso são verbos.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 50,
+    "enunciado": "Leia: 'O camaleão mudou de cor em cima do tronco.' Qual palavra é o verbo da frase?",
+    "opcoes": [
+      "camaleão",
+      "tronco",
+      "mudou"
+    ],
+    "correta": 2,
+    "explicacao": "Mudou indica a ação do camaleão, sendo o verbo da frase.",
+    "tiposErradas": [
+      "outra-classe",
+      "outra-classe"
+    ],
+    "nivel": 3
+  }
+]

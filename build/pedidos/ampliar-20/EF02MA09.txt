@@ -1,0 +1,49 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-20/EF02MA09.json por build/importar-mat.js (48 itens)
+? Na sequência de 2 em 2 começando em 3: 3, 5, 7, __. Qual número vem agora? | 8 | *9 | 11 | Pulando de 2 em 2 a partir do 7, chegamos ao 9. | bncc=EF02MA09 | emoji=🐇 | nivel=2
+? Qual número completa a sequência de 5 em 5: 4, 9, 14, __? | *19 | 18 | 24 | De 14 somando 5 chegamos ao 19. | bncc=EF02MA09 | emoji=🐸 | nivel=2
+? Na sequência de 10 em 10 começando em 8: 8, 18, 28, __. Qual é o próximo? | 29 | 48 | *38 | De 28 somando 10 chegamos ao 38. | bncc=EF02MA09 | emoji=🦘 | nivel=2
+? Qual número falta na sequência regressiva de 2 em 2: 36, 34, __, 30? | 33 | *32 | 35 | Voltando de 2 em 2 a partir de 34, o número é 32. | bncc=EF02MA09 | emoji=⬅️ | nivel=2
+? Qual número completa a sequência regressiva de 5 em 5: 45, 40, __, 30? | *35 | 36 | 25 | Diminuindo de 5 em 5 a partir de 40, chegamos ao 35. | bncc=EF02MA09 | emoji=📉 | nivel=2
+? Na trilha de 2 em 2: 19, 21, 23, __. Onde o peão vai parar? | 24 | 27 | *25 | 23 mais 2 é igual a 25. | bncc=EF02MA09 | emoji=🎲 | nivel=2
+? Qual número falta na sequência de 5 em 5: 6, 11, 16, __, 26? | 20 | *21 | 23 | 16 mais 5 é igual a 21. | bncc=EF02MA09 | emoji=🔢 | nivel=2
+? Qual número vem antes na sequência de 10 em 10: __, 23, 33, 43? | *13 | 22 | 3 | Antes de 23, tirando 10, vem o 13. | bncc=EF02MA09 | emoji=🔍 | nivel=2
+? Bia contou de 2 em 2 para trás: 48, 46, 44, __. Qual número ela falou? | 43 | 40 | *42 | Tirando 2 de 44, chegamos ao 42. | bncc=EF02MA09 | emoji=👧 | nivel=2
+? Na sequência 31, 33, 35, 37, os números aumentam de quanto em quanto? | De 5 em 5 | De 10 em 10 | *De 2 em 2 | De 31 para 33 aumenta 2, e assim por diante. Resposta: De 2 em 2. | bncc=EF02MA09 | emoji=📏 | nivel=2
+? Qual número NÃO pertence à sequência de 5 em 5: 9, 14, 19, 23, 29? | *23 | 19 | 14 | Depois de 19 vem 19 + 5 = 24, então o 23 não pertence. | bncc=EF02MA09 | emoji=🚫 | nivel=2
+? Se começarmos no 4 e pularmos 4 vezes de 2 em 2, em qual número chegamos? | 10 | *12 | 15 | Pulando de 2 em 2: 6, 8, 10, 12. Chegamos ao 12. | bncc=EF02MA09 | emoji=🦘 | nivel=2
+? Qual número completa a sequência regressiva de 10 em 10: 49, 39, 29, __? | *19 | 28 | 9 | Voltando de 10 em 10 a partir de 29, chegamos ao 19. | bncc=EF02MA09 | emoji=⏪ | nivel=2
+? Qual número falta na sequência de 2 em 2: 57, 59, __, 63, 65? | 60 | *61 | 63 | 59 mais 2 é igual a 61. | bncc=EF02MA09 | emoji=🔢 | nivel=3
+? Na sequência de 5 em 5 começando em 53: 53, 58, 63, __. Qual vem depois? | *68 | 67 | 73 | 63 mais 5 é igual a 68. | bncc=EF02MA09 | emoji=🐸 | nivel=3
+? Qual número completa a sequência de 10 em 10: 56, 66, 76, __? | 77 | 96 | *86 | 76 mais 10 é igual a 86. | bncc=EF02MA09 | emoji=🚀 | nivel=3
+? Qual número falta na sequência regressiva de 2 em 2: 83, 81, __, 77? | 80 | *79 | 77 | Voltando de 2 em 2 a partir de 81, temos 79. | bncc=EF02MA09 | emoji=⬅️ | nivel=3
+? Qual número completa a sequência regressiva de 5 em 5: 87, 82, 77, __? | *72 | 75 | 67 | Tirando 5 de 77, chegamos ao 72. | bncc=EF02MA09 | emoji=📉 | nivel=3
+? Qual número falta na sequência regressiva de 10 em 10: 94, 84, __, 64? | 75 | 64 | *74 | Tirando 10 de 84, chegamos ao 74. | bncc=EF02MA09 | emoji=⏪ | nivel=3
+? Se começarmos no 50 e pularmos 5 vezes de 5 em 5 para frente, onde chegamos? | 70 | *75 | 81 | 50 + 5 = 55, 60, 65, 70, 75. Chegamos ao 75. | bncc=EF02MA09 | emoji=🎯 | nivel=3
+? Se começarmos no 90 e voltarmos 4 vezes de 2 em 2, em qual número paramos? | *82 | 84 | 79 | Voltando de 2 em 2: 88, 86, 84, 82. | bncc=EF02MA09 | emoji=🐇 | nivel=3
+? Na sequência 95, 85, 75, 65, os números estão aumentando ou diminuindo? | Aumentando de 10 em 10 | Diminuindo de 5 em 5 | *Diminuindo de 10 em 10 | De um número para o próximo fica 10 menor, então diminuem de 10 em 10. Resposta: Diminuindo de 10 em 10. | bncc=EF02MA09 | emoji=📊 | nivel=3
+? Qual número NÃO pertence à sequência de 2 em 2: 67, 69, 71, 74, 75? | 71 | *74 | 75 | A sequência é de ímpares de 2 em 2 (71 + 2 = 73), então o 74 está errado. | bncc=EF02MA09 | emoji=🚫 | nivel=3
+? Qual número NÃO pertence à sequência de 5 em 5: 48, 53, 58, 62, 68? | *62 | 58 | 68 | 58 mais 5 é 63, por isso o 62 não pertence à sequência. | bncc=EF02MA09 | emoji=❌ | nivel=3
+? Qual número NÃO pertence à sequência de 10 em 10: 29, 39, 49, 58, 69? | 49 | 69 | *58 | 49 mais 10 é 59, então o 58 está fora da sequência. | bncc=EF02MA09 | emoji=⚠️ | nivel=3
+? Lucas está na casa 40 e avança 3 casas de 10 em 10. Depois volta 1 casa de 5. Onde para? | 70 | *65 | 61 | 40 + 30 = 70; voltando 5, ele para na casa 65. | bncc=EF02MA09 | emoji=🎲 | nivel=3
+? Quantos pulos de 10 em 10 precisamos dar para ir do 30 até o 90? | *6 pulos | 5 pulos | 8 pulos | De 30 para 90 são 40, 50, 60, 70, 80, 90: são 6 pulos. | bncc=EF02MA09 | emoji=🦘 | nivel=3
+? Quantos pulos de 5 em 5 precisamos dar para ir do 60 até o 85? | 4 pulos | 7 pulos | *5 pulos | 65, 70, 75, 80, 85: são 5 pulos de 5. | bncc=EF02MA09 | emoji=🐸 | nivel=3
+? Qual número vem dois passos depois do 76 na sequência de 2 em 2? | 78 | *80 | 83 | Um passo vai para 78 e dois passos vão para 80. | bncc=EF02MA09 | emoji=👣 | nivel=3
+? Qual número vem dois passos antes do 95 na sequência de 5 em 5? | *85 | 90 | 79 | Um passo antes é 90 e dois passos antes é 85. | bncc=EF02MA09 | emoji=🔙 | nivel=3
+? Na sequência de 10 em 10: __, __, 71, 81. Qual número fica no primeiro espaço? | 61 | 40 | *51 | Antes de 71 vem 61, e antes de 61 vem 51. | bncc=EF02MA09 | emoji=🧩 | nivel=3
+? Na sequência de 2 em 2: __, __, 88, 90. Qual número fica no primeiro espaço? | 86 | *84 | 81 | Antes de 88 vem 86, e antes de 86 vem 84. | bncc=EF02MA09 | emoji=🔎 | nivel=3
+? Bia conta de 5 em 5 a partir do 55 e Ana conta de 10 em 10 a partir do 50. Em qual número as duas falam igual? | *70 | 65 | 60 | Bia fala 55, 60, 65, 70; Ana fala 50, 60, 70. Ambas falam 70. | bncc=EF02MA09 | emoji=🗣️ | nivel=3
+? Qual é o próximo número da sequência regressiva de 2 em 2: 100, 98, 96, 94, __? | 90 | *92 | 93 | Tirando 2 de 94, chegamos ao 92. | bncc=EF02MA09 | emoji=🔢 | nivel=3
+? Na sequência de 5 em 5: 61, 66, 71, 76, __. Qual é o próximo número? | *81 | 80 | 86 | 76 mais 5 é igual a 81. | bncc=EF02MA09 | emoji=⭐ | nivel=3
+? Qual sequência diminui de 5 em 5 corretamente? | 90, 85, 80, 70 | 90, 85, 75, 70 | *90, 85, 80, 75 | De 90 para 85, 80 e 75 diminui sempre 5. Resposta: 90, 85, 80, 75. | bncc=EF02MA09 | emoji=✅ | nivel=3
+? Qual sequência diminui de 2 em 2 corretamente? | 79, 77, 74, 72 | *79, 77, 75, 73 | 79, 78, 77, 76 | De 79 para 77, 75 e 73 diminui sempre 2. Resposta: 79, 77, 75, 73. | bncc=EF02MA09 | emoji=🎯 | nivel=3
+? Se você está no 45 e soma 10 três vezes seguidas, em qual número chega? | *75 | 65 | 86 | 45 + 10 = 55, + 10 = 65, + 10 = 75. | bncc=EF02MA09 | emoji=➕ | nivel=3
+? Qual número completa a sequência de 2 em 2: 73, 75, 77, __? | 78 | 81 | *79 | 77 mais 2 é igual a 79. | bncc=EF02MA09 | emoji=🐇 | nivel=3
+? Qual número falta na sequência regressiva de 5 em 5: 100, 95, __, 85, 80? | 80 | *90 | 88 | Tirando 5 de 95, chegamos ao 90. | bncc=EF02MA09 | emoji=📉 | nivel=3
+? Na sequência 38, 48, 58, 68, 78, o algarismo das unidades muda ou fica igual? | *Fica igual (sempre 8) | Muda de 1 em 1 | Aumenta de 2 em 2 | Quando contamos de 10 em 10, só a dezena muda e a unidade fica sempre 8. Resposta: Fica igual (sempre 8). | bncc=EF02MA09 | emoji=💡 | nivel=3
+? Qual número completa a sequência de 10 em 10: 62, 72, 82, __? | 84 | 90 | *92 | 82 mais 10 é igual a 92. | bncc=EF02MA09 | emoji=🦘 | nivel=3
+? Pedro pulou de 2 em 2 do 60 até o 70. Quantos números ele falou depois do 60? | 6 números | *5 números | 3 números | Depois do 60 ele falou 62, 64, 66, 68 e 70: são 5 números. | bncc=EF02MA09 | emoji=🗣️ | nivel=3
+? Qual número vem antes na sequência de 5 em 5: __, 74, 79, 84? | *69 | 64 | 70 | Tirando 5 de 74, chegamos ao 69. | bncc=EF02MA09 | emoji=⬅️ | nivel=3
+? Qual número vem antes na sequência de 10 em 10: __, 77, 87, 97? | 57 | 66 | *67 | Tirando 10 de 77, chegamos ao 67. | bncc=EF02MA09 | emoji=🔍 | nivel=3
+? Na trilha de 5 em 5, Caio saiu do 35 e deu 6 pulos para frente. Onde parou? | 60 | *65 | 71 | 6 pulos de 5 são 30; 35 + 30 = 65. | bncc=EF02MA09 | emoji=🎲 | nivel=3
+? Qual número falta na sequência de 2 em 2: 89, 91, __, 95, 97? | *93 | 92 | 95 | 91 mais 2 é igual a 93. | bncc=EF02MA09 | emoji=🔢 | nivel=3
+? Se começarmos no 98 e voltarmos de 10 em 10 três vezes, em qual número paramos? | 78 | 57 | *68 | 98 - 10 = 88, - 10 = 78, - 10 = 68. | bncc=EF02MA09 | emoji=⏪ | nivel=3

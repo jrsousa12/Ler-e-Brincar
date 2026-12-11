@@ -1,0 +1,852 @@
+[
+  {
+    "id": 1,
+    "textoBase": "Pedro colocou o casaco de lã, pegou as luvas e fechou a janela. O vento soprava forte lá fora.",
+    "enunciado": "Qual pista do texto mostra que fazia frio?",
+    "opcoes": [
+      "Ele fechou a porta da sala.",
+      "Ele vestiu casaco e luvas.",
+      "Ele saiu para brincar fora."
+    ],
+    "correta": 1,
+    "explicacao": "Vestir casaco de lã e luvas indica que estava frio.",
+    "tiposErradas": [
+      "trecho",
+      "contrario"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 2,
+    "textoBase": "Ana misturou farinha, ovos e leite na tigela. Depois, colocou a massa no forno quente.",
+    "enunciado": "O que Ana estava preparando na cozinha?",
+    "opcoes": [
+      "Uma salada de frutas.",
+      "Um suco gelado de uva.",
+      "Um bolo ou massa assada."
+    ],
+    "correta": 2,
+    "explicacao": "Misturar farinha, ovos e leite e levar ao forno mostra que ela fazia um bolo.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "textoBase": "O gatinho Mingau olhou para o prato vazio e miou alto perto da dona. Ela abriu o pacote de ração.",
+    "enunciado": "Por que o gatinho miou perto da dona?",
+    "opcoes": [
+      "Porque estava com fome.",
+      "Porque queria tomar banho.",
+      "Porque estava com sono."
+    ],
+    "correta": 0,
+    "explicacao": "O prato vazio e a dona abrindo a ração mostram que Mingau tinha fome.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 4,
+    "textoBase": "Lucas separou o caderno de desenho, a borracha e os lápis de cor. Guardou tudo dentro da mochila.",
+    "enunciado": "Para onde Lucas estava se arrumando para ir?",
+    "opcoes": [
+      "Para a piscina.",
+      "Para a escola.",
+      "Para o parquinho."
+    ],
+    "correta": 1,
+    "explicacao": "Guardar caderno, borracha e lápis na mochila mostra que ele ia à escola.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 5,
+    "textoBase": "A cigarra cantou o verão inteiro enquanto a formiga carregava folhas. Quando chegou o inverno, a formiga tinha comida.",
+    "enunciado": "Por que a formiga tinha comida no inverno?",
+    "opcoes": [
+      "Porque cantou o dia todo.",
+      "Porque ganhou da cigarra.",
+      "Porque trabalhou no verão."
+    ],
+    "correta": 2,
+    "explicacao": "A formiga carregou folhas durante o verão inteiro para guardar comida.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "textoBase": "No poema: 'Pula, pula, pipoquinha, dentro da panela quente. Vai estourando branquinha para alegrar toda a gente.'",
+    "enunciado": "Onde a pipoca estoura segundo o poema?",
+    "opcoes": [
+      "Dentro da panela quente.",
+      "Em cima da mesa fria.",
+      "Dentro do pacote azul."
+    ],
+    "correta": 0,
+    "explicacao": "O poema diz que a pipoca pula dentro da panela quente.",
+    "tiposErradas": [
+      "contrario",
+      "inventado"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 7,
+    "textoBase": "Mariana regou a sementinha todos os dias e deixou o vaso no sol. Logo nasceu uma folhinha verde.",
+    "enunciado": "O que ajudou a sementinha a crescer?",
+    "opcoes": [
+      "Sombra e vento frio.",
+      "Água e luz do sol.",
+      "Areia seca no escuro."
+    ],
+    "correta": 1,
+    "explicacao": "Mariana regou todos os dias e deixou o vaso no sol.",
+    "tiposErradas": [
+      "contrario",
+      "inventado"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "textoBase": "O cachorro Rex corria feliz pelo quintal até pisar num espinho. Ele levantou a pata e começou a choramingar.",
+    "enunciado": "Por que Rex levantou a pata?",
+    "opcoes": [
+      "Porque viu um passarinho.",
+      "Porque queria dar a pata.",
+      "Porque pisou num espinho."
+    ],
+    "correta": 2,
+    "explicacao": "Rex pisou num espinho e sentiu dor na pata.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 9,
+    "textoBase": "Tia Rosa acendeu as velinhas do bolo e todos começaram a bater palmas. Clara sorriu feliz.",
+    "enunciado": "O que a família estava comemorando?",
+    "opcoes": [
+      "Um aniversário.",
+      "O dia de aula.",
+      "Uma viagem longa."
+    ],
+    "correta": 0,
+    "explicacao": "Bolo com velinhas e palmas mostram uma festa de aniversário.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 10,
+    "textoBase": "O patinho Feio nadava sozinho no lago porque os outros patos riam dele. Mas na primavera ele virou um lindo cisne.",
+    "enunciado": "Como o patinho se sentia no começo da história?",
+    "opcoes": [
+      "Alegre com muitos amigos.",
+      "Triste e sozinho no lago.",
+      "Bravo com os peixinhos."
+    ],
+    "correta": 1,
+    "explicacao": "Ele nadava sozinho porque os outros riam dele.",
+    "tiposErradas": [
+      "contrario",
+      "inventado"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 11,
+    "textoBase": "No poema: 'O relógio na parede faz tique-taque sem parar. Avisa quando é hora de acordar e estudar.'",
+    "enunciado": "Para que serve o relógio no poema?",
+    "opcoes": [
+      "Tocar música para dançar.",
+      "Mostrar o tempo de chuva.",
+      "Avisar a hora de acordar."
+    ],
+    "correta": 2,
+    "explicacao": "O poema diz que o relógio avisa quando é hora de acordar e estudar.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 12,
+    "textoBase": "Davi calçou os patins e colocou o capacete na cabeça. Segurou na cerca antes de deslizar pela pista.",
+    "enunciado": "Qual pista mostra que Davi queria se proteger?",
+    "opcoes": [
+      "Ele colocou o capacete.",
+      "Ele calçou os patins.",
+      "Ele deslizou pela pista."
+    ],
+    "correta": 0,
+    "explicacao": "Usar capacete serve para proteger a cabeça em caso de queda.",
+    "tiposErradas": [
+      "trecho",
+      "inventado"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "textoBase": "A raposa tentou alcançar as uvas altas, mas não conseguiu. Saiu dizendo que estavam verdes.",
+    "enunciado": "Por que a raposa foi embora sem comer uvas?",
+    "opcoes": [
+      "Porque já estava sem fome.",
+      "Porque não alcançou o cacho.",
+      "Porque o dono chegou."
+    ],
+    "correta": 1,
+    "explicacao": "Ela pulou e não alcançou as uvas que estavam muito altas.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 14,
+    "textoBase": "Sofia abriu a torneira, molhou as mãos e passou bastante sabonete. Depois enxaguou e secou na toalha.",
+    "enunciado": "O que Sofia fez antes de secar as mãos?",
+    "opcoes": [
+      "Calçou os sapatos.",
+      "Guardou a toalha.",
+      "Lavou com sabonete."
+    ],
+    "correta": 2,
+    "explicacao": "Ela molhou as mãos, passou sabonete e enxaguou antes de secar.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 15,
+    "textoBase": "O leão dormia na floresta quando o ratinho passou correndo. Mais tarde, o ratinho roeu a rede e salvou o leão.",
+    "enunciado": "Como o ratinho ajudou o leão?",
+    "opcoes": [
+      "Roendo a rede da armadilha.",
+      "Chamando outros leões.",
+      "Trazendo comida para ele."
+    ],
+    "correta": 0,
+    "explicacao": "O ratinho usou os dentes para roer a rede e libertar o leão.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 16,
+    "textoBase": "No poema: 'A lua cheia ilumina o quintal adormecido. Os grilos cantam baixinho num som bem divertido.'",
+    "enunciado": "Em que momento do dia acontece o poema?",
+    "opcoes": [
+      "Logo cedo de manhã.",
+      "Durante a noite.",
+      "Na hora do almoço."
+    ],
+    "correta": 1,
+    "explicacao": "A lua cheia iluminando e os grilos cantando mostram que é noite.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 17,
+    "textoBase": "Bia pegou a vassoura e a pá para limpar a sala. Ela juntou todas as migalhas de biscoito do chão.",
+    "enunciado": "O que havia caído no chão da sala?",
+    "opcoes": [
+      "Folhas secas do jardim.",
+      "Lápis de cor quebrados.",
+      "Migalhas de biscoito."
+    ],
+    "correta": 2,
+    "explicacao": "O texto conta que Bia juntou as migalhas de biscoito do chão.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 18,
+    "textoBase": "O sapo Bento pulou na lagoa e mergulhou fundo. Ele queria fugir da garça que voava por perto.",
+    "enunciado": "Por que o sapo mergulhou fundo na lagoa?",
+    "opcoes": [
+      "Para fugir da garça.",
+      "Para procurar pedrinhas.",
+      "Para brincar com os patos."
+    ],
+    "correta": 0,
+    "explicacao": "Bento mergulhou para se esconder da garça que voava ali.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 19,
+    "textoBase": "Carlos abriu o guarda-roupa e pegou a toalha listrada e a sunga. Depois entrou no carro com o pai.",
+    "enunciado": "Para onde Carlos e o pai provavelmente iam?",
+    "opcoes": [
+      "Para a biblioteca.",
+      "Para a praia ou piscina.",
+      "Para o supermercado."
+    ],
+    "correta": 1,
+    "explicacao": "Pegar toalha e sunga indica um passeio na praia ou piscina.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 20,
+    "textoBase": "A galinha ruiva achou grãos de trigo e pediu ajuda para plantar. Como ninguém ajudou, ela fez o pão sozinha.",
+    "enunciado": "Por que a galinha fez o pão sozinha?",
+    "opcoes": [
+      "Ela não tinha amigos.",
+      "Ela esqueceu de chamar.",
+      "Ninguém quis ajudar ela."
+    ],
+    "correta": 2,
+    "explicacao": "Ela pediu ajuda, mas ninguém quis ajudar a plantar e colher.",
+    "tiposErradas": [
+      "inventado",
+      "contrario"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 21,
+    "textoBase": "No poema: 'O vento sopra nas folhas e faz a pipa subir. Lá no alto ela dança feliz sem nunca cair.'",
+    "enunciado": "O que faz a pipa subir segundo o poema?",
+    "opcoes": [
+      "O vento que sopra.",
+      "A chuva que cai.",
+      "O fio bem curto."
+    ],
+    "correta": 0,
+    "explicacao": "O poema diz que o vento sopra nas folhas e faz a pipa subir.",
+    "tiposErradas": [
+      "inventado",
+      "contrario"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 22,
+    "textoBase": "Léo tirou os óculos para dormir e colocou na mesinha ao lado da cama. De manhã, tateou até encontrá-los.",
+    "enunciado": "Onde Léo deixou os óculos antes de dormir?",
+    "opcoes": [
+      "Dentro da gaveta fechada.",
+      "Na mesinha ao lado da cama.",
+      "Em cima da estante alta."
+    ],
+    "correta": 1,
+    "explicacao": "O texto afirma que ele colocou os óculos na mesinha ao lado da cama.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 23,
+    "textoBase": "A abelha Zuzu visitou várias flores amarelas no jardim. Voltou para a colmeia levando bastante néctar.",
+    "enunciado": "Para onde a abelha levou o néctar?",
+    "opcoes": [
+      "Para o tronco oco.",
+      "Para o ninho alto.",
+      "Para a colmeia."
+    ],
+    "correta": 2,
+    "explicacao": "Zuzu voltou para a colmeia carregando o néctar das flores.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 24,
+    "textoBase": "Tiago ouviu a campainha tocar e correu até o portão. Era o carteiro entregando uma carta para a mãe.",
+    "enunciado": "Quem estava no portão quando Tiago abriu?",
+    "opcoes": [
+      "O carteiro com uma carta.",
+      "O vizinho com uma bola.",
+      "A avó com um bolo quente."
+    ],
+    "correta": 0,
+    "explicacao": "Era o carteiro entregando uma carta para a mãe de Tiago.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 25,
+    "textoBase": "A tartaruga e a lebre apostaram uma corrida. A lebre parou para dormir, mas a tartaruga seguiu firme até o fim.",
+    "enunciado": "Como a tartaruga conseguiu vencer a corrida?",
+    "opcoes": [
+      "Correu mais rápido que todos.",
+      "Seguiu andando sem parar.",
+      "Pegou um atalho escondido."
+    ],
+    "correta": 1,
+    "explicacao": "Enquanto a lebre dormia, a tartaruga continuou andando sem parar.",
+    "tiposErradas": [
+      "contrario",
+      "inventado"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 26,
+    "textoBase": "Clara olhou o céu cinzento pela janela e recolheu todas as roupas do varal. Minutos depois, os pingos começaram a cair.",
+    "enunciado": "Por que Clara recolheu as roupas do varal?",
+    "opcoes": [
+      "Porque as roupas já estavam passadas.",
+      "Porque o sol estava muito forte.",
+      "Porque percebeu que ia chover."
+    ],
+    "correta": 2,
+    "explicacao": "O céu cinzento mostrava que a chuva ia molhar as roupas.",
+    "tiposErradas": [
+      "inventado",
+      "contrario"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "textoBase": "O pastorzinho gritou 'lobo!' duas vezes só para rir dos vizinhos. Na terceira vez, quando o lobo apareceu de verdade, ninguém acreditou.",
+    "enunciado": "Por que os vizinhos não ajudaram na terceira vez?",
+    "opcoes": [
+      "Porque acharam que era outra mentira.",
+      "Porque estavam longe da fazenda.",
+      "Porque tinham medo do pastorzinho."
+    ],
+    "correta": 0,
+    "explicacao": "Como ele mentiu duas vezes antes, ninguém acreditou quando era verdade.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "textoBase": "No poema: 'Cada livro aberto é uma janela para o mundo. Quem lê viaja longe sem sair do seu canto.'",
+    "enunciado": "O que o poema quer dizer com 'viaja longe sem sair do seu canto'?",
+    "opcoes": [
+      "O livro leva as pessoas de avião.",
+      "A leitura faz imaginar lugares.",
+      "Quem lê nunca sai de casa."
+    ],
+    "correta": 1,
+    "explicacao": "Lendo histórias, a criança imagina aventuras sem precisar sair do lugar.",
+    "tiposErradas": [
+      "inventado",
+      "exagero"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "textoBase": "Mateus guardava cinco moedas por semana no cofrinho. Depois de dois meses, abriu o cofre e comprou o carrinho que tanto queria.",
+    "enunciado": "O que a atitude de Mateus mostra sobre ele?",
+    "opcoes": [
+      "Ele gastou tudo no primeiro dia.",
+      "Ele ganhou o carrinho de presente.",
+      "Ele soube esperar e juntar."
+    ],
+    "correta": 2,
+    "explicacao": "Guardar moedas toda semana mostra paciência para alcançar um objetivo.",
+    "tiposErradas": [
+      "contrario",
+      "troca"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "textoBase": "A cegonha convidou a raposa para jantar e serviu comida num jarro alto e fino. A raposa não conseguiu comer nada e voltou com fome.",
+    "enunciado": "Por que a raposa não conseguiu comer no jantar?",
+    "opcoes": [
+      "Porque o jarro era fino para seu focinho.",
+      "Porque a comida estava muito salgada.",
+      "Porque ela chegou atrasada ao jantar."
+    ],
+    "correta": 0,
+    "explicacao": "O jarro alto e fino servia para o bico da cegonha, mas não para a raposa.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "textoBase": "Bia percebeu que o colega estava triste porque esqueceu o lanche. Ela partiu seu sanduíche ao meio e ofereceu uma metade.",
+    "enunciado": "O que podemos concluir sobre a atitude de Bia?",
+    "opcoes": [
+      "Ela não gostava do sanduíche.",
+      "Ela foi generosa com o colega.",
+      "Ela comeu todo o lanche sozinha."
+    ],
+    "correta": 1,
+    "explicacao": "Dividir o próprio lanche com quem está sem comida é um gesto generoso.",
+    "tiposErradas": [
+      "inventado",
+      "contrario"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "textoBase": "O corvo segurava um queijo no bico. A raposa disse que ele tinha uma voz linda e pediu para ouvir uma canção. Quando ele abriu o bico, o queijo caiu.",
+    "enunciado": "Qual foi a intenção da raposa ao elogiar o corvo?",
+    "opcoes": [
+      "Ouvir uma música bonita na floresta.",
+      "Ajudar o corvo a cantar mais alto.",
+      "Fazer ele abrir o bico e derrubar o queijo."
+    ],
+    "correta": 2,
+    "explicacao": "A raposa usou o elogio como truque para pegar o queijo que caiu.",
+    "tiposErradas": [
+      "inventado",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 33,
+    "textoBase": "No poema: 'A semente dorme quieta debaixo da terra escura. Mas quando a chuva chega, acorda cheia de ternura.'",
+    "enunciado": "O que significa a semente 'acordar' no poema?",
+    "opcoes": [
+      "Ela começa a brotar e crescer.",
+      "Ela sai andando pelo jardim.",
+      "Ela faz barulho durante a noite."
+    ],
+    "correta": 0,
+    "explicacao": "Na linguagem poética, acordar significa germinar quando recebe água.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 34,
+    "textoBase": "Lucas treinou andar de bicicleta sem rodinhas toda tarde. Caiu algumas vezes, levantou e tentou de novo até conseguir pedalar sozinho.",
+    "enunciado": "O que fez Lucas aprender a pedalar sem rodinhas?",
+    "opcoes": [
+      "Ele colocou rodinhas maiores.",
+      "Ele não desistiu mesmo caindo.",
+      "Ele pediu para o pai empurrar sempre."
+    ],
+    "correta": 1,
+    "explicacao": "Persistir e tentar novamente após cair permitiu que ele aprendesse.",
+    "tiposErradas": [
+      "contrario",
+      "troca"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 35,
+    "textoBase": "A formiga carregava uma folha bem maior que ela. Quando encontrou uma pedra no caminho, chamou duas amigas e juntas passaram o obstáculo.",
+    "enunciado": "Qual lição essa história ensina?",
+    "opcoes": [
+      "Cada um deve carregar tudo sozinho.",
+      "Pedras no caminho impedem o trabalho.",
+      "Trabalhar junto facilita tarefas difíceis."
+    ],
+    "correta": 2,
+    "explicacao": "Unindo forças, as formigas superaram o obstáculo que era pesado para uma só.",
+    "tiposErradas": [
+      "contrario",
+      "exagero"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "textoBase": "Sofia notou que o cachorro estava ofegante e com a língua para fora depois de correr no sol. Ela encheu a tigela com água fresca.",
+    "enunciado": "Por que Sofia colocou água fresca para o cachorro?",
+    "opcoes": [
+      "Porque ele estava cansado e com sede.",
+      "Porque era hora de dar banho nele.",
+      "Porque a tigela estava quebrada."
+    ],
+    "correta": 0,
+    "explicacao": "Correr no sol deixou o cachorro com calor e sede.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 37,
+    "textoBase": "O lenhador deixou seu machado cair no rio. Um duende trouxe um machado de ouro, mas o lenhador disse que não era dele. O duende premiou sua honestidade.",
+    "enunciado": "Por que o duende premiou o lenhador?",
+    "opcoes": [
+      "Porque ele mergulhou fundo no rio.",
+      "Porque ele falou a verdade sobre o machado.",
+      "Porque ele pediu um machado de ouro."
+    ],
+    "correta": 1,
+    "explicacao": "O lenhador recusou o machado de ouro por não ser seu, mostrando honestidade.",
+    "tiposErradas": [
+      "inventado",
+      "contrario"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "textoBase": "No poema: 'O lápis desliza no papel branco e cria estrelas, casas e dragões. Basta fechar os olhos para inventar canções.'",
+    "enunciado": "O que o poema valoriza na criança?",
+    "opcoes": [
+      "Apenas saber copiar desenhos.",
+      "Guardar os lápis na caixa.",
+      "A criatividade e a imaginação."
+    ],
+    "correta": 2,
+    "explicacao": "Criar estrelas e dragões no papel mostra o poder da imaginação.",
+    "tiposErradas": [
+      "parcial",
+      "contrario"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "textoBase": "Pedro viu a avó procurando a chave por toda a sala. Lembrou que ela tinha deixado em cima da mesa da cozinha e foi buscar.",
+    "enunciado": "Como Pedro ajudou a avó?",
+    "opcoes": [
+      "Lembrou onde a chave estava e buscou.",
+      "Comprou uma chave nova na rua.",
+      "Procurou apenas no quarto dela."
+    ],
+    "correta": 0,
+    "explicacao": "Pedro recordou o lugar exato na cozinha e trouxe a chave.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "textoBase": "O rato do campo convidou o rato da cidade para comer grãos simples em paz. Na cidade havia banquetes, mas um gato enorme assustava todos.",
+    "enunciado": "Por que o rato do campo preferiu voltar para casa?",
+    "opcoes": [
+      "Não gostou da comida da cidade.",
+      "Preferiu comer simples com segurança.",
+      "Sentiu falta do gato da cidade."
+    ],
+    "correta": 1,
+    "explicacao": "Ele viu que a paz e a segurança valem mais que comidas luxuosas com perigo.",
+    "tiposErradas": [
+      "contrario",
+      "troca"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 41,
+    "textoBase": "Ana apagou a luz ao sair do quarto e fechou bem a torneira enquanto escovava os dentes.",
+    "enunciado": "O que os hábitos de Ana demonstram?",
+    "opcoes": [
+      "Ela tem medo de ficar no escuro.",
+      "Ela esqueceu de escovar os dentes.",
+      "Ela evita desperdiçar luz e água."
+    ],
+    "correta": 2,
+    "explicacao": "Apagar luzes sem uso e fechar a torneira economizam energia e água.",
+    "tiposErradas": [
+      "inventado",
+      "contrario"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "textoBase": "O vento norte e o sol apostaram quem tiraria o casaco de um viajante. O vento soprou forte e o homem se agasalhou mais. O sol brilhou suave e o homem tirou o casaco.",
+    "enunciado": "Como o sol venceu a aposta contra o vento?",
+    "opcoes": [
+      "Aquecendo o viajante com suavidade.",
+      "Soprando mais forte que o vento.",
+      "Fazendo chover sobre o viajante."
+    ],
+    "correta": 0,
+    "explicacao": "O calor suave do sol fez o viajante sentir calor e tirar o casaco.",
+    "tiposErradas": [
+      "contrario",
+      "inventado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 43,
+    "textoBase": "Davi encontrou um relógio perdido no pátio da escola. Levou imediatamente para a diretoria para acharem o dono.",
+    "enunciado": "Qual qualidade Davi demonstrou?",
+    "opcoes": [
+      "Vontade de ficar com o relógio.",
+      "Honestidade e respeito pelos outros.",
+      "Pressa para ir embora da escola."
+    ],
+    "correta": 1,
+    "explicacao": "Entregar um objeto achado na diretoria mostra honestidade.",
+    "tiposErradas": [
+      "contrario",
+      "inventado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "textoBase": "No poema: 'As palavras são sementes que plantamos ao falar. Palavras doces trazem flores para quem vai escutar.'",
+    "enunciado": "O que o poema compara às sementes?",
+    "opcoes": [
+      "As flores do jardim.",
+      "Os livros da estante.",
+      "As palavras que dizemos."
+    ],
+    "correta": 2,
+    "explicacao": "O primeiro verso diz que as palavras são sementes plantadas ao falar.",
+    "tiposErradas": [
+      "trecho",
+      "troca"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 45,
+    "textoBase": "Mariana chegou à biblioteca e viu uma placa com o desenho de alguém fazendo silêncio. Ela falou bem baixinho com a bibliotecária.",
+    "enunciado": "Por que Mariana falou baixinho na biblioteca?",
+    "opcoes": [
+      "Respeitou a regra de silêncio do lugar.",
+      "Estava com muita dor de garganta.",
+      "Não queria que ninguém a visse."
+    ],
+    "correta": 0,
+    "explicacao": "A placa indicava silêncio para não atrapalhar quem estava lendo.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 46,
+    "textoBase": "O cão que carregava um osso viu seu reflexo na água e achou que era outro cão com um osso maior. Ao latir para pegar o outro, deixou o seu cair no rio.",
+    "enunciado": "Por que o cão ficou sem nenhum osso?",
+    "opcoes": [
+      "Porque outro cão roubou o osso.",
+      "Por querer pegar o que não era seu.",
+      "Porque o osso derreteu na água."
+    ],
+    "correta": 1,
+    "explicacao": "A ganância fez o cão abrir a boca para o reflexo e perder o próprio osso.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 47,
+    "textoBase": "Lúcia separou as garrafas plásticas e as caixas de papelão em lixeiras diferentes na escola.",
+    "enunciado": "Para que serve separar esses materiais?",
+    "opcoes": [
+      "Para deixar as lixeiras mais cheias.",
+      "Para guardar brinquedos velhos.",
+      "Para ajudar na reciclagem do lixo."
+    ],
+    "correta": 2,
+    "explicacao": "Separar plástico e papelão facilita a reciclagem e cuida do ambiente.",
+    "tiposErradas": [
+      "inventado",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 48,
+    "textoBase": "O pequeno barco enfrentou ondas altas, mas o marinheiro segurou firme o leme olhando o farol na costa até chegar ao porto.",
+    "enunciado": "Qual foi o papel do farol na história?",
+    "opcoes": [
+      "Guiar o barco até o porto seguro.",
+      "Acalmar as ondas altas do mar.",
+      "Avisar os peixes sobre o barco."
+    ],
+    "correta": 0,
+    "explicacao": "A luz do farol orienta os marinheiros para encontrarem o porto.",
+    "tiposErradas": [
+      "inventado",
+      "troca"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "textoBase": "No poema: 'Quando erro uma conta, não fico zangado. Apago com calma e tento de novo ao lado.'",
+    "enunciado": "Como a criança do poema reage ao errar?",
+    "opcoes": [
+      "Rasga a folha e desiste da tarefa.",
+      "Mantém a calma e tenta outra vez.",
+      "Fica brava com o caderno."
+    ],
+    "correta": 1,
+    "explicacao": "O poema mostra paciência para apagar e tentar novamente.",
+    "tiposErradas": [
+      "contrario",
+      "inventado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 50,
+    "textoBase": "Tiago emprestou seu livro favorito para Bruno. Bruno cuidou muito bem dele e devolveu no dia combinado sem nenhuma folha amassada.",
+    "enunciado": "Por que Tiago poderá confiar em Bruno outras vezes?",
+    "opcoes": [
+      "Porque Bruno comprou outro livro igual.",
+      "Porque Tiago não gostava mais do livro.",
+      "Porque Bruno cuidou bem e cumpriu o prazo."
+    ],
+    "correta": 2,
+    "explicacao": "Devolver no prazo e bem cuidado gera confiança entre amigos.",
+    "tiposErradas": [
+      "inventado",
+      "contrario"
+    ],
+    "nivel": 3
+  }
+]

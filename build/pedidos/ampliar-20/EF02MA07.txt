@@ -1,0 +1,51 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-20/EF02MA07.json por build/importar-mat.js (50 itens)
+? Em 7 pacotes há 6 figurinhas dentro. Quantas figurinhas são ao todo? | 36 | *42 | 49 | 7 vezes 6 é igual a 42 figurinhas. | bncc=EF02MA07 | emoji=🃏 | nivel=2
+? Na horta há 8 fileiras com 6 pés de tomate. Quantos pés de tomate há? | *48 | 42 | 56 | 8 vezes 6 é igual a 48 pés de tomate. | bncc=EF02MA07 | emoji=🍅 | nivel=2
+? Vovô arrumou 9 grupos de 4 laranjas na cesta. Quantas laranjas há? | 32 | 41 | *36 | 9 vezes 4 é igual a 36 laranjas. | bncc=EF02MA07 | emoji=🍊 | nivel=2
+? Qual soma mostra o mesmo resultado que 7 vezes o número 6? | 6 + 6 + 6 + 6 + 6 + 6 | *6 + 6 + 6 + 6 + 6 + 6 + 6 | 7 + 6 | 7 vezes 6 é somar o 6 sete vezes. Resposta: 6 + 6 + 6 + 6 + 6 + 6 + 6. | bncc=EF02MA07 | emoji=➕ | nivel=2
+? Qual multiplicação dá o mesmo que 8 + 8 + 8 + 8 + 8 + 8? | *6 vezes 8 | 5 vezes 8 | 8 + 6 | O número 8 aparece 6 vezes na soma. Resposta: 6 vezes 8. | bncc=EF02MA07 | emoji=🔢 | nivel=2
+? Tia Clara fez 7 bandejas com 7 pãezinhos assados. Quantos pãezinhos são? | 42 | 54 | *49 | 7 vezes 7 é igual a 49 pãezinhos. | bncc=EF02MA07 | emoji=🥖 | nivel=2
+? No álbum cabem 8 fileiras de 5 adesivos. Quantos adesivos cabem ao todo? | 35 | *40 | 48 | 8 vezes 5 é igual a 40 adesivos. | bncc=EF02MA07 | emoji=⭐ | nivel=2
+? Lucas montou 9 grupos de 5 blocos de montar. Quantos blocos ele usou? | *45 | 40 | 54 | 9 vezes 5 é igual a 45 blocos. | bncc=EF02MA07 | emoji=🧱 | nivel=2
+? Qual conta mostra 9 grupos de 3 conchinhas da praia? | 9 + 3 | 8 vezes 3 | *9 vezes 3 | 9 grupos de 3 são representados por 9 vezes 3. | bncc=EF02MA07 | emoji=🐚 | nivel=2
+? Na caixa há 6 pacotes com 7 lápis de cor. Quantos lápis há na caixa? | 49 | *42 | 36 | 6 vezes 7 é igual a 42 lápis. | bncc=EF02MA07 | emoji=🖍️ | nivel=2
+? Bia colou 5 fileiras de 9 estrelas douradas no mural. Quantas estrelas são? | *45 | 36 | 50 | 5 vezes 9 é igual a 45 estrelas. | bncc=EF02MA07 | emoji=🌟 | nivel=2
+? No quintal há 8 grupos de 4 vasinhos de violeta. Quantos vasinhos há? | 28 | 37 | *32 | 8 vezes 4 é igual a 32 vasinhos. | bncc=EF02MA07 | emoji=🪴 | nivel=2
+? Qual soma é igual a 8 vezes o número 5? | 5 + 5 + 5 + 5 + 5 + 5 + 5 | *5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 | 8 + 5 | 8 vezes 5 significa somar o 5 oito vezes. Resposta: 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5. | bncc=EF02MA07 | emoji=🧮 | nivel=2
+? Papai comprou 7 pacotes com 4 pilhas pequenas. Quantas pilhas ele comprou? | *28 | 24 | 35 | 7 vezes 4 é igual a 28 pilhas. | bncc=EF02MA07 | emoji=🔋 | nivel=2
+? Na prateleira há 6 fileiras de 8 potes de tinta. Quantos potes são ao todo? | 40 | 54 | *48 | 6 vezes 8 é igual a 48 potes. | bncc=EF02MA07 | emoji=🎨 | nivel=2
+? Em uma parede há 9 fileiras de 7 azulejos. Quantos azulejos há na parede? | 56 | *63 | 73 | 9 vezes 7 é igual a 63 azulejos. | bncc=EF02MA07 | emoji=🟦 | nivel=3
+? Na loja há 8 caixas com 8 carrinhos dentro. Quantos carrinhos há ao todo? | *64 | 56 | 73 | 8 vezes 8 é igual a 64 carrinhos. | bncc=EF02MA07 | emoji=🚗 | nivel=3
+? No auditório há 9 fileiras de 8 cadeiras. Quantas cadeiras estão arrumadas? | 64 | 81 | *72 | 9 vezes 8 é igual a 72 cadeiras. | bncc=EF02MA07 | emoji=🪑 | nivel=3
+? Uma caixa guarda 9 pacotes de 9 cartinhas. Quantas cartinhas há na caixa? | 72 | *81 | 91 | 9 vezes 9 é igual a 81 cartinhas. | bncc=EF02MA07 | emoji=🃏 | nivel=3
+? Tia Rosa fez 10 pacotes com 8 biscoitos caseiros. Quantos biscoitos ela fez? | *80 | 70 | 91 | 10 vezes 8 é igual a 80 biscoitos. | bncc=EF02MA07 | emoji=🍪 | nivel=3
+? Na biblioteca há 7 estantes com 9 livros de história. Quantos livros são? | 54 | 73 | *63 | 7 vezes 9 é igual a 63 livros. | bncc=EF02MA07 | emoji=📚 | nivel=3
+? Pedro juntou 8 grupos de 7 tampinhas e achou mais 4 soltas. Quantas tem? | 56 | *60 | 65 | 8 vezes 7 dá 56, e 56 mais 4 dá 60 tampinhas. | bncc=EF02MA07 | emoji=🔵 | nivel=3
+? Ana fez 6 pacotes de 9 balas, mas deu 4 balas ao irmão. Quantas sobraram? | *50 | 54 | 59 | 6 vezes 9 dá 54, tirando 4 sobram 50 balas. | bncc=EF02MA07 | emoji=🍬 | nivel=3
+? Léo tem 7 pacotes de 8 figurinhas e Caio tem 60. Quem tem mais figurinhas? | Os dois têm igual | Léo tem mais | *Caio tem mais | Léo tem 7 vezes 8, que é 56; Caio tem 60, então Caio tem mais. | bncc=EF02MA07 | emoji=🏆 | nivel=3
+? Para completar 70 adesivos, Bia já colou 8 fileiras de 8. Quantos faltam? | 10 | *6 | 14 | 8 vezes 8 dá 64; de 64 para 70 faltam 6 adesivos. | bncc=EF02MA07 | emoji=⭐ | nivel=3
+? Na bandeja havia 9 grupos de 6 docinhos. Comeram 5 docinhos. Quantos ficaram? | *49 | 54 | 60 | 9 vezes 6 dá 54; tirando 5, ficaram 49 docinhos. | bncc=EF02MA07 | emoji=🧁 | nivel=3
+? Vovô plantou 10 fileiras de 9 mudas de milho. Quantas mudas ele plantou? | 80 | 91 | *90 | 10 vezes 9 é igual a 90 mudas. | bncc=EF02MA07 | emoji=🌽 | nivel=3
+? Em 7 cestas há 8 maçãs e em outra cesta há 9 maçãs. Quantas maçãs são? | 56 | *65 | 63 | 7 vezes 8 dá 56; somando 9, temos 65 maçãs. | bncc=EF02MA07 | emoji=🍎 | nivel=3
+? Quantos pacotes de 10 lápis são necessários para juntar 100 lápis? | *10 pacotes | 9 pacotes | 7 pacotes | 10 vezes 10 é igual a 100 lápis. Resposta: 10 pacotes. | bncc=EF02MA07 | emoji=✏️ | nivel=3
+? Davi montou 8 grupos de 6 peças e depois mais 2 grupos de 6. Quantas peças? | 48 | 54 | *60 | Ao todo são 10 grupos de 6, que dá 60 peças. | bncc=EF02MA07 | emoji=🧩 | nivel=3
+? Qual destas multiplicações tem o resultado maior que 60? | 7 vezes 8 | *8 vezes 8 | 9 vezes 6 | 8 vezes 8 é 64, que é maior que 60 (7 vezes 8 é 56 e 9 vezes 6 é 54). | bncc=EF02MA07 | emoji=📊 | nivel=3
+? Qual destas multiplicações tem o mesmo resultado que 6 vezes 6? | *4 vezes 9 | 5 vezes 7 | 4 vezes 8 | 6 vezes 6 é 36, e 4 vezes 9 também é 36. | bncc=EF02MA07 | emoji=⚖️ | nivel=3
+? No jardim há 9 grupos de 6 flores amarelas e 6 flores brancas. Quantas flores há? | 54 | 67 | *60 | 9 vezes 6 dá 54; mais 6 brancas dá 60 flores. | bncc=EF02MA07 | emoji=🌻 | nivel=3
+? Sofia precisa de 80 contas para fazer colares. Ela tem 9 pacotes de 8. Quanto falta? | 12 | *8 | 16 | 9 vezes 8 dá 72; de 72 para 80 faltam 8 contas. | bncc=EF02MA07 | emoji=📿 | nivel=3
+? Em um jogo, a rodada vale 7 pontos. Quanto faz quem vence 9 rodadas e ganha 5 bônus? | *68 | 63 | 59 | 9 vezes 7 é 63; com mais 5 pontos de bônus dá 68. | bncc=EF02MA07 | emoji=🎮 | nivel=3
+? No estacionamento há 10 fileiras de 7 carros. Saíram 10 carros. Quantos ficaram? | 70 | 51 | *60 | 10 vezes 7 é 70; saindo 10 carros, ficam 60. | bncc=EF02MA07 | emoji=🚙 | nivel=3
+? Quantos pés têm 9 aranhas juntas, sabendo que uma aranha tem 8 pés? | 64 | *72 | 81 | 9 vezes 8 é igual a 72 pés. | bncc=EF02MA07 | emoji=🕷️ | nivel=3
+? Uma caixa tem 8 fileiras de 9 bombons. Foram comidos 2 bombons. Quantos restam? | *70 | 72 | 75 | 8 vezes 9 é 72; tirando 2 bombons, restam 70. | bncc=EF02MA07 | emoji=🍫 | nivel=3
+? Clara tem 6 pacotes de 9 botões e Nina tem 7 pacotes de 8. Quem tem mais? | *Nina tem mais | Clara tem mais | Têm a mesma quantidade | Clara tem 54 (6 vezes 9) e Nina tem 56 (7 vezes 8). Resposta: Nina tem mais. | bncc=EF02MA07 | emoji=🔘 | nivel=3
+? Para juntar 90 tampinhas, Igor fez 8 grupos de 10. Quantas tampinhas ainda faltam? | 20 | *10 | 5 | 8 vezes 10 dá 80; para chegar em 90 faltam 10 tampinhas. | bncc=EF02MA07 | emoji=🧢 | nivel=3
+? Na quadra há 7 times com 7 crianças jogando e 6 esperando no banco. Quantas são? | 49 | 44 | *55 | 7 vezes 7 é 49; mais 6 crianças no banco dá 55. | bncc=EF02MA07 | emoji=⚽ | nivel=3
+? Quantas patas têm 10 joaninhas juntas, se uma joaninha tem 6 patas? | 54 | *60 | 67 | 10 vezes 6 é igual a 60 patas. | bncc=EF02MA07 | emoji=🐞 | nivel=3
+? Qual conta mostra o total de 9 grupos de 7 pedrinhas? | *9 vezes 7 | 9 + 7 | 8 vezes 7 | 9 grupos de 7 são representados por 9 vezes 7. | bncc=EF02MA07 | emoji=🪨 | nivel=3
+? Tio Beto guardou 8 caixas com 7 ferramentas, mas emprestou 6. Com quantas ficou? | 56 | 63 | *50 | 8 vezes 7 dá 56; emprestando 6, ficou com 50 ferramentas. | bncc=EF02MA07 | emoji=🧰 | nivel=3
+? Em um prédio há 9 andares com 6 janelas na frente. Quantas janelas são na frente? | 48 | *54 | 61 | 9 vezes 6 é igual a 54 janelas. | bncc=EF02MA07 | emoji=🏢 | nivel=3
+? Beto fez 7 pacotes de 10 balas e deu 1 pacote para Ana. Com quantas balas ficou? | *60 | 70 | 51 | 7 pacotes de 10 são 70; dando 1 pacote de 10, ficam 60 balas. | bncc=EF02MA07 | emoji=🍭 | nivel=3
+? Qual multiplicação dá 72 como resultado? | 8 vezes 8 | 7 vezes 9 | *8 vezes 9 | 8 vezes 9 é igual a 72. | bncc=EF02MA07 | emoji=🎯 | nivel=3
+? Na festa há 9 mesas com 7 balões presos e 7 balões na entrada. Quantos balões há? | 63 | *70 | 78 | 9 vezes 7 é 63; mais 7 na entrada dá 70 balões. | bncc=EF02MA07 | emoji=🎈 | nivel=3
+? Marina quer ter 100 figurinhas. Ela já tem 9 pacotes de 10. Quantas faltam? | *10 | 20 | 9 | 9 pacotes de 10 são 90; para 100 faltam 10 figurinhas. | bncc=EF02MA07 | emoji=📒 | nivel=3
+? Quanto é 8 grupos de 9 bolinhas menos 2 bolinhas? | 72 | 67 | *70 | 8 vezes 9 é 72; tirando 2 bolinhas, sobram 70. | bncc=EF02MA07 | emoji=🔮 | nivel=3

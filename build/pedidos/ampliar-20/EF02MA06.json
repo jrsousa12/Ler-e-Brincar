@@ -1,0 +1,587 @@
+[
+  {
+    "id": 1,
+    "nivel": 2,
+    "conta": "27 + 18",
+    "resposta": 45,
+    "emoji": "🐚",
+    "enunciado": "Lia juntou 27 conchinhas na areia e achou mais 18 perto das pedras. Quantas conchinhas tem?",
+    "fraseFinal": "Lia tem 45 conchinhas."
+  },
+  {
+    "id": 2,
+    "nivel": 2,
+    "conta": "43 - 19",
+    "resposta": 24,
+    "emoji": "🎈",
+    "enunciado": "Havia 43 balões na decoração da sala e 19 murcharam no dia seguinte. Quantos sobraram?",
+    "fraseFinal": "Sobraram 24 balões."
+  },
+  {
+    "id": 3,
+    "nivel": 2,
+    "conta": "26 + 23",
+    "resposta": 49,
+    "emoji": "📖",
+    "enunciado": "Téo leu 26 páginas do livro na semana passada e 23 páginas nesta semana. Quantas leu ao todo?",
+    "fraseFinal": "Téo leu 49 páginas ao todo."
+  },
+  {
+    "id": 4,
+    "nivel": 2,
+    "conta": "48 - 25",
+    "resposta": 23,
+    "emoji": "🍓",
+    "enunciado": "Na bandeja havia 48 morangos lavados e a turma comeu 25 no lanche. Quantos restaram?",
+    "fraseFinal": "Restaram 23 morangos."
+  },
+  {
+    "id": 5,
+    "nivel": 2,
+    "conta": "19 + 28",
+    "resposta": 47,
+    "emoji": "🃏",
+    "enunciado": "Caio tinha 19 cartas no álbum e ganhou mais 28 cartas no aniversário. Quantas tem agora?",
+    "fraseFinal": "Caio tem 47 cartas agora."
+  },
+  {
+    "id": 6,
+    "nivel": 2,
+    "conta": "41 - 17",
+    "resposta": 24,
+    "emoji": "🍪",
+    "enunciado": "Vovó assou 41 rosquinhas de coco e mandou 17 para os vizinhos. Quantas ficaram em casa?",
+    "fraseFinal": "Ficaram 24 rosquinhas em casa."
+  },
+  {
+    "id": 7,
+    "nivel": 2,
+    "conta": "24 + 25",
+    "resposta": 49,
+    "emoji": "🌻",
+    "enunciado": "No jardim da frente há 24 margaridas e no dos fundos há 25. Quantas margaridas há no total?",
+    "fraseFinal": "Há 49 margaridas no total."
+  },
+  {
+    "id": 8,
+    "nivel": 2,
+    "conta": "50 - 27",
+    "resposta": 23,
+    "emoji": "🧩",
+    "enunciado": "O quebra-cabeça tem 50 peças e Nina já encaixou 27 peças. Quantas peças ainda faltam?",
+    "fraseFinal": "Ainda faltam 23 peças."
+  },
+  {
+    "id": 9,
+    "nivel": 2,
+    "conta": "28 + 16",
+    "resposta": 44,
+    "emoji": "🐟",
+    "enunciado": "No tanque grande havia 28 peixes e colocaram mais 16 peixes pequenos. Quantos há agora?",
+    "fraseFinal": "Há 44 peixes no tanque agora."
+  },
+  {
+    "id": 10,
+    "nivel": 2,
+    "conta": "46 - 28",
+    "resposta": 18,
+    "emoji": "🖍️",
+    "enunciado": "A caixa tinha 46 gizes de cera e 28 ficaram bem curtinhos. Quantos gizes ainda estão inteiros?",
+    "fraseFinal": "Ainda estão inteiros 18 gizes."
+  },
+  {
+    "id": 11,
+    "nivel": 2,
+    "conta": "22 + 27",
+    "resposta": 49,
+    "emoji": "🚗",
+    "enunciado": "Davi guardou 22 carrinhos na prateleira e 27 na caixa azul. Quantos carrinhos ele tem?",
+    "fraseFinal": "Davi tem 49 carrinhos."
+  },
+  {
+    "id": 12,
+    "nivel": 2,
+    "conta": "39 - 14",
+    "resposta": 25,
+    "emoji": "🐦",
+    "enunciado": "Havia 39 pombos no telhado da escola e 14 voaram para a praça. Quantos ficaram no telhado?",
+    "fraseFinal": "Ficaram 25 pombos no telhado."
+  },
+  {
+    "id": 13,
+    "nivel": 2,
+    "conta": "25 + 23",
+    "resposta": 48,
+    "emoji": "🍬",
+    "enunciado": "Bia ganhou 25 balas de morango e 23 balas de uva na festa. Quantas balas ela ganhou ao todo?",
+    "fraseFinal": "Bia ganhou 48 balas ao todo."
+  },
+  {
+    "id": 14,
+    "nivel": 2,
+    "conta": "44 - 18",
+    "resposta": 26,
+    "emoji": "🍊",
+    "enunciado": "Na cesta havia 44 mexericas e mamãe usou 18 para fazer suco. Quantas sobraram na cesta?",
+    "fraseFinal": "Sobraram 26 mexericas na cesta."
+  },
+  {
+    "id": 15,
+    "nivel": 2,
+    "conta": "29 + 19",
+    "resposta": 48,
+    "emoji": "⭐",
+    "enunciado": "A professora colou 29 estrelas no mural de manhã e 19 à tarde. Quantas estrelas colou?",
+    "fraseFinal": "A professora colou 48 estrelas."
+  },
+  {
+    "id": 16,
+    "nivel": 3,
+    "conta": "56 + 38",
+    "resposta": 94,
+    "emoji": "📚",
+    "enunciado": "A biblioteca recebeu 56 livros de histórias e 38 livros de ciências. Quantos livros chegaram?",
+    "fraseFinal": "Chegaram 94 livros."
+  },
+  {
+    "id": 17,
+    "nivel": 3,
+    "conta": "91 - 46",
+    "resposta": 45,
+    "emoji": "🧱",
+    "enunciado": "Lucas tinha 91 blocos de montar e usou 46 para construir uma ponte. Quantos sobraram?",
+    "fraseFinal": "Sobraram 45 blocos de montar."
+  },
+  {
+    "id": 18,
+    "nivel": 3,
+    "conta": "64 + 29",
+    "resposta": 93,
+    "emoji": "🌽",
+    "enunciado": "O feirante vendeu 64 espigas de milho no sábado e 29 no domingo. Quantas vendeu ao todo?",
+    "fraseFinal": "O feirante vendeu 93 espigas ao todo."
+  },
+  {
+    "id": 19,
+    "nivel": 3,
+    "conta": "83 - 37",
+    "resposta": 46,
+    "emoji": "🍒",
+    "enunciado": "Havia 83 cerejas na tigela e as crianças comeram 37 depois do almoço. Quantas restaram?",
+    "fraseFinal": "Restaram 46 cerejas."
+  },
+  {
+    "id": 20,
+    "nivel": 3,
+    "conta": "48 + 47",
+    "resposta": 95,
+    "emoji": "🎟️",
+    "enunciado": "Para o circo, venderam 48 ingressos na bilheteria e 47 pela internet. Quantos foram vendidos?",
+    "fraseFinal": "Foram vendidos 95 ingressos."
+  },
+  {
+    "id": 21,
+    "nivel": 3,
+    "conta": "100 - 57",
+    "resposta": 43,
+    "emoji": "🧩",
+    "enunciado": "O álbum tem espaço para 100 adesivos e Clara já colou 57. Quantos adesivos ainda faltam?",
+    "fraseFinal": "Ainda faltam 43 adesivos."
+  },
+  {
+    "id": 22,
+    "nivel": 3,
+    "conta": "75 - 29",
+    "resposta": 46,
+    "emoji": "🖍️",
+    "enunciado": "Na caixa da turma havia 75 lápis de cor e 29 foram emprestados. Quantos ficaram na caixa?",
+    "fraseFinal": "Ficaram 46 lápis de cor na caixa."
+  },
+  {
+    "id": 23,
+    "nivel": 3,
+    "conta": "59 + 36",
+    "resposta": 95,
+    "emoji": "🌼",
+    "enunciado": "No parque foram plantadas 59 mudas de ipê e 36 mudas de palmeira. Quantas mudas são?",
+    "fraseFinal": "São 95 mudas plantadas."
+  },
+  {
+    "id": 24,
+    "nivel": 3,
+    "conta": "94 - 58",
+    "resposta": 36,
+    "emoji": "🥚",
+    "enunciado": "A padaria tinha 94 ovos e usou 58 para fazer bolos. Quantos ovos sobraram?",
+    "fraseFinal": "Sobraram 36 ovos."
+  },
+  {
+    "id": 25,
+    "nivel": 3,
+    "conta": "67 + 28",
+    "resposta": 95,
+    "emoji": "🐚",
+    "enunciado": "Beto coleciona conchas e tem 67 grandes e 28 pequenas. Quantas conchas ele tem ao todo?",
+    "fraseFinal": "Beto tem 95 conchas ao todo."
+  },
+  {
+    "id": 26,
+    "nivel": 3,
+    "conta": "86 - 49",
+    "resposta": 37,
+    "emoji": "📖",
+    "enunciado": "Um livro de aventuras tem 86 páginas e Téo já leu 49 páginas. Quantas páginas faltam ler?",
+    "fraseFinal": "Faltam ler 37 páginas."
+  },
+  {
+    "id": 27,
+    "nivel": 3,
+    "conta": "53 + 44",
+    "resposta": 97,
+    "emoji": "🚲",
+    "enunciado": "No bicicletário da escola há 53 bicicletas azuis e 44 vermelhas. Quantas bicicletas há?",
+    "fraseFinal": "Há 97 bicicletas no bicicletário."
+  },
+  {
+    "id": 28,
+    "nivel": 3,
+    "conta": "90 - 43",
+    "resposta": 47,
+    "emoji": "🍎",
+    "enunciado": "O pomar colheu 90 maçãs e mandou 43 para a merenda da escola. Quantas maçãs ficaram?",
+    "fraseFinal": "Ficaram 47 maçãs."
+  },
+  {
+    "id": 29,
+    "nivel": 3,
+    "conta": "68 + 27",
+    "resposta": 95,
+    "emoji": "🔵",
+    "enunciado": "Rui juntou 68 bolinhas de gude de vidro e 27 de plástico. Quantas bolinhas ele juntou?",
+    "fraseFinal": "Rui juntou 95 bolinhas de gude."
+  },
+  {
+    "id": 30,
+    "nivel": 3,
+    "conta": "82 - 38",
+    "resposta": 44,
+    "emoji": "🧁",
+    "enunciado": "Tia Nina fez 82 docinhos para a festa e 38 já foram servidos. Quantos ainda estão na bandeja?",
+    "fraseFinal": "Ainda estão 44 docinhos na bandeja."
+  },
+  {
+    "id": 31,
+    "nivel": 3,
+    "conta": "57 + 39",
+    "resposta": 96,
+    "emoji": "🐶",
+    "enunciado": "A campanha de adoção cuidou de 57 cães e 39 gatos neste mês. Quantos animais foram cuidados?",
+    "fraseFinal": "Foram cuidados 96 animais."
+  },
+  {
+    "id": 32,
+    "nivel": 3,
+    "conta": "100 - 64",
+    "resposta": 36,
+    "emoji": "📄",
+    "enunciado": "O bloco tinha 100 folhas de desenho e os alunos usaram 64 na aula. Quantas folhas restaram?",
+    "fraseFinal": "Restaram 36 folhas de desenho."
+  },
+  {
+    "id": 33,
+    "nivel": 3,
+    "conta": "74 - 28",
+    "resposta": 46,
+    "emoji": "🎈",
+    "enunciado": "Na festa havia 74 balões pendurados e 28 foram levados pelas crianças. Quantos ficaram?",
+    "fraseFinal": "Ficaram 46 balões pendurados."
+  },
+  {
+    "id": 34,
+    "nivel": 3,
+    "conta": "49 + 46",
+    "resposta": 95,
+    "emoji": "🌰",
+    "enunciado": "Os esquilos juntaram 49 castanhas na segunda e 46 na terça. Quantas castanhas juntaram?",
+    "fraseFinal": "Os esquilos juntaram 95 castanhas."
+  },
+  {
+    "id": 35,
+    "nivel": 3,
+    "conta": "95 - 59",
+    "resposta": 36,
+    "emoji": "🍌",
+    "enunciado": "Havia 95 bananas na banca e 59 foram vendidas pela manhã. Quantas bananas ainda restam?",
+    "fraseFinal": "Ainda restam 36 bananas."
+  },
+  {
+    "id": 36,
+    "nivel": 3,
+    "enunciado": "Lia tinha 42 figurinhas, ganhou 18 da prima e deu 15 repetidas ao irmão. Com quantas ficou?",
+    "opcoes": [
+      "45 figurinhas",
+      "55 figurinhas",
+      "60 figurinhas"
+    ],
+    "correta": 0,
+    "explicacao": "42 + 18 = 60 figurinhas. Tirando 15 figurinhas repetidas, Lia ficou com 45. Resposta: 45 figurinhas.",
+    "bncc": "EF02MA06",
+    "emoji": "🃏",
+    "tiposErradas": [
+      "dez_a_mais",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 37,
+    "nivel": 3,
+    "enunciado": "No ônibus escolar havia 38 alunos. Desceram 14 na primeira parada e subiram 9 na segunda. Quantos há agora?",
+    "opcoes": [
+      "24 alunos",
+      "33 alunos",
+      "38 alunos"
+    ],
+    "correta": 1,
+    "explicacao": "38 - 14 = 24 alunos. Somando os 9 que subiram depois, há 33 alunos no ônibus.",
+    "bncc": "EF02MA06",
+    "emoji": "🚌",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  },
+  {
+    "id": 38,
+    "nivel": 3,
+    "enunciado": "Caio tem 64 cartas e Pedro tem 48 cartas. Quantas cartas Caio tem a mais que Pedro?",
+    "opcoes": [
+      "16 cartas",
+      "24 cartas",
+      "26 cartas"
+    ],
+    "correta": 0,
+    "explicacao": "Para comparar, fazemos 64 - 48, que dá 16 cartas a mais.",
+    "bncc": "EF02MA06",
+    "emoji": "🃏",
+    "tiposErradas": [
+      "subtraiu_ao_contrario",
+      "dez_a_mais"
+    ]
+  },
+  {
+    "id": 39,
+    "nivel": 3,
+    "enunciado": "Vovô colheu 35 laranjas de manhã e 28 à tarde. Se usou 20 para suco, quantas laranjas sobraram?",
+    "opcoes": [
+      "43 laranjas",
+      "53 laranjas",
+      "63 laranjas"
+    ],
+    "correta": 0,
+    "explicacao": "35 + 28 = 63 laranjas colhidas. Tirando 20 usadas no suco, sobraram 43 laranjas.",
+    "bncc": "EF02MA06",
+    "emoji": "🍊",
+    "tiposErradas": [
+      "dez_a_mais",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 40,
+    "nivel": 3,
+    "enunciado": "Uma caixa guarda 90 tampinhas. Nina colocou 34 azuis e 29 verdes. Quantas faltam para encher?",
+    "opcoes": [
+      "27 tampinhas",
+      "37 tampinhas",
+      "63 tampinhas"
+    ],
+    "correta": 0,
+    "explicacao": "34 + 29 = 63 tampinhas na caixa. De 63 para 90 faltam 27 tampinhas.",
+    "bncc": "EF02MA06",
+    "emoji": "🔵",
+    "tiposErradas": [
+      "dez_a_mais",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 41,
+    "nivel": 3,
+    "enunciado": "Na estante de cima há 47 livros e na de baixo há 35 livros. Quantos livros faltam para chegar a 100?",
+    "opcoes": [
+      "18 livros",
+      "28 livros",
+      "82 livros"
+    ],
+    "correta": 0,
+    "explicacao": "47 + 35 = 82 livros nas prateleiras. De 82 para 100 faltam 18 livros.",
+    "bncc": "EF02MA06",
+    "emoji": "📚",
+    "tiposErradas": [
+      "dez_a_mais",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 42,
+    "nivel": 3,
+    "enunciado": "Bia tinha 80 contas para fazer um colar. Usou 26 vermelhas e 34 amarelas. Quantas contas sobraram?",
+    "opcoes": [
+      "20 contas",
+      "30 contas",
+      "60 contas"
+    ],
+    "correta": 0,
+    "explicacao": "26 + 34 = 60 contas usadas. Tirando 60 de 80, sobraram 20 contas.",
+    "bncc": "EF02MA06",
+    "emoji": "📿",
+    "tiposErradas": [
+      "dez_a_mais",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 43,
+    "nivel": 3,
+    "enunciado": "O time azul fez 52 pontos e o time verde fez 37 pontos. Quantos pontos o time verde precisa para empatar?",
+    "opcoes": [
+      "15 pontos",
+      "25 pontos",
+      "89 pontos"
+    ],
+    "correta": 0,
+    "explicacao": "De 37 para 52 faltam 15 pontos (52 - 37 = 15).",
+    "bncc": "EF02MA06",
+    "emoji": "🏆",
+    "tiposErradas": [
+      "subtraiu_ao_contrario",
+      "trocou_por_soma"
+    ]
+  },
+  {
+    "id": 44,
+    "nivel": 3,
+    "enunciado": "No aquário havia 65 peixes. Foram vendidos 28 pela manhã e chegaram 15 à tarde. Quantos peixes há?",
+    "opcoes": [
+      "37 peixes",
+      "52 peixes",
+      "58 peixes"
+    ],
+    "correta": 1,
+    "explicacao": "65 - 28 = 37 peixes. Somando os 15 que chegaram à tarde, há 52 peixes.",
+    "bncc": "EF02MA06",
+    "emoji": "🐟",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  },
+  {
+    "id": 45,
+    "nivel": 3,
+    "enunciado": "Davi leu 36 páginas na sexta e 29 no sábado. Se o livro tem 90 páginas, quantas faltam ler?",
+    "opcoes": [
+      "25 páginas",
+      "35 páginas",
+      "65 páginas"
+    ],
+    "correta": 0,
+    "explicacao": "36 + 29 = 65 páginas lidas. De 65 para 90 faltam 25 páginas.",
+    "bncc": "EF02MA06",
+    "emoji": "📖",
+    "tiposErradas": [
+      "dez_a_mais",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 46,
+    "nivel": 3,
+    "enunciado": "Tia Clara assou 45 biscoitos de chocolate e 35 de baunilha. As crianças comeram 32. Quantos restaram?",
+    "opcoes": [
+      "48 biscoitos",
+      "58 biscoitos",
+      "80 biscoitos"
+    ],
+    "correta": 0,
+    "explicacao": "45 + 35 = 80 biscoitos assados. Tirando 32 comidos, restaram 48 biscoitos.",
+    "bncc": "EF02MA06",
+    "emoji": "🍪",
+    "tiposErradas": [
+      "dez_a_mais",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 47,
+    "nivel": 3,
+    "enunciado": "Na horta nasceram 73 pés de alface e 56 pés de couve. Quantos pés de alface há a mais que de couve?",
+    "opcoes": [
+      "17 pés",
+      "23 pés",
+      "27 pés"
+    ],
+    "correta": 0,
+    "explicacao": "Fazendo 73 - 56, descobrimos que há 17 pés de alface a mais.",
+    "bncc": "EF02MA06",
+    "emoji": "🥬",
+    "tiposErradas": [
+      "subtraiu_ao_contrario",
+      "dez_a_mais"
+    ]
+  },
+  {
+    "id": 48,
+    "nivel": 3,
+    "enunciado": "Lucas juntou 28 tampinhas na segunda, 32 na terça e deu 19 para o colega. Com quantas ficou?",
+    "opcoes": [
+      "41 tampinhas",
+      "51 tampinhas",
+      "60 tampinhas"
+    ],
+    "correta": 0,
+    "explicacao": "28 + 32 = 60 tampinhas. Dando 19 ao colega, Lucas ficou com 41 tampinhas.",
+    "bncc": "EF02MA06",
+    "emoji": "🔴",
+    "tiposErradas": [
+      "dez_a_mais",
+      "trocou_ideia"
+    ]
+  },
+  {
+    "id": 49,
+    "nivel": 3,
+    "enunciado": "Um pacote tinha 100 balões. Estouraram 18 na decoração e 27 na brincadeira. Quantos balões sobraram?",
+    "opcoes": [
+      "45 balões",
+      "55 balões",
+      "73 balões"
+    ],
+    "correta": 1,
+    "explicacao": "Ao todo estouraram 18 + 27 = 45 balões. Tirando 45 de 100, sobraram 55 balões.",
+    "bncc": "EF02MA06",
+    "emoji": "🎈",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ]
+  },
+  {
+    "id": 50,
+    "nivel": 3,
+    "enunciado": "Sofia tem 44 adesivos e quer ter 80. Ela ganhou um pacote com 19. Quantos adesivos ainda faltam?",
+    "opcoes": [
+      "17 adesivos",
+      "27 adesivos",
+      "63 adesivos"
+    ],
+    "correta": 0,
+    "explicacao": "44 + 19 = 63 adesivos que ela já tem. De 63 para 80 faltam 17 adesivos.",
+    "bncc": "EF02MA06",
+    "emoji": "⭐",
+    "tiposErradas": [
+      "dez_a_mais",
+      "trocou_ideia"
+    ]
+  }
+]

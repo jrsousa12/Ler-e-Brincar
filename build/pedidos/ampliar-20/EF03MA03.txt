@@ -1,0 +1,51 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-20/EF03MA03.json por build/importar-mat.js (50 itens)
+7 x 8 | 🐝 | Num apiário há 7 colmeias com 8 abelhas rainhas jovens em cada uma. Quantas são ao todo? | São 56 abelhas rainhas jovens ao todo.
+6 x 9 | 🍓 | Mamãe preparou 6 espetinhos com 9 uvas verdes em cada um. Quantas uvas ela usou? | Mamãe usou 54 uvas verdes.
+8 x 4 | 🦋 | No álbum de ciências há 8 páginas com 4 borboletas coladas em cada página. Quantas são? | São 32 borboletas coladas.
+9 x 7 | 🍪 | A padaria arrumou 9 bandejas com 7 pães de queijo em cada bandeja. Quantos pães há? | Há 63 pães de queijo.
+4 x 7 | 🖍️ | Lia separou 4 potes com 7 canetinhas coloridas em cada pote. Quantas canetinhas são? | São 28 canetinhas coloridas.
+8 x 9 | 🧱 | Davi montou 8 castelos usando 9 blocos de madeira em cada castelo. Quantos blocos usou? | Davi usou 72 blocos de madeira.
+5 x 9 | 🌼 | No jardim da avó há 5 canteiros com 9 rosas vermelhas em cada canteiro. Quantas rosas há? | Há 45 rosas vermelhas.
+6 x 7 | 🐠 | Na loja há 6 aquários com 7 peixinhos dourados em cada aquário. Quantos peixes são? | São 42 peixinhos dourados.
+3 x 8 | 🧁 | Tia Bia decorou 3 caixas com 8 cupcakes de morango em cada caixa. Quantos cupcakes são? | São 24 cupcakes de morango.
+7 x 9 | 📚 | Na biblioteca há 7 estantes baixas com 9 gibis em cada estante. Quantos gibis há? | Há 63 gibis nas estantes.
+9 x 8 | 🍊 | O feirante encheu 9 sacolas com 8 mexericas em cada sacola. Quantas mexericas são? | São 72 mexericas ao todo.
+4 x 8 | 🎈 | Para o aniversário, papai amarrou 4 cachos com 8 balões em cada cacho. Quantos balões há? | Há 32 balões amarrados.
+6 x 8 | 🚗 | Caio guardou 6 caixas com 8 carrinhos de metal em cada caixa. Quantos carrinhos ele tem? | Caio tem 48 carrinhos de metal.
+8 x 6 | 🖍️ | A escola comprou 8 caixas com 6 pincéis largos em cada caixa. Quantos pincéis chegaram? | Chegaram 48 pincéis largos.
+9 x 6 | 🍬 | Nina preparou 9 saquinhos de festa com 6 pirulitos em cada saquinho. Quantos pirulitos são? | São 54 pirulitos ao todo.
+7 x 4 | 🐢 | No lago do parque há 7 pedras com 4 tartarugas em cada pedra. Quantas tartarugas há? | Há 28 tartarugas nas pedras.
+12 x 4 | 🥚 | A granja entregou 4 caixas com 12 ovos brancos em cada caixa. Quantos ovos foram entregues? | Foram entregues 48 ovos brancos.
+15 x 3 | ⚽ | Num campeonato, 3 times inscreveram 15 jogadores cada um. Quantos jogadores participam? | Participam 45 jogadores.
+14 x 2 | 🚲 | Na bicicletaria há 14 bicicletas estacionadas, cada uma com 2 rodas. Quantas rodas há? | Há 28 rodas ao todo.
+11 x 7 | 🏅 | Em uma gincana, 7 equipes ganharam 11 pontos cada uma. Quantos pontos somaram juntas? | Somaram 77 pontos juntas.
+12 x 5 | ⏰ | Uma hora tem 60 minutos. Quantos minutos têm 12 blocos de 5 minutos cada? | 12 blocos de 5 minutos têm 60 minutos.
+25 x 2 | 📖 | Pedro leu 25 páginas ontem e 25 páginas hoje. Quantas páginas ele leu nos 2 dias? | Pedro leu 50 páginas nos 2 dias.
+? Qual multiplicação tem o mesmo resultado de 6 x 4? | *8 x 3 | 7 x 3 | 9 x 3 | 6 x 4 é igual a 24, e 8 x 3 também é igual a 24. | bncc=EF03MA03 | emoji=🔢 | nivel=2
+? Quanto é 7 x 6? | 36 | *42 | 49 | Somando 6 sete vezes (6 + 6 + 6 + 6 + 6 + 6 + 6), chegamos a 42. | bncc=EF03MA03 | emoji=🔢 | nivel=2
+? Qual conta dá 56? | *7 x 8 | 6 x 9 | 8 x 8 | Na tabuada, 7 vezes 8 é igual a 56. Resposta: 7 x 8. | bncc=EF03MA03 | emoji=🔢 | nivel=2
+15 x 6 | 📦 | A papelaria recebeu 6 caixas com 15 cadernos de desenho em cada caixa. Quantos cadernos são? | São 90 cadernos de desenho.
+24 x 4 | 🥤 | Para a festa, papai comprou 4 fardos com 24 garrafas de água em cada um. Quantas garrafas há? | Há 96 garrafas de água.
+35 x 4 | 🧱 | Beto empilhou 4 caixas com 35 peças de montar em cada caixa. Quantas peças ele empilhou? | Beto empilhou 140 peças.
+45 x 4 | ⏱️ | Cada partida de futebol dura 45 minutos. Quantos minutos duram 4 tempos inteiros? | 4 tempos inteiros duram 180 minutos.
+60 x 5 | 🚌 | A escola contratou 5 ônibus com 60 lugares em cada ônibus. Quantos lugares há no total? | Há 300 lugares no total.
+75 x 4 | 📚 | Cada caixa da doação guarda 75 livros infantis. Quantos livros há em 4 caixas iguais? | Há 300 livros infantis.
+120 x 3 | 🎟️ | O cinema vendeu 120 ingressos por sessão em 3 sessões seguidas. Quantos ingressos vendeu? | O cinema vendeu 360 ingressos.
+150 x 4 | 📄 | A secretaria usou 4 pacotes com 150 folhas coloridas em cada um. Quantas folhas usou? | A secretaria usou 600 folhas coloridas.
+250 x 4 | 🧃 | Cada caixinha tem 250 mililitros de suco. Quantos mililitros há em 4 caixinhas iguais? | Há 1000 mililitros de suco.
+180 + 240 | 🌻 | No viveiro havia 180 mudas de girassol e chegaram mais 240 mudas. Quantas mudas há agora? | Há 420 mudas de girassol agora.
+370 + 280 | 🧱 | O pedreiro assentou 370 tijolos pela manhã e 280 à tarde. Quantos tijolos assentou no dia? | O pedreiro assentou 650 tijolos no dia.
+490 + 360 | 🌽 | Na colheita, o sítio juntou 490 espigas de milho no sábado e 360 no domingo. Quantas foram? | Foram 850 espigas de milho.
+? A professora levou 6 caixas com 8 lápis cada e ainda tinha 12 lápis soltos. Quantos lápis são? | 54 lápis | *60 lápis | 68 lápis | 6 x 8 = 48 lápis nas caixas. Somando os 12 lápis soltos, temos 60 lápis. | bncc=EF03MA03 | emoji=✏️ | nivel=3
+? Beto colou 7 fileiras com 9 figurinhas e deu 8 repetidas ao amigo. Com quantas ficou? | *55 figurinhas | 63 figurinhas | 71 figurinhas | 7 x 9 = 63 figurinhas. Tirando 8 figurinhas repetidas, sobraram 55. Resposta: 55 figurinhas. | bncc=EF03MA03 | emoji=🃏 | nivel=3
+? Vovó assou 8 formas com 6 pãezinhos cada. Para chegar a 60 pãezinhos, quantos ainda faltam? | 8 pãezinhos | *12 pãezinhos | 18 pãezinhos | 8 x 6 = 48 pãezinhos assados. De 48 para 60 faltam 12 pãezinhos. | bncc=EF03MA03 | emoji=🥖 | nivel=3
+? Na sala há 5 fileiras com 7 carteiras e mais 4 carteiras perto da porta. Quantas carteiras há? | 35 carteiras | *39 carteiras | 42 carteiras | 5 x 7 = 35 carteiras nas fileiras. Somando 4 perto da porta, há 39 carteiras. | bncc=EF03MA03 | emoji=🪑 | nivel=3
+? Qual conta tem o MAIOR resultado: 8 x 9, 7 x 10 ou 9 x 9? | 8 x 9 | 7 x 10 | *9 x 9 | 8 x 9 = 72, 7 x 10 = 70 e 9 x 9 = 81. O maior resultado é 9 x 9. | bncc=EF03MA03 | emoji=🔢 | nivel=3
+? Lia comprou 4 pacotes com 9 balas e 3 pacotes com 8 balas. Quantas balas ela comprou? | 52 balas | *60 balas | 64 balas | 4 x 9 = 36 balas e 3 x 8 = 24 balas. Somando 36 + 24, ela comprou 60 balas. | bncc=EF03MA03 | emoji=🍬 | nivel=3
+? Para completar um álbum de 100 cromos, Rafa já colou 9 pacotes com 8 cromos cada. Quantos faltam? | 18 cromos | *28 cromos | 34 cromos | 9 x 8 = 72 cromos colados. De 72 para 100 faltam 28 cromos. | bncc=EF03MA03 | emoji=📒 | nivel=3
+? Um jardineiro plantou 6 canteiros com 8 mudas e 5 canteiros com 6 mudas. Quantas mudas plantou? | 72 mudas | *78 mudas | 88 mudas | 6 x 8 = 48 mudas e 5 x 6 = 30 mudas. Juntando 48 + 30, ele plantou 78 mudas. | bncc=EF03MA03 | emoji=🌱 | nivel=3
+? Quanto falta para 7 x 8 chegar a 100? | 34 | *44 | 48 | 7 x 8 é 56. De 56 para 100 faltam 44. | bncc=EF03MA03 | emoji=🔢 | nivel=3
+? Na biblioteca há 9 prateleiras com 9 livros cada. Se 11 livros foram emprestados, quantos ficaram? | *70 livros | 81 livros | 92 livros | 9 x 9 = 81 livros. Tirando 11 livros emprestados, ficaram 70 livros. | bncc=EF03MA03 | emoji=📚 | nivel=3
+? Cada caixa guarda 50 blocos. Quantas caixas são necessárias para guardar 450 blocos? | 8 caixas | *9 caixas | 12 caixas | 9 vezes 50 é igual a 450 blocos. Resposta: 9 caixas. | bncc=EF03MA03 | emoji=📦 | nivel=3
+? Tio Leo caminhou 250 metros de manhã e o dobro disso à tarde. Quantos metros caminhou ao todo? | 500 metros | *750 metros | 900 metros | O dobro de 250 é 500 metros. Somando 250 + 500, ele caminhou 750 metros. | bncc=EF03MA03 | emoji=👟 | nivel=3
+? Qual par de contas tem a soma dos resultados igual a 100? | *6 x 8 e 4 x 13 | 7 x 7 e 6 x 8 | 8 x 8 e 5 x 6 | 6 x 8 = 48 e 4 x 13 = 52. Somando 48 + 52, obtemos 100. Resposta: 6 x 8 e 4 x 13. | bncc=EF03MA03 | emoji=🎯 | nivel=3

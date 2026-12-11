@@ -1,0 +1,852 @@
+[
+  {
+    "id": 1,
+    "textoBase": "No domingo de manhã, Pedro e seu tio foram pescar no rio perto do sítio. Eles levaram varas de bambu, iscas e um balde azul. Antes do almoço, voltaram trazendo três peixes prateados.",
+    "enunciado": "Quando e onde Pedro foi pescar com o tio?",
+    "opcoes": [
+      "No sábado à tarde, no lago da praça.",
+      "No domingo cedo, no rio perto do sítio.",
+      "No domingo, no rio perto da praia."
+    ],
+    "correta": 1,
+    "explicacao": "O texto informa logo na primeira frase que foi no domingo de manhã, no rio perto do sítio.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 2,
+    "textoBase": "Sofia guardou seus lápis de cor dentro de um estojo listrado e colocou na mochila. Na sexta-feira, a turma teve aula de arte no pátio da escola. Sofia desenhou uma árvore cheia de passarinhos.",
+    "enunciado": "Onde Sofia guardou os lápis e o que ela desenhou?",
+    "opcoes": [
+      "Numa caixa azul; desenhou uma casa.",
+      "Na mochila; desenhou passarinhos.",
+      "Num estojo listrado; desenhou uma árvore."
+    ],
+    "correta": 2,
+    "explicacao": "O texto diz que ela guardou os lápis num estojo listrado e desenhou uma árvore com passarinhos.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "textoBase": "Tia Nina preparou um bolo de cenoura com cobertura de chocolate na cozinha. Depois que esfriou, ela cortou em pedaços e colocou numa travessa branca. As crianças comeram no lanche da tarde.",
+    "enunciado": "Quem fez o bolo e onde ele foi colocado?",
+    "opcoes": [
+      "Mamãe, num prato azul da cozinha.",
+      "Tia Nina, num prato azul.",
+      "Tia Nina, numa travessa branca."
+    ],
+    "correta": 2,
+    "explicacao": "O texto diz que Tia Nina preparou o bolo e colocou os pedaços numa travessa branca.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 4,
+    "textoBase": "Na quarta-feira, o cachorro Bob escapou pelo portão aberto e correu até a praça. Ele ficou farejando perto do banco de madeira. O vizinho Seu Carlos reconheceu Bob e o trouxe de volta.",
+    "enunciado": "Quem trouxe o cachorro de volta e onde ele estava?",
+    "opcoes": [
+      "Pedro; dentro da padaria da esquina.",
+      "Seu Carlos; perto do banco na praça.",
+      "Seu Carlos; perto do portão aberto."
+    ],
+    "correta": 1,
+    "explicacao": "O texto conta que Bob estava perto do banco de madeira na praça e Seu Carlos o trouxe de volta.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 5,
+    "textoBase": "Durante o feriado, Caio e seu pai montaram uma barraca verde no quintal de casa. À noite, eles usaram uma lanterna amarela para ler histórias de aventura. Dormiram dentro da barraca até amanhecer.",
+    "enunciado": "Onde a barraca foi montada e o que usaram para ler?",
+    "opcoes": [
+      "No quintal de casa; uma lanterna amarela.",
+      "No parque da cidade; uma vela branca.",
+      "No quintal de casa; uma vela branca."
+    ],
+    "correta": 0,
+    "explicacao": "O texto informa que a barraca foi montada no quintal e usaram uma lanterna amarela.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "textoBase": "Na segunda-feira pela manhã, a professora Lúcia levou a turma até a horta da escola. Cada aluno plantou duas sementes de girassol em copinhos recicláveis. Depois, deixaram os copinhos perto do muro.",
+    "enunciado": "Quem levou a turma à horta e o que eles plantaram?",
+    "opcoes": [
+      "O diretor; mudas de alface verde.",
+      "A professora Lúcia; sementes de girassol.",
+      "A professora Lúcia; mudas de alface."
+    ],
+    "correta": 1,
+    "explicacao": "O texto diz que a professora Lúcia levou a turma e cada aluno plantou sementes de girassol.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 7,
+    "textoBase": "Ontem à tarde, Mariana encontrou um gatinho cinza escondido atrás dos vasos da varanda. Ela deu leite morno em um pires azul e colocou uma almofada macia para ele. O gatinho dormiu logo depois.",
+    "enunciado": "Onde o gatinho estava escondido e o que ele bebeu?",
+    "opcoes": [
+      "Debaixo da mesa da sala; água gelada.",
+      "Atrás dos vasos da varanda; água gelada.",
+      "Atrás dos vasos da varanda; leite morno."
+    ],
+    "correta": 2,
+    "explicacao": "O gatinho estava atrás dos vasos da varanda e bebeu leite morno num pires azul.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "textoBase": "No sábado, Vovô Antônio foi à feira do bairro bem cedo. Ele comprou uma melancia grande, dois cachos de banana e um vidro de mel. Guardou tudo dentro de uma sacola reforçada.",
+    "enunciado": "Quando Vovô Antônio foi à feira e o que ele comprou?",
+    "opcoes": [
+      "No sábado cedo; melancia, banana e mel.",
+      "No domingo à tarde; laranja, maçã e pão.",
+      "No sábado cedo; apenas melancia e pão."
+    ],
+    "correta": 0,
+    "explicacao": "O texto diz que ele foi no sábado cedo e comprou melancia, bananas e mel.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 9,
+    "textoBase": "Na aula de educação física, o professor Bruno dividiu os alunos em duas equipes na quadra. A equipe azul jogou contra a equipe amarela usando uma bola de borracha. O jogo terminou empatado.",
+    "enunciado": "Onde aconteceu o jogo e quais eram as equipes?",
+    "opcoes": [
+      "Na quadra; equipe azul e equipe amarela.",
+      "No pátio; equipe verde e equipe branca.",
+      "Na quadra; equipe azul e equipe verde."
+    ],
+    "correta": 0,
+    "explicacao": "O texto afirma que o jogo foi na quadra entre a equipe azul e a equipe amarela.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 10,
+    "textoBase": "Bia ganhou um álbum de figurinhas de animais no dia do seu aniversário. Na terça-feira à noite, ela sentou no sofá da sala com o irmão Davi para colar os cromos. Juntos, completaram três páginas.",
+    "enunciado": "Com quem Bia colou as figurinhas e onde eles sentaram?",
+    "opcoes": [
+      "Com a prima Ana, na mesa da cozinha.",
+      "Com o irmão Davi, na mesa da cozinha.",
+      "Com o irmão Davi, no sofá da sala."
+    ],
+    "correta": 2,
+    "explicacao": "O texto informa que ela sentou no sofá da sala com o irmão Davi.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 11,
+    "textoBase": "Logo após o almoço, Lucas pegou sua bicicleta vermelha e colocou o capacete. Ele pedalou pela ciclovia do parque até encontrar o amigo Henrique perto do lago. Os dois voltaram antes de escurecer.",
+    "enunciado": "Qual era a cor da bicicleta e onde Lucas encontrou o amigo?",
+    "opcoes": [
+      "Vermelha; perto do lago do parque.",
+      "Azul; na porta da escola do bairro.",
+      "Vermelha; na entrada da escola."
+    ],
+    "correta": 0,
+    "explicacao": "Lucas tinha uma bicicleta vermelha e encontrou Henrique perto do lago.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 12,
+    "textoBase": "Dona Helena guardou os enfeites de festa dentro de uma caixa de papelão no armário. No domingo seguinte, ela tirou balões coloridos e fitas para decorar a varanda. A festa começou às quatro horas.",
+    "enunciado": "Onde os enfeites estavam guardados e que horas começou a festa?",
+    "opcoes": [
+      "Numa sacola no quarto; às duas horas.",
+      "Numa caixa no armário; às quatro horas.",
+      "Numa caixa no armário; às duas horas."
+    ],
+    "correta": 1,
+    "explicacao": "Os enfeites estavam numa caixa de papelão no armário e a festa começou às quatro horas.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "textoBase": "Na sexta-feira, a família de Gabriel visitou o aquário municipal pela manhã. Todos admiraram os tubarões e as tartarugas marinhas nos tanques iluminados. Na saída, Gabriel ganhou um chaveiro de golfinho.",
+    "enunciado": "Quando foi a visita e o que Gabriel ganhou na saída?",
+    "opcoes": [
+      "Na sexta-feira; um chaveiro de golfinho.",
+      "No domingo; um livro de tubarões.",
+      "Na sexta-feira; um livro de tubarões."
+    ],
+    "correta": 0,
+    "explicacao": "A visita foi na sexta-feira pela manhã e ele ganhou um chaveiro de golfinho.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 14,
+    "textoBase": "Vovó Marta sentou na cadeira de balanço da varanda com seus óculos de leitura. Ela abriu um livro de receitas antigas para procurar como fazer pão de milho. O gato Mingau dormia aos seus pés.",
+    "enunciado": "Onde Vovó Marta sentou e o que ela procurava no livro?",
+    "opcoes": [
+      "No sofá da sala; receita de bolo de fubá.",
+      "Na cadeira de balanço; uma história.",
+      "Na cadeira de balanço; receita de pão."
+    ],
+    "correta": 2,
+    "explicacao": "Ela sentou na cadeira de balanço da varanda e procurou a receita de pão de milho.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 15,
+    "textoBase": "No recreio de quinta-feira, Laura dividiu seu pacote de biscoitos integrais com a amiga Camila. As duas sentaram no banco debaixo da mangueira do pátio. Depois, beberam água no bebedouro.",
+    "enunciado": "O que Laura dividiu e onde as duas amigas sentaram?",
+    "opcoes": [
+      "Um sanduíche; na escada da biblioteca.",
+      "Biscoitos; na mesa do refeitório.",
+      "Biscoitos; no banco sob a mangueira."
+    ],
+    "correta": 2,
+    "explicacao": "Laura dividiu biscoitos integrais e elas sentaram no banco debaixo da mangueira.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 16,
+    "textoBase": "Na segunda-feira, Tiago levou seu caderno de desenhos para a escola. Durante o recreio, ele deixou o caderno em cima do banco perto da cantina. À tarde, o inspetor Seu José encontrou o caderno e guardou na secretaria. Tiago recuperou o material na terça-feira pela manhã.",
+    "enunciado": "Quem encontrou o caderno e quando Tiago o recuperou?",
+    "opcoes": [
+      "Seu José; na terça-feira pela manhã.",
+      "Tiago; na segunda-feira à tarde.",
+      "Seu José; na segunda-feira à tarde."
+    ],
+    "correta": 0,
+    "explicacao": "O inspetor Seu José encontrou o caderno à tarde e Tiago o pegou de volta na terça-feira de manhã.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 17,
+    "textoBase": "No início das férias, Clara viajou de ônibus com a mãe para o sítio dos avós em Minas Gerais. No primeiro dia, elas colheram jabuticabas no pomar. Na quarta-feira, Clara andou a cavalo com o avô perto do riacho. Voltaram para casa no domingo à noite.",
+    "enunciado": "Como Clara viajou e o que ela fez na quarta-feira?",
+    "opcoes": [
+      "De ônibus; andou a cavalo com o avô.",
+      "De carro; colheu jabuticabas no pomar.",
+      "De ônibus; colheu jabuticabas no pomar."
+    ],
+    "correta": 0,
+    "explicacao": "Elas viajaram de ônibus e na quarta-feira Clara andou a cavalo com o avô.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 18,
+    "textoBase": "Para a feira de ciências, Bruno, Sofia e Lucas montaram uma maquete do sistema solar. Bruno pintou os planetas de isopor, Sofia colou as estrelas no fundo preto e Lucas escreveu as etiquetas com os nomes. O trabalho ficou exposto na biblioteca durante toda a semana.",
+    "enunciado": "O que Sofia fez na maquete e onde o trabalho ficou exposto?",
+    "opcoes": [
+      "Pintou os planetas; no pátio.",
+      "Colou as estrelas; no pátio da escola.",
+      "Colou as estrelas; na biblioteca."
+    ],
+    "correta": 2,
+    "explicacao": "Sofia colou as estrelas no fundo preto e a maquete ficou exposta na biblioteca.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 19,
+    "textoBase": "Toda sexta-feira à tarde, Dona Rosa prepara pães caseiros para vender na feira de sábado. Ela usa farinha especial, fermento e assa tudo no forno a lenha do quintal. Na manhã de sábado, seu filho Carlos ajuda a levar as cestas até a praça central.",
+    "enunciado": "Onde os pães são assados e quem ajuda a levá-los à praça?",
+    "opcoes": [
+      "No forno a lenha; o filho Carlos.",
+      "Na cozinha da padaria; o vizinho Jorge.",
+      "No forno a lenha; Dona Marta."
+    ],
+    "correta": 0,
+    "explicacao": "Os pães são assados no forno a lenha do quintal e seu filho Carlos ajuda a levar até a praça.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 20,
+    "textoBase": "No domingo de Páscoa, a tia Helena escondeu seis ovinhos de chocolate pelo jardim da casa. Pedro achou dois ovinhos atrás da roseira e um dentro do regador verde. Sua irmã Bia encontrou os outros três perto do banco de pedra.",
+    "enunciado": "Onde Pedro encontrou os três ovinhos dele?",
+    "opcoes": [
+      "Perto do banco de pedra e na roseira.",
+      "Atrás da roseira e no regador verde.",
+      "Dentro do regador verde e na varanda."
+    ],
+    "correta": 1,
+    "explicacao": "Pedro achou dois atrás da roseira e um dentro do regador verde; os do banco foram achados por Bia.",
+    "tiposErradas": [
+      "parcial",
+      "troca"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 21,
+    "textoBase": "A turma do 3º ano arrecadou livros usados durante o mês de outubro. As meninas juntaram oitenta livros de histórias e os meninos trouxeram sessenta gibis. No dia cinco de novembro, a professora entregou todas as caixas para a biblioteca comunitária do bairro.",
+    "enunciado": "O que os meninos trouxeram e quando foi feita a entrega?",
+    "opcoes": [
+      "Sessenta gibis; no dia cinco de novembro.",
+      "Oitenta livros; no mês de outubro.",
+      "Sessenta gibis; no mês de outubro."
+    ],
+    "correta": 0,
+    "explicacao": "Os meninos trouxeram sessenta gibis e a entrega ocorreu no dia cinco de novembro.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 22,
+    "textoBase": "Ontem à noite, faltou energia elétrica na rua de Mateus por causa do vento forte. O pai acendeu duas velas grandes e colocou dentro de copos de vidro na mesa da sala. Enquanto esperavam a luz voltar, eles brincaram de sombras na parede.",
+    "enunciado": "Onde as velas foram colocadas e o que eles fizeram no escuro?",
+    "opcoes": [
+      "Em copos na mesa; brincaram de sombras.",
+      "Em cima da geladeira; leram livros.",
+      "Em copos na mesa; leram livros."
+    ],
+    "correta": 0,
+    "explicacao": "As velas ficaram dentro de copos na mesa da sala e eles brincaram de sombras na parede.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 23,
+    "textoBase": "Na quarta-feira, a dentista Doutora Paula visitou a escola para conversar com as crianças. Ela mostrou uma escova gigante e ensinou como limpar bem todos os dentes após as refeições. No final, entregou um kit com pasta e fio dental para cada aluno.",
+    "enunciado": "Quem visitou a escola e o que cada aluno recebeu no final?",
+    "opcoes": [
+      "A enfermeira; uma escova gigante.",
+      "Doutora Paula; uma escova gigante.",
+      "Doutora Paula; kit com pasta e fio."
+    ],
+    "correta": 2,
+    "explicacao": "A dentista Doutora Paula visitou a escola e entregou um kit com pasta e fio dental.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 24,
+    "textoBase": "No sábado pela manhã, Papai levou Lucas e Igor ao parque ecológico. Primeiro eles caminharam pela trilha das borboletas até o mirante de madeira. Depois do lanche, alugaram um pedalinho azul para passear no lago grande.",
+    "enunciado": "O que eles fizeram depois do lanche no parque?",
+    "opcoes": [
+      "Caminharam pela trilha das borboletas.",
+      "Passearam no lago num pedalinho azul.",
+      "Foram embora para casa imediatamente."
+    ],
+    "correta": 1,
+    "explicacao": "Depois do lanche, alugaram um pedalinho azul para passear no lago grande.",
+    "tiposErradas": [
+      "trecho",
+      "contrario"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 25,
+    "textoBase": "A gatinha Mimi teve quatro filhotes dentro de uma caixa forrada com panos macios na lavanderia. Dois filhotes eram brancos com manchas pretas e os outros dois eram totalmente amarelos. Quando completaram dois meses, a prima Júlia adotou um dos filhotes amarelos.",
+    "enunciado": "Onde os filhotes nasceram e qual filhote Júlia adotou?",
+    "opcoes": [
+      "Na lavanderia; um filhote amarelo.",
+      "Na cozinha; um filhote branco e preto.",
+      "No quarto; dois filhotes amarelos."
+    ],
+    "correta": 0,
+    "explicacao": "Os filhotes nasceram na lavanderia e Júlia adotou um dos filhotes amarelos.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 26,
+    "textoBase": "Na biblioteca da cidade, os livros de aventuras ficam nas estantes verdes perto da janela. Os livros de animais ficam nas prateleiras azuis ao lado da mesa de leitura. Na sexta-feira, Davi pegou um livro sobre baleias e sentou para ler.",
+    "enunciado": "Em quais prateleiras Davi encontrou o livro sobre baleias?",
+    "opcoes": [
+      "Nas estantes verdes perto da janela.",
+      "Nas prateleiras azuis ao lado da mesa.",
+      "No balcão da entrada da biblioteca."
+    ],
+    "correta": 1,
+    "explicacao": "Baleias são animais, e os livros de animais ficam nas prateleiras azuis ao lado da mesa.",
+    "tiposErradas": [
+      "troca",
+      "inventado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "textoBase": "Durante o passeio ao museu de ciências, a turma do 3º ano viu o esqueleto gigante de um dinossauro no salão principal. Em seguida, entraram em uma sala redonda com teto escuro para assistir a um vídeo sobre os planetas. Todos adoraram a sessão.",
+    "enunciado": "Onde estava o esqueleto e o que viram na sala redonda?",
+    "opcoes": [
+      "Na sala redonda; foguetes de verdade.",
+      "No salão principal; vídeo de planetas.",
+      "No salão principal; fotos de estrelas."
+    ],
+    "correta": 1,
+    "explicacao": "O esqueleto ficava no salão principal e na sala redonda assistiram a um vídeo sobre os planetas.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "textoBase": "Tio Pedro colheu laranjas no sítio na manhã de domingo. Ele separou trinta laranjas doces em um saco de rede para dar à vizinha Dona Marta. As outras cinquenta laranjas ele levou para fazer suco no almoço da família.",
+    "enunciado": "Quantas laranjas Tio Pedro deu à vizinha e como estavam guardadas?",
+    "opcoes": [
+      "Cinquenta laranjas numa caixa de madeira.",
+      "Trinta laranjas numa cesta de palha.",
+      "Trinta laranjas num saco de rede."
+    ],
+    "correta": 2,
+    "explicacao": "O texto informa que ele separou trinta laranjas num saco de rede para Dona Marta.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "textoBase": "Na quinta-feira, a professora Ana pediu que os alunos trouxessem objetos antigos para uma exposição na sala. Camila levou um telefone de disco preto do seu avô, e Pedro trouxe uma moeda de mil novecentos e oitenta. A exposição aconteceu na sexta-feira.",
+    "enunciado": "O que Camila levou e de quem era o objeto?",
+    "opcoes": [
+      "Um telefone de disco, do seu avô.",
+      "Uma moeda antiga, do seu pai.",
+      "Um telefone de disco, do seu pai."
+    ],
+    "correta": 0,
+    "explicacao": "Camila levou um telefone de disco preto que pertencia ao seu avô.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "textoBase": "No campeonato de xadrez da escola, participaram dezesseis alunos do 3º e do 4º ano. As partidas aconteceram no refeitório depois das aulas. Na final, disputada na sexta-feira, Helena venceu o jogo e ganhou uma medalha de prata.",
+    "enunciado": "Onde aconteceram as partidas e quem venceu a final?",
+    "opcoes": [
+      "No refeitório; Helena venceu a final.",
+      "Na biblioteca; Pedro venceu a final.",
+      "No refeitório; todos ganharam ouro."
+    ],
+    "correta": 0,
+    "explicacao": "As partidas ocorreram no refeitório e Helena venceu a final na sexta-feira.",
+    "tiposErradas": [
+      "troca",
+      "exagero"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "textoBase": "Mamãe comprou um aquário retangular no sábado. No domingo, ela lavou as pedrinhas coloridas, colocou plantas artificiais e encheu com água tratada. Só na terça-feira ela trouxe dois peixinhos laranjas da loja para morar no aquário.",
+    "enunciado": "Quando os peixinhos foram colocados no aquário e qual era a cor deles?",
+    "opcoes": [
+      "No sábado; eram peixinhos dourados.",
+      "Na terça-feira; eram peixinhos laranjas.",
+      "Na terça-feira; eram peixinhos azuis."
+    ],
+    "correta": 1,
+    "explicacao": "Ela trouxe dois peixinhos laranjas da loja na terça-feira.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "textoBase": "Na festa de encerramento do ano, cada turma apresentou uma dança no pátio coberto. O 2º ano dançou ciranda com fitas coloridas, e o 3º ano apresentou uma dança folclórica com chapéus de palha. No final, todos lancharam salgados e suco de uva.",
+    "enunciado": "O que o 3º ano apresentou e o que todos beberam no final?",
+    "opcoes": [
+      "Uma ciranda com fitas; refrigerante.",
+      "Uma dança folclórica; refrigerante.",
+      "Uma dança folclórica; suco de uva."
+    ],
+    "correta": 2,
+    "explicacao": "O 3º ano apresentou uma dança folclórica e todos beberam suco de uva.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 33,
+    "textoBase": "Vovô guardou suas ferramentas velhas em um baú de madeira na garagem. No sábado, Lucas ajudou a limpar as chaves de fenda e os martelos com um pano seco. Em agradecimento, Vovô ensinou Lucas a fazer um carrinho de rolimã.",
+    "enunciado": "Onde ficava o baú e o que Vovô ensinou Lucas a fazer?",
+    "opcoes": [
+      "No quintal; uma pipa colorida.",
+      "Na garagem; um carrinho de rolimã.",
+      "Na garagem; uma pipa colorida."
+    ],
+    "correta": 1,
+    "explicacao": "O baú ficava na garagem e Vovô ensinou Lucas a fazer um carrinho de rolimã.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 34,
+    "textoBase": "Durante a semana do meio ambiente, os alunos plantaram vinte mudas de árvores ao redor da praça do bairro. O jardineiro Seu Antônio ajudou a cavar os buracos na terra. Cada turma ficou responsável por regar cinco mudas todas as manhãs.",
+    "enunciado": "Quem ajudou a cavar os buracos e quantas mudas cada turma regava?",
+    "opcoes": [
+      "Seu Antônio; cinco mudas por turma.",
+      "Os alunos; vinte mudas por turma.",
+      "Seu Antônio; vinte mudas por turma."
+    ],
+    "correta": 0,
+    "explicacao": "Seu Antônio ajudou a cavar e cada turma regava cinco mudas todas as manhãs.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 35,
+    "textoBase": "Bia esqueceu seu guarda-chuva amarelo na casa da tia Clara no domingo. Na segunda-feira choveu forte, então Bia foi para a escola usando uma capa azul da mãe. Na quarta-feira, tia Clara trouxe o guarda-chuva amarelo de volta.",
+    "enunciado": "O que Bia usou na segunda-feira e quando recuperou o guarda-chuva?",
+    "opcoes": [
+      "O guarda-chuva; na segunda-feira.",
+      "Uma capa azul; na quarta-feira.",
+      "Uma capa azul; no domingo."
+    ],
+    "correta": 1,
+    "explicacao": "Na segunda-feira ela usou a capa azul da mãe e recuperou seu guarda-chuva na quarta-feira.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "textoBase": "No mercado municipal, a barraca de frutas do Seu Manuel abre às seis da manhã. Ele organiza maçãs vermelhas na frente, bananas no meio e abacaxis no fundo. Dona Lúcia sempre chega às sete horas para comprar bananas maduras.",
+    "enunciado": "Onde ficam as bananas na barraca e que horas Dona Lúcia chega?",
+    "opcoes": [
+      "Na frente da barraca; às seis horas.",
+      "No meio da barraca; às sete horas.",
+      "No meio da barraca; às seis horas."
+    ],
+    "correta": 1,
+    "explicacao": "As bananas ficam no meio da barraca e Dona Lúcia chega às sete horas.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 37,
+    "textoBase": "Rafael ganhou um telescópio pequeno de presente do padrinho no mês de julho. Na sexta-feira à noite, como o céu estava sem nuvens, eles subiram até o terraço da casa. Rafael conseguiu ver a Lua cheia e várias estrelas brilhantes.",
+    "enunciado": "De quem Rafael ganhou o telescópio e de onde observou o céu?",
+    "opcoes": [
+      "Do avô; da janela do quarto.",
+      "Do padrinho; do terraço da casa.",
+      "Do padrinho; da janela do quarto."
+    ],
+    "correta": 1,
+    "explicacao": "Ele ganhou o telescópio do padrinho e observou o céu do terraço da casa.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "textoBase": "Na aula de culinária da escola, os alunos prepararam salada de frutas no refeitório. Marina cortou as bananas, Caio lavou os morangos e a professora picou os abacaxis. Depois, misturaram tudo com suco de laranja em uma tigela grande.",
+    "enunciado": "Quem lavou os morangos e com o que misturaram as frutas?",
+    "opcoes": [
+      "Marina; com leite condensado.",
+      "Caio; com suco de laranja.",
+      "Caio; com leite condensado."
+    ],
+    "correta": 1,
+    "explicacao": "Caio lavou os morangos e misturaram todas as frutas com suco de laranja.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "textoBase": "O cachorro Rex enterrou sua bolinha de tênis verde perto da cerca do jardim. No dia seguinte, ele procurou perto da roseira e não achou nada. Só quando cavou ao lado da cerca encontrou a bolinha suja de terra.",
+    "enunciado": "Qual era a cor da bolinha e onde Rex a encontrou?",
+    "opcoes": [
+      "Amarela; perto da roseira.",
+      "Verde; ao lado da cerca do jardim.",
+      "Verde; perto da roseira do jardim."
+    ],
+    "correta": 1,
+    "explicacao": "A bolinha de tênis era verde e Rex a encontrou ao lado da cerca.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "textoBase": "Na terça-feira, a banda da escola ensaiou no auditório para o desfile da cidade. Lucas tocou tambor, Sofia tocou flauta doce e Henrique segurou o estandarte da escola. O desfile aconteceu no domingo de manhã na avenida principal.",
+    "enunciado": "Qual instrumento Sofia tocou e onde foi o desfile?",
+    "opcoes": [
+      "Tambor; no pátio da escola.",
+      "Flauta doce; no auditório.",
+      "Flauta doce; na avenida principal."
+    ],
+    "correta": 2,
+    "explicacao": "Sofia tocou flauta doce e o desfile foi na avenida principal.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 41,
+    "textoBase": "Dona Clara costurou uma fantasia de pirata para Pedro usar na festa da escola. Ela usou uma camisa listrada, um lenço vermelho na cabeça e fez um tapa-olho de feltro preto. A festa foi no sábado à tarde no ginásio.",
+    "enunciado": "Do que era o tapa-olho e onde aconteceu a festa?",
+    "opcoes": [
+      "De pano vermelho; no pátio.",
+      "De feltro preto; no ginásio.",
+      "De feltro preto; no pátio."
+    ],
+    "correta": 1,
+    "explicacao": "O tapa-olho foi feito de feltro preto e a festa ocorreu no ginásio.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "textoBase": "No domingo, a família de Igor foi visitar o jardim botânico da cidade. Eles caminharam pela estufa de vidro cheia de orquídeas e depois viram vitórias-régias no lago. Antes de ir embora, compraram mudas de hortelã na lojinha.",
+    "enunciado": "Onde estavam as orquídeas e o que compraram na lojinha?",
+    "opcoes": [
+      "Perto do lago; sementes de girassol.",
+      "Na estufa de vidro; vasos de barro.",
+      "Na estufa de vidro; mudas de hortelã."
+    ],
+    "correta": 2,
+    "explicacao": "As orquídeas ficavam na estufa de vidro e compraram mudas de hortelã na lojinha.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 43,
+    "textoBase": "Durante o acampamento no sítio, os primos acenderam uma pequena fogueira longe das árvores. O tio Marcos contou histórias engraçadas enquanto assavam espigas de milho na brasa. Quando o fogo apagou, todos entraram nas barracas.",
+    "enunciado": "O que eles assaram na brasa e quem contou histórias?",
+    "opcoes": [
+      "Espigas de milho; o tio Marcos.",
+      "Pães de queijo; o tio Marcos.",
+      "Espigas de milho; os primos."
+    ],
+    "correta": 0,
+    "explicacao": "Eles assaram espigas de milho na brasa enquanto o tio Marcos contava histórias.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "textoBase": "A professora Paula organizou um cantinho da leitura no fundo da sala de aula. Ela colocou um tapete colorido, quatro almofadas grandes e uma caixa com gibis e livros de fábulas. Os alunos podiam ler lá sempre que terminavam as tarefas.",
+    "enunciado": "Onde ficava o cantinho da leitura e quantas almofadas havia lá?",
+    "opcoes": [
+      "Perto da porta; duas almofadas.",
+      "No fundo da sala; duas almofadas.",
+      "No fundo da sala; quatro almofadas."
+    ],
+    "correta": 2,
+    "explicacao": "O cantinho ficava no fundo da sala e tinha quatro almofadas grandes.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 45,
+    "textoBase": "Na sexta-feira, Papai levou Mariana ao consultório do Doutor Roberto para examinar os olhos. O médico pediu que ela lesse letras de vários tamanhos em um quadro iluminado. Na semana seguinte, Mariana escolheu óculos com armação lilás.",
+    "enunciado": "Para que Mariana foi ao médico e qual era a cor dos óculos?",
+    "opcoes": [
+      "Para examinar os dentes; armação azul.",
+      "Para examinar os olhos; armação azul.",
+      "Para examinar os olhos; armação lilás."
+    ],
+    "correta": 2,
+    "explicacao": "Ela foi examinar os olhos e escolheu óculos com armação lilás.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 46,
+    "textoBase": "O carteiro Seu Luiz passa na rua de Helena todos os dias por volta das dez da manhã. Na quarta-feira, ele entregou um pacote quadrado endereçado à mãe de Helena. Dentro da caixa havia livros novos pedidos pela internet.",
+    "enunciado": "Que horas o carteiro passa e o que havia dentro do pacote?",
+    "opcoes": [
+      "Às duas da tarde; roupas de inverno.",
+      "Por volta das dez; brinquedos.",
+      "Por volta das dez; livros novos."
+    ],
+    "correta": 2,
+    "explicacao": "Seu Luiz passa por volta das dez da manhã e o pacote trazia livros novos.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 47,
+    "textoBase": "No sábado, Tiago e seu pai foram até a oficina consertar o pneu da bicicleta. O mecânico mergulhou a câmara de ar em uma bacia com água para achar o furo. Depois de colar um remendo redondo, encheu o pneu novamente.",
+    "enunciado": "Como o mecânico achou o furo e onde eles foram?",
+    "opcoes": [
+      "Numa bacia com água; até a oficina.",
+      "Olhando com uma lupa; foram à loja.",
+      "Numa bacia com água; ficaram em casa."
+    ],
+    "correta": 0,
+    "explicacao": "Eles foram à oficina e o mecânico mergulhou a câmara numa bacia com água.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 48,
+    "textoBase": "Na aula de arte, os alunos fizeram máscaras de animais usando pratos de papelão e tinta guache. Lucas fez uma máscara de leão com juba de lã amarela. No final da aula, penduraram todas as máscaras no varal do corredor.",
+    "enunciado": "De que animal era a máscara de Lucas e onde penduraram?",
+    "opcoes": [
+      "De tigre; na parede da sala.",
+      "De leão; na parede da sala.",
+      "De leão; no varal do corredor."
+    ],
+    "correta": 2,
+    "explicacao": "Lucas fez uma máscara de leão e penduraram todas no varal do corredor.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "textoBase": "Vovó Nina costura colchas de retalhos na máquina antiga da sala. Na terça-feira, ela juntou quadrados de tecido azul, verde e florido para fazer uma manta. No domingo, deu a colcha pronta de presente para a neta Sofia.",
+    "enunciado": "Onde fica a máquina de costura e quem ganhou a colcha?",
+    "opcoes": [
+      "No quarto; a filha Clara.",
+      "Na sala; a neta Sofia.",
+      "Na sala; a filha Clara."
+    ],
+    "correta": 1,
+    "explicacao": "A máquina fica na sala e Vovó Nina deu a colcha para a neta Sofia.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 50,
+    "textoBase": "Durante a gincana ecológica, a equipe Estrela recolheu garrafas plásticas na praia pela manhã. À tarde, os alunos lavaram as garrafas na escola e entregaram no posto de reciclagem do bairro. A equipe ganhou cem pontos pela tarefa.",
+    "enunciado": "Onde recolheram as garrafas e quantos pontos a equipe ganhou?",
+    "opcoes": [
+      "Na praia; cem pontos.",
+      "Na praça; cinquenta pontos.",
+      "Na praia; cinquenta pontos."
+    ],
+    "correta": 0,
+    "explicacao": "Eles recolheram as garrafas na praia pela manhã e ganharam cem pontos.",
+    "tiposErradas": [
+      "troca",
+      "parcial"
+    ],
+    "nivel": 3
+  }
+]

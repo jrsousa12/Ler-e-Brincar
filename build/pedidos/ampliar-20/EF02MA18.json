@@ -1,0 +1,884 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Hoje é terça-feira. Que dia da semana será depois de amanhã?",
+    "opcoes": [
+      "Quarta-feira",
+      "Quinta-feira",
+      "Sexta-feira"
+    ],
+    "correta": 1,
+    "explicacao": "Amanhã é quarta-feira e depois de amanhã é quinta-feira.",
+    "bncc": "EF02MA18",
+    "emoji": "📅",
+    "tiposErradas": [
+      "um_a_menos",
+      "um_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 2,
+    "enunciado": "Hoje é domingo. Que dia da semana foi anteontem?",
+    "opcoes": [
+      "Sexta-feira",
+      "Sábado",
+      "Quinta-feira"
+    ],
+    "correta": 0,
+    "explicacao": "Ontem foi sábado e anteontem foi sexta-feira.",
+    "bncc": "EF02MA18",
+    "emoji": "📆",
+    "tiposErradas": [
+      "um_a_mais",
+      "um_a_menos"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "enunciado": "Quantos dias há em 4 semanas completas?",
+    "opcoes": [
+      "21 dias",
+      "30 dias",
+      "28 dias"
+    ],
+    "correta": 2,
+    "explicacao": "4 vezes 7 dias é igual a 28 dias.",
+    "bncc": "EF02MA18",
+    "emoji": "🗓️",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 4,
+    "enunciado": "Hoje é dia 16 de outubro. Que dia foi há 1 semana (7 dias)?",
+    "opcoes": [
+      "Dia 10",
+      "Dia 9",
+      "Dia 8"
+    ],
+    "correta": 1,
+    "explicacao": "16 - 7 = 9, então foi dia 9 de outubro.",
+    "bncc": "EF02MA18",
+    "emoji": "🔙",
+    "tiposErradas": [
+      "um_a_mais",
+      "um_a_menos"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 5,
+    "enunciado": "Qual mês tem 30 dias?",
+    "opcoes": [
+      "Abril",
+      "Março",
+      "Agosto"
+    ],
+    "correta": 0,
+    "explicacao": "Abril, junho, setembro e novembro têm 30 dias.",
+    "bncc": "EF02MA18",
+    "emoji": "📅",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "enunciado": "Hoje é dia 23 de maio. Que dia será daqui a 6 dias?",
+    "opcoes": [
+      "Dia 28",
+      "Dia 30",
+      "Dia 29"
+    ],
+    "correta": 2,
+    "explicacao": "23 + 6 = 29, então será dia 29 de maio.",
+    "bncc": "EF02MA18",
+    "emoji": "➡️",
+    "tiposErradas": [
+      "um_a_menos",
+      "um_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 7,
+    "enunciado": "Bia tem 28 dias de férias. Quantas semanas completas ela tem de férias?",
+    "opcoes": [
+      "3 semanas",
+      "4 semanas",
+      "6 semanas"
+    ],
+    "correta": 1,
+    "explicacao": "4 semanas vezes 7 dias dá 28 dias.",
+    "bncc": "EF02MA18",
+    "emoji": "🏖️",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual é o décimo primeiro mês do ano?",
+    "opcoes": [
+      "Novembro",
+      "Outubro",
+      "Dezembro"
+    ],
+    "correta": 0,
+    "explicacao": "Novembro é o mês número 11 do ano.",
+    "bncc": "EF02MA18",
+    "emoji": "🗓️",
+    "tiposErradas": [
+      "um_a_menos",
+      "um_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 9,
+    "enunciado": "Se hoje é quarta-feira, que dia da semana será daqui a 7 dias?",
+    "opcoes": [
+      "Quinta-feira",
+      "Terça-feira",
+      "Quarta-feira"
+    ],
+    "correta": 2,
+    "explicacao": "Daqui a 7 dias passa 1 semana inteira e volta para quarta-feira.",
+    "bncc": "EF02MA18",
+    "emoji": "🔄",
+    "tiposErradas": [
+      "um_a_mais",
+      "um_a_menos"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 10,
+    "enunciado": "A feira acontece todo sábado. Se hoje é dia 4 e é sábado, qual será o dia do próximo sábado?",
+    "opcoes": [
+      "Dia 10",
+      "Dia 11",
+      "Dia 12"
+    ],
+    "correta": 1,
+    "explicacao": "4 + 7 = 11, então o próximo sábado será dia 11.",
+    "bncc": "EF02MA18",
+    "emoji": "🛍️",
+    "tiposErradas": [
+      "um_a_menos",
+      "um_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 11,
+    "enunciado": "Quantos meses há em 1 semestre e meio (6 meses mais 3 meses)?",
+    "opcoes": [
+      "9 meses",
+      "8 meses",
+      "11 meses"
+    ],
+    "correta": 0,
+    "explicacao": "6 + 3 = 9 meses.",
+    "bncc": "EF02MA18",
+    "emoji": "📆",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 12,
+    "enunciado": "Hoje é dia 12 de setembro e o passeio será dia 27. Quantos dias faltam?",
+    "opcoes": [
+      "14 dias",
+      "17 dias",
+      "15 dias"
+    ],
+    "correta": 2,
+    "explicacao": "27 - 12 = 15 dias.",
+    "bncc": "EF02MA18",
+    "emoji": "🚌",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual mês vem logo antes de setembro?",
+    "opcoes": [
+      "Julho",
+      "Agosto",
+      "Outubro"
+    ],
+    "correta": 1,
+    "explicacao": "Antes de setembro vem agosto.",
+    "bncc": "EF02MA18",
+    "emoji": "📅",
+    "tiposErradas": [
+      "um_a_menos",
+      "trocou_ideia"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 14,
+    "enunciado": "Se ontem foi sexta-feira, que dia será amanhã?",
+    "opcoes": [
+      "Domingo",
+      "Sábado",
+      "Segunda-feira"
+    ],
+    "correta": 0,
+    "explicacao": "Se ontem foi sexta, hoje é sábado e amanhã será domingo.",
+    "bncc": "EF02MA18",
+    "emoji": "☀️",
+    "tiposErradas": [
+      "um_a_menos",
+      "um_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 15,
+    "enunciado": "Quantos dias têm 5 semanas completas?",
+    "opcoes": [
+      "30 dias",
+      "41 dias",
+      "35 dias"
+    ],
+    "correta": 2,
+    "explicacao": "5 vezes 7 dias é igual a 35 dias.",
+    "bncc": "EF02MA18",
+    "emoji": "🗓️",
+    "tiposErradas": [
+      "perto",
+      "um_grupo_a_mais"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 16,
+    "enunciado": "Hoje é dia 28 de setembro e setembro tem 30 dias. Que dia será daqui a 4 dias?",
+    "opcoes": [
+      "Dia 1º de outubro",
+      "Dia 2 de outubro",
+      "Dia 32 de setembro"
+    ],
+    "correta": 1,
+    "explicacao": "Faltam 2 dias para acabar setembro (29 e 30) e sobram 2 dias em outubro: dia 2 de outubro.",
+    "bncc": "EF02MA18",
+    "emoji": "📅",
+    "tiposErradas": [
+      "um_a_menos",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 17,
+    "enunciado": "Hoje é dia 29 de julho e julho tem 31 dias. Que dia será daqui a 5 dias?",
+    "opcoes": [
+      "Dia 3 de agosto",
+      "Dia 2 de agosto",
+      "Dia 4 de agosto"
+    ],
+    "correta": 0,
+    "explicacao": "29 + 2 dias chega em 31 de julho; sobram 3 dias em agosto: dia 3 de agosto.",
+    "bncc": "EF02MA18",
+    "emoji": "📆",
+    "tiposErradas": [
+      "um_a_menos",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 19,
+    "enunciado": "Hoje é sexta-feira. Que dia da semana foi há 9 dias?",
+    "opcoes": [
+      "Quinta-feira",
+      "Quarta-feira",
+      "Terça-feira"
+    ],
+    "correta": 1,
+    "explicacao": "Há 7 dias foi sexta-feira; voltando mais 2 dias: quinta, quarta-feira.",
+    "bncc": "EF02MA18",
+    "emoji": "⏪",
+    "tiposErradas": [
+      "um_a_mais",
+      "um_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 20,
+    "enunciado": "Lucas viajou por 35 dias. Quantas semanas completas ele ficou viajando?",
+    "opcoes": [
+      "5 semanas",
+      "4 semanas",
+      "7 semanas"
+    ],
+    "correta": 0,
+    "explicacao": "5 vezes 7 dias = 35 dias, então foram 5 semanas.",
+    "bncc": "EF02MA18",
+    "emoji": "✈️",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 21,
+    "enunciado": "Quantos meses existem em 3 anos inteiros?",
+    "opcoes": [
+      "24 meses",
+      "30 meses",
+      "36 meses"
+    ],
+    "correta": 2,
+    "explicacao": "Um ano tem 12 meses; 12 + 12 + 12 = 36 meses.",
+    "bncc": "EF02MA18",
+    "emoji": "🎂",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 22,
+    "enunciado": "O mês de abril tem 30 dias. Se hoje é dia 18 de abril, quantos dias faltam para começar maio?",
+    "opcoes": [
+      "12 dias",
+      "13 dias",
+      "11 dias"
+    ],
+    "correta": 1,
+    "explicacao": "De 18 para 30 faltam 12 dias para acabar abril, mais 1 dia para começar maio: 13 dias.",
+    "bncc": "EF02MA18",
+    "emoji": "🌸",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 23,
+    "enunciado": "A festa junina será no dia 24 de junho. Hoje é dia 9 de junho. Quantas semanas e quantos dias faltam?",
+    "opcoes": [
+      "2 semanas e 1 dia",
+      "2 semanas exatas",
+      "1 semana e 6 dias"
+    ],
+    "correta": 0,
+    "explicacao": "De 9 para 24 são 15 dias; 2 semanas são 14 dias, então faltam 2 semanas e 1 dia.",
+    "bncc": "EF02MA18",
+    "emoji": "🎏",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 24,
+    "enunciado": "Se dia 5 de março foi um domingo, que dia da semana foi dia 14 de março?",
+    "opcoes": [
+      "Segunda-feira",
+      "Quarta-feira",
+      "Terça-feira"
+    ],
+    "correta": 2,
+    "explicacao": "Dia 5 e dia 12 são domingos; dia 13 é segunda e dia 14 é terça-feira.",
+    "bncc": "EF02MA18",
+    "emoji": "📅",
+    "tiposErradas": [
+      "um_a_menos",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 25,
+    "enunciado": "Quantos dias têm juntos os meses de abril (30 dias) e maio (31 dias)?",
+    "opcoes": [
+      "60 dias",
+      "61 dias",
+      "63 dias"
+    ],
+    "correta": 1,
+    "explicacao": "30 + 31 = 61 dias.",
+    "bncc": "EF02MA18",
+    "emoji": "🧮",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 26,
+    "enunciado": "Quantos dias têm juntos os meses de julho (31 dias) e agosto (31 dias)?",
+    "opcoes": [
+      "62 dias",
+      "60 dias",
+      "61 dias"
+    ],
+    "correta": 0,
+    "explicacao": "31 + 31 = 62 dias.",
+    "bncc": "EF02MA18",
+    "emoji": "☀️",
+    "tiposErradas": [
+      "perto",
+      "um_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "enunciado": "Bia começou um curso em março e terminou em agosto. Quantos meses durou o curso, contando março e agosto?",
+    "opcoes": [
+      "5 meses",
+      "8 meses",
+      "6 meses"
+    ],
+    "correta": 2,
+    "explicacao": "Março, abril, maio, junho, julho e agosto: são 6 meses.",
+    "bncc": "EF02MA18",
+    "emoji": "🎓",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "enunciado": "Hoje é dia 3 de março e março tem 31 dias. Que dia foi há 5 dias, em fevereiro (ano com 28 dias)?",
+    "opcoes": [
+      "Dia 27 de fevereiro",
+      "Dia 26 de fevereiro",
+      "Dia 28 de fevereiro"
+    ],
+    "correta": 1,
+    "explicacao": "Voltando 3 dias chegamos ao fim de fevereiro (28); voltando mais 2 dias: 27 e 26 de fevereiro. Resposta: Dia 26 de fevereiro.",
+    "bncc": "EF02MA18",
+    "emoji": "📆",
+    "tiposErradas": [
+      "um_a_mais",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "enunciado": "Uma planta precisa de água de 3 em 3 dias. Se foi regada no dia 4, em quais dias será regada depois?",
+    "opcoes": [
+      "Dias 7, 10 e 13",
+      "Dias 6, 9 e 12",
+      "Dias 8, 12 e 16"
+    ],
+    "correta": 0,
+    "explicacao": "4 + 3 = 7, 7 + 3 = 10, 10 + 3 = 13. Resposta: Dias 7, 10 e 13.",
+    "bncc": "EF02MA18",
+    "emoji": "🌱",
+    "tiposErradas": [
+      "um_a_menos",
+      "trocou_ideia"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "enunciado": "Se hoje é domingo e a prova será na quinta-feira da próxima semana, quantos dias faltam?",
+    "opcoes": [
+      "4 dias",
+      "10 dias",
+      "11 dias"
+    ],
+    "correta": 2,
+    "explicacao": "Até o próximo domingo são 7 dias, mais 4 dias até quinta-feira: 7 + 4 = 11 dias.",
+    "bncc": "EF02MA18",
+    "emoji": "📝",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "um_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "enunciado": "Quantos meses faltam para acabar o ano se estamos no início de agosto?",
+    "opcoes": [
+      "4 meses",
+      "5 meses",
+      "7 meses"
+    ],
+    "correta": 1,
+    "explicacao": "Faltam agosto, setembro, outubro, novembro e dezembro: 5 meses.",
+    "bncc": "EF02MA18",
+    "emoji": "🎆",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "enunciado": "Caio ficou 2 semanas e 4 dias na casa da avó. Quantos dias ele ficou lá ao todo?",
+    "opcoes": [
+      "18 dias",
+      "14 dias",
+      "16 dias"
+    ],
+    "correta": 0,
+    "explicacao": "2 semanas têm 14 dias; 14 + 4 = 18 dias.",
+    "bncc": "EF02MA18",
+    "emoji": "🏡",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 33,
+    "enunciado": "Em um mês de 30 dias, quantos dias sobram depois que passam 3 semanas completas?",
+    "opcoes": [
+      "7 dias",
+      "10 dias",
+      "9 dias"
+    ],
+    "correta": 2,
+    "explicacao": "3 semanas são 21 dias; 30 - 21 = 9 dias.",
+    "bncc": "EF02MA18",
+    "emoji": "🗓️",
+    "tiposErradas": [
+      "perto",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 34,
+    "enunciado": "Qual destes pares de meses seguidos têm 31 dias?",
+    "opcoes": [
+      "Junho e julho",
+      "Julho e agosto",
+      "Setembro e outubro"
+    ],
+    "correta": 1,
+    "explicacao": "Julho e agosto são os dois meses seguidos no meio do ano que têm 31 dias.",
+    "bncc": "EF02MA18",
+    "emoji": "📅",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 35,
+    "enunciado": "Hoje é dia 25 de novembro (novembro tem 30 dias). O aniversário de Léo é dia 6 de dezembro. Quantos dias faltam?",
+    "opcoes": [
+      "11 dias",
+      "10 dias",
+      "13 dias"
+    ],
+    "correta": 0,
+    "explicacao": "Faltam 5 dias para acabar novembro mais 6 dias de dezembro: 5 + 6 = 11 dias.",
+    "bncc": "EF02MA18",
+    "emoji": "🎈",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "enunciado": "Quantas semanas completas cabem em 42 dias?",
+    "opcoes": [
+      "5 semanas",
+      "8 semanas",
+      "6 semanas"
+    ],
+    "correta": 2,
+    "explicacao": "6 vezes 7 dias = 42 dias, então cabem 6 semanas.",
+    "bncc": "EF02MA18",
+    "emoji": "📆",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 37,
+    "enunciado": "Se o mês de fevereiro tem 28 dias, quantas semanas completas ele tem?",
+    "opcoes": [
+      "3 semanas",
+      "4 semanas",
+      "6 semanas"
+    ],
+    "correta": 1,
+    "explicacao": "4 vezes 7 = 28 dias exatos. Resposta: 4 semanas.",
+    "bncc": "EF02MA18",
+    "emoji": "🗓️",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "enunciado": "Ana tem aula de natação toda terça e quinta. Quantas aulas ela tem em 4 semanas?",
+    "opcoes": [
+      "8 aulas",
+      "6 aulas",
+      "11 aulas"
+    ],
+    "correta": 0,
+    "explicacao": "São 2 aulas por semana; 4 vezes 2 = 8 aulas.",
+    "bncc": "EF02MA18",
+    "emoji": "🏊‍♀️",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "enunciado": "Um bimestre tem 2 meses e um trimestre tem 3 meses. Quantos meses têm 2 bimestres mais 1 trimestre?",
+    "opcoes": [
+      "5 meses",
+      "6 meses",
+      "7 meses"
+    ],
+    "correta": 2,
+    "explicacao": "2 bimestres são 4 meses; 4 + 3 = 7 meses.",
+    "bncc": "EF02MA18",
+    "emoji": "📚",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "um_a_menos"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "enunciado": "Hoje é quarta-feira, dia 10. Que dia da semana será dia 24 do mesmo mês?",
+    "opcoes": [
+      "Terça-feira",
+      "Quarta-feira",
+      "Quinta-feira"
+    ],
+    "correta": 1,
+    "explicacao": "De 10 para 24 são 14 dias (2 semanas exatas), então cai no mesmo dia: quarta-feira.",
+    "bncc": "EF02MA18",
+    "emoji": "📅",
+    "tiposErradas": [
+      "um_a_menos",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 41,
+    "enunciado": "Pedro começou a juntar figurinhas em 1º de janeiro e parou em 30 de junho. Quantos meses ele juntou?",
+    "opcoes": [
+      "6 meses",
+      "5 meses",
+      "8 meses"
+    ],
+    "correta": 0,
+    "explicacao": "De janeiro até junho são os 6 primeiros meses do ano (1 semestre). Resposta: 6 meses.",
+    "bncc": "EF02MA18",
+    "emoji": "🃏",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "enunciado": "Se dia 1º de maio foi sexta-feira, que dia da semana foi dia 10 de maio?",
+    "opcoes": [
+      "Sábado",
+      "Segunda-feira",
+      "Domingo"
+    ],
+    "correta": 2,
+    "explicacao": "Dia 1º e dia 8 são sextas-feiras; dia 9 é sábado e dia 10 é domingo.",
+    "bncc": "EF02MA18",
+    "emoji": "📆",
+    "tiposErradas": [
+      "um_a_menos",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 43,
+    "enunciado": "Quantos dias faltam para acabar um ano comum (365 dias) se já passaram 300 dias?",
+    "opcoes": [
+      "55 dias",
+      "65 dias",
+      "76 dias"
+    ],
+    "correta": 1,
+    "explicacao": "365 - 300 = 65 dias.",
+    "bncc": "EF02MA18",
+    "emoji": "⏳",
+    "tiposErradas": [
+      "dez_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "enunciado": "Um remédio deve ser tomado por 21 dias. Quantas semanas dura o tratamento?",
+    "opcoes": [
+      "3 semanas",
+      "2 semanas",
+      "5 semanas"
+    ],
+    "correta": 0,
+    "explicacao": "3 vezes 7 dias = 21 dias. Resposta: 3 semanas.",
+    "bncc": "EF02MA18",
+    "emoji": "💊",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 45,
+    "enunciado": "Hoje é dia 27 de dezembro e dezembro tem 31 dias. Que dia será daqui a 6 dias?",
+    "opcoes": [
+      "Dia 1º de janeiro",
+      "Dia 3 de janeiro",
+      "Dia 2 de janeiro"
+    ],
+    "correta": 2,
+    "explicacao": "Faltam 4 dias para acabar dezembro (28, 29, 30, 31) e sobram 2 dias em janeiro: dia 2. Resposta: Dia 2 de janeiro.",
+    "bncc": "EF02MA18",
+    "emoji": "🎆",
+    "tiposErradas": [
+      "um_a_menos",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 46,
+    "enunciado": "Quantos sábados e domingos juntos há em 3 semanas completas?",
+    "opcoes": [
+      "3 dias",
+      "6 dias",
+      "10 dias"
+    ],
+    "correta": 1,
+    "explicacao": "Em 1 semana há 2 dias de fim de semana (sábado e domingo); 3 vezes 2 = 6 dias.",
+    "bncc": "EF02MA18",
+    "emoji": "🎉",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 47,
+    "enunciado": "Qual mês fica exatamente no meio do segundo semestre (entre julho e dezembro)?",
+    "opcoes": [
+      "Setembro e outubro",
+      "Agosto e setembro",
+      "Outubro e novembro"
+    ],
+    "correta": 0,
+    "explicacao": "O segundo semestre tem julho, agosto, setembro, outubro, novembro e dezembro; no meio ficam setembro e outubro.",
+    "bncc": "EF02MA18",
+    "emoji": "🗓️",
+    "tiposErradas": [
+      "trocou_ideia",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 48,
+    "enunciado": "Bia viajou dia 14 de julho e voltou dia 2 de agosto (julho tem 31 dias). Quantos dias durou a viagem?",
+    "opcoes": [
+      "18 dias",
+      "21 dias",
+      "19 dias"
+    ],
+    "correta": 2,
+    "explicacao": "De 14 até 31 de julho são 17 dias, mais 2 dias de agosto: 17 + 2 = 19 dias.",
+    "bncc": "EF02MA18",
+    "emoji": "🧳",
+    "tiposErradas": [
+      "um_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "enunciado": "Se hoje é sábado e faltam 16 dias para a festa, em que dia da semana será a festa?",
+    "opcoes": [
+      "Segunda-feira",
+      "Domingo",
+      "Terça-feira"
+    ],
+    "correta": 0,
+    "explicacao": "14 dias são 2 semanas (cai no sábado); mais 2 dias: domingo e segunda-feira.",
+    "bncc": "EF02MA18",
+    "emoji": "🥳",
+    "tiposErradas": [
+      "um_a_menos",
+      "um_a_mais"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 50,
+    "enunciado": "Quantos dias há em 6 semanas completas?",
+    "opcoes": [
+      "42 dias",
+      "36 dias",
+      "49 dias"
+    ],
+    "correta": 0,
+    "explicacao": "6 vezes 7 dias = 42 dias.",
+    "bncc": "EF02MA18",
+    "emoji": "📅",
+    "tiposErradas": [
+      "um_grupo_a_menos",
+      "perto"
+    ],
+    "nivel": 3
+  }
+]

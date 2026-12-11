@@ -1,0 +1,722 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual frase está escrita com todos os espaços nos lugares certos?",
+    "opcoes": [
+      "Aprincesa perdeu ochinelo.",
+      "A princesa perdeu o chinelo.",
+      "A princesa per deu o chinelo."
+    ],
+    "correta": 1,
+    "explicacao": "Todas as palavras ficam separadas por um espaço: A princesa perdeu o chinelo.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 2,
+    "enunciado": "Quantas palavras existem na frase 'O passarinho construiu um ninho.'?",
+    "opcoes": [
+      "4",
+      "6",
+      "5"
+    ],
+    "correta": 2,
+    "explicacao": "Contando cada palavra separada: O (1) passarinho (2) construiu (3) um (4) ninho (5).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "enunciado": "Como se escreve corretamente a frase grudada: 'Ocoelho comeu repolho.'?",
+    "opcoes": [
+      "O coelho comeu repolho.",
+      "Ocoelho comeu re polho.",
+      "O coelho comeurepolho."
+    ],
+    "correta": 0,
+    "explicacao": "Separamos 'O' de 'coelho' e mantemos 'repolho' inteiro.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 4,
+    "enunciado": "Qual palavra foi cortada sem precisar na frase 'O brin quedo quebrou ontem.'?",
+    "opcoes": [
+      "quebrou",
+      "brinquedo",
+      "ontem"
+    ],
+    "correta": 1,
+    "explicacao": "A palavra brinquedo foi dividida em 'brin' e 'quedo' sem necessidade.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 5,
+    "enunciado": "Escolha a frase em que nenhuma palavra ficou grudada:",
+    "opcoes": [
+      "Tia Cláudia trouxebrigadeiros.",
+      "TiaCláudia trouxe brigadeiros.",
+      "Tia Cláudia trouxe brigadeiros."
+    ],
+    "correta": 2,
+    "explicacao": "Cada palavra tem seu espaço: Tia Cláudia trouxe brigadeiros.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "enunciado": "Quantas palavras tem a frase 'A criança desenhou uma estrela.'?",
+    "opcoes": [
+      "5",
+      "4",
+      "6"
+    ],
+    "correta": 0,
+    "explicacao": "São 5 palavras: A, criança, desenhou, uma, estrela.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 7,
+    "enunciado": "Qual opção separa corretamente a frase 'Ochocolate derreteu noprato.'?",
+    "opcoes": [
+      "O chocolate der reteu no prato.",
+      "O chocolate derreteu no prato.",
+      "Ochocolate derreteu no prato."
+    ],
+    "correta": 1,
+    "explicacao": "Devemos separar 'O' de 'chocolate' e 'no' de 'prato'.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "enunciado": "Na frase 'O cachorrinho escondeu a bolinha.', qual palavra foi cortada em 'O cachor rinho escondeu a bolinha.'?",
+    "opcoes": [
+      "escondeu",
+      "bolinha",
+      "cachorrinho"
+    ],
+    "correta": 2,
+    "explicacao": "A palavra cachorrinho foi cortada ao meio em 'cachor' e 'rinho'.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 9,
+    "enunciado": "Marque a frase escrita com os espaços certos:",
+    "opcoes": [
+      "Meu primo toca flauta doce.",
+      "Meu primo tocaflauta doce.",
+      "Meuprimo toca flauta doce."
+    ],
+    "correta": 0,
+    "explicacao": "As cinco palavras ficam separadas corretamente.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 10,
+    "enunciado": "Quantas palavras tem a frase 'Vovô plantou flores no quintal.'?",
+    "opcoes": [
+      "4",
+      "5",
+      "6"
+    ],
+    "correta": 1,
+    "explicacao": "São 5 palavras: Vovô, plantou, flores, no, quintal.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 12,
+    "enunciado": "Como se escreve corretamente: 'Odragão soltou fumaça.'?",
+    "opcoes": [
+      "O dragão soltou fumaça.",
+      "O dragão sol tou fumaça.",
+      "Odragão soltou fumaça."
+    ],
+    "correta": 0,
+    "explicacao": "Separamos 'O' da palavra 'dragão': O dragão soltou fumaça.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual palavra ficou dividida por engano em 'Mamãe comprou cho colate.'?",
+    "opcoes": [
+      "comprou",
+      "chocolate",
+      "mamãe"
+    ],
+    "correta": 1,
+    "explicacao": "Chocolate é uma palavra só, mas foi separada em 'cho' e 'colate'.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 15,
+    "enunciado": "Quantas palavras existem em 'A borboleta pousou na folha.'?",
+    "opcoes": [
+      "5",
+      "4",
+      "6"
+    ],
+    "correta": 0,
+    "explicacao": "Contamos 5 palavras: A, borboleta, pousou, na, folha.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 16,
+    "enunciado": "Qual opção corrige a frase 'Omenino ganhou umtroféu.'?",
+    "opcoes": [
+      "O menino ga nhou um troféu.",
+      "O menino ganhou um troféu.",
+      "O menino ganhou umtroféu."
+    ],
+    "correta": 1,
+    "explicacao": "Separamos 'O' de 'menino' e 'um' de 'troféu'.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 17,
+    "enunciado": "Marque a frase em que todas as palavras estão inteiras:",
+    "opcoes": [
+      "Os amigos brin caram na praça.",
+      "Osamigos brincaram na praça.",
+      "Os amigos brincaram na praça."
+    ],
+    "correta": 2,
+    "explicacao": "A palavra brincaram deve ficar inteira e separada de 'amigos'.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 18,
+    "enunciado": "Quantas palavras tem a frase 'Papai guardou o guarda-chuva.'?",
+    "opcoes": [
+      "4",
+      "5",
+      "3"
+    ],
+    "correta": 0,
+    "explicacao": "Guarda-chuva conta como uma palavra composta; ao todo são 4 palavras.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual frase separa corretamente 'de' e 'na'?",
+    "opcoes": [
+      "O suco delaranja está na jarra.",
+      "O suco de laranja está na jarra.",
+      "O suco de laranja está najarra."
+    ],
+    "correta": 1,
+    "explicacao": "As palavras 'de' e 'na' ficam separadas das palavras seguintes.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 20,
+    "enunciado": "Como se escreve certo a frase 'Aestrela brilha nocéu.'?",
+    "opcoes": [
+      "A estrela bri lha no céu.",
+      "Aestrela brilha no céu.",
+      "A estrela brilha no céu."
+    ],
+    "correta": 2,
+    "explicacao": "Separamos 'A' de 'estrela' e 'no' de 'céu'.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual palavra foi cortada sem precisar em 'O pas sarinho cantou cedo.'?",
+    "opcoes": [
+      "passarinho",
+      "cantou",
+      "cedo"
+    ],
+    "correta": 0,
+    "explicacao": "Passarinho deve ser escrita junta, sem espaço no meio.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 22,
+    "enunciado": "Escolha a frase sem erros de espaço:",
+    "opcoes": [
+      "Bia penteou ocabelo branco da boneca.",
+      "Bia penteou o cabelo branco da boneca.",
+      "Bia pen teou o cabelo branco da boneca."
+    ],
+    "correta": 1,
+    "explicacao": "Nenhuma palavra está grudada ou cortada.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 23,
+    "enunciado": "Quantas palavras existem na frase 'O grilo pulou na grama.'?",
+    "opcoes": [
+      "4",
+      "6",
+      "5"
+    ],
+    "correta": 2,
+    "explicacao": "São 5 palavras: O, grilo, pulou, na, grama.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 24,
+    "enunciado": "Qual opção mostra a frase escrita corretamente?",
+    "opcoes": [
+      "A galinha protegeu os pintinhos.",
+      "Agalinha protegeu os pintinhos.",
+      "A galinha prote geu os pintinhos."
+    ],
+    "correta": 0,
+    "explicacao": "Todas as palavras estão separadas nos lugares certos.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 25,
+    "enunciado": "Como se escreve corretamente: 'Ocravo perfumou asala.'?",
+    "opcoes": [
+      "O cravo per fumou a sala.",
+      "O cravo perfumou a sala.",
+      "Ocravo perfumou a sala."
+    ],
+    "correta": 1,
+    "explicacao": "Separamos 'O' de 'cravo' e 'a' de 'sala'.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 26,
+    "enunciado": "Qual frase está escrita com os espaços e as letras certas?",
+    "opcoes": [
+      "Ociclista estacionou abicicleta na calçada.",
+      "O ciclista esta cionou a bicicleta na calçada.",
+      "O ciclista estacionou a bicicleta na calçada."
+    ],
+    "correta": 2,
+    "explicacao": "Todas as palavras estão inteiras e separadas corretamente.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "enunciado": "Quantas palavras existem na frase 'A enfermeira cuidou do menino machucado.'?",
+    "opcoes": [
+      "6",
+      "5",
+      "7"
+    ],
+    "correta": 0,
+    "explicacao": "São 6 palavras: A, enfermeira, cuidou, do, menino, machucado.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "enunciado": "Como se escreve corretamente a frase toda junta: 'Obombeiro apagou ofogo.'?",
+    "opcoes": [
+      "O bom beiro apagou o fogo.",
+      "O bombeiro apagou o fogo.",
+      "Obombeiro apagou o fogo."
+    ],
+    "correta": 1,
+    "explicacao": "Separamos 'O' de 'bombeiro' e 'o' de 'fogo'.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "enunciado": "Qual palavra foi cortada por engano na frase 'O a bacaxi estava bem docinho.'?",
+    "opcoes": [
+      "estava",
+      "docinho",
+      "abacaxi"
+    ],
+    "correta": 2,
+    "explicacao": "Abacaxi começa com a letra A junta ao resto da palavra.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "enunciado": "Escolha a frase em que nenhuma palavra foi grudada nem cortada:",
+    "opcoes": [
+      "O restaurante serviu macarrão com queijo.",
+      "O restaurante serviu macarrão comqueijo.",
+      "O res taurante serviu macarrão com queijo."
+    ],
+    "correta": 0,
+    "explicacao": "Cada palavra tem seu espaço certo: O restaurante serviu macarrão com queijo.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "enunciado": "Quantas palavras tem a frase 'As crianças plantaram girassóis no jardim.'?",
+    "opcoes": [
+      "5",
+      "6",
+      "7"
+    ],
+    "correta": 1,
+    "explicacao": "São 6 palavras: As, crianças, plantaram, girassóis, no, jardim.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "enunciado": "Qual opção separa direito todas as palavras?",
+    "opcoes": [
+      "Aambulância passou rápido pela avenida.",
+      "A ambulância pas sou rápido pela avenida.",
+      "A ambulância passou rápido pela avenida."
+    ],
+    "correta": 2,
+    "explicacao": "Todas as seis palavras estão separadas nos lugares certos.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 33,
+    "enunciado": "Na frase 'O supermercado estava muito lotado.', qual palavra foi cortada em 'O super mercado estava muito lotado.'?",
+    "opcoes": [
+      "supermercado",
+      "estava",
+      "lotado"
+    ],
+    "correta": 0,
+    "explicacao": "Supermercado escreve-se tudo junto, numa palavra só.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 35,
+    "enunciado": "Quantas palavras existem na frase 'O astronauta observou as estrelas brilhantes.'?",
+    "opcoes": [
+      "5",
+      "7",
+      "6"
+    ],
+    "correta": 2,
+    "explicacao": "São 6 palavras: O, astronauta, observou, as, estrelas, brilhantes.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "enunciado": "Como se escreve certo a frase 'Ohelicóptero pousou nocampo.'?",
+    "opcoes": [
+      "O helicóptero pousou no campo.",
+      "O heli cóptero pousou no campo.",
+      "Ohelicóptero pousou no campo."
+    ],
+    "correta": 0,
+    "explicacao": "Separamos 'O' de 'helicóptero' e 'no' de 'campo'.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 37,
+    "enunciado": "Qual palavra ficou cortada sem precisar na frase 'A tar taruga nadou na piscina.'?",
+    "opcoes": [
+      "nadou",
+      "tartaruga",
+      "piscina"
+    ],
+    "correta": 1,
+    "explicacao": "Tartaruga é uma palavra inteira, sem espaço no meio.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "enunciado": "Escolha a frase que separa corretamente as palavras:",
+    "opcoes": [
+      "Omotorista estacionou ocaminhão azul.",
+      "O motorista esta cionou o caminhão azul.",
+      "O motorista estacionou o caminhão azul."
+    ],
+    "correta": 2,
+    "explicacao": "Todas as palavras estão separadas por espaços corretamente.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "enunciado": "Quantas palavras tem a frase 'A professora corrigiu todas as atividades.'?",
+    "opcoes": [
+      "6",
+      "5",
+      "7"
+    ],
+    "correta": 0,
+    "explicacao": "São 6 palavras: A, professora, corrigiu, todas, as, atividades.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "enunciado": "Qual opção mostra uma brincadeira escrita em uma palavra só?",
+    "opcoes": [
+      "esconde esconde",
+      "esconde-esconde",
+      "es conde-esconde"
+    ],
+    "correta": 1,
+    "explicacao": "Esconde-esconde é uma palavra composta ligada por hífen.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 41,
+    "enunciado": "Como se escreve corretamente: 'Oelefante balançou atromba.'?",
+    "opcoes": [
+      "O ele fante balançou a tromba.",
+      "Oelefante balançou a tromba.",
+      "O elefante balançou a tromba."
+    ],
+    "correta": 2,
+    "explicacao": "Separamos 'O' de 'elefante' e 'a' de 'tromba'.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "enunciado": "Qual palavra foi cortada no meio em 'O cozi nheiro preparou a merenda.'?",
+    "opcoes": [
+      "cozinheiro",
+      "preparou",
+      "merenda"
+    ],
+    "correta": 0,
+    "explicacao": "Cozinheiro é uma única palavra e não deve ser dividida.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "enunciado": "Quantas palavras existem na frase 'Os passarinhos cantaram alegres na manhã.'?",
+    "opcoes": [
+      "5",
+      "7",
+      "6"
+    ],
+    "correta": 2,
+    "explicacao": "São 6 palavras: Os, passarinhos, cantaram, alegres, na, manhã.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 45,
+    "enunciado": "Qual frase NÃO tem palavras grudadas?",
+    "opcoes": [
+      "A televisão ficou ligada na sala.",
+      "Atelevisão ficou ligada nasala.",
+      "A televisão ficouligada na sala."
+    ],
+    "correta": 0,
+    "explicacao": "Todas as palavras estão separadas por um espaço.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 46,
+    "enunciado": "Como se escreve certo a frase 'Acostureira fez umvestido.'?",
+    "opcoes": [
+      "A cos tureira fez um vestido.",
+      "A costureira fez um vestido.",
+      "Acostureira fez um vestido."
+    ],
+    "correta": 1,
+    "explicacao": "Separamos 'A' de 'costureira' e 'um' de 'vestido'.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 47,
+    "enunciado": "Qual palavra foi cortada sem precisar em 'O car rossel girou bem rápido.'?",
+    "opcoes": [
+      "girou",
+      "rápido",
+      "carrossel"
+    ],
+    "correta": 2,
+    "explicacao": "Carrossel é uma palavra inteira, escrita com RR.",
+    "tiposErradas": [
+      "parecida",
+      "parecida"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "enunciado": "Quantas palavras tem a frase 'A vizinhança organizou uma festa junina.'?",
+    "opcoes": [
+      "5",
+      "6",
+      "7"
+    ],
+    "correta": 1,
+    "explicacao": "São 6 palavras: A, vizinhança, organizou, uma, festa, junina.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 50,
+    "enunciado": "Como se escreve corretamente: 'Oartilheiro marcou umgolaço.'?",
+    "opcoes": [
+      "O arti lheiro marcou um golaço.",
+      "Oartilheiro marcou um golaço.",
+      "O artilheiro marcou um golaço."
+    ],
+    "correta": 2,
+    "explicacao": "Separamos 'O' de 'artilheiro' e 'um' de 'golaço'.",
+    "tiposErradas": [
+      "junta-separa",
+      "junta-separa"
+    ],
+    "nivel": 3
+  }
+]

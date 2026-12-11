@@ -1,0 +1,51 @@
+# Importado de /home/user/Ler-e-Brincar/build/pedidos/ampliar-20/EF03MA01.json por build/importar-mat.js (50 itens)
+? Como escrevemos com algarismos o número 'quatrocentos e noventa e seis'? | 469 | *496 | 486 | Quatrocentos (400) + noventa (90) + seis (6) forma o número 496. | bncc=EF03MA01 | emoji=🔢 | nivel=2
+? Qual número é formado por 3 centenas, 0 dezenas e 8 unidades? | *308 | 380 | 318 | Com 3 centenas (300), nenhuma dezena (0) e 8 unidades (8), temos o 308. | bncc=EF03MA01 | emoji=🧩 | nivel=2
+? Como se lê o número 435? | *Quatrocentos e trinta e cinco | Quatrocentos e cinquenta e três | Trezentos e quarenta e cinco | O algarismo 4 vale 400, o 3 vale 30 e o 5 vale 5: quatrocentos e trinta e cinco. | bncc=EF03MA01 | emoji=📖 | nivel=2
+? Qual é o número que vem logo antes de 450? | *449 | 451 | 440 | O antecessor de 450 é o número que vem imediatamente antes: 449. | bncc=EF03MA01 | emoji=⬅️ | nivel=2
+? No número 482, quanto vale o algarismo 8? | 81 | 90 | *80 | O algarismo 8 está na ordem das dezenas, por isso vale 80. | bncc=EF03MA01 | emoji=🎯 | nivel=2
+? Qual é a decomposição correta do número 269? | 200 + 90 + 6 | *200 + 60 + 9 | 20 + 60 + 9 | O número 269 tem 2 centenas (200), 6 dezenas (60) e 9 unidades (9). Resposta: 200 + 60 + 9. | bncc=EF03MA01 | emoji=🧱 | nivel=2
+? Qual é o MAIOR número de três algarismos diferentes que podemos formar com 1, 4 e 2? | 412 | *421 | 241 | Colocando o maior algarismo na centena e o próximo na dezena, formamos 421. | bncc=EF03MA01 | emoji=🏆 | nivel=2
+? Qual número é igual a 300 + 90 + 4? | 349 | *394 | 493 | Somando 300 + 90 + 4, encontramos o número 394. | bncc=EF03MA01 | emoji=➕ | nivel=2
+? Na fila do cinema, Lucas pegou a senha 289. Qual é o número da senha seguinte? | 288 | 299 | *290 | Logo depois do 289 vem o 290. | bncc=EF03MA01 | emoji=🎟️ | nivel=2
+? Qual é a ordem do menor para o maior: 372, 327 e 273? | *273, 327 e 372 | 327, 273 e 372 | 372, 327 e 273 | Comparando as centenas e dezenas, a ordem crescente é 273, 327 e 372. | bncc=EF03MA01 | emoji=📶 | nivel=2
+? Como escrevemos 'cento e quatro' usando algarismos? | *104 | 140 | 114 | Cento (100) e quatro (4) não tem dezenas, então escrevemos 104. | bncc=EF03MA01 | emoji=✏️ | nivel=2
+? Qual número tem o algarismo 4 na ordem das centenas e 7 nas unidades? | 471 | *417 | 418 | Em 417, o 4 ocupa as centenas e o 7 ocupa as unidades. | bncc=EF03MA01 | emoji=🔎 | nivel=2
+? Bia contou 415 conchinhas na praia e Pedro contou 451. Quem contou mais conchinhas? | *Pedro (451) | Bia (415) | Contaram a mesma quantidade | Os dois números têm 4 centenas, mas 451 tem 5 dezenas e 415 tem só 1 dezena. Resposta: Pedro (451). | bncc=EF03MA01 | emoji=🐚 | nivel=2
+? Como se lê o número 192? | *Cento e noventa e dois | Cento e vinte e nove | Duzentos e noventa e dois | O número 192 se lê cento e noventa e dois. | bncc=EF03MA01 | emoji=🗣️ | nivel=2
+? Qual número está entre 360 e 370? | 358 | *369 | 375 | O número 369 é maior que 360 e menor que 370. | bncc=EF03MA01 | emoji=📍 | nivel=2
+? Como escrevemos com algarismos o número 'oitocentos e setenta e nove'? | 897 | *879 | 789 | Oitocentos (800) + setenta (70) + nove (9) forma o número 879. | bncc=EF03MA01 | emoji=🔢 | nivel=3
+? Um álbum tem 600 figurinhas e Caio já colou 598. Quantas figurinhas faltam para completar o álbum? | 12 figurinhas | *2 figurinhas | 1 figurinha | Depois do 598 vêm o 599 e o 600, então faltam 2 figurinhas. | bncc=EF03MA01 | emoji=📒 | nivel=3
+? Qual número é formado por 9 centenas, 0 dezenas e 4 unidades? | 940 | 914 | *904 | Com 9 centenas (900), 0 dezenas e 4 unidades, escrevemos 904. | bncc=EF03MA01 | emoji=🧩 | nivel=3
+? No jogo de pontos, Ana fez 740 pontos, Leo fez 704 e Mia fez 744. Quem ficou em segundo lugar? | Mia (744) | *Ana (740) | Leo (704) | Do maior para o menor temos: 744 (1º), 740 (2º) e 704 (3º). Ana ficou em segundo. Resposta: Ana (740). | bncc=EF03MA01 | emoji=🥈 | nivel=3
+? Como se lê o número 863? | Oitocentos e trinta e seis | Seiscentos e oitenta e três | *Oitocentos e sessenta e três | O 8 vale 800, o 6 vale 60 e o 3 vale 3: oitocentos e sessenta e três. | bncc=EF03MA01 | emoji=📖 | nivel=3
+? Qual é o número que vem imediatamente antes de 910? | 911 | *909 | 900 | O antecessor de 910 é 909. | bncc=EF03MA01 | emoji=⬅️ | nivel=3
+? Qual é o MENOR número de três algarismos diferentes que podemos formar com 8, 0 e 5? | 580 | *508 | 509 | O número não começa com zero, então colocamos o 5 na centena e o 0 na dezena: 508. | bncc=EF03MA01 | emoji=🔍 | nivel=3
+? Uma caixa guarda 5 pacotes de 100 folhas e 3 pacotes de 10 folhas. Quantas folhas há ao todo? | 503 folhas | *530 folhas | 350 folhas | 5 centenas (500) + 3 dezenas (30) = 530 folhas. | bncc=EF03MA01 | emoji=📄 | nivel=3
+? Qual é a ordem do maior para o menor: 895, 985 e 859? | *985, 895 e 859 | 985, 859 e 895 | 859, 895 e 985 | 985 é o maior (9 centenas), seguido de 895 e depois 859. Resposta: 985, 895 e 859. | bncc=EF03MA01 | emoji=📉 | nivel=3
+? No número 658, se trocarmos de lugar o algarismo das centenas com o das unidades, qual número formamos? | 685 | 568 | *856 | Trocando o 6 (centena) e o 8 (unidade) de lugar, o 5 fica no meio e formamos 856. | bncc=EF03MA01 | emoji=🔄 | nivel=3
+? Qual número representa 'setecentos e noventa e dois'? | 729 | 972 | *792 | Setecentos (700) + noventa (90) + dois (2) = 792. | bncc=EF03MA01 | emoji=🔢 | nivel=3
+? Pedro estava na página 698 do livro e leu mais 3 páginas. Em qual página ele parou? | *701 | 700 | 711 | Contando 3 páginas depois de 698: 699, 700 e 701. | bncc=EF03MA01 | emoji=📚 | nivel=3
+? Qual é a decomposição correta do número 947? | 900 + 70 + 4 | 90 + 40 + 7 | *900 + 40 + 7 | 947 tem 9 centenas (900), 4 dezenas (40) e 7 unidades (7). Resposta: 900 + 40 + 7. | bncc=EF03MA01 | emoji=🧱 | nivel=3
+? Na escola há 428 meninas e 482 meninos. Qual grupo tem mais alunos? | As meninas (428) | *Os meninos (482) | Os dois têm a mesma quantidade | 482 é maior que 428 porque tem 8 dezenas contra 2 dezenas. Resposta: Os meninos (482). | bncc=EF03MA01 | emoji=🏫 | nivel=3
+? Como se lê o número 906? | Novecentos e sessenta | Seiscentos e nove | *Novecentos e seis | Com 9 centenas e 6 unidades (zero dezenas), lemos novecentos e seis. | bncc=EF03MA01 | emoji=🗣️ | nivel=3
+? Qual número vem logo depois de 799? | *800 | 798 | 810 | O sucessor de 799 é 800. | bncc=EF03MA01 | emoji=➡️ | nivel=3
+? Quantas dezenas inteiras existem no número 600? | 6 dezenas | *60 dezenas | 600 dezenas | Uma centena vale 10 dezenas, então 6 centenas (600) formam 60 dezenas. | bncc=EF03MA01 | emoji=📦 | nivel=3
+? Qual é a ordem do menor para o maior: 950, 905 e 590? | *590, 905 e 950 | 905, 590 e 950 | 950, 905 e 590 | 590 é o menor (5 centenas), depois vem 905 e por último 950. Resposta: 590, 905 e 950. | bncc=EF03MA01 | emoji=📶 | nivel=3
+? Qual número é igual a 800 + 4? | 840 | 814 | *804 | 8 centenas (800) mais 4 unidades (4) resulta em 804. | bncc=EF03MA01 | emoji=➕ | nivel=3
+? Uma trilha tem 1000 metros. Se Júlia já caminhou 995 metros, quantos metros faltam para o final? | 15 metros | 4 metros | *5 metros | De 995 até 1000 faltam 5 metros (996, 997, 998, 999, 1000). | bncc=EF03MA01 | emoji=🥾 | nivel=3
+? Qual é o MAIOR número de três algarismos diferentes formado por 6, 9 e 1? | *961 | 916 | 691 | Colocando os algarismos do maior para o menor (9, 6 e 1), formamos 961. | bncc=EF03MA01 | emoji=🏆 | nivel=3
+? Como escrevemos 'seiscentos e setenta e oito' em algarismos? | 687 | 768 | *678 | Seiscentos (600) + setenta (70) + oito (8) = 678. | bncc=EF03MA01 | emoji=✏️ | nivel=3
+? No número 835, qual algarismo ocupa a ordem das dezenas? | 8 | *3 | 5 | Em 835, o 8 é centena, o 3 é dezena e o 5 é unidade. | bncc=EF03MA01 | emoji=🎯 | nivel=3
+? Qual número está entre 715 e 725 e termina com o algarismo 9? | *719 | 729 | 791 | O número 719 fica entre 715 e 725 e tem 9 nas unidades. | bncc=EF03MA01 | emoji=📍 | nivel=3
+? Como se lê o número 549? | Quinhentos e noventa e quatro | Quatrocentos e cinquenta e nove | *Quinhentos e quarenta e nove | O número 549 se lê quinhentos e quarenta e nove. | bncc=EF03MA01 | emoji=📖 | nivel=3
+? Em uma gincana, a equipe Azul fez 860 pontos e a equipe Verde fez 806. Qual equipe fez MENOS pontos? | Equipe Azul (860) | *Equipe Verde (806) | Empataram | 806 tem 0 dezenas e 860 tem 6 dezenas, então 806 é menor. Resposta: Equipe Verde (806). | bncc=EF03MA01 | emoji=🏁 | nivel=3
+? Qual é o antecessor de 900? | *899 | 890 | 901 | O número que vem imediatamente antes de 900 é 899. | bncc=EF03MA01 | emoji=⬅️ | nivel=3
+? Qual número é formado por 7 centenas, 8 dezenas e 3 unidades? | 738 | 873 | *783 | 7 centenas (700) + 8 dezenas (80) + 3 unidades (3) = 783. | bncc=EF03MA01 | emoji=🧩 | nivel=3
+? Um pacote tem 8 grupos de 100 adesivos. Quantos adesivos há no pacote? | 80 adesivos | *800 adesivos | 808 adesivos | 8 grupos de 100 (8 centenas) correspondem a 800 adesivos. | bncc=EF03MA01 | emoji=⭐ | nivel=3
+? Qual é a ordem do maior para o menor: 670, 760 e 607? | *760, 670 e 607 | 760, 607 e 670 | 607, 670 e 760 | Do maior para o menor: 760 (7 centenas), 670 (6 centenas e 7 dezenas) e 607. Resposta: 760, 670 e 607. | bncc=EF03MA01 | emoji=📉 | nivel=3
+? Como escrevemos 'novecentos e setenta e cinco' com algarismos? | 957 | 795 | *975 | Novecentos (900) + setenta (70) + cinco (5) = 975. | bncc=EF03MA01 | emoji=🔢 | nivel=3
+? Se você tem o número 589 e soma 1 dezena (10), qual número obtém? | 689 | 590 | *599 | Somando 10 a 589, aumentamos 1 na casa das dezenas e chegamos a 599. | bncc=EF03MA01 | emoji=➕ | nivel=3
+? Qual destas placas mostra um número MENOR que 640? | *638 | 645 | 650 | 638 tem 3 dezenas, por isso é menor que 640 (que tem 4 dezenas). | bncc=EF03MA01 | emoji=🪧 | nivel=3
+? Como se lê o número 718? | Setecentos e oitenta e um | Oitocentos e dezessete | *Setecentos e dezoito | O 7 vale 700 e o 18 se lê dezoito: setecentos e dezoito. | bncc=EF03MA01 | emoji=🗣️ | nivel=3
+? Qual número vem logo depois de 998? | *999 | 1000 | 989 | O sucessor de 998 é 999 (que vem logo antes de 1000). | bncc=EF03MA01 | emoji=➡️ | nivel=3

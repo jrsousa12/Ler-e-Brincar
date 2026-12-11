@@ -1,0 +1,770 @@
+[
+  {
+    "id": 1,
+    "enunciado": "Qual é a sílaba mais forte (tônica) da palavra 'chu-vei-ro'?",
+    "opcoes": [
+      "vei",
+      "chu",
+      "ro"
+    ],
+    "correta": 0,
+    "explicacao": "Em 'chuveiro', falamos com mais força a sílaba VEI: chu-VEI-ro (paroxítona).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 2,
+    "enunciado": "Na palavra 'pa-lha-ço', qual sílaba é a tônica?",
+    "opcoes": [
+      "pa",
+      "ço",
+      "lha"
+    ],
+    "correta": 2,
+    "explicacao": "A penúltima sílaba é a mais forte: pa-LHA-ço (paroxítona).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 3,
+    "enunciado": "Qual destas palavras com encontro de consoantes é oxítona (última sílaba mais forte)?",
+    "opcoes": [
+      "cristal",
+      "prato",
+      "livro"
+    ],
+    "correta": 0,
+    "explicacao": "Cristal tem a última sílaba mais forte: cris-TAL (oxítona).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 4,
+    "enunciado": "Na frase 'O coelho pulou no gramado.', qual é a sílaba tônica de 'co-e-lho'?",
+    "opcoes": [
+      "co",
+      "e",
+      "lho"
+    ],
+    "correta": 1,
+    "explicacao": "Em 'coelho', a sílaba E é a mais forte: co-E-lho.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 6,
+    "enunciado": "Qual é a sílaba mais forte da palavra 'di-nhei-ro'?",
+    "opcoes": [
+      "di",
+      "nhei",
+      "ro"
+    ],
+    "correta": 1,
+    "explicacao": "Falamos NHEI com mais força: di-NHEI-ro (paroxítona).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 7,
+    "enunciado": "Como se classifica a palavra 'es-tre-la', que tem a penúltima sílaba mais forte?",
+    "opcoes": [
+      "oxítona",
+      "proparoxítona",
+      "paroxítona"
+    ],
+    "correta": 2,
+    "explicacao": "Estrela tem a penúltima sílaba tônica (es-TRE-la), por isso é paroxítona.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 8,
+    "enunciado": "Qual palavra tem a última sílaba tônica (oxítona) e possui dígrafo?",
+    "opcoes": [
+      "galinha",
+      "caminhão",
+      "mochila"
+    ],
+    "correta": 1,
+    "explicacao": "Caminhão tem a última sílaba mais forte: ca-mi-NHÃO (oxítona).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 9,
+    "enunciado": "Na palavra 'plan-ta-ção', qual é a sílaba mais forte?",
+    "opcoes": [
+      "plan",
+      "ção",
+      "ta"
+    ],
+    "correta": 1,
+    "explicacao": "As palavras terminadas em -ção têm a última sílaba tônica: plan-ta-ÇÃO.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 10,
+    "enunciado": "Qual palavra tem a mesma posição de sílaba tônica que 'bi-lhe-te'?",
+    "opcoes": [
+      "jacaré",
+      "pássaro",
+      "espelho"
+    ],
+    "correta": 2,
+    "explicacao": "Bilhete (bi-LHE-te) e espelho (es-PE-lho) são paroxítonas.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 11,
+    "enunciado": "Na frase 'Clara ganhou um brinco bonito.', qual é a sílaba tônica de 'brin-co'?",
+    "opcoes": [
+      "brin",
+      "co",
+      "brin-co"
+    ],
+    "correta": 0,
+    "explicacao": "Brinco tem a penúltima sílaba mais forte: BRIN-co (paroxítona).",
+    "tiposErradas": [
+      "conta-errada",
+      "junta-separa"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 13,
+    "enunciado": "Qual é a sílaba mais forte da palavra 're-po-lho'?",
+    "opcoes": [
+      "re",
+      "lho",
+      "po"
+    ],
+    "correta": 2,
+    "explicacao": "Em 'repolho', a sílaba PO é a mais forte: re-PO-lho.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 14,
+    "enunciado": "Como se classifica a palavra 'prín-ci-pe', que tem a antepenúltima sílaba tônica?",
+    "opcoes": [
+      "proparoxítona",
+      "paroxítona",
+      "oxítona"
+    ],
+    "correta": 0,
+    "explicacao": "Toda palavra com a antepenúltima sílaba mais forte é proparoxítona.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 15,
+    "enunciado": "Na palavra 'ca-chor-ro', qual sílaba falamos com mais força?",
+    "opcoes": [
+      "ca",
+      "ro",
+      "chor"
+    ],
+    "correta": 2,
+    "explicacao": "A penúltima sílaba é a mais forte: ca-CHOR-ro (paroxítona).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 2
+  },
+  {
+    "id": 16,
+    "enunciado": "Leia: 'O astronauta observou as estrelas pelo telescópio.' Qual palavra da frase é proparoxítona?",
+    "opcoes": [
+      "telescópio",
+      "astronauta",
+      "observou"
+    ],
+    "correta": 0,
+    "explicacao": "Telescópio tem a antepenúltima sílaba tônica: te-les-CÓ-pio.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 17,
+    "enunciado": "Qual é a sílaba tônica da palavra 'bi-ci-cle-ta'?",
+    "opcoes": [
+      "ci",
+      "ta",
+      "cle"
+    ],
+    "correta": 2,
+    "explicacao": "Bicicleta é paroxítona, com a sílaba CLE mais forte: bi-ci-CLE-ta.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 18,
+    "enunciado": "Leia: 'O jacaré descansava na margem do rio.' Qual palavra da frase é oxítona?",
+    "opcoes": [
+      "margem",
+      "descansava",
+      "jacaré"
+    ],
+    "correta": 2,
+    "explicacao": "Jacaré tem a última sílaba tônica com acento agudo: ja-ca-RÉ.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 19,
+    "enunciado": "Qual palavra tem a mesma posição de sílaba tônica que 'ar-má-rio'?",
+    "opcoes": [
+      "computador",
+      "cadeira",
+      "lâmpada"
+    ],
+    "correta": 1,
+    "explicacao": "Armário (ar-MÁ-rio) e cadeira (ca-DEI-ra) são paroxítonas.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 20,
+    "enunciado": "Leia: 'A professora organizou uma gincana divertida.' Qual é a sílaba tônica de 'pro-fes-so-ra'?",
+    "opcoes": [
+      "so",
+      "fes",
+      "ra"
+    ],
+    "correta": 0,
+    "explicacao": "Professora é paroxítona, com a penúltima sílaba mais forte: pro-fes-SO-ra.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 21,
+    "enunciado": "Qual grupo apresenta apenas palavras paroxítonas (penúltima sílaba tônica)?",
+    "opcoes": [
+      "abacaxi e maracujá",
+      "borboleta e joaninha",
+      "médico e mágico"
+    ],
+    "correta": 1,
+    "explicacao": "Borboleta (bor-bo-LE-ta) e joaninha (jo-a-NI-nha) têm a penúltima sílaba forte.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 22,
+    "enunciado": "Leia: 'O hipopótamo mergulhou na lagoa tranquila.' Qual palavra da frase é proparoxítona?",
+    "opcoes": [
+      "mergulhou",
+      "tranquila",
+      "hipopótamo"
+    ],
+    "correta": 2,
+    "explicacao": "Hipopótamo tem a antepenúltima sílaba mais forte: hi-po-PÓ-ta-mo.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 23,
+    "enunciado": "Qual é a sílaba tônica da palavra 'e-le-tri-cis-ta'?",
+    "opcoes": [
+      "cis",
+      "tri",
+      "ta"
+    ],
+    "correta": 0,
+    "explicacao": "Eletricista tem a penúltima sílaba tônica: e-le-tri-CIS-ta (paroxítona).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 24,
+    "enunciado": "Leia: 'O padeiro assou pães e biscoitos crocantes.' Qual palavra tem a última sílaba tônica (oxítona)?",
+    "opcoes": [
+      "padeiro",
+      "assou",
+      "crocantes"
+    ],
+    "correta": 1,
+    "explicacao": "Assou tem a última sílaba mais forte: as-SOU (oxítona).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 25,
+    "enunciado": "Qual destas palavras proparoxítonas está escrita com o acento na sílaba tônica certa?",
+    "opcoes": [
+      "helicoptéro",
+      "helícoptero",
+      "helicóptero"
+    ],
+    "correta": 2,
+    "explicacao": "A antepenúltima sílaba CÓP é a mais forte: he-li-CÓP-te-ro.",
+    "tiposErradas": [
+      "sinal-errado",
+      "sinal-errado"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 26,
+    "enunciado": "Leia: 'O carrossel colorido girava ao som de música.' Qual palavra da frase é oxítona?",
+    "opcoes": [
+      "carrossel",
+      "girava",
+      "música"
+    ],
+    "correta": 0,
+    "explicacao": "Carrossel tem a última sílaba mais forte: car-ros-SEL (oxítona).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 27,
+    "enunciado": "Qual é a sílaba mais forte da palavra 'tra-ves-sei-ro'?",
+    "opcoes": [
+      "ves",
+      "sei",
+      "ro"
+    ],
+    "correta": 1,
+    "explicacao": "Travesseiro é paroxítona, com a sílaba SEI mais forte: tra-ves-SEI-ro.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 28,
+    "enunciado": "Leia: 'O espetáculo de circo encantou o público.' Qual palavra tem a sílaba forte no final (oxítona)?",
+    "opcoes": [
+      "espetáculo",
+      "público",
+      "encantou"
+    ],
+    "correta": 2,
+    "explicacao": "Encantou tem a última sílaba tônica: en-can-TOU (oxítona).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 29,
+    "enunciado": "Qual palavra abaixo tem a última sílaba tônica (oxítona) e termina com L?",
+    "opcoes": [
+      "automóvel",
+      "girassol",
+      "fácil"
+    ],
+    "correta": 1,
+    "explicacao": "Girassol tem a última sílaba mais forte: gi-ras-SOL (oxítona).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 30,
+    "enunciado": "Leia: 'A melancia gelada refrescou as crianças.' Qual é a sílaba tônica de 'me-lan-ci-a'?",
+    "opcoes": [
+      "lan",
+      "ci",
+      "a"
+    ],
+    "correta": 1,
+    "explicacao": "Melancia tem a sílaba CI como a mais forte: me-lan-CI-a (paroxítona).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 31,
+    "enunciado": "Qual grupo tem apenas palavras proparoxítonas (antepenúltima sílaba tônica)?",
+    "opcoes": [
+      "morango e abacaxi",
+      "melancia e goiaba",
+      "abóbora e pêssego"
+    ],
+    "correta": 2,
+    "explicacao": "Abóbora (a-BÓ-bo-ra) e pêssego (PÊS-se-go) têm a antepenúltima sílaba tônica.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 32,
+    "enunciado": "Leia: 'O bombeiro subiu rápido pela escada.' Qual palavra da frase é paroxítona?",
+    "opcoes": [
+      "subiu",
+      "bombeiro",
+      "rápido"
+    ],
+    "correta": 1,
+    "explicacao": "Bombeiro tem a penúltima sílaba mais forte (bom-BEI-ro); subiu é oxítona e rápido é proparoxítona.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 33,
+    "enunciado": "Qual é a sílaba tônica da palavra 'brin-ca-dei-ra'?",
+    "opcoes": [
+      "dei",
+      "ca",
+      "ra"
+    ],
+    "correta": 0,
+    "explicacao": "Brincadeira é paroxítona, com a sílaba DEI mais forte: brin-ca-DEI-ra.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 34,
+    "enunciado": "Leia: 'O mágico tirou um lenço colorido da cartola.' Qual palavra é proparoxítona?",
+    "opcoes": [
+      "colorido",
+      "cartola",
+      "mágico"
+    ],
+    "correta": 2,
+    "explicacao": "Mágico tem a antepenúltima sílaba mais forte: MÁ-gi-co (proparoxítona).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 35,
+    "enunciado": "Qual palavra tem a mesma posição de sílaba tônica que 'com-pu-ta-dor'?",
+    "opcoes": [
+      "geladeira",
+      "bicicleta",
+      "ventilador"
+    ],
+    "correta": 2,
+    "explicacao": "Computador (com-pu-ta-DOR) e ventilador (ven-ti-la-DOR) são oxítonas.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 36,
+    "enunciado": "Leia: 'A tartaruga caminhou devagar até a sombra.' Qual é a sílaba tônica de 'de-va-gar'?",
+    "opcoes": [
+      "va",
+      "gar",
+      "de"
+    ],
+    "correta": 1,
+    "explicacao": "Devagar tem a última sílaba mais forte: de-va-GAR (oxítona).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 37,
+    "enunciado": "Qual destas palavras é oxítona e está escrita corretamente?",
+    "opcoes": [
+      "amendoim",
+      "amendoím",
+      "amendoin"
+    ],
+    "correta": 0,
+    "explicacao": "Amendoim tem a última sílaba tônica (a-men-do-IM) e não leva acento.",
+    "tiposErradas": [
+      "sobra-letra",
+      "troca-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 38,
+    "enunciado": "Leia: 'As crianças brincaram no parquinho até escurecer.' Qual palavra da frase é oxítona?",
+    "opcoes": [
+      "parquinho",
+      "crianças",
+      "escurecer"
+    ],
+    "correta": 2,
+    "explicacao": "Escurecer tem a última sílaba mais forte: es-cu-re-CER (oxítona).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 39,
+    "enunciado": "Qual é a sílaba tônica da palavra 'ge-la-dei-ra'?",
+    "opcoes": [
+      "dei",
+      "la",
+      "ra"
+    ],
+    "correta": 0,
+    "explicacao": "Geladeira tem a penúltima sílaba mais forte: ge-la-DEI-ra (paroxítona).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 40,
+    "enunciado": "Leia: 'O semáforo ficou vermelho na avenida.' Qual palavra da frase é proparoxítona?",
+    "opcoes": [
+      "semáforo",
+      "vermelho",
+      "avenida"
+    ],
+    "correta": 0,
+    "explicacao": "Semáforo tem a antepenúltima sílaba tônica: se-MÁ-fo-ro.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 41,
+    "enunciado": "Qual palavra tem a última sílaba tônica (oxítona) e possui CH?",
+    "opcoes": [
+      "cachorro",
+      "chapéu",
+      "mochila"
+    ],
+    "correta": 1,
+    "explicacao": "Chapéu tem a última sílaba mais forte: cha-PÉU (oxítona).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 42,
+    "enunciado": "Leia: 'O carteiro entregou uma carta importante.' Qual é a sílaba tônica de 'en-tre-gou'?",
+    "opcoes": [
+      "tre",
+      "gou",
+      "en"
+    ],
+    "correta": 1,
+    "explicacao": "Entregou tem a última sílaba mais forte: en-tre-GOU (oxítona).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 43,
+    "enunciado": "Qual destas palavras paroxítonas está escrita corretamente?",
+    "opcoes": [
+      "assúcar",
+      "açucar",
+      "açúcar"
+    ],
+    "correta": 2,
+    "explicacao": "Açúcar tem a penúltima sílaba tônica com acento agudo e Ç: a-ÇÚ-car.",
+    "tiposErradas": [
+      "troca-letra",
+      "falta-letra"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 44,
+    "enunciado": "Leia: 'A biblioteca da escola ganhou livros novos.' Qual palavra é proparoxítona?",
+    "opcoes": [
+      "biblioteca",
+      "nenhuma delas",
+      "escola"
+    ],
+    "correta": 1,
+    "explicacao": "Biblioteca (bi-bli-o-TE-ca), escola (es-CO-la), ganhou (oxítona), livros e novos não são proparoxítonas.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 45,
+    "enunciado": "Qual é a sílaba tônica da palavra 'pas-sa-ri-nho'?",
+    "opcoes": [
+      "sa",
+      "nho",
+      "ri"
+    ],
+    "correta": 2,
+    "explicacao": "Passarinho tem a penúltima sílaba mais forte: pas-sa-RI-nho (paroxítona).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 46,
+    "enunciado": "Leia: 'O crocodilo nadou rápido pelo rio.' Qual palavra da frase é oxítona?",
+    "opcoes": [
+      "crocodilo",
+      "nadou",
+      "rápido"
+    ],
+    "correta": 1,
+    "explicacao": "Nadou tem a última sílaba mais forte: na-DOU (oxítona).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 47,
+    "enunciado": "Qual par apresenta uma palavra oxítona e uma palavra proparoxítona?",
+    "opcoes": [
+      "banana e laranja",
+      "abacaxi e lâmpada",
+      "cavalo e girafa"
+    ],
+    "correta": 1,
+    "explicacao": "Abacaxi (a-ba-ca-XI) é oxítona e lâmpada (LÂM-pa-da) é proparoxítona.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 48,
+    "enunciado": "Leia: 'A ginástica faz muito bem para a saúde.' Qual palavra é proparoxítona?",
+    "opcoes": [
+      "ginástica",
+      "saúde",
+      "muito"
+    ],
+    "correta": 0,
+    "explicacao": "Ginástica tem a antepenúltima sílaba mais forte: gi-NÁS-ti-ca.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 49,
+    "enunciado": "Qual é a sílaba mais forte da palavra 'mar-ga-ri-da'?",
+    "opcoes": [
+      "ri",
+      "ga",
+      "da"
+    ],
+    "correta": 0,
+    "explicacao": "Margarida tem a penúltima sílaba tônica: mar-ga-RI-da (paroxítona).",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  },
+  {
+    "id": 50,
+    "enunciado": "Leia: 'O picolé de maracujá estava delicioso.' Quais palavras da frase são oxítonas?",
+    "opcoes": [
+      "picolé e maracujá",
+      "estava e delicioso",
+      "picolé e delicioso"
+    ],
+    "correta": 0,
+    "explicacao": "Picolé (pi-co-LÉ) e maracujá (ma-ra-cu-JÁ) têm a última sílaba mais forte.",
+    "tiposErradas": [
+      "conta-errada",
+      "conta-errada"
+    ],
+    "nivel": 3
+  }
+]
