@@ -40,7 +40,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
     await montar(s);
   }
   await p.click('text=Concluir');
-  ok(await p.evaluate(() => LB.app.tela === 'portugues' && LB.app.concluidos.silabas === true), 'concluir volta e marca feito');
+  ok(await p.evaluate(() => LB.app.tela === 'portugues' && !LB.app.concluidos.silabas), 'rodada com erro: volta para a matéria sem marcar feito (só 100% de primeira conclui)');
   // Concluir pode abrir a festa de nível ou um selo novo: a comemoração cobre a tela até ser fechada
   // (aparece com atraso, e vários vêm em fila): espera e fecha todas
   await p.waitForTimeout(1200);
