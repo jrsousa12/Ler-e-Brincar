@@ -3,7 +3,8 @@ LB.usarLetraFalta = function (ctx) {
   'use strict';
   const r = LB.rodada(ctx, {
     id: 'letrafalta', habilidade: 'EF02LP01', titulo: 'Letra que falta',
-    sortear: () => LB.letraFaltaRegras.sortearRodada(),
+    banco: () => (LB.silabas || []).length, chave: d => d.id,
+    sortear: () => LB.letraFaltaRegras.sortearRodada(LB.metaJogo.pendentes(ctx, 'letrafalta', LB.silabas || [], 8)),
     frase: d => d.fala,
     textos: {
       erro: valor => 'Com ' + valor + ' não fica certo. Olhe a figura e tente outra!',

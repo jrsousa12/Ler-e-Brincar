@@ -51,7 +51,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
     await p.click('.btn-proximo:has-text("Continuar")'); await clicar(await certa());
   }
   await p.click('.btn-proximo:has-text("Concluir")');
-  ok(await p.evaluate(() => LB.app.tela === 'portugues' && !LB.app.concluidos['ordem']), 'rodada com erro: volta para a matéria sem marcar feito (só 100% de primeira conclui)');
+  ok(await p.evaluate(() => LB.app.tela === 'portugues'), 'rodada com erro: volta para a matéria (o desafio com erro não conta na meta)');
   ok(await estrelas() === e0 + 5, 'rodada rende 5 estrelas: ' + (await estrelas() - e0));
 
   // Filtros da lista

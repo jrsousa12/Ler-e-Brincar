@@ -28,6 +28,7 @@
     "t_offline": "testes/t_offline.js",
     "t_app": "testes/t_app.js",
     "t_silabas": "testes/t_silabas.js",
+    "t_metajogo": "testes/t_metajogo.js",
     "t_gerar_silabas": "testes/t_gerar_silabas.js",
     "t_brincadeiras": "testes/t_brincadeiras.js",
     "t_mercado": "testes/t_mercado.js",
@@ -1172,6 +1173,15 @@
     ],
     "js/escritacerta.js": [
       "t_figuras_lp"
+    ],
+    "js/metajogo.js": [
+      "t_metajogo",
+      "t_rodada",
+      "t_app",
+      "t_materias"
+    ],
+    "testes/t_metajogo.js": [
+      "t_metajogo"
     ],
     "js/equilibrio.js": [
       "t_sorteio",

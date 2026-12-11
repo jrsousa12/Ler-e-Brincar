@@ -1,13 +1,13 @@
 // Guarda o app no aparelho para funcionar sem internet.
 // Ao mudar qualquer arquivo da lista, aumente VERSAO (o teste testes/t_offline.js confere a lista).
 'use strict';
-const VERSAO = 'lb-v191';
+const VERSAO = 'lb-v192';
 const ARQUIVOS = [
   './', 'index.html', 'manifest.json',
   'css/fontes.css', 'css/base.css', 'css/pecas/cabecalho.css', 'css/pecas/botoes.css', 'css/pecas/cartao.css', 'css/pecas/opcao.css', 'css/pecas/etiquetas.css', 'css/pecas/janelas.css', 'css/pecas/mascote.css', 'css/pecas/progresso.css', 'css/telas/inicio.css', 'css/telas/missao.css', 'css/telas/historias.css', 'css/telas/listas.css', 'css/telas/colorir.css', 'css/telas/selos.css', 'css/telas/jornada.css', 'css/telas/album.css', 'css/telas/cuidar.css', 'css/telas/responsavel.css', 'css/telas/silabas.css', 'css/telas/memoria.css', 'css/telas/somfigura.css', 'css/telas/mercado.css', 'css/telas/trem.css', 'css/telas/ordem.css', 'css/telas/pacote.css', 'css/telas/relogio.css', 'css/telas/regua.css', 'css/telas/formas.css', 'css/telas/grafico.css', 'css/telas/ditado.css', 'css/telas/letrafalta.css', 'css/telas/ortografia.css', 'css/telas/frase.css', 'css/telas/rimas.css', 'css/telas/pontuacao.css', 'css/telas/dourado.css', 'css/telas/metade.css', 'css/telas/reta.css', 'css/telas/parimpar.css', 'css/tema-creme.css', 'css/tema-clau.css', 'css/escuro.css', 'css/impressao.css', 'css/tablet.css', 'css/movimento.css',
   'vendor/vue.global.prod.js', 'vendor/dexie.min.js',
   'conteudo/historias.js', 'conteudo/lp.js', 'conteudo/mat.js', 'conteudo/colorir.js', 'conteudo/silabas.js', 'conteudo/mercado.js', 'conteudo/ordem.js', 'conteudo/listas.js',
-  'js/avisoerro.js', 'js/respostas.js', 'js/equilibrio.js', 'js/sorteio.js', 'js/banco.js', 'js/registrar-sw.js',
+  'js/avisoerro.js', 'js/respostas.js', 'js/equilibrio.js', 'js/metajogo.js', 'js/sorteio.js', 'js/banco.js', 'js/registrar-sw.js',
   'js/backup.js', 'js/voz.js', 'js/escritacerta.js', 'js/elogios.js', 'js/festa.js', 'js/tentativas.js', 'js/evolucao.js', 'js/resumosemana.js', 'js/impressao.js', 'js/nomeshab.js', 'js/nivel.js', 'js/caderno.js', 'js/pergunta.js', 'js/missao.js', 'js/capivara-pelo.js', 'js/capivara-patas.js', 'js/capivara-rosto.js', 'js/capivara-roupas.js', 'js/capivara.js', 'js/mascote.js', 'js/rodada.js', 'js/rolagem.js', 'js/voltar.js', 'js/ondeparou.js', 'js/jornada.js', 'js/telas/jornada.js', 'js/moldes/jornada.js', 'js/cuidar.js', 'js/telas/cuidar.js', 'js/moldes/cuidar.js', 'js/album.js', 'js/telas/album.js', 'js/moldes/album.js', 'js/sequencia.js', 'js/telas/sequencia.js',
   'js/telas/responsavel.js', 'js/moldes/missao.js', 'js/moldes/responsavel.js',
   'js/telas/historias.js', 'js/telas/atividades.js', 'js/telas/materias.js', 'js/telas/topo.js', 'js/telas/colorir.js', 'js/telas/silabas.js', 'js/moldes/abas.js', 'js/moldes/silabas.js',

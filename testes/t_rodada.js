@@ -15,15 +15,15 @@ caixa.LB = { festa: { erro: () => anotado.festa.push('erro'), acerto: () => anot
 vm.createContext(caixa);
 vm.runInContext(fs.readFileSync(path.join(raiz, 'vendor/vue.global.prod.js'), 'utf8') + ';this.Vue = Vue;', caixa);
 vm.runInContext(fs.readFileSync(path.join(raiz, 'js/equilibrio.js'), 'utf8'), caixa);
+vm.runInContext(fs.readFileSync(path.join(raiz, 'js/metajogo.js'), 'utf8'), caixa);
 vm.runInContext(fs.readFileSync(path.join(raiz, 'js/rodada.js'), 'utf8'), caixa);
 const { ref } = caixa.Vue;
 caixa.LB.materiaDe = { teste: 'matematica' };   // onde fica a brincadeira (js/telas/materias.js)
 
-const ctx = { tela: ref('atividades'), estrelas: ref(0), ajustes: ref({ som: true }), concluidos: {}, falados: [], terminou: null };
+const ctx = { tela: ref('atividades'), estrelas: ref(0), ajustes: ref({ som: true }), concluidos: ref({}), falados: [], terminou: null };
 ctx.falarSozinho = t => ctx.falados.push(t);
-ctx.marcarConcluido = id => { ctx.concluidos[id] = true; };
-ctx.progresso = {};
-ctx.anotarProgresso = (id, pct) => { ctx.progresso[id] = Math.max(pct, ctx.progresso[id] || 0); };
+ctx.marcarConcluido = id => { ctx.concluidos.value = { ...ctx.concluidos.value, [id]: true }; };
+ctx.progresso = ref({});
 ctx.terminarItem = padrao => { ctx.terminou = padrao; };
 
 // Rodada de 3 desafios: o do meio tem 2 perguntas.
@@ -71,22 +71,29 @@ ok(ctx.estrelas.value === 3 && r.estado.value === 'correto', 'acertou() manual (
 ok(r.ultimo.value, 'último desafio reconhecido');
 r.seguir();
 ok(r.atual.value.nome === 'c', 'seguir no último não passa do fim');
-ok(r.mensagem.value.includes('75%') && r.mensagem.value.includes('acerte tudo de primeira'), 'última pergunta com erro antes: avisa a % de primeira');
+ok(r.mensagem.value.includes('Meta de hoje: 2 de 3'), 'desafio limpo: mostra a meta do dia (o "a" teve erro e não conta)');
 r.concluir();
-ok(ctx.concluidos.teste !== true && ctx.terminou === 'matematica', 'rodada com erro (75%): NÃO conclui o jogo, mas volta para a matéria');
-ok(ctx.progresso.teste === 75, 'rodada com erro: guarda a % da rodada para a barra');
+ok(ctx.concluidos.value.teste !== true && ctx.terminou === 'matematica', 'meta ainda não cumprida: NÃO marca ✓, mas volta para a matéria');
+ok(caixa.LB.metaJogo.pct(ctx, 'teste') === 67, 'barra: 2 de 3 desafios = 67%');
 
-// Rodada perfeita (100% de primeira): conclui e a barra vai a 100
+// Nova rodada: o 3º desafio limpo cumpre a meta do dia, marca ✓ e o jogo continua livre
 ctx.terminou = null;
 r.abrir();
-['a', 'b', 'b', 'c'].forEach((_, k) => {
-  const q = r.pergunta.value;
-  r.escolher(q.certa);
-  if (k < 3) r.seguir();
-});
-ok(!r.mensagem.value.includes('de primeira'), 'rodada perfeita: sem aviso de % na última');
+r.escolher(r.pergunta.value.certa);
+ok(r.mensagem.value.includes('Meta de hoje cumprida') && ctx.concluidos.value.teste === true, 'meta do dia cumprida: ✓ e aviso de que pode jogar de novo');
+ok(caixa.LB.metaJogo.pct(ctx, 'teste') === 100, 'barra em 100%');
+r.seguir();
+r.escolher(r.pergunta.value.certa);
+r.seguir();
+r.escolher(r.pergunta.value.certa);
+ok(r.estado.value === 'correto' && r.mensagem.value.includes('já cumprida'), 'depois da meta: segue jogando, sem bloqueio');
 r.concluir();
-ok(ctx.concluidos.teste === true && ctx.progresso.teste === 100 && ctx.terminou === 'matematica', 'rodada 100% de primeira: conclui e guarda 100%');
+ok(ctx.concluidos.value.teste === true && ctx.terminou === 'matematica', 'meta cumprida: o ✓ continua');
+
+// Virou o dia: o ✓ sai e a contagem zera
+ctx.progresso.value = { teste: { dia: '2000-01-01', n: 3 } };
+caixa.LB.metaJogo.virarDia(ctx);
+ok(!ctx.concluidos.value.teste && caixa.LB.metaJogo.pct(ctx, 'teste') === 0, 'outro dia: sem ✓ e barra em 0%');
 
 const nomes = Object.keys(r.exportar('Teste'));
 ['abrirTeste', 'escolherTeste', 'seguirTeste', 'concluirTeste', 'perguntaTeste', 'estadoTeste', 'ultimoTeste', 'indiceTeste', 'listaTeste']

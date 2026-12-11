@@ -37,8 +37,8 @@ LB.usarMaterias = function (ctx, atividades) {
     atividades.filtroMateria.value = materia;
     ctx.irPara('atividades');
   }
-  // Barra de % dos cartões: jogo = melhor rodada (100 = concluído); Questões, Contas e Histórias = feitas ÷ total.
-  const progressoDe = (id) => ctx.concluidos.value[id] ? 100 : (ctx.progresso.value[id] || 0);
+  // Barra de % dos cartões: jogo = meta do jogo (js/metajogo.js); Questões, Contas e Histórias = feitas ÷ total.
+  const progressoDe = (id) => LB.metaJogo.pct(ctx, id);
   const pctDe = (lista) => lista.length ? Math.round(100 * lista.filter(x => ctx.concluidos.value[x.id]).length / lista.length) : 0;
   const pctQuestoes = Vue.computed(() => pctDe(LB.CONTEUDO.activities.filter(a => a.materia === 'lingua-portuguesa')));
   const pctContas = Vue.computed(() => pctDe(LB.CONTEUDO.activities.filter(a => a.materia === 'matematica')));

@@ -33,7 +33,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
   ok(await p.locator('.carta-memoria.achada').count() === 8, 'todos os pares achados');
   ok(await estrelas() === e0 + 4, 'ganha 1 estrela por par');
   await p.click('text=Concluir');
-  ok(await p.evaluate(() => LB.app.tela === 'portugues' && !LB.app.concluidos.memoria), 'memória com par errado: volta sem marcar feito (só 100% de primeira conclui)');
+  ok(await p.evaluate(() => LB.app.tela === 'portugues'), 'memória com par errado: volta para a matéria');
 
   // SOM E FIGURA
   await p.click('text=Som e Figura');
@@ -57,7 +57,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
     await p.click(k < rod - 1 ? 'text=Próxima' : 'text=Concluir');
   }
   ok(await estrelas() === e1 + rod, 'ganha 1 estrela por rodada');
-  ok(await p.evaluate(() => LB.app.tela === 'portugues' && !LB.app.concluidos['som-figura']), 'som e figura com erro: volta sem marcar feito (só 100% de primeira conclui)');
+  ok(await p.evaluate(() => LB.app.tela === 'portugues'), 'som e figura com erro: volta para a matéria');
   // LISTA DE ATIVIDADES em grade: mesmo título vira um cartão; tocar abre uma atividade ainda não feita
   const g = await p.evaluate(() => ({ n: LB.app.gruposAtividades.length, total: LB.app.atividadesFiltradas.length }));
   ok(g.n > 0 && g.n < g.total, 'atividades agrupadas por título (' + g.n + ' cartões)');

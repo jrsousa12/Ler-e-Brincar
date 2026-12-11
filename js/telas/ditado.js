@@ -8,7 +8,8 @@ LB.usarDitado = function (ctx) {
 
   const r = LB.rodada(ctx, {
     id: 'ditado', habilidade: 'EF02LP01', titulo: 'Ditado',
-    sortear: () => LB.ditadoRegras.sortearRodada(),
+    banco: () => (LB.silabas || []).length, chave: d => d.id,
+    sortear: () => LB.ditadoRegras.sortearRodada(LB.metaJogo.pendentes(ctx, 'ditado', LB.silabas || [], 8)),
     frase: d => d.fala,
     aoCarregar: d => { casas.value = Array(d.palavra.length).fill(null); teclas.value = LB.ditadoRegras.teclado(d.palavra); }
   });

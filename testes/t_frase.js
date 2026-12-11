@@ -55,7 +55,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
   ok(await p.locator('.feedback-jogo.correto').count() === 1 && await estrelas() === e0 + 1, 'acerto: 1 estrela');
   for (let i = 0; i < 4; i++) { await p.click('.btn-proximo:has-text("Próxima")'); await montar(await palavras()); }
   await p.click('.btn-proximo:has-text("Concluir")');
-  ok(await p.evaluate(() => LB.app.tela === 'portugues' && !LB.app.concluidos['frase']), 'rodada com erro: volta para a matéria sem marcar feito (só 100% de primeira conclui)');
+  ok(await p.evaluate(() => LB.app.tela === 'portugues'), 'rodada com erro: volta para a matéria (o desafio com erro não conta na meta)');
   ok(await estrelas() === e0 + 5, 'rodada rende 5 estrelas: ' + (await estrelas() - e0));
 
   await p.evaluate(() => LB.app.irPara('matematica'));

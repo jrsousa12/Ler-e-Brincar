@@ -9,7 +9,8 @@
 //        textos: { erro: (valor, d, q) => 'msg', acerto: (q, d, final) => ['msg na tela', 'frase falada'] } });
 //      return { ...r.exportar('Trem') }   // abrirTrem, escolherTrem, perguntaTrem, estadoTrem...
 // Equilíbrio: a resposta certa cai nos lugares por igual (js/equilibrio.js), pergunta a pergunta.
-// Concluir: o jogo só vira "concluído" se a rodada toda for acertada DE PRIMEIRA (100%); a melhor % fica em ctx.progresso.
+// Meta: cada desafio acertado de primeira (sem nenhum erro) conta na meta do jogo (js/metajogo.js): o banco inteiro
+//   (cfg.banco: () => total, cfg.chave: d => id) ou 3 desafios por dia. O jogo nunca trava: dá para jogar de novo.
 // A estrela vem só ao acertar a última pergunta de cada desafio. Teste: testes/t_rodada.js
 LB.rodada = function (ctx, cfg) {
   'use strict';
@@ -23,12 +24,12 @@ LB.rodada = function (ctx, cfg) {
   const etapasDe = d => (cfg.etapas ? cfg.etapas(d) : null) || [d];
   let tentativa = 0;              // erros + acertos da pergunta atual (para o registro de respostas)
   let errosNaPergunta = 0;        // erros da pergunta atual (acertar de primeira = 0)
-  let certasDePrimeira = 0;       // perguntas da rodada acertadas sem errar nenhuma vez
-  let totalPerguntas = 0;         // perguntas da rodada (todas as etapas de todos os desafios)
+  let errosNoDesafio = 0;         // erros do desafio atual (todas as etapas): limpo = conta na meta
   const MATERIAS = { portugues: 'lingua-portuguesa', matematica: 'matematica' };
   const somLigado = () => ctx.ajustes.value.som !== false;
   const chaveNivel = cfg.niveis ? 'jogo:' + cfg.id : null;   // nível próprio da brincadeira
   if (chaveNivel) LB.nivel.definir(chaveNivel, cfg.niveis, cfg.titulo || cfg.id);
+  LB.metaJogo.registrar(cfg.id, cfg.banco);
 
   const atual = computed(() => lista.value[indice.value]);
   const pergunta = computed(() => atual.value ? etapasDe(atual.value)[etapa.value] : null);
@@ -55,13 +56,11 @@ LB.rodada = function (ctx, cfg) {
     if (i >= 0) q.opcoes = LB.equilibrio.colocar(q.opcoes, i);
   }
 
-  // % de perguntas acertadas de primeira na rodada (100 = rodada perfeita).
-  const percentual = () => totalPerguntas ? Math.round(100 * certasDePrimeira / totalPerguntas) : 100;
-
   function carregar() {
     etapa.value = 0;
     tentativa = 0;
     errosNaPergunta = 0;
+    errosNoDesafio = 0;
     equilibrar(pergunta.value);
     limpar();
     if (cfg.aoCarregar) cfg.aoCarregar(atual.value);
@@ -74,8 +73,6 @@ LB.rodada = function (ctx, cfg) {
     if (!sorteados || !sorteados.length) return;   // sem conteúdo: não abre a tela
     lista.value = sorteados;
     indice.value = 0;
-    certasDePrimeira = 0;
-    totalPerguntas = sorteados.reduce((soma, d) => soma + etapasDe(d).length, 0);
     carregar();
     ctx.tela.value = cfg.id;
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -85,19 +82,25 @@ LB.rodada = function (ctx, cfg) {
     estado.value = 'tentar-novamente';
     mensagem.value = texto;
     errosNaPergunta += 1;
+    errosNoDesafio += 1;
     registrar(false);
     LB.festa.erro(somLigado());
+  }
+
+  // Desafio limpo (sem erro): conta na meta do jogo e devolve a frase que mostra onde ela está.
+  function metaDoJogo() {
+    const m = LB.metaJogo.anotar(ctx, cfg.id, cfg.chave ? cfg.chave(atual.value) : undefined);
+    if (m.novo) return cfg.banco ? ' 🏆 Você acertou todo o banco do jogo! ✓' : ' 🏆 Meta de hoje cumprida! ✓ Se quiser, pode jogar de novo.';
+    if (cfg.banco) return ' Você já acertou ' + m.n + ' de ' + m.total + '.';
+    return m.feito ? ' Meta de hoje já cumprida. ✓' : ' Meta de hoje: ' + m.n + ' de ' + m.total + '.';
   }
 
   // Acerto: festa, voz e, se for a última pergunta do desafio, 1 estrela.
   function acertou(texto, fala) {
     estado.value = 'correto';
-    if (errosNaPergunta === 0) certasDePrimeira += 1;
     mensagem.value = texto;
-    if (ultimo.value && percentual() < 100) {
-      mensagem.value += ' Você acertou ' + percentual() + '% de primeira. Para ganhar o ✓ do jogo, acerte tudo de primeira!';
-    }
     registrar(true);
+    if (etapaFinal() && errosNoDesafio === 0) mensagem.value += metaDoJogo();
     if (etapaFinal()) ctx.estrelas.value += 1;
     LB.festa.acerto(somLigado());
     if (fala) LB.voz.falar(fala);
@@ -119,13 +122,10 @@ LB.rodada = function (ctx, cfg) {
   }
 
   function concluir() {
-    const pct = percentual();
-    if (ctx.anotarProgresso) ctx.anotarProgresso(cfg.id, pct);   // guarda a melhor rodada (barra de % nos cartões)
-    if (pct === 100) ctx.marcarConcluido(cfg.id);                // só conclui com 100% de primeira
     ctx.terminarItem((LB.materiaDe || {})[cfg.id] || 'home');   // volta para a matéria (js/telas/materias.js)
   }
 
-  const kit = { lista, indice, etapa, escolha, mensagem, estado, atual, pergunta, ultimo, abrir, carregar, limpar, errou, acertou, escolher, seguir, concluir, percentual };
+  const kit = { lista, indice, etapa, escolha, mensagem, estado, atual, pergunta, ultimo, abrir, carregar, limpar, errou, acertou, escolher, seguir, concluir };
 
   // Nomes para o molde, com o nome da brincadeira no fim: exportar('Trem') → indiceTrem, abrirTrem...
   kit.exportar = function (nome) {

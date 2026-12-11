@@ -46,6 +46,7 @@ LB.usarAjustes = function (ctx) {
     if (!sim) return;
     ctx.estrelas.value = 0;
     ctx.concluidos.value = {};
+    ctx.progresso.value = {};
     ctx.diasMissao.value = [];
     ctx.missao.value = null;
     ctx.caderno.value = LB.caderno.vazio();

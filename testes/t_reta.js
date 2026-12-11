@@ -62,7 +62,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
   ok(await p.locator('.arco-reta').count() === await p.evaluate(() => LB.app.atualReta.pulos), 'um arco por pulo');
   for (let i = 0; i < 4; i++) { await p.click('.btn-proximo:has-text("Próximo")'); await tocar(await certa()); }
   await p.click('.btn-proximo:has-text("Concluir")');
-  ok(await p.evaluate(() => LB.app.tela === 'matematica' && !LB.app.concluidos['reta']), 'rodada com erro: volta para a matéria sem marcar feito (só 100% de primeira conclui)');
+  ok(await p.evaluate(() => LB.app.tela === 'matematica'), 'rodada com erro: volta para a matéria (o desafio com erro não conta na meta)');
   ok(await estrelas() === e0 + 5, 'rodada rende 5 estrelas: ' + (await estrelas() - e0));
 
   // Fica só na tela da sua matéria (js/telas/materias.js)

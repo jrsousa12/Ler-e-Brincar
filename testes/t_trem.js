@@ -76,11 +76,11 @@ const { novaPagina, abrirApp } = require('./_navegador');
   await clicar(await certa()); await p.click('text=Próximo');
   await clicar(await certa());
   await p.click('text=Concluir');
-  ok(await p.evaluate(() => LB.app.tela === 'matematica' && !LB.app.concluidos.trem), 'rodada com erro: volta para a matéria sem marcar feito (só 100% de primeira conclui)');
+  ok(await p.evaluate(() => LB.app.tela === 'matematica'), 'rodada com erro: volta para a matéria (o desafio com erro não conta na meta)');
   ok(await estrelas() === e0 + 5, 'rodada rende 5 estrelas: ' + (await estrelas() - e0));
 
-  // Rodada PERFEITA (100% de primeira): conclui o jogo e a barra vai a 100%
-  ok(await p.evaluate(() => (LB.app.progresso.trem || 0) < 100), 'com erro, a barra do jogo não chega a 100%');
+  // Rodada PERFEITA: a meta já cumprida não trava; o jogo segue contando e o cartão fica em 100%
+  ok(await p.evaluate(() => LB.app.progresso.trem && LB.app.progresso.trem.n === 4 && LB.app.concluidos.trem === true), 'o desafio com erro não conta: 4 de 5 contam e a meta do dia (3) está cumprida');
   await p.evaluate(() => LB.app.irPara('matematica'));
   await p.click('text=Trem dos números');
   for (let i = 0; i < 5; i++) {
@@ -89,7 +89,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
     if (i < 4) await p.click('text=Próximo');
   }
   await p.click('text=Concluir');
-  ok(await p.evaluate(() => LB.app.tela === 'matematica' && LB.app.concluidos.trem === true && LB.app.progresso.trem === 100), 'rodada 100% de primeira: conclui e guarda 100%');
+  ok(await p.evaluate(() => LB.app.tela === 'matematica' && LB.app.concluidos.trem === true && LB.app.progresso.trem.n === 9), 'rodada perfeita depois da meta: segue contando (9) e mantém o ✓');
   ok(await p.locator('.bloco-brincadeira:has-text("Trem dos números") .prog-pct:text-is("100%")').count() === 1, 'o cartão do Trem mostra 100%');
 
   // Filtros da lista: só em Matemática/Todas

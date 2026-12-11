@@ -27,7 +27,7 @@
         tela: ref('home'),
         estrelas: ref(0),
         concluidos: ref({}),
-        progresso: ref({}),       // melhor % de cada jogo (acertos de primeira), para a barra nos cartões
+        progresso: ref({}),       // meta de cada jogo (js/metajogo.js): itens do banco já acertados ou desafios de hoje
         ajustes: ref({ ...AJUSTES_PADRAO }),
         missao: ref(null),        // missão de hoje (js/missao.js)
         diasMissao: ref([]),      // datas com missão completa
@@ -39,10 +39,6 @@
       };
       ctx.marcarConcluido = (id) => {
         if (!ctx.concluidos.value[id]) ctx.concluidos.value = { ...ctx.concluidos.value, [id]: true };
-      };
-      // Guarda a melhor rodada do jogo (0 a 100); nunca diminui.
-      ctx.anotarProgresso = (id, pct) => {
-        if (pct > (ctx.progresso.value[id] || 0)) ctx.progresso.value = { ...ctx.progresso.value, [id]: pct };
       };
       // Anota no caderno; se o nível da habilidade subiu (js/nivel.js), faz festa (js/telas/selonovo.js).
       const trocarCaderno = (novo, h) => {
@@ -101,6 +97,7 @@
         ctx.selosVistos.value = est.selosVistos || null;
         ctx.ondeParou.value = est.ondeParou || null;
         ctx.roupa.value = LB.cuidar.limpar(est.roupa, ctx.estrelas.value);
+        LB.metaJogo.virarDia(ctx);
         missao.garantir();
         ctx.prepararSelos();
       };

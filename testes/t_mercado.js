@@ -103,7 +103,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
   await p.click(`.opcoes-mercado button:text-is("${txt4}")`);
   ok(await p.locator('.feedback-jogo.correto').count() === 1, 'troco com centavos certo');
   await p.click('text=Concluir');
-  ok(await p.evaluate(() => LB.app.tela === 'matematica' && !LB.app.concluidos.mercado), 'rodada com erro: volta para a matéria sem marcar feito (só 100% de primeira conclui)');
+  ok(await p.evaluate(() => LB.app.tela === 'matematica'), 'rodada com erro: volta para a matéria (o desafio com erro não conta na meta)');
   ok(await estrelas() === e0 + 5, 'rodada rende 5 estrelas: ' + (await estrelas() - e0));
 
   // Fica só na tela de Matemática (js/telas/materias.js)

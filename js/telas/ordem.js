@@ -4,7 +4,8 @@ LB.usarOrdem = function (ctx) {
   'use strict';
   const r = LB.rodada(ctx, {
     id: 'ordem', habilidade: 'EF02LP17', titulo: 'Ordem dos Fatos',
-    sortear: () => LB.ordemRegras.sortearRodada(),
+    banco: () => (LB.ordem || []).length, chave: d => d.id,
+    sortear: () => LB.ordemRegras.sortearRodada(LB.metaJogo.pendentes(ctx, 'ordem', LB.ordem || [], 5)),
     etapas: d => d.etapas,
     frase: d => d.fala,
     textos: {
