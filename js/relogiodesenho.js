@@ -1,7 +1,12 @@
-// Desenho do relógio de ponteiros (SVG feito pelo código): LB.relogioDesenho(h, m, tamanho).
+// Desenho em camadas do relógio de ponteiros (SVG feito pelo código): LB.relogioDesenho(h, m, tamanho).
 // Ponteiro pequeno (laranja) = hora; ponteiro grande (azul) = minutos. Cores no css/telas/relogio.css.
 LB.relogioDesenho = function (h, m, tamanho) {
   'use strict';
+  const DEFS = '<defs>'
+    + '<radialGradient id="rl-vidro" cx="35%" cy="28%" r="72%"><stop offset="0%" stop-color="#FFF" stop-opacity=".38"/><stop offset="60%" stop-color="#FFF" stop-opacity="0"/><stop offset="100%" stop-color="#1E2D3D" stop-opacity=".12"/></radialGradient>'
+    + '<filter id="rl-sombra" x="-15%" y="-15%" width="130%" height="135%"><feGaussianBlur in="SourceAlpha" stdDeviation="1.4"/><feOffset dy="1.8" result="o"/><feComponentTransfer><feFuncA type="linear" slope=".22"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>'
+    + '</defs>';
+
   const ponto = (graus, raio) => {
     const a = (graus - 90) * Math.PI / 180;
     return [(60 + raio * Math.cos(a)).toFixed(1), (60 + raio * Math.sin(a)).toFixed(1)];
@@ -24,10 +29,15 @@ LB.relogioDesenho = function (h, m, tamanho) {
   }
   const grausHora = ((h % 12) * 30) + m * 0.5, grausMin = m * 6;
   return '<svg class="relogio-svg" viewBox="0 0 120 120" width="' + tamanho + '" height="' + tamanho + '" role="img" aria-label="Relógio de ponteiros">'
+    + DEFS
     + '<circle class="rel-aro" cx="60" cy="60" r="57"/>'
     + '<circle class="rel-face" cx="60" cy="60" r="53"/>'
+    + '<circle cx="60" cy="60" r="53" fill="url(#rl-vidro)" pointer-events="none"/>'
+    + '<path d="M24 36a42 42 0 0 1 56-14" fill="none" stroke="#FFF" stroke-width="2.2" stroke-linecap="round" opacity=".55"/>'
     + marcas + numeros
+    + '<g filter="url(#rl-sombra)">'
     + haste(grausHora, 26, 'rel-hora') + haste(grausMin, 39, 'rel-minuto')
     + '<circle class="rel-centro" cx="60" cy="60" r="5"/>'
-    + '<circle class="rel-pino" cx="60" cy="60" r="2.2"/></svg>';
+    + '<circle class="rel-pino" cx="60" cy="60" r="2.2"/>'
+    + '</g></svg>';
 };
