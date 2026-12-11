@@ -5,7 +5,7 @@ LB.moldes.pontuacao = `
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="voltar('portugues')">← Voltar</button></teleport>
       <div class="topo-jogo">
         <span class="badge-fase">Frase {{ indicePontuacao + 1 }} de {{ listaPontuacao.length }}</span>
-        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(atualPontuacao.fala)">🔊 Ouvir frase</button>
+        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(atualPontuacao.fala)"><span class="titulo-com-icone" v-html="icone('som', 18)"></span>Ouvir frase</button>
       </div>
 
       <div class="figura-pontuacao" @click="ouvir(atualPontuacao.fala)">

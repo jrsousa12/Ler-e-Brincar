@@ -5,8 +5,8 @@ LB.moldes.atividades = `
     <div v-if="tela === 'atividades'">
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="irPara(filtroMateria === 'matematica' ? 'matematica' : 'portugues')">← Voltar</button></teleport>
       <div class="grade-cartoes">
-        <div class="card cartao-atividade" :class="g.materia" v-for="g in gruposAtividades" :key="g.chave" @click="abrirGrupo(g)" tabindex="0">
-          <div class="cartao-emoji" aria-hidden="true">{{ g.materia === 'matematica' ? '🧮' : '📝' }}</div>
+        <div class="card cartao-atividade" :class="g.materia" v-for="g in gruposAtividades" :key="g.chave" role="button" tabindex="0" @click="abrirGrupo(g)" @keydown.enter.prevent="abrirGrupo(g)" @keydown.space.prevent="abrirGrupo(g)">
+          <div class="cartao-emoji" aria-hidden="true" v-html="icone(g.materia === 'matematica' ? 'matematica' : 'portugues', 34)"></div>
           <div class="card-titulo">{{ g.titulo }}</div>
           <div class="prog-bloco cartao"><span class="prog" aria-hidden="true"><i :style="{ width: g.pct + '%' }"></i></span><span class="prog-pct">{{ g.pct }}%</span></div>
           <div class="selo-feito" v-if="g.feitos === g.itens.length">✓</div>
@@ -17,10 +17,10 @@ LB.moldes.atividades = `
     <!-- ATIVIDADE (resolver) -->
     <div v-if="tela === 'atividade' && atividadeAtual">
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="voltar('atividades')">← Voltar</button></teleport>
-      <h2>{{ atividadeAtual.materia === 'matematica' ? '🧮' : '📝' }} {{ atividadeAtual.titulo }}</h2>
+      <h2><span class="titulo-com-icone" v-html="icone(atividadeAtual.materia === 'matematica' ? 'matematica' : 'portugues', 24)"></span>{{ atividadeAtual.titulo }}</h2>
       <div class="card-meta" v-if="progressoRodada">{{ progressoRodada }}</div>
       <div class="enunciado" :class="{ longo: atividadeAtual.enunciado.length > 160 }">
-        <button class="btn-ouvir redondo" @click="ouvir(textoPergunta(atividadeAtual))" aria-label="Ouvir a pergunta">🔊</button>
+        <button class="btn-ouvir redondo" @click="ouvir(textoPergunta(atividadeAtual))" aria-label="Ouvir a pergunta"><span v-html="icone('som', 20)"></span></button>
         <strong>{{ atividadeAtual.enunciado }}</strong>
       </div>
       <div v-if="atividadeAtual.figura" class="apoio-visual figura-atividade" aria-hidden="true">{{ atividadeAtual.figura }}</div>

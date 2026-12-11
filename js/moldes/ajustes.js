@@ -2,9 +2,9 @@
 LB.moldes = LB.moldes || {};
 LB.moldes.ajustes = `
     <div v-if="tela === 'responsavel'">
-      <h2 class="mt">⚙️ Ajustes</h2>
+      <h2 class="mt"><span class="titulo-com-icone" v-html="icone('ajustes', 24)"></span>Ajustes</h2>
       <div class="card sem-clique">
-        <div class="card-titulo">🔊 Voz</div>
+        <div class="card-titulo"><span class="titulo-com-icone" v-html="icone('som', 20)"></span>Voz</div>
         <p class="card-meta" v-if="!vozDisponivel">Este aparelho não tem voz para leitura.</p>
         <div class="linha-resumo">
           <span>Ler as perguntas sozinho</span>
@@ -24,7 +24,7 @@ LB.moldes.ajustes = `
       </div>
       <div class="card sem-clique">
         <div class="linha-resumo">
-          <span class="card-titulo">🎵 Sons de festa</span>
+          <span class="card-titulo"><span class="titulo-com-icone" v-html="icone('rimas', 20)"></span>Sons de festa</span>
           <button class="filtro" :class="{ativo: ajustes.som}" @click="alternar('som')">{{ ajustes.som ? '✓ Ligado' : 'Desligado' }}</button>
         </div>
       </div>
@@ -47,7 +47,7 @@ LB.moldes.ajustes = `
         <button class="filtro" :class="{ativo: ajustes.dislexia}" @click="alternar('dislexia')">{{ ajustes.dislexia ? '✓ Ativada' : 'Desativada' }}</button>
       </div>
       <div class="card sem-clique">
-        <div class="card-titulo">🎨 Cor do app</div>
+        <div class="card-titulo"><span class="titulo-com-icone" v-html="icone('colorir', 20)"></span>Cor do app</div>
         <div class="filtros" style="margin-top:10px;margin-bottom:0">
           <button class="filtro" :class="{ativo: ajustes.tema === 'azul'}" @click="ajustes.tema = 'azul'">🔵 Azul</button>
           <button class="filtro" :class="{ativo: ajustes.tema === 'creme'}" @click="ajustes.tema = 'creme'">🍦 Creme</button>

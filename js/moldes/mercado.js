@@ -5,12 +5,12 @@ LB.moldes.mercado = `
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="voltar('matematica')">← Voltar</button></teleport>
       <div class="topo-jogo">
         <span class="badge-fase">Compra {{ indiceMercado + 1 }} de {{ comprasMercado.length }}</span>
-        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(ouvirMercado)">🔊 Ouvir</button>
+        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(ouvirMercado)"><span class="titulo-com-icone" v-html="icone('som', 18)"></span>Ouvir</button>
       </div>
 
       <div class="prateleira">
         <div v-for="p in compraMercado.produtos" :key="p.nome" class="produto">
-          <span class="produto-emoji" aria-hidden="true">{{ p.emoji }}</span>
+          <span class="produto-emoji" aria-hidden="true" v-html="figura(p.emoji, 48)"></span>
           <span class="produto-nome">{{ p.nome }}</span>
           <span class="etiqueta-preco">{{ reaisMercado(p.preco) }}</span>
         </div>

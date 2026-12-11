@@ -182,7 +182,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 |---|---|---|
 | `sw.js` | 72 | Guarda o app no aparelho para funcionar sem internet. |
 | `js/album.js` | 46 | Álbum de figurinhas (Fase 14, etapa 11): regras puras, sem tela. |
-| `js/app.js` | 177 | Monta o app: estado comum, navegação, salvar/carregar progresso e junta as telas (js/telas/). |
+| `js/app.js` | 179 | Monta o app: estado comum, navegação, salvar/carregar progresso e junta as telas (js/telas/). |
 | `js/avisoerro.js` | 40 | Aviso amigável quando o app dá erro: em vez de tela parada, mostra "Recomeçar" (o progresso fica guardado no aparelho). |
 | `js/backup.js` | 61 | Cópia de segurança do progresso: monta o arquivo para baixar e confere o arquivo importado. |
 | `js/banco.js` | 49 | Guarda o progresso da criança no aparelho (IndexedDB via Dexie; reserva: localStorage). |
@@ -200,17 +200,19 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/escritacerta.js` | 48 | Perguntas de "qual a escrita certa" (opções = a mesma palavra escrita de jeitos diferentes). |
 | `js/evolucao.js` | 77 | Evolução no tempo: só contas, a partir das respostas guardadas (js/tentativas.js). |
 | `js/festa.js` | 95 | Festa do acerto (confete + som) e incentivo no erro. Som feito pelo próprio app, sem arquivos. |
-| `js/formasdesenho.js` | 14 | Desenho de uma forma (SVG feito pelo código, sem imagem): LB.formasDesenho({ forma, cor, tam, giro }). |
+| `js/figuras.js` | 300 ⚠ | Biblioteca de ilustrações vetoriais em SVG (24x24) para palavras, prêmios, jornada, álbum e lojinha. |
+| `js/formasdesenho.js` | 14 | Desenho de uma forma (SVG feito pelo código): LB.formasDesenho({ forma, cor, tam, giro }). |
 | `js/formasregras.js` | 66 | Regras da brincadeira "Formas": sorteia os desafios e calcula o certo. Sem tela: só contas (testadas em testes/t_formas.js). |
 | `js/fraseregras.js` | 38 | Regras da brincadeira "Monte a frase" (EF02LP08): palavras soltas e embaralhadas; tocar na ordem certa para formar |
-| `js/graficodesenho.js` | 15 | Desenho do gráfico de barras (HTML feito pelo código, sem imagem): LB.graficoDesenho({ titulo, barras: [{ e, nome, valor, cor }] }). |
+| `js/graficodesenho.js` | 39 | Desenho do gráfico de barras com ícones vetoriais (SVG + HTML): LB.graficoDesenho({ titulo, barras: [{ e, nome, valor, cor }] }). |
 | `js/graficoregras.js` | 91 | Regras da brincadeira "Gráfico de barras" (EF02MA22): monta gráficos de figuras e calcula o certo. Sem tela: só contas (testadas em testes/t_grafico.js). |
+| `js/icones.js` | 104 | Pacote de ícones vetoriais duotone e figuras de brincadeiras em SVG: LB.icones.svg(nome, tam) e LB.icones.figura(emoji, tam). |
 | `js/impressao.js` | 36 | Monta folhas para imprimir (desenho ou lista de atividades) em #print-container. |
 | `js/jornada.js` | 52 | Mapa da jornada (Fase 14, etapa 9): regras puras, sem tela. |
 | `js/letrafaltaregras.js` | 37 | Regras da brincadeira "Letra que falta": figura + palavra com um buraco; escolher entre 3 letras. Sem tela (testado em testes/t_letrafalta.js). |
 | `js/mascote.js` | 16 | Mascote: capivara em 3 humores, desenhada em SVG pelo código (js/capivara*.js, carregados antes). |
 | `js/mercadoregras.js` | 97 | Regras do "Mercadinho": sorteia a compra e calcula o certo. Sem tela: só contas (testadas em testes/t_mercado.js). |
-| `js/metadedesenho.js` | 40 | Desenho da brincadeira "Metade e terço": pizza (círculo em fatias) ou chocolate (barra em pedaços), em SVG. |
+| `js/metadedesenho.js` | 54 | Desenho da brincadeira "Metade e terço": pizza (círculo em fatias) ou chocolate (barra em pedaços), em SVG. |
 | `js/metaderegras.js` | 93 | Regras da brincadeira "Metade e terço" (EF03MA09): partes iguais, metade, terça e quarta parte. Sem tela: testado em testes/t_metade.js. |
 | `js/metajogo.js` | 89 | Meta de cada jogo (barra de % e ✓ dos cartões). Dois tipos: |
 | `js/missao.js` | 153 | Missão do dia: 1 história + 3 de Português + 3 de Matemática + 1 desenho, em sequência. |
@@ -224,9 +226,9 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/pergunta.js` | 45 | Regra de responder (histórias e atividades): acertou → festa; errou → incentivo e nova |
 | `js/pontuacaoregras.js` | 38 | Regras da brincadeira "Pontuação" (EF02LP09): frase sem o sinal do fim; ouvir (a voz lê com a entonação) e escolher . ? ou ! |
 | `js/registrar-sw.js` | 23 | Liga o modo sem internet (só em https ou localhost; em arquivo aberto direto, ignora). |
-| `js/reguadesenho.js` | 21 | Desenho da régua com objetos (SVG feito pelo código, sem imagem): LB.reguaDesenho(objetos, regua, guias). |
+| `js/reguadesenho.js` | 80 | Desenho da régua com objetos ilustrados (SVG feito pelo código): LB.reguaDesenho(objetos, regua, guias). |
 | `js/reguaregras.js` | 65 | Regras da brincadeira "Régua": sorteia os desafios e calcula o certo. Sem tela: só contas (testadas em testes/t_regua.js). |
-| `js/relogiodesenho.js` | 23 | Desenho do relógio de ponteiros (SVG feito pelo código, sem imagem): LB.relogioDesenho(h, m, tamanho). |
+| `js/relogiodesenho.js` | 33 | Desenho do relógio de ponteiros (SVG feito pelo código): LB.relogioDesenho(h, m, tamanho). |
 | `js/relogioregras.js` | 73 | Regras da brincadeira "Que horas são?": sorteia os desafios e calcula o certo. Sem tela: só contas (testadas em testes/t_relogio.js). |
 | `js/respostas.js` | 22 | Regra única de "resposta certa", usada pelo app e pelo validador (build/validar.js). |
 | `js/resumosemana.js` | 69 | Resumo da semana para o responsável (Fase 14, etapa 13): só contas, sem tela. |
@@ -300,7 +302,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/moldes/mercado.js` | 65 | Molde (HTML do Vue): Brincadeira "Mercadinho" (pagar certinho e calcular o troco). |
 | `js/moldes/metade.js` | 42 | Molde (HTML do Vue): Brincadeira "Metade e terço" (partes iguais, repartir entre amigos, que parte está pintada). |
 | `js/moldes/missao.js` | 25 | Molde (HTML do Vue): Missão do dia — trilha de 8 passos e o próximo passo. |
-| `js/moldes/navegacao.js` | 11 | Molde (HTML do Vue): Barra de navegação de baixo. |
+| `js/moldes/navegacao.js` | 11 | Molde (HTML do Vue): Barra de navegação de baixo com ícones SVG. |
 | `js/moldes/ordem.js` | 41 | Molde (HTML do Vue): Brincadeira "Ordem dos Fatos" (comportamento em js/telas/ordem.js). |
 | `js/moldes/ortografia.js` | 34 | Molde (HTML do Vue): Brincadeira "Escrever certo" (figura + palavra com buraco; escolher R/RR, S/SS, M/N, C/QU, G/GU). |
 | `js/moldes/pacote.js` | 33 | Molde (HTML do Vue): Brincadeira "Pacotes de contas". Criado por build/nova-brincadeira.js. |
@@ -310,7 +312,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/moldes/regua.js` | 29 | Molde (HTML do Vue): Brincadeira "Régua". Criado por build/nova-brincadeira.js. |
 | `js/moldes/relogio.js` | 38 | Molde (HTML do Vue): Brincadeira "Que horas são?" (ponteiros, digital e quanto tempo passou). |
 | `js/moldes/responsavel.js` | 126 | Molde (HTML do Vue): Área do responsável — progresso, onde errou mais e impressão. |
-| `js/moldes/reta.js` | 38 | Molde (HTML do Vue): Brincadeira "Reta numérica" (tocar no ponto da reta; arcos dos pulos no acerto). |
+| `js/moldes/reta.js` | 55 | Molde (HTML do Vue): Brincadeira "Reta numérica" (tocar no ponto da reta; sapinho em SVG + arcos dos pulos no acerto). |
 | `js/moldes/rimas.js` | 31 | Molde (HTML do Vue): Brincadeira "Caça-rimas" (achar a figura que rima com a palavra). |
 | `js/moldes/selonovo.js` | 16 | Molde (HTML do Vue): janela de festa do selo novo (js/telas/selonovo.js). |
 | `js/moldes/selos.js` | 23 | Molde (HTML do Vue): Tela "Minhas conquistas" (selos e progresso). |

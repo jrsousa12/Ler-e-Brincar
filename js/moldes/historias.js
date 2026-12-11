@@ -5,8 +5,8 @@ LB.moldes.historias = `
     <div v-if="tela === 'ler'">
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="irPara('portugues')">← Voltar</button></teleport>
       <div class="grade-cartoes">
-        <div class="card" v-for="h in conteudo.stories" :key="h.id" @click="abrirHistoria(h)" tabindex="0">
-          <div class="card-capa" :style="{background: h.corFundo}">{{ h.emoji }}</div>
+        <div class="card" v-for="h in conteudo.stories" :key="h.id" role="button" tabindex="0" @click="abrirHistoria(h)" @keydown.enter.prevent="abrirHistoria(h)" @keydown.space.prevent="abrirHistoria(h)">
+          <div class="card-capa" :style="{background: h.corFundo}" v-html="figura(h.emoji, 54)"></div>
           <div class="card-titulo">{{ h.titulo }}</div>
           <div class="card-meta" v-if="concluidos[h.id]" style="color:var(--cor-sucesso);font-weight:700">✓ Já leu</div>
         </div>
@@ -16,9 +16,9 @@ LB.moldes.historias = `
     <!-- HISTÓRIA (leitura) -->
     <div v-if="tela === 'historia' && historiaAtual">
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="voltar('ler')">← Voltar</button></teleport>
-      <div class="historia-capa">{{ historiaAtual.emoji }}</div>
+      <div class="historia-capa" v-html="figura(historiaAtual.emoji, 78)"></div>
       <h2>{{ historiaAtual.titulo }}</h2>
-      <button class="btn-ouvir" @click="ouvirHistoria">🔊 Ouvir a história</button>
+      <button class="btn-ouvir" @click="ouvirHistoria"><span class="titulo-com-icone" v-html="icone('som', 18)"></span>Ouvir a história</button>
       <div class="historia-texto">
         <p v-for="(linha, i) in partes" :key="i" @click="ouvirLinha(i)"><span v-for="f in linha" :key="f.g" class="frase" :class="{lida: f.g === fraseAtiva}">{{ f.t }} </span></p>
       </div>
@@ -29,7 +29,7 @@ LB.moldes.historias = `
         <div class="etiqueta-linha"><span class="badge-fase">Pergunta {{ indicePergunta + 1 }} de {{ historiaAtual.perguntas.length }}</span></div>
         <div class="barra-progresso" role="progressbar" :aria-valuenow="progressoPerguntas" aria-valuemin="0" aria-valuemax="100"><div class="barra-preenchida" :style="{width: progressoPerguntas + '%'}"></div></div>
         <div class="enunciado">
-          <button class="btn-ouvir redondo" @click="ouvir(textoPergunta(perguntaAtual))" aria-label="Ouvir a pergunta">🔊</button>
+          <button class="btn-ouvir redondo" @click="ouvir(textoPergunta(perguntaAtual))" aria-label="Ouvir a pergunta"><span v-html="icone('som', 20)"></span></button>
           <strong>{{ perguntaAtual.enunciado }}</strong>
         </div>
         <button v-for="(op, i) in perguntaAtual.opcoes" :key="i" class="opcao"

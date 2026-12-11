@@ -13,8 +13,8 @@ ${LB.moldes.abasPalavras}
         <button v-for="c in cartasMemoria" :key="c.uid" type="button" class="carta-memoria"
                 :class="{ virada: c.virada || c.achada, achada: c.achada }" @click="virarCarta(c)"
                 :aria-label="c.virada || c.achada ? c.palavra : 'Carta virada para baixo'">
-          <span v-if="!(c.virada || c.achada)" class="carta-costas" aria-hidden="true">?</span>
-          <span v-else-if="c.tipo === 'figura'" class="carta-emoji" aria-hidden="true">{{ c.emoji }}</span>
+          <span v-if="!(c.virada || c.achada)" class="carta-costas" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M12 3.8l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.6-5 2.6.9-5.6-4-3.9 5.6-.8z" fill="#FFF" fill-opacity=".85" stroke="#2563C9" stroke-width="1.4" stroke-linejoin="round"/></svg></span>
+          <span v-else-if="c.tipo === 'figura'" class="carta-emoji" aria-hidden="true" v-html="figura(c.emoji, 48)"></span>
           <span v-else class="carta-palavra">{{ c.palavra }}</span>
         </button>
       </div>

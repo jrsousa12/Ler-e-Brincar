@@ -5,10 +5,10 @@ LB.moldes.cuidar = `
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="irPara('premios')">← Voltar</button></teleport>
       <div class="cuidar-palco">
         <span class="cuidar-capivara" v-html="mascote(cuidar.humor)"></span>
-        <span v-if="cuidar.comendo" class="cuidar-fruta" aria-hidden="true">{{ cuidar.comendo }}</span>
+        <span v-if="cuidar.comendo" class="cuidar-fruta" aria-hidden="true" v-html="figura(cuidar.comendo, 44)"></span>
       </div>
       <p class="texto-centro cuidar-proximo" v-if="cuidar.proximo">
-        Com <strong>{{ cuidar.proximo.estrelas }} ⭐</strong> você ganha: {{ cuidar.proximo.emoji }} {{ cuidar.proximo.nome }}
+        Com <strong>{{ cuidar.proximo.estrelas }} ⭐</strong> você ganha: <span class="titulo-com-icone" v-html="figura(cuidar.proximo.emoji, 22)"></span>{{ cuidar.proximo.nome }}
         <span class="texto-suave">(você tem {{ estrelas }} ⭐)</span>
       </p>
       <p class="texto-centro cuidar-proximo" v-else>Você ganhou tudo! 🎉</p>
@@ -19,7 +19,7 @@ LB.moldes.cuidar = `
           <button v-for="i in g.itens" :key="i.id" type="button" class="cuidar-item"
                   :class="{trancado: !i.liberado, vestindo: i.vestindo}" :aria-pressed="g.lugar === 'fruta' ? null : i.vestindo"
                   @click="cuidar.tocar(i)">
-            <span class="cuidar-emoji" aria-hidden="true">{{ i.liberado ? i.emoji : '🔒' }}</span>
+            <span class="cuidar-emoji" aria-hidden="true" v-html="figura(i.liberado ? i.emoji : '🔒', 32)"></span>
             <span class="cuidar-nome">{{ i.nome }}</span>
             <span v-if="!i.liberado" class="cuidar-preco">{{ i.estrelas }} ⭐</span>
           </button>

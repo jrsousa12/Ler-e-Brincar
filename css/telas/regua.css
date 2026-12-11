@@ -1,12 +1,16 @@
 /* Brincadeira "Régua" (js/moldes/regua.js). Cores de base.css. */
 .enunciado-regua{text-align:center;font-size:1.7rem;font-weight:800;margin:10px 0 14px;color:var(--cor-texto)}
-.desenho-regua{max-width:560px;margin:0 auto 16px}
+.desenho-regua{max-width:580px;margin:0 auto 16px;padding:12px 10px 8px;background:var(--cor-card);border:2px solid var(--cor-borda);border-radius:var(--radius-lg);box-shadow:var(--sombra-1)}
 .opcoes-regua{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
 .opcoes-regua .bloco-silaba{min-width:104px;font-size:1.6rem}
 .regua-svg{display:block;width:100%;height:auto}
-.reg-objeto{stroke:#5d4037;stroke-width:1.5}
-.reg-nome{fill:#3e2723;font-size:12px;font-weight:800}
-.reg-guia{stroke:var(--cor-texto);stroke-width:1.5;stroke-dasharray:4 3}
-.reg-regua{fill:var(--cor-card);stroke:var(--cor-borda-forte);stroke-width:2.5}
-.reg-risco{stroke:var(--cor-texto);stroke-width:2}
-.reg-num{fill:var(--cor-texto);font-size:11px;font-weight:800}
+.reg-objeto{stroke:none}
+.reg-nome{fill:var(--cor-texto-suave);font-size:10.5px;font-weight:800}
+.reg-guia{stroke:var(--cor-primaria);stroke-width:1.6;stroke-dasharray:4 3;opacity:.75}
+.reg-regua-sombra{fill:var(--cor-borda-forte)}
+.reg-regua{fill:#FFF8E1;stroke:#E0B84C;stroke-width:2}
+.reg-brilho{stroke:#FFFFFF;stroke-width:2;stroke-linecap:round;opacity:.7}
+.reg-risco{stroke:#4E342E;stroke-width:2;stroke-linecap:round}
+.reg-risco-meio{stroke:#6D4C41;stroke-width:1.3;stroke-linecap:round}
+.reg-risco-mm{stroke:#8D6E63;stroke-width:.8;opacity:.7}
+.reg-num{fill:#3E2723;font-size:11px;font-weight:800}

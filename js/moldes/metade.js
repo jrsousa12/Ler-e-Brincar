@@ -5,7 +5,7 @@ LB.moldes.metade = `
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="voltar('matematica')">← Voltar</button></teleport>
       <div class="topo-jogo">
         <span class="badge-fase">Desafio {{ indiceMetade + 1 }} de {{ listaMetade.length }}</span>
-        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(atualMetade.fala)">🔊 Ouvir</button>
+        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(atualMetade.fala)"><span class="titulo-com-icone" v-html="icone('som', 18)"></span>Ouvir</button>
       </div>
 
       <p class="enunciado-metade">{{ atualMetade.enunciado }}</p>
@@ -17,9 +17,9 @@ LB.moldes.metade = `
       </div>
 
       <template v-else-if="atualMetade.tipo === 'dividir'">
-        <div v-if="estadoMetade !== 'correto'" class="objetos-metade" aria-hidden="true"><span v-for="i in atualMetade.total" :key="i">{{ atualMetade.emoji }}</span></div>
+        <div v-if="estadoMetade !== 'correto'" class="objetos-metade" aria-hidden="true"><span v-for="i in atualMetade.total" :key="i" v-html="figura(atualMetade.emoji, 34)"></span></div>
         <div v-else class="grupos-metade" aria-hidden="true">
-          <div v-for="(g, i) in gruposMetade(atualMetade)" :key="i" class="grupo-metade"><span class="amigo-metade">🧒</span><span v-for="(e, j) in g" :key="j">{{ e }}</span></div>
+          <div v-for="(g, i) in gruposMetade(atualMetade)" :key="i" class="grupo-metade"><span class="amigo-metade" v-html="figura('🧒', 28)"></span><span v-for="(e, j) in g" :key="j" v-html="figura(e, 22)"></span></div>
         </div>
       </template>
 

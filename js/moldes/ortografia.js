@@ -5,7 +5,7 @@ LB.moldes.ortografia = `
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="voltar('portugues')">← Voltar</button></teleport>
       <div class="topo-jogo">
         <span class="badge-fase">Palavra {{ indiceOrtografia + 1 }} de {{ listaOrtografia.length }}</span>
-        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(atualOrtografia.palavra)">🔊 Ouvir palavra</button>
+        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(atualOrtografia.palavra)"><span class="titulo-com-icone" v-html="icone('som', 18)"></span>Ouvir palavra</button>
       </div>
 
       <div class="figura-ortografia" @click="ouvir(atualOrtografia.palavra)">

@@ -5,7 +5,7 @@ LB.moldes.ditado = `
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="voltar('portugues')">← Voltar</button></teleport>
       <div class="topo-jogo">
         <span class="badge-fase">Palavra {{ indiceDitado + 1 }} de {{ listaDitado.length }}</span>
-        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(atualDitado.fala)">🔊 Ouvir de novo</button>
+        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(atualDitado.fala)"><span class="titulo-com-icone" v-html="icone('som', 18)"></span>Ouvir de novo</button>
       </div>
 
       <div class="dica-card" @click="ouvir(atualDitado.fala)">

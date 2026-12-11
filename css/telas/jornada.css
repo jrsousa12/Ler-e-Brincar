@@ -16,11 +16,11 @@
   fill:none;stroke:#fff;stroke-opacity:.85;stroke-width:14;stroke-linecap:round;stroke-linejoin:round;
   vector-effect:non-scaling-stroke
 }
-.jornada-enfeite{position:absolute;transform:translate(-50%,-50%);font-size:1.6em;opacity:.8}
+.jornada-enfeite{position:absolute;transform:translate(-50%,-50%);line-height:0;opacity:.88;filter:drop-shadow(0 2px 3px rgba(30,45,61,.14))}
 .jornada-casa{
   position:absolute;transform:translate(-50%,-50%);width:42px;height:42px;border-radius:50%;
   display:grid;place-items:center;font-size:1.25em;font-weight:800;
-  background:var(--cor-card);border:3px solid var(--cor-borda-forte);color:var(--cor-texto-suave)
+  background:var(--cor-card);border:3px solid var(--cor-borda-forte);color:var(--cor-texto-suave);box-shadow:0 3px 8px rgba(30,45,61,.14)
 }
 .jornada-casa.casa-feita{background:var(--cor-sucesso-bg);border-color:var(--cor-sucesso)}
 .jornada-casa.casa-aqui{border-color:var(--cor-primaria)}

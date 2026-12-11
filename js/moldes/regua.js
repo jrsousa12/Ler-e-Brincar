@@ -5,7 +5,7 @@ LB.moldes.regua = `
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="voltar('matematica')">← Voltar</button></teleport>
       <div class="topo-jogo">
         <span class="badge-fase">Desafio {{ indiceRegua + 1 }} de {{ listaRegua.length }}</span>
-        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(atualRegua.fala)">🔊 Ouvir</button>
+        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(atualRegua.fala)"><span class="titulo-com-icone" v-html="icone('som', 18)"></span>Ouvir</button>
       </div>
 
       <p class="enunciado-regua">{{ atualRegua.enunciado }}</p>

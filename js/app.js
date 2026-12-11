@@ -124,7 +124,9 @@
 
       return {
         conteudo: LB.CONTEUDO,
-        mascote: h => LB.mascote.desenho(h, ctx.roupa.value),   // com a roupinha escolhida (js/cuidar.js)
+        mascote: h => LB.mascote.desenho(h, ctx.roupa.value),
+        icone: (nome, tam) => LB.icones.svg(nome, tam),
+        figura: (emoji, tam) => LB.icones.figura(emoji, tam),
         textoPergunta: (p) => LB.voz.textoPergunta(p.enunciado, LB.escritaCerta.ehEscrita(p) ? [] : p.opcoes), // escrita certa: só a pergunta
         ...ctx,
         ...historias,

@@ -3,7 +3,7 @@
 .brincadeira-silabas{max-width:640px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
 .topo-jogo{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .dica-card{background:var(--cor-card);border:2px solid var(--cor-borda);border-radius:20px;padding:16px;display:flex;align-items:center;gap:14px;cursor:pointer}
-.dica-emoji{font-size:2.6rem;line-height:1}
+.dica-emoji{display:flex;align-items:center;justify-content:center;min-width:52px;line-height:0}
 .dica-texto{margin:0;font-size:1.05rem}
 
 .slots-palavra,.banco-silabas{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}

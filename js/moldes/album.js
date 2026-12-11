@@ -7,11 +7,11 @@ LB.moldes.album = `
       <div class="album-abas" role="tablist">
         <button type="button" role="tab" class="album-aba" :class="{ativa: album.pagina === 'portugues'}"
                 :aria-selected="album.pagina === 'portugues'" @click="album.pagina = 'portugues'">
-          📝 Português <small>{{ album.coladasDe('portugues') }}/{{ album.totalDe('portugues') }}</small>
+          <span class="titulo-com-icone" v-html="icone('portugues', 20)"></span>Português <small>{{ album.coladasDe('portugues') }}/{{ album.totalDe('portugues') }}</small>
         </button>
         <button type="button" role="tab" class="album-aba" :class="{ativa: album.pagina === 'matematica'}"
                 :aria-selected="album.pagina === 'matematica'" @click="album.pagina = 'matematica'">
-          🧮 Matemática <small>{{ album.coladasDe('matematica') }}/{{ album.totalDe('matematica') }}</small>
+          <span class="titulo-com-icone" v-html="icone('matematica', 20)"></span>Matemática <small>{{ album.coladasDe('matematica') }}/{{ album.totalDe('matematica') }}</small>
         </button>
       </div>
       <div class="album-pagina">
@@ -19,7 +19,7 @@ LB.moldes.album = `
                 :class="{colada: f.colada}" @click="album.tocar(f)"
                 :aria-label="f.nome + (f.colada ? ': ganha' : ': ainda falta')">
           <span class="figurinha-numero">{{ f.numero }}</span>
-          <span class="figurinha-desenho" aria-hidden="true">{{ f.colada ? f.emoji : '?' }}</span>
+          <span class="figurinha-desenho" aria-hidden="true" v-html="f.colada ? figura(f.emoji, 44) : '?'"></span>
           <span class="figurinha-nome">{{ f.nome }}</span>
           <span v-if="!f.colada" class="figurinha-nivel">nível {{ f.nivel }} de {{ f.maior }}</span>
         </button>

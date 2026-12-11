@@ -5,7 +5,7 @@ LB.moldes.colorir = `
     <div v-if="tela === 'colorir'">
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="irPara('premios')">← Voltar</button></teleport>
       <div class="grade-cartoes">
-        <div class="card" v-for="c in conteudo.colorir" :key="c.id" @click="abrirColorir(c)" tabindex="0">
+        <div class="card" v-for="c in conteudo.colorir" :key="c.id" role="button" tabindex="0" @click="abrirColorir(c)" @keydown.enter.prevent="abrirColorir(c)" @keydown.space.prevent="abrirColorir(c)">
           <div class="card-capa" style="background:linear-gradient(135deg,#FFF3E0,#FFE9E1);font-size:3em">{{ c.emoji }}</div>
           <div class="card-titulo">{{ c.titulo }}</div>
           <div class="card-meta" v-if="concluidos[c.id]" style="color:var(--cor-sucesso);font-weight:700">✓ Já pintou</div>

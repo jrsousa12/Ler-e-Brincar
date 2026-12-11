@@ -14,7 +14,7 @@
   background:var(--cor-card);color:inherit;cursor:pointer;font:inherit
 }
 .figurinha-numero{position:absolute;top:4px;left:8px;font-size:.8em;font-weight:800;opacity:.6}
-.figurinha-desenho{font-size:2.2em;line-height:1.1;opacity:.35;font-weight:800}
+.figurinha-desenho{display:flex;align-items:center;justify-content:center;min-height:46px;font-size:2em;line-height:1;opacity:.35;font-weight:800}
 .figurinha-nome{font-size:.82em;font-weight:700;text-align:center;line-height:1.2}
 .figurinha-nivel{font-size:.72em;opacity:.7}
 .figurinha.colada{border-style:solid;border-color:var(--cor-primaria);background:var(--cor-sucesso-bg);box-shadow:0 2px 0 var(--cor-borda)}

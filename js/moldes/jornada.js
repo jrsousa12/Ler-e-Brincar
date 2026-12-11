@@ -5,9 +5,9 @@ LB.moldes.jornada = `
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="irPara('premios')">← Voltar</button></teleport>
       <div class="jornada-paisagens" aria-label="Paisagens da trilha">
         <span v-for="p in jornada.paisagensDaVolta" :key="p.nome" class="jornada-paisagem"
-              :class="{feita: p.feita, atual: p.atual}" :title="p.nome">{{ p.feita ? '✓' : p.emoji }}</span>
+              :class="{feita: p.feita, atual: p.atual}" :title="p.nome"><span v-if="p.feita">✓</span><span v-else v-html="figura(p.emoji, 20)"></span></span>
       </div>
-      <p class="texto-centro jornada-titulo"><strong>{{ jornada.pos.paisagem.emoji }} {{ jornada.pos.paisagem.nome }}</strong>
+      <p class="texto-centro jornada-titulo"><span class="titulo-com-icone" v-html="figura(jornada.pos.paisagem.emoji, 22)"></span><strong>{{ jornada.pos.paisagem.nome }}</strong>
         · casinha {{ jornada.pos.casa + 1 }} de 10</p>
       <p class="texto-centro jornada-falta">
         <template v-if="jornada.pos.casa === 9">Faltam <strong>{{ jornada.pos.faltamPresente }} ⭐</strong> para o presente 🎁</template>
@@ -20,10 +20,10 @@ LB.moldes.jornada = `
           <polyline :points="jornada.trilha"/>
         </svg>
         <span v-for="(e, k) in jornada.enfeites" :key="'e' + k" class="jornada-enfeite" aria-hidden="true"
-              :style="{left: e.x + '%', top: e.y + '%'}">{{ e.emoji }}</span>
+              :style="{left: e.x + '%', top: e.y + '%'}" v-html="figura(e.emoji, 30)"></span>
         <span v-for="c in jornada.casas" :key="c.i" class="jornada-casa" aria-hidden="true"
               :class="['casa-' + c.estado, {presente: c.presente}]" :style="{left: c.x + '%', top: c.y + '%'}">
-          {{ c.presente ? '🎁' : c.estado === 'falta' ? c.i + 1 : '🏠' }}
+          <span v-if="c.presente" v-html="figura('🎁', 30)"></span><span v-else-if="c.estado === 'falta'">{{ c.i + 1 }}</span><span v-else v-html="figura('🏠', 22)"></span>
         </span>
         <span class="jornada-capivara" aria-hidden="true" v-html="mascote('normal')"
               :style="{left: jornada.capivaraEm.x + '%', top: jornada.capivaraEm.y + '%'}"></span>

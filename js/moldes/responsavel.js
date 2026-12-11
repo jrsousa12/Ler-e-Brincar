@@ -35,7 +35,7 @@ LB.moldes.responsavel = `
       </div>
 
       <div class="card sem-clique card-foco">
-        <div class="card-titulo">🎯 Foco da missão</div>
+        <div class="card-titulo"><span class="titulo-com-icone" v-html="icone('missao', 20)"></span>Foco da missão</div>
         <p class="card-meta">Escolha uma habilidade para treinar mais: a missão do dia traz sempre uma atividade dela e sorteia mais vezes.</p>
         <select class="campo-select campo-foco" v-model="foco" aria-label="Habilidade em foco">
           <option value="">Sem foco (o app escolhe pelas dificuldades)</option>
@@ -47,7 +47,7 @@ LB.moldes.responsavel = `
       </div>
 
       <div class="card sem-clique">
-        <div class="card-titulo">📊 Progresso</div>
+        <div class="card-titulo"><span class="titulo-com-icone" v-html="icone('grafico', 20)"></span>Progresso</div>
         <p class="card-meta">⭐ {{ estrelas }} estrelas · 🚀 {{ missoesFeitas }} missões · 🔥 {{ diasSeguidos }} dias seguidos</p>
         <div class="linha-resumo" v-for="a in feitosPorArea" :key="a.nome">
           <span>{{ a.nome }}</span><span>{{ a.feitos }} de {{ a.total }}</span>
@@ -55,7 +55,7 @@ LB.moldes.responsavel = `
       </div>
 
       <div class="card sem-clique">
-        <div class="card-titulo">🎯 Acerto na 1ª tentativa</div>
+        <div class="card-titulo"><span class="titulo-com-icone" v-html="icone('medalha', 20)"></span>Acerto na 1ª tentativa</div>
         <div class="linha-resumo" v-for="m in porMateria" :key="m.materia">
           <span>{{ m.nome }}</span>
           <span>{{ m.taxa === null ? 'ainda sem respostas' : m.taxa + '% (' + m.respondidas + ' perguntas)' }}</span>
@@ -111,8 +111,8 @@ LB.moldes.responsavel = `
         <div class="card-titulo">🖨️ Imprimir</div>
         <p class="card-meta">Atividades: primeiro as que ela errou, depois as que ainda não fez.</p>
         <div class="linha-botoes">
-          <button class="btn-secundario" @click="imprimirAtividades('lingua-portuguesa')">📝 Português</button>
-          <button class="btn-secundario" @click="imprimirAtividades('matematica')">🧮 Matemática</button>
+          <button class="btn-secundario" @click="imprimirAtividades('lingua-portuguesa')"><span class="titulo-com-icone" v-html="icone('portugues', 18)"></span>Português</button>
+          <button class="btn-secundario" @click="imprimirAtividades('matematica')"><span class="titulo-com-icone" v-html="icone('matematica', 18)"></span>Matemática</button>
         </div>
         <p class="card-meta mt">Desenho para colorir:</p>
         <div class="linha-botoes">

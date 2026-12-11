@@ -6,14 +6,14 @@ LB.moldes.somfigura = `
 ${LB.moldes.abasPalavras}
       <div class="topo-jogo">
         <span class="badge-fase">Rodada {{ indiceSom + 1 }} de {{ rodadasSom.length }}</span>
-        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(alvoSom.palavra)">🔊 Ouvir de novo</button>
+        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(alvoSom.palavra)"><span class="titulo-com-icone" v-html="icone('som', 18)"></span>Ouvir de novo</button>
       </div>
       <p class="dica-texto">Ouça a palavra e toque na figura certa.</p>
       <div class="grade-figuras">
         <button v-for="op in alvoSom.opcoes" :key="op.palavra" type="button" class="btn-silaba-3d carta-figura"
                 :class="{ acertou: estadoSom === 'correto' && escolhaSom === op.palavra, quase: estadoSom === 'tentar-novamente' && escolhaSom === op.palavra }"
                 @click="escolherFigura(op)" :aria-label="'Figura ' + op.palavra">
-          <span class="carta-emoji" aria-hidden="true">{{ op.emoji }}</span>
+          <span class="carta-emoji" aria-hidden="true" v-html="figura(op.emoji, 52)"></span>
           <span v-if="escolhaSom === op.palavra" class="carta-palavra">{{ op.palavra }}</span>
         </button>
       </div>

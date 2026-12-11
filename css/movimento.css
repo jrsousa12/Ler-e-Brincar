@@ -14,7 +14,7 @@
 @keyframes surgir{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}
 
 /* Acertou: pulinho. Errou: balanço leve (sem susto). */
-.opcao.correta{animation:pulinho .55s cubic-bezier(.34,1.56,.64,1)}
+.opcao.correta,.carta-memoria.achada{animation:pulinho .55s cubic-bezier(.34,1.56,.64,1)}
 .opcao.errada{animation:balanco .45s ease}
 @keyframes pulinho{0%{transform:scale(1)}40%{transform:scale(1.06)}70%{transform:scale(.98)}100%{transform:scale(1)}}
 @keyframes balanco{0%,100%{transform:none}20%{transform:translateX(-7px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(2px)}}
@@ -87,6 +87,6 @@
 .reduzir-movimento .confete{display:none}
 @media (prefers-reduced-motion: reduce){
   .container > div,.bloco-menu,.opcao,.feedback,.passo.atual,.nav-inferior a.ativo .icone,
-  .mascote-svg,.mascote-svg *,.missao-completa,.medalha-missao,.estrelas-premio span,
+  .mascote-svg,.mascote-svg *,.carta-memoria.achada,.missao-completa,.medalha-missao,.estrelas-premio span,
   .caixa-selo,.selo-ganho,.selo-raios,.cuidar-fruta{animation:none}
 }

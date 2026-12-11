@@ -1,20 +1,20 @@
 /* Brincadeira "Material dourado" (js/moldes/dourado.js). Cores de base.css. */
 .enunciado-dourado{text-align:center;font-size:1.5rem;font-weight:800;margin:8px 0 12px;color:var(--cor-texto)}
-.alvo-dourado{display:inline-block;font-size:2.4rem;padding:0 12px;border-radius:12px;background:var(--cor-selos-suave);color:var(--cor-texto)}
-.mesa-dourado{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:8px;max-width:520px;margin:0 auto}
+.alvo-dourado{display:inline-block;font-size:2.4rem;padding:2px 14px;border-radius:14px;background:var(--cor-selos-suave);color:var(--cor-texto);box-shadow:inset 0 0 0 2px var(--cor-selos)}
+.mesa-dourado{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:10px;max-width:520px;margin:0 auto}
 .mesa-dourado.sem-placa{grid-template-columns:1fr 1fr;max-width:380px}
-.coluna-dourado{display:flex;flex-direction:column;align-items:center;gap:6px;padding:8px 4px;border:2px solid var(--cor-borda-forte);border-radius:14px;background:var(--cor-card);min-width:0}
+.coluna-dourado{display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 6px;border:2px solid var(--cor-borda-forte);border-radius:18px;background:var(--cor-card);min-width:0;box-shadow:var(--sombra-1)}
 .titulo-coluna-dourado{font-weight:800;text-transform:capitalize;color:var(--cor-texto-suave);font-size:.9rem}
-.pecas-dourado{display:flex;flex-wrap:wrap;justify-content:center;align-content:flex-end;gap:3px;min-height:110px;width:100%}
+.pecas-dourado{display:flex;flex-wrap:wrap;justify-content:center;align-content:flex-end;gap:4px;min-height:110px;width:100%}
 .conta-dourado{font-weight:800;color:var(--cor-texto);font-size:.95rem}
-/* Peças: cor dourada, com o quadriculado de 1 em 1 */
-.peca-dourado{display:block;background-color:var(--cor-selos);border:2px solid var(--cor-selos-3d);border-radius:3px;box-sizing:border-box}
+/* Peças: cor dourada, com o quadriculado de 1 em 1 e relevo suave */
+.peca-dourado{display:block;background-color:var(--cor-selos);border:2px solid var(--cor-selos-3d);border-radius:4px;box-sizing:border-box;box-shadow:2px 2px 0 var(--cor-selos-3d),inset 1px 1px 0 rgba(255,255,255,.45)}
 .peca-u{width:14px;height:14px}
 .peca-d{width:14px;height:100px;background-image:repeating-linear-gradient(to bottom,transparent 0 8px,var(--cor-selos-3d) 8px 9.6px)}
 .peca-c{width:52px;height:52px;background-image:repeating-linear-gradient(to bottom,transparent 0 3.2px,var(--cor-selos-3d) 3.2px 4.8px),repeating-linear-gradient(to right,transparent 0 3.2px,var(--cor-selos-3d) 3.2px 4.8px)}
 .botoes-dourado{display:flex;gap:6px}
 .botoes-dourado .btn-silaba-3d{min-width:46px;font-size:1.5rem;padding:4px 10px}
-.aviso-dourado{text-align:center;font-weight:800;color:var(--cor-alerta-texto);background:var(--cor-alerta-bg);border-radius:12px;padding:6px 10px;max-width:480px;margin:10px auto 0}
+.aviso-dourado{text-align:center;font-weight:800;color:var(--cor-alerta-texto);background:var(--cor-alerta-bg);border-radius:14px;padding:6px 10px;max-width:480px;margin:10px auto 0}
 .acoes-dourado{display:flex;justify-content:center;margin-top:14px}
 .btn-pronto-dourado{font-size:1.3rem;padding:10px 26px}
 .opcoes-dourado{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:14px}

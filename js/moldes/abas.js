@@ -4,9 +4,9 @@ LB.moldes = LB.moldes || {};
 LB.moldes.abasPalavras = `
       <div class="abas-palavras" role="tablist" aria-label="Trocar de brincadeira">
         <button type="button" role="tab" class="aba-palavra" :class="{ ativa: tela === 'silabas' }" :aria-selected="tela === 'silabas'"
-                @click="tela !== 'silabas' && abrirSilabas()">🧩 Monte a Palavra</button>
+                @click="tela !== 'silabas' && abrirSilabas()"><span class="titulo-com-icone" v-html="icone('silabas', 18)"></span>Monte a Palavra</button>
         <button type="button" role="tab" class="aba-palavra" :class="{ ativa: tela === 'memoria' }" :aria-selected="tela === 'memoria'"
-                @click="tela !== 'memoria' && abrirMemoria()">🃏 Memória</button>
+                @click="tela !== 'memoria' && abrirMemoria()"><span class="titulo-com-icone" v-html="icone('memoria', 18)"></span>Memória</button>
         <button type="button" role="tab" class="aba-palavra" :class="{ ativa: tela === 'som-figura' }" :aria-selected="tela === 'som-figura'"
-                @click="tela !== 'som-figura' && abrirSomFigura()">🔊 Som e Figura</button>
+                @click="tela !== 'som-figura' && abrirSomFigura()"><span class="titulo-com-icone" v-html="icone('som', 18)"></span>Som e Figura</button>
       </div>`;

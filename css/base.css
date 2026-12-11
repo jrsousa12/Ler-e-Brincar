@@ -101,3 +101,6 @@ img{max-width:100%;height:auto;border-radius:var(--radius)}
 .mt{margin-top:var(--space)}
 .vazio{text-align:center;padding:48px 20px;color:var(--cor-texto-suave)}
 .vazio .emoji{display:block;font-size:4em;margin-bottom:16px}
+
+.titulo-com-icone{display:inline-flex;align-items:center;gap:8px;vertical-align:middle}
+.lb-icone{display:inline-block;vertical-align:middle;flex:none}

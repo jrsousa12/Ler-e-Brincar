@@ -46,3 +46,12 @@ html.escuro .selo{opacity:.7}
 
 /* Mapa da jornada: paisagem um pouco mais escura */
 html.escuro .jornada-mapa{filter:brightness(.82)}
+
+/* Régua e cartões novos no modo escuro */
+html.escuro .reg-regua{fill:#2D2614;stroke:#A16207}
+html.escuro .reg-regua-sombra{fill:#0F1722}
+html.escuro .reg-risco{stroke:#FDE68A}
+html.escuro .reg-risco-meio{stroke:#FCD34D}
+html.escuro .reg-risco-mm{stroke:#CBD5E1;opacity:.45}
+html.escuro .reg-num{fill:#FEF3C7}
+html.escuro .desenho-regua,html.escuro .area-reta,html.escuro .gr-grafico{border-color:#2D3F54}

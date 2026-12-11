@@ -15,7 +15,7 @@ const pasta = process.env.CAPTURAS || '';   // se definido, salva capturas de te
   await abrirApp(p);
   ok(await p.evaluate(() => typeof Vue !== 'undefined' && typeof Dexie !== 'undefined'), 'Vue e Dexie locais');
   ok((await p.locator('.bloco-menu').count()) === 3, 'tela inicial com 3 botões grandes (Português, Matemática, Prêmios)');
-  ok((await p.locator('.mini-trilha span').count()) === 8, 'missão do dia com 8 passos na tela inicial');
+  ok((await p.locator('.mini-trilha > span').count()) === 8, 'missão do dia com 8 passos na tela inicial');
   ok(await p.evaluate(() => !!(LB.voz && LB.festa && LB.tentativas)), 'voz, festa e tentativas carregados');
   ok(await p.locator('.mascote-saudacao .humor-normal').count() === 1 && (await p.textContent('.balao-mascote')).includes('Começar'),
     'mascote no início com balão de fala');

@@ -5,11 +5,11 @@ LB.moldes.letrafalta = `
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="voltar('portugues')">← Voltar</button></teleport>
       <div class="topo-jogo">
         <span class="badge-fase">Palavra {{ indiceLetraFalta + 1 }} de {{ listaLetraFalta.length }}</span>
-        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(atualLetraFalta.palavra)">🔊 Ouvir palavra</button>
+        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(atualLetraFalta.palavra)"><span class="titulo-com-icone" v-html="icone('som', 18)"></span>Ouvir palavra</button>
       </div>
 
       <div class="dica-card" @click="ouvir(atualLetraFalta.palavra)">
-        <div class="dica-emoji" aria-hidden="true">{{ atualLetraFalta.emoji }}</div>
+        <div class="dica-emoji" aria-hidden="true" v-html="figura(atualLetraFalta.emoji, 52)"></div>
         <p class="dica-texto">Que letra falta?</p>
       </div>
 

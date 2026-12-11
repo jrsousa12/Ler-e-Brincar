@@ -5,11 +5,11 @@ LB.moldes.pacote = `
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="voltar('matematica')">← Voltar</button></teleport>
       <div class="topo-jogo">
         <span class="badge-fase">Pacote {{ indicePacote + 1 }} de {{ listaPacote.length }} · Pergunta {{ etapaPacote + 1 }} de {{ atualPacote.perguntas.length }}</span>
-        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(perguntaPacote.fala)">🔊 Ouvir</button>
+        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(perguntaPacote.fala)"><span class="titulo-com-icone" v-html="icone('som', 18)"></span>Ouvir</button>
       </div>
 
-      <h2 class="titulo-pacote">📦 {{ atualPacote.titulo }}</h2>
-      <p v-if="perguntaPacote.revisao" class="revisao-pacote">🔁 Revisão: você errou esta antes</p>
+      <h2 class="titulo-pacote"><span class="titulo-com-icone" v-html="icone('pacote', 24)"></span>{{ atualPacote.titulo }}</h2>
+      <p v-if="perguntaPacote.revisao" class="revisao-pacote"><span class="titulo-com-icone" v-html="icone('revisao', 18)"></span>Revisão: você errou esta antes</p>
 
       <p class="enunciado-pacote">{{ perguntaPacote.enunciado }}</p>
       <p v-if="perguntaPacote.apoio" class="apoio-pacote" aria-hidden="true">
