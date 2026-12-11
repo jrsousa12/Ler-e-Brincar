@@ -183,7 +183,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `sw.js` | 72 | Guarda o app no aparelho para funcionar sem internet. |
 | `js/album.js` | 46 | Álbum de figurinhas (Fase 14, etapa 11): regras puras, sem tela. |
 | `js/app.js` | 181 | Monta o app: estado comum, navegação, salvar/carregar progresso e junta as telas (js/telas/). |
-| `js/avisoerro.js` | 40 | Aviso amigável quando o app dá erro: em vez de tela parada, mostra "Recomeçar" (o progresso fica guardado no aparelho). |
+| `js/avisoerro.js` | 43 | Aviso amigável quando o app dá erro: em vez de tela parada, mostra "Recomeçar" (o progresso fica guardado no aparelho). |
 | `js/backup.js` | 61 | Cópia de segurança do progresso: monta o arquivo para baixar e confere o arquivo importado. |
 | `js/banco.js` | 49 | Guarda o progresso da criança no aparelho (IndexedDB via Dexie; reserva: localStorage). |
 | `js/caderno.js` | 63 | Caderno de erros e pontos fracos (ideia do app Ondulatória). |

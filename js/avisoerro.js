@@ -17,9 +17,11 @@
       '<div style="font-size:48px">🙈</div>' +
       '<h2 style="margin:8px 0;font-size:22px">Ops! Algo deu errado</h2>' +
       '<p style="margin:0 0 16px;font-size:17px;line-height:1.4">Não se preocupe: suas estrelas estão guardadas. Toque em Recomeçar.</p>' +
+      '<p id="aviso-erro-detalhe" style="margin:0 0 14px;font-size:12px;line-height:1.3;color:#666;word-break:break-word"></p>' +
       '<button type="button" id="aviso-erro-botao" style="font-size:20px;font-weight:700;padding:12px 28px;border:0;border-radius:14px;background:#2f7de1;color:#fff;box-shadow:0 4px 0 #1b559f;cursor:pointer">Recomeçar</button>' +
       '</div>';
     document.body.appendChild(caixa);
+    caixa.querySelector('#aviso-erro-detalhe').textContent = String(motivo || '').slice(0, 260);
     caixa.querySelector('#aviso-erro-botao').onclick = () => location.reload();
     if (typeof console !== 'undefined') console.error('Erro no app:', motivo);
     return true;
@@ -29,7 +31,8 @@
   function tratar(erro, msg) {
     const texto = String(msg || (erro && erro.message) || erro || '');
     if (IGNORAR.test(texto)) return false;
-    return mostrar(texto);
+    const onde = erro && erro.stack ? String(erro.stack).split('\n').slice(1, 3).map(l => l.trim().replace(/^at\s+/, '').replace(/^.*\//, '')).join(' < ') : '';
+    return mostrar(texto + (onde ? ' @ ' + onde : ''));
   }
 
   window.LB = window.LB || {};
