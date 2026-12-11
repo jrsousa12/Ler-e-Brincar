@@ -10,6 +10,8 @@
 .bandeja-vazia{color:var(--cor-brincar-3d);font-weight:700}
 .soma-bandeja,.pergunta-mercado{text-align:center;margin:0;font-size:1.15rem}
 .pergunta-mercado{font-weight:800;font-size:1.3rem}
+.etapa-troco{display:flex;flex-direction:column;gap:14px;align-items:center;scroll-margin:80px}
+.total-feito{text-align:center;margin:0;font-size:1.15rem;color:var(--cor-sucesso-3d)}
 .carteira,.opcoes-mercado{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
 /* Moeda (redonda) e nota (retangular, cada valor com a sua cor) */
 .dinheiro{border:none;cursor:pointer;font-weight:800;font-size:1.1rem;color:#fff;box-shadow:0 4px 0 rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center}

@@ -1,5 +1,6 @@
 // Regras do "Mercadinho": sorteia a compra e calcula o certo. Sem tela: só contas (testadas em testes/t_mercado.js).
-// Nível 1: montar o preço com moedas e notas. Nível 2: calcular o troco. Nível 3: somar dois produtos e calcular o troco.
+// Nível 1: montar o preço com moedas e notas. Nível 2: custo da compra e, depois (sem mostrar a nota antes), o troco.
+// Toda compra com troco tem 2 perguntas: 1ª o total (sem nota), 2ª o troco (a nota só aparece depois do acerto). Nível 3: somar dois produtos e calcular o troco.
 // Nível 4: centavos (só de 50): pagar certinho e calcular o troco.
 LB.mercadoRegras = (function () {
   'use strict';
@@ -52,8 +53,10 @@ LB.mercadoRegras = (function () {
     const p = produto(19);
     const pago = notaPara(p.preco);
     const troco = pago - p.preco;
-    return { nivel: 2, tipo: 'perguntas', produtos: [p], total: p.preco, pago, troco,
-      etapas: [{ pergunta: 'Quanto de troco?', certa: troco, opcoes: opcoes(troco, p.preco) }] };
+    return { nivel: 2, tipo: 'perguntas', produtos: [p], total: p.preco, pago, troco, etapas: [
+      { pergunta: 'Quanto custa a compra?', certa: p.preco, opcoes: opcoes(p.preco) },
+      { pergunta: 'Quanto de troco?', certa: troco, opcoes: opcoes(troco, p.preco) }
+    ] };
   }
 
   function nivel3() {
@@ -77,8 +80,11 @@ LB.mercadoRegras = (function () {
     const p = produtoCentavos(9);
     const pago = notaPara(p.preco, [5, 10]);
     const troco = pago - p.preco;
-    return { nivel: 4, tipo: 'perguntas', produtos: [p], total: p.preco, pago, troco,
-      etapas: [{ pergunta: 'Quanto de troco?', certa: troco, opcoes: opcoes(troco, undefined, [0.5, 1, -1, -0.5, 1.5]) }] };
+    const passos = [0.5, 1, -1, -0.5, 1.5];
+    return { nivel: 4, tipo: 'perguntas', produtos: [p], total: p.preco, pago, troco, etapas: [
+      { pergunta: 'Quanto custa a compra?', certa: p.preco, opcoes: opcoes(p.preco, undefined, passos) },
+      { pergunta: 'Quanto de troco?', certa: troco, opcoes: opcoes(troco, undefined, passos) }
+    ] };
   }
 
   // Rodada de 5 compras nos níveis dados (js/nivel.js; sem níveis: 1, 2, 3 e as duas de centavos do nível 4).

@@ -10,8 +10,10 @@ LB.usarMercado = function (ctx) {
   function frase(compra) {
     const lista = compra.produtos.map(p => p.nome + ' por ' + falado(p.preco)).join(' e ');
     if (compra.tipo === 'montar') return 'Compre ' + lista + '. Pague certinho!';
-    return 'Compre ' + lista + '. Você paga com uma nota de ' + falado(compra.pago) + '.';
+    return 'Compre ' + lista + '. ' + perguntaTotal(compra);   // a nota de pagamento só aparece depois de acertar o total
   }
+  const perguntaTotal = compra => compra.etapas[0].pergunta.replace('a compra', compra.produtos.length > 1 ? 'tudo junto' : 'a compra');
+  const fraseTroco = compra => 'Você paga com uma nota de ' + falado(compra.pago) + '. Quanto de troco?';
 
   const r = LB.rodada(ctx, {
     id: 'mercado', habilidade: 'EF02MA20', titulo: 'Mercadinho',
@@ -23,7 +25,7 @@ LB.usarMercado = function (ctx) {
       erro: valor => 'Não foi ' + reais(valor) + '. Pense de novo e tente outra!',
       acerto: (q, c, final) => final
         ? [LB.elogio() + ' O troco é ' + reais(q.certa) + '! ⭐', LB.elogio() + ' O troco é ' + falado(q.certa) + '!']
-        : [LB.elogio() + ' Tudo junto dá ' + reais(q.certa) + '.', LB.elogio() + ' Dá ' + falado(q.certa) + '.']
+        : [LB.elogio() + ' Dá ' + reais(q.certa) + '.', null]   // 1ª pergunta: sem festa de voz; segue sozinho para o troco
     }
   });
 
@@ -35,8 +37,27 @@ LB.usarMercado = function (ctx) {
   const ouvirMercado = computed(() => {
     const c = compraMercado.value;
     if (!c) return '';
-    return c.tipo === 'montar' ? 'Pague ' + falado(c.total) : 'Troco de uma nota de ' + falado(c.pago);
+    if (c.tipo === 'montar') return 'Pague ' + falado(c.total);
+    return r.etapa.value === 0 ? frase(c) : fraseTroco(c);
   });
+  // Última pergunta da compra: só nela aparece a mensagem de parabéns (e Próxima/Concluir).
+  const finalMercado = computed(() => !compraMercado.value || !compraMercado.value.etapas || r.etapa.value === compraMercado.value.etapas.length - 1);
+
+  // Acertou o total: espera um instante, mostra a pergunta do troco (com a nota) e rola a tela até ela.
+  function escolherMercado(valor) {
+    const c = compraMercado.value;
+    r.escolher(valor);
+    if (r.estado.value !== 'correto' || finalMercado.value) return;
+    setTimeout(() => {
+      if (compraMercado.value !== c || r.etapa.value !== 0) return;   // saiu da tela ou mudou de compra
+      r.seguir();
+      Vue.nextTick(() => {
+        const el = document.getElementById('etapa-troco');
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+      ctx.falarSozinho(fraseTroco(c));
+    }, 1100);
+  }
 
   // Nível 1: cada toque põe uma moeda ou nota na bandeja; ao chegar no preço, confere (também ao tirar).
   function conferirBandeja() {
@@ -59,7 +80,7 @@ LB.usarMercado = function (ctx) {
   }
 
   return {
-    ...r.exportar('Mercado'), perguntaMercado, comprasMercado: r.lista, compraMercado, ultimaDoMercado: r.ultimo,
+    ...r.exportar('Mercado'), escolherMercado, finalMercado, perguntaMercado, comprasMercado: r.lista, compraMercado, ultimaDoMercado: r.ultimo,
     bandejaMercado, somaBandeja, classeDinheiro, ouvirMercado, reaisMercado: reais, porDinheiro, tirarDinheiro
   };
 };

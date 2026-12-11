@@ -28,8 +28,10 @@ const { novaPagina, abrirApp } = require('./_navegador');
           return;
         }
         if (c.nivel === 4) {
-          const erradas = c.etapas[0].opcoes.filter(o => o !== c.troco);
-          if (!erradas.some(meio) || !erradas.some(Number.isInteger)) d.push('opções do troco com centavos entregam a resposta ' + c.etapas[0].opcoes);
+          c.etapas.forEach(e => {
+            const erradas = e.opcoes.filter(o => o !== e.certa);
+            if (!erradas.some(meio) || !erradas.some(Number.isInteger)) d.push('opções com centavos entregam a resposta ' + e.opcoes);
+          });
         }
         if (c.pago - c.total !== c.troco || c.troco < 1) d.push('troco errado');
         if (!LB.mercado.dinheiro.some(x => x.valor === c.pago && x.tipo === 'nota')) d.push('nota inexistente ' + c.pago);
@@ -38,7 +40,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
           if (new Set(e.opcoes).size !== 3 || !e.opcoes.includes(e.certa) || e.opcoes.some(o => o <= 0)) d.push('opções ruins ' + e.opcoes);
         });
         if (c.etapas[c.etapas.length - 1].certa !== c.troco) d.push('última etapa não é o troco');
-        if (c.nivel === 3 && c.etapas[0].certa !== c.total) d.push('1ª etapa não é o total');
+        if (c.etapas.length !== 2 || c.etapas[0].certa !== c.total) d.push('1ª etapa não é o total (toda compra com troco tem 2 perguntas)');
       });
     }
     return [...new Set(d)];
@@ -70,6 +72,13 @@ const { novaPagina, abrirApp } = require('./_navegador');
 
   // Nível 2: erra uma opção, depois acerta
   ok(await p.evaluate(() => LB.app.compraMercado.nivel) === 2, 'segunda compra é do nível 2');
+  // 1ª pergunta: só o total; a nota e o troco ainda não aparecem
+  ok(await p.locator('.etapa-troco').count() === 0 && await p.locator('.carteira .dinheiro').count() === 0, 'nível 2: a nota não aparece antes do total');
+  ok(!(await p.locator('.brincadeira-mercado').innerText()).includes('nota de'), 'nível 2: texto da nota escondido');
+  await p.click(`.opcoes-mercado button:text-is("R$ ${await p.evaluate(() => LB.app.compraMercado.total)}")`);
+  ok(await p.locator('.feedback-jogo.correto').count() === 0, 'acertar o total não mostra parabéns ainda');
+  await p.waitForSelector('#etapa-troco', { timeout: 4000 });
+  ok(await p.locator('#etapa-troco .dinheiro.nota').count() === 1, 'depois do total aparece a nota e a pergunta do troco');
   const certa2 = await p.evaluate(() => LB.app.perguntaMercado.certa);
   const errada = await p.evaluate(() => LB.app.perguntaMercado.opcoes.find(o => o !== LB.app.perguntaMercado.certa));
   await p.click(`.opcoes-mercado button:text-is("R$ ${errada}")`);
@@ -83,7 +92,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
   const antes = await estrelas();
   await p.click(`.opcoes-mercado button:text-is("R$ ${await p.evaluate(() => LB.app.perguntaMercado.certa)}")`);
   ok(await estrelas() === antes, 'acertar o total ainda não dá estrela');
-  await p.click('text=Próxima');
+  await p.waitForSelector('#etapa-troco', { timeout: 4000 });   // segue sozinho, sem botão
   await p.click(`.opcoes-mercado button:text-is("R$ ${await p.evaluate(() => LB.app.perguntaMercado.certa)}")`);
   ok(await estrelas() === antes + 1, 'acertar o troco dá estrela');
   await p.click('text=Próxima');
@@ -99,6 +108,8 @@ const { novaPagina, abrirApp } = require('./_navegador');
   ok(await p.locator('.bandeja .dinheiro.moeda.v0_5').count() === 1, 'moeda de 50 centavos na bandeja');
   await p.click('text=Próxima');
   ok(await p.evaluate(() => LB.app.compraMercado.nivel === 4 && LB.app.compraMercado.tipo === 'perguntas'), 'quinta compra: troco com centavos');
+  await p.click(`.opcoes-mercado button:text-is("${await p.evaluate(() => LB.mercadoRegras.texto(LB.app.perguntaMercado.certa))}")`);   // total
+  await p.waitForSelector('#etapa-troco', { timeout: 4000 });
   const txt4 = await p.evaluate(() => LB.mercadoRegras.texto(LB.app.perguntaMercado.certa));
   await p.click(`.opcoes-mercado button:text-is("${txt4}")`);
   ok(await p.locator('.feedback-jogo.correto').count() === 1, 'troco com centavos certo');

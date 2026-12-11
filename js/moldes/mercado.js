@@ -31,19 +31,30 @@ LB.moldes.mercado = `
         </div>
       </template>
 
-      <!-- Níveis 2 e 3: total e troco -->
+      <!-- Níveis 2, 3 e 4 (troco): 1ª pergunta = total, sem nota; ao acertar, a 2ª (nota e troco) aparece embaixo e a tela rola até ela -->
       <template v-else>
-        <p class="dica-texto">Você paga com uma nota de <b>R$ {{ compraMercado.pago }}</b>.</p>
-        <div class="carteira"><span class="dinheiro nota v10" :class="'v' + compraMercado.pago">R$ {{ compraMercado.pago }}</span></div>
-        <p class="pergunta-mercado">{{ perguntaMercado.pergunta }}</p>
-        <div class="opcoes-mercado">
-          <button v-for="o in perguntaMercado.opcoes" :key="o" type="button" class="btn-silaba-3d bloco-silaba"
-                  :class="{ acertou: estadoMercado === 'correto' && escolhaMercado === o, quase: estadoMercado === 'tentar-novamente' && escolhaMercado === o }"
-                  @click="escolherMercado(o)">{{ reaisMercado(o) }}</button>
+        <template v-if="etapaMercado === 0">
+          <p class="pergunta-mercado">{{ compraMercado.etapas[0].pergunta.replace('a compra', compraMercado.produtos.length > 1 ? 'tudo junto' : 'a compra') }}</p>
+          <div class="opcoes-mercado">
+            <button v-for="o in compraMercado.etapas[0].opcoes" :key="o" type="button" class="btn-silaba-3d bloco-silaba"
+                    :class="{ acertou: estadoMercado === 'correto' && escolhaMercado === o, quase: estadoMercado === 'tentar-novamente' && escolhaMercado === o }"
+                    @click="escolherMercado(o)">{{ reaisMercado(o) }}</button>
+          </div>
+        </template>
+        <p v-else class="total-feito">✅ Total da compra: <b>{{ reaisMercado(compraMercado.total) }}</b></p>
+        <div v-if="etapaMercado >= 1" id="etapa-troco" class="etapa-troco">
+          <p class="dica-texto">Você paga com uma nota de <b>R$ {{ compraMercado.pago }}</b>.</p>
+          <div class="carteira"><span class="dinheiro" :class="classeDinheiro(compraMercado.pago)">R$ {{ compraMercado.pago }}</span></div>
+          <p class="pergunta-mercado">{{ perguntaMercado.pergunta }}</p>
+          <div class="opcoes-mercado">
+            <button v-for="o in perguntaMercado.opcoes" :key="o" type="button" class="btn-silaba-3d bloco-silaba"
+                    :class="{ acertou: estadoMercado === 'correto' && escolhaMercado === o, quase: estadoMercado === 'tentar-novamente' && escolhaMercado === o }"
+                    @click="escolherMercado(o)">{{ reaisMercado(o) }}</button>
+          </div>
         </div>
       </template>
 
-      <div v-if="mensagemMercado" class="feedback-jogo" :class="estadoMercado" role="status">
+      <div v-if="mensagemMercado && (estadoMercado !== 'correto' || finalMercado)" class="feedback-jogo" :class="estadoMercado" role="status">
         <span>{{ mensagemMercado }}</span>
         <template v-if="estadoMercado === 'correto'">
           <button v-if="!ultimaDoMercado" type="button" class="btn-silaba-3d btn-proximo" @click="seguirMercado">Próxima →</button>
