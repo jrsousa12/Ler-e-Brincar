@@ -200,11 +200,12 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/escritacerta.js` | 48 | Perguntas de "qual a escrita certa" (opções = a mesma palavra escrita de jeitos diferentes). |
 | `js/evolucao.js` | 77 | Evolução no tempo: só contas, a partir das respostas guardadas (js/tentativas.js). |
 | `js/festa.js` | 95 | Festa do acerto (confete + som) e incentivo no erro. Som feito pelo próprio app, sem arquivos. |
-| `js/figuras-animais.js` | 63 | Figuras em camadas (animais) registradas em LB.figuras. |
-| `js/figuras-comidas.js` | 50 | Figuras em camadas (frutas, legumes, doces e refeições) registradas em LB.figuras. |
-| `js/figuras-natureza.js` | 38 | Figuras em camadas (natureza, clima, plantas e lugares) registradas em LB.figuras. |
-| `js/figuras-objetos.js` | 130 | Figuras em camadas (transportes, roupas, pessoas, objetos e selos) registradas em LB.figuras. |
-| `js/figuras.js` | 25 | Registro central das ilustrações em SVG em camadas (24x24): LB.figuras.svg(emoji, tam) e LB.figuras.tem(emoji). |
+| `js/figuras-animais.js` | 114 | Figuras em camadas (animais em 64×64 no padrão da capivara) registradas em LB.figuras. |
+| `js/figuras-comidas.js` | 68 | Figuras em camadas (frutas, legumes, doces e refeições em 64×64 no padrão da capivara) registradas em LB.figuras. |
+| `js/figuras-moldes.js` | 147 | Moldes paramétricos em 64×64 no padrão da capivara (curvas orgânicas, volume, brilho, olhos com duplo reflexo e sombra). |
+| `js/figuras-natureza.js` | 43 | Figuras em camadas (natureza, clima, plantas e lugares em 64×64 no padrão da capivara) registradas em LB.figuras. |
+| `js/figuras-objetos.js` | 137 | Figuras em camadas (transportes, roupas, pessoas, objetos e selos em 64×64 no padrão da capivara) registradas em LB.figuras. |
+| `js/figuras.js` | 26 | Registro central das ilustrações em SVG em camadas (24x24 ou 64x64): LB.figuras.svg(emoji, tam) e LB.figuras.tem(emoji). |
 | `js/formasdesenho.js` | 40 | Desenho de uma forma em camadas (SVG feito pelo código): LB.formasDesenho({ forma, cor, tam, giro }). |
 | `js/formasregras.js` | 66 | Regras da brincadeira "Formas": sorteia os desafios e calcula o certo. Sem tela: só contas (testadas em testes/t_formas.js). |
 | `js/fraseregras.js` | 38 | Regras da brincadeira "Monte a frase" (EF02LP08): palavras soltas e embaralhadas; tocar na ordem certa para formar |
@@ -242,7 +243,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/rolagem.js` | 40 | Rolagem automática: quando aparece a resposta ("Muito bem!", "Tente de novo") e o botão de seguir, |
 | `js/sequencia.js` | 43 | Sequência de dias (Fase 14, etapa 12): regras puras, sem tela. Cartão no Início (js/telas/sequencia.js). |
 | `js/sorteio.js` | 32 | Sorteio das opções: a cada vez que uma pergunta aparece, a ordem dos botões muda, |
-| `js/svg-defs.js` | 44 | Gradientes e filtros compartilhados para ilustrações em camadas (estilo da capivara): LB.svgDefs.para(corpo). |
+| `js/svg-defs.js` | 55 | Gradientes e filtros compartilhados para ilustrações em camadas (estilo da capivara): LB.svgDefs.para(corpo). |
 | `js/tentativas.js` | 46 | Guarda cada resposta da criança (certa ou errada) para a Área do responsável. |
 | `js/tremregras.js` | 44 | Regras do "Trem dos números": sorteia o trem e calcula o certo. Sem tela: só contas (testadas em testes/t_trem.js). |
 | `js/voltar.js` | 42 | Botão "voltar" do celular/navegador: em vez de fechar o app, faz o mesmo que o "← Voltar" da tela |

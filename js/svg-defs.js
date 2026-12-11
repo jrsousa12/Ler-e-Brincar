@@ -6,28 +6,39 @@ LB.svgDefs = (function () {
     + '<stop offset="0%" stop-color="' + a + '"/>'
     + '<stop offset="55%" stop-color="' + b + '"/>'
     + '<stop offset="100%" stop-color="' + c + '"/></linearGradient>';
-  const rad = (id, a, b, c) => '<radialGradient id="' + id + '" cx="36%" cy="28%" r="72%">'
+  const rad = (id, a, b, c) => '<radialGradient id="' + id + '" cx="38%" cy="28%" r="72%">'
     + '<stop offset="0%" stop-color="' + a + '"/>'
     + '<stop offset="55%" stop-color="' + b + '"/>'
     + '<stop offset="100%" stop-color="' + c + '"/></radialGradient>';
 
   const MAPA = {
-    'lb-vm': rad('lb-vm', '#FF8A85', '#EF5350', '#C62828'),
-    'lb-lr': rad('lb-lr', '#FFC778', '#FF8A3D', '#D9661C'),
-    'lb-am': rad('lb-am', '#FFF2A6', '#FFD54F', '#E09600'),
-    'lb-vd': rad('lb-vd', '#A5E69C', '#66BB6A', '#2E7D32'),
-    'lb-az': rad('lb-az', '#99CDFF', '#3B8BF6', '#1D56B8'),
-    'lb-rx': rad('lb-rx', '#E0AEF0', '#AB47BC', '#6A1B9A'),
-    'lb-rs': rad('lb-rs', '#FFB8D2', '#EC407A', '#AD1457'),
-    'lb-mr': rad('lb-mr', '#D4A584', '#9A6C50', '#5D3D2B'),
-    'lb-pl': rad('lb-pl', '#FFE9D6', '#FFD1AC', '#E0A176'),
+    'lb-vm': rad('lb-vm', '#FF8E88', '#EF5350', '#BD2828'),
+    'lb-lr': rad('lb-lr', '#FFCC80', '#FF8A3D', '#D15B16'),
+    'lb-am': rad('lb-am', '#FFF3AC', '#FFD54F', '#DC9200'),
+    'lb-vd': rad('lb-vd', '#A9E89F', '#66BB6A', '#2B7A31'),
+    'lb-az': rad('lb-az', '#9FD1FF', '#3B8BF6', '#1C53B5'),
+    'lb-rx': rad('lb-rx', '#E3B2F2', '#AB47BC', '#6A1B9A'),
+    'lb-rs': rad('lb-rs', '#FFBCD6', '#EC407A', '#AB1756'),
+    'lb-mr': rad('lb-mr', '#DDA880', '#B37854', '#7B4B33'),
+    'lb-pl': rad('lb-pl', '#FFECD9', '#FFD1AC', '#DE9F73'),
+    'lb-cr': rad('lb-cr', '#FFFDF8', '#F6E8D5', '#DFC6A6'),
+    'lb-dt': rad('lb-dt', '#FFE58F', '#F4B942', '#C58316'),
+    'lb-vr': rad('lb-vr', '#9BE7DD', '#26A69A', '#00695C'),
     'lb-cz': lin('lb-cz', '#FFFFFF', '#CFD8DC', '#78909C'),
     'lb-es': lin('lb-es', '#607D8B', '#37474F', '#1E2D3D'),
     'lb-pp': lin('lb-pp', '#FFFFFF', '#FFF7E8', '#EED8BA'),
     'lb-vd2': lin('lb-vd2', '#FFFFFF', '#E3F2FD', '#90CAF9'),
+    'lb-vol': '<radialGradient id="lb-vol" cx="50%" cy="38%" r="64%">'
+      + '<stop offset="0%" stop-color="#4A2518" stop-opacity="0"/>'
+      + '<stop offset="68%" stop-color="#4A2518" stop-opacity="0"/>'
+      + '<stop offset="100%" stop-color="#4A2518" stop-opacity=".28"/></radialGradient>',
+    'lb-luz': '<radialGradient id="lb-luz" cx="32%" cy="24%" r="58%">'
+      + '<stop offset="0%" stop-color="#FFFFFF" stop-opacity=".42"/>'
+      + '<stop offset="65%" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>',
+    'lb-suave': '<filter id="lb-suave" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="1.8"/></filter>',
+    'lb-macio': '<filter id="lb-macio" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation=".85"/></filter>',
     'lb-sombra': '<filter id="lb-sombra" x="-15%" y="-15%" width="130%" height="135%">'
-      + '<feGaussianBlur in="SourceAlpha" stdDeviation=".7"/>'
-      + '<feOffset dy=".7" result="o"/>'
+      + '<feGaussianBlur in="SourceAlpha" stdDeviation=".9"/><feOffset dy="1" result="o"/>'
       + '<feComponentTransfer><feFuncA type="linear" slope=".24"/></feComponentTransfer>'
       + '<feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>'
   };
