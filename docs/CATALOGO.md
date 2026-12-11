@@ -202,11 +202,11 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/festa.js` | 95 | Festa do acerto (confete + som) e incentivo no erro. Som feito pelo próprio app, sem arquivos. |
 | `js/figuras-animais.js` | 93 | Figuras em camadas (animais em 64×64 no padrão da capivara) registradas em LB.figuras. |
 | `js/figuras-comidas.js` | 74 | Figuras em camadas (frutas, legumes, doces e refeições em 64×64 no padrão da capivara) registradas em LB.figuras. |
-| `js/figuras-extras.js` | 138 | Figuras em camadas (complemento completo dos pacotes em 64×64 no padrão da capivara) registradas em LB.figuras. |
+| `js/figuras-extras.js` | 120 | Figuras em camadas (complemento completo dos pacotes em 64×64 no padrão da capivara) registradas em LB.figuras. |
 | `js/figuras-moldes.js` | 193 | Moldes paramétricos em 64×64 no padrão da capivara (contorno unificado, volume, brilho, olhos com íris em degradê e pálpebra). |
 | `js/figuras-natureza.js` | 50 | Figuras em camadas (natureza, clima, plantas e lugares em 64×64 no padrão da capivara) registradas em LB.figuras. |
-| `js/figuras-objetos.js` | 155 | Figuras em camadas (transportes, roupas, objetos e selos em 64×64 no padrão da capivara) registradas em LB.figuras. |
-| `js/figuras-pessoas.js` | 69 | Figuras em camadas (pessoas, expressões e partes do corpo em 64×64 no padrão da capivara) registradas em LB.figuras. |
+| `js/figuras-objetos.js` | 126 | Figuras em camadas (transportes, roupas, objetos e selos em 64×64 no padrão da capivara) registradas em LB.figuras. |
+| `js/figuras-pessoas.js` | 28 | Figuras em camadas (pessoas, expressões e partes do corpo em 64×64 no padrão da capivara) registradas em LB.figuras. |
 | `js/figuras.js` | 35 | Registro central das ilustrações em SVG em camadas (24x24 ou 64x64): LB.figuras.svg(emoji, tam), tem(emoji) e texto(str, tam). |
 | `js/formasdesenho.js` | 40 | Desenho de uma forma em camadas (SVG feito pelo código): LB.formasDesenho({ forma, cor, tam, giro }). |
 | `js/formasregras.js` | 66 | Regras da brincadeira "Formas": sorteia os desafios e calcula o certo. Sem tela: só contas (testadas em testes/t_formas.js). |
@@ -412,7 +412,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_estilos.js` | 62 | Teste guardado: organização do CSS (Etapa A, 27/11). Uso: node testes/t_estilos.js |
 | `testes/t_evolucao.js` | 47 | Teste guardado: contas da Evolução no tempo (js/evolucao.js). |
 | `testes/t_exportar_clau.js` | 43 | Teste guardado: exportador para o app "Estude com a Clau" (build/exportar-clau.js, Motor 13). |
-| `testes/t_figuras.js` | 83 | Teste guardado: figuras em camadas, defs centralizados, impressão e cobertura 100% do conteúdo. |
+| `testes/t_figuras.js` | 84 | Teste guardado: figuras em camadas, defs centralizados, impressão e cobertura 100% do conteúdo. |
 | `testes/t_figuras_lp.js` | 53 | Teste guardado: figuras nas perguntas de escrita certa da LP (build/figuras-lp.js + regras + tela). |
 | `testes/t_figuras_mat.js` | 36 | Teste guardado: motor de figuras da Matemática (build/figuras-mat.js). Uso: node testes/t_figuras_mat.js |
 | `testes/t_formas.js` | 80 | Teste guardado: brincadeira "Formas" (js/formasregras.js = regras; js/formasdesenho.js = desenho; js/telas/formas.js = tela). |

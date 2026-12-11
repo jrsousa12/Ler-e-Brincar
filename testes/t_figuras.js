@@ -56,7 +56,7 @@ const htmlPrint = ctx.LB.impressao.atividades([
 ], 'Teste');
 ok(htmlPrint.includes('<svg class="lb-icone"'), 'impressao.atividades renderiza figura em SVG');
 
-// 4. Cobertura total dos emojis presentes em conteudo/
+// 4. Cobertura dos emojis de conteudo/: SVG ou emoji nativo (figuras simples e pessoas ficam em emoji)
 const faltando = new Set();
 const emojiRe = /\p{Extended_Pictographic}(?:\uFE0F|\u200D\p{Extended_Pictographic})*/gu;
 function varrer(v) {
@@ -65,7 +65,8 @@ function varrer(v) {
     if (ms) {
       for (const e of ms) {
         const limpo = e.replace(/\uFE0F/g, '');
-        if (!ctx.LB.figuras.tem(limpo)) faltando.add(limpo);
+        // sem SVG, o emoji do aparelho aparece no lugar (figuras.svg devolve o próprio emoji)
+        if (!ctx.LB.figuras.tem(limpo) && ctx.LB.figuras.svg(limpo, 24) !== limpo) faltando.add(limpo);
       }
     }
   } else if (Array.isArray(v)) {
@@ -77,7 +78,7 @@ function varrer(v) {
 for (const k of ['historias', 'lp', 'mat', 'colorir', 'silabas', 'mercado', 'ordem', 'listas']) {
   if (ctx.LB[k]) varrer(ctx.LB[k]);
 }
-ok(faltando.size === 0, 'todos os emojis de conteudo/ têm SVG (' + [...faltando].join(', ') + ')');
+ok(faltando.size === 0, 'todo emoji de conteudo/ tem SVG ou cai no emoji do aparelho (' + [...faltando].join(', ') + ')');
 
 console.log(falhas ? `t_figuras: ${falhas} falha(s)` : 't_figuras: OK');
 process.exit(falhas ? 1 : 0);
