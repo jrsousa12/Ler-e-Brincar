@@ -1,0 +1,10 @@
+/* Barra de progresso em % abaixo do nome do cartão (jogos, Questões, Contas, Histórias). Molde: js/moldes/materias.js e atividades.js.
+   Nos blocos coloridos a barra é branca; no cartão branco (.cartao) é verde. */
+.prog-bloco{display:block;width:100%;margin-top:8px;padding:0 4px;box-sizing:border-box;text-shadow:none}
+.prog{display:block;height:8px;border-radius:var(--radius-pill);background:rgba(255,255,255,.38);overflow:hidden}
+.prog i{display:block;height:100%;border-radius:var(--radius-pill);background:#fff}
+.prog-pct{display:block;margin-top:3px;font-size:.72em;font-weight:800;line-height:1;text-align:center}
+.prog-bloco.cartao{margin-top:10px;padding:0 12px}
+.prog-bloco.cartao .prog{background:var(--cor-borda)}
+.prog-bloco.cartao .prog i{background:var(--cor-sucesso)}
+.prog-bloco.cartao .prog-pct{color:var(--cor-texto-suave)}

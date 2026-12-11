@@ -14,6 +14,7 @@ const caixa = { window: { scrollTo() {} }, console };
 caixa.LB = { festa: { erro: () => anotado.festa.push('erro'), acerto: () => anotado.festa.push('acerto') }, voz: { falar: t => anotado.voz.push(t) } };
 vm.createContext(caixa);
 vm.runInContext(fs.readFileSync(path.join(raiz, 'vendor/vue.global.prod.js'), 'utf8') + ';this.Vue = Vue;', caixa);
+vm.runInContext(fs.readFileSync(path.join(raiz, 'js/equilibrio.js'), 'utf8'), caixa);
 vm.runInContext(fs.readFileSync(path.join(raiz, 'js/rodada.js'), 'utf8'), caixa);
 const { ref } = caixa.Vue;
 caixa.LB.materiaDe = { teste: 'matematica' };   // onde fica a brincadeira (js/telas/materias.js)
@@ -21,6 +22,8 @@ caixa.LB.materiaDe = { teste: 'matematica' };   // onde fica a brincadeira (js/t
 const ctx = { tela: ref('atividades'), estrelas: ref(0), ajustes: ref({ som: true }), concluidos: {}, falados: [], terminou: null };
 ctx.falarSozinho = t => ctx.falados.push(t);
 ctx.marcarConcluido = id => { ctx.concluidos[id] = true; };
+ctx.progresso = {};
+ctx.anotarProgresso = (id, pct) => { ctx.progresso[id] = Math.max(pct, ctx.progresso[id] || 0); };
 ctx.terminarItem = padrao => { ctx.terminou = padrao; };
 
 // Rodada de 3 desafios: o do meio tem 2 perguntas.
@@ -68,8 +71,22 @@ ok(ctx.estrelas.value === 3 && r.estado.value === 'correto', 'acertou() manual (
 ok(r.ultimo.value, 'último desafio reconhecido');
 r.seguir();
 ok(r.atual.value.nome === 'c', 'seguir no último não passa do fim');
+ok(r.mensagem.value.includes('75%') && r.mensagem.value.includes('acerte tudo de primeira'), 'última pergunta com erro antes: avisa a % de primeira');
 r.concluir();
-ok(ctx.concluidos.teste === true && ctx.terminou === 'matematica', 'concluir marca feito e volta para a matéria');
+ok(ctx.concluidos.teste !== true && ctx.terminou === 'matematica', 'rodada com erro (75%): NÃO conclui o jogo, mas volta para a matéria');
+ok(ctx.progresso.teste === 75, 'rodada com erro: guarda a % da rodada para a barra');
+
+// Rodada perfeita (100% de primeira): conclui e a barra vai a 100
+ctx.terminou = null;
+r.abrir();
+['a', 'b', 'b', 'c'].forEach((_, k) => {
+  const q = r.pergunta.value;
+  r.escolher(q.certa);
+  if (k < 3) r.seguir();
+});
+ok(!r.mensagem.value.includes('de primeira'), 'rodada perfeita: sem aviso de % na última');
+r.concluir();
+ok(ctx.concluidos.teste === true && ctx.progresso.teste === 100 && ctx.terminou === 'matematica', 'rodada 100% de primeira: conclui e guarda 100%');
 
 const nomes = Object.keys(r.exportar('Teste'));
 ['abrirTeste', 'escolherTeste', 'seguirTeste', 'concluirTeste', 'perguntaTeste', 'estadoTeste', 'ultimoTeste', 'indiceTeste', 'listaTeste']
@@ -100,6 +117,28 @@ rn.abrir();
 ok(recebidos && recebidos.join() === '2,3,3,3,4', 'sortear recebe aquece + 3 do nível + desafio');
 rn.escolher(9); rn.escolher(2);
 ok(anotadosNivel.join() === 'jogo:niv:false', 'só a 1ª resposta anota o nível da brincadeira');
+
+// Equilíbrio: a certa vem sempre na 1ª posição na lista original; o kit distribui nos 3 lugares por igual
+const muitas = Array.from({ length: 300 }, (_, i) => ({ certa: 'c' + i, opcoes: ['c' + i, 'x' + i, 'y' + i] }));
+const re = caixa.LB.rodada(ctx, { id: 'teste', sortear: () => muitas, textos: { erro: () => 'n', acerto: () => ['s', 's'] } });
+re.abrir();
+const lugares = [0, 0, 0]; let repetiu = 0, anterior = -1;
+for (let i = 0; i < muitas.length; i++) {
+  const q = re.pergunta.value, p = q.opcoes.indexOf(q.certa);
+  lugares[p]++; if (p === anterior) repetiu++; anterior = p;
+  ok(q.opcoes.length === 3 && new Set(q.opcoes).size === 3, 'equilíbrio: opções intactas');
+  re.escolher(q.certa);
+  if (i < muitas.length - 1) re.seguir();
+}
+ok(Math.max(...lugares) - Math.min(...lugares) <= 2, 'equilíbrio: a certa cai nos 3 lugares por igual: ' + lugares);
+ok(repetiu === 0, 'equilíbrio: nunca o mesmo lugar duas vezes seguidas (repetiu ' + repetiu + ')');
+// botões fixos (Par/Ímpar, reta) não mudam de lugar
+const fixas = Array.from({ length: 30 }, (_, i) => ({ certa: 'par', opcoes: ['par', 'ímpar'] }));
+const rf = caixa.LB.rodada(ctx, { id: 'teste', opcoesFixas: true, sortear: () => fixas, textos: { erro: () => 'n', acerto: () => ['s', 's'] } });
+rf.abrir();
+let mexeu = 0;
+for (let i = 0; i < fixas.length; i++) { if (rf.pergunta.value.opcoes[0] !== 'par') mexeu++; rf.escolher('par'); if (i < fixas.length - 1) rf.seguir(); }
+ok(mexeu === 0, 'opcoesFixas: os botões ficam onde estão');
 
 console.log(falhas ? `t_rodada: ${falhas} falha(s)` : 't_rodada: OK');
 process.exit(falhas ? 1 : 0);

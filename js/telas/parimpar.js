@@ -9,7 +9,7 @@ LB.usarParimpar = function (ctx) {
   const tocado = ref(null);    // primeiro objeto tocado (esperando o segundo)
 
   const r = LB.rodada(ctx, {
-    id: 'parimpar', habilidade: 'EF03MA01', titulo: 'Par ou ímpar',
+    id: 'parimpar', habilidade: 'EF03MA01', titulo: 'Par ou ímpar', opcoesFixas: true,
     niveis: 4, sortear: niveis => LB.parimparRegras.sortearRodada(niveis),
     frase: d => d.fala,
     aoCarregar: d => {

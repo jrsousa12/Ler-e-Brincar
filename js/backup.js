@@ -4,7 +4,7 @@
   'use strict';
   const MARCA = 'ler-e-brincar';
   const VERSAO = 1;
-  const CAMPOS = ['estrelas', 'concluidos', 'ajustes', 'missao', 'diasMissao', 'caderno', 'selosVistos', 'roupa'];
+  const CAMPOS = ['estrelas', 'concluidos', 'progresso', 'ajustes', 'missao', 'diasMissao', 'caderno', 'selosVistos', 'roupa'];
 
   // Resumo por habilidade BNCC (para levar o histórico ao app unido com o "Estude com a Clau"; ver FUSAO.md).
   // { EF02MA05: { respostas, primeiras, acertosPrimeira, nivel } }; só informativo: ler() não usa.

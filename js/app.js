@@ -27,6 +27,7 @@
         tela: ref('home'),
         estrelas: ref(0),
         concluidos: ref({}),
+        progresso: ref({}),       // melhor % de cada jogo (acertos de primeira), para a barra nos cartões
         ajustes: ref({ ...AJUSTES_PADRAO }),
         missao: ref(null),        // missão de hoje (js/missao.js)
         diasMissao: ref([]),      // datas com missão completa
@@ -38,6 +39,10 @@
       };
       ctx.marcarConcluido = (id) => {
         if (!ctx.concluidos.value[id]) ctx.concluidos.value = { ...ctx.concluidos.value, [id]: true };
+      };
+      // Guarda a melhor rodada do jogo (0 a 100); nunca diminui.
+      ctx.anotarProgresso = (id, pct) => {
+        if (pct > (ctx.progresso.value[id] || 0)) ctx.progresso.value = { ...ctx.progresso.value, [id]: pct };
       };
       // Anota no caderno; se o nível da habilidade subiu (js/nivel.js), faz festa (js/telas/selonovo.js).
       const trocarCaderno = (novo, h) => {
@@ -79,13 +84,14 @@
 
       // Progresso guardado: um lugar só para ler e trocar (usado ao salvar, abrir e na cópia de segurança).
       ctx.estadoAtual = () => ({
-        estrelas: ctx.estrelas.value, concluidos: ctx.concluidos.value, ajustes: ctx.ajustes.value,
+        estrelas: ctx.estrelas.value, concluidos: ctx.concluidos.value, progresso: ctx.progresso.value, ajustes: ctx.ajustes.value,
         missao: ctx.missao.value, diasMissao: ctx.diasMissao.value, caderno: ctx.caderno.value,
         selosVistos: ctx.selosVistos.value, roupa: ctx.roupa.value, ondeParou: ctx.ondeParou.value
       });
       ctx.aplicarEstado = (est) => {
         ctx.estrelas.value = est.estrelas || 0;
         ctx.concluidos.value = est.concluidos || {};
+        ctx.progresso.value = est.progresso || {};
         ctx.ajustes.value = { ...AJUSTES_PADRAO, ...(est.ajustes || {}) };
         // 09/12: a cor Clau virou a padrão; quem estava no Azul antigo passa para a Clau uma vez só
         if (!(est.ajustes || {}).temaV) { if (ctx.ajustes.value.tema === 'azul') ctx.ajustes.value.tema = 'clau'; ctx.ajustes.value.temaV = 2; }
@@ -98,7 +104,7 @@
         missao.garantir();
         ctx.prepararSelos();
       };
-      watch([ctx.estrelas, ctx.concluidos, ctx.ajustes, ctx.missao, ctx.diasMissao, ctx.caderno, ctx.selosVistos, ctx.roupa, ctx.ondeParou],
+      watch([ctx.estrelas, ctx.concluidos, ctx.progresso, ctx.ajustes, ctx.missao, ctx.diasMissao, ctx.caderno, ctx.selosVistos, ctx.roupa, ctx.ondeParou],
         () => LB.banco.salvarEstado(ctx.estadoAtual()), { deep: true });
       watch(() => ctx.ajustes.value.foco, () => { if (ctx.missao.value) missao.garantir(); }); // foco novo: refaz a missão não começada
       watch(() => ctx.ajustes.value.velocidade, v => LB.voz.mudarVelocidade(v), { immediate: true });

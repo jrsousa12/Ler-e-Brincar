@@ -52,7 +52,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
   ok(hab2.certas === 1 && hab2.erradas === 1, 'caderno: acerto de primeira soma 1 certa: ' + JSON.stringify(hab2));
   for (let i = 0; i < 3; i++) { await p.click('.btn-proximo:has-text("Próxima")'); await clicar(await certa()); }
   await p.click('.btn-proximo:has-text("Concluir")');
-  ok(await p.evaluate(() => LB.app.tela === 'portugues' && LB.app.concluidos['letrafalta'] === true), 'concluir volta e marca feito');
+  ok(await p.evaluate(() => LB.app.tela === 'portugues' && !LB.app.concluidos['letrafalta']), 'rodada com erro: volta para a matéria sem marcar feito (só 100% de primeira conclui)');
   ok(await estrelas() === e0 + 5, 'rodada rende 5 estrelas: ' + (await estrelas() - e0));
 
   await p.evaluate(() => LB.app.irPara('matematica'));

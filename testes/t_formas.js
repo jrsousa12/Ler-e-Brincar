@@ -64,7 +64,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
   await clicar(await certa());
   for (let i = 0; i < 2; i++) { await p.click('.btn-proximo:has-text("Próximo")'); await clicar(await certa()); }
   await p.click('.btn-proximo:has-text("Concluir")');
-  ok(await p.evaluate(() => LB.app.tela === 'matematica' && LB.app.concluidos['formas'] === true), 'concluir volta e marca feito');
+  ok(await p.evaluate(() => LB.app.tela === 'matematica' && !LB.app.concluidos['formas']), 'rodada com erro: volta para a matéria sem marcar feito (só 100% de primeira conclui)');
   ok(await estrelas() === e0 + 5, 'rodada rende 5 estrelas: ' + (await estrelas() - e0));
 
   // Fica só na tela da sua matéria (js/telas/materias.js)

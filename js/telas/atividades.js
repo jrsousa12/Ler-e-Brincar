@@ -23,7 +23,10 @@ LB.usarAtividades = function (ctx) {
       if (!grupos.has(chave)) grupos.set(chave, { chave, titulo: LB.nomeHabilidade(a.habilidadeBNCC, a.titulo), materia: a.materia, itens: [] });
       grupos.get(chave).itens.push(a);
     }
-    return [...grupos.values()].map(g => ({ ...g, feitos: g.itens.filter(a => ctx.concluidos.value[a.id]).length }));
+    return [...grupos.values()].map(g => {
+      const feitos = g.itens.filter(a => ctx.concluidos.value[a.id]).length;
+      return { ...g, feitos, pct: Math.round(100 * feitos / g.itens.length) };
+    });
   });
 
   // Rodada: 10 perguntas sorteadas, sem enunciado repetido; as que ainda não foram feitas vêm primeiro.
@@ -74,7 +77,7 @@ LB.usarAtividades = function (ctx) {
     ctx.terminarItem('atividades');
   }
 
-  const progresso = computed(() => rodada.value.length > 1 ? (posicao.value + 1) + ' de ' + rodada.value.length : '');
+  const progressoRodada = computed(() => rodada.value.length > 1 ? (posicao.value + 1) + ' de ' + rodada.value.length : '');
 
-  return { atividadeAtual, filtroMateria, atividadesFiltradas, gruposAtividades, ra, abrirAtividade, abrirGrupo, concluirAtividade, progresso };
+  return { atividadeAtual, filtroMateria, atividadesFiltradas, gruposAtividades, ra, abrirAtividade, abrirGrupo, concluirAtividade, progressoRodada };
 };

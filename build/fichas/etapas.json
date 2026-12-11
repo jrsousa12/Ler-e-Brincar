@@ -73,7 +73,8 @@
     "t_resumosemana": "testes/t_resumosemana.js",
     "t_listas": "testes/t_listas.js",
     "t_figuras_lp": "testes/t_figuras_lp.js",
-    "t_elogios": "testes/t_elogios.js"
+    "t_elogios": "testes/t_elogios.js",
+    "t_atividades": "testes/t_atividades.js"
   },
   "navegador": [
     "t_avisoerro",
@@ -301,7 +302,9 @@
     "js/backup.js": [
       "t_backup",
       "t_app",
-      "t_cuidar"
+      "t_cuidar",
+      "t_materias",
+      "t_atividades"
     ],
     "js/telas/backup.js": [
       "t_backup",
@@ -396,7 +399,8 @@
       "t_pedir",
       "t_pacote",
       "t_materias",
-      "t_figuras_lp"
+      "t_figuras_lp",
+      "t_atividades"
     ],
     "css/tema-creme.css": [
       "t_app"
@@ -723,7 +727,8 @@
       "t_dourado",
       "t_metade",
       "t_reta",
-      "t_parimpar"
+      "t_parimpar",
+      "t_atividades"
     ],
     "js/telas/materias.js": [
       "t_materias",
@@ -742,7 +747,8 @@
       "t_dourado",
       "t_metade",
       "t_reta",
-      "t_parimpar"
+      "t_parimpar",
+      "t_atividades"
     ],
     "testes/t_materias.js": [
       "t_materias"
@@ -756,7 +762,8 @@
     ],
     "js/telas/atividades.js": [
       "t_materias",
-      "t_figuras_lp"
+      "t_figuras_lp",
+      "t_atividades"
     ],
     "js/relogioregras.js": [
       "t_relogio"
@@ -1165,6 +1172,16 @@
     ],
     "js/escritacerta.js": [
       "t_figuras_lp"
+    ],
+    "js/equilibrio.js": [
+      "t_sorteio",
+      "t_rodada",
+      "t_app"
+    ],
+    "css/pecas/progresso.css": [
+      "t_app",
+      "t_materias",
+      "t_estilos"
     ]
   }
 }

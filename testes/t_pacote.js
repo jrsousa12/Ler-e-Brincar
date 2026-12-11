@@ -92,7 +92,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
     if (await p.locator('.caixa-selo').count()) await p.click('.caixa-selo >> text=Oba!');
     await p.waitForTimeout(400);
   }
-  ok(await p.evaluate(() => LB.app.tela === 'matematica' && LB.app.concluidos['pacote'] === true), 'concluir volta e marca feito');
+  ok(await p.evaluate(() => LB.app.tela === 'matematica' && !LB.app.concluidos['pacote']), 'rodada com erro: volta para a matéria sem marcar feito (só 100% de primeira conclui)');
 
   // Filtros da lista
   // Fica só na tela de Matemática (js/telas/materias.js)

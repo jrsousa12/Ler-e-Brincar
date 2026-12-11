@@ -3,7 +3,7 @@
 LB.usarReta = function (ctx) {
   'use strict';
   const r = LB.rodada(ctx, {
-    id: 'reta', habilidade: 'EF02MA05', titulo: 'Reta numérica',
+    id: 'reta', habilidade: 'EF02MA05', titulo: 'Reta numérica', opcoesFixas: true,
     niveis: 4, sortear: niveis => LB.retaRegras.sortearRodada(niveis),
     frase: d => d.fala,
     textos: {
