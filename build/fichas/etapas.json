@@ -75,7 +75,8 @@
     "t_listas": "testes/t_listas.js",
     "t_figuras_lp": "testes/t_figuras_lp.js",
     "t_elogios": "testes/t_elogios.js",
-    "t_atividades": "testes/t_atividades.js"
+    "t_atividades": "testes/t_atividades.js",
+    "t_figuras": "testes/t_figuras.js"
   },
   "navegador": [
     "t_avisoerro",
@@ -1192,6 +1193,42 @@
       "t_app",
       "t_materias",
       "t_estilos"
+    ],
+    "js/figuras.js": [
+      "t_figuras"
+    ],
+    "js/svg-defs.js": [
+      "t_figuras"
+    ],
+    "js/icones.js": [
+      "t_figuras"
+    ],
+    "js/figuras-moldes.js": [
+      "t_figuras"
+    ],
+    "js/figuras-natureza.js": [
+      "t_figuras"
+    ],
+    "js/figuras-comidas.js": [
+      "t_figuras"
+    ],
+    "js/figuras-animais.js": [
+      "t_figuras"
+    ],
+    "js/figuras-objetos.js": [
+      "t_figuras"
+    ],
+    "js/figuras-pessoas.js": [
+      "t_figuras"
+    ],
+    "js/figuras-extras.js": [
+      "t_figuras"
+    ],
+    "js/impressao.js": [
+      "t_figuras"
+    ],
+    "testes/t_figuras.js": [
+      "t_figuras"
     ]
   }
 }

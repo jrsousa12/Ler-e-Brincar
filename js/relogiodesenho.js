@@ -29,7 +29,7 @@ LB.relogioDesenho = function (h, m, tamanho) {
   }
   const grausHora = ((h % 12) * 30) + m * 0.5, grausMin = m * 6;
   return '<svg class="relogio-svg" viewBox="0 0 120 120" width="' + tamanho + '" height="' + tamanho + '" role="img" aria-label="Relógio de ponteiros">'
-    + DEFS
+    + (LB.svgDefs && LB.svgDefs.montarGlobais() ? '' : DEFS)
     + '<circle class="rel-aro" cx="60" cy="60" r="57"/>'
     + '<circle class="rel-face" cx="60" cy="60" r="53"/>'
     + '<circle cx="60" cy="60" r="53" fill="url(#rl-vidro)" pointer-events="none"/>'

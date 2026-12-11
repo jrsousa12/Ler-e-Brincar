@@ -7,3 +7,4 @@
 .opcoes-pacote .bloco-silaba{min-width:84px;font-size:1.6rem}
 .opcoes-pacote.longas{flex-direction:column;align-items:stretch}
 .opcoes-pacote.longas .bloco-silaba{font-size:1.15rem;white-space:normal;line-height:1.3}
+.apoio-pacote .lb-icone{margin:2px 3px}

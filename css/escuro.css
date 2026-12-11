@@ -55,3 +55,6 @@ html.escuro .reg-risco-meio{stroke:#FCD34D}
 html.escuro .reg-risco-mm{stroke:#CBD5E1;opacity:.45}
 html.escuro .reg-num{fill:#FEF3C7}
 html.escuro .desenho-regua,html.escuro .area-reta,html.escuro .gr-grafico{border-color:#2D3F54}
+
+/* Ícones e figuras SVG: realce suave para não perder definição no fundo escuro */
+html.escuro .lb-icone{filter:drop-shadow(0 0 1px rgba(241,245,249,.35)) drop-shadow(0 2px 4px rgba(0,0,0,.45))}

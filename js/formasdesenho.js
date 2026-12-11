@@ -34,7 +34,7 @@ LB.formasDesenho = function (f) {
   };
 
   return '<svg class="forma-svg" viewBox="0 0 100 100" role="img" aria-label="' + f.forma + '">'
-    + DEFS
+    + (LB.svgDefs && LB.svgDefs.montarGlobais() ? '' : DEFS)
     + '<g class="forma-corpo" filter="url(#fd-sombra)" transform="translate(50 50) rotate(' + (f.giro || 0) + ') scale(' + (f.tam || 1) + ')">'
     + FORMAS[f.forma] + '</g></svg>';
 };

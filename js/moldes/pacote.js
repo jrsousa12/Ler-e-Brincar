@@ -12,8 +12,8 @@ LB.moldes.pacote = `
       <p v-if="perguntaPacote.revisao" class="revisao-pacote"><span class="titulo-com-icone" v-html="icone('revisao', 18)"></span>Revisão: você errou esta antes</p>
 
       <p class="enunciado-pacote">{{ perguntaPacote.enunciado }}</p>
-      <p v-if="perguntaPacote.apoio" class="apoio-pacote" aria-hidden="true">
-        {{ perguntaPacote.apoio.esquerda }} <b>{{ perguntaPacote.apoio.operador }}</b> {{ perguntaPacote.apoio.direita }}
+      <p v-if="perguntaPacote.apoio" class="apoio-pacote" role="img" :aria-label="descreverApoio(perguntaPacote.apoio)">
+        <span v-html="figurasTexto(perguntaPacote.apoio.esquerda, 26)"></span> <b>{{ perguntaPacote.apoio.operador }}</b> <span v-html="figurasTexto(perguntaPacote.apoio.direita, 26)"></span>
       </p>
 
       <div class="opcoes-pacote" :class="{ longas: perguntaPacote.longas }">

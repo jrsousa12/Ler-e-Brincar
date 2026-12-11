@@ -15,10 +15,12 @@
 
   function atividades(lista, materia) {
     const itens = lista.map((a, i) => {
+      const figTxt = t => (LB.figuras && LB.figuras.texto ? LB.figuras.texto(t, 22) : esc(t));
+      const fig = a.figura ? '<p>' + (LB.figuras ? LB.figuras.svg(a.figura, 38) : esc(a.figura)) + '</p>' : '';
       const apoio = a.apoioVisual
-        ? '<p>' + esc(a.apoioVisual.esquerda + ' ' + a.apoioVisual.operador + ' ' + a.apoioVisual.direita) + '</p>' : '';
+        ? '<p>' + figTxt(a.apoioVisual.esquerda) + ' <b>' + esc(a.apoioVisual.operador) + '</b> ' + figTxt(a.apoioVisual.direita) + '</p>' : '';
       const opcoes = a.opcoes.map(o => '<span class="print-opcao">( ) ' + esc(o) + '</span>').join(' ');
-      return '<div class="print-questao"><p><strong>' + (i + 1) + '.</strong> ' + esc(a.enunciado) + '</p>' + apoio + '<p>' + opcoes + '</p></div>';
+      return '<div class="print-questao"><p><strong>' + (i + 1) + '.</strong> ' + esc(a.enunciado) + '</p>' + fig + apoio + '<p>' + opcoes + '</p></div>';
     }).join('');
     return cabecalho('Atividades de ' + materia) + '<div class="print-body">' + itens + '</div>';
   }

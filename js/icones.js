@@ -57,8 +57,9 @@ LB.icones = (function () {
 
   const render = (corpo, tam) => {
     const s = tam || 28;
-    const defs = LB.svgDefs ? LB.svgDefs.para(corpo) : '';
-    return '<svg class="lb-icone" viewBox="0 0 24 24" width="' + s + '" height="' + s + '" aria-hidden="true">' + defs + corpo + '</svg>';
+    const envolvido = '<g filter="url(#lb-contorno-24)">' + corpo + '</g>';
+    const defs = LB.svgDefs ? LB.svgDefs.para(envolvido) : '';
+    return '<svg class="lb-icone" viewBox="0 0 24 24" width="' + s + '" height="' + s + '" aria-hidden="true">' + defs + envolvido + '</svg>';
   };
 
   return {
@@ -70,6 +71,9 @@ LB.icones = (function () {
       const norm = String(emoji || '').replace(/\uFE0F/g, '');
       const corpo = F[emoji] || F[norm];
       return corpo ? render(corpo, tam) : emoji;
+    },
+    texto(str, tam) {
+      return LB.figuras && LB.figuras.texto ? LB.figuras.texto(str, tam) : String(str || '');
     }
   };
 })();

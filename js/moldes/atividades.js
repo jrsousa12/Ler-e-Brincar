@@ -23,15 +23,15 @@ LB.moldes.atividades = `
         <button class="btn-ouvir redondo" @click="ouvir(textoPergunta(atividadeAtual))" aria-label="Ouvir a pergunta"><span v-html="icone('som', 20)"></span></button>
         <strong>{{ atividadeAtual.enunciado }}</strong>
       </div>
-      <div v-if="atividadeAtual.figura" class="apoio-visual figura-atividade" aria-hidden="true">{{ atividadeAtual.figura }}</div>
-      <div v-if="atividadeAtual.apoioVisual" class="apoio-visual">
-        <div>{{ atividadeAtual.apoioVisual.esquerda }}</div>
-        <div style="margin:8px 0">{{ atividadeAtual.apoioVisual.operador }} {{ atividadeAtual.apoioVisual.direita }}</div>
+      <div v-if="atividadeAtual.figura" class="apoio-visual figura-atividade" aria-hidden="true"><span v-html="figura(atividadeAtual.figura, 56)"></span><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)">{{ atividadeAtual.figura }}</span></div>
+      <div v-if="atividadeAtual.apoioVisual" class="apoio-visual" role="img" :aria-label="descreverApoio(atividadeAtual.apoioVisual)">
+        <div v-html="figurasTexto(atividadeAtual.apoioVisual.esquerda, 28)"></div>
+        <div style="margin:8px 0">{{ atividadeAtual.apoioVisual.operador }} <span v-html="figurasTexto(atividadeAtual.apoioVisual.direita, 28)"></span></div>
       </div>
       <button v-for="(op, i) in atividadeAtual.opcoes" :key="i" class="opcao"
         :class="ra.classe(i)" :disabled="ra.bloqueada(i)" @click="ra.responder(i)">{{ op }}</button>
       <div v-if="ra.mensagem" class="feedback" :class="ra.acertou ? 'correto' : 'errado'">
-        <span v-if="ra.acertou" class="mascote-mini" v-html="mascote('feliz')"></span><template v-else>💡</template> {{ ra.mensagem }} <span v-if="ra.terminou">{{ atividadeAtual.explicacao }}</span>
+        <span v-if="ra.acertou" class="mascote-mini" v-html="mascote('feliz')"></span><span v-else class="titulo-com-icone" v-html="figura('💡', 22)"></span> {{ ra.mensagem }} <span v-if="ra.terminou">{{ atividadeAtual.explicacao }}</span>
       </div>
       <button v-if="ra.terminou" class="btn-primario btn-gigante mt" @click="concluirAtividade">Continuar →</button>
     </div>

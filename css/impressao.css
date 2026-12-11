@@ -17,5 +17,7 @@
   .print-desenho svg{width:100%;height:auto;max-height:22cm;background:#fff}
   .print-questao{margin-bottom:18pt;page-break-inside:avoid}
   .print-opcao{border:1px solid #000;padding:12pt;margin-bottom:8pt;border-radius:4pt;font-size:13pt;display:inline-block;margin-right:10pt}
+  .print-questao .lb-icone{width:16pt;height:16pt;vertical-align:middle;margin:1pt 2pt;filter:contrast(1.12)}
+  .print-questao .lb-icone[width="38"]{width:28pt;height:28pt}
   @page{size:A4;margin:2cm}
 }

@@ -38,6 +38,9 @@
 .humor-festa .c-confete{animation:brilhar 1.2s ease-in-out infinite}
 @keyframes abanar{from{transform:rotate(-8deg)}to{transform:rotate(8deg)}}
 @keyframes brilhar{0%,100%{opacity:1}50%{opacity:.35}}
+.lb-cintila{animation:brilhar 1.8s ease-in-out infinite}
+.lb-icone{transition:transform .16s ease}
+.opcao:hover .lb-icone,.bloco-menu:hover .lb-icone{transform:scale(1.06)}
 .mascote-botao:active .mascote-svg{transform:rotate(-8deg) scale(.95);transition:transform .12s}
 .mascote-mini .mascote-svg{animation:pulinho .6s cubic-bezier(.34,1.56,.64,1)}
 .humor-festa{animation:danca 1.2s ease-in-out infinite}
@@ -88,5 +91,5 @@
 @media (prefers-reduced-motion: reduce){
   .container > div,.bloco-menu,.opcao,.feedback,.passo.atual,.nav-inferior a.ativo .icone,
   .mascote-svg,.mascote-svg *,.carta-memoria.achada,.missao-completa,.medalha-missao,.estrelas-premio span,
-  .caixa-selo,.selo-ganho,.selo-raios,.cuidar-fruta{animation:none}
+  .caixa-selo,.selo-ganho,.selo-raios,.cuidar-fruta,.lb-cintila{animation:none}
 }

@@ -127,6 +127,8 @@
         mascote: h => LB.mascote.desenho(h, ctx.roupa.value),
         icone: (nome, tam) => LB.icones.svg(nome, tam),
         figura: (emoji, tam) => LB.icones.figura(emoji, tam),
+        figurasTexto: (str, tam) => LB.icones.texto(str, tam),
+        descreverApoio: ap => !ap ? '' : ('Apoio visual: ' + [ap.esquerda, ap.operador, ap.direita].filter(Boolean).join(' ')),
         textoPergunta: (p) => LB.voz.textoPergunta(p.enunciado, LB.escritaCerta.ehEscrita(p) ? [] : p.opcoes), // escrita certa: só a pergunta
         ...ctx,
         ...historias,
