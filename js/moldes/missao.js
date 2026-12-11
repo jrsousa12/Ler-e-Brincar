@@ -5,21 +5,21 @@ LB.moldes.missao = `
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="irPara('home')">← Voltar</button></teleport>
       <div class="trilha">
         <div v-for="(p, i) in passosMissao" :key="i" class="passo"
-             :class="{feito: p.feito, atual: i === proximoPasso}"><span v-if="p.feito">✓</span><span v-else v-html="figura(p.emoji, 20)"></span></div>
+             :class="{feito: p.feito, atual: i === proximoPasso}">{{ p.feito ? '✓' : p.emoji }}</div>
       </div>
       <div class="etiqueta-linha"><span class="badge-fase">{{ passosFeitos }} de {{ passosMissao.length }} passos</span></div>
       <div v-if="!missaoCompleta && passosMissao[proximoPasso]" class="card passo-destaque" role="button" tabindex="0" @click="fazerPasso(proximoPasso)" @keydown.enter.prevent="fazerPasso(proximoPasso)" @keydown.space.prevent="fazerPasso(proximoPasso)">
-        <div class="passo-emoji" v-html="figura(passosMissao[proximoPasso].emoji, 48)"></div>
+        <div class="passo-emoji">{{ passosMissao[proximoPasso].emoji }}</div>
         <div class="card-titulo">{{ passosMissao[proximoPasso].rotulo }}</div>
         <button class="btn-primario btn-gigante">▶ Vamos!</button>
       </div>
       <div v-if="missaoCompleta" class="missao-completa">
         <div class="mascote-grande" v-html="mascote('festa')"></div>
-        <div class="medalha-missao" aria-hidden="true" v-html="icone('medalha', 56)"></div>
+        <div class="medalha-missao" aria-hidden="true">🏅</div>
         <h3>Missão completa!</h3>
         <div class="estrelas-premio" aria-label="Mais 3 estrelas"><span>⭐</span><span>⭐</span><span>⭐</span></div>
         <p>Você ganhou 3 estrelas extras. Volte amanhã para uma nova missão.</p>
-        <button class="btn-secundario" @click="irPara('recompensas')"><span class="titulo-com-icone" v-html="icone('premios', 18)"></span>Ver meus selos</button>
+        <button class="btn-secundario" @click="irPara('recompensas')"><span class="titulo-com-icone">🏆</span>Ver meus selos</button>
       </div>
     </div>
 `;
