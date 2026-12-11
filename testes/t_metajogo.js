@@ -44,5 +44,37 @@ ctx.progresso.value = { gera: 100 }; ctx.concluidos.value = { gera: true, 'lp-00
 M.virarDia(ctx);
 ok(!ctx.concluidos.value.gera && ctx.concluidos.value['lp-001'], 'migração: ✓ antigo de jogo sai; itens normais ficam');
 
+// Registro de itens vistos e preferência no sorteio
+M.registrar('reg', () => 4);
+const dois = [1, 2, 3, 4].map(id => ({ id }));
+M.visto(ctx, 'reg', 1); M.visto(ctx, 'reg', 1); M.visto(ctx, 'reg', 2);
+ok(ctx.progresso.value.reg.vistos.length === 2, 'registro: item visto entra uma só vez');
+M.anotar(ctx, 'reg', 2);
+ok(ctx.progresso.value.reg.vistos.length === 2 && ctx.progresso.value.reg.ok[0] === 2, 'registro: acertar não apaga os vistos');
+let ids = new Set(); for (let i = 0; i < 20; i++) ids.add(M.escolher(ctx, 'reg', dois).id);
+ok([...ids].every(i => i === 3 || i === 4), 'sorteio: prefere os que nunca apareceram');
+M.visto(ctx, 'reg', 3); M.visto(ctx, 'reg', 4);
+ids = new Set(); for (let i = 0; i < 20; i++) ids.add(M.escolher(ctx, 'reg', dois).id);
+ok([...ids].every(i => i === 1 || i === 3 || i === 4), 'sorteio: depois dos novos, prefere quem apareceu e errou (não o já acertado)');
+ok(M.pendentes(ctx, 'reg', dois, 2).every(x => x.id !== 2), 'pendentes: o já acertado fica por último');
+
+// Os números dos bancos das 4 listas: únicos e fixos (rm-GG-PP, fr-NNN, pt-NNN, or-NNN)
+{
+  const L = {}; new Function('LB', fs.readFileSync(path.join(raiz, 'conteudo/listas.js'), 'utf8'))(L);
+  const LBx = { listas: L.listas, rodada: { embaralhar: l => [...l] } };
+  const carregar = (arq, nome) => new Function('LB', fs.readFileSync(path.join(raiz, arq), 'utf8') + ';return LB.' + nome + ';')(LBx);
+  const bancos = {
+    rimas: [carregar('js/rimasregras.js', 'rimasRegras').PALAVRAS, /^rm-\d\d-\d\d$/],
+    frase: [carregar('js/fraseregras.js', 'fraseRegras').FRASES, /^fr-\d{3}$/],
+    pontuacao: [carregar('js/pontuacaoregras.js', 'pontuacaoRegras').FRASES, /^pt-\d{3}$/],
+    ortografia: [carregar('js/ortografiaregras.js', 'ortografiaRegras').PALAVRAS, /^or-\d{3}$/]
+  };
+  Object.entries(bancos).forEach(([nome, [lista, formato]]) => {
+    ok(lista.length > 0 && lista.every(x => formato.test(x.id)), nome + ': todo item tem número no formato');
+    ok(new Set(lista.map(x => x.id)).size === lista.length, nome + ': números únicos');
+  });
+  ok(carregar('js/rimasregras.js', 'rimasRegras').sortearRodada().every(d => /^rm-/.test(d.id)), 'rimas: o desafio leva o número do item');
+}
+
 console.log(falhas ? 't_metajogo: ' + falhas + ' falha(s)' : 't_metajogo: OK');
 process.exit(falhas ? 1 : 0);

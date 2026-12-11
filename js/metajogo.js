@@ -3,7 +3,9 @@
 //    acertados de primeira; 100% só quando acabou o banco inteiro (o ✓ fica para sempre).
 //  • jogo que inventa desafios sem fim (Relógio, Régua, Mercadinho…): meta de 3 desafios por dia acertados de primeira;
 //    ao virar o dia o ✓ sai e a contagem zera. Cumprida a meta, o jogo não trava: a criança pode jogar de novo.
-// Guarda em ctx.progresso[id]: { ok: [ids] } (banco) ou { dia: 'AAAA-MM-DD', n: 2 } (por dia). Teste: testes/t_metajogo.js
+// Cada item do banco tem um número (id estável: rm-03-02, fr-017, pt-005, or-120, silabas, ordem…). Registro por jogo:
+//  ok = acertados de primeira, vistos = já apareceram. O sorteio dá preferência a quem nunca apareceu, depois a quem apareceu e errou.
+// Guarda em ctx.progresso[id]: { ok: [ids], vistos: [ids] } (banco) ou { dia: 'AAAA-MM-DD', n: 2 } (por dia). Teste: testes/t_metajogo.js
 LB.metaJogo = (function () {
   'use strict';
   const META_DIA = 3;
@@ -35,7 +37,7 @@ LB.metaJogo = (function () {
     let nova;
     if (jogos[id]) {
       const ok = (p && p.ok) || [];
-      nova = { ok: ok.includes(chave) ? ok : [...ok, chave] };
+      nova = { ...p, ok: ok.includes(chave) ? ok : [...ok, chave] };
     } else {
       nova = { dia: hoje(), n: ((p && p.dia === hoje() && p.n) || 0) + 1 };
     }
@@ -54,13 +56,34 @@ LB.metaJogo = (function () {
     return p.dia === hoje() ? Math.min(100, Math.round(100 * (p.n || 0) / t)) : 0;
   }
 
-  // Banco fechado: o que ainda não foi acertado vem primeiro; completa com o resto se faltar para a rodada.
-  function pendentes(ctx, id, lista, minimo) {
-    const p = ctx.progresso.value[id], ok = (p && p.ok) || [];
-    const novos = lista.filter(x => !ok.includes(x.id));
-    if (novos.length >= minimo) return novos;
-    return [...novos, ...LB.rodada.embaralhar(lista.filter(x => ok.includes(x.id))).slice(0, minimo - novos.length)];
+  // Registro: este item do banco apareceu para a criança.
+  function visto(ctx, id, chave) {
+    if (!jogos[id] || chave === undefined) return;
+    const p = ctx.progresso.value[id] || {}, vistos = p.vistos || [];
+    if (vistos.includes(chave)) return;
+    ctx.progresso.value = { ...ctx.progresso.value, [id]: { ...p, vistos: [...vistos, chave] } };
   }
 
-  return { META_DIA, registrar, virarDia, anotar, pct, pendentes, hoje, total };
+  // Prioridade no sorteio: 0 = nunca apareceu, 1 = apareceu e ainda não acertou de primeira, 2 = já acertou.
+  function prioridade(ctx, id) {
+    const p = ctx.progresso.value[id] || {}, ok = p.ok || [], vistos = p.vistos || [];
+    return chave => ok.includes(chave) ? 2 : vistos.includes(chave) ? 1 : 0;
+  }
+
+  // Escolhe um item dentre os candidatos: sorteia só entre os de menor prioridade (os mais "novos").
+  function escolher(ctx, id, candidatos, chaveDe) {
+    const pr = prioridade(ctx, id), de = chaveDe || (x => x.id);
+    const menor = Math.min(...candidatos.map(x => pr(de(x))));
+    return LB.rodada.embaralhar(candidatos.filter(x => pr(de(x)) === menor))[0];
+  }
+
+  // Banco fechado: lista ordenada do mais novo ao mais repetido (sorteada dentro de cada grupo); `minimo` itens no mínimo.
+  function pendentes(ctx, id, lista, minimo) {
+    const pr = prioridade(ctx, id), r = [];
+    [0, 1, 2].forEach(n => r.push(...LB.rodada.embaralhar(lista.filter(x => pr(x.id) === n))));
+    const novos = r.filter(x => pr(x.id) < 2);
+    return novos.length >= minimo ? novos : r.slice(0, Math.max(minimo, novos.length));
+  }
+
+  return { META_DIA, registrar, virarDia, anotar, pct, visto, escolher, pendentes, hoje, total };
 })();

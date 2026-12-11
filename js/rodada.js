@@ -61,6 +61,7 @@ LB.rodada = function (ctx, cfg) {
     tentativa = 0;
     errosNaPergunta = 0;
     errosNoDesafio = 0;
+    if (cfg.banco && cfg.chave) LB.metaJogo.visto(ctx, cfg.id, cfg.chave(atual.value));   // registro: este item já apareceu
     equilibrar(pergunta.value);
     limpar();
     if (cfg.aoCarregar) cfg.aoCarregar(atual.value);

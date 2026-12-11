@@ -4,7 +4,8 @@ LB.usarRimas = function (ctx) {
   'use strict';
   const r = LB.rodada(ctx, {
     id: 'rimas', habilidade: 'EF12LP07', titulo: 'Caça-rimas',
-    niveis: 3, sortear: niveis => LB.rimasRegras.sortearRodada(niveis),
+    niveis: 3, banco: () => LB.rimasRegras.PALAVRAS.length, chave: d => d.id,
+    sortear: niveis => LB.rimasRegras.sortearRodada(niveis, l => LB.metaJogo.escolher(ctx, 'rimas', l)),
     frase: d => d.fala,
     textos: {
       erro: (valor, d) => valor + ' não rima com ' + d.alvo + '. Escute o final: ' + d.alvo.toLowerCase() + '... Tente outra!',

@@ -31,7 +31,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
   ok(await p.locator('.feedback-jogo.correto').count() === 1, 'palavra certa');
   ok(await p.evaluate(() => LB.app.estrelas) === estrelas + 1, 'ganha 1 estrela');
   const id1 = await p.evaluate(() => LB.app.palavraSilabas.id);
-  ok(await p.evaluate(id => !(LB.app.progresso.silabas || { ok: [] }).ok.includes(id), id1), 'palavra com erro antes não conta no banco do jogo');
+  ok(await p.evaluate(id => !((LB.app.progresso.silabas || {}).ok || []).includes(id), id1), 'palavra com erro antes não conta no banco do jogo');
 
   // Resolve as outras e conclui
   for (let k = 1; k < n; k++) {
@@ -51,7 +51,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
   }
   // Nova rodada evita as palavras já acertadas
   await p.click('text=Monte a Palavra');
-  ok(await p.evaluate(() => LB.app.palavrasSilabas.every(w => !LB.app.progresso.silabas.ok.includes(w.id))), 'nova rodada traz palavras ainda não acertadas de primeira');
+  ok(await p.evaluate(() => LB.app.palavrasSilabas.every(w => !((LB.app.progresso.silabas || {}).ok || []).includes(w.id))), 'nova rodada traz palavras ainda não acertadas de primeira');
   ok(erros.length === 0, 'sem erros: ' + erros.join(' | '));
 
   await b.close();

@@ -212,7 +212,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/mercadoregras.js` | 91 | Regras do "Mercadinho": sorteia a compra e calcula o certo. Sem tela: só contas (testadas em testes/t_mercado.js). |
 | `js/metadedesenho.js` | 40 | Desenho da brincadeira "Metade e terço": pizza (círculo em fatias) ou chocolate (barra em pedaços), em SVG. |
 | `js/metaderegras.js` | 93 | Regras da brincadeira "Metade e terço" (EF03MA09): partes iguais, metade, terça e quarta parte. Sem tela: testado em testes/t_metade.js. |
-| `js/metajogo.js` | 66 | Meta de cada jogo (barra de % e ✓ dos cartões). Dois tipos: |
+| `js/metajogo.js` | 89 | Meta de cada jogo (barra de % e ✓ dos cartões). Dois tipos: |
 | `js/missao.js` | 153 | Missão do dia: 1 história + 3 de Português + 3 de Matemática + 1 desenho, em sequência. |
 | `js/nivel.js` | 74 | Nível que se ajusta sozinho (Fase 13): um nível por habilidade da BNCC. |
 | `js/nomeshab.js` | 21 | Nome curto de cada habilidade da BNCC, para a criança e para o adulto (texto oficial em build/fichas/bncc.json). |
@@ -231,8 +231,8 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/respostas.js` | 22 | Regra única de "resposta certa", usada pelo app e pelo validador (build/validar.js). |
 | `js/resumosemana.js` | 69 | Resumo da semana para o responsável (Fase 14, etapa 13): só contas, sem tela. |
 | `js/retaregras.js` | 70 | Regras da brincadeira "Reta numérica" (EF02MA05): antes e depois, e pulos para frente (somar) e para trás (subtrair). |
-| `js/rimasregras.js` | 41 | Regras da brincadeira "Caça-rimas" (EF12LP07): ouve uma palavra e acha, entre as figuras, a que rima com ela. |
-| `js/rodada.js` | 148 | Kit de rodada: a parte que toda brincadeira repete (sortear os desafios, "1 de 5", errar e tentar de novo, |
+| `js/rimasregras.js` | 45 | Regras da brincadeira "Caça-rimas" (EF12LP07): ouve uma palavra e acha, entre as figuras, a que rima com ela. |
+| `js/rodada.js` | 149 | Kit de rodada: a parte que toda brincadeira repete (sortear os desafios, "1 de 5", errar e tentar de novo, |
 | `js/rolagem.js` | 40 | Rolagem automática: quando aparece a resposta ("Muito bem!", "Tente de novo") e o botão de seguir, |
 | `js/sequencia.js` | 43 | Sequência de dias (Fase 14, etapa 12): regras puras, sem tela. Cartão no Início (js/telas/sequencia.js). |
 | `js/sorteio.js` | 32 | Sorteio das opções: a cada vez que uma pergunta aparece, a ordem dos botões muda, |
@@ -251,7 +251,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/telas/ditado.js` | 52 | Brincadeira "Ditado": a voz fala a palavra e a criança monta com letras grandes (regras em js/ditadoregras.js; |
 | `js/telas/dourado.js` | 51 | Brincadeira "Material dourado" (regras em js/douradoregras.js; vai e vem da rodada no kit js/rodada.js). |
 | `js/telas/formas.js` | 14 | Brincadeira "Formas" (regras em js/formasregras.js, desenho em js/formasdesenho.js; vai e vem da rodada no kit js/rodada.js). |
-| `js/telas/frase.js` | 50 | Brincadeira "Monte a frase" (regras em js/fraseregras.js; vai e vem da rodada no kit js/rodada.js). |
+| `js/telas/frase.js` | 51 | Brincadeira "Monte a frase" (regras em js/fraseregras.js; vai e vem da rodada no kit js/rodada.js). |
 | `js/telas/grafico.js` | 14 | Brincadeira "Gráfico de barras" (regras em js/graficoregras.js, desenho em js/graficodesenho.js; vai e vem da rodada no kit js/rodada.js). |
 | `js/telas/historias.js` | 89 | Telas "Ler" e "História": leitura e as perguntas de cada história. |
 | `js/telas/jornada.js` | 50 | Tela "Minha jornada" (em Prêmios): a capivara anda pela trilha conforme ganha estrelas (regras em js/jornada.js). |
@@ -261,15 +261,15 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/telas/mercado.js` | 65 | Brincadeira "Mercadinho": pagar o preço com moedas e notas, ou calcular o troco (regras em js/mercadoregras.js). |
 | `js/telas/metade.js` | 22 | Brincadeira "Metade e terço" (regras em js/metaderegras.js, desenho em js/metadedesenho.js; rodada no kit js/rodada.js). |
 | `js/telas/ordem.js` | 28 | Brincadeira "Ordem dos Fatos" (regras em js/ordemregras.js; vai e vem da rodada no kit js/rodada.js). |
-| `js/telas/ortografia.js` | 15 | Brincadeira "Escrever certo" (regras em js/ortografiaregras.js; vai e vem da rodada no kit js/rodada.js). |
+| `js/telas/ortografia.js` | 16 | Brincadeira "Escrever certo" (regras em js/ortografiaregras.js; vai e vem da rodada no kit js/rodada.js). |
 | `js/telas/pacote.js` | 26 | Brincadeira "Pacotes de contas" (regras em js/pacoteregras.js; vai e vem da rodada no kit js/rodada.js). |
 | `js/telas/parimpar.js` | 43 | Brincadeira "Par ou ímpar" (regras em js/parimparregras.js; vai e vem da rodada no kit js/rodada.js). |
-| `js/telas/pontuacao.js` | 16 | Brincadeira "Pontuação" (regras em js/pontuacaoregras.js; vai e vem da rodada no kit js/rodada.js). |
+| `js/telas/pontuacao.js` | 17 | Brincadeira "Pontuação" (regras em js/pontuacaoregras.js; vai e vem da rodada no kit js/rodada.js). |
 | `js/telas/regua.js` | 14 | Brincadeira "Régua" (regras em js/reguaregras.js, desenho em js/reguadesenho.js; vai e vem da rodada no kit js/rodada.js). |
 | `js/telas/relogio.js` | 14 | Brincadeira "Que horas são?" (regras em js/relogioregras.js, desenho em js/relogiodesenho.js; vai e vem da rodada no kit js/rodada.js). |
 | `js/telas/responsavel.js` | 99 | Área do responsável: progresso, onde errou mais (por habilidade da BNCC) e impressão. |
 | `js/telas/reta.js` | 29 | Brincadeira "Reta numérica" (regras em js/retaregras.js; vai e vem da rodada no kit js/rodada.js). |
-| `js/telas/rimas.js` | 17 | Brincadeira "Caça-rimas" (regras em js/rimasregras.js; vai e vem da rodada no kit js/rodada.js). |
+| `js/telas/rimas.js` | 18 | Brincadeira "Caça-rimas" (regras em js/rimasregras.js; vai e vem da rodada no kit js/rodada.js). |
 | `js/telas/selonovo.js` | 57 | Selo novo: quando um selo é ganho, mostra uma janela de festa (molde js/moldes/selonovo.js). |
 | `js/telas/selos.js` | 38 | Tela "Selos": progresso geral, conquistas e selos da missão do dia (missões e dias seguidos). |
 | `js/telas/sequencia.js` | 18 | Cartão "Sequência de dias" no Início (regras em js/sequencia.js; contador em js/missao.js). |
@@ -420,7 +420,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_materias.js` | 87 | Teste guardado: mapa por matéria (Etapa B, 27/11): Início · Português · Matemática · Prêmios. |
 | `testes/t_mercado.js` | 119 | Teste guardado: brincadeira "Mercadinho" (js/mercadoregras.js = contas; js/telas/mercado.js = tela). |
 | `testes/t_metade.js` | 90 | Teste guardado: brincadeira "Metade e terço" (js/metaderegras.js = contas; js/metadedesenho.js = SVG; js/telas/metade.js = tela). |
-| `testes/t_metajogo.js` | 48 | Teste guardado: meta dos jogos (js/metajogo.js) — banco fechado e meta de 3 desafios por dia. |
+| `testes/t_metajogo.js` | 80 | Teste guardado: meta dos jogos (js/metajogo.js) — banco fechado e meta de 3 desafios por dia. |
 | `testes/t_nivel.js` | 70 | Teste guardado: nível que se ajusta sozinho por habilidade (js/nivel.js), ligado ao caderno e à missão. |
 | `testes/t_nova_brincadeira.js` | 67 | Teste guardado: motor build/nova-brincadeira.js. Trabalha numa cópia temporária do projeto (a pasta real não muda). |
 | `testes/t_offline.js` | 44 | Teste guardado: modo sem internet. Confere a lista do sw.js, o manifesto e abre o app offline. |

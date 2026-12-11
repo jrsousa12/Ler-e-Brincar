@@ -16,9 +16,9 @@ LB.ortografiaRegras = (function () {
   };
 
   // [palavra com o buraco entre colchetes, emoji, regra, nível] (conteudo/listas.js; ampliar com build/listas.js)
-  const PALAVRAS = LB.listas.ortografia.map(([molde, emoji, regra, nivel]) => {
+  const PALAVRAS = LB.listas.ortografia.map(([molde, emoji, regra, nivel], i) => {
     const [, antes, certa, depois] = molde.match(/^(.*)\[(.+)\](.*)$/);
-    return { palavra: antes + certa + depois, antes, certa, depois, emoji, regra, nivel };
+    return { id: 'or-' + String(i + 1).padStart(3, '0'), palavra: antes + certa + depois, antes, certa, depois, emoji, regra, nivel };
   });
 
   function desafio(p) {
@@ -29,10 +29,10 @@ LB.ortografiaRegras = (function () {
   }
 
   // Rodada de 5 palavras sem repetir, nos níveis dados (js/nivel.js); sem níveis: 1, 2, 3, 4, 4.
-  function sortearRodada(niveis = [1, 2, 3, 4, 4]) {
-    const usadas = new Set();
+  function sortearRodada(niveis = [1, 2, 3, 4, 4], escolher) {
+    const usadas = new Set(), pega = escolher || (l => embaralhar(l)[0]);
     return niveis.map(n => {
-      const p = embaralhar(PALAVRAS.filter(x => x.nivel === n && !usadas.has(x.palavra)))[0];
+      const p = pega(PALAVRAS.filter(x => x.nivel === n && !usadas.has(x.palavra)));
       usadas.add(p.palavra);
       return desafio(p);
     });

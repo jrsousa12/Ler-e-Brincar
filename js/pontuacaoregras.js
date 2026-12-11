@@ -14,7 +14,7 @@ LB.pontuacaoRegras = (function () {
   };
 
   // [frase com o sinal, emoji] (conteudo/listas.js; ampliar com build/listas.js)
-  const FRASES = LB.listas.pontuacao.map(([frase, emoji]) => ({ frase, emoji, texto: frase.slice(0, -1), certa: frase.slice(-1) }));
+  const FRASES = LB.listas.pontuacao.map(([frase, emoji], i) => ({ id: 'pt-' + String(i + 1).padStart(3, '0'), frase, emoji, texto: frase.slice(0, -1), certa: frase.slice(-1) }));
 
   const OPCOES = { 1: ['.', '?'], 2: ['.', '!'], 3: ['.', '?', '!'] };
 
@@ -25,10 +25,10 @@ LB.pontuacaoRegras = (function () {
 
   // Rodada de 5 frases sem repetir, nos níveis dados (js/nivel.js); sem níveis: 1, 2, 3, 3, 3.
   // Cada nível só sorteia frases cujo sinal está entre as opções; o nível 3 mistura os três.
-  function sortearRodada(niveis = [1, 2, 3, 3, 3]) {
-    const usadas = new Set();
+  function sortearRodada(niveis = [1, 2, 3, 3, 3], escolher) {
+    const usadas = new Set(), pega = escolher || (l => embaralhar(l)[0]);
     return niveis.map(n => {
-      const f = embaralhar(FRASES.filter(x => OPCOES[n].includes(x.certa) && !usadas.has(x.frase)))[0];
+      const f = pega(FRASES.filter(x => OPCOES[n].includes(x.certa) && !usadas.has(x.frase)));
       usadas.add(f.frase);
       return desafio(f, n);
     });

@@ -4,7 +4,8 @@ LB.usarOrtografia = function (ctx) {
   'use strict';
   const r = LB.rodada(ctx, {
     id: 'ortografia', habilidade: 'EF03LP01', titulo: 'Escrever certo',
-    niveis: 4, sortear: niveis => LB.ortografiaRegras.sortearRodada(niveis),
+    niveis: 4, banco: () => LB.ortografiaRegras.PALAVRAS.length, chave: d => d.id,
+    sortear: niveis => LB.ortografiaRegras.sortearRodada(niveis, l => LB.metaJogo.escolher(ctx, 'ortografia', l)),
     frase: d => d.fala,
     textos: {
       erro: (valor, d) => 'Não é com ' + valor + '. Dica: ' + d.dica,

@@ -7,9 +7,9 @@ LB.fraseRegras = (function () {
   const POR_RODADA = 5;
 
   // [frase, emoji] (conteudo/listas.js; ampliar com build/listas.js); o nível sai do número de palavras.
-  const FRASES = LB.listas.frases.map(([frase, emoji]) => {
+  const FRASES = LB.listas.frases.map(([frase, emoji], i) => {
     const palavras = frase.split(' ');
-    return { frase, emoji, palavras, nivel: palavras.length <= 3 ? 1 : palavras.length === 4 ? 2 : 3 };
+    return { id: 'fr-' + String(i + 1).padStart(3, '0'), frase, emoji, palavras, nivel: palavras.length <= 3 ? 1 : palavras.length === 4 ? 2 : 3 };
   });
 
   // Peças embaralhadas, nunca já na ordem certa.
@@ -25,10 +25,10 @@ LB.fraseRegras = (function () {
   }
 
   // Rodada de 5 frases sem repetir, nos níveis dados (js/nivel.js); sem níveis: 1, 1, 2, 3, 3.
-  function sortearRodada(niveis = [1, 1, 2, 3, 3]) {
-    const usadas = new Set();
+  function sortearRodada(niveis = [1, 1, 2, 3, 3], escolher) {
+    const usadas = new Set(), pega = escolher || (l => embaralhar(l)[0]);
     return niveis.map(n => {
-      const f = embaralhar(FRASES.filter(x => x.nivel === n && !usadas.has(x.frase)))[0];
+      const f = pega(FRASES.filter(x => x.nivel === n && !usadas.has(x.frase)));
       usadas.add(f.frase);
       return desafio(f);
     });

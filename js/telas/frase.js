@@ -8,7 +8,8 @@ LB.usarFrase = function (ctx) {
 
   const r = LB.rodada(ctx, {
     id: 'frase', habilidade: 'EF02LP08', titulo: 'Monte a frase',
-    niveis: 3, sortear: niveis => LB.fraseRegras.sortearRodada(niveis),
+    niveis: 3, banco: () => LB.fraseRegras.FRASES.length, chave: d => d.id,
+    sortear: niveis => LB.fraseRegras.sortearRodada(niveis, l => LB.metaJogo.escolher(ctx, 'frase', l)),
     frase: d => d.fala,
     aoCarregar: d => { casas.value = Array(d.palavras.length).fill(null); pecas.value = [...d.pecas]; }
   });

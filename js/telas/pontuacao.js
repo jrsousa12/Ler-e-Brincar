@@ -4,7 +4,8 @@ LB.usarPontuacao = function (ctx) {
   'use strict';
   const r = LB.rodada(ctx, {
     id: 'pontuacao', habilidade: 'EF02LP09', titulo: 'Pontuação',
-    niveis: 3, sortear: niveis => LB.pontuacaoRegras.sortearRodada(niveis),
+    niveis: 3, banco: () => LB.pontuacaoRegras.FRASES.length, chave: d => d.id,
+    sortear: niveis => LB.pontuacaoRegras.sortearRodada(niveis, l => LB.metaJogo.escolher(ctx, 'pontuacao', l)),
     frase: d => d.fala,
     textos: {
       erro: (valor, d) => 'Não é ' + LB.pontuacaoRegras.SINAIS[valor].nome + '. Escute a frase de novo e tente outro!',

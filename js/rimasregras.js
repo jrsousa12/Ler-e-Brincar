@@ -8,9 +8,11 @@ LB.rimasRegras = (function () {
 
   // Grupos de rima: [final que rima, "PALAVRA emoji", ...] (conteudo/listas.js; ampliar com build/listas.js)
   const GRUPOS = LB.listas.rimas;
-  const PALAVRAS = GRUPOS.flatMap(([final, ...itens]) => itens.map(t => {
+  // Cada palavra tem um número fixo (grupo-posição, ex.: rm-03-02); a lista só cresce no fim, então não muda.
+  const dois = n => String(n).padStart(2, '0');
+  const PALAVRAS = GRUPOS.flatMap(([final, ...itens], g) => itens.map((t, i) => {
     const [palavra, emoji] = t.split(' ');
-    return { palavra, emoji, final };
+    return { id: 'rm-' + dois(g + 1) + '-' + dois(i + 1), palavra, emoji, final };
   }));
   const EMOJI = Object.fromEntries(PALAVRAS.map(p => [p.palavra, p.emoji]));
 
@@ -26,15 +28,17 @@ LB.rimasRegras = (function () {
 
   function desafio(alvo, nivel) {
     const par = embaralhar(PALAVRAS.filter(p => p.final === alvo.final && p.palavra !== alvo.palavra))[0];
-    return { nivel, alvo: alvo.palavra, enunciado: alvo.palavra, emoji: alvo.emoji, final: alvo.final, certa: par.palavra,
+    return { id: alvo.id, nivel, alvo: alvo.palavra, enunciado: alvo.palavra, emoji: alvo.emoji, final: alvo.final, certa: par.palavra,
       opcoes: embaralhar([par.palavra, ...erradas(alvo, nivel === 3 ? 3 : 2, nivel > 1)]),
       fala: 'Qual palavra rima com ' + alvo.palavra.toLowerCase() + '?' };
   }
 
   // Rodada de 5 palavras de grupos diferentes, nos níveis dados (js/nivel.js); sem níveis: 1, 1, 2, 2, 3.
-  function sortearRodada(niveis = [1, 1, 2, 2, 3]) {
+  // `escolher(candidatos)` (opcional) prefere as palavras que ainda não apareceram (js/metajogo.js).
+  function sortearRodada(niveis = [1, 1, 2, 2, 3], escolher) {
+    const pega = escolher || (l => embaralhar(l)[0]);
     const grupos = embaralhar(GRUPOS.map(g => g[0]));
-    return niveis.map((n, i) => desafio(embaralhar(PALAVRAS.filter(p => p.final === grupos[i]))[0], n));
+    return niveis.map((n, i) => desafio(pega(PALAVRAS.filter(p => p.final === grupos[i])), n));
   }
 
   return { sortearRodada, desafio, PALAVRAS, EMOJI, POR_RODADA };

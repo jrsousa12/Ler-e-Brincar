@@ -7,7 +7,7 @@
 - `js/sorteio.js` (sorteia a ordem dos botões a cada vez; o conteúdo não muda)
 - `js/pergunta.js` (responder com nova tentativa)
 - `js/rodada.js` (kit de rodada das brincadeiras)
-- `js/metajogo.js` (meta e % de cada jogo: banco fechado inteiro, ou 3 desafios limpos por dia; ✓ sai ao virar o dia; teste `t_metajogo`)
+- `js/metajogo.js` (meta e % de cada jogo: banco fechado inteiro, ou 3 desafios limpos por dia; ✓ sai ao virar o dia; teste `t_metajogo`; cada item de banco tem número fixo: Rimas `rm-GG-PP`, Frase `fr-NNN`, Pontuação `pt-NNN`, Ortografia `or-NNN`, Sílabas/Ditado/Letra que falta = id da palavra; registro `ctx.progresso[jogo] = {ok, vistos}`; as listas só crescem no fim para os números não mudarem)
 - `js/equilibrio.js` (posição da certa equilibrada)
 - `js/rolagem.js` (desce até a resposta) e `js/voltar.js` (voltar do celular; teste `t_rolagem`)
 - `js/ondeparou.js` (reabre na mesma pergunta; teste `t_ondeparou`)
