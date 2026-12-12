@@ -42,7 +42,7 @@ LB.moldes.dourado = `
         <span>{{ mensagemDourado }}</span>
         <template v-if="estadoDourado === 'correto'">
           <button v-if="!ultimoDourado" type="button" class="btn-silaba-3d btn-proximo" @click="seguirDourado">Próximo →</button>
-          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirDourado">Concluir 🎉</button>
+          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirDourado">Concluir <img class="ui-icone" src="icones/ui/festa.webp" width="22" height="22" alt=""></button>
         </template>
       </div>
     </section>

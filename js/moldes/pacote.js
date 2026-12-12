@@ -26,7 +26,7 @@ LB.moldes.pacote = `
         <span>{{ mensagemPacote }}</span>
         <template v-if="estadoPacote === 'correto'">
           <button v-if="!ultimoPacote" type="button" class="btn-silaba-3d btn-proximo" @click="seguirPacote">Próximo →</button>
-          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirPacote">Concluir 🎉</button>
+          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirPacote">Concluir <img class="ui-icone" src="icones/ui/festa.webp" width="22" height="22" alt=""></button>
         </template>
       </div>
     </section>

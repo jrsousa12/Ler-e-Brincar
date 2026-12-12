@@ -26,7 +26,7 @@ LB.moldes.frase = `
         <span>{{ mensagemFrase }}</span>
         <template v-if="estadoFrase === 'correto'">
           <button v-if="!ultimoFrase" type="button" class="btn-silaba-3d btn-proximo" @click="seguirFrase">Próxima →</button>
-          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirFrase">Concluir 🎉</button>
+          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirFrase">Concluir <img class="ui-icone" src="icones/ui/festa.webp" width="22" height="22" alt=""></button>
         </template>
       </div>
     </section>

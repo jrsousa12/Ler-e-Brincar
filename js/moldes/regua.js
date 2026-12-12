@@ -22,7 +22,7 @@ LB.moldes.regua = `
         <span>{{ mensagemRegua }}</span>
         <template v-if="estadoRegua === 'correto'">
           <button v-if="!ultimoRegua" type="button" class="btn-silaba-3d btn-proximo" @click="seguirRegua">Próximo →</button>
-          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirRegua">Concluir 🎉</button>
+          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirRegua">Concluir <img class="ui-icone" src="icones/ui/festa.webp" width="22" height="22" alt=""></button>
         </template>
       </div>
     </section>

@@ -19,8 +19,8 @@ ${LB.moldes.abasPalavras}
         </button>
       </div>
       <div v-if="memoriaCompleta" class="feedback-jogo correto" role="status">
-        <span>Parabéns! Você achou todos os pares! 🎉</span>
-        <button type="button" class="btn-silaba-3d btn-proximo" @click="concluirMemoria">Concluir 🎉</button>
+        <span>Parabéns! Você achou todos os pares! <img class="ui-icone" src="icones/ui/festa.webp" width="22" height="22" alt=""></span>
+        <button type="button" class="btn-silaba-3d btn-proximo" @click="concluirMemoria">Concluir <img class="ui-icone" src="icones/ui/festa.webp" width="22" height="22" alt=""></button>
       </div>
     </section>
 `;

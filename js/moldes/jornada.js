@@ -10,7 +10,7 @@ LB.moldes.jornada = `
       <p class="texto-centro jornada-titulo"><span class="titulo-com-icone" v-html="figura(jornada.pos.paisagem.emoji, 22)"></span><strong>{{ jornada.pos.paisagem.nome }}</strong>
         · casinha {{ jornada.pos.casa + 1 }} de 10</p>
       <p class="texto-centro jornada-falta">
-        <template v-if="jornada.pos.casa === 9">Faltam <strong>{{ jornada.pos.faltamPresente }} ⭐</strong> para o presente 🎁</template>
+        <template v-if="jornada.pos.casa === 9">Faltam <strong>{{ jornada.pos.faltamPresente }} ⭐</strong> para o presente <img class="ui-icone" src="icones/ui/presente.webp" width="22" height="22" alt=""></template>
         <template v-else>Faltam <strong>{{ jornada.pos.faltamCasa }} ⭐</strong> para a próxima casinha</template>
       </p>
       <div class="jornada-mapa" role="img"
@@ -23,7 +23,7 @@ LB.moldes.jornada = `
               :style="{left: e.x + '%', top: e.y + '%'}" v-html="figura(e.emoji, 30)"></span>
         <span v-for="c in jornada.casas" :key="c.i" class="jornada-casa" aria-hidden="true"
               :class="['casa-' + c.estado, {presente: c.presente}]" :style="{left: c.x + '%', top: c.y + '%'}">
-          <span v-if="c.presente" v-html="figura('🎁', 30)"></span><span v-else-if="c.estado === 'falta'">{{ c.i + 1 }}</span><span v-else v-html="figura('🏠', 22)"></span>
+          <img v-if="c.presente" class="ui-icone" src="icones/ui/presente.webp" width="30" height="30" alt=""><span v-else-if="c.estado === 'falta'">{{ c.i + 1 }}</span><img v-else class="ui-icone" src="icones/ui/nav-inicio.webp" width="22" height="22" alt="">
         </span>
         <span class="jornada-capivara" aria-hidden="true" v-html="mascote('normal')"
               :style="{left: jornada.capivaraEm.x + '%', top: jornada.capivaraEm.y + '%'}"></span>

@@ -54,7 +54,7 @@ LB.moldes.reta = `
         <span>{{ mensagemReta }}</span>
         <template v-if="estadoReta === 'correto'">
           <button v-if="!ultimoReta" type="button" class="btn-silaba-3d btn-proximo" @click="seguirReta">Próximo →</button>
-          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirReta">Concluir 🎉</button>
+          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirReta">Concluir <img class="ui-icone" src="icones/ui/festa.webp" width="22" height="22" alt=""></button>
         </template>
       </div>
     </section>

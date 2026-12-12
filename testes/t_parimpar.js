@@ -43,7 +43,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
   ok(await p.locator('.brincadeira-parimpar').count() === 1, 'abre a brincadeira');
   const estrelas = () => p.evaluate(() => LB.app.estrelas);
   const e0 = await estrelas();
-  const responder = v => p.locator('.opcoes-parimpar button', { hasText: v === 'par' ? /Par$/ : /Ímpar$/ }).click();
+  const responder = v => p.locator('.opcoes-parimpar button', { hasText: v === 'par' ? /^Par/ : /^Ímpar/ }).click();
   const certa = () => p.evaluate(() => LB.app.perguntaParimpar.certa);
 
   ok(await p.locator('.objeto-parimpar').count() === 5 && await p.locator('.opcoes-parimpar').count() === 0, 'nível 1: 5 objetos, sem botões antes dos pares');

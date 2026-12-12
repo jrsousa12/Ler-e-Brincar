@@ -28,7 +28,7 @@ LB.moldes.trem = `
         <span>{{ mensagemTrem }}</span>
         <template v-if="estadoTrem === 'correto'">
           <button v-if="!ultimoDoTrem" type="button" class="btn-silaba-3d btn-proximo" @click="seguirTrem">Próximo →</button>
-          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirTrem">Concluir 🎉</button>
+          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirTrem">Concluir <img class="ui-icone" src="icones/ui/festa.webp" width="22" height="22" alt=""></button>
         </template>
       </div>
     </section>

@@ -58,7 +58,7 @@ LB.moldes.mercado = `
         <span>{{ mensagemMercado }}</span>
         <template v-if="estadoMercado === 'correto'">
           <button v-if="!ultimaDoMercado" type="button" class="btn-silaba-3d btn-proximo" @click="seguirMercado">Próxima →</button>
-          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirMercado">Concluir 🎉</button>
+          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirMercado">Concluir <img class="ui-icone" src="icones/ui/festa.webp" width="22" height="22" alt=""></button>
         </template>
       </div>
     </section>

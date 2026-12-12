@@ -35,7 +35,7 @@ ${LB.moldes.abasPalavras}
         <button v-if="estadoSilabas === 'correto' && indiceSilabas < palavrasSilabas.length - 1"
                 type="button" class="btn-silaba-3d btn-proximo" @click="proximaSilabas">Próxima →</button>
         <button v-else-if="estadoSilabas === 'correto'"
-                type="button" class="btn-silaba-3d btn-proximo" @click="concluirSilabas">Concluir 🎉</button>
+                type="button" class="btn-silaba-3d btn-proximo" @click="concluirSilabas">Concluir <img class="ui-icone" src="icones/ui/festa.webp" width="22" height="22" alt=""></button>
       </div>
     </section>
 `;

@@ -64,7 +64,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
   ok(await p.locator('.grade-brincadeiras .bloco-brincadeira').count() >= 5, 'pelo menos 5 blocos de brincadeira (3 de leitura + Mercadinho + Trem)');
   // ABAS: pular entre Monte a Palavra, Memória e Som e Figura sem voltar à lista
   await p.click('.bloco-brincadeira:has-text("Memória")');
-  ok(await p.locator('.abas-palavras .aba-palavra').count() === 3 && (await p.locator('.aba-palavra.ativa').innerText()).includes('Memória'), 'abas aparecem com Memória ativa');
+  ok(await p.locator('.abas-palavras .aba-palavra').count() === 3 && await p.locator('.aba-palavra.ativa').innerText() === 'Memória', 'abas aparecem com Memória ativa');
   for (const [aba, tela] of [['Som e Figura', 'som-figura'], ['Monte a Palavra', 'silabas'], ['Memória', 'memoria']]) {
     await p.click(`.aba-palavra:has-text("${aba}")`);
     ok(await p.evaluate(t => LB.app.tela === t, tela) && await p.locator('.abas-palavras').count() === 1, 'aba ' + aba + ' abre ' + tela);

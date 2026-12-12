@@ -55,10 +55,6 @@ LB.icones = (function () {
     '📒': I.caderno
   };
 
-  // Menus e telas usam emoji do aparelho (mesmos dos cartões); os desenhos vetoriais abaixo ficam só de reserva.
-  const EMOJI = { inicio: '🏠', brincar: '🎮', premios: '🏆', ajustes: '⚙️', portugues: '📖', matematica: '🔢', missao: '🎯', medalha: '🏅', fogo: '🔥', caderno: '📓', revisao: '🔁', historias: '📚', questoes: '📝', ordem: '🔀', silabas: '🧩', som: '🔊', letras: '🔤', rimas: '🎵', memoria: '🃏', ditado: '✏️', ortografia: '✅', frase: '💬', pontuacao: '❓', trem: '🚂', reta: '📏', parimpar: '🔵', impar: '⚪', dourado: '🟨', contas: '➕', pacote: '📦', metade: '🍕', mercado: '🛒', relogio: '⏰', regua: '📐', formas: '🔷', grafico: '📊', selos: '🏅', jornada: '🗺️', album: '🖼️', cuidar: '💖', colorir: '🎨' };
-  const emoji = (nome, tam) => '<span class="lb-emoji" aria-hidden="true" style="font-size:' + Math.round((tam || 28) * 0.85) + 'px">' + (EMOJI[nome] || '🎯') + '</span>';
-
   const render = (corpo, tam) => {
     const s = tam || 28;
     const envolvido = '<g filter="url(#lb-contorno-24)">' + corpo + '</g>';
@@ -68,11 +64,13 @@ LB.icones = (function () {
 
   return {
     svg(nome, tam) {
-      return emoji(nome, tam);
+      return render(I[nome] || I.missao, tam);
     },
     figura(emoji, tam) {
       if (LB.figuras && LB.figuras.tem(emoji)) return LB.figuras.svg(emoji, tam);
-      return emoji;
+      const norm = String(emoji || '').replace(/\uFE0F/g, '');
+      const corpo = F[emoji] || F[norm];
+      return corpo ? render(corpo, tam) : emoji;
     },
     texto(str, tam) {
       return LB.figuras && LB.figuras.texto ? LB.figuras.texto(str, tam) : String(str || '');

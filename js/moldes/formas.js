@@ -25,7 +25,7 @@ LB.moldes.formas = `
         <span>{{ mensagemFormas }}</span>
         <template v-if="estadoFormas === 'correto'">
           <button v-if="!ultimoFormas" type="button" class="btn-silaba-3d btn-proximo" @click="seguirFormas">Próximo →</button>
-          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirFormas">Concluir 🎉</button>
+          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirFormas">Concluir <img class="ui-icone" src="icones/ui/festa.webp" width="22" height="22" alt=""></button>
         </template>
       </div>
     </section>

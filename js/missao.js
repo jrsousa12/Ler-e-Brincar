@@ -7,10 +7,10 @@ LB.usarMissao = function (ctx) {
   const { computed } = Vue;
   const C = LB.CONTEUDO;
   const ROTULOS = {
-    historia: ['📖', 'Ler uma história'], lp: ['📝', 'Português'],
-    mat: ['🧮', 'Matemática'], colorir: ['🎨', 'Pintar um desenho']
+    historia: ['📖', 'Ler uma história', 'icones/ui/historias.webp'], lp: ['📝', 'Português', 'icones/ui/portugues.webp'],
+    mat: ['🧮', 'Matemática', 'icones/ui/matematica.webp'], colorir: ['🎨', 'Pintar um desenho', 'icones/ui/colorir.webp']
   };
-  const REVISAO = { lp: ['🔁', 'Revisão de Português'], mat: ['🔁', 'Revisão de Matemática'] };
+  const REVISAO = { lp: ['🔁', 'Revisão de Português', 'icones/ui/caderno.webp'], mat: ['🔁', 'Revisão de Matemática', 'icones/ui/caderno.webp'] };
 
   const dataDe = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   const hoje = () => dataDe(new Date());
@@ -98,8 +98,8 @@ LB.usarMissao = function (ctx) {
     const m = ctx.missao.value;
     if (!m) return [];
     return m.passos.map((p, i) => {
-      const [emoji, rotulo] = (p.revisao && REVISAO[p.tipo]) || ROTULOS[p.tipo];
-      return { ...p, item: buscar(p), feito: m.feitos[i], emoji, rotulo };
+      const [emoji, rotulo, icone] = (p.revisao && REVISAO[p.tipo]) || ROTULOS[p.tipo];
+      return { ...p, item: buscar(p), feito: m.feitos[i], emoji, rotulo, icone };
     });
   });
   const passosFeitos = computed(() => passosMissao.value.filter(p => p.feito).length);

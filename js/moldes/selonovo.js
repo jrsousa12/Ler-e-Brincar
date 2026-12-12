@@ -9,7 +9,7 @@ LB.moldes.selonovo = `
       <p class="selo-ganho-nome">{{ seloNovo.nome }}</p>
       <div class="linha-botoes">
         <button class="btn-secundario" @click="ouvir(seloNovo.titulo + ' ' + seloNovo.nome)"><span class="titulo-com-icone" v-html="icone('som', 18)"></span>Ouvir</button>
-        <button class="btn-primario" @click="fecharSeloNovo">Oba! 🎉</button>
+        <button class="btn-primario" @click="fecharSeloNovo">Oba! <img class="ui-icone" src="icones/ui/festa.webp" width="22" height="22" alt=""></button>
       </div>
     </div>
   </div>

@@ -34,7 +34,7 @@ LB.moldes.ordem = `
         <template v-if="estadoOrdem === 'correto'">
           <button v-if="etapaOrdem === 0" type="button" class="btn-silaba-3d btn-proximo" @click="seguirOrdem">Continuar →</button>
           <button v-else-if="!ultimoOrdem" type="button" class="btn-silaba-3d btn-proximo" @click="seguirOrdem">Próximo →</button>
-          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirOrdem">Concluir 🎉</button>
+          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirOrdem">Concluir <img class="ui-icone" src="icones/ui/festa.webp" width="22" height="22" alt=""></button>
         </template>
       </div>
     </section>

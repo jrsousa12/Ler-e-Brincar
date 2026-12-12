@@ -10,8 +10,8 @@ LB.moldes.selos = `
       </div>
       <p class="texto-centro texto-suave">{{ progressoGeral }}% concluído</p>
       <div class="placar-missao">
-        <div><span><img class="ui-icone" src="icones/ui/missao.webp" width="28" height="28" alt=""></span><strong>{{ missoesFeitas }}</strong> missões</div>
-        <div><span><img class="ui-icone" src="icones/ui/fogo.webp" width="28" height="28" alt=""></span><strong>{{ diasSeguidos }}</strong> dias seguidos</div>
+        <div><span><img class="ui-icone" src="icones/ui/missao.webp" width="34" height="34" alt=""></span><strong>{{ missoesFeitas }}</strong> missões</div>
+        <div><span><img class="ui-icone" src="icones/ui/fogo.webp" width="34" height="34" alt=""></span><strong>{{ diasSeguidos }}</strong> dias seguidos</div>
       </div>
       <div class="grid-selos">
         <div class="selo" v-for="s in selos" :key="s.id" :class="{desbloqueado: s.desbloqueado}">

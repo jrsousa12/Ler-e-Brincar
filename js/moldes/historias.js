@@ -35,7 +35,7 @@ LB.moldes.historias = `
         <button v-for="(op, i) in perguntaAtual.opcoes" :key="i" class="opcao"
           :class="rh.classe(i)" :disabled="rh.bloqueada(i)" @click="rh.responder(i)">{{ op }}</button>
         <div v-if="rh.mensagem" class="feedback" :class="rh.acertou ? 'correto' : 'errado'">
-          <span v-if="rh.acertou" class="mascote-mini" v-html="mascote('feliz')"></span><span v-else class="titulo-com-icone" v-html="figura('💡', 22)"></span> {{ rh.mensagem }} <span v-if="rh.terminou">{{ perguntaAtual.explicacao }}</span>
+          <span v-if="rh.acertou" class="mascote-mini" v-html="mascote('feliz')"></span><span v-else class="titulo-com-icone"><img class="ui-icone" src="icones/ui/dica.webp" width="24" height="24" alt=""></span> {{ rh.mensagem }} <span v-if="rh.terminou">{{ perguntaAtual.explicacao }}</span>
         </div>
         <button v-if="rh.terminou" class="btn-primario btn-gigante mt" @click="proximaPergunta">
           {{ indicePergunta + 1 < historiaAtual.perguntas.length ? 'Próxima →' : 'Concluir ✓' }}

@@ -22,7 +22,7 @@ LB.moldes.grafico = `
         <span>{{ mensagemGrafico }}</span>
         <template v-if="estadoGrafico === 'correto'">
           <button v-if="!ultimoGrafico" type="button" class="btn-silaba-3d btn-proximo" @click="seguirGrafico">Próximo →</button>
-          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirGrafico">Concluir 🎉</button>
+          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirGrafico">Concluir <img class="ui-icone" src="icones/ui/festa.webp" width="22" height="22" alt=""></button>
         </template>
       </div>
     </section>

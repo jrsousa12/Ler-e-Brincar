@@ -29,7 +29,7 @@ LB.moldes.ditado = `
         <span>{{ mensagemDitado }}</span>
         <template v-if="estadoDitado === 'correto'">
           <button v-if="!ultimoDitado" type="button" class="btn-silaba-3d btn-proximo" @click="seguirDitado">Próxima →</button>
-          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirDitado">Concluir 🎉</button>
+          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirDitado">Concluir <img class="ui-icone" src="icones/ui/festa.webp" width="22" height="22" alt=""></button>
         </template>
       </div>
     </section>

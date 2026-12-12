@@ -27,7 +27,7 @@ LB.moldes.ortografia = `
         <span>{{ mensagemOrtografia }}</span>
         <template v-if="estadoOrtografia === 'correto'">
           <button v-if="!ultimoOrtografia" type="button" class="btn-silaba-3d btn-proximo" @click="seguirOrtografia">Próxima →</button>
-          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirOrtografia">Concluir 🎉</button>
+          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirOrtografia">Concluir <img class="ui-icone" src="icones/ui/festa.webp" width="22" height="22" alt=""></button>
         </template>
       </div>
     </section>

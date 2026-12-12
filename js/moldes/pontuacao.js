@@ -25,7 +25,7 @@ LB.moldes.pontuacao = `
         <span>{{ mensagemPontuacao }}</span>
         <template v-if="estadoPontuacao === 'correto'">
           <button v-if="!ultimoPontuacao" type="button" class="btn-silaba-3d btn-proximo" @click="seguirPontuacao">Próxima →</button>
-          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirPontuacao">Concluir 🎉</button>
+          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirPontuacao">Concluir <img class="ui-icone" src="icones/ui/festa.webp" width="22" height="22" alt=""></button>
         </template>
       </div>
     </section>

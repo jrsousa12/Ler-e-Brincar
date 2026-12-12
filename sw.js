@@ -31,9 +31,13 @@ const ARQUIVOS = [
   'js/telas/selos.js', 'js/telas/selonovo.js', 'js/telas/ajustes.js', 'js/telas/confirmar.js', 'js/telas/backup.js', 'js/telas/aparelho.js', 'js/app.js',
   'js/moldes/cabecalho.js', 'js/moldes/inicio.js', 'js/moldes/materias.js', 'js/moldes/historias.js', 'js/moldes/atividades.js', 'js/moldes/colorir.js', 'js/moldes/selos.js', 'js/moldes/ajustes.js', 'js/moldes/portao.js',
   'js/moldes/navegacao.js', 'js/moldes/confirmar.js', 'js/moldes/selonovo.js', 'js/moldes/backup.js', 'js/moldes/versao.js',
-  'icones/ui/portugues.webp', 'icones/ui/matematica.webp', 'icones/ui/premios.webp',
-  'icones/ui/missao.webp', 'icones/ui/fogo.webp', 'icones/ui/caderno.webp', 'icones/ui/medalha.webp',
-  'icones/ui/nav-inicio.webp', 'icones/ui/nav-brincar.webp', 'icones/ui/nav-premios.webp', 'icones/ui/nav-ajustes.webp',
+  'icones/ui/album.webp', 'icones/ui/caderno.webp', 'icones/ui/colorir.webp', 'icones/ui/contas.webp', 'icones/ui/cuidar.webp', 'icones/ui/dica.webp',
+  'icones/ui/ditado.webp', 'icones/ui/dourado.webp', 'icones/ui/festa.webp', 'icones/ui/fogo.webp', 'icones/ui/formas.webp', 'icones/ui/frase.webp',
+  'icones/ui/grafico.webp', 'icones/ui/historias.webp', 'icones/ui/jornada.webp', 'icones/ui/letrafalta.webp', 'icones/ui/matematica.webp', 'icones/ui/medalha.webp',
+  'icones/ui/memoria.webp', 'icones/ui/mercado.webp', 'icones/ui/metade.webp', 'icones/ui/missao.webp', 'icones/ui/nav-ajustes.webp', 'icones/ui/nav-brincar.webp',
+  'icones/ui/nav-inicio.webp', 'icones/ui/nav-premios.webp', 'icones/ui/ordem.webp', 'icones/ui/ortografia.webp', 'icones/ui/pacote.webp', 'icones/ui/parimpar.webp',
+  'icones/ui/pontuacao.webp', 'icones/ui/portugues.webp', 'icones/ui/premios.webp', 'icones/ui/presente.webp', 'icones/ui/questoes.webp', 'icones/ui/regua.webp',
+  'icones/ui/relogio.webp', 'icones/ui/reta.webp', 'icones/ui/rimas.webp', 'icones/ui/silabas.webp', 'icones/ui/som-figura.webp', 'icones/ui/trem.webp',
   'icones/icone-192.png', 'icones/icone-512.png', 'icones/icone-mascara-512.png'
 ];
 // Fontes (vendor/fontes/, baixadas pelo robô do GitHub): guardadas se existirem; se faltarem, o app usa a fonte comum.

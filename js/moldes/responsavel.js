@@ -22,7 +22,7 @@ LB.moldes.responsavel = `
           </div>
           <div class="semana-bloco">
             <strong>⚠️ Onde trava</strong>
-            <p class="card-meta" v-if="!resumoSemana.trava.length">Nenhuma habilidade abaixo de 60% esta semana. 🎉</p>
+            <p class="card-meta" v-if="!resumoSemana.trava.length">Nenhuma habilidade abaixo de 60% esta semana. <img class="ui-icone" src="icones/ui/festa.webp" width="22" height="22" alt=""></p>
             <div class="linha-resumo" v-for="h in resumoSemana.trava" :key="'t' + h.habilidade">
               <span>{{ h.nome }}</span><span>{{ h.taxa }}% de {{ h.perguntas }}</span></div>
             <p class="card-meta" v-if="resumoSemana.noCaderno">🔁 {{ resumoSemana.noCaderno }} pergunta(s) no caderno de revisão.</p>

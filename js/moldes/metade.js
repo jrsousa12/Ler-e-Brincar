@@ -35,7 +35,7 @@ LB.moldes.metade = `
         <span>{{ mensagemMetade }}</span>
         <template v-if="estadoMetade === 'correto'">
           <button v-if="!ultimoMetade" type="button" class="btn-silaba-3d btn-proximo" @click="seguirMetade">Próximo →</button>
-          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirMetade">Concluir 🎉</button>
+          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirMetade">Concluir <img class="ui-icone" src="icones/ui/festa.webp" width="22" height="22" alt=""></button>
         </template>
       </div>
     </section>

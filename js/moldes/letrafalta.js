@@ -28,7 +28,7 @@ LB.moldes.letrafalta = `
         <span>{{ mensagemLetraFalta }}</span>
         <template v-if="estadoLetraFalta === 'correto'">
           <button v-if="!ultimoLetraFalta" type="button" class="btn-silaba-3d btn-proximo" @click="seguirLetraFalta">Próxima →</button>
-          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirLetraFalta">Concluir 🎉</button>
+          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirLetraFalta">Concluir <img class="ui-icone" src="icones/ui/festa.webp" width="22" height="22" alt=""></button>
         </template>
       </div>
     </section>

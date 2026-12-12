@@ -34,7 +34,7 @@ LB.moldes.parimpar = `
         <span>{{ mensagemParimpar }}</span>
         <template v-if="estadoParimpar === 'correto'">
           <button v-if="!ultimoParimpar" type="button" class="btn-silaba-3d btn-proximo" @click="seguirParimpar">Próximo →</button>
-          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirParimpar">Concluir 🎉</button>
+          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirParimpar">Concluir <img class="ui-icone" src="icones/ui/festa.webp" width="22" height="22" alt=""></button>
         </template>
       </div>
     </section>

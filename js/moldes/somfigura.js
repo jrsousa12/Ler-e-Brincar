@@ -22,7 +22,7 @@ ${LB.moldes.abasPalavras}
         <button v-if="estadoSom === 'correto' && indiceSom < rodadasSom.length - 1"
                 type="button" class="btn-silaba-3d btn-proximo" @click="proximaSom">Próxima →</button>
         <button v-else-if="estadoSom === 'correto'"
-                type="button" class="btn-silaba-3d btn-proximo" @click="concluirSomFigura">Concluir 🎉</button>
+                type="button" class="btn-silaba-3d btn-proximo" @click="concluirSomFigura">Concluir <img class="ui-icone" src="icones/ui/festa.webp" width="22" height="22" alt=""></button>
       </div>
     </section>
 `;

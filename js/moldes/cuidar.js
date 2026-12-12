@@ -11,7 +11,7 @@ LB.moldes.cuidar = `
         Com <strong>{{ cuidar.proximo.estrelas }} ⭐</strong> você ganha: <span class="titulo-com-icone" v-html="figura(cuidar.proximo.emoji, 22)"></span>{{ cuidar.proximo.nome }}
         <span class="texto-suave">(você tem {{ estrelas }} ⭐)</span>
       </p>
-      <p class="texto-centro cuidar-proximo" v-else>Você ganhou tudo! 🎉</p>
+      <p class="texto-centro cuidar-proximo" v-else>Você ganhou tudo! <img class="ui-icone" src="icones/ui/festa.webp" width="22" height="22" alt=""></p>
       <div v-for="g in cuidar.grupos" :key="g.lugar" class="cuidar-grupo">
         <button type="button" class="cuidar-titulo" :class="{aberto: g.aberto}" :aria-expanded="g.aberto"
                 @click="cuidar.alternar(g.lugar)"><span class="cuidar-seta" aria-hidden="true">▶</span>{{ g.titulo }}</button>
