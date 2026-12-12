@@ -17,7 +17,9 @@ LB.moldes.jornada = `
            :aria-label="'Trilha da ' + jornada.pos.paisagem.nome + ': a capivara está na casinha ' + (jornada.pos.casa + 1)"
            :style="{background: 'linear-gradient(' + jornada.pos.paisagem.ceu + ', ' + jornada.pos.paisagem.chao + ')'}">
         <svg class="jornada-caminho" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-          <polyline :points="jornada.trilha"/>
+          <polyline class="trilha-borda" :points="jornada.trilha"/>
+          <polyline class="trilha-fundo" :points="jornada.trilha"/>
+          <polyline class="trilha-centro" :points="jornada.trilha"/>
         </svg>
         <span v-for="(e, k) in jornada.enfeites" :key="'e' + k" class="jornada-enfeite" aria-hidden="true"
               :style="{left: e.x + '%', top: e.y + '%'}" v-html="figura(e.emoji, 30)"></span>

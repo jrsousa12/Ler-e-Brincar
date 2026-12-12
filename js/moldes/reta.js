@@ -13,30 +13,33 @@ LB.moldes.reta = `
       <div class="area-reta">
         <div class="ceu-reta">
           <svg v-if="estadoReta === 'correto'" class="arcos-reta" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true">
-            <path v-for="(a, i) in arcosReta(atualReta)" :key="i" :d="caminhoArco(a)" class="arco-reta" vector-effect="non-scaling-stroke"/>
+            <defs><marker id="rt-seta" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse"><path d="M2 2L8 5L2 8" fill="none" stroke="var(--cor-sucesso)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+            <path v-for="(a, i) in arcosReta(atualReta)" :key="i" :d="caminhoArco(a)" class="arco-reta" marker-end="url(#rt-seta)" vector-effect="non-scaling-stroke"/>
           </svg>
           <span class="sapo-reta" :style="{ left: posReta(atualReta, estadoReta === 'correto' ? atualReta.certa : atualReta.inicio) + '%' }" aria-hidden="true">
-            <svg class="sapo-svg" viewBox="0 0 48 40" width="42" height="35">
+            <svg class="sapo-svg" viewBox="0 0 52 44" width="46" height="39">
               <defs>
-                <radialGradient id="sp-vd" cx="38%" cy="30%" r="70%"><stop offset="0%" stop-color="#A5E69C"/><stop offset="55%" stop-color="#66BB6A"/><stop offset="100%" stop-color="#2E7D32"/></radialGradient>
+                <radialGradient id="sp-vd" cx="36%" cy="28%" r="72%"><stop offset="0%" stop-color="#B9F6B0"/><stop offset="52%" stop-color="#5CCB64"/><stop offset="100%" stop-color="#247A2C"/></radialGradient>
                 <radialGradient id="sp-bar" cx="45%" cy="35%" r="65%"><stop offset="0%" stop-color="#FFFDE7"/><stop offset="100%" stop-color="#C8E6C9"/></radialGradient>
               </defs>
-              <ellipse cx="24" cy="36" rx="15" ry="3.5" fill="#1E2D3D" opacity=".16"/>
-              <ellipse cx="11.5" cy="30.5" rx="6.2" ry="4.2" fill="url(#sp-vd)" stroke="#1B5E20" stroke-width="1.5"/>
-              <ellipse cx="36.5" cy="30.5" rx="6.2" ry="4.2" fill="url(#sp-vd)" stroke="#1B5E20" stroke-width="1.5"/>
-              <ellipse cx="24" cy="24" rx="14" ry="11" fill="url(#sp-vd)" stroke="#1B5E20" stroke-width="1.7"/>
-              <ellipse cx="24" cy="27.2" rx="9.5" ry="6.2" fill="url(#sp-bar)"/>
-              <circle cx="16.5" cy="12.5" r="5.5" fill="url(#sp-vd)" stroke="#1B5E20" stroke-width="1.5"/>
-              <circle cx="31.5" cy="12.5" r="5.5" fill="url(#sp-vd)" stroke="#1B5E20" stroke-width="1.5"/>
-              <circle cx="16.5" cy="12" r="3.4" fill="#FFF"/>
-              <circle cx="31.5" cy="12" r="3.4" fill="#FFF"/>
-              <circle cx="17.2" cy="11.8" r="1.8" fill="#1E2D3D"/>
-              <circle cx="32.2" cy="11.8" r="1.8" fill="#1E2D3D"/>
-              <circle cx="16.5" cy="11" r=".7" fill="#FFF"/>
-              <circle cx="31.5" cy="11" r=".7" fill="#FFF"/>
-              <ellipse cx="13" cy="21" rx="2.6" ry="1.7" fill="#FF8A80" opacity=".65"/>
-              <ellipse cx="35" cy="21" rx="2.6" ry="1.7" fill="#FF8A80" opacity=".65"/>
-              <path d="M18,22 Q24,26.2 30,22" fill="none" stroke="#1B5E20" stroke-width="1.8" stroke-linecap="round"/>
+              <ellipse cx="26" cy="39" rx="16" ry="3.6" fill="#1E2D3D" opacity=".18"/>
+              <ellipse cx="12.5" cy="33" rx="6.6" ry="4.4" fill="url(#sp-vd)" stroke="#1B5E20" stroke-width="1.6"/>
+              <ellipse cx="39.5" cy="33" rx="6.6" ry="4.4" fill="url(#sp-vd)" stroke="#1B5E20" stroke-width="1.6"/>
+              <ellipse cx="26" cy="26" rx="15" ry="11.5" fill="url(#sp-vd)" stroke="#1B5E20" stroke-width="1.8"/>
+              <ellipse cx="26" cy="29.5" rx="10" ry="6.5" fill="url(#sp-bar)"/>
+              <path d="M16 19.5Q26 16 35 19" fill="none" stroke="#FFF" stroke-width="1.6" stroke-linecap="round" opacity=".45"/>
+              <circle cx="17.5" cy="13.5" r="6" fill="url(#sp-vd)" stroke="#1B5E20" stroke-width="1.6"/>
+              <circle cx="34.5" cy="13.5" r="6" fill="url(#sp-vd)" stroke="#1B5E20" stroke-width="1.6"/>
+              <circle cx="17.5" cy="13" r="3.7" fill="#FFF"/>
+              <circle cx="34.5" cy="13" r="3.7" fill="#FFF"/>
+              <circle cx="18.2" cy="12.8" r="2" fill="#1E2D3D"/>
+              <circle cx="35.2" cy="12.8" r="2" fill="#1E2D3D"/>
+              <circle cx="17.2" cy="11.7" r=".95" fill="#FFF"/>
+              <circle cx="34.2" cy="11.7" r=".95" fill="#FFF"/>
+              <ellipse cx="14" cy="23.5" rx="2.9" ry="1.8" fill="#FF8A80" opacity=".75"/>
+              <ellipse cx="38" cy="23.5" rx="2.9" ry="1.8" fill="#FF8A80" opacity=".75"/>
+              <path d="M19.5,24.2 Q26,28.8 32.5,24.2" fill="none" stroke="#1B5E20" stroke-width="1.9" stroke-linecap="round"/>
+              <path d="M17.5 34.5c0-1.5 1.8-2 2.4-.5m12.2.5c0-1.5 1.8-2 2.4-.5" fill="none" stroke="#1B5E20" stroke-width="1.3" stroke-linecap="round"/>
             </svg>
           </span>
         </div>

@@ -23,17 +23,20 @@ LB.formasDesenho = function (f) {
     'quadrado': '<rect x="-34" y="-34" width="68" height="68" rx="10" fill="none" stroke="#FFF" stroke-width="7" stroke-linejoin="round"/>'
       + '<rect x="-34" y="-34" width="68" height="68" rx="10" fill="' + f.cor + '" stroke="#2D3A4A" stroke-width="2.6"/>'
       + '<rect x="-34" y="-34" width="68" height="68" rx="10" fill="url(#fd-luz)"/>'
-      + '<path d="M-24,-25 H18" stroke="#FFF" stroke-width="4.2" stroke-linecap="round" opacity=".5"/>'
+      + '<path d="M-24,-25 H18" stroke="#FFF" stroke-width="4.2" stroke-linecap="round" opacity=".55"/>'
+      + '<circle cx="24" cy="-25" r="2.2" fill="#FFF" opacity=".5"/>'
       + '<path d="M-25,27 H23" stroke="#1E2D3D" stroke-width="2.5" stroke-linecap="round" opacity=".18"/>',
     'retângulo': '<rect x="-46" y="-26" width="92" height="52" rx="10" fill="none" stroke="#FFF" stroke-width="7" stroke-linejoin="round"/>'
       + '<rect x="-46" y="-26" width="92" height="52" rx="10" fill="' + f.cor + '" stroke="#2D3A4A" stroke-width="2.6"/>'
       + '<rect x="-46" y="-26" width="92" height="52" rx="10" fill="url(#fd-luz)"/>'
-      + '<path d="M-36,-17 H26" stroke="#FFF" stroke-width="4.2" stroke-linecap="round" opacity=".5"/>'
+      + '<path d="M-36,-17 H26" stroke="#FFF" stroke-width="4.2" stroke-linecap="round" opacity=".55"/>'
+      + '<circle cx="33" cy="-17" r="2.2" fill="#FFF" opacity=".5"/>'
       + '<path d="M-36,19 H34" stroke="#1E2D3D" stroke-width="2.5" stroke-linecap="round" opacity=".18"/>',
     'triângulo': '<polygon points="0,-40 44,34 -44,34" fill="none" stroke="#FFF" stroke-width="7" stroke-linejoin="round"/>'
       + '<polygon points="0,-40 44,34 -44,34" fill="' + f.cor + '" stroke="#2D3A4A" stroke-width="2.6" stroke-linejoin="round"/>'
       + '<polygon points="0,-40 44,34 -44,34" fill="url(#fd-luz)"/>'
-      + '<line x1="-18" y1="6" x2="-3" y2="-22" stroke="#FFF" stroke-width="4" stroke-linecap="round" opacity=".5"/>'
+      + '<line x1="-18" y1="6" x2="-3" y2="-22" stroke="#FFF" stroke-width="4" stroke-linecap="round" opacity=".55"/>'
+      + '<circle cx="-21" cy="13" r="2.2" fill="#FFF" opacity=".5"/>'
       + '<line x1="-32" y1="29" x2="32" y2="29" stroke="#1E2D3D" stroke-width="2.5" stroke-linecap="round" opacity=".18"/>'
   };
 

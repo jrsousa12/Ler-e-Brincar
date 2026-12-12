@@ -41,6 +41,7 @@ LB.metadeDesenho = (function () {
     return `<g filter="url(#mt-sombra)">`
       + `<circle cx="50" cy="50" r="47.5" fill="url(#mt-borda)" stroke="#5D2E0A" stroke-width="2"/>`
       + `<path d="M18 28a38 38 0 0 1 50-11" fill="none" stroke="#FFE6B3" stroke-width="2.4" stroke-linecap="round" opacity=".65"/>`
+      + `<circle cx="50" cy="50" r="42.2" fill="#D9480F" opacity=".35"/>`
       + `<circle cx="50" cy="50" r="41.5" fill="#E6A141"/>`
       + partes.join('') + recheio + `</g>`;
   }
@@ -52,7 +53,8 @@ LB.metadeDesenho = (function () {
       const pad = Math.min(4.5, w * 0.14);
       return `<rect x="${x.toFixed(2)}" y="22" width="${w.toFixed(2)}" height="56" rx="4" fill="${cor}" stroke="${LINHA}" stroke-width="2"/>`
         + `<rect x="${(x + pad).toFixed(1)}" y="27" width="${Math.max(2, w - 2 * pad).toFixed(1)}" height="46" rx="2.5" fill="none" stroke="#FFF" stroke-width="1.1" opacity=".22"/>`
-        + `<polygon points="${(x + pad).toFixed(1)},26 ${(x + w - pad).toFixed(1)},26 ${(x + w - pad - 2).toFixed(1)},30 ${(x + pad + 2).toFixed(1)},30" fill="#FFF" opacity=".32"/>`
+        + `<polygon points="${(x + pad).toFixed(1)},26 ${(x + w - pad).toFixed(1)},26 ${(x + w - pad - 2).toFixed(1)},30 ${(x + pad + 2).toFixed(1)},30" fill="#FFF" opacity=".38"/>`
+        + `<circle cx="${(x + pad + 2).toFixed(1)}" cy="32" r="1.3" fill="#FFF" opacity=".32"/>`
         + `<line x1="${(x + pad).toFixed(1)}" y1="73" x2="${(x + w - pad).toFixed(1)}" y2="73" stroke="#2D1908" stroke-width="2.2" stroke-linecap="round" opacity=".45"/>`;
     }).join('');
     return `<g filter="url(#mt-sombra)">` + gomos

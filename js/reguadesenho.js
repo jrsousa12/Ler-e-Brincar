@@ -19,7 +19,9 @@ LB.reguaDesenho = function (objetos, regua, guias) {
     if (o.nome === 'lápis') {
       const ponta = Math.min(14, w * 0.28), borr = Math.min(10, w * 0.18), corpo = Math.max(4, w - ponta - borr);
       arte = '<rect x="' + x0 + '" y="' + (y + 5) + '" width="' + (borr + 3) + '" height="16" rx="4" fill="#F48FB1" stroke="#5D4037" stroke-width="1.3"/>'
-        + '<rect x="' + (x0 + borr - 2) + '" y="' + (y + 5) + '" width="5" height="16" fill="url(#rg-metal)" stroke="#5D4037" stroke-width="1.1"/>'
+        + '<rect x="' + (x0 + borr - 2) + '" y="' + (y + 5) + '" width="6" height="16" fill="url(#rg-metal)" stroke="#5D4037" stroke-width="1.1"/>'
+        + '<line x1="' + (x0 + borr) + '" y1="' + (y + 6) + '" x2="' + (x0 + borr) + '" y2="' + (y + 20) + '" stroke="#78909C" stroke-width=".9"/>'
+        + '<line x1="' + (x0 + borr + 2) + '" y1="' + (y + 6) + '" x2="' + (x0 + borr + 2) + '" y2="' + (y + 20) + '" stroke="#78909C" stroke-width=".9"/>'
         + '<rect x="' + (x0 + borr + 2) + '" y="' + (y + 5) + '" width="' + corpo + '" height="16" fill="' + o.cor + '" stroke="#5D4037" stroke-width="1.3"/>'
         + '<rect x="' + (x0 + borr + 2) + '" y="' + (y + 5) + '" width="' + corpo + '" height="16" fill="url(#rg-luz)"/>'
         + '<line x1="' + (x0 + borr + 3) + '" y1="' + (y + 9) + '" x2="' + (x0 + borr + corpo) + '" y2="' + (y + 9) + '" stroke="#FFF" stroke-width="2" opacity=".5"/>'
@@ -40,21 +42,25 @@ LB.reguaDesenho = function (objetos, regua, guias) {
       arte = '<rect x="' + x0 + '" y="' + (y + 5) + '" width="' + (w - 5) + '" height="16" rx="5" fill="#ECEFF1" stroke="#455A64" stroke-width="1.3"/>'
         + '<rect x="' + (x0 + 4) + '" y="' + (y + 5) + '" width="' + Math.max(4, w - tampa - 6) + '" height="16" rx="3" fill="' + o.cor + '" stroke="#455A64" stroke-width="1.2"/>'
         + '<rect x="' + (x1 - tampa) + '" y="' + (y + 4) + '" width="' + tampa + '" height="18" rx="4" fill="' + o.cor + '" stroke="#455A64" stroke-width="1.4"/>'
+        + '<line x1="' + (x1 - tampa) + '" y1="' + (y + 5) + '" x2="' + (x1 - tampa) + '" y2="' + (y + 21) + '" stroke="#FFF" stroke-width="1.5" opacity=".7"/>'
         + '<rect x="' + x0 + '" y="' + (y + 4) + '" width="' + w + '" height="18" rx="4" fill="url(#rg-luz)"/>'
         + '<line x1="' + (x0 + 6) + '" y1="' + (y + 9) + '" x2="' + (x1 - 5) + '" y2="' + (y + 9) + '" stroke="#FFF" stroke-width="2" stroke-linecap="round" opacity=".5"/>';
     } else if (o.nome === 'palito') {
       arte = '<rect x="' + x0 + '" y="' + (y + 5) + '" width="' + w + '" height="16" rx="8" fill="' + o.cor + '" stroke="#8D6E63" stroke-width="1.4"/>'
         + '<rect x="' + x0 + '" y="' + (y + 5) + '" width="' + w + '" height="16" rx="8" fill="url(#rg-luz)"/>'
-        + '<line x1="' + (x0 + 9) + '" y1="' + (y + 10) + '" x2="' + (x1 - 9) + '" y2="' + (y + 10) + '" stroke="#FFE0B2" stroke-width="2" stroke-linecap="round"/>';
+        + '<line x1="' + (x0 + 9) + '" y1="' + (y + 10) + '" x2="' + (x1 - 9) + '" y2="' + (y + 10) + '" stroke="#FFE0B2" stroke-width="2" stroke-linecap="round"/>'
+        + '<line x1="' + (x0 + 12) + '" y1="' + (y + 16) + '" x2="' + (x1 - 12) + '" y2="' + (y + 16) + '" stroke="#8D6E63" stroke-width="1.1" stroke-linecap="round" opacity=".45"/>';
     } else if (o.nome === 'giz') {
       arte = '<rect x="' + x0 + '" y="' + (y + 6) + '" width="' + Math.max(8, w - 4) + '" height="14" rx="3" fill="' + o.cor + '" stroke="#6A1B9A" stroke-width="1.2"/>'
         + '<polygon points="' + (x1 - 5) + ',' + (y + 6) + ' ' + x1 + ',' + (y + 9) + ' ' + x1 + ',' + (y + 17) + ' ' + (x1 - 5) + ',' + (y + 20) + '" fill="' + o.cor + '" stroke="#6A1B9A" stroke-width="1.2" stroke-linejoin="round"/>'
         + '<rect x="' + x0 + '" y="' + (y + 6) + '" width="' + w + '" height="14" rx="3" fill="url(#rg-luz)"/>'
+        + '<rect x="' + (x0 + 5) + '" y="' + (y + 6) + '" width="' + Math.max(4, w - 14) + '" height="14" fill="#FFF" fill-opacity=".25" stroke="#4A148C" stroke-width=".8" stroke-opacity=".35"/>'
         + '<line x1="' + (x0 + 4) + '" y1="' + (y + 10) + '" x2="' + (x1 - 6) + '" y2="' + (y + 10) + '" stroke="#FFF" stroke-width="2" opacity=".55"/>';
     } else if (o.nome === 'folha') {
       arte = '<path d="M' + x0 + ',' + yc + ' Q' + (x0 + w * 0.45) + ',' + (y + 1) + ' ' + x1 + ',' + yc + ' Q' + (x0 + w * 0.45) + ',' + (y + 25) + ' ' + x0 + ',' + yc + ' Z" fill="' + o.cor + '" stroke="#558B2F" stroke-width="1.4" stroke-linejoin="round"/>'
         + '<path d="M' + x0 + ',' + yc + ' Q' + (x0 + w * 0.45) + ',' + (y + 1) + ' ' + x1 + ',' + yc + ' Q' + (x0 + w * 0.45) + ',' + (y + 25) + ' ' + x0 + ',' + yc + ' Z" fill="url(#rg-luz)"/>'
-        + '<line x1="' + (x0 + 4) + '" y1="' + yc + '" x2="' + (x1 - 4) + '" y2="' + yc + '" stroke="#558B2F" stroke-width="1.4" stroke-linecap="round"/>';
+        + '<line x1="' + (x0 + 4) + '" y1="' + yc + '" x2="' + (x1 - 4) + '" y2="' + yc + '" stroke="#558B2F" stroke-width="1.4" stroke-linecap="round"/>'
+        + '<path d="M' + (x0 + w * 0.32) + ',' + yc + ' l4,-5 m4,5 l4,5 m6,-5 l4,-4" fill="none" stroke="#558B2F" stroke-width="1.1" stroke-linecap="round" opacity=".7"/>';
     } else {
       arte = '<rect x="' + x0 + '" y="' + (y + 5) + '" width="' + w + '" height="16" rx="4" fill="' + o.cor + '" stroke="#2E7D32" stroke-width="1.3"/>'
         + '<rect x="' + x0 + '" y="' + (y + 5) + '" width="' + w + '" height="16" rx="4" fill="url(#rg-luz)"/>'
@@ -77,6 +83,7 @@ LB.reguaDesenho = function (objetos, regua, guias) {
   s += '<rect class="reg-regua-sombra" x="' + (M - 8) + '" y="' + (topo + 3) + '" width="' + (regua * U + 16) + '" height="40" rx="8"/>';
   s += '<rect class="reg-regua" x="' + (M - 8) + '" y="' + topo + '" width="' + (regua * U + 16) + '" height="40" rx="8"/>';
   s += '<line class="reg-brilho" x1="' + (M - 4) + '" y1="' + (topo + 3) + '" x2="' + (M + regua * U + 4) + '" y2="' + (topo + 3) + '"/>';
+  s += '<circle cx="' + (M + regua * U + 3) + '" cy="' + (topo + 28) + '" r="3" fill="#FFF" fill-opacity=".75" stroke="#B45309" stroke-width="1"/>';
   for (let n = 0; n <= regua; n++) {
     s += '<line class="reg-risco" x1="' + x(n) + '" y1="' + topo + '" x2="' + x(n) + '" y2="' + (topo + 14) + '"/>'
       + '<text class="reg-num" x="' + x(n) + '" y="' + (topo + 29) + '" text-anchor="middle">' + n + '</text>';

@@ -13,7 +13,7 @@ ${LB.moldes.abasPalavras}
         <button v-for="c in cartasMemoria" :key="c.uid" type="button" class="carta-memoria"
                 :class="{ virada: c.virada || c.achada, achada: c.achada }" @click="virarCarta(c)"
                 :aria-label="c.virada || c.achada ? c.palavra : 'Carta virada para baixo'">
-          <span v-if="!(c.virada || c.achada)" class="carta-costas" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M12 3.8l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.6-5 2.6.9-5.6-4-3.9 5.6-.8z" fill="#FFF" fill-opacity=".85" stroke="#2563C9" stroke-width="1.4" stroke-linejoin="round"/></svg></span>
+          <span v-if="!(c.virada || c.achada)" class="carta-costas" aria-hidden="true"><svg viewBox="0 0 32 32" width="32" height="32"><defs><linearGradient id="mem-st" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFF5B8"/><stop offset="55%" stop-color="#FFD43B"/><stop offset="100%" stop-color="#E67700"/></linearGradient></defs><ellipse cx="16" cy="28" rx="8.5" ry="2" fill="#1E3A8A" opacity=".2"/><path d="M16 3.5l3.6 7.3 8 1.2-5.8 5.6 1.4 8-7.2-3.8-7.2 3.8 1.4-8-5.8-5.6 8-1.2z" fill="url(#mem-st)" stroke="#FFF" stroke-width="2.2" stroke-linejoin="round"/><path d="M16 3.5l3.6 7.3 8 1.2-5.8 5.6 1.4 8-7.2-3.8-7.2 3.8 1.4-8-5.8-5.6 8-1.2z" fill="url(#mem-st)" stroke="#B45309" stroke-width="1.2" stroke-linejoin="round"/><path d="M12.5 11.2Q15.5 7.5 17 6.8" fill="none" stroke="#FFF" stroke-width="1.5" stroke-linecap="round" opacity=".85"/></svg></span>
           <span v-else-if="c.tipo === 'figura'" class="carta-emoji" aria-hidden="true" v-html="figura(c.emoji, 48)"></span>
           <span v-else class="carta-palavra">{{ c.palavra }}</span>
         </button>
