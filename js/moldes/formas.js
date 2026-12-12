@@ -5,7 +5,7 @@ LB.moldes.formas = `
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="voltar('matematica')">← Voltar</button></teleport>
       <div class="topo-jogo">
         <span class="badge-fase">Desafio {{ indiceFormas + 1 }} de {{ listaFormas.length }}</span>
-        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(atualFormas.fala)"><span class="titulo-com-icone" v-html="icone('som', 18)"></span>Ouvir</button>
+        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(atualFormas.fala)"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/som.webp" width="22" height="22" alt=""></span>Ouvir</button>
       </div>
 
       <p class="enunciado-formas">{{ atualFormas.enunciado }}</p>

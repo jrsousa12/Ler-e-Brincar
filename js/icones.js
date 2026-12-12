@@ -62,17 +62,76 @@ LB.icones = (function () {
     return '<svg class="lb-icone" viewBox="0 0 24 24" width="' + s + '" height="' + s + '" aria-hidden="true">' + defs + envolvido + '</svg>';
   };
 
+  const WEBP = {
+    '🍎': 'figuras/maca', '🍌': 'figuras/banana', '🍇': 'figuras/uva', '🍉': 'figuras/melancia',
+    '🍓': 'figuras/morango', '🍍': 'figuras/abacaxi', '🍒': 'figuras/cereja', '🥕': 'figuras/cenoura',
+    '🍞': 'figuras/pao', '🍦': 'figuras/sorvete', '🍪': 'figuras/biscoito', '🍫': 'figuras/chocolate',
+    '🍬': 'figuras/bala', '🥛': 'figuras/leite', '🧁': 'figuras/bolinho', '🧃': 'figuras/suco',
+    '🧢': 'figuras/bone', '🎀': 'figuras/gravatinha', '🕶': 'figuras/oculos-escuros', '👒': 'figuras/chapeu-palha',
+    '🧣': 'figuras/cachecol', '👓': 'figuras/oculos-redondos', '🧦': 'figuras/meia', '👟': 'figuras/tenis',
+    '🧤': 'figuras/luva', '⚽': 'figuras/bola', '🧸': 'figuras/ursinho', '🚗': 'figuras/carrinho',
+    '🪁': 'figuras/pipa', '🎈': 'figuras/balao', '🌸': 'figuras/flor-rosa', '🌷': 'figuras/tulipa',
+    '🌹': 'figuras/rosa', '🌻': 'figuras/girassol', '🌼': 'figuras/margarida', '🐞': 'figuras/joaninha',
+    '🐟': 'figuras/peixe', '🐰': 'figuras/coelho-bicho', '🐱': 'figuras/gato', '🐶': 'figuras/cachorro',
+    '🧒': 'figuras/crianca', '✏': 'ui/ditado', '📒': 'ui/caderno', '👑': 'ui/coroa', '🏅': 'ui/medalha',
+    '☁': 'figuras/nuvem', '⛰': 'figuras/montanha', '⛱': 'figuras/guarda-sol', '❄': 'figuras/floco',
+    '🌲': 'figuras/pinheiro', '🌳': 'figuras/arvore', '🌴': 'figuras/palmeira', '🌽': 'figuras/milho',
+    '🍄': 'figuras/cogumelo', '🏖': 'figuras/praia', '🏞': 'figuras/rio', '🐄': 'figuras/vaca',
+    '🐔': 'figuras/galinha', '🐚': 'figuras/concha', '🐸': 'figuras/sapo', '🦀': 'figuras/caranguejo',
+    '🦅': 'figuras/aguia', '🦆': 'figuras/pato', '🦋': 'figuras/borboleta', '🪷': 'figuras/lotus',
+    '⚖': 'figuras/balanca', '✂': 'figuras/tesoura', '✖': 'figuras/multiplicacao', '➗': 'figuras/divisao',
+    '🎩': 'figuras/cartola', '🎲': 'figuras/dado', '🏃': 'figuras/corredor', '🐾': 'figuras/patinhas',
+    '👏': 'figuras/palmas', '💯': 'figuras/cem', '🕵': 'figuras/detetive', '🥧': 'figuras/torta',
+    '🦊': 'figuras/raposa', '🦙': 'figuras/lhama', '🪙': 'figuras/moeda', '〰': 'figuras/onda',
+    '📢': 'figuras/megafone', '🌠': 'figuras/estrela-cadente',
+    '🌈': 'ui/arcoiris', '🎁': 'ui/presente', '⭐': 'ui/estrela', '🧩': 'ui/silabas',
+    '📖': 'ui/historias', '📚': 'ui/historias', '📝': 'ui/questoes', '❗': 'ui/pontuacao',
+    '🔁': 'ui/caderno', '🎵': 'ui/rimas', '💡': 'ui/dica', '💬': 'ui/frase',
+    '🔤': 'ui/letrafalta', '🍕': 'ui/metade', '➕': 'ui/contas', '🛒': 'ui/mercado',
+    '🔍': 'ui/lupa', '🔈': 'ui/som', '📅': 'ui/calendario', '🧱': 'ui/dourado', '🧮': 'ui/matematica',
+    '☕': 'figuras/cafe', '♻': 'figuras/reciclagem', '⛅': 'figuras/nuvem-sol', '🌤': 'figuras/sol-nuvem',
+    '🌧': 'figuras/chuva', '🌊': 'figuras/mar', '🌾': 'figuras/trigo', '🌿': 'figuras/folha',
+    '🍀': 'figuras/trevo', '🪐': 'figuras/planeta', '🪴': 'figuras/vaso-planta', '🍊': 'figuras/laranja',
+    '🍯': 'figuras/mel', '🎂': 'figuras/bolo', '🥖': 'figuras/pao-baguete', '🥬': 'figuras/alface',
+    '✉': 'figuras/carta', '❤': 'figuras/coracao', '🎒': 'figuras/mochila', '🎪': 'figuras/circo',
+    '🎭': 'figuras/teatro', '🎯': 'figuras/alvo', '🎸': 'figuras/violao', '🏠': 'figuras/casa',
+    '🏡': 'figuras/casinha-jardim', '🏰': 'figuras/castelo', '🕯': 'figuras/vela', '🫖': 'figuras/bule',
+    '🧺': 'figuras/cesta', '🪄': 'figuras/varinha', '📓': 'figuras/caderno-preto', '💵': 'figuras/dinheiro',
+    '🔧': 'figuras/chave-inglesa', '🔬': 'figuras/microscopio', '⛵': 'figuras/barco', '🚂': 'figuras/trem-locomotiva',
+    '🚒': 'figuras/caminhao-bombeiro', '🚜': 'figuras/trator', '🚲': 'figuras/bicicleta', '🛴': 'figuras/patinete',
+    '🤖': 'figuras/robo', '👻': 'figuras/fantasma', '☠': 'figuras/caveira', '🏴': 'figuras/bandeira-pirata',
+    '🚩': 'figuras/bandeira-triangulo', '🌟': 'figuras/estrela-brilhante', '🐉': 'figuras/dragao', '🦕': 'figuras/dinossauro',
+    '🦖': 'figuras/trex', '🐒': 'figuras/macaco', '🐘': 'figuras/elefante', '🐙': 'figuras/polvo',
+    '🐛': 'figuras/lagarta', '🐜': 'figuras/formiga', '🐝': 'figuras/abelha', '🐠': 'figuras/peixe-tropical',
+    '🐢': 'figuras/tartaruga-bicho', '🐦': 'figuras/passaro', '🐧': 'figuras/pinguim', '🐬': 'figuras/golfinho',
+    '🐳': 'figuras/baleia', '🐷': 'figuras/porco', '🐺': 'figuras/lobo', '🐻': 'figuras/urso',
+    '🐼': 'figuras/panda', '🐿': 'figuras/esquilo', '🦁': 'figuras/leao', '🦒': 'figuras/girafa',
+    '🦔': 'figuras/ourico', '🦢': 'figuras/cisne', '🦥': 'figuras/preguica', '🦩': 'figuras/flamingo',
+    '🙈': 'figuras/macaco-olhos',
+    '☀': 'ui/sol', '🌙': 'ui/lua', '🚀': 'ui/foguete', '🛰': 'ui/satelite',
+    '🦉': 'ui/coruja', '✨': 'ui/brilho', '🌱': 'ui/broto',
+  };
+  const renderWebp = (arq, tam) => '<img class="ui-icone" src="icones/' + arq + '.webp" width="' + (tam || 28) + '" height="' + (tam || 28) + '" alt="">';
+
   return {
     svg(nome, tam) {
       return render(I[nome] || I.missao, tam);
     },
     figura(emoji, tam) {
-      if (LB.figuras && LB.figuras.tem(emoji)) return LB.figuras.svg(emoji, tam);
       const norm = String(emoji || '').replace(/\uFE0F/g, '');
+      const arq = WEBP[emoji] || WEBP[norm];
+      if (arq) return renderWebp(arq, tam);
+      if (LB.figuras && LB.figuras.tem(emoji)) return LB.figuras.svg(emoji, tam);
       const corpo = F[emoji] || F[norm];
       return corpo ? render(corpo, tam) : emoji;
     },
     texto(str, tam) {
+      const limpo = String(str || '').replace(/\uFE0F/g, '');
+      if (WEBP[limpo]) return renderWebp(WEBP[limpo], tam);
+      const partes = limpo.match(/[\s\S](?:\u200D[\s\S])*/gu) || [];
+      if (partes.some(x => WEBP[x])) {
+        return partes.map(x => WEBP[x] ? renderWebp(WEBP[x], tam) : (LB.figuras && LB.figuras.texto ? LB.figuras.texto(x, tam) : x)).join('');
+      }
       return LB.figuras && LB.figuras.texto ? LB.figuras.texto(str, tam) : String(str || '');
     }
   };

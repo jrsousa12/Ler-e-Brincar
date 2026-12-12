@@ -6,7 +6,7 @@ LB.moldes.silabas = `
 ${LB.moldes.abasPalavras}
       <div class="topo-jogo">
         <span class="badge-fase">Palavra {{ indiceSilabas + 1 }} de {{ palavrasSilabas.length }}</span>
-        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(palavraSilabas.palavra)"><span class="titulo-com-icone" v-html="icone('som', 18)"></span>Ouvir palavra</button>
+        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(palavraSilabas.palavra)"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/som.webp" width="22" height="22" alt=""></span>Ouvir palavra</button>
       </div>
 
       <div class="dica-card" @click="ouvir(palavraSilabas.dica)">

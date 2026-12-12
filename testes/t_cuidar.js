@@ -41,7 +41,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
   ok((await p.locator('.nav-inferior a.ativo').innerText()).includes('Prêmios'), 'aba Prêmios acesa');
   ok(await p.locator('.cuidar-grupo').count() === 4, '4 grupos (cabeça, rosto, pescoço, frutas)');
   ok(await p.locator('.cuidar-item:not(.trancado)').count() === 3, '25 ⭐: maçã, banana e boné liberados');
-  ok((await p.textContent('.cuidar-proximo')).includes('30 ⭐'), 'mostra o próximo (30 ⭐)');
+  ok((await p.textContent('.cuidar-proximo')).includes('Com 30'), 'mostra o próximo (30 ⭐)');
   // Grupos com setinha: começam fechados; abre um por vez (a capivara continua à vista)
   ok(await p.locator('.cuidar-item:visible').count() === 0, 'grupos começam fechados');
   await p.click('.cuidar-titulo >> text=Frutas');

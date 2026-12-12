@@ -5,7 +5,7 @@ LB.moldes.metade = `
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="voltar('matematica')">← Voltar</button></teleport>
       <div class="topo-jogo">
         <span class="badge-fase">Desafio {{ indiceMetade + 1 }} de {{ listaMetade.length }}</span>
-        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(atualMetade.fala)"><span class="titulo-com-icone" v-html="icone('som', 18)"></span>Ouvir</button>
+        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(atualMetade.fala)"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/som.webp" width="22" height="22" alt=""></span>Ouvir</button>
       </div>
 
       <p class="enunciado-metade">{{ atualMetade.enunciado }}</p>

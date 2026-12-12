@@ -10,8 +10,8 @@ LB.moldes.jornada = `
       <p class="texto-centro jornada-titulo"><span class="titulo-com-icone" v-html="figura(jornada.pos.paisagem.emoji, 22)"></span><strong>{{ jornada.pos.paisagem.nome }}</strong>
         · casinha {{ jornada.pos.casa + 1 }} de 10</p>
       <p class="texto-centro jornada-falta">
-        <template v-if="jornada.pos.casa === 9">Faltam <strong>{{ jornada.pos.faltamPresente }} ⭐</strong> para o presente <img class="ui-icone" src="icones/ui/presente.webp" width="22" height="22" alt=""></template>
-        <template v-else>Faltam <strong>{{ jornada.pos.faltamCasa }} ⭐</strong> para a próxima casinha</template>
+        <template v-if="jornada.pos.casa === 9">Faltam <strong>{{ jornada.pos.faltamPresente }} <img class="ui-icone" src="icones/ui/estrela.webp" width="20" height="20" alt="estrelas"></strong> para o presente <img class="ui-icone" src="icones/ui/presente.webp" width="22" height="22" alt=""></template>
+        <template v-else>Faltam <strong>{{ jornada.pos.faltamCasa }} <img class="ui-icone" src="icones/ui/estrela.webp" width="20" height="20" alt="estrelas"></strong> para a próxima casinha</template>
       </p>
       <div class="jornada-mapa" role="img"
            :aria-label="'Trilha da ' + jornada.pos.paisagem.nome + ': a capivara está na casinha ' + (jornada.pos.casa + 1)"
@@ -28,6 +28,6 @@ LB.moldes.jornada = `
         <span class="jornada-capivara" aria-hidden="true" v-html="mascote('normal')"
               :style="{left: jornada.capivaraEm.x + '%', top: jornada.capivaraEm.y + '%'}"></span>
       </div>
-      <p class="texto-centro texto-suave">Cada {{ jornada.POR_CASA }} ⭐ que você ganha, a capivara anda uma casinha.</p>
+      <p class="texto-centro texto-suave">Cada {{ jornada.POR_CASA }} <img class="ui-icone" src="icones/ui/estrela.webp" width="20" height="20" alt="estrelas"> que você ganha, a capivara anda uma casinha.</p>
     </div>
 `;

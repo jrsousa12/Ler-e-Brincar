@@ -5,7 +5,7 @@ LB.moldes.rimas = `
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="voltar('portugues')">← Voltar</button></teleport>
       <div class="topo-jogo">
         <span class="badge-fase">Rima {{ indiceRimas + 1 }} de {{ listaRimas.length }}</span>
-        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(atualRimas.fala)"><span class="titulo-com-icone" v-html="icone('som', 18)"></span>Ouvir</button>
+        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(atualRimas.fala)"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/som.webp" width="22" height="22" alt=""></span>Ouvir</button>
       </div>
 
       <div class="alvo-rimas" @click="ouvir(atualRimas.alvo)">

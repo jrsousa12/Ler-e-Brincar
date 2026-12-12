@@ -113,7 +113,7 @@ LB.moldes.materias = `
     <!-- PRÊMIOS -->
     <div v-if="tela === 'premios'">
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="irPara('home')">← Voltar</button></teleport>
-      <p class="texto-suave">Você tem <strong>{{ estrelas }} ⭐</strong></p>
+      <p class="texto-suave">Você tem <strong>{{ estrelas }} <img class="ui-icone" src="icones/ui/estrela.webp" width="20" height="20" alt="estrelas"></strong></p>
       <div class="grade-brincadeiras grade-premios">
         <button type="button" class="bloco-brincadeira brincar" @click="irPara('recompensas')">
           <span class="bloco-emoji" aria-hidden="true"><img class="ui-icone" src="icones/ui/medalha.webp" width="34" height="34" alt=""></span>Meus selos

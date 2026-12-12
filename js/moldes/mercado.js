@@ -5,7 +5,7 @@ LB.moldes.mercado = `
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="voltar('matematica')">← Voltar</button></teleport>
       <div class="topo-jogo">
         <span class="badge-fase">Compra {{ indiceMercado + 1 }} de {{ comprasMercado.length }}</span>
-        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(ouvirMercado)"><span class="titulo-com-icone" v-html="icone('som', 18)"></span>Ouvir</button>
+        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(ouvirMercado)"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/som.webp" width="22" height="22" alt=""></span>Ouvir</button>
       </div>
 
       <div class="prateleira">
@@ -41,7 +41,7 @@ LB.moldes.mercado = `
                     @click="escolherMercado(o)">{{ reaisMercado(o) }}</button>
           </div>
         </template>
-        <p v-else class="total-feito">✅ Total da compra: <b>{{ reaisMercado(compraMercado.total) }}</b></p>
+        <p v-else class="total-feito"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/correto.webp" width="20" height="20" alt=""></span> Total da compra: <b>{{ reaisMercado(compraMercado.total) }}</b></p>
         <div v-if="etapaMercado >= 1" id="etapa-troco" class="etapa-troco">
           <p class="dica-texto">Você paga com uma nota de <b>R$ {{ compraMercado.pago }}</b>.</p>
           <div class="carteira"><span class="dinheiro" :class="classeDinheiro(compraMercado.pago)">R$ {{ compraMercado.pago }}</span></div>

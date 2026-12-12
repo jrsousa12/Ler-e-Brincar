@@ -5,7 +5,7 @@ LB.moldes.parimpar = `
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="voltar('matematica')">← Voltar</button></teleport>
       <div class="topo-jogo">
         <span class="badge-fase">Desafio {{ indiceParimpar + 1 }} de {{ listaParimpar.length }}</span>
-        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(atualParimpar.fala)"><span class="titulo-com-icone" v-html="icone('som', 18)"></span>Ouvir</button>
+        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(atualParimpar.fala)"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/som.webp" width="22" height="22" alt=""></span>Ouvir</button>
       </div>
 
       <p class="enunciado-parimpar">{{ prontoParimpar && atualParimpar.montar ? atualParimpar.numero + ' ' + atualParimpar.nome + '. É par ou ímpar?' : atualParimpar.enunciado }}</p>
@@ -27,7 +27,7 @@ LB.moldes.parimpar = `
       <div v-if="prontoParimpar" class="opcoes-parimpar">
         <button v-for="o in perguntaParimpar.opcoes" :key="o" type="button" class="btn-silaba-3d bloco-silaba"
                 :class="{ acertou: estadoParimpar === 'correto' && escolhaParimpar === o, quase: estadoParimpar === 'tentar-novamente' && escolhaParimpar === o }"
-                @click="escolherParimpar(o)"><span class="titulo-com-icone"><span v-html="icone(o === 'par' ? 'parimpar' : 'impar', 22)"></span>{{ o === 'par' ? 'Par' : 'Ímpar' }}</span></button>
+                @click="escolherParimpar(o)"><span class="titulo-com-icone"><img class="ui-icone" :src="o === 'par' ? 'icones/ui/par.webp' : 'icones/ui/impar.webp'" width="26" height="26" alt="">{{ o === 'par' ? 'Par' : 'Ímpar' }}</span></button>
       </div>
 
       <div v-if="mensagemParimpar" class="feedback-jogo" :class="estadoParimpar" role="status">

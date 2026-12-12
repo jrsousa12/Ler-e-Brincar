@@ -7,11 +7,11 @@ LB.moldes.album = `
       <div class="album-abas" role="tablist">
         <button type="button" role="tab" class="album-aba" :class="{ativa: album.pagina === 'portugues'}"
                 :aria-selected="album.pagina === 'portugues'" @click="album.pagina = 'portugues'">
-          <span class="titulo-com-icone" v-html="icone('portugues', 20)"></span>Português <small>{{ album.coladasDe('portugues') }}/{{ album.totalDe('portugues') }}</small>
+          <span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/portugues.webp" width="24" height="24" alt=""></span>Português <small>{{ album.coladasDe('portugues') }}/{{ album.totalDe('portugues') }}</small>
         </button>
         <button type="button" role="tab" class="album-aba" :class="{ativa: album.pagina === 'matematica'}"
                 :aria-selected="album.pagina === 'matematica'" @click="album.pagina = 'matematica'">
-          <span class="titulo-com-icone" v-html="icone('matematica', 20)"></span>Matemática <small>{{ album.coladasDe('matematica') }}/{{ album.totalDe('matematica') }}</small>
+          <span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/matematica.webp" width="24" height="24" alt=""></span>Matemática <small>{{ album.coladasDe('matematica') }}/{{ album.totalDe('matematica') }}</small>
         </button>
       </div>
       <div class="album-pagina">

@@ -13,7 +13,7 @@ LB.moldes.inicio = `
           <span v-for="(p, i) in passosMissao" :key="i" :class="{feito: p.feito}"><template v-if="p.feito">✓</template><img v-else class="ui-icone" :src="p.icone" width="24" height="24" alt=""></span>
         </div>
         <div class="meta-dia"><span>Meta do dia: <b>{{ passosFeitos }} de {{ passosMissao.length }}</b> passos</span>
-          <span class="contador-estrelas">⭐ {{ estrelas }}</span></div>
+          <span class="contador-estrelas"><img class="ui-icone" src="icones/ui/estrela.webp" width="20" height="20" alt="estrelas"> {{ estrelas }}</span></div>
         <div class="barra-meta" aria-hidden="true"><i :style="{ width: (passosMissao.length ? passosFeitos / passosMissao.length * 100 : 0) + '%' }"></i></div>
         <div class="btn-primario btn-comecar" v-if="!missaoCompleta">{{ passosFeitos ? '▶ Continuar' : '▶ Começar' }}</div>
       </div>

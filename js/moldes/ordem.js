@@ -5,7 +5,7 @@ LB.moldes.ordem = `
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="voltar('portugues')">← Voltar</button></teleport>
       <div class="topo-jogo">
         <span class="badge-fase">Desafio {{ indiceOrdem + 1 }} de {{ listaOrdem.length }}</span>
-        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(atualOrdem.fala)"><span class="titulo-com-icone" v-html="icone('som', 18)"></span>Ouvir</button>
+        <button type="button" class="btn-silaba-3d btn-ouvir-palavra" @click="ouvir(atualOrdem.fala)"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/som.webp" width="22" height="22" alt=""></span>Ouvir</button>
       </div>
 
       <h2 class="titulo-ordem">{{ atualOrdem.titulo }}</h2>
@@ -24,7 +24,7 @@ LB.moldes.ordem = `
           <div v-for="o in perguntaOrdem.opcoes" :key="o" class="opcao-ordem">
             <button type="button" class="btn-frase-ordem" :class="{ quase: estadoOrdem === 'tentar-novamente' && escolhaOrdem === o }"
                     @click="escolherOrdem(o)">{{ o }}</button>
-            <button type="button" class="btn-ouvir-frase" :aria-label="'Ouvir: ' + o" @click="ouvir(o)"><span v-html="icone('som', 20)"></span></button>
+            <button type="button" class="btn-ouvir-frase" :aria-label="'Ouvir: ' + o" @click="ouvir(o)"><span ><img class="ui-icone" src="icones/ui/som.webp" width="24" height="24" alt=""></span></button>
           </div>
         </div>
       </template>

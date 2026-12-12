@@ -14,7 +14,7 @@
     caixa.style.cssText = 'position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,.55);font-family:system-ui,sans-serif';
     caixa.innerHTML =
       '<div style="max-width:360px;background:#fff;color:#222;border-radius:20px;padding:24px;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.3)">' +
-      '<div style="font-size:48px">🙈</div>' +
+      '<div><img src="icones/figuras/macaco-olhos.webp" width="56" height="56" alt=""></div>' +
       '<h2 style="margin:8px 0;font-size:22px">Ops! Algo deu errado</h2>' +
       '<p style="margin:0 0 16px;font-size:17px;line-height:1.4">Não se preocupe: suas estrelas estão guardadas. Toque em Recomeçar.</p>' +
       '<p id="aviso-erro-detalhe" style="margin:0 0 14px;font-size:12px;line-height:1.3;color:#666;word-break:break-word"></p>' +

@@ -18,7 +18,7 @@ LB.moldes.historias = `
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="voltar('ler')">← Voltar</button></teleport>
       <div class="historia-capa" v-html="figura(historiaAtual.emoji, 78)"></div>
       <h2>{{ historiaAtual.titulo }}</h2>
-      <button class="btn-ouvir" @click="ouvirHistoria"><span class="titulo-com-icone" v-html="icone('som', 18)"></span>Ouvir a história</button>
+      <button class="btn-ouvir" @click="ouvirHistoria"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/som.webp" width="22" height="22" alt=""></span>Ouvir a história</button>
       <div class="historia-texto">
         <p v-for="(linha, i) in partes" :key="i" @click="ouvirLinha(i)"><span v-for="f in linha" :key="f.g" class="frase" :class="{lida: f.g === fraseAtiva}">{{ f.t }} </span></p>
       </div>
@@ -29,7 +29,7 @@ LB.moldes.historias = `
         <div class="etiqueta-linha"><span class="badge-fase">Pergunta {{ indicePergunta + 1 }} de {{ historiaAtual.perguntas.length }}</span></div>
         <div class="barra-progresso" role="progressbar" :aria-valuenow="progressoPerguntas" aria-valuemin="0" aria-valuemax="100"><div class="barra-preenchida" :style="{width: progressoPerguntas + '%'}"></div></div>
         <div class="enunciado">
-          <button class="btn-ouvir redondo" @click="ouvir(textoPergunta(perguntaAtual))" aria-label="Ouvir a pergunta"><span v-html="icone('som', 20)"></span></button>
+          <button class="btn-ouvir redondo" @click="ouvir(textoPergunta(perguntaAtual))" aria-label="Ouvir a pergunta"><span ><img class="ui-icone" src="icones/ui/som.webp" width="24" height="24" alt=""></span></button>
           <strong>{{ perguntaAtual.enunciado }}</strong>
         </div>
         <button v-for="(op, i) in perguntaAtual.opcoes" :key="i" class="opcao"

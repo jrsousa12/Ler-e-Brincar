@@ -37,7 +37,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
   ok((await p.locator('.nav-inferior a.ativo').innerText()).includes('Prêmios'), 'aba Prêmios acesa');
   ok(await p.locator('.jornada-casa').count() === 11, '11 lugares na trilha');
   ok(await p.locator('.jornada-casa.casa-feita').count() === 3 && await p.locator('.jornada-casa.casa-aqui').count() === 1, '37 ⭐: 3 casinhas feitas e a 4ª com a capivara');
-  ok((await p.textContent('.jornada-falta')).includes('3 ⭐'), '37 ⭐: faltam 3 para a próxima');
+  ok((await p.textContent('.jornada-falta')).includes('3 '), '37 ⭐: faltam 3 para a próxima');
   ok(await p.locator('.jornada-capivara svg').count() === 1, 'capivara desenhada');
   ok(await p.locator('.jornada-paisagem').count() === 6, 'faixa com as 6 paisagens');
 

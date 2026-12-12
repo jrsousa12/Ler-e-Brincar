@@ -6,7 +6,7 @@ LB.moldes.colorir = `
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="irPara('premios')">← Voltar</button></teleport>
       <div class="grade-cartoes">
         <div class="card" v-for="c in conteudo.colorir" :key="c.id" role="button" tabindex="0" @click="abrirColorir(c)" @keydown.enter.prevent="abrirColorir(c)" @keydown.space.prevent="abrirColorir(c)">
-          <div class="card-capa" style="background:linear-gradient(135deg,#FFF3E0,#FFE9E1);font-size:3em">{{ c.emoji }}</div>
+          <div class="card-capa" style="background:linear-gradient(135deg,#FFF3E0,#FFE9E1)" v-html="figura(c.emoji, 54)"></div>
           <div class="card-titulo">{{ c.titulo }}</div>
           <div class="card-meta" v-if="concluidos[c.id]" style="color:var(--cor-sucesso);font-weight:700">✓ Já pintou</div>
         </div>
@@ -35,7 +35,7 @@ LB.moldes.colorir = `
       </div>
       <div class="svg-colorir" ref="svgRef" @click="pintarForma"></div>
       <div class="linha-botoes mt">
-        <button class="btn-secundario" @click="resetarDesenho">🔄 Recomeçar</button>
+        <button class="btn-secundario" @click="resetarDesenho"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/recomecar.webp" width="20" height="20" alt="">Recomeçar</span></button>
         <button class="btn-primario" @click="concluirColorir">✓ Pronto!</button>
       </div>
     </div>

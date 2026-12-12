@@ -140,12 +140,12 @@ const pasta = process.env.CAPTURAS || '';   // se definido, salva capturas de te
   ok(!(await p.evaluate(() => LB.app.importarTexto('lixo'))) && /não é uma cópia/.test(await p.evaluate(() => LB.app.avisoCopia)), 'arquivo errado avisa sem mexer');
   let perguntou = false;
   p.once('dialog', d => { perguntou = true; d.dismiss(); });
-  await p.click('text=🧹 Zerar progresso');
+  await p.click('text=Zerar progresso >> nth=-1');
   ok(!perguntou && await p.locator('.caixa-confirmar').isVisible(), 'zerar usa a caixa própria (sem confirm do navegador)');
   await p.click('.caixa-confirmar .btn-secundario');
   ok(await p.locator('.caixa-confirmar').count() === 0 && await p.evaluate(() => LB.app.estrelas) === estrelasAntes, 'cancelar não zera');
   await foto('7-confirmar');
-  await p.click('text=🧘 Reduzir movimento >> xpath=.. >> button');
+  await p.click('.linha-resumo:has-text("Reduzir movimento") button');
   ok(await p.evaluate(() => document.documentElement.classList.contains('reduzir-movimento') && LB.festa.config.reduzirMovimento), 'reduzir movimento liga a classe e tira o confete');
   await p.evaluate(() => { document.querySelectorAll('.confete').forEach(c => c.remove()); LB.festa.acerto(false); });
   ok(await p.locator('.confete').count() === 0, 'sem confete com movimento reduzido');

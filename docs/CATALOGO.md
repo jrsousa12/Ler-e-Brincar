@@ -180,7 +180,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 
 | Arquivo | Linhas | O que faz |
 |---|---|---|
-| `sw.js` | 79 | Guarda o app no aparelho para funcionar sem internet. |
+| `sw.js` | 111 | Guarda o app no aparelho para funcionar sem internet. |
 | `js/album.js` | 46 | Álbum de figurinhas (Fase 14, etapa 11): regras puras, sem tela. |
 | `js/app.js` | 181 | Monta o app: estado comum, navegação, salvar/carregar progresso e junta as telas (js/telas/). |
 | `js/avisoerro.js` | 43 | Aviso amigável quando o app dá erro: em vez de tela parada, mostra "Recomeçar" (o progresso fica guardado no aparelho). |
@@ -213,7 +213,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/fraseregras.js` | 38 | Regras da brincadeira "Monte a frase" (EF02LP08): palavras soltas e embaralhadas; tocar na ordem certa para formar |
 | `js/graficodesenho.js` | 24 | Desenho do gráfico de barras com ícones vetoriais em camadas (SVG + HTML): LB.graficoDesenho({ titulo, barras: [{ e, nome, valor, cor }] }). |
 | `js/graficoregras.js` | 91 | Regras da brincadeira "Gráfico de barras" (EF02MA22): monta gráficos de figuras e calcula o certo. Sem tela: só contas (testadas em testes/t_grafico.js). |
-| `js/icones.js` | 79 | Pacote de ícones vetoriais em camadas (estilo da capivara): LB.icones.svg(nome, tam) e LB.icones.figura(emoji, tam). |
+| `js/icones.js` | 138 | Pacote de ícones vetoriais em camadas (estilo da capivara): LB.icones.svg(nome, tam) e LB.icones.figura(emoji, tam). |
 | `js/impressao.js` | 38 | Monta folhas para imprimir (desenho ou lista de atividades) em #print-container. |
 | `js/jornada.js` | 52 | Mapa da jornada (Fase 14, etapa 9): regras puras, sem tela. |
 | `js/letrafaltaregras.js` | 37 | Regras da brincadeira "Letra que falta": figura + palavra com um buraco; escolher entre 3 letras. Sem tela (testado em testes/t_letrafalta.js). |
