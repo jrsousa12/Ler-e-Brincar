@@ -53,15 +53,19 @@ function historico(raiz, rel) {
   } catch (e) { return new Set(); }
 }
 
-// Compara a pasta do zip com o app: novos, mudados (vão ser copiados), antigos (protegidos) e iguais
-function comparar(pasta, raiz) {
+// Compara a pasta do zip com o app: novos, mudados (vão ser copiados), antigos (protegidos) e iguais.
+// Protege quando (a) o arquivo do zip é igual a uma versão antiga no git, ou (b) o zip é de VERSAO
+// igual ou menor que a do app: o app já está nessa versão ou adiante, então tudo que difere fica
+// (ex.: zip v221 com app v222; zip v222 com app v222 feito antes de correções). Zip de VERSAO maior copia.
+function comparar(pasta, raiz, versaoZip = 0, versaoApp = 0) {
   const r = { novos: [], mudados: [], antigos: [], iguais: 0 };
+  const zipAntigo = versaoZip > 0 && versaoApp > 0 && versaoZip <= versaoApp;
   for (const rel of listar(pasta)) {
     const noApp = path.join(raiz, rel);
     if (!fs.existsSync(noApp)) { r.novos.push(rel); continue; }
     const h = hashGit(path.join(pasta, rel));
     if (h === hashGit(noApp)) r.iguais++;
-    else if (historico(raiz, rel).has(h)) r.antigos.push(rel);
+    else if (zipAntigo || historico(raiz, rel).has(h)) r.antigos.push(rel);
     else r.mudados.push(rel);
   }
   return r;

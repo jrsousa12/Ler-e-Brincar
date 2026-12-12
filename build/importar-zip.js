@@ -4,6 +4,7 @@
 //      node build/importar-zip.js a.zip ... --gravar --testar -> e roda catalogo + tudo.js
 // Com vários zips, usa só o mais novo (maior VERSAO do sw.js). Nunca apaga arquivo do app.
 // Arquivo do zip igual a uma versão antiga no git fica de fora (o app já tem a mais nova).
+// Zip de VERSAO menor que a do app: nada que difere do app é copiado (o app já está adiante).
 // Lista completa em build/previas/importar-zip.txt. Regras: build/importar-zip-regras.js
 'use strict';
 const fs = require('fs');
@@ -16,7 +17,7 @@ function importar(zips, { raiz = path.join(__dirname, '..'), gravar = false } = 
   pastas.forEach((p) => { p.versao = R.versao(p.pasta); });
   pastas.sort((a, b) => b.versao - a.versao);
   const novo = pastas[0];
-  const cmp = R.comparar(novo.pasta, raiz);
+  const cmp = R.comparar(novo.pasta, raiz, novo.versao, R.versao(raiz));
   const faltam = R.soNosAntigos(novo.pasta, pastas.slice(1).map((p) => p.pasta));
   if (gravar) R.copiar([...cmp.novos, ...cmp.mudados], novo.pasta, raiz);
   for (const p of pastas) fs.rmSync(p.temp, { recursive: true, force: true });

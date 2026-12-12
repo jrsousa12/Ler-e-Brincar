@@ -51,6 +51,16 @@ ok(ler('tela.js') === 'tela 2' && ler('icones/a.webp') === 'img' && ler('sw.js')
 ok(ler('motor.js') === 'corrigido aqui', 'gravar não volta o motor.js para a versão velha');
 ok(ler('so-no-app.js') === 'fica' && !fs.existsSync(path.join(app, 'so-no-antigo.js')), 'nunca apaga; não copia do zip antigo');
 
+// Zip de versão igual ou menor que a do app (v5 e v12, app em v12): nada que difere do app é copiado, mesmo sem histórico no git
+const mesmaVersao = zipar('mesma-versao', { 'sw.js': "const VERSAO = 'lb-v12';", 'tela.js': 'tela 3 de outro zip' });
+const r3 = importar([mesmaVersao], { raiz: app, gravar: true });
+ok(r3.cmp.antigos.join() === 'tela.js' && r3.cmp.mudados.length === 0 && ler('tela.js') === 'tela 2', 'zip de mesma VERSAO não sobrescreve o app');
+const muitoVelho = zipar('muito-velho', { 'sw.js': "const VERSAO = 'lb-v5';", 'tela.js': 'tela 0 velha', 'nova-no-zip.js': 'ok' });
+const r2 = importar([muitoVelho], { raiz: app, gravar: true });
+ok([...r2.cmp.antigos].sort().join() === 'sw.js,tela.js','zip mais velho: tela.js e sw.js ficam protegidos');
+ok(ler('tela.js') === 'tela 2' && ler('sw.js').includes('v12'), 'zip mais velho não sobrescreve o app');
+ok(ler('nova-no-zip.js') === 'ok', 'arquivo novo do zip mais velho continua sendo copiado');
+
 fs.rmSync(base, { recursive: true, force: true });
 console.log(falhas ? `t_importar_zip: ${falhas} falha(s)` : 't_importar_zip: OK');
 process.exit(falhas ? 1 : 0);
