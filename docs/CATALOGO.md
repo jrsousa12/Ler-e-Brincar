@@ -369,6 +369,8 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `build/importar-comum.js` | 39 | Peças comuns dos importadores de lote em JSON (importar-lp, importar-mat) e da linha de comando. |
 | `build/importar-lp.js` | 77 | Importador de Português: transforma o lote em JSON enviado pelo dono num pedido do gerar-lp. |
 | `build/importar-mat.js` | 120 | Importador de Matemática: transforma o lote em JSON enviado pelo dono num pedido do gerar-mat. |
+| `build/importar-zip-regras.js` | 92 | Regras do motor importar-zip (build/importar-zip.js): extrair, achar o zip mais novo e comparar com o app. |
+| `build/importar-zip.js` | 61 | Motor importar-zip: traz para o app um ou mais zips do projeto completo (feitos em outra conversa). |
 | `build/item.js` | 131 | Motor de item único: mostra, busca e altera um item de conteudo/*.js sem abrir o arquivo. |
 | `build/listas-regras.js` | 135 | Regras das listas das brincadeiras (Motor 15, build/listas.js): como cada item vira linha, como a linha volta a ser item |
 | `build/listas.js` | 108 | Motor "listas das brincadeiras" (Motor 15, 10/12): rimas, pontuação, frases e escrever certo ficam em conteudo/listas.js. |
@@ -424,6 +426,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_gerar_silabas.js` | 47 | Teste guardado: gerador da brincadeira "Monte a Palavra" (build/gerar-silabas.js). Uso: node testes/t_gerar_silabas.js |
 | `testes/t_grafico.js` | 83 | Teste guardado: brincadeira "Gráfico de barras" (js/graficoregras.js = contas; js/telas/grafico.js = tela). |
 | `testes/t_importar_mat.js` | 69 | Teste guardado: importador de Matemática (build/importar-mat.js). Uso: node testes/t_importar_mat.js |
+| `testes/t_importar_zip.js` | 56 | Teste guardado: motor importar-zip (build/importar-zip.js). Uso: node testes/t_importar_zip.js |
 | `testes/t_item.js` | 62 | Teste guardado: motor de item único (build/item.js). Uso: node testes/t_item.js |
 | `testes/t_jornada.js` | 74 | Teste guardado: Mapa da jornada (Fase 14, etapa 9). Regras em js/jornada.js, tela js/telas/jornada.js. |
 | `testes/t_letrafalta.js` | 67 | Teste guardado: brincadeira "Letra que falta" (js/letrafaltaregras.js = regras; js/telas/letrafalta.js = tela). |

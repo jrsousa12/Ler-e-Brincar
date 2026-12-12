@@ -76,7 +76,8 @@
     "t_figuras_lp": "testes/t_figuras_lp.js",
     "t_elogios": "testes/t_elogios.js",
     "t_atividades": "testes/t_atividades.js",
-    "t_figuras": "testes/t_figuras.js"
+    "t_figuras": "testes/t_figuras.js",
+    "t_importar_zip": "testes/t_importar_zip.js"
   },
   "navegador": [
     "t_avisoerro",
@@ -1229,6 +1230,12 @@
     ],
     "testes/t_figuras.js": [
       "t_figuras"
+    ],
+    "build/importar-zip": [
+      "t_importar_zip"
+    ],
+    "testes/t_importar_zip.js": [
+      "t_importar_zip"
     ]
   }
 }

@@ -1,0 +1,56 @@
+// Teste guardado: motor importar-zip (build/importar-zip.js). Uso: node testes/t_importar_zip.js
+// Monta um app de mentira com git, faz dois zips (um mais antigo) e confere: escolhe o mais novo,
+// copia novos e mudados, protege arquivo igual a versão antiga do git, nunca apaga, prévia não muda nada.
+'use strict';
+const fs = require('fs');
+const os = require('os');
+const path = require('path');
+const { execFileSync } = require('child_process');
+const { importar, relatorio } = require('../build/importar-zip');
+let falhas = 0;
+const ok = (cond, msg) => { if (!cond) { falhas++; console.log('FALHA: ' + msg); } };
+
+const base = fs.mkdtempSync(path.join(os.tmpdir(), 't-importar-zip-'));
+const escrever = (raiz, arqs) => { for (const [rel, txt] of Object.entries(arqs)) { fs.mkdirSync(path.dirname(path.join(raiz, rel)), { recursive: true }); fs.writeFileSync(path.join(raiz, rel), txt); } };
+const ler = (rel) => fs.readFileSync(path.join(app, rel), 'utf8');
+const git = (...a) => execFileSync('git', a, { cwd: app, stdio: 'ignore' });
+const zipar = (nome, arqs) => {
+  const pasta = path.join(base, nome);
+  escrever(pasta, arqs);
+  execFileSync('zip', ['-q', '-r', path.join(base, nome + '.zip'), '.'], { cwd: pasta });
+  return path.join(base, nome + '.zip');
+};
+
+// App: motor.js teve uma versão "velha" (commit 1) e foi corrigido aqui (commit 2)
+const app = path.join(base, 'app');
+escrever(app, { 'sw.js': "const VERSAO = 'lb-v10';", 'motor.js': 'velho', 'tela.js': 'tela 1', 'so-no-app.js': 'fica' });
+git('init', '-q'); git('-c', 'user.email=t@t', '-c', 'user.name=t', 'commit', '-q', '--allow-empty', '-m', 'vazio');
+git('add', '-A'); git('-c', 'user.email=t@t', '-c', 'user.name=t', 'commit', '-q', '-m', '1');
+escrever(app, { 'motor.js': 'corrigido aqui' });
+git('add', '-A'); git('-c', 'user.email=t@t', '-c', 'user.name=t', 'commit', '-q', '-m', '2');
+
+// Zip antigo (v11) e zip novo (v12); o novo traz motor.js velho, tela mudada e ícone novo
+const antigo = zipar('antigo', { 'sw.js': "const VERSAO = 'lb-v11';", 'motor.js': 'velho', 'tela.js': 'tela 1', 'so-no-antigo.js': 'x' });
+const novo = zipar('novo', { 'sw.js': "const VERSAO = 'lb-v12';", 'motor.js': 'velho', 'tela.js': 'tela 2', 'icones/a.webp': 'img' });
+
+// Prévia: nada muda
+const p = importar([antigo, novo], { raiz: app });
+ok(path.basename(p.novo.zip) === 'novo.zip' && p.novo.versao === 12, 'escolhe o zip de maior VERSAO, em qualquer ordem');
+ok(p.cmp.novos.join() === 'icones/a.webp', 'novos: só o ícone');
+ok(p.cmp.mudados.sort().join() === 'sw.js,tela.js', 'mudados: sw.js e tela.js');
+ok(p.cmp.antigos.join() === 'motor.js', 'protege motor.js (igual a versão antiga do git)');
+ok(p.faltam.join() === 'so-no-antigo.js', 'avisa arquivo que só o zip antigo tem');
+ok(ler('tela.js') === 'tela 1' && !fs.existsSync(path.join(app, 'icones/a.webp')), 'prévia não muda nada');
+ok(!fs.existsSync(p.pastas[0].temp) && !fs.existsSync(p.pastas[1].temp), 'apaga as pastas temporárias');
+const r = relatorio(p, false);
+ok(r.resumo.includes('Protegidos') && r.resumo.includes('motor.js') && r.resumo.includes('Prévia'), 'resumo mostra protegidos e prévia');
+
+// Gravar
+importar([novo, antigo], { raiz: app, gravar: true });
+ok(ler('tela.js') === 'tela 2' && ler('icones/a.webp') === 'img' && ler('sw.js').includes('v12'), 'gravar copia novos e mudados');
+ok(ler('motor.js') === 'corrigido aqui', 'gravar não volta o motor.js para a versão velha');
+ok(ler('so-no-app.js') === 'fica' && !fs.existsSync(path.join(app, 'so-no-antigo.js')), 'nunca apaga; não copia do zip antigo');
+
+fs.rmSync(base, { recursive: true, force: true });
+console.log(falhas ? `t_importar_zip: ${falhas} falha(s)` : 't_importar_zip: OK');
+process.exit(falhas ? 1 : 0);
