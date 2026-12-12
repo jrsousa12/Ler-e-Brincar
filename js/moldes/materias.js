@@ -11,7 +11,7 @@ LB.moldes.materias = `
     <!-- PORTUGUÊS -->
     <div v-if="tela === 'portugues' || tela === 'brincar'">
       <teleport to="#slot-voltar" v-if="tela === 'portugues'"><button class="btn-voltar" @click="irPara('home')">← Voltar</button></teleport>
-      <h2 class="titulo-secao ler" v-if="tela === 'brincar'"><span class="titulo-com-icone">📖</span>Português</h2>
+      <h2 class="titulo-secao ler" v-if="tela === 'brincar'"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/portugues.webp" width="28" height="28" alt=""></span>Português</h2>
       <h3 class="titulo-grupo ler"><span class="titulo-com-icone" aria-hidden="true">📚</span>Ler e entender</h3>
       <div class="grade-brincadeiras grade-portugues">
         <button type="button" class="bloco-brincadeira ler" @click="irPara('ler')">
@@ -62,7 +62,7 @@ LB.moldes.materias = `
     <!-- MATEMÁTICA -->
     <div v-if="tela === 'matematica' || tela === 'brincar'" :class="{ 'secao-seguinte': tela === 'brincar' }">
       <teleport to="#slot-voltar" v-if="tela === 'matematica'"><button class="btn-voltar" @click="irPara('home')">← Voltar</button></teleport>
-      <h2 class="titulo-secao brincar" v-if="tela === 'brincar'"><span class="titulo-com-icone">🔢</span>Matemática</h2>
+      <h2 class="titulo-secao brincar" v-if="tela === 'brincar'"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/matematica.webp" width="28" height="28" alt=""></span>Matemática</h2>
       <h3 class="titulo-grupo brincar"><span class="titulo-com-icone" aria-hidden="true">🟨</span>Números</h3>
       <div class="grade-brincadeiras grade-matematica">
         <button type="button" class="bloco-brincadeira brincar" @click="abrirTrem">

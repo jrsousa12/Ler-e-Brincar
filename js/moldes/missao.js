@@ -15,11 +15,11 @@ LB.moldes.missao = `
       </div>
       <div v-if="missaoCompleta" class="missao-completa">
         <div class="mascote-grande" v-html="mascote('festa')"></div>
-        <div class="medalha-missao" aria-hidden="true">🏅</div>
+        <div class="medalha-missao" aria-hidden="true"><img class="ui-icone" src="icones/ui/medalha.webp" width="56" height="56" alt=""></div>
         <h3>Missão completa!</h3>
         <div class="estrelas-premio" aria-label="Mais 3 estrelas"><span>⭐</span><span>⭐</span><span>⭐</span></div>
         <p>Você ganhou 3 estrelas extras. Volte amanhã para uma nova missão.</p>
-        <button class="btn-secundario" @click="irPara('recompensas')"><span class="titulo-com-icone">🏆</span>Ver meus selos</button>
+        <button class="btn-secundario" @click="irPara('recompensas')"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/nav-premios.webp" width="18" height="18" alt=""></span>Ver meus selos</button>
       </div>
     </div>
 `;
