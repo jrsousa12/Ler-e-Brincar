@@ -58,3 +58,8 @@ html.escuro .desenho-regua,html.escuro .area-reta,html.escuro .gr-grafico{border
 
 /* Ícones e figuras SVG: realce suave para não perder definição no fundo escuro */
 html.escuro .lb-icone{filter:drop-shadow(0 0 1px rgba(241,245,249,.35)) drop-shadow(0 2px 4px rgba(0,0,0,.45))}
+
+html.escuro .ui-icone,html.escuro .figura-svg,html.escuro .icone-selo,html.escuro .figurinha-desenho img{filter:drop-shadow(0 2px 5px rgba(0,0,0,.55))}
+html.escuro .svg-colorir{background:#1E293B;border-color:#334155}
+html.escuro .figurinha.colada{background:linear-gradient(160deg,#1C2938 0%,#0F2E23 100%);border-color:#FBBF24}
+html.escuro .figurinha.colada::after{background:linear-gradient(125deg,transparent 35%,rgba(255,255,255,.12) 50%,transparent 65%)}

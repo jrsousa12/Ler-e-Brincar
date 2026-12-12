@@ -37,8 +37,8 @@
 
   /* Colorir: cores e botões numa coluna à esquerda, desenho à direita cabendo na altura */
   .tela-colorir{display:grid;grid-template-columns:240px 1fr;column-gap:24px;align-items:start}
-  .tela-colorir > *:not(.svg-colorir){grid-column:1}
-  .tela-colorir > .svg-colorir{grid-column:2;grid-row:1 / span 6}
+  .tela-colorir > *:not(.svg-colorir-janela){grid-column:1}
+  .tela-colorir > .svg-colorir-janela{grid-column:2;grid-row:1 / span 6}
   .tela-colorir .btn-voltar{justify-self:start}
   .tela-colorir .paleta{justify-content:flex-start}
   .tela-colorir .linha-botoes{flex-direction:column}
@@ -68,8 +68,8 @@
   .grade-figuras{grid-template-columns:repeat(3,1fr)}
 
   .tela-colorir{display:grid;grid-template-columns:200px 1fr;column-gap:18px;align-items:start}
-  .tela-colorir > *:not(.svg-colorir){grid-column:1}
-  .tela-colorir > .svg-colorir{grid-column:2;grid-row:1 / span 6}
+  .tela-colorir > *:not(.svg-colorir-janela){grid-column:1}
+  .tela-colorir > .svg-colorir-janela{grid-column:2;grid-row:1 / span 6}
   .tela-colorir .btn-voltar{justify-self:start}
   .tela-colorir .paleta{justify-content:flex-start}
   .tela-colorir .linha-botoes{flex-direction:column}

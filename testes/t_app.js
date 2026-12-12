@@ -183,6 +183,12 @@ const pasta = process.env.CAPTURAS || '';   // se definido, salva capturas de te
   await p.evaluate(() => LB.app.abrirColorir(LB.CONTEUDO.colorir[0]));
   await p.waitForTimeout(200);
   ok(await p.evaluate(() => document.querySelector('.svg-colorir svg').getBoundingClientRect().bottom < innerHeight - 60), 'tablet deitado: desenho de colorir cabe na tela');
+  // Colorir: zoom (+ e −) muda a largura do desenho e o botão Salvar PNG existe
+  ok(await p.locator('button[aria-label="Salvar desenho em PNG"]').isVisible(), 'Colorir: botão Salvar PNG aparece');
+  await p.click('button[aria-label="Aumentar zoom"]');
+  ok(await p.evaluate(() => document.querySelector('.svg-colorir').style.width === '150%'), 'Colorir: zoom + deixa o desenho em 150%');
+  await p.click('button[aria-label="Diminuir zoom"]');
+  ok(await p.evaluate(() => document.querySelector('.svg-colorir').style.width === '100%'), 'Colorir: zoom − volta a 100%');
 
   ok(erros.length === 0, 'erros no navegador: ' + erros.join(' | '));
   await b.close();

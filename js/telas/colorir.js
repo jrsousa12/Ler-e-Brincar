@@ -16,6 +16,7 @@ LB.usarColorir = function (ctx) {
   let passos = [];
   const posicao = ref(0);
   const totalPassos = ref(1);
+  const zoomColorir = ref(1);
 
   function comecarHistorico() { passos = [svgRef.value ? svgRef.value.innerHTML : '']; posicao.value = 0; totalPassos.value = 1; }
 
@@ -38,6 +39,7 @@ LB.usarColorir = function (ctx) {
   function abrirColorir(c) {
     colorirAtual.value = c;
     ctx.tela.value = 'colorir-item';
+    zoomColorir.value = 1;
     nextTick(() => { if (svgRef.value) svgRef.value.innerHTML = c.svg; comecarHistorico(); });
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
@@ -57,11 +59,39 @@ LB.usarColorir = function (ctx) {
     guardarPasso(); // recomeçar também pode ser desfeito
   }
 
+  function mudarZoom(delta) {
+    const prox = Math.round((zoomColorir.value + delta) * 10) / 10;
+    zoomColorir.value = Math.max(1, Math.min(2.5, prox));
+  }
+
+  function salvarPngColorir() {
+    const svgEl = svgRef.value && svgRef.value.querySelector('svg');
+    if (!svgEl || !colorirAtual.value) return;
+    const xml = new XMLSerializer().serializeToString(svgEl);
+    const blob = new Blob([xml], { type: 'image/svg+xml;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const img = new Image();
+    img.onload = function () {
+      const c = document.createElement('canvas');
+      c.width = 900; c.height = 900;
+      const g = c.getContext('2d');
+      g.fillStyle = '#FFFFFF';
+      g.fillRect(0, 0, 900, 900);
+      g.drawImage(img, 0, 0, 900, 900);
+      URL.revokeObjectURL(url);
+      const a = document.createElement('a');
+      a.download = (colorirAtual.value.id || 'desenho') + '.png';
+      a.href = c.toDataURL('image/png');
+      a.click();
+    };
+    img.src = url;
+  }
+
   function concluirColorir() {
     if (colorirAtual.value) ctx.marcarConcluido(colorirAtual.value.id);
     LB.festa.acerto(ctx.ajustes.value.som !== false);
     ctx.terminarItem('colorir');
   }
 
-  return { colorirAtual, svgRef, corAtual, paletaCores, posicao, totalPassos, desfazer, refazer, abrirColorir, pintarForma, resetarDesenho, concluirColorir };
+  return { colorirAtual, svgRef, corAtual, paletaCores, posicao, totalPassos, zoomColorir, mudarZoom, salvarPngColorir, desfazer, refazer, abrirColorir, pintarForma, resetarDesenho, concluirColorir };
 };

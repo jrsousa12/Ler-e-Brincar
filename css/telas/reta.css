@@ -15,3 +15,7 @@
 .ponto-reta.quase .numero-reta{background:var(--cor-alerta-bg);outline:2px solid var(--cor-alerta)}
 .conta-reta{text-align:center;font-size:1.6rem;font-weight:800;margin:12px 0 0;color:var(--cor-sucesso-texto)}
 @media (hover:hover){.ponto-reta:hover .numero-reta{background:var(--cor-selos-suave)}}
+
+.ponto-reta.acertou~.ponto-reta,.ponto-reta.acertou .numero-reta{box-shadow:0 3px 0 rgba(0,0,0,.15)}
+@keyframes sapo-pulo{0%,100%{transform:translateX(-50%) translateY(0)}45%{transform:translateX(-50%) translateY(-14px) scale(1.06)}}
+.area-reta:has(.ponto-reta.acertou) .sapo-reta{animation:sapo-pulo .55s cubic-bezier(.34,1.4,.64,1)}

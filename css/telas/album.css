@@ -19,3 +19,8 @@
 .figurinha-nivel{font-size:.72em;opacity:.7}
 .figurinha.colada{border-style:solid;border-color:var(--cor-primaria);background:var(--cor-sucesso-bg);box-shadow:0 2px 0 var(--cor-borda)}
 .figurinha.colada .figurinha-desenho{opacity:1}
+
+.figurinha{transition:transform .16s ease,box-shadow .16s ease}
+.figurinha.colada{position:relative;overflow:hidden;border-color:var(--cor-selos);background:linear-gradient(160deg,var(--cor-card) 0%,var(--cor-sucesso-bg) 100%);box-shadow:0 4px 0 var(--cor-borda),0 8px 16px -10px rgba(0,0,0,.2)}
+.figurinha.colada::after{content:"";position:absolute;inset:0;background:linear-gradient(125deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);pointer-events:none}
+@media (hover:hover){.figurinha.colada:hover{transform:translateY(-2px)}}

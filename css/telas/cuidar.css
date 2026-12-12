@@ -22,3 +22,9 @@
 .cuidar-item.trancado{opacity:.6;border-style:dashed}
 .cuidar-item.vestindo{border-color:var(--cor-sucesso);background:var(--cor-sucesso-bg)}
 .cuidar-item:active{transform:translateY(1px)}
+
+.cuidar-palco{border-radius:28px;background:radial-gradient(circle at 50% 60%,var(--cor-selos-suave) 0%,transparent 72%)}
+.cuidar-fruta{animation:pop-fruta .38s cubic-bezier(.34,1.5,.64,1)}
+@keyframes pop-fruta{0%{transform:translate(-50%,-50%) scale(.4);opacity:0}100%{transform:translate(-50%,-50%) scale(1);opacity:1}}
+.cuidar-item{transition:transform .14s ease,box-shadow .14s ease}
+@media (hover:hover){.cuidar-item:not(.trancado):hover{transform:translateY(-2px);box-shadow:var(--sombra-1)}}
