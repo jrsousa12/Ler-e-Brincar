@@ -37,7 +37,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
     }
     // Desenho: pizza e chocolate com uma peça por parte, a pintada em destaque
     const svg = LB.metadeDesenho.desenhar({ forma: 'pizza', cortes: [0, 1 / 3, 2 / 3, 1], pintada: 1 });
-    if ((svg.match(/<path/g) || []).length !== 3 || (svg.match(/fill="url\(#mt-pintada\)"/g) || []).length !== 1) d.push('pizza mal desenhada');
+    if ((svg.match(/<path d="M50 50 L/g) || []).length !== 3 || (svg.match(/fill="url\(#mt-pintada\)"/g) || []).length !== 1) d.push('pizza mal desenhada');
     const choc = LB.metadeDesenho.desenhar({ forma: 'chocolate', cortes: [0, 0.5, 1], pintada: -1 });
     if ((choc.match(/fill="url\(#mt-choc\)"/g) || []).length !== 2 || /fill="url\(#mt-pintada\)"/.test(choc)) d.push('chocolate mal desenhado');
     return [...new Set(d)];

@@ -208,10 +208,10 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/figuras-objetos.js` | 126 | Figuras em camadas (transportes, roupas, objetos e selos em 64×64 no padrão da capivara) registradas em LB.figuras. |
 | `js/figuras-pessoas.js` | 28 | Figuras em camadas (pessoas, expressões e partes do corpo em 64×64 no padrão da capivara) registradas em LB.figuras. |
 | `js/figuras.js` | 35 | Registro central das ilustrações em SVG em camadas (24x24 ou 64x64): LB.figuras.svg(emoji, tam), tem(emoji) e texto(str, tam). |
-| `js/formasdesenho.js` | 40 | Desenho de uma forma em camadas (SVG feito pelo código): LB.formasDesenho({ forma, cor, tam, giro }). |
+| `js/formasdesenho.js` | 44 | Desenho de uma forma em camadas (SVG estilo adesivo/capivara): LB.formasDesenho({ forma, cor, tam, giro }). |
 | `js/formasregras.js` | 66 | Regras da brincadeira "Formas": sorteia os desafios e calcula o certo. Sem tela: só contas (testadas em testes/t_formas.js). |
 | `js/fraseregras.js` | 38 | Regras da brincadeira "Monte a frase" (EF02LP08): palavras soltas e embaralhadas; tocar na ordem certa para formar |
-| `js/graficodesenho.js` | 24 | Desenho do gráfico de barras com ícones vetoriais em camadas (SVG + HTML): LB.graficoDesenho({ titulo, barras: [{ e, nome, valor, cor }] }). |
+| `js/graficodesenho.js` | 25 | Desenho do gráfico de barras com adesivos e ícones vetoriais: LB.graficoDesenho({ titulo, barras: [{ e, nome, valor, cor }] }). |
 | `js/graficoregras.js` | 91 | Regras da brincadeira "Gráfico de barras" (EF02MA22): monta gráficos de figuras e calcula o certo. Sem tela: só contas (testadas em testes/t_grafico.js). |
 | `js/icones.js` | 138 | Pacote de ícones vetoriais em camadas (estilo da capivara): LB.icones.svg(nome, tam) e LB.icones.figura(emoji, tam). |
 | `js/impressao.js` | 38 | Monta folhas para imprimir (desenho ou lista de atividades) em #print-container. |
@@ -219,7 +219,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/letrafaltaregras.js` | 37 | Regras da brincadeira "Letra que falta": figura + palavra com um buraco; escolher entre 3 letras. Sem tela (testado em testes/t_letrafalta.js). |
 | `js/mascote.js` | 16 | Mascote: capivara em 3 humores, desenhada em SVG pelo código (js/capivara*.js, carregados antes). |
 | `js/mercadoregras.js` | 97 | Regras do "Mercadinho": sorteia a compra e calcula o certo. Sem tela: só contas (testadas em testes/t_mercado.js). |
-| `js/metadedesenho.js` | 67 | Desenho em camadas da brincadeira "Metade e terço": pizza (círculo em fatias) ou chocolate (barra em pedaços), em SVG. |
+| `js/metadedesenho.js` | 69 | Desenho em camadas da brincadeira "Metade e terço": pizza (círculo em fatias) ou chocolate (barra em pedaços), em SVG. |
 | `js/metaderegras.js` | 93 | Regras da brincadeira "Metade e terço" (EF03MA09): partes iguais, metade, terça e quarta parte. Sem tela: testado em testes/t_metade.js. |
 | `js/metajogo.js` | 89 | Meta de cada jogo (barra de % e ✓ dos cartões). Dois tipos: |
 | `js/missao.js` | 153 | Missão do dia: 1 história + 3 de Português + 3 de Matemática + 1 desenho, em sequência. |
@@ -235,7 +235,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/registrar-sw.js` | 23 | Liga o modo sem internet (só em https ou localhost; em arquivo aberto direto, ignora). |
 | `js/reguadesenho.js` | 92 | Desenho em camadas da régua com objetos ilustrados (SVG feito pelo código): LB.reguaDesenho(objetos, regua, guias). |
 | `js/reguaregras.js` | 65 | Regras da brincadeira "Régua": sorteia os desafios e calcula o certo. Sem tela: só contas (testadas em testes/t_regua.js). |
-| `js/relogiodesenho.js` | 43 | Desenho em camadas do relógio de ponteiros (SVG feito pelo código): LB.relogioDesenho(h, m, tamanho). |
+| `js/relogiodesenho.js` | 48 | Desenho em camadas do relógio de ponteiros (SVG estilo capivara/adesivo): LB.relogioDesenho(h, m, tamanho). |
 | `js/relogioregras.js` | 73 | Regras da brincadeira "Que horas são?": sorteia os desafios e calcula o certo. Sem tela: só contas (testadas em testes/t_relogio.js). |
 | `js/respostas.js` | 22 | Regra única de "resposta certa", usada pelo app e pelo validador (build/validar.js). |
 | `js/resumosemana.js` | 69 | Resumo da semana para o responsável (Fase 14, etapa 13): só contas, sem tela. |
