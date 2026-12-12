@@ -7,6 +7,7 @@
 ## Lista
 - `node testes/t_conteudo.js` (regra de resposta certa + validador)
 - `node testes/t_app.js` (abre o app no navegador; `CAPTURAS=pasta` salva fotos; teste de navegador novo usa `testes/_navegador.js`: `novaPagina`, `abrirApp`)
+- `node testes/t_tema_padrao.js` (cor Clau padrão para todos: versão antiga volta para Clau uma vez, escolha da versão nova é mantida)
 - `node testes/t_sorteio.js` (sorteio da ordem das opções)
 - `node testes/t_caderno.js` (caderno de erros e pontos fracos na missão; foco do responsável)
 - `node testes/t_nivel.js` (nível que sobe e desce por habilidade, `js/nivel.js`, guardado no caderno)

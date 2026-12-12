@@ -10,7 +10,7 @@
   const { createApp, ref, watch, onMounted } = Vue;
 
   LB.CONTEUDO = { stories: LB.historias, activities: [...LB.lp, ...LB.mat], colorir: LB.colorir };
-  const AJUSTES_PADRAO = { dislexia: false, tamanho: 'medio', vozAuto: true, velocidade: 0.9, nomeVoz: '', som: true, vibrar: true, reduzirMovimento: false, tema: 'clau', temaV: 2, modoCor: 'auto', ultimaCopia: '', foco: '' };
+  const AJUSTES_PADRAO = { dislexia: false, tamanho: 'medio', vozAuto: true, velocidade: 0.9, nomeVoz: '', som: true, vibrar: true, reduzirMovimento: false, tema: 'clau', temaV: 3, modoCor: 'auto', ultimaCopia: '', foco: '' };
 
   // Junta os moldes das telas (js/moldes/) num só HTML.
   const m = LB.moldes;
@@ -89,8 +89,9 @@
         ctx.concluidos.value = est.concluidos || {};
         ctx.progresso.value = est.progresso || {};
         ctx.ajustes.value = { ...AJUSTES_PADRAO, ...(est.ajustes || {}) };
-        // 09/12: a cor Clau virou a padrão; quem estava no Azul antigo passa para a Clau uma vez só
-        if (!(est.ajustes || {}).temaV) { if (ctx.ajustes.value.tema === 'azul') ctx.ajustes.value.tema = 'clau'; ctx.ajustes.value.temaV = 2; }
+        // 12/12: Clau vira o padrão para todos, uma vez só (temaV 3). Depois disso vale a escolha de cada um nos Ajustes.
+        // (temaV 2, de 09/12, mandava só quem estava no Azul; a versão 3 manda todos.)
+        if ((ctx.ajustes.value.temaV || 0) < 3) { ctx.ajustes.value.tema = 'clau'; ctx.ajustes.value.temaV = 3; }
         ctx.missao.value = est.missao || null;
         ctx.diasMissao.value = est.diasMissao || [];
         ctx.caderno.value = est.caderno || LB.caderno.vazio();
