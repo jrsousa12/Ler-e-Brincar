@@ -113,11 +113,40 @@ w('js/nova.js', ''); w('testes/t_solto.js', '');
 s = cob('--conferir');
 ok(s.status === 1 && /t_solto.js: teste fora/.test(s.stdout), 'teste fora das etapas falha');
 
+// caminhos: trecho no meio de uma linha que nunca rodou (o outro lado do "se", o "|| padrão")
+fs.rmSync(path.join(raiz, 'testes/t_solto.js'));
+const doisCam = 'const a = 1 ? 2 : 3, b = 1 || 4;\n';
+const navB = (t, ...partes) => {   // partes = trechos que NÃO rodaram
+  const rod = []; let pos = 0;
+  for (const p of partes) { const i = t.indexOf(p); rod.push([pos, i]); pos = i + p.length; }
+  rod.push([pos, t.length]);
+  fs.writeFileSync(path.join(dir, 'nav-b.json'), JSON.stringify({ 'js/b.js': rod }));
+};
+w('js/b.js', doisCam); navB(doisCam, ': 3', '|| 4');
+s = cob('--conferir');
+ok(s.status === 1 && /js\/b.js: arquivo novo com 2 caminho\(s\) sem teste \(aceito até 1\): linha 1 «: 3»; linha 1 «\|\| 4»/.test(s.stdout), 'arquivo novo com caminhos sem teste falha · ' + s.stdout);
+cob('--fixar');
+ok(JSON.parse(fs.readFileSync(path.join(raiz, 'build/fichas/cobertura.json'), 'utf8')).arquivos['js/b.js'].caminhos === 2, 'base guarda os caminhos');
+s = cob('--conferir');
+ok(s.status === 0 && /2 caminho\(s\) ainda sem teste/.test(s.stdout), 'caminhos já na base passam · ' + s.stdout);
+ok(/2 caminho\(s\) sem teste\n {2}linha 1: : 3\n {2}linha 1: \|\| 4/.test(cob('--arquivo', 'js/b.js').stdout), '--arquivo mostra os caminhos');
+ok(/js\/b.js: 0 de 1 linhas sem teste \(100%\), 2 caminho\(s\) sem teste/.test(cob().stdout), 'resumo lista arquivo só com caminhos sem teste');
+cob('--relatorio');
+ok(/\| js\/b.js \| 1 \| 0 \| 100% \| 2 \|/.test(fs.readFileSync(path.join(raiz, 'docs/COBERTURA.md'), 'utf8')), 'relatório mostra os caminhos');
+const quatro = 'const a = 1 ? 2 : 3, b = 1 || 4, c = 1 ? 5 : 6, d = 1 || 7;\n';
+w('js/b.js', quatro); navB(quatro, ': 3', '|| 4', ': 6', '|| 7');
+s = cob('--conferir');
+ok(s.status === 1 && /js\/b.js: \+2 caminho\(s\) sem teste \(eram 2, agora 4\)/.test(s.stdout), 'caminhos novos sem teste: falha · ' + s.stdout);
+const base = JSON.parse(fs.readFileSync(path.join(raiz, 'build/fichas/cobertura.json'), 'utf8'));
+delete base.arquivos['js/b.js'].caminhos;
+fs.writeFileSync(path.join(raiz, 'build/fichas/cobertura.json'), JSON.stringify(base));
+ok(cob('--conferir').status === 0, 'base antiga sem caminhos: aceita o de hoje');
+
 // poucos dados (rodada parcial) não vale como conferência
 fs.rmSync(path.join(dir, 'v8'), { recursive: true });
 s = cob('--conferir');
 ok(s.status === 1 && /sem dados suficientes/.test(s.stdout), 'rodada parcial não confere');
 
 fs.rmSync(raiz, { recursive: true, force: true });
-console.log(falhas ? `${falhas} falha(s) em t_cobertura` : 'OK t_cobertura: trechos, linhas de código e a trava de código sem teste');
+console.log(falhas ? `${falhas} falha(s) em t_cobertura` : 'OK t_cobertura: trechos, linhas, caminhos e a trava de código sem teste');
 process.exit(falhas ? 1 : 0);

@@ -1,8 +1,8 @@
 #!/usr/bin/env node
-// Motor de cobertura: quais linhas de js/ (app) e build/ (motores) os testes realmente executam.
+// Motor de cobertura: quais linhas e caminhos (os dois lados de cada "se") de js/ (app) e build/ (motores) os testes realmente executam.
 // Uso: node build/cobertura.js              -> resumo por pasta e os piores arquivos
 //      node build/cobertura.js --conferir   -> trava: falha se apareceu código sem teste (usado pelo tudo.js completo)
-//      node build/cobertura.js --arquivo js/x.js -> mostra as linhas sem teste
+//      node build/cobertura.js --arquivo js/x.js -> mostra as linhas e os caminhos sem teste
 //      node build/cobertura.js --fixar      -> grava a situação atual como base (só depois de conferir)
 //      node build/cobertura.js --relatorio  -> escreve docs/COBERTURA.md
 // Os dados vêm de `node build/tudo.js` (completo), que liga NODE_V8_COVERAGE e build/cobertura-gancho.js.
@@ -71,20 +71,33 @@ function lerDados() {
   return { por: Object.fromEntries(Object.entries(por).map(([k, v]) => [k, unir(v)])), vistos };
 }
 
+// Caminhos sem teste: trechos que nunca rodaram, mesmo no meio de uma linha que rodou
+// (o lado de um "se" que nunca aconteceu, o "|| padrão" nunca usado, o "catch" que nunca pegou erro).
+// Trecho só de espaço, comentário ou pontuação não conta.
+function caminhos(texto, rod) {
+  const buracos = []; let pos = 0;
+  for (const [i, f] of rod) { if (i > pos) buracos.push([pos, i]); pos = Math.max(pos, f); }
+  if (pos < texto.length) buracos.push([pos, texto.length]);
+  return buracos.filter(([a, b]) => /[\w$'"`]/.test(texto.slice(a, b).replace(/\/\*[\s\S]*?(\*\/|$)|\/\/.*$/gm, '')))
+    .map(([a, b]) => ({ n: texto.slice(0, a).split('\n').length, trecho: texto.slice(a, b).replace(/\s+/g, ' ').trim().slice(0, 70) }));
+}
+
 function medir() {
   const { por, vistos } = lerDados();
   const arqs = {};
   for (const rel of medidos()) {
-    const cod = linhasDeCodigo(fs.readFileSync(path.join(RAIZ, rel), 'utf8'));
+    const texto = fs.readFileSync(path.join(RAIZ, rel), 'utf8');
+    const cod = linhasDeCodigo(texto);
     const rod = por[rel] || [];
     const sem = cod.filter(l => !rod.some(([i, f]) => l.ini >= i && l.ini < f));
-    arqs[rel] = { linhas: cod.length, sem: sem.length, semLinhas: sem.map(l => l.n) };
+    const cam = caminhos(texto, rod);
+    arqs[rel] = { linhas: cod.length, sem: sem.length, semLinhas: sem.map(l => l.n), caminhos: cam.length, semCaminhos: cam };
   }
   return { arqs, vistos };
 }
 
 const pct = a => (a.linhas ? Math.round(100 * (a.linhas - a.sem) / a.linhas) : 100);
 const lerBase = () => (fs.existsSync(BASE) ? JSON.parse(fs.readFileSync(BASE, 'utf8')) : { novo_max_pct_sem: 10, tolerancia_linhas: 2, arquivos: {} });
-module.exports = { relativo, medir, medidos, linhasDeCodigo, pct, lerBase, BASE, ETAPAS, RAIZ };
+module.exports = { relativo, lerDados, medir, medidos, linhasDeCodigo, caminhos, pct, lerBase, BASE, ETAPAS, RAIZ };
 
 if (require.main === module) require('./cobertura-cli.js').principal(process.argv.slice(2), module.exports);

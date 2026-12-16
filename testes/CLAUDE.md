@@ -62,10 +62,11 @@ Ordem em que `node build/tudo.js` roda (do mais barato ao mais caro; falha cedo 
 ### Alcance hoje (medido 16/12: `docs/COBERTURA.md`, gerado)
 - **100% das linhas de código** de `js/` e `build/` executadas por algum teste (9762 linhas; 88 etapas).
 - **Fora do alcance da medição**: `sw.js` (o service worker real roda à parte; `t_carregar` e `t_offline` testam o efeito), CSS/visual (`t_capturas` testa o motor antes/depois; olhar as fotos continua manual), `conteudo/` (dados: validador) e `vendor/`.
+- **Caminhos** (16/12): além das linhas, conta os trechos no meio de uma linha que nunca rodaram (o outro lado de um "se", um `|| padrão`, um `catch`). Hoje 661 sem teste (só pode baixar). Total e por arquivo em `docs/COBERTURA.md`. Limite: "se" sem "senão" que sempre deu verdadeiro não aparece (o V8 não marca).
 - Linha coberta = rodou ao menos uma vez; não garante que todo caso foi conferido. Ao achar erro sem teste que o pegasse, ampliar o teste do assunto.
 
 ### Trava de cobertura (regra de ouro antes de publicar)
 - `node build/tudo.js` completo liga `NODE_V8_COVERAGE` + `build/cobertura-gancho.js` (navegador) e a etapa `cobertura` compara com a base `build/fichas/cobertura.json`.
-- **Falha** se: arquivo novo tem mais de 10% das linhas sem teste; arquivo antigo ganhou mais de 2 linhas sem teste; `testes/t_*.js` não está em `etapas.json` (nunca roda). A saída lista os arquivos e linhas.
+- **Falha** se: arquivo novo tem mais de 10% das linhas sem teste; arquivo antigo ganhou mais de 2 linhas ou mais de 1 caminho sem teste; arquivo novo com mais caminhos sem teste que 10% das linhas; `testes/t_*.js` não está em `etapas.json` (nunca roda). A saída lista os arquivos e linhas.
 - **Corrigir = escrever o teste** (`testes/t_<assunto>.js`, ampliar o existente se couber), pô-lo em `etapas.json` (lista, `navegador` se abrir o navegador, `mapa`), rodar `node build/tudo.js` até passar.
-- `node build/cobertura.js --arquivo js/x.js` mostra as linhas sem teste; `--fixar` regrava a base só depois de conferir (código que só mudou de lugar na refatoração, ou teste novo que subiu a cobertura); `--relatorio` atualiza `docs/COBERTURA.md`. Rodadas parciais (`--mudados`, `--rapido`) não medem.
+- `node build/cobertura.js --arquivo js/x.js` mostra as linhas e os caminhos sem teste; `--fixar` regrava a base só depois de conferir (código que só mudou de lugar na refatoração, ou teste novo que subiu a cobertura); `--relatorio` atualiza `docs/COBERTURA.md`. Rodadas parciais (`--mudados`, `--rapido`) não medem.
