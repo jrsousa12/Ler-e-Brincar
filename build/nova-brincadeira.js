@@ -12,7 +12,7 @@
 const fs = require('fs');
 const path = require('path');
 const modelos = require('./modelos/brincadeira');
-const raiz = path.join(__dirname, '..');
+const raiz = process.env.PROJETO_RAIZ || path.join(__dirname, '..');   // PROJETO_RAIZ: cópia do projeto (teste)
 const ler = f => fs.readFileSync(path.join(raiz, f), 'utf8');
 
 function parar(msg) { console.log('ERRO: ' + msg); process.exit(1); }

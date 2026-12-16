@@ -57,6 +57,9 @@ rodar('historia-01', 'perguntas.0.correta:=' + JSON.stringify(h.perguntas[0].cor
 ok(linhaDe('mat', 'mat-001') === antes, 'linha mat-001 voltou igual');
 for (const n of nomes) ok(fs.readFileSync(path.join(pasta, n + '.js'), 'utf8') === original[n], n + '.js voltou idêntico');
 
+// Ajuda: -h e sem nada mostram os comentários do motor
+ok(/Uso|node build\/item/.test(rodar('-h').saida) && rodar().cod === 0, '-h mostra a ajuda');
+
 fs.rmSync(pasta, { recursive: true, force: true });
 console.log(falhas ? `t_item: ${falhas} falha(s)` : 't_item: OK');
 process.exit(falhas ? 1 : 0);

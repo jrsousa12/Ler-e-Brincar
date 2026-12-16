@@ -30,6 +30,7 @@ if (semFig) {
 }
 if (comFig) ok(c.rodar([c.pedido(comFig.id + ' | 🍬')]).cod === 1, 'recusa item com figuras');
 ok(c.rodar([c.pedido('mat-99999 | 🍬')]).cod === 1, 'recusa id que não existe');
+ok(/ERRO/.test(c.rodar([c.pasta + '/nao-existe.txt']).saida), 'pedido que não existe dá ERRO');
 c.apagar();
 
 console.log(falhas ? `t_figuras_mat: ${falhas} falha(s)` : 't_figuras_mat: tudo certo');

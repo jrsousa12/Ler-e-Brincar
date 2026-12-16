@@ -2,7 +2,7 @@
 'use strict';
 const fs = require('fs'), path = require('path');
 const { chromium } = require('playwright');
-const pasta = path.join(__dirname, '..', 'icones');
+const pasta = process.env.ICONES_PASTA || path.join(__dirname, '..', 'icones');   // ICONES_PASTA: outra pasta (teste)
 // margem: fração livre em volta (a versão "máscara" precisa de mais folga)
 const svg = (margem, cantos) => `<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
 <rect width="512" height="512" rx="${cantos}" fill="#2B8BE6"/>

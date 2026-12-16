@@ -61,6 +61,17 @@ ok([...r2.cmp.antigos].sort().join() === 'sw.js,tela.js','zip mais velho: tela.j
 ok(ler('tela.js') === 'tela 2' && ler('sw.js').includes('v12'), 'zip mais velho não sobrescreve o app');
 ok(ler('nova-no-zip.js') === 'ok', 'arquivo novo do zip mais velho continua sendo copiado');
 
+// Linha de comando (PROJETO_RAIZ = app de mentira): sem zip, zip que não existe, prévia, --gravar --testar
+// O zip vem com o projeto dentro de uma subpasta (como o GitHub baixa); o app de mentira não tem catalogo/tudo: --testar acusa
+const cli = (...a) => { try { return { cod: 0, saida: execFileSync('node', [path.join(__dirname, '../build/importar-zip.js'), ...a], { env: { ...process.env, PROJETO_RAIZ: app }, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }) }; } catch (e) { return { cod: e.status, saida: e.stdout }; } };
+ok(cli().cod === 1 && /Uso:/.test(cli().saida), 'sem zip mostra o uso');
+ok(/não encontrado/.test(cli(path.join(base, 'nada.zip')).saida), 'zip que não existe');
+const sub = zipar('sub', { 'projeto/sw.js': "const VERSAO = 'lb-v13';", 'projeto/cli.js': 'do cli' });
+const pv = cli(sub);
+ok(pv.cod === 0 && !fs.existsSync(path.join(app, 'cli.js')) && fs.existsSync(path.join(app, 'build/previas/importar-zip.txt')), 'prévia pela linha de comando não copia');
+const gt = cli(sub, '--gravar', '--testar');
+ok(gt.cod === 1 && ler('cli.js') === 'do cli', 'grava (achando a subpasta do zip) e --testar acusa a falha');
+
 fs.rmSync(base, { recursive: true, force: true });
 console.log(falhas ? `t_importar_zip: ${falhas} falha(s)` : 't_importar_zip: OK');
 process.exit(falhas ? 1 : 0);

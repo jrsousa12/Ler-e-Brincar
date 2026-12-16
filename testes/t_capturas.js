@@ -1,0 +1,60 @@
+// Teste guardado: motores de fotos das telas — capturas (build/capturas.js) e antes/depois (build/antes-depois.js),
+// com poucas telas e tamanhos (CAPTURAS_TAMANHOS, CAPTURAS_TELAS) numa pasta temporária (PREVIAS_PASTA).
+// Confere: fotos e folha-resumo; antes/depois sem mudança dá "Nada mudou"; mudança de estilo e de foto é apontada.
+// Uso: node testes/t_capturas.js
+'use strict';
+const fs = require('fs');
+const os = require('os');
+const path = require('path');
+const { spawnSync } = require('child_process');
+const raiz = path.join(__dirname, '..');
+
+let falhas = 0;
+const ok = (cond, msg) => { if (!cond) { falhas++; console.log('FALHA: ' + msg); } };
+const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 't_capturas-'));
+const rodar = (motor, env, ...a) => {
+  const r = spawnSync(process.execPath, [path.join(raiz, 'build', motor), ...a], { encoding: 'utf8', timeout: 300000,
+    env: { ...process.env, PREVIAS_PASTA: tmp, ...env } });
+  return { cod: r.status, saida: (r.stdout || '') + (r.stderr || '') };
+};
+
+// 1) Capturas: 3 telas no celular → fotos + folha-resumo
+let r = rodar('capturas.js', { CAPTURAS_TAMANHOS: 'celular', CAPTURAS_TELAS: '3' });
+ok(r.cod === 0 && /celular \(390x844\): 3 telas/.test(r.saida), 'capturas: 3 telas no celular · ' + r.saida.trim());
+ok(fs.readdirSync(path.join(tmp, 'capturas', 'celular')).filter(f => f.endsWith('.png')).length === 3 && fs.existsSync(path.join(tmp, 'capturas-celular.png')), 'capturas: 3 fotos e a folha');
+r = rodar('capturas.js', { CAPTURAS_TAMANHOS: 'celular', CAPTURAS_TELAS: '1' }, 'tablet');
+ok(r.cod === 0 && !/celular/.test(r.saida), 'capturas: filtro por tamanho (nenhum tablet na lista curta)');
+
+// 2) Antes/depois: celular (com estados de toque) + impressão, 5 telas
+const env = { CAPTURAS_TAMANHOS: 'celular,impressao', CAPTURAS_TELAS: '5' };
+ok(rodar('antes-depois.js', env).cod === 2, 'antes/depois: sem modo mostra o uso');
+r = rodar('antes-depois.js', env, 'antes');
+ok(r.cod === 0 && /antes: 2 tamanhos × \d+ telas guardados/.test(r.saida) && !/ERRO/.test(r.saida), 'antes: guarda fotos e estilos · ' + r.saida.trim());
+r = rodar('antes-depois.js', env, 'depois');
+ok(r.cod === 0 && /Nada mudou na tela/.test(r.saida) && /folha: .*antes-depois-celular\.png/.test(r.saida), 'depois sem mudar nada: "Nada mudou" e folha · ' + r.saida.split('\n').slice(-3).join(' ')
+  + ' · ' + (fs.existsSync(path.join(tmp, 'antes-depois.txt')) ? fs.readFileSync(path.join(tmp, 'antes-depois.txt'), 'utf8').split('\n').slice(1, 4).join(' / ') : ''));
+
+// 3) Mexe no "antes" guardado (como se o CSS tivesse mudado) e compara
+const pasta = path.join(tmp, 'antes-depois');
+const est = JSON.parse(fs.readFileSync(path.join(pasta, 'antes', 'estilos.json'), 'utf8'));
+const chave = Object.keys(est.telas).find(k => k.startsWith('celular/') && !k.includes(':'));
+const lista = est.telas[chave].filter(([c]) => !c.startsWith('html>head'));
+const [c0, h0] = lista[0], [, h1] = lista.find(([, h]) => h !== h0);
+est.dic[h0 + 'x'] = est.dic[h0].replace(/:[^\n]*/, ': valor-de-antes');   // um estilo diferente no mesmo elemento
+est.telas[chave] = est.telas[chave].map(([c, h]) => (c === c0 ? [c, h0 + 'x'] : [c, h]));
+est.telas[chave].push(['html>body>div.so-no-antes', h1]);                 // elemento que "sumiu"
+est.telas[chave].splice(est.telas[chave].findIndex(([c]) => c === lista[lista.length - 1][0]), 1);   // e um que "apareceu"
+fs.writeFileSync(path.join(pasta, 'antes', 'estilos.json'), JSON.stringify(est));
+const fotos = fs.readdirSync(path.join(pasta, 'antes', 'celular')).sort();
+fs.copyFileSync(path.join(pasta, 'antes', 'celular', fotos[1]), path.join(pasta, 'antes', 'celular', fotos[0]));   // foto trocada
+fs.copyFileSync(path.join(pasta, 'antes', 'impressao', fs.readdirSync(path.join(pasta, 'antes', 'impressao'))[0]), path.join(pasta, 'antes', 'celular', fotos[2]));   // tamanho diferente
+fs.unlinkSync(path.join(pasta, 'depois', 'celular', fotos[3]));            // foto que não existe no depois
+r = rodar('antes-depois.js', env, 'comparar');
+const rel = fs.readFileSync(path.join(tmp, 'antes-depois.txt'), 'utf8');
+ok(r.cod === 1 && /Detalhes:/.test(r.saida), 'comparar com mudança: falha e manda ver os detalhes');
+ok(rel.includes('ESTILO ' + chave) && rel.includes('valor-de-antes') && rel.includes('(sumiu)') && rel.includes('(apareceu)'), 'relatório: estilo mudado, sumiu e apareceu');
+ok(rel.includes(`FOTO celular/${fotos[0]}:`) && rel.includes(`FOTO celular/${fotos[2]}: tamanho diferente`) && rel.includes(`FOTO celular/${fotos[3]}: não existe no depois`), 'relatório: foto diferente, de outro tamanho e que sumiu');
+
+fs.rmSync(tmp, { recursive: true, force: true });
+console.log(falhas ? `t_capturas: ${falhas} falha(s)` : 't_capturas: OK');
+process.exit(falhas ? 1 : 0);

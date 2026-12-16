@@ -32,6 +32,7 @@ const r = c.rodar([ped, '--gravar']);
 ok(r.cod === 0 && r.saida.includes('1 atividade(s)'), 'grava 1 história: ' + r.saida.trim().split('\n').pop());
 ok(c.validar().saida.includes('OK'), 'validador aceita o que foi gravado');
 ok(c.rodar([ped, '--gravar']).cod === 1, 'gravar de novo recusa (título repetido)');
+ok(c.rodar([c.pedido('texto solto\n= Título | 📖\n')]).cod === 1, 'linha antes da primeira história dá erro');
 c.apagar();
 
 console.log(falhas ? `t_gerar_historia: ${falhas} falha(s)` : 't_gerar_historia: OK');

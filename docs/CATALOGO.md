@@ -579,21 +579,21 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `build/ampliar-repetidas.js` | 45 | Conferidor de repetidas do motor build/ampliar.js: tira da resposta da outra IA as questões iguais ou quase iguais |
 | `build/ampliar.js` | 201 ⚠ | Motor "ampliar os temas": 1ª onda somou 25 questões a cada tema (habilidade da BNCC); as ondas seguintes levam cada tema |
 | `build/antes-depois-pagina.js` | 62 | Peças do motor antes/depois (build/antes-depois.js) que rodam dentro da página ou no navegador. |
-| `build/antes-depois.js` | 163 | Motor antes/depois (Etapa A, 27/11): prova que uma mudança no CSS não mudou nada na tela. |
+| `build/antes-depois.js` | 164 | Motor antes/depois (Etapa A, 27/11): prova que uma mudança no CSS não mudou nada na tela. |
 | `build/apagar-item.js` | 15 | Apaga itens inteiros de um banco de conteúdo pelo id (sem imprimir o conteúdo). |
 | `build/aprender.js` | 83 | Motor que aprende as peças dos desenhos de colorir: lê os lotes aprovados do Gemini |
 | `build/arquivo-unico.js` | 45 | Motor: junta o app inteiro num só arquivo .html (abre com dois cliques, sem internet). |
 | `build/biblioteca.js` | 75 | Lista e prévia da biblioteca de peças (build/pecas/). Gerado: nunca editar PECAS.md à mão. |
 | `build/bncc-regras.js` | 39 | Regras da BNCC: diz qual habilidade combina com cada item (ficha build/fichas/bncc.json). |
 | `build/bncc.js` | 88 | Motor da BNCC: confere se o código de cada item combina com a atividade e corrige. |
-| `build/capturas-telas.js` | 65 | Lista única das telas e tamanhos fotografados (usada por build/capturas.js e build/antes-depois.js). |
+| `build/capturas-telas.js` | 72 | Lista única das telas e tamanhos fotografados (usada por build/capturas.js e build/antes-depois.js). |
 | `build/capturas.js` | 74 | Motor de capturas (Fase 7, etapa 6): percorre todas as telas do app em celular e tablet, |
 | `build/carregar.js` | 17 | Carrega o conteúdo (conteudo/*.js) e a regra de resposta certa, para os motores de build/. |
 | `build/catalogo.js` | 85 | Catálogo (motor 5): gera docs/CATALOGO.md com o que já existe (conteúdo e código), para achar sem abrir arquivos. |
 | `build/cobertura-cli.js` | 106 | Telas do motor de cobertura (resumo, trava, base e relatório). Dados e contas: build/cobertura.js |
-| `build/cobertura-gancho.js` | 64 | Gancho da cobertura (carregado por NODE_OPTIONS=-r só durante `node build/tudo.js` completo). |
+| `build/cobertura-gancho.js` | 117 | Gancho da cobertura (carregado por NODE_OPTIONS=-r só durante `node build/tudo.js` completo). |
 | `build/cobertura-v8.js` | 34 | Peça comum da cobertura: transforma os intervalos do V8 em trechos de texto que rodaram. |
-| `build/cobertura.js` | 84 | (sem comentário no topo) |
+| `build/cobertura.js` | 90 | (sem comentário no topo) |
 | `build/colorir-regras.js` | 35 | Regras do estilo dos desenhos de colorir (usadas por build/colorir.js). Só lê o texto do SVG; não abre navegador. |
 | `build/colorir.js` | 111 | Motor de desenhos de colorir: confere, mostra a prévia e grava um lote de desenhos. |
 | `build/conferir.js` | 111 | Conferidor de qualidade (motor 3). Uso: node build/conferir.js [--tipo codigo] [--todos] [--estrito] |
@@ -623,7 +623,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `build/pedir.js` | 126 | Motor "pedir a outra IA": monta o texto pronto para colar noutra IA, já preenchido, a partir dos roteiros. |
 | `build/reformular-regras.js` | 68 | Regras do motor reformular.js: monta o bloco de cada história no pedido, lê a resposta do Gemini |
 | `build/reformular.js` | 97 | Motor "reformular histórias" (Gemini): reescreve as histórias em parágrafos (3 ou mais), sem mudar as perguntas. |
-| `build/tudo.js` | 112 | (sem comentário no topo) |
+| `build/tudo.js` | 115 | (sem comentário no topo) |
 | `build/validar.js` | 96 | Validador do conteúdo. Uso: node build/validar.js |
 | `build/varrer-limpar.js` | 80 | Ajudante da varredura (Motor 9): apaga o miolo de textos e comentários de um código JS, |
 | `build/varrer-regras.js` | 140 | Regras da varredura (Motor 9). Cada grupo recebe { rel, texto, existe } e devolve uma lista |
@@ -632,76 +632,84 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `build/vetorizar-tracar.js` | 114 | Peças do motor vetorizar.js: trabalham com a "máscara" (1 = pixel marcado) de uma imagem quadrada. |
 | `build/vetorizar.js` | 95 | Motor vetorizar (desenhos de colorir a partir de imagens do Gemini): copia o traço preto da imagem |
 | `testes/_gerador.js` | 25 | Ajudante comum dos testes de geradores: cópia do conteúdo, rodar o motor nela e o validador. |
-| `testes/_navegador.js` | 24 | Ajudante comum dos testes que abrem o app no navegador (Playwright, Chromium já instalado). |
+| `testes/_navegador.js` | 45 | Ajudante comum dos testes que abrem o app no navegador (Playwright, Chromium já instalado). |
 | `testes/t_ajustar.js` | 108 | Teste guardado: motor de ajuste de Português (build/ajustar-lp.js, regras em build/ajustar-regras.js, |
 | `testes/t_ajustar_mat.js` | 62 | Teste guardado: ajuste de Matemática (build/ajustar-mat.js e build/ajustar-mat-regras.js). |
-| `testes/t_album.js` | 72 | Teste guardado: Álbum de figurinhas (Fase 14, etapa 11). Regras em js/album.js, tela js/telas/album.js. |
-| `testes/t_ampliar.js` | 142 | Teste guardado: motor de ampliação dos temas em rodadas (build/ampliar.js + build/ampliar-dados.js). |
-| `testes/t_app.js` | 214 ⚠ | Teste guardado: abre o app no navegador (Playwright) e confere as telas principais. |
+| `testes/t_ajustes.js` | 110 | Teste guardado: área do responsável por dentro — portão dos adultos, Ajustes (voz, velocidade, zerar), |
+| `testes/t_album.js` | 81 | Teste guardado: Álbum de figurinhas (Fase 14, etapa 11). Regras em js/album.js, tela js/telas/album.js. |
+| `testes/t_ampliar.js` | 152 | Teste guardado: motor de ampliação dos temas em rodadas (build/ampliar.js + build/ampliar-dados.js). |
+| `testes/t_apagar_item.js` | 27 | Teste guardado: build/apagar-item.js apaga itens inteiros pelo id, sem deixar vírgula sobrando no último. Numa cópia. |
+| `testes/t_app.js` | 225 ⚠ | Teste guardado: abre o app no navegador (Playwright) e confere as telas principais. |
+| `testes/t_arquivo_unico.js` | 45 | Teste guardado: motores de entrega — arquivo único (build/arquivo-unico.js) e ícones do app (build/icones.js). |
 | `testes/t_atividades.js` | 39 | Teste guardado: Questões e Contas por habilidade (js/telas/atividades.js), sem navegador. |
 | `testes/t_avisoerro.js` | 40 | Teste guardado: aviso de erro com "Recomeçar" (js/avisoerro.js), no navegador. |
 | `testes/t_backup.js` | 46 | Teste guardado: cópia de segurança do progresso (js/backup.js). |
 | `testes/t_banco.js` | 23 | Teste guardado: pedido de guarda permanente dos dados (js/banco.js, pedirGuarda). |
-| `testes/t_bncc.js` | 60 | Teste guardado: motor da BNCC (build/bncc.js + build/bncc-regras.js + build/fichas/bncc.json). |
+| `testes/t_bncc.js` | 61 | Teste guardado: motor da BNCC (build/bncc.js + build/bncc-regras.js + build/fichas/bncc.json). |
 | `testes/t_brincadeiras.js` | 82 | Teste guardado: brincadeiras "Memória" (js/telas/memoria.js) e "Som e Figura" (js/telas/somfigura.js). |
 | `testes/t_caderno.js` | 111 | Teste guardado: caderno de erros e pontos fracos (js/caderno.js) + escolha da missão (js/missao.js), com o nível por habilidade (js/nivel.js). |
+| `testes/t_capturas.js` | 60 | Teste guardado: motores de fotos das telas — capturas (build/capturas.js) e antes/depois (build/antes-depois.js), |
+| `testes/t_carregar.js` | 77 | Teste guardado: o app carregando por um servidor (como no GitHub Pages). |
 | `testes/t_catalogo.js` | 37 | Teste guardado: catálogo (build/catalogo.js). Uso: node testes/t_catalogo.js |
 | `testes/t_celebracoes.js` | 89 | Teste guardado: celebrações (Fase 7, etapa 5) — janela do selo novo e fim da missão animado. |
-| `testes/t_cobertura.js` | 72 | Motor de cobertura (build/cobertura.js): contas dos trechos, linhas de código e a trava "código novo sem teste", numa cópia. |
-| `testes/t_colorir.js` | 97 | Teste guardado: motor de desenhos de colorir (build/colorir.js + colorir-regras.js + kit desenho.js). |
+| `testes/t_cobertura.js` | 123 | Motor de cobertura (build/cobertura.js): contas dos trechos, linhas de código e a trava "código novo sem teste", numa cópia. |
+| `testes/t_colorir.js` | 103 | Teste guardado: motor de desenhos de colorir (build/colorir.js + colorir-regras.js + kit desenho.js). |
 | `testes/t_conferir.js` | 68 | Teste guardado: conferidor de qualidade (build/conferir.js). Uso: node testes/t_conferir.js |
 | `testes/t_conteudo.js` | 47 | Teste guardado: regra de resposta certa + validador. Uso: node testes/t_conteudo.js |
 | `testes/t_cuidar.js` | 86 | Teste guardado: Cuidar da capivara (Fase 14, etapa 10). Regras em js/cuidar.js, roupas em js/capivara-roupas.js. |
+| `testes/t_desenhos.js` | 63 | Teste guardado: desenhos feitos pelo código e a tela de pintar. |
 | `testes/t_ditado.js` | 81 | Teste guardado: brincadeira "Ditado" (js/ditadoregras.js = contas; js/telas/ditado.js = tela). |
-| `testes/t_dourado.js` | 91 | Teste guardado: brincadeira "Material dourado" (js/douradoregras.js = contas; js/telas/dourado.js = tela). |
+| `testes/t_dourado.js` | 94 | Teste guardado: brincadeira "Material dourado" (js/douradoregras.js = contas; js/telas/dourado.js = tela). |
 | `testes/t_elogios.js` | 25 | Teste guardado: elogios variados do acerto (js/elogios.js). Uso: node testes/t_elogios.js |
 | `testes/t_estilos.js` | 62 | Teste guardado: organização do CSS (Etapa A, 27/11). Uso: node testes/t_estilos.js |
 | `testes/t_evolucao.js` | 47 | Teste guardado: contas da Evolução no tempo (js/evolucao.js). |
-| `testes/t_exportar_clau.js` | 43 | Teste guardado: exportador para o app "Estude com a Clau" (build/exportar-clau.js, Motor 13). |
+| `testes/t_exportar_clau.js` | 58 | Teste guardado: exportador para o app "Estude com a Clau" (build/exportar-clau.js, Motor 13). |
 | `testes/t_figuras.js` | 84 | Teste guardado: figuras em camadas, defs centralizados, impressão e cobertura 100% do conteúdo. |
-| `testes/t_figuras_lp.js` | 53 | Teste guardado: figuras nas perguntas de escrita certa da LP (build/figuras-lp.js + regras + tela). |
-| `testes/t_figuras_mat.js` | 36 | Teste guardado: motor de figuras da Matemática (build/figuras-mat.js). Uso: node testes/t_figuras_mat.js |
+| `testes/t_figuras_lp.js` | 63 | Teste guardado: figuras nas perguntas de escrita certa da LP (build/figuras-lp.js + regras + tela). |
+| `testes/t_figuras_mat.js` | 37 | Teste guardado: motor de figuras da Matemática (build/figuras-mat.js). Uso: node testes/t_figuras_mat.js |
 | `testes/t_formas.js` | 80 | Teste guardado: brincadeira "Formas" (js/formasregras.js = regras; js/formasdesenho.js = desenho; js/telas/formas.js = tela). |
-| `testes/t_frase.js` | 68 | Teste guardado: brincadeira "Monte a frase" (js/fraseregras.js = frases e peças; js/telas/frase.js = tela). |
-| `testes/t_gerar_historia.js` | 38 | Teste guardado: gerador de histórias (build/gerar-historia.js). Uso: node testes/t_gerar_historia.js |
+| `testes/t_frase.js` | 82 | Teste guardado: brincadeira "Monte a frase" (js/fraseregras.js = frases e peças; js/telas/frase.js = tela). |
+| `testes/t_gerar_historia.js` | 39 | Teste guardado: gerador de histórias (build/gerar-historia.js). Uso: node testes/t_gerar_historia.js |
 | `testes/t_gerar_lp.js` | 48 | Teste guardado: gerador de Português (build/gerar-lp.js). Uso: node testes/t_gerar_lp.js |
-| `testes/t_gerar_mat.js` | 59 | Teste guardado: gerador de Matemática (build/gerar-mat.js). Uso: node testes/t_gerar_mat.js |
+| `testes/t_gerar_mat.js` | 64 | Teste guardado: gerador de Matemática (build/gerar-mat.js). Uso: node testes/t_gerar_mat.js |
 | `testes/t_gerar_ordem.js` | 32 | Teste guardado: gerador da Ordem dos Fatos (build/gerar-ordem.js). Uso: node testes/t_gerar_ordem.js |
-| `testes/t_gerar_silabas.js` | 47 | Teste guardado: gerador da brincadeira "Monte a Palavra" (build/gerar-silabas.js). Uso: node testes/t_gerar_silabas.js |
+| `testes/t_gerar_silabas.js` | 49 | Teste guardado: gerador da brincadeira "Monte a Palavra" (build/gerar-silabas.js). Uso: node testes/t_gerar_silabas.js |
 | `testes/t_grafico.js` | 83 | Teste guardado: brincadeira "Gráfico de barras" (js/graficoregras.js = contas; js/telas/grafico.js = tela). |
+| `testes/t_historias.js` | 52 | Teste guardado: tela da história (js/telas/historias.js): ouvir a história inteira e um parágrafo com a frase acesa, |
 | `testes/t_importar_mat.js` | 69 | Teste guardado: importador de Matemática (build/importar-mat.js). Uso: node testes/t_importar_mat.js |
-| `testes/t_importar_zip.js` | 66 | Teste guardado: motor importar-zip (build/importar-zip.js). Uso: node testes/t_importar_zip.js |
-| `testes/t_item.js` | 62 | Teste guardado: motor de item único (build/item.js). Uso: node testes/t_item.js |
+| `testes/t_importar_zip.js` | 77 | Teste guardado: motor importar-zip (build/importar-zip.js). Uso: node testes/t_importar_zip.js |
+| `testes/t_item.js` | 65 | Teste guardado: motor de item único (build/item.js). Uso: node testes/t_item.js |
 | `testes/t_jornada.js` | 74 | Teste guardado: Mapa da jornada (Fase 14, etapa 9). Regras em js/jornada.js, tela js/telas/jornada.js. |
 | `testes/t_letrafalta.js` | 67 | Teste guardado: brincadeira "Letra que falta" (js/letrafaltaregras.js = regras; js/telas/letrafalta.js = tela). |
-| `testes/t_listas.js` | 66 | Teste guardado: motor das listas das brincadeiras (build/listas.js + build/listas-regras.js) e o banco conteudo/listas.js. |
+| `testes/t_listas.js` | 79 | Teste guardado: motor das listas das brincadeiras (build/listas.js + build/listas-regras.js) e o banco conteudo/listas.js. |
 | `testes/t_materias.js` | 87 | Teste guardado: mapa por matéria (Etapa B, 27/11): Início · Português · Matemática · Prêmios. |
-| `testes/t_mercado.js` | 130 | Teste guardado: brincadeira "Mercadinho" (js/mercadoregras.js = contas; js/telas/mercado.js = tela). |
+| `testes/t_mercado.js` | 133 | Teste guardado: brincadeira "Mercadinho" (js/mercadoregras.js = contas; js/telas/mercado.js = tela). |
 | `testes/t_metade.js` | 90 | Teste guardado: brincadeira "Metade e terço" (js/metaderegras.js = contas; js/metadedesenho.js = SVG; js/telas/metade.js = tela). |
 | `testes/t_metajogo.js` | 80 | Teste guardado: meta dos jogos (js/metajogo.js) — banco fechado e meta de 3 desafios por dia. |
 | `testes/t_nivel.js` | 70 | Teste guardado: nível que se ajusta sozinho por habilidade (js/nivel.js), ligado ao caderno e à missão. |
-| `testes/t_nova_brincadeira.js` | 67 | Teste guardado: motor build/nova-brincadeira.js. Trabalha numa cópia temporária do projeto (a pasta real não muda). |
+| `testes/t_nova_brincadeira.js` | 71 | Teste guardado: motor build/nova-brincadeira.js. Trabalha numa cópia temporária do projeto (a pasta real não muda). |
 | `testes/t_offline.js` | 44 | Teste guardado: modo sem internet. Confere a lista do sw.js, o manifesto e abre o app offline. |
-| `testes/t_ondeparou.js` | 90 | Teste guardado: continuar de onde parou (js/ondeparou.js). Abre uma história/atividade, recarrega |
+| `testes/t_ondeparou.js` | 95 | Teste guardado: continuar de onde parou (js/ondeparou.js). Abre uma história/atividade, recarrega |
 | `testes/t_ordem.js` | 68 | Teste guardado: brincadeira "Ordem dos Fatos" (js/ordemregras.js = contas; js/telas/ordem.js = tela). |
 | `testes/t_ortografia.js` | 57 | Teste guardado: brincadeira "Escrever certo" (js/ortografiaregras.js = contas; js/telas/ortografia.js = tela). |
-| `testes/t_pacote.js` | 108 | Teste guardado: brincadeira "Pacotes de contas" (js/pacoteregras.js = escolhas; js/telas/pacote.js = tela). |
+| `testes/t_pacote.js` | 115 | Teste guardado: brincadeira "Pacotes de contas" (js/pacoteregras.js = escolhas; js/telas/pacote.js = tela). |
 | `testes/t_parimpar.js` | 88 | Teste guardado: brincadeira "Par ou ímpar" (js/parimparregras.js = contas; js/telas/parimpar.js = tela). |
 | `testes/t_pedir.js` | 93 | Teste guardado: motor de pedidos para outra IA (build/pedir.js + build/pedir-dados.js). Uso: node testes/t_pedir.js |
 | `testes/t_pontuacao.js` | 58 | Teste guardado: brincadeira "Pontuação" (js/pontuacaoregras.js = contas; js/telas/pontuacao.js = tela). |
-| `testes/t_reformular.js` | 62 | Teste guardado: motor de reformular histórias (build/reformular.js + reformular-regras.js). |
+| `testes/t_reformular.js` | 69 | Teste guardado: motor de reformular histórias (build/reformular.js + reformular-regras.js). |
 | `testes/t_regua.js` | 74 | Teste guardado: brincadeira "Régua" (js/reguaregras.js = contas; js/telas/regua.js = tela). |
 | `testes/t_relogio.js` | 74 | Teste guardado: brincadeira "Que horas são?" (js/relogioregras.js = contas; js/telas/relogio.js = tela). |
 | `testes/t_resumosemana.js` | 71 | Teste guardado: Resumo da semana do responsável (Fase 14, etapa 13). Contas em js/resumosemana.js. |
 | `testes/t_reta.js` | 78 | Teste guardado: brincadeira "Reta numérica" (js/retaregras.js = contas; js/telas/reta.js = tela). |
 | `testes/t_rimas.js` | 61 | Teste guardado: brincadeira "Caça-rimas" (js/rimasregras.js = contas; js/telas/rimas.js = tela). |
 | `testes/t_rodada.js` | 151 | Teste guardado: kit de rodada (js/rodada.js), sem navegador. Uso: node testes/t_rodada.js |
-| `testes/t_rolagem.js` | 80 | Teste guardado: rolagem automática até a resposta (js/rolagem.js), voltar do aparelho (js/voltar.js) |
+| `testes/t_rolagem.js` | 86 | Teste guardado: rolagem automática até a resposta (js/rolagem.js), voltar do aparelho (js/voltar.js) |
 | `testes/t_sequencia.js` | 64 | Teste guardado: Sequência de dias no Início (Fase 14, etapa 12). Regras em js/sequencia.js, tela js/telas/sequencia.js. |
 | `testes/t_silabas.js` | 60 | Teste guardado: brincadeira "Monte a Palavra" (js/telas/silabas.js) no navegador. |
 | `testes/t_sorteio.js` | 53 | Teste guardado: sorteio das opções (js/sorteio.js). Uso: node testes/t_sorteio.js |
 | `testes/t_tema_padrao.js` | 34 | Teste guardado: a cor Clau vira a padrão para todos (temaV 3, 12/12). |
 | `testes/t_trem.js` | 106 | Teste guardado: brincadeira "Trem dos números" (js/tremregras.js = contas; js/telas/trem.js = tela). |
-| `testes/t_tudo.js` | 44 | Teste do motor 6 (build/tudo.js): mapa de etapas, ficha coerente e etapas internas. |
+| `testes/t_tudo.js` | 73 | Teste do motor 6 (build/tudo.js): mapa de etapas, ficha coerente e etapas internas. |
 | `testes/t_varrer.js` | 107 | Teste guardado: varredura do código (build/varrer.js, Motor 9). Uso: node testes/t_varrer.js |
-| `testes/t_voz.js` | 52 | Teste guardado: voz (js/voz.js). Uso: node testes/t_voz.js |
+| `testes/t_vetorizar.js` | 46 | Teste guardado: motor vetorizar (build/vetorizar.js + vetorizar-tracar.js): imagem → desenho de colorir. |
+| `testes/t_voz.js` | 65 | Teste guardado: voz (js/voz.js). Uso: node testes/t_voz.js |

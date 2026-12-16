@@ -74,6 +74,12 @@ const { INDEX, novaPagina } = require('./_navegador');
   ok(parou === 1, 'a voz para ao trocar de app ou apagar a tela');
 
   ok(erros.length === 0, 'sem erros na página: ' + erros.join(' | '));
+  // 5) Voltar do aparelho numa tela sem botão de voltar (nem caixa aberta): vai para o Início
+  await p.evaluate(() => LB.app.irPara('premios'));
+  await espera(300);
+  await p.evaluate(() => document.querySelectorAll('.btn-voltar').forEach(x => x.remove()));
+  await p.goBack(); await espera(400);
+  ok(await tela() === 'home', 'tela sem botão de voltar: voltar do aparelho vai ao Início (' + await tela() + ')');
   await b.close();
   console.log(falhas ? `t_rolagem: ${falhas} falha(s)` : 't_rolagem: tudo certo');
   process.exit(falhas ? 1 : 0);

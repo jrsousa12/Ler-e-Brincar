@@ -48,5 +48,18 @@ ok(voz.vozEscolhida() === 'Google português do Brasil', 'nome que não existe v
 voz.usar('');
 ok(voz.vozEscolhida() === 'Google português do Brasil', 'vazio = automática');
 
+// Frase acesa: aoFrase(i) quando a frase começa e aoFrase(-1) no fim; fala antiga cortada não acende mais
+{
+  const marcas = [];
+  voz.falar('Primeira frase. Segunda frase.', i => marcas.push(i));
+  const minhas = [...faladas];
+  minhas.forEach(u => u.onstart && u.onstart());
+  minhas[minhas.length - 1].onend();
+  ok(marcas.join() === '0,1,-1', 'frases acendem na ordem e apagam no fim: ' + marcas.join());
+  voz.falar('Outra fala.', () => marcas.push('nova'));
+  minhas[0].onstart();   // evento atrasado da fala anterior
+  ok(!marcas.includes(0, 3), 'fala antiga não acende frase depois de cortada');
+}
+
 console.log(falhas ? `t_voz: ${falhas} falha(s)` : 't_voz: OK');
 process.exit(falhas ? 1 : 0);

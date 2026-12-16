@@ -28,6 +28,16 @@ const q = (enunciado, opcoes, correta = 0) => ({ tipo: 'multipla', enunciado, op
   ok(/0 ganham figura/.test(r.saida), 'toda pergunta de escrita certa com figura na ficha já tem figura');
   ok(!/Faltam na ficha/.test(r.saida), 'nenhuma palavra faltando na ficha');
   ok(c.validar().cod === 0, 'validador aprova');
+  // --gravar devolve a figura a um item que a perdeu; sem o lp.js: ERRO
+  const item = (...a) => require('child_process').execFileSync('node', [path.join(__dirname, '../build/item.js'), ...a], { env: { ...process.env, CONTEUDO_RAIZ: c.pasta }, encoding: 'utf8' });
+  const alvo = (item('--busca', 'jeito certo de escrever').match(/lp-\d+/g) || []).find(id => /figura/.test(item(id, '-c', 'figura')));
+  ok(alvo, 'acha item com figura na cópia');
+  item(alvo, '-x', 'figura');
+  const g = c.rodar(['--gravar']);
+  ok(g.cod === 0 && /1 ganham figura/.test(g.saida) && /Gravado: figura em 1/.test(g.saida) && c.ler('lp.js') === antes, '--gravar devolve a figura: ' + g.saida.split('\n').pop());
+  require('fs').rmSync(path.join(c.pasta, 'lp.js'));
+  const e = c.rodar([]);
+  ok(e.cod === 1 && /ERRO/.test(e.saida), 'sem o lp.js: ERRO');
   c.apagar();
 
   // 3. Tela: a atividade mostra a figura

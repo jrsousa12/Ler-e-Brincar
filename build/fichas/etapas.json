@@ -80,9 +80,20 @@
     "t_figuras": "testes/t_figuras.js",
     "t_importar_zip": "testes/t_importar_zip.js",
     "t_cobertura": "testes/t_cobertura.js",
+    "t_ajustes": "testes/t_ajustes.js",
+    "t_desenhos": "testes/t_desenhos.js",
+    "t_historias": "testes/t_historias.js",
+    "t_carregar": "testes/t_carregar.js",
+    "t_arquivo_unico": "testes/t_arquivo_unico.js",
+    "t_apagar_item": "testes/t_apagar_item.js",
+    "t_capturas": "testes/t_capturas.js",
+    "t_vetorizar": "testes/t_vetorizar.js",
     "cobertura": "build/cobertura.js --conferir"
   },
   "navegador": [
+    "t_ajustes",
+    "t_desenhos",
+    "t_historias",
     "cobertura",
     "t_avisoerro",
     "t_offline",
@@ -119,7 +130,11 @@
     "t_album",
     "t_sequencia",
     "t_resumosemana",
-    "t_figuras_lp"
+    "t_figuras_lp",
+    "t_carregar",
+    "t_arquivo_unico",
+    "t_capturas",
+    "t_vetorizar"
   ],
   "limite_linhas": 300,
   "mapa": {
@@ -201,14 +216,16 @@
       "t_estilos",
       "t_nova_brincadeira",
       "t_offline",
-      "varredura"
+      "varredura",
+      "t_arquivo_unico"
     ],
     "sw.js": [
       "sintaxe",
       "t_estilos",
       "t_nova_brincadeira",
       "t_offline",
-      "varredura"
+      "varredura",
+      "t_carregar"
     ],
     "manifest": [
       "t_offline",
@@ -306,7 +323,8 @@
     "js/banco.js": [
       "t_banco",
       "t_app",
-      "t_ondeparou"
+      "t_ondeparou",
+      "t_carregar"
     ],
     "js/backup.js": [
       "t_backup",
@@ -317,7 +335,8 @@
     ],
     "js/telas/backup.js": [
       "t_backup",
-      "t_app"
+      "t_app",
+      "t_ajustes"
     ],
     "build/colorir.js": [
       "t_colorir"
@@ -336,11 +355,13 @@
     ],
     "build/biblioteca.js": [
       "pecas",
-      "t_colorir"
+      "t_colorir",
+      "t_vetorizar"
     ],
     "build/aprender.js": [
       "pecas",
-      "t_colorir"
+      "t_colorir",
+      "t_vetorizar"
     ],
     "build/pedidos/colorir-gemini-": [
       "pecas",
@@ -436,7 +457,8 @@
       "t_cuidar",
       "t_album",
       "t_sequencia",
-      "t_figuras_lp"
+      "t_figuras_lp",
+      "t_carregar"
     ],
     "testes/t_celebracoes.js": [
       "t_celebracoes"
@@ -706,19 +728,23 @@
       "t_pacote",
       "t_rolagem",
       "t_silabas",
-      "t_trem"
+      "t_trem",
+      "t_carregar"
     ],
     "build/vetorizar.js": [
-      "t_colorir"
+      "t_colorir",
+      "t_vetorizar"
     ],
     "build/vetorizar-tracar.js": [
-      "t_colorir"
+      "t_colorir",
+      "t_vetorizar"
     ],
     "testes/t_estilos.js": [
       "t_estilos"
     ],
     "build/capturas-telas.js": [
-      "t_estilos"
+      "t_estilos",
+      "t_capturas"
     ],
     "js/moldes/materias.js": [
       "t_materias",
@@ -796,7 +822,8 @@
       "t_regua"
     ],
     "js/reguadesenho.js": [
-      "t_regua"
+      "t_regua",
+      "t_desenhos"
     ],
     "js/telas/regua.js": [
       "t_regua"
@@ -832,7 +859,8 @@
       "t_grafico"
     ],
     "js/graficodesenho.js": [
-      "t_grafico"
+      "t_grafico",
+      "t_desenhos"
     ],
     "js/telas/grafico.js": [
       "t_grafico"
@@ -1109,7 +1137,8 @@
       "t_resumosemana"
     ],
     "js/telas/responsavel.js": [
-      "t_resumosemana"
+      "t_resumosemana",
+      "t_ajustes"
     ],
     "js/moldes/responsavel.js": [
       "t_resumosemana"
@@ -1118,7 +1147,8 @@
       "t_resumosemana"
     ],
     "js/tentativas.js": [
-      "t_resumosemana"
+      "t_resumosemana",
+      "t_carregar"
     ],
     "build/reformular.js": [
       "t_reformular"
@@ -1205,13 +1235,16 @@
       "t_figuras"
     ],
     "js/svg-defs.js": [
-      "t_figuras"
+      "t_figuras",
+      "t_desenhos"
     ],
     "js/icones.js": [
-      "t_figuras"
+      "t_figuras",
+      "t_desenhos"
     ],
     "js/figuras-moldes.js": [
-      "t_figuras"
+      "t_figuras",
+      "t_desenhos"
     ],
     "js/figuras-natureza.js": [
       "t_figuras"
@@ -1232,7 +1265,8 @@
       "t_figuras"
     ],
     "js/impressao.js": [
-      "t_figuras"
+      "t_figuras",
+      "t_ajustes"
     ],
     "testes/t_figuras.js": [
       "t_figuras"
@@ -1243,11 +1277,68 @@
     "testes/t_importar_zip.js": [
       "t_importar_zip"
     ],
+    "js/telas/ajustes.js": [
+      "t_ajustes"
+    ],
+    "js/telas/aparelho.js": [
+      "t_ajustes"
+    ],
+    "testes/t_ajustes.js": [
+      "t_ajustes"
+    ],
+    "js/telas/colorir.js": [
+      "t_desenhos"
+    ],
+    "testes/t_desenhos.js": [
+      "t_desenhos"
+    ],
+    "js/telas/historias.js": [
+      "t_historias"
+    ],
+    "testes/t_historias.js": [
+      "t_historias"
+    ],
     "build/cobertura": [
       "t_cobertura"
     ],
     "testes/t_cobertura.js": [
       "t_cobertura"
+    ],
+    "js/registrar-sw.js": [
+      "t_carregar"
+    ],
+    "testes/t_carregar.js": [
+      "t_carregar"
+    ],
+    "build/arquivo-unico.js": [
+      "t_arquivo_unico"
+    ],
+    "build/icones.js": [
+      "t_arquivo_unico"
+    ],
+    "testes/t_arquivo_unico.js": [
+      "t_arquivo_unico"
+    ],
+    "build/apagar-item.js": [
+      "t_apagar_item"
+    ],
+    "testes/t_apagar_item.js": [
+      "t_apagar_item"
+    ],
+    "build/capturas.js": [
+      "t_capturas"
+    ],
+    "build/antes-depois.js": [
+      "t_capturas"
+    ],
+    "build/antes-depois-pagina.js": [
+      "t_capturas"
+    ],
+    "testes/t_capturas.js": [
+      "t_capturas"
+    ],
+    "testes/t_vetorizar.js": [
+      "t_vetorizar"
     ]
   }
 }

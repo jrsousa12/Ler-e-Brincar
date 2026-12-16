@@ -66,6 +66,15 @@ const { novaPagina, abrirApp } = require('./_navegador');
   ok(await p.evaluate(() => LB.app.selosVistos.includes('figurinha:EF12LP07')), 'atualização: figurinha antiga fica colada');
 
   ok(!erros.length, 'sem erros na página: ' + erros.join(' | '));
+  // Tocar na figurinha: fala o que falta (nível) ou que já ganhou
+  const falas = await p.evaluate(() => {
+    const ditas = []; const f = LB.voz.falar; LB.voz.falar = t => ditas.push(t);
+    LB.app.album.tocar({ nome: 'Somar', colada: true });
+    LB.app.album.tocar({ nome: 'Somar', nivel: 1, maior: 3 });
+    LB.app.album.tocar({ nome: 'Somar', nivel: 3, maior: 3 });
+    LB.voz.falar = f; return ditas;
+  });
+  ok(/Figurinha ganha/.test(falas[0]) && /nível 1.*nível 3/.test(falas[1]) && /último nível/.test(falas[2]), 'tocar na figurinha explica o que falta: ' + falas.join(' | '));
   await b.close();
   console.log(falhas ? `t_album: ${falhas} falha(s)` : 't_album: OK');
   process.exit(falhas ? 1 : 0);

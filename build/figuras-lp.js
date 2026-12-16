@@ -48,8 +48,8 @@ function principal(args) {
   return 0;
 }
 
+module.exports = { principal };
 if (require.main === module) {
   try { process.exit(principal(process.argv.slice(2))); }
   catch (e) { console.log('ERRO: ' + e.message); process.exit(1); }
 }
-module.exports = { principal };

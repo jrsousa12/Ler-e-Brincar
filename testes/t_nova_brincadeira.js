@@ -18,7 +18,11 @@ const rodar = (...args) => {
   const r = spawnSync('node', args, { cwd: copia, encoding: 'utf8' });
   return { cod: r.status, saida: (r.stdout || '') + (r.stderr || '') };
 };
-const motor = (...a) => rodar('build/nova-brincadeira.js', ...a);
+// o motor original trabalhando na cópia (PROJETO_RAIZ): o projeto real não muda e a medição de cobertura enxerga o motor
+const motor = (...a) => {
+  const r = spawnSync('node', [path.join(raiz, 'build/nova-brincadeira.js'), ...a], { cwd: copia, encoding: 'utf8', env: { ...process.env, PROJETO_RAIZ: copia } });
+  return { cod: r.status, saida: (r.stdout || '') + (r.stderr || '') };
+};
 const versao = () => Number(ler('sw.js').match(/lb-v(\d+)/)[1]);
 
 try {

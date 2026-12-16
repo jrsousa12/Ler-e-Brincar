@@ -104,5 +104,5 @@ function principal(argv) {
   return 1;
 }
 
-if (require.main === module) process.exit(principal(process.argv.slice(2)));
 module.exports = { ler, escrever, principal };
+if (require.main === module) process.exit(principal(process.argv.slice(2)));

@@ -15,6 +15,48 @@ const r = cobertas(100, [{ ranges: [{ startOffset: 0, endOffset: 100, count: 1 }
 ok(JSON.stringify(r) === '[[0,40],[60,100]]', 'trecho de função sem chamada fica de fora: ' + JSON.stringify(r));
 ok(JSON.stringify(unir([[[0, 10]], [[5, 20], [30, 40]]])) === '[[0,20],[30,40]]', 'união de execuções');
 
+// 1b. Gancho do navegador: recarregar a página traz o mesmo arquivo duas vezes; as duas contam
+const { juntar } = require('../build/cobertura-gancho.js');
+const url = 'file://' + path.join(__dirname, '..', 'js/x.js');
+const fn = (a, b) => [{ ranges: [{ startOffset: 0, endOffset: 30, count: 1 }, { startOffset: a, endOffset: b, count: 0 }] }];
+const j = juntar([{ url, source: 'x'.repeat(30), functions: fn(10, 20) }, { url, source: 'x'.repeat(30), functions: fn(0, 10) },
+  { url: 'https://fora/a.js', source: 'x', functions: [] }]);
+ok(JSON.stringify(j) === '{"js/x.js":[[0,30]]}', 'recarregar: junta as duas medições do mesmo arquivo · ' + JSON.stringify(j));
+
+// 1b2. Função de um motor rodada na página (script sem nome): credita no arquivo do motor
+{
+  const fonte = require('fs').readFileSync(path.join(__dirname, '..', 'build/antes-depois-pagina.js'), 'utf8');
+  const m = fonte.match(/function \w+\([^)]*\) \{[\s\S]*?\n\}/);   // primeira função do arquivo
+  const src = '(' + m[0] + ')';
+  const k = juntar([{ url: '', source: src, functions: [{ functionName: '', ranges: [{ startOffset: 0, endOffset: src.length, count: 1 }] },
+    { functionName: m[0].match(/function (\w+)/)[1], ranges: [{ startOffset: 1, endOffset: src.length - 1, count: 1 }] }] }]);
+  const r = k['build/antes-depois-pagina.js'];
+  ok(r && r[0][0] === m.index && r[0][1] === m.index + m[0].length, 'função de motor rodada na página: credita no arquivo · ' + JSON.stringify(r));
+}
+
+// 1b2b. Função que começa no 1º caractere do script (page.evaluate(() => ...)) também conta
+{
+  const fonte = require('fs').readFileSync(path.join(__dirname, '..', 'build/antes-depois-pagina.js'), 'utf8');
+  const m = fonte.match(/function \w+\([^)]*\) \{[\s\S]*?\n\}/);
+  const k = juntar([{ url: '', source: m[0], functions: [{ functionName: '', ranges: [{ startOffset: 0, endOffset: m[0].length, count: 1 }] },
+    { functionName: '', ranges: [{ startOffset: 0, endOffset: m[0].length, count: 1 }] }] }]);
+  const r = k['build/antes-depois-pagina.js'];
+  ok(r && r[0][0] === m.index, 'função no início do script: credita no arquivo · ' + JSON.stringify(r));
+}
+
+// 1b3. Servidor local dos testes (servir) conta como o arquivo; script grande sem endereço (do Playwright) é ignorado
+{
+  const loc = juntar([{ url: 'http://127.0.0.1:4321/js/y.js?v=1', source: 'x'.repeat(30), functions: fn(10, 20) },
+    { url: '', source: 'y'.repeat(30000), functions: [{ functionName: 'f', ranges: [{ startOffset: 5, endOffset: 900, count: 1 }] }] }]);
+  ok(JSON.stringify(loc) === '{"js/y.js":[[0,10],[20,30]]}', 'servidor local e script grande · ' + JSON.stringify(loc));
+}
+
+// 1c. Endereços do V8: file://, caminho absoluto e nome dado ao vm valem; o resto (evalmachine, node:) não
+const { relativo } = require('../build/cobertura.js');
+const R = path.join(__dirname, '..');
+ok(relativo('file://' + R + '/js/a.js') === 'js/a.js' && relativo(R + '/js/b.js') === 'js/b.js' && relativo('js/c.js') === 'js/c.js'
+  && relativo('evalmachine.<anonymous>') === null && relativo('node:fs') === null, 'endereços do V8 viram caminhos do projeto');
+
 // 2. Só conta linha de código (não comentário, não chave solta)
 const cod = linhasDeCodigo("'use strict';\n// nota\n/* a\n b */\nconst a = 1;\nif (a) {\n  f();\n}\n\n");
 ok(cod.map(l => l.n).join() === '5,6,7', 'linhas de código: ' + cod.map(l => l.n));
@@ -45,12 +87,21 @@ ok(/Base gravada/.test(s.stdout), 'fixar grava a base');
 s = cob('--conferir');
 ok(s.status === 0 && /100%/.test(s.stdout), 'tudo coberto: passa · ' + s.stdout.trim());
 
+// Telas do motor: resumo por pasta, linhas de um arquivo e o relatório em docs/
+s = cob();
+ok(/\| js \| 1 \| 4 \| 0 \| 100% \|/.test(s.stdout) && /Mais linhas sem teste:/.test(s.stdout), 'resumo por pasta · ' + s.stdout.split('\n')[2]);
+ok(/js\/a.js: 0 de 4 linhas sem teste\n\(nenhuma\)/.test(cob('--arquivo', 'js/a.js').stdout), '--arquivo mostra as linhas sem teste');
+ok(/não medido/.test(cob('--arquivo', 'conteudo/x.js').stdout), '--arquivo fora de js/ e build/: avisa');
+cob('--relatorio');
+ok(/# Cobertura dos testes[\s\S]*\| \*\*Total\*\* \| 1 \| 4 \| 0 \| \*\*100%\*\* \|/.test(fs.readFileSync(path.join(raiz, 'docs/COBERTURA.md'), 'utf8')), 'relatório em docs/COBERTURA.md');
+
 // código novo sem teste num arquivo que já estava na base
 w('js/a.js', fonte + 'const e = 5;\nconst f = 6;\n');
 ok(cob('--conferir').status === 0, 'até 2 linhas soltas passam (ruído de tempo)');
 w('js/a.js', fonte + 'const e = 5;\nconst f = 6;\nconst g = 7;\n');
 s = cob('--conferir');
 ok(s.status === 1 && /\+3 linha\(s\) sem teste/.test(s.stdout) && /Crie ou amplie um teste/.test(s.stdout), 'linhas novas sem teste: falha e manda criar teste · ' + s.stdout);
+ok(/js\/a.js: 3 de 7 linhas sem teste \(57%\)/.test(cob().stdout), 'resumo lista o arquivo com linhas sem teste');
 
 // arquivo novo sem teste
 w('js/a.js', fonte); w('js/nova.js', 'const x = 1;\nconst y = 2;\n');

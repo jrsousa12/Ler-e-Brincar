@@ -1,7 +1,8 @@
 # Testes guardados (`testes/`)
 
 - Um arquivo por assunto (`t_<assunto>.js`); antes de criar, ampliar o que já existe. Teste novo entra nas etapas e no mapa de `build/fichas/etapas.json`.
-- Ajudantes comuns: `_navegador.js` (abrir o app no navegador: `novaPagina`, `abrirApp`) e `_gerador.js` (cópia do conteúdo para os geradores).
+- Ajudantes comuns: `_navegador.js` (abrir o app no navegador: `novaPagina`, `abrirApp`; `servir(trocar)` = servidor local que pode trocar ou tirar arquivos, para testar sem Vue/Dexie, service worker e versão nova) e `_gerador.js` (cópia do conteúdo para os geradores).
+- Motor que grava fora de `conteudo/` aceita pasta de teste pelo ambiente: `PREVIAS_PASTA`, `PROJETO_RAIZ`, `ICONES_PASTA`, `ETAPAS_FICHA`, `CAPTURAS_TAMANHOS`/`CAPTURAS_TELAS`, `VETORIZAR_SAIDA`/`VETORIZAR_IMAGENS`, `TUDO_COBERTURA_PASTA`. Teste nunca grava no projeto.
 - Rodar todos: `node build/tudo.js` (`--rapido` sem navegador).
 
 ## Lista
@@ -39,6 +40,14 @@
 - `node testes/t_sequencia.js` (Sequência de dias no Início: últimos 7 dias até hoje, recorde que nunca se perde, frases sem castigo; regras em `js/sequencia.js`)
 - `node testes/t_importar_zip.js` (motor importar-zip: escolhe o zip de maior VERSAO, copia novos e mudados, protege arquivo igual a versão antiga do git, nunca apaga, prévia não muda nada; app de mentira com git)
 - `node testes/t_resumosemana.js` (Resumo da semana do responsável: últimos 7 dias, só a 1ª tentativa, acertou mais ≥70% e trava <60% com 3 perguntas ou mais, brincadeiras, missões, texto para copiar; contas em `js/resumosemana.js`)
+- `node testes/t_ajustes.js` (tela dos Ajustes: portão, voz, cópia de segurança baixar/abrir, zerar, imprimir, instalar, versão nova, tela cheia, cor automática)
+- `node testes/t_desenhos.js` (moldes de figuras, ícones, régua, gráfico e Colorir: salvar PNG e concluir)
+- `node testes/t_historias.js` (tela das Histórias: ouvir com voz de mentira, responder tudo, concluir e registros)
+- `node testes/t_carregar.js` (carregamento pelo servidor local: sem Vue avisa, sem Dexie usa localStorage, service worker e versão nova)
+- `node testes/t_arquivo_unico.js` (arquivo único abre no navegador; ícones em pasta temporária)
+- `node testes/t_apagar_item.js` (apagar item numa cópia)
+- `node testes/t_capturas.js` (capturas e antes/depois em pasta temporária: antes, depois igual, mudanças de estilo e foto; ~2 min)
+- `node testes/t_vetorizar.js` (imagem → desenho de colorir, aprender peças e foto da biblioteca, tudo em pasta temporária)
 
 ## Estratégia de testes: camadas, ordem e alcance (16/12)
 Ordem em que `node build/tudo.js` roda (do mais barato ao mais caro; falha cedo = aponta a camada que quebrou). Etapas e mapa: `build/fichas/etapas.json`.
@@ -50,12 +59,10 @@ Ordem em que `node build/tudo.js` roda (do mais barato ao mais caro; falha cedo 
 6. **PWA e CSS**: `t_offline` (lista do `sw.js`, instalável, funciona sem internet), `t_estilos` (organização do CSS).
 7. **Cobertura (trava final, só na rodada completa)**: `cobertura` — mede o que os testes realmente executam e falha se surgir código sem teste.
 
-### Alcance hoje (medido: `docs/COBERTURA.md`, gerado)
-- **91% das linhas de código** executadas por algum teste: app `js/` ~97% (`js/moldes` 100%, `js/telas` ~89%), motores `build/` ~83%.
-- **Buracos conhecidos no app**: `js/telas/colorir.js`, `reguadesenho.js`, `telas/ajustes.js`, `aparelho.js`, `ondeparou.js`, `telas/backup.js`, `telas/historias.js`, `registrar-sw.js`.
-- **Motores sem nenhum teste** (0%): `antes-depois*`, `capturas`, `vetorizar`, `arquivo-unico`, `icones`, `apagar-item`; `nova-brincadeira` só roda em cópia (não aparece na medição).
-- **Fora do alcance da medição**: `sw.js` (service worker real), CSS/visual (só `antes-depois` manual), `conteudo/` e `vendor/`.
-- Por onde começar a fechar buracos: 1º telas do app (Ajustes, Backup, Histórias, Colorir), 2º `ondeparou`/`registrar-sw`, 3º motores.
+### Alcance hoje (medido 16/12: `docs/COBERTURA.md`, gerado)
+- **100% das linhas de código** de `js/` e `build/` executadas por algum teste (9762 linhas; 88 etapas).
+- **Fora do alcance da medição**: `sw.js` (o service worker real roda à parte; `t_carregar` e `t_offline` testam o efeito), CSS/visual (`t_capturas` testa o motor antes/depois; olhar as fotos continua manual), `conteudo/` (dados: validador) e `vendor/`.
+- Linha coberta = rodou ao menos uma vez; não garante que todo caso foi conferido. Ao achar erro sem teste que o pegasse, ampliar o teste do assunto.
 
 ### Trava de cobertura (regra de ouro antes de publicar)
 - `node build/tudo.js` completo liga `NODE_V8_COVERAGE` + `build/cobertura-gancho.js` (navegador) e a etapa `cobertura` compara com a base `build/fichas/cobertura.json`.

@@ -25,8 +25,8 @@ function listar(pasta) {
     return e.name.endsWith('.js') ? [rel] : [];
   });
 }
-// O que se mede: o app (js/) e os motores (build/, menos as peças só de apoio ao teste e dados)
-const medidos = () => [...listar('js'), ...listar('build').filter(f => !f.startsWith('build/pecas') && !f.startsWith('build/fichas') && !f.startsWith('build/modelos'))].sort();
+// O que se mede: o app (js/) e os motores (build/, menos dados e moldes: pecas, fichas, modelos, pedidos, revisao, roteiros)
+const medidos = () => [...listar('js'), ...listar('build').filter(f => !/^build\/(pecas|fichas|modelos|pedidos|revisao|roteiros)\//.test(f))].sort();
 
 // Linha de código = tem texto que não é só comentário nem só fecha chaves
 function linhasDeCodigo(texto) {
@@ -42,6 +42,13 @@ function linhasDeCodigo(texto) {
   return saida;
 }
 
+// Endereço do V8 -> caminho no projeto: file://..., caminho absoluto ou o nome dado no vm (filename: 'js/x.js')
+function relativo(url) {
+  if (url.startsWith('file://')) return path.relative(RAIZ, decodeURIComponent(url.slice(7)));
+  if (path.isAbsolute(url)) return path.relative(RAIZ, url);
+  return /^(js|build)\//.test(url) ? url : null;
+}
+
 // Lê todos os dados gravados: { arquivo: união dos trechos que rodaram }
 function lerDados() {
   const por = {}; const vistos = { nav: 0, node: 0 };
@@ -55,10 +62,9 @@ function lerDados() {
   for (const f of fs.existsSync(v8) ? fs.readdirSync(v8) : []) {
     vistos.node++;
     for (const s of JSON.parse(fs.readFileSync(path.join(v8, f), 'utf8')).result || []) {
-      if (!s.url.startsWith('file://')) continue;
-      const rel = path.relative(RAIZ, decodeURIComponent(s.url.slice(7)));
-      const abs = path.join(RAIZ, rel);
-      if (rel.startsWith('..') || !fs.existsSync(abs)) continue;
+      const rel = relativo(s.url);
+      const abs = rel && path.join(RAIZ, rel);
+      if (!rel || rel.startsWith('..') || !fs.existsSync(abs)) continue;
       add(rel, cobertas(fs.readFileSync(abs, 'utf8').length, s.functions));
     }
   }
@@ -79,6 +85,6 @@ function medir() {
 
 const pct = a => (a.linhas ? Math.round(100 * (a.linhas - a.sem) / a.linhas) : 100);
 const lerBase = () => (fs.existsSync(BASE) ? JSON.parse(fs.readFileSync(BASE, 'utf8')) : { novo_max_pct_sem: 10, tolerancia_linhas: 2, arquivos: {} });
-module.exports = { medir, medidos, linhasDeCodigo, pct, lerBase, BASE, ETAPAS, RAIZ };
+module.exports = { relativo, medir, medidos, linhasDeCodigo, pct, lerBase, BASE, ETAPAS, RAIZ };
 
 if (require.main === module) require('./cobertura-cli.js').principal(process.argv.slice(2), module.exports);

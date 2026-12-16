@@ -41,4 +41,33 @@ assert.deepStrictEqual(r.etapas, nomes.filter((n) => r.etapas.includes(n)));
 assert.deepStrictEqual(INTERNAS.sintaxe(), []);
 assert.deepStrictEqual(INTERNAS.tamanho(), []);
 
+// 5. O comando de verdade, com uma ficha pequena (ETAPAS_FICHA) e a medição numa pasta temporária
+{
+  const os = require('os');
+  const { spawnSync } = require('child_process');
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 't_tudo-'));
+  const ficha = path.join(tmp, 'etapas.json');
+  fs.writeFileSync(ficha, JSON.stringify({ limite_linhas: 300, navegador: ['falha'], mapa: { 'README.md': ['passa'] },
+    etapas: { tamanho: 'interno', passa: 'build/cobertura.js --arquivo js/nao-existe.js', falha: 'build/apagar-item.js', cobertura: 'build/cobertura.js --arquivo js/nao-existe.js' } }));
+  const tudo = (...a) => spawnSync(process.execPath, [path.join(RAIZ, 'build/tudo.js'), ...a], { cwd: RAIZ, encoding: 'utf8',
+    env: { ...process.env, ETAPAS_FICHA: ficha, COBERTURA_DIR: process.env.COBERTURA_DIR || path.join(tmp, 'cob') } });
+  let x = tudo('--lista');
+  assert.ok(x.status === 0 && /Etapas: tamanho, passa, falha, cobertura/.test(x.stdout), 'lista: ' + x.stdout);
+  x = tudo('--rapido', '--lista');
+  assert.ok(/Etapas: tamanho, passa\n/.test(x.stdout), 'rápido: sem as do navegador nem a cobertura · ' + x.stdout);
+  x = tudo('--mudados', '--lista');
+  assert.ok(x.status === 0 && /Nenhum arquivo alterado|Etapas:/.test(x.stdout), 'mudados: ' + x.stdout);
+  // rodada completa fora de outra rodada medida: prepara a pasta da medição (aqui, a temporária)
+  const cob = path.join(tmp, 'cob-nova');
+  x = spawnSync(process.execPath, [path.join(RAIZ, 'build/tudo.js')], { cwd: RAIZ, encoding: 'utf8',
+    env: { ...process.env, ETAPAS_FICHA: ficha, COBERTURA_DIR: '', TUDO_COBERTURA_PASTA: cob } });
+  assert.ok(x.status === 1 && fs.existsSync(cob), 'rodada completa prepara a pasta da medição · ' + x.stdout);
+  x = tudo();
+  assert.ok(x.status === 1 && /✓ passa/.test(x.stdout) && /✗ falha/.test(x.stdout) && /FALHOU: falha/.test(x.stdout), 'rodada com falha: ' + x.stdout);
+  assert.ok(/Uso: node build\/apagar-item/.test(x.stdout), 'mostra o detalhe da etapa que falhou');
+  x = tudo('--rapido');
+  assert.ok(x.status === 0 && /TUDO OK \(2 etapas\)/.test(x.stdout), 'rápido sem falhas: ' + x.stdout);
+  fs.rmSync(tmp, { recursive: true, force: true });
+}
+
 console.log('t_tudo: OK');

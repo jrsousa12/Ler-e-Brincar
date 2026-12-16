@@ -33,6 +33,20 @@ const { novaPagina, abrirApp } = require('./_navegador');
   await p.click('.bloco-menu.ler');
   await p.click('.bloco-brincadeira:has-text("Monte a frase")');
   ok(await p.locator('.brincadeira-frase').count() === 1, 'abre a brincadeira');
+  // Tirar uma palavra da frase: volta para as peças (só enquanto não acertou)
+  const tirou = await p.evaluate(() => {
+    const pecas = LB.app.pecasFrase, casas = LB.app.casasFrase;
+    if (!pecas.length) return 'sem rodada';
+    const peca = pecas[0];
+    LB.app.porPalavraFrase(peca);
+    const i = LB.app.casasFrase.findIndex(c => c && c.id === peca.id);
+    if (i < 0) return 'não entrou';
+    const antes = LB.app.pecasFrase.length;
+    LB.app.tirarPalavraFrase(i);
+    LB.app.tirarPalavraFrase(i);   // casa já vazia: nada
+    return LB.app.casasFrase[i] === null && LB.app.pecasFrase.length === antes + 1 ? 'ok' : 'não voltou';
+  });
+  ok(tirou === 'ok', 'tirar a palavra devolve às peças: ' + tirou);
   const estrelas = () => p.evaluate(() => LB.app.estrelas);
   const e0 = await estrelas();
   const pecas = () => p.locator('.pecas-frase button');

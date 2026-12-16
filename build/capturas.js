@@ -9,7 +9,7 @@ const fs = require('fs');
 const path = require('path');
 const { chromium } = require('playwright');
 const raiz = path.join(__dirname, '..');
-const saida = path.join(raiz, 'build', 'previas', 'capturas');
+const saida = path.join(process.env.PREVIAS_PASTA || path.join(raiz, 'build', 'previas'), 'capturas');   // PREVIAS_PASTA: teste
 
 // Telas e tamanhos: lista única em build/capturas-telas.js
 const { TAMANHOS, TELAS } = require('./capturas-telas');

@@ -208,6 +208,17 @@ const pasta = process.env.CAPTURAS || '';   // se definido, salva capturas de te
   ok(await p.evaluate(() => document.querySelector('.svg-colorir').style.width === '100%'), 'Colorir: zoom − volta a 100%');
 
   ok(erros.length === 0, 'erros no navegador: ' + erros.join(' | '));
+  // Missão completa: os passos todos feitos dão 3 estrelas uma vez só e contam o dia
+  const premio = await p.evaluate(() => {
+    const m = LB.app.missao; if (!m) return 'sem missão';
+    const e0 = LB.app.estrelas;
+    const terminar = i => { LB.app.passoAtivo = i; LB.app.terminarItem('home'); };   // como terminar cada passo da trilha
+    m.feitos.forEach((_, i) => terminar(i));
+    const e1 = LB.app.estrelas;
+    terminar(0);
+    return (e1 - e0 === 3 && LB.app.estrelas === e1 && LB.app.missao.premiada && LB.app.diasMissao.includes(m.data)) ? 'ok' : [e0, e1, LB.app.estrelas].join();
+  });
+  ok(premio === 'ok', 'missão completa: +3 estrelas uma vez e dia contado · ' + premio);
   await b.close();
   console.log(falhas ? `t_app: ${falhas} falha(s)` : 't_app: OK');
   process.exit(falhas ? 1 : 0);

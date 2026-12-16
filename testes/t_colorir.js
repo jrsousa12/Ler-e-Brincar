@@ -21,6 +21,12 @@ ok(conferir(bom.replace('</svg>', '<text>oi</text></svg>')).erros.length > 0, 't
 ok(conferir(bom.replace('0 0 300 300', '0 0 100 100')).erros.length > 0, 'viewBox errado é erro');
 ok(conferir('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"><circle r="9" fill="white" stroke="black"/></svg>').avisos.length === 2,
   'poucas partes e canto duro são avisos');
+// Kit: curva suave (com quina), mancha e copa de folhas dão caminhos fechados
+const sv = k.suave([[0, 0], [50, 0, 1], [50, 50], [0, 50]]);
+ok(/^M0 0 C/.test(sv) && sv.endsWith(' Z') && sv.includes(' 50 0 '), 'suave fecha a curva e respeita a quina');
+ok(/^M[\d.-]+ [\d.-]+ C/.test(k.mancha(100, 100, 20)), 'mancha vira curva');
+const cp = k.copa(150, 100, 60, 40, 7, 10, 3, 0.1);
+ok(cp.includes('data-peca="copa"') && (cp.match(/A[\d.]+ /g) || []).length === 7, 'copa com 7 ondas');
 const esp = k.espelhar(k.f('circle', 'cx="200" cy="100" r="9"'));
 ok(esp.includes('scale(-1,1)') && esp.split('<circle').length === 3, 'espelhar desenha os dois lados');
 

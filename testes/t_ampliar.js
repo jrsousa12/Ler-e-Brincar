@@ -137,6 +137,16 @@ const itemLp = { enunciado: 'Qual palavra está certa?', opcoes: ['casa', 'caza'
 ok(/ \| nivel=3( |$)/.test(IL.linhaDe(itemLp, { molde: 'escolha', nivel: '1' })), 'importar-lp: o nivel do item vence o --nivel');
 ok(/ \| nivel=1( |$)/.test(IL.linhaDe({ ...itemLp, nivel: undefined }, { molde: 'escolha', nivel: '1' })), 'importar-lp: sem nivel no item, usa o --nivel');
 
+// Registro mexido no teste: rodadas fechadas; onda difícil pede pelo nível que o tema já tem; tudo completo não abre rodada
+const mexer = f => { const g = JSON.parse(fs.readFileSync(env.AMPLIAR_REGISTRO, 'utf8')); f(g); fs.writeFileSync(env.AMPLIAR_REGISTRO, JSON.stringify(g)); };
+const fechar = g => g.rodadas.forEach(x => x.temas.forEach(b => { if (x.gravados[b] == null) x.gravados[b] = 0; }));
+mexer(g => { fechar(g); g.dificil = true; });
+r = rodar(['pedir', '--temas', 'EF35LP04']);
+ok(r.cod === 0 && /EF35LP04/.test(r.saida), 'onda difícil: pedido aberto · ' + r.saida.split('\n')[0]);
+mexer(g => { fechar(g); g.alvo = 1; });
+r = rodar(['pedir']);
+ok(r.cod === 0 && /Todos os temas já estão completos/.test(r.saida), 'tudo completo: não abre rodada');
+
 c.apagar();
 console.log(falhas ? falhas + ' falha(s) em t_ampliar' : 'OK t_ampliar: painel, pedir, gravar, versão e registro');
 process.exit(falhas ? 1 : 0);

@@ -56,6 +56,13 @@ ok(fs.readFileSync(sw, 'utf8').includes('lb-v8'), 'sobe a VERSAO');
 ok(c.ler('historias.js').includes('Ele usava seu chapéu vermelho.'), 'texto novo gravado');
 ok(c.validar().cod === 0, 'validador aceita o formato novo');
 ok(/reformuladas: \d+ de/.test(rodar([])), 'painel conta as reformuladas');
+// Resposta corrigida (só a boa): a folha de conferência some
+const respTxt = path.join(ped, 'lote-01-resposta.txt');   // o .txt já tirado do zip
+fs.writeFileSync(respTxt, fs.readFileSync(respTxt, 'utf8').split('= historia-02')[0]);
+// a historia-02 foi corrigida à mão (já em parágrafos): sai da conferência
+require('child_process').execFileSync('node', [path.join(__dirname, '../build/item.js'), 'historia-02', 'texto:=' + JSON.stringify(['Um. Dois.', 'Tres. Quatro.', 'Cinco. Seis.'])], { env: { ...process.env, CONTEUDO_RAIZ: c.pasta } });
+const r2 = rodar(['gravar']);
+ok(!fs.existsSync(path.join(ped, 'lote-01-conferencia.txt')), 'resposta corrigida apaga a folha de conferência · ' + r2);
 c.apagar();
 
 console.log(falhas ? falhas + ' falha(s)' : 'OK: reformular histórias');

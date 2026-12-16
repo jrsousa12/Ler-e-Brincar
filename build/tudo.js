@@ -11,7 +11,7 @@ const path = require('path');
 const { spawnSync } = require('child_process');
 
 const RAIZ = path.join(__dirname, '..');
-const FICHA = JSON.parse(fs.readFileSync(path.join(__dirname, 'fichas/etapas.json'), 'utf8'));
+const FICHA = JSON.parse(fs.readFileSync(process.env.ETAPAS_FICHA || path.join(__dirname, 'fichas/etapas.json'), 'utf8'));   // ETAPAS_FICHA: teste
 
 // Lista os arquivos de uma pasta (com subpastas) que terminam com uma das extensões.
 function arquivos(pasta, exts) {
@@ -83,19 +83,22 @@ function principal(argv) {
     if (!alt.length) { console.log('Nenhum arquivo alterado: nada a conferir.'); return 0; }
     ({ etapas, soltos } = escolher(alt));
   }
+  const completa = !argv.includes('--mudados') && !argv.includes('--rapido');
   if (argv.includes('--rapido')) etapas = etapas.filter((n) => !FICHA.navegador.includes(n));
+  if (!completa) etapas = etapas.filter((n) => n !== 'cobertura');   // parcial não mede: não há dados para comparar
   if (soltos.length) console.log(`Sem etapa ligada (ver mapa na ficha): ${soltos.join(', ')}`);
   if (argv.includes('--lista')) { console.log(`Etapas: ${etapas.join(', ') || '(nenhuma)'}`); return 0; }
 
-  // Rodada completa: mede a cobertura (build/cobertura.js); parcial não mede, não há dados para comparar
-  if (!argv.includes('--mudados') && !argv.includes('--rapido')) {
-    const dir = path.join(RAIZ, 'build/previas/cobertura');
+  // Rodada completa: mede a cobertura (build/cobertura.js)
+  // (já dentro de uma rodada medida, ex. no t_tudo: continua medindo na mesma pasta, sem apagar)
+  if (completa && !process.env.COBERTURA_DIR) {
+    const dir = process.env.TUDO_COBERTURA_PASTA || path.join(RAIZ, 'build/previas/cobertura');
     fs.rmSync(dir, { recursive: true, force: true });
     fs.mkdirSync(dir, { recursive: true });
     process.env.COBERTURA_DIR = dir;
     process.env.NODE_V8_COVERAGE = path.join(dir, 'v8');
     process.env.NODE_OPTIONS = `${process.env.NODE_OPTIONS || ''} -r ${path.join(__dirname, 'cobertura-gancho.js')}`.trim();
-  } else etapas = etapas.filter((n) => n !== 'cobertura');
+  }
 
   const falhas = [];
   for (const nome of etapas) {

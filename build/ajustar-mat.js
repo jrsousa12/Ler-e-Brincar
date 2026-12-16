@@ -101,5 +101,5 @@ function principal(argv) {
   return principalAjuste(argv, { folha: 'mat-revisao.txt', aplicar, montarFolha: (ids, folha) => montarFolha(idsPedidos(ids), folha) });
 }
 
-if (require.main === module) process.exit(principal(process.argv.slice(2)));
 module.exports = { principal };
+if (require.main === module) process.exit(principal(process.argv.slice(2)));

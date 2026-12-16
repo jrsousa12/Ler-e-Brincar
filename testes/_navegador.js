@@ -21,4 +21,25 @@ async function abrirApp(p) {
   await p.waitForSelector('.card', { timeout: 5000 }).catch(() => {});
 }
 
-module.exports = { INDEX, novaPagina, abrirApp };
+// servir(): o app num servidor local (http://127.0.0.1), como no GitHub Pages: service worker funciona.
+// trocar(caminho, texto) devolve outro texto (ex.: sw.js com outra VERSAO) ou null para "não existe" (404).
+function servir(trocar = () => undefined) {
+  const http = require('http');
+  const fs = require('fs');
+  const RAIZ = path.join(__dirname, '..');
+  const TIPOS = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json',
+    '.webmanifest': 'application/manifest+json', '.png': 'image/png', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.woff2': 'font/woff2' };
+  const srv = http.createServer((req, res) => {
+    const cam = decodeURIComponent(req.url.split('?')[0]).replace(/^\/+/, '') || 'index.html';
+    const arq = path.join(RAIZ, cam);
+    let corpo = !arq.startsWith(RAIZ) || !fs.existsSync(arq) || fs.statSync(arq).isDirectory() ? null : fs.readFileSync(arq);
+    const outro = trocar(cam, corpo && corpo.toString());
+    if (outro !== undefined) corpo = outro;
+    if (corpo === null) { res.writeHead(404); return res.end('não existe'); }
+    res.writeHead(200, { 'Content-Type': TIPOS[path.extname(cam)] || 'application/octet-stream', 'Cache-Control': 'no-store' });
+    res.end(corpo);
+  });
+  return new Promise(ok => srv.listen(0, '127.0.0.1', () => ok({ url: `http://127.0.0.1:${srv.address().port}/`, fechar: () => srv.close() })));
+}
+
+module.exports = { INDEX, novaPagina, abrirApp, servir };

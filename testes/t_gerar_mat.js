@@ -55,5 +55,10 @@ ok(v.includes('OK'), 'validador aceita o que foi gravado: ' + v.trim().split('\n
 ok(rodar([pedido, '--gravar']).cod === 1, 'gravar de novo recusa (já existe)');
 fs.rmSync(tmp, { recursive: true });
 
+// Sem erro típico que sirva (números pequenos), as erradas vêm de um número "perto"
+const comPerto = ['+', '−', '×', '÷'].flatMap(op => [1, 2, 3].flatMap(a => [1, 2].map(b => g.erradasComTipo(op, a, b, op === '+' ? a + b : op === '−' ? a - b : op === '×' ? a * b : a / b))))
+  .find(l => l.some(x => x.tipo === 'perto'));
+ok(comPerto && comPerto.length === 2, 'conta pequena usa número perto');
+
 console.log(falhas ? `t_gerar_mat: ${falhas} falha(s)` : 't_gerar_mat: OK');
 process.exit(falhas ? 1 : 0);

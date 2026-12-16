@@ -39,5 +39,20 @@ ok(assuntos.every(a => ['portugues', 'matematica'].includes(a.materia) && a.titu
 const r = E.relatorio(assuntos);
 ok(r.erros.length === 0, 'sem erro de formato: ' + r.erros.slice(0, 3).join('; '));
 
+// Linha de comando numa pasta temporária: --gravar e --clau com um validador de mentira; pasta errada dá erro
+const fs = require('fs'), os = require('os');
+const { spawnSync } = require('child_process');
+const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 't-exportar-clau-'));
+const lib = path.join(tmp, 'clau/ferramentas/lib');
+fs.mkdirSync(lib, { recursive: true });
+fs.writeFileSync(path.join(lib, 'package.json'), '{"type":"module"}');
+fs.writeFileSync(path.join(lib, 'regras.js'), "export const validarAssunto = a => a.questoes.length > 50 ? [a.id + ': muitas questões'] : [];");
+const cli = (...a) => spawnSync('node', [path.join(__dirname, '..', 'build/exportar-clau.js'), ...a], { env: { ...process.env, PREVIAS_PASTA: tmp }, encoding: 'utf8' });
+const g = cli('--gravar', '--clau', path.join(tmp, 'clau'));
+ok(g.status === 0 && /Gravado em/.test(g.stdout) && /Validador de lá: (\d+× muitas questões|sem erros)/.test(g.stdout) && /^OK: /m.test(g.stdout), 'CLI grava e confere com o validador de lá: ' + g.stdout + g.stderr);
+ok(fs.existsSync(path.join(tmp, 'exportar-clau.txt')) && fs.readdirSync(path.join(tmp, 'exportar-clau')).length >= 2, 'relatório e pastas por matéria');
+ok(cli('--clau', path.join(tmp, 'nada')).status === 1, 'pasta da Clau errada dá erro');
+fs.rmSync(tmp, { recursive: true, force: true });
+
 if (falhas) { console.log('t_exportar_clau: ' + falhas + ' falha(s)'); process.exit(1); }
 console.log('t_exportar_clau: OK (' + assuntos.length + ' assuntos, ' + total + ' questões)');

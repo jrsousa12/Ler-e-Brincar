@@ -51,6 +51,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
 
   // TELA: abre pela lista de brincadeiras
   await p.click('.bloco-menu.brincar');   // Matemática
+  ok(await p.evaluate(() => LB.app.ouvirMercado === ''), 'sem compra aberta: o botão de ouvir não fala nada');
   await p.evaluate(() => { LB.nivel.rodada = () => [1, 2, 3, 4, 4]; });   // rodada clássica para testar cada nível na tela (a automática: t_nivel e t_rodada)
   await p.click('text=Mercadinho');
   ok(await p.locator('.brincadeira-mercado').count() === 1, 'abre o Mercadinho');
@@ -61,6 +62,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
 
   // Nível 1: passa do preço (erra), tira, paga certinho
   const c1 = await p.evaluate(() => LB.app.compraMercado.total);
+  ok(/^Pague /.test(await p.evaluate(() => LB.app.ouvirMercado)), 'ouvir no nível 1 (montar): "Pague ..."');
   for (let i = 0; i < c1 - 1; i++) await p.click('.carteira .dinheiro.moeda');
   await p.click('.carteira .dinheiro.v2');   // passa do preço em 1 real
   ok(await p.locator('.feedback-jogo.tentar-novamente').count() === 1, 'passar do preço avisa');
@@ -72,6 +74,7 @@ const { novaPagina, abrirApp } = require('./_navegador');
 
   // Nível 2: erra uma opção, depois acerta
   ok(await p.evaluate(() => LB.app.compraMercado.nivel) === 2, 'segunda compra é do nível 2');
+  ok((await p.evaluate(() => LB.app.ouvirMercado)).length > 5, 'ouvir no nível 2: lê a pergunta da compra');
   // 1ª pergunta: só o total; a nota e o troco ainda não aparecem
   ok(await p.locator('.etapa-troco').count() === 0 && await p.locator('.carteira .dinheiro').count() === 0, 'nível 2: a nota não aparece antes do total');
   ok(!(await p.locator('.brincadeira-mercado').innerText()).includes('nota de'), 'nível 2: texto da nota escondido');

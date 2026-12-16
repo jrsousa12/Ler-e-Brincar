@@ -53,6 +53,7 @@ const g = rodar('build/bncc.js', '--gravar');
 ok(/Gravado: 2 itens/.test(g.stdout), '--gravar aplica');
 ok(fs.readFileSync(path.join(pasta, 'mat.js'), 'utf8') === original, 'mat.js voltou igual ao original');
 ok(/tudo certo/.test(rodar('build/bncc.js').stdout), 'depois de gravar: nada a trocar');
+ok(/EF\d\d(LP|MA)\d\d \(\d+\) \S/.test(rodar('build/bncc.js', '--codigos').stdout), '--codigos lista os códigos com o texto');
 if (antes === null) fs.rmSync(revisao, { force: true }); else fs.writeFileSync(revisao, antes);
 fs.rmSync(pasta, { recursive: true, force: true });
 

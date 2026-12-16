@@ -62,4 +62,11 @@ const TELAS_EXTRAS = [
   ['29-portao', () => { LB.app.seloNovo = null; LB.app.abrirPortao(); }],
 ];
 
-module.exports = { TAMANHOS, EXTRAS, TELAS, TELAS_EXTRAS };
+// Só no teste (t_capturas): CAPTURAS_TAMANHOS=celular,impressao e CAPTURAS_TELAS=N encurtam as listas
+const soTam = process.env.CAPTURAS_TAMANHOS ? process.env.CAPTURAS_TAMANHOS.split(',') : null;
+const filtrar = o => (soTam ? Object.fromEntries(Object.entries(o).filter(([k]) => soTam.includes(k))) : o);
+const n = Number(process.env.CAPTURAS_TELAS) || Infinity;
+const telas = TELAS.slice(0, n), nomes = new Set(telas.map(t => t[0]));
+const extras = TELAS_EXTRAS.filter(t => !t[2] || nomes.has(t[2])).slice(0, n);
+
+module.exports = { TAMANHOS: filtrar(TAMANHOS), EXTRAS: filtrar(EXTRAS), TELAS: telas, TELAS_EXTRAS: extras };

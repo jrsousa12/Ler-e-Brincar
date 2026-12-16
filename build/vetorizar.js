@@ -74,7 +74,7 @@ function montarSvg(traco) {
   const gravar = args.includes('--gravar');
   let arqs = args.filter(a => !a.startsWith('--'));
   if (!arqs.length) {
-    const pasta = path.join(raiz, 'build/pedidos/imagens');
+    const pasta = process.env.VETORIZAR_IMAGENS || path.join(raiz, 'build/pedidos/imagens');
     arqs = fs.readdirSync(pasta).filter(f => /\.(png|jpe?g)$/i.test(f)).sort().map(f => path.join(pasta, f));
   }
   const b = await chromium.launch();
@@ -88,7 +88,7 @@ function montarSvg(traco) {
     console.log(id + ' ← ' + path.basename(arq) + ': ' + partes + ' partes para pintar, ' + Math.round(svg.length / 1024) + ' KB');
   }
   await b.close();
-  const saida = path.join(raiz, 'build/pedidos/colorir-imagens.js');
+  const saida = process.env.VETORIZAR_SAIDA || path.join(raiz, 'build/pedidos/colorir-imagens.js');
   fs.writeFileSync(saida, '// Gerado por build/vetorizar.js: não editar à mão.\nmodule.exports = ' + JSON.stringify(pedido) + ';\n');
   const r = execFileSync('node', [path.join(__dirname, 'colorir.js'), saida, ...(gravar ? ['--gravar'] : [])], { encoding: 'utf8' });
   console.log(r.trim().split('\n').slice(-4).join('\n'));

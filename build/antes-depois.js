@@ -14,7 +14,8 @@ const { chromium } = require('playwright');
 const { TAMANHOS, EXTRAS, TELAS, TELAS_EXTRAS } = require('./capturas-telas');
 const pg = require('./antes-depois-pagina');
 const raiz = path.join(__dirname, '..');
-const pasta = path.join(raiz, 'build', 'previas', 'antes-depois');
+const previas = process.env.PREVIAS_PASTA || path.join(raiz, 'build', 'previas');   // PREVIAS_PASTA: teste
+const pasta = path.join(previas, 'antes-depois');
 const TODOS = { ...TAMANHOS, ...EXTRAS };
 const COM_ESTADOS = ['celular', 'celular-escuro', 'celular-creme'];   // também com dedo em cima, apertando e foco
 const ESTADOS = ['hover', 'active', 'hover+active', 'focus-visible'];
@@ -121,7 +122,7 @@ async function comparar(b) {
   }
   const total = Object.keys(A.telas).length;
   const resumo = `Fotos: ${fotosIg} iguais, ${ruido} com ruído (até ${RUIDO} pixels soltos), ${fotosDif} diferentes. Estilos: ${total - telasDif} de ${total} telas iguais.`;
-  fs.writeFileSync(path.join(raiz, 'build', 'previas', 'antes-depois.txt'), [resumo, ...rel].join('\n') + '\n');
+  fs.writeFileSync(path.join(previas, 'antes-depois.txt'), [resumo, ...rel].join('\n') + '\n');
   return { resumo, ok: !fotosDif && !telasDif };
 }
 
@@ -136,7 +137,7 @@ async function folha(b, tam) {
   fs.writeFileSync(arq, html);
   const p = await b.newPage({ viewport: { width: (larg * 2 + 28) * 3 + 24, height: 400 } });
   await p.goto('file://' + arq); await p.waitForTimeout(300);
-  const png = path.join(raiz, 'build', 'previas', `antes-depois-${tam}.png`);
+  const png = path.join(previas, `antes-depois-${tam}.png`);
   await p.screenshot({ path: png, fullPage: true });
   await p.close(); fs.unlinkSync(arq);
   return path.relative(raiz, png);
@@ -156,7 +157,7 @@ async function folha(b, tam) {
     const r = await comparar(b);
     ok = r.ok;
     console.log(r.resumo + (ok ? ' Nada mudou na tela.' : ' Detalhes: build/previas/antes-depois.txt'));
-    for (const tam of ['celular', 'tablet-deitado']) console.log('  folha: ' + await folha(b, tam));
+    for (const tam of ['celular', 'tablet-deitado'].filter(t => TODOS[t])) console.log('  folha: ' + await folha(b, tam));
   }
   await b.close();
   process.exit(ok ? 0 : 1);

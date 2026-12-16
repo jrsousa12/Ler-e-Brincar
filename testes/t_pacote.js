@@ -102,6 +102,13 @@ const { novaPagina, abrirApp } = require('./_navegador');
   ok(await p.locator('.bloco-brincadeira:has-text("Pacotes de contas")').count() === 1, 'a matéria certa mostra Pacotes de contas');
   ok(erros.length === 0, 'sem erros: ' + erros.join(' | '));
 
+  // Sorteio com peso no limite (sorte = 1): fica com a última habilidade, sem travar
+  const limite = await p.evaluate(() => {
+    let n = 0; const rnd = () => (n++ < LB.pacoteRegras.PACOTES_POR_RODADA ? 1 : 0.5);
+    const r = LB.pacoteRegras.sortearRodada(LB.CONTEUDO.activities.filter(a => a.materia === 'matematica'), LB.caderno.vazio(), rnd);
+    return r.length;
+  });
+  ok(limite === await p.evaluate(() => LB.pacoteRegras.PACOTES_POR_RODADA), 'sorte no limite: rodada completa · ' + limite);
   await b.close();
   console.log(falhas ? `t_pacote: ${falhas} falha(s)` : `t_pacote: OK (fraca: ${caderno.comPeso} × ${caderno.semPeso} sem peso)`);
   process.exit(falhas ? 1 : 0);

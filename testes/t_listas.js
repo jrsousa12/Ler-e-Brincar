@@ -61,6 +61,19 @@ ok(/VERSAO lb-v11/.test(gravou) && fs.readFileSync(env.SW_ARQ, 'utf8').includes(
 ok(depois.rimas.find(g => g[0] === 'ÃO').includes('PIÃO 🪀') && depois.rimas.some(g => g[0] === 'ESTA' && g.length === 3), 'palavra entra no grupo certo e grupo novo nasce');
 ok(depois.pontuacao.length === real.pontuacao.length, 'as outras listas ficam iguais');
 
+// ver mostra os itens; comando desconhecido mostra a ajuda e falha
+ok(rodar('ver', 'rimas').split('\n').length > 5, 'ver lista os itens');
+ok(/Comandos:[\s\S]*SAIU 1/.test(rodar('qualquer')), 'comando desconhecido mostra a ajuda');
+
+// Juntar direto nas regras: frases e ortografia sem repetir; rima com final novo de uma só palavra não entra
+const RL = require(path.join(raiz, 'build/listas-regras.js'));
+const jf = RL.lista('frases').juntar([['O gato pula.', '🐱']], [['o gato  pula', '🐱'], ['A vaca muge.', '🐮']]);
+ok(jf.somados === 1 && jf.repetidos === 1, 'frases: junta sem repetir');
+const jo = RL.lista('ortografia').juntar([['CA[RR]O', '🚗', 'r', 1]], [['CA[RR]O', '🚗', 'r', 1], ['PÁ[SS]ARO', '🐦', 's', 2]]);
+ok(jo.somados === 1 && jo.repetidos === 1, 'ortografia: junta sem repetir');
+const jr = RL.lista('rimas').juntar([], [['ÃO', 'MÃO ✋']]);
+ok(jr.somados === 0 && jr.repetidos === 1, 'rima de uma palavra só não vira grupo');
+
 fs.rmSync(tmp, { recursive: true, force: true });
 console.log(falhas ? falhas + ' falha(s) em t_listas' : 't_listas: OK');
 process.exit(falhas ? 1 : 0);

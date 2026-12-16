@@ -94,7 +94,7 @@ async function principal(args) {
   require(path.join(raiz, 'js/nomeshab.js'));
   const assuntos = montarAssuntos(LB);
   const r = relatorio(assuntos);
-  const previas = path.join(raiz, 'build/previas');
+  const previas = process.env.PREVIAS_PASTA || path.join(raiz, 'build/previas');
   fs.mkdirSync(previas, { recursive: true });
   fs.writeFileSync(path.join(previas, 'exportar-clau.txt'), r.texto);
   if (args.includes('--gravar')) {

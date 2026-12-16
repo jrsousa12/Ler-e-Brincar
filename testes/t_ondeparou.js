@@ -82,6 +82,11 @@ const { INDEX, novaPagina } = require('./_navegador');
   await reabrir();
   ok((await estado()).tela === 'home', 'saiu para o início: reabre no início');
 
+  // 7) Guardado de um tipo que o app não conhece (versão futura/antiga): abre no início sem quebrar
+  await p.evaluate(async () => { const est = await LB.banco.carregarEstado(); est.ondeParou = { tipo: 'outro', id: 'x' }; await LB.banco.salvarEstado(est); });
+  await p.reload(); await abrirApp();
+  ok((await estado()).tela === 'home', 'tipo desconhecido guardado: reabre no início');
+
   ok(avisos === 0, 'o banco do aparelho aceitou guardar (sem aviso de cópia)');
   ok(erros.length === 0, 'sem erros na página: ' + erros.join(' | '));
   await b.close();

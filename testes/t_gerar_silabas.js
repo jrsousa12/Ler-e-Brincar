@@ -43,5 +43,7 @@ const val = (() => { try { return execFileSync('node', [path.join(raiz, 'build/v
 ok(/OK: nenhum erro/.test(val), 'validador aceita o gravado: ' + val.split('\n').slice(-2).join(' '));
 fs.rmSync(tmp, { recursive: true });
 
+ok(g.trocaVogal('PR') === null, 'sílaba sem vogal: não troca');
+
 console.log(falhas ? `t_gerar_silabas: ${falhas} falha(s)` : 't_gerar_silabas: OK');
 process.exit(falhas ? 1 : 0);

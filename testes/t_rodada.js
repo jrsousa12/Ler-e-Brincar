@@ -14,9 +14,9 @@ const caixa = { window: { scrollTo() {} }, console };
 caixa.LB = { festa: { erro: () => anotado.festa.push('erro'), acerto: () => anotado.festa.push('acerto') }, voz: { falar: t => anotado.voz.push(t) } };
 vm.createContext(caixa);
 vm.runInContext(fs.readFileSync(path.join(raiz, 'vendor/vue.global.prod.js'), 'utf8') + ';this.Vue = Vue;', caixa);
-vm.runInContext(fs.readFileSync(path.join(raiz, 'js/equilibrio.js'), 'utf8'), caixa);
-vm.runInContext(fs.readFileSync(path.join(raiz, 'js/metajogo.js'), 'utf8'), caixa);
-vm.runInContext(fs.readFileSync(path.join(raiz, 'js/rodada.js'), 'utf8'), caixa);
+vm.runInContext(fs.readFileSync(path.join(raiz, 'js/equilibrio.js'), 'utf8'), caixa, { filename: path.join(raiz, 'js/equilibrio.js') });
+vm.runInContext(fs.readFileSync(path.join(raiz, 'js/metajogo.js'), 'utf8'), caixa, { filename: path.join(raiz, 'js/metajogo.js') });
+vm.runInContext(fs.readFileSync(path.join(raiz, 'js/rodada.js'), 'utf8'), caixa, { filename: path.join(raiz, 'js/rodada.js') });
 const { ref } = caixa.Vue;
 caixa.LB.materiaDe = { teste: 'matematica' };   // onde fica a brincadeira (js/telas/materias.js)
 
@@ -111,7 +111,7 @@ ok(mist !== original && original.join() === '1,2,3,4,5,6' && [...mist].sort().jo
 
 // Nível próprio (niveis): sortear recebe os níveis do caderno; a 1ª resposta de cada pergunta anota o nível.
 caixa.LB.CONTEUDO = { activities: [] };
-vm.runInContext(fs.readFileSync(path.join(raiz, 'js/nivel.js'), 'utf8'), caixa);
+vm.runInContext(fs.readFileSync(path.join(raiz, 'js/nivel.js'), 'utf8'), caixa, { filename: path.join(raiz, 'js/nivel.js') });
 const anotadosNivel = [];
 caixa.LB.tentativas = { registrar() {} };
 const ctxN = { ...ctx, tela: ref(''), caderno: ref({ niv: { 'jogo:niv': { n: 3, u: '' } } }) };

@@ -8,7 +8,7 @@ caixa.window = caixa;
 vm.createContext(caixa);
 vm.runInContext(fs.readFileSync(path.join(raiz, 'vendor/vue.global.prod.js'), 'utf8') + ';this.Vue = Vue;', caixa);
 vm.runInContext('this.LB = { rodada: { embaralhar: l => [...l] } };', caixa);
-vm.runInContext(fs.readFileSync(path.join(raiz, 'js/metajogo.js'), 'utf8'), caixa);
+vm.runInContext(fs.readFileSync(path.join(raiz, 'js/metajogo.js'), 'utf8'), caixa, { filename: path.join(raiz, 'js/metajogo.js') });
 const { ref } = caixa.Vue, M = caixa.LB.metaJogo;
 const ctx = { concluidos: ref({}), progresso: ref({}) };
 ctx.marcarConcluido = id => { ctx.concluidos.value = { ...ctx.concluidos.value, [id]: true }; };

@@ -85,6 +85,9 @@ const { novaPagina, abrirApp } = require('./_navegador');
   ok(await p.locator('.bloco-brincadeira:has-text("Material dourado")').count() === 1, 'a matéria certa mostra a brincadeira');
   ok(erros.length === 0, 'sem erros: ' + erros.join(' | '));
 
+  // Sem número livre no nível (todos já usados): o sorteio desiste em vez de travar
+  const vazio = await p.evaluate(() => { try { const r = LB.douradoRegras.sortearRodada(Array(45).fill(1)); return r.filter(d => d.numero === null).length; } catch (e) { return 'erro: ' + e.message; } });
+  ok(typeof vazio === 'number' && vazio > 0, 'nível sem número livre: sorteio desiste sem travar · ' + vazio);
   await b.close();
   console.log(falhas ? `t_dourado: ${falhas} falha(s)` : 't_dourado: OK');
   process.exit(falhas ? 1 : 0);

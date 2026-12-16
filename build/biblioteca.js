@@ -49,7 +49,7 @@ async function previa() {
   await p.evaluate(() => document.querySelectorAll('svg[data-p]').forEach(s => {
     const c = s.getBBox(), m = 4; s.setAttribute('viewBox', `${c.x - m} ${c.y - m} ${c.width + 2 * m} ${c.height + 2 * m}`);
   }));
-  const foto = path.join(raiz, 'build/previas/pecas.png');
+  const foto = path.join(process.env.PREVIAS_PASTA || path.join(raiz, 'build/previas'), 'pecas.png');
   fs.mkdirSync(path.dirname(foto), { recursive: true });
   await p.screenshot({ path: foto, fullPage: true });
   await b.close();
