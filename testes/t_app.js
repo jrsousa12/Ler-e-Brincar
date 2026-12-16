@@ -149,8 +149,17 @@ const pasta = process.env.CAPTURAS || '';   // se definido, salva capturas de te
   ok(await p.evaluate(() => document.documentElement.classList.contains('reduzir-movimento') && LB.festa.config.reduzirMovimento), 'reduzir movimento liga a classe e tira o confete');
   await p.evaluate(() => { document.querySelectorAll('.confete').forEach(c => c.remove()); LB.festa.acerto(false); });
   ok(await p.locator('.confete').count() === 0, 'sem confete com movimento reduzido');
+  // Festa pendente (selo, nível) abre sozinha e cobre a tela: espera e fecha antes de clicar
+  const fecharFesta = async () => {
+    for (let i = 0; i < 20; i++) {
+      await p.waitForTimeout(1100);   // a próxima da fila abre em até ~0,9 s
+      if (!await p.locator('.caixa-fundo').count()) return;
+      await p.evaluate(() => document.querySelector('.caixa-fundo').click());
+    }
+  };
   // Cor do app: Clau é a padrão (09/12); Creme troca o fundo e fica guardada; Azul volta
   ok(await p.evaluate(() => document.documentElement.classList.contains('tema-clau') && LB.app.ajustes.tema === 'clau'), 'cor Clau é a padrão');
+  await fecharFesta();
   await p.click('button.filtro:has-text("Creme")');
   ok(await p.evaluate(() => document.documentElement.classList.contains('tema-creme') && LB.app.ajustes.tema === 'creme'
     && getComputedStyle(document.body).backgroundColor === 'rgb(255, 248, 238)'), 'cor Creme troca o fundo');
@@ -164,9 +173,11 @@ const pasta = process.env.CAPTURAS || '';   // se definido, salva capturas de te
   ok(await p.evaluate(() => !document.documentElement.classList.contains('tema-creme') && !document.documentElement.classList.contains('tema-clau')), 'cor Azul volta');
   // Claro ou escuro (09/12): Escuro liga html.escuro mesmo com o aparelho claro; Claro desliga; Automático segue o aparelho
   await p.click('button.filtro:has-text("Clau")');
+  await fecharFesta();
   await p.click('button.filtro:has-text("Escuro")');
   ok(await p.evaluate(() => document.documentElement.classList.contains('escuro') && LB.app.ajustes.modoCor === 'escuro'
     && getComputedStyle(document.body).backgroundColor === 'rgb(18, 27, 38)'), 'modo Escuro escurece o fundo (cor Clau fica por baixo)');
+  await fecharFesta();
   await p.click('button.filtro:has-text("Claro")');
   ok(await p.evaluate(() => !document.documentElement.classList.contains('escuro')
     && getComputedStyle(document.body).backgroundColor === 'rgb(251, 246, 236)'), 'modo Claro volta a cor Clau');
