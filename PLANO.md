@@ -19,6 +19,14 @@ Decisões: menu **por matéria**; estilo **o atual, mais caprichado**; expansão
 Regra: uma etapa por conversa, na ordem; cada brincadeira nasce pelo `build/nova-brincadeira.js` (kit de rodada, `niveis`, `LB.materiaDe`, teste próprio). Modelo: Sonnet, salvo onde diz Opus.
 - Todas as etapas feitas (ver `docs/HISTORICO.md`); nada pendente.
 
+### Fase 15 — Completar os testes automatizados (aprovado pelo dono em 16/12; PRÓXIMA TAREFA)
+Regra: um item por vez, na ordem; publicar cada um com `node build/tudo.js` OK. Modelo: Opus, salvo onde diz Sonnet.
+1. Cobertura de caminhos (os dois lados de cada "se"), não só de linhas: medir, mostrar e travar no motor 17.
+2. Robô do GitHub (`.github/workflows/verificar.yml`) roda os testes a cada envio, não só o validador.
+3. Comparar fotos das telas sozinho: foto "certa" guardada de cada tela; avisa se algo mudou sem querer. (Opus monta; Sonnet mantém)
+4. Teste da internet caindo no meio do uso (`sw.js`). (Sonnet)
+5. Conferência completa mais rápida: etapas ao mesmo tempo no `tudo.js` (hoje ~15 min; meta ~6).
+
 ### Depois (ideias, não aprovadas)
 - Ver se Pacotes de contas viram formato de LP após o teste em `NOTAS.md`.
 - Juntar com o app irmão "Estude com a Clau" (repositório Projeto-5-ano): **adiado pelo dono em 09/12**; não sugerir até ele pedir. Preparação feita: mapa em `docs/FUSAO.md`.

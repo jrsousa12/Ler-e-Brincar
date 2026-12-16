@@ -26,7 +26,7 @@ Este projeto prioriza a economia de contexto e tokens. Estas diretrizes são de 
 - **Estrutura**: `index.html` (só a casca), `css/` (regras em `css/CLAUDE.md`), `js/` (mapa de cada arquivo em `js/CLAUDE.md`), `conteudo/` (um item por linha; ver e alterar só com `build/item.js`), `vendor/` (Vue e Dexie locais), `docs/` (`CATALOGO.md` gerado, `FUSAO.md`, `HISTORICO.md`).
 - **Convenções**: nomes e comentários em português. Esquemas do conteúdo e regras pedagógicas: `original-deepseek/script-gerador-conteudo.md`. `original-deepseek/` é só consulta, não editar.
 - **Pendências** (só o que falta; feito vai para `docs/HISTORICO.md`): Contínua: Fase 5 (uso real, anotar em `NOTAS.md`).
-  - Sem tarefa aprovada pendente (onda 2 concluída em 10/12).
+  - **Próxima tarefa: Fase 15 do `PLANO.md`** (completar os testes automatizados: caminhos, robô do GitHub, fotos das telas, internet caindo, conferência mais rápida). Modelo: Opus.
 - **Ao concluir um item**: movê-lo para `docs/HISTORICO.md` (com a data) e tirá-lo do `PLANO.md` e desta lista, no mesmo commit.
 - **Referências visuais**: mascote em `js/mascote.js` (`mascote('normal'|'feliz'|'festa')`; capivara em SVG feita pelo código: `js/capivara.js` + peças `capivara-pelo`, `-patas`, `-rosto`; animações em `css/movimento.css`); celebrações em `js/telas/selonovo.js` (teste `t_celebracoes`); tablet em `css/tablet.css`; capturas `node build/capturas.js [tablet]` → `build/previas/capturas-*.png`; provar que o CSS não mudou a tela: `node build/antes-depois.js antes` → mexer → `depois`; regras de CSS (base, `pecas/`, `telas/`, ajustes por cima) em `css/CLAUDE.md`.
 - **Voz**: `js/voz.js` (voz natural, frase por frase; escolha da voz nos Ajustes; teste `testes/t_voz.js`).
