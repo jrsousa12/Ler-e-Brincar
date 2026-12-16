@@ -709,7 +709,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_sorteio.js` | 53 | Teste guardado: sorteio das opções (js/sorteio.js). Uso: node testes/t_sorteio.js |
 | `testes/t_tema_padrao.js` | 34 | Teste guardado: a cor Clau vira a padrão para todos (temaV 3, 12/12). |
 | `testes/t_trem.js` | 106 | Teste guardado: brincadeira "Trem dos números" (js/tremregras.js = contas; js/telas/trem.js = tela). |
-| `testes/t_tudo.js` | 73 | Teste do motor 6 (build/tudo.js): mapa de etapas, ficha coerente e etapas internas. |
+| `testes/t_tudo.js` | 85 | Teste do motor 6 (build/tudo.js): mapa de etapas, ficha coerente e etapas internas. |
 | `testes/t_varrer.js` | 107 | Teste guardado: varredura do código (build/varrer.js, Motor 9). Uso: node testes/t_varrer.js |
 | `testes/t_vetorizar.js` | 46 | Teste guardado: motor vetorizar (build/vetorizar.js + vetorizar-tracar.js): imagem → desenho de colorir. |
 | `testes/t_voz.js` | 65 | Teste guardado: voz (js/voz.js). Uso: node testes/t_voz.js |

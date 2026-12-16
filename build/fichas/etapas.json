@@ -1339,6 +1339,9 @@
     ],
     "testes/t_vetorizar.js": [
       "t_vetorizar"
+    ],
+    ".github/": [
+      "t_tudo"
     ]
   }
 }

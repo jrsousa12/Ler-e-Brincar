@@ -1,5 +1,6 @@
-# Robô do GitHub (autorizado pelo dono em 19/11/2026): a cada envio, confere o conteúdo
-# e garante as bibliotecas em vendor/ (baixa e guarda no projeto só se faltarem).
+# Robô do GitHub (autorizado pelo dono em 19/11/2026): a cada envio, confere o conteúdo,
+# garante as bibliotecas em vendor/ (baixa e guarda no projeto só se faltarem)
+# e roda a conferência completa (node build/tudo.js: todos os testes, com navegador e cobertura; Fase 15, 16/12).
 name: Verificar
 on:
   push:
@@ -27,3 +28,29 @@ jobs:
             git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
             git add vendor && git commit -m "Guarda cópia local das bibliotecas e fontes (vendor/)" && git push
           fi
+  testes:
+    needs: verificar
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}   # pega também o commit do vendor/ feito acima
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Instalar o navegador dos testes (Playwright + Chromium, só no robô)
+        run: |
+          npm install --no-save --no-package-lock --silent playwright@1.63.0
+          npx playwright install --with-deps chromium
+      - name: Conferência completa (node build/tudo.js)
+        run: mkdir -p build/previas && node build/tudo.js 2>&1 | tee build/previas/tudo.log; exit ${PIPESTATUS[0]}
+      - name: Guardar o relatório e as fotos (se falhar)
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: conferencia
+          path: |
+            build/previas/tudo.log
+            build/previas/*.png
+          if-no-files-found: ignore
