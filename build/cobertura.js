@@ -1,0 +1,84 @@
+#!/usr/bin/env node
+// Motor de cobertura: quais linhas de js/ (app) e build/ (motores) os testes realmente executam.
+// Uso: node build/cobertura.js              -> resumo por pasta e os piores arquivos
+//      node build/cobertura.js --conferir   -> trava: falha se apareceu código sem teste (usado pelo tudo.js completo)
+//      node build/cobertura.js --arquivo js/x.js -> mostra as linhas sem teste
+//      node build/cobertura.js --fixar      -> grava a situação atual como base (só depois de conferir)
+//      node build/cobertura.js --relatorio  -> escreve docs/COBERTURA.md
+// Os dados vêm de `node build/tudo.js` (completo), que liga NODE_V8_COVERAGE e build/cobertura-gancho.js.
+'use strict';
+const fs = require('fs');
+const path = require('path');
+const { cobertas, unir } = require('./cobertura-v8.js');
+
+const RAIZ = process.env.CONTEUDO_RAIZ || path.join(__dirname, '..');
+const DIR = process.env.COBERTURA_DIR || path.join(RAIZ, 'build/previas/cobertura');
+const BASE = path.join(RAIZ, 'build/fichas/cobertura.json');
+const ETAPAS = path.join(RAIZ, 'build/fichas/etapas.json');
+
+function listar(pasta) {
+  const dir = path.join(RAIZ, pasta);
+  if (!fs.existsSync(dir)) return [];
+  return fs.readdirSync(dir, { withFileTypes: true }).flatMap(e => {
+    const rel = path.join(pasta, e.name);
+    if (e.isDirectory()) return rel === 'build/previas' ? [] : listar(rel);
+    return e.name.endsWith('.js') ? [rel] : [];
+  });
+}
+// O que se mede: o app (js/) e os motores (build/, menos as peças só de apoio ao teste e dados)
+const medidos = () => [...listar('js'), ...listar('build').filter(f => !f.startsWith('build/pecas') && !f.startsWith('build/fichas') && !f.startsWith('build/modelos'))].sort();
+
+// Linha de código = tem texto que não é só comentário nem só fecha chaves
+function linhasDeCodigo(texto) {
+  const saida = []; let pos = 0, emBloco = false;
+  texto.split('\n').forEach((l, i) => {
+    const t = l.trim(), ini = pos + (l.length - l.trimStart().length);
+    pos += l.length + 1;
+    if (emBloco) { if (t.includes('*/')) emBloco = false; return; }
+    if (t.startsWith('/*')) { if (!t.includes('*/')) emBloco = true; return; }
+    if (!t || t.startsWith('//') || /^[)\]}\s;,]*$/.test(t) || t === "'use strict';") return;
+    saida.push({ n: i + 1, ini });
+  });
+  return saida;
+}
+
+// Lê todos os dados gravados: { arquivo: união dos trechos que rodaram }
+function lerDados() {
+  const por = {}; const vistos = { nav: 0, node: 0 };
+  const add = (rel, r) => (por[rel] = por[rel] || []).push(r);
+  if (!fs.existsSync(DIR)) return { por, vistos };
+  for (const f of fs.readdirSync(DIR).filter(x => x.startsWith('nav-'))) {
+    vistos.nav++;
+    for (const [rel, r] of Object.entries(JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8')))) add(rel, r);
+  }
+  const v8 = path.join(DIR, 'v8');
+  for (const f of fs.existsSync(v8) ? fs.readdirSync(v8) : []) {
+    vistos.node++;
+    for (const s of JSON.parse(fs.readFileSync(path.join(v8, f), 'utf8')).result || []) {
+      if (!s.url.startsWith('file://')) continue;
+      const rel = path.relative(RAIZ, decodeURIComponent(s.url.slice(7)));
+      const abs = path.join(RAIZ, rel);
+      if (rel.startsWith('..') || !fs.existsSync(abs)) continue;
+      add(rel, cobertas(fs.readFileSync(abs, 'utf8').length, s.functions));
+    }
+  }
+  return { por: Object.fromEntries(Object.entries(por).map(([k, v]) => [k, unir(v)])), vistos };
+}
+
+function medir() {
+  const { por, vistos } = lerDados();
+  const arqs = {};
+  for (const rel of medidos()) {
+    const cod = linhasDeCodigo(fs.readFileSync(path.join(RAIZ, rel), 'utf8'));
+    const rod = por[rel] || [];
+    const sem = cod.filter(l => !rod.some(([i, f]) => l.ini >= i && l.ini < f));
+    arqs[rel] = { linhas: cod.length, sem: sem.length, semLinhas: sem.map(l => l.n) };
+  }
+  return { arqs, vistos };
+}
+
+const pct = a => (a.linhas ? Math.round(100 * (a.linhas - a.sem) / a.linhas) : 100);
+const lerBase = () => (fs.existsSync(BASE) ? JSON.parse(fs.readFileSync(BASE, 'utf8')) : { novo_max_pct_sem: 10, tolerancia_linhas: 2, arquivos: {} });
+module.exports = { medir, medidos, linhasDeCodigo, pct, lerBase, BASE, ETAPAS, RAIZ };
+
+if (require.main === module) require('./cobertura-cli.js').principal(process.argv.slice(2), module.exports);

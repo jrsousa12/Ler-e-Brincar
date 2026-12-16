@@ -590,6 +590,10 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `build/capturas.js` | 74 | Motor de capturas (Fase 7, etapa 6): percorre todas as telas do app em celular e tablet, |
 | `build/carregar.js` | 17 | Carrega o conteúdo (conteudo/*.js) e a regra de resposta certa, para os motores de build/. |
 | `build/catalogo.js` | 85 | Catálogo (motor 5): gera docs/CATALOGO.md com o que já existe (conteúdo e código), para achar sem abrir arquivos. |
+| `build/cobertura-cli.js` | 106 | Telas do motor de cobertura (resumo, trava, base e relatório). Dados e contas: build/cobertura.js |
+| `build/cobertura-gancho.js` | 64 | Gancho da cobertura (carregado por NODE_OPTIONS=-r só durante `node build/tudo.js` completo). |
+| `build/cobertura-v8.js` | 34 | Peça comum da cobertura: transforma os intervalos do V8 em trechos de texto que rodaram. |
+| `build/cobertura.js` | 84 | (sem comentário no topo) |
 | `build/colorir-regras.js` | 35 | Regras do estilo dos desenhos de colorir (usadas por build/colorir.js). Só lê o texto do SVG; não abre navegador. |
 | `build/colorir.js` | 111 | Motor de desenhos de colorir: confere, mostra a prévia e grava um lote de desenhos. |
 | `build/conferir.js` | 111 | Conferidor de qualidade (motor 3). Uso: node build/conferir.js [--tipo codigo] [--todos] [--estrito] |
@@ -619,7 +623,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `build/pedir.js` | 126 | Motor "pedir a outra IA": monta o texto pronto para colar noutra IA, já preenchido, a partir dos roteiros. |
 | `build/reformular-regras.js` | 68 | Regras do motor reformular.js: monta o bloco de cada história no pedido, lê a resposta do Gemini |
 | `build/reformular.js` | 97 | Motor "reformular histórias" (Gemini): reescreve as histórias em parágrafos (3 ou mais), sem mudar as perguntas. |
-| `build/tudo.js` | 100 | (sem comentário no topo) |
+| `build/tudo.js` | 112 | (sem comentário no topo) |
 | `build/validar.js` | 96 | Validador do conteúdo. Uso: node build/validar.js |
 | `build/varrer-limpar.js` | 80 | Ajudante da varredura (Motor 9): apaga o miolo de textos e comentários de um código JS, |
 | `build/varrer-regras.js` | 140 | Regras da varredura (Motor 9). Cada grupo recebe { rel, texto, existe } e devolve uma lista |
@@ -643,6 +647,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_caderno.js` | 111 | Teste guardado: caderno de erros e pontos fracos (js/caderno.js) + escolha da missão (js/missao.js), com o nível por habilidade (js/nivel.js). |
 | `testes/t_catalogo.js` | 37 | Teste guardado: catálogo (build/catalogo.js). Uso: node testes/t_catalogo.js |
 | `testes/t_celebracoes.js` | 89 | Teste guardado: celebrações (Fase 7, etapa 5) — janela do selo novo e fim da missão animado. |
+| `testes/t_cobertura.js` | 72 | Motor de cobertura (build/cobertura.js): contas dos trechos, linhas de código e a trava "código novo sem teste", numa cópia. |
 | `testes/t_colorir.js` | 97 | Teste guardado: motor de desenhos de colorir (build/colorir.js + colorir-regras.js + kit desenho.js). |
 | `testes/t_conferir.js` | 68 | Teste guardado: conferidor de qualidade (build/conferir.js). Uso: node testes/t_conferir.js |
 | `testes/t_conteudo.js` | 47 | Teste guardado: regra de resposta certa + validador. Uso: node testes/t_conteudo.js |

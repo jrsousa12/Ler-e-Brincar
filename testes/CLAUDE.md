@@ -39,3 +39,26 @@
 - `node testes/t_sequencia.js` (Sequência de dias no Início: últimos 7 dias até hoje, recorde que nunca se perde, frases sem castigo; regras em `js/sequencia.js`)
 - `node testes/t_importar_zip.js` (motor importar-zip: escolhe o zip de maior VERSAO, copia novos e mudados, protege arquivo igual a versão antiga do git, nunca apaga, prévia não muda nada; app de mentira com git)
 - `node testes/t_resumosemana.js` (Resumo da semana do responsável: últimos 7 dias, só a 1ª tentativa, acertou mais ≥70% e trava <60% com 3 perguntas ou mais, brincadeiras, missões, texto para copiar; contas em `js/resumosemana.js`)
+
+## Estratégia de testes: camadas, ordem e alcance (16/12)
+Ordem em que `node build/tudo.js` roda (do mais barato ao mais caro; falha cedo = aponta a camada que quebrou). Etapas e mapa: `build/fichas/etapas.json`.
+1. **Estático**: `sintaxe`, `tamanho` (300 linhas), `varredura` (`t_varrer`). Pega erro bobo antes de tudo.
+2. **Conteúdo**: `validar`, `qualidade`, `catalogo`, `pecas`, `t_conteudo`, `t_bncc`. Cobre `conteudo/` (7,8 mil itens) — dados, não código.
+3. **Regras puras do app (Node, sem navegador)**: `t_sorteio`, `t_caderno`, `t_nivel`, `t_backup`, `t_banco`, `t_evolucao`, `t_voz`, `t_elogios`, `t_atividades`, `t_figuras`, `t_metajogo`, `t_rodada`. Base da lógica: se quebram, nada acima presta.
+4. **Motores de build (em cópia, nunca no projeto)**: `t_gerar_*`, `t_importar_*`, `t_ajustar*`, `t_pedir`, `t_ampliar`, `t_reformular`, `t_listas`, `t_importar_zip`, `t_exportar_clau`, `t_item`, `t_catalogo`, `t_conferir`, `t_tudo`, `t_cobertura`, `t_figuras_*`, `t_nova_brincadeira`.
+5. **Telas no navegador (Chromium)**: `t_app` (fluxo geral), uma por brincadeira (`t_silabas`, `t_mercado`, `t_trem`, `t_dourado`, `t_reta`, ...), `t_jornada`, `t_cuidar`, `t_album`, `t_celebracoes`, `t_resumosemana`, `t_rolagem`, `t_ondeparou`, `t_tema_padrao`, `t_colorir`, `t_materias`. Cada tela nova ganha o seu.
+6. **PWA e CSS**: `t_offline` (lista do `sw.js`, instalável, funciona sem internet), `t_estilos` (organização do CSS).
+7. **Cobertura (trava final, só na rodada completa)**: `cobertura` — mede o que os testes realmente executam e falha se surgir código sem teste.
+
+### Alcance hoje (medido: `docs/COBERTURA.md`, gerado)
+- **91% das linhas de código** executadas por algum teste: app `js/` ~97% (`js/moldes` 100%, `js/telas` ~89%), motores `build/` ~83%.
+- **Buracos conhecidos no app**: `js/telas/colorir.js`, `reguadesenho.js`, `telas/ajustes.js`, `aparelho.js`, `ondeparou.js`, `telas/backup.js`, `telas/historias.js`, `registrar-sw.js`.
+- **Motores sem nenhum teste** (0%): `antes-depois*`, `capturas`, `vetorizar`, `arquivo-unico`, `icones`, `apagar-item`; `nova-brincadeira` só roda em cópia (não aparece na medição).
+- **Fora do alcance da medição**: `sw.js` (service worker real), CSS/visual (só `antes-depois` manual), `conteudo/` e `vendor/`.
+- Por onde começar a fechar buracos: 1º telas do app (Ajustes, Backup, Histórias, Colorir), 2º `ondeparou`/`registrar-sw`, 3º motores.
+
+### Trava de cobertura (regra de ouro antes de publicar)
+- `node build/tudo.js` completo liga `NODE_V8_COVERAGE` + `build/cobertura-gancho.js` (navegador) e a etapa `cobertura` compara com a base `build/fichas/cobertura.json`.
+- **Falha** se: arquivo novo tem mais de 10% das linhas sem teste; arquivo antigo ganhou mais de 2 linhas sem teste; `testes/t_*.js` não está em `etapas.json` (nunca roda). A saída lista os arquivos e linhas.
+- **Corrigir = escrever o teste** (`testes/t_<assunto>.js`, ampliar o existente se couber), pô-lo em `etapas.json` (lista, `navegador` se abrir o navegador, `mapa`), rodar `node build/tudo.js` até passar.
+- `node build/cobertura.js --arquivo js/x.js` mostra as linhas sem teste; `--fixar` regrava a base só depois de conferir (código que só mudou de lugar na refatoração, ou teste novo que subiu a cobertura); `--relatorio` atualiza `docs/COBERTURA.md`. Rodadas parciais (`--mudados`, `--rapido`) não medem.

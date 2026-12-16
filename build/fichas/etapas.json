@@ -78,9 +78,12 @@
     "t_elogios": "testes/t_elogios.js",
     "t_atividades": "testes/t_atividades.js",
     "t_figuras": "testes/t_figuras.js",
-    "t_importar_zip": "testes/t_importar_zip.js"
+    "t_importar_zip": "testes/t_importar_zip.js",
+    "t_cobertura": "testes/t_cobertura.js",
+    "cobertura": "build/cobertura.js --conferir"
   },
   "navegador": [
+    "cobertura",
     "t_avisoerro",
     "t_offline",
     "t_app",
@@ -1239,6 +1242,12 @@
     ],
     "testes/t_importar_zip.js": [
       "t_importar_zip"
+    ],
+    "build/cobertura": [
+      "t_cobertura"
+    ],
+    "testes/t_cobertura.js": [
+      "t_cobertura"
     ]
   }
 }

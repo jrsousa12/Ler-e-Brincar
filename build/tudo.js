@@ -68,7 +68,9 @@ function rodar(nome) {
     return { ok: !prob.length, resumo: prob.length ? `${prob.length} problema(s)` : 'ok', detalhe: prob.slice(0, 8) };
   }
   const [arq, ...args] = cmd.split(' ');
-  const r = spawnSync(process.execPath, [arq, ...args], { cwd: RAIZ, encoding: 'utf8', timeout: 180000 });
+  const env = { ...process.env };
+  if (nome === 'cobertura') ['NODE_V8_COVERAGE', 'NODE_OPTIONS'].forEach((k) => delete env[k]); // a conferência não entra na conta
+  const r = spawnSync(process.execPath, [arq, ...args], { cwd: RAIZ, encoding: 'utf8', timeout: 180000, env });
   const linhas = `${r.stdout || ''}${r.stderr || ''}`.trim().split('\n');
   const avisos = linhas.find((l) => /aviso\(s\)/.test(l));
   return { ok: r.status === 0, resumo: avisos || linhas[linhas.length - 1], detalhe: linhas.slice(-6) };
@@ -84,6 +86,16 @@ function principal(argv) {
   if (argv.includes('--rapido')) etapas = etapas.filter((n) => !FICHA.navegador.includes(n));
   if (soltos.length) console.log(`Sem etapa ligada (ver mapa na ficha): ${soltos.join(', ')}`);
   if (argv.includes('--lista')) { console.log(`Etapas: ${etapas.join(', ') || '(nenhuma)'}`); return 0; }
+
+  // Rodada completa: mede a cobertura (build/cobertura.js); parcial não mede, não há dados para comparar
+  if (!argv.includes('--mudados') && !argv.includes('--rapido')) {
+    const dir = path.join(RAIZ, 'build/previas/cobertura');
+    fs.rmSync(dir, { recursive: true, force: true });
+    fs.mkdirSync(dir, { recursive: true });
+    process.env.COBERTURA_DIR = dir;
+    process.env.NODE_V8_COVERAGE = path.join(dir, 'v8');
+    process.env.NODE_OPTIONS = `${process.env.NODE_OPTIONS || ''} -r ${path.join(__dirname, 'cobertura-gancho.js')}`.trim();
+  } else etapas = etapas.filter((n) => n !== 'cobertura');
 
   const falhas = [];
   for (const nome of etapas) {
