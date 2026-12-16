@@ -1,0 +1,152 @@
+# Lote 4A: 150 questões de Língua Portuguesa (tipo completar / molde troca)
+
+troca | O cachorro abana o rabo quando fica [feliz] no quintal. | Feliz se escreve com Z no final. | nivel=1 | erradas=felis/filiz
+troca | O [campo] de futebol da escola tem grama verde. | Antes de P e B usa-se M: campo. | nivel=1 | erradas=canpo/cãpo
+troca | A [bomba] de ar encheu o pneu da bicicleta. | Antes de P e B usa-se M: bomba. | nivel=1 | erradas=bonba/bõba
+troca | O [tempo] hoje está firme e ensolarado. | Antes de P e B usa-se M: tempo. | nivel=1 | erradas=tenpo/têmpo
+troca | A criança tocou o [tambor] na festa da escola. | Antes de P e B usa-se M: tambor. | nivel=1 | erradas=tanbor/tãbor
+troca | O [pássaro] cantou bem cedo no galho alto. | nivel=1
+troca | A [vassoura] ajuda a limpar a varanda de casa. | nivel=1
+troca | O [carro] azul estacionou perto da padaria. | Entre vogais, o som forte do R usa RR: carro. | nivel=1 | erradas=caro/caru
+troca | O [cachorro] latiu alegre quando o dono chegou. | nivel=1
+troca | A [chuva] molhou todas as plantas do jardim. | Chuva se escreve com CH. | nivel=1 | erradas=xuva/xuvaa
+troca | O [chapéu] de palha protege o rosto do sol. | nivel=1
+troca | O [peixe] nadava rápido no aquário de vidro. | Peixe se escreve com X. | nivel=1 | erradas=peiche/pexe
+troca | A [caixa] de papelão guardava os brinquedos novos. | Caixa se escreve com X. | nivel=1 | erradas=caicha/caxa
+troca | O [coelho] comeu a cenoura fresca na horta. | Coelho se escreve com LH. | nivel=1 | erradas=coelio/coêlho
+troca | A [folha] verde caiu devagar da árvore alta. | Folha se escreve com LH. | nivel=1 | erradas=folia/foia
+troca | A [abelha] voou direto para a flor amarela. | Abelha se escreve com LH. | nivel=1 | erradas=abelia/abeia
+troca | O [ninho] pequeno tinha dois ovinhos brancos. | Ninho se escreve com NH. | nivel=1 | erradas=ninio/ninhu
+troca | A [galinha] botou um ovo quentinho na palha. | Galinha se escreve com NH. | nivel=1 | erradas=galinia/galina
+troca | O [caminho] de pedra levava até o lago. | Caminho se escreve com NH. | nivel=1 | erradas=caminio/caminhu
+troca | A [criança] desenhou uma casa com lápis colorido. | nivel=1
+troca | O [palhaço] fez todos rirem no picadeiro. | nivel=1
+troca | A [maçã] vermelha estava doce e bem crocante. | nivel=1
+troca | O [balanço] do parque subia alto no vento. | nivel=1
+troca | A [nuvem] branca passou devagar pelo céu azul. | Nuvem termina com M. | nivel=1 | erradas=nuven/nuvei
+troca | O [trem] comprido apitou antes de cruzar a ponte. | Trem termina com M. | nivel=1 | erradas=tren/trei
+troca | O [pão] quentinho saiu do forno da padaria. | Pão se escreve com ÃO. | nivel=1 | erradas=pam/pau
+troca | A [mão] direita segurou o lápis com firmeza. | nivel=1
+troca | O [limão] azedo serve para fazer suco gelado. | Limão se escreve com ÃO. | nivel=1 | erradas=limam/limau
+troca | O [sol] brilhava forte na manhã de domingo. | Sol termina com L. | nivel=1 | erradas=sou/sól
+troca | O [azul] claro é a cor favorita de Lia. | Azul se escreve com Z e L no final. | nivel=1 | erradas=azuu/asul
+troca | O [papel] branco dobrou fácil virando um barco. | Papel termina com L. | nivel=1 | erradas=papeu/papéu
+troca | O [anel] brilhante caiu perto da mesa. | Anel termina com L. | nivel=1 | erradas=aneu/anéu
+troca | A [girafa] esticou o pescoço até as folhas. | nivel=1
+troca | O [gelo] derreteu rápido no copo de suco. | Antes de E, gelo se escreve com G. | nivel=1 | erradas=jelo/gelu
+troca | A [tigela] funda estava cheia de sopa morna. | Tigela se escreve com G. | nivel=1 | erradas=tijela/tigella
+troca | O [jeito] calmo de falar acalmou o cachorro. | Jeito se escreve com J. | nivel=1 | erradas=geito/jeitu
+troca | A [casa] tinha um jardim cheio de flores. | Entre vogais, o S sozinho tem som de Z: casa. | nivel=1 | erradas=caza/cassa
+troca | A [mesa] da cozinha ficou limpa para o almoço. | Entre vogais, o S sozinho tem som de Z: mesa. | nivel=1 | erradas=meza/messa
+troca | A [rosa] vermelha perfumava toda a varanda. | Entre vogais, o S sozinho tem som de Z: rosa. | nivel=1 | erradas=roza/rossa
+troca | O [vaso] azul ficava bem perto da janela. | Entre vogais, o S sozinho tem som de Z: vaso. | nivel=1 | erradas=vazo/vasso
+troca | A [bota] amarela manteve o pé sequinho na chuva. | Bota se escreve com B e um T. | nivel=1 | erradas=botta/vota
+troca | O [queijo] branco derreteu no pão quente. | Antes de E, o som de K usa QU: queijo. | nivel=1 | erradas=ceijo/queiju
+troca | O [leque] de papel refrescou a tarde quente. | Antes de E, o som de K usa QU: leque. | nivel=1 | erradas=lece/lequi
+troca | A [guia] turística mostrou as salas do museu. | Antes de I, o som de G usa GU: guia. | nivel=1 | erradas=gia/guiaa
+troca | A [água] limpa matou a sede após o jogo. | Água tem acento agudo no primeiro A e termina com UA. | nivel=1 | erradas=agua/ágoa
+troca | Pedro queria sair, [mas] começou a chover forte. | nivel=1
+troca | Ana pediu [mais] uma colher de salada. | nivel=1
+troca | O menino dormiu [mal] por causa do barulho. | nivel=1
+troca | O lobo da história não era [mau] de verdade. | nivel=1
+troca | Pão [e] leite formam um café simples. | nivel=1
+troca | Hoje o dia [é] perfeito para empinar pipa. | nivel=2
+troca | Lucas estudou muito, [mas] ficou nervoso na prova. | nivel=2
+troca | Precisamos de [mais] cadeiras para a reunião da sala. | nivel=2
+troca | Ela voltou cedo [porque] precisava ajudar a avó. | nivel=2
+troca | Você sabe [por que] o céu fica alaranjado à tarde? | nivel=2
+troca | Não entendi o [porquê] de tanta pressa na saída. | nivel=2
+troca | Ele ficou [mal] acostumado a dormir tarde. | nivel=2
+troca | O tempo [mau] trouxe vento forte e chuva. | nivel=2
+troca | Não sei [onde] guardei meu estojo azul hoje. | nivel=2
+troca | Para [aonde] vocês vão neste feriado de julho? | nivel=2
+troca | [Há] muitos livros interessantes na prateleira nova. | nivel=2
+troca | Daqui [a] duas semanas começa a feira cultural. | nivel=2
+troca | Vou [à] biblioteca trocar meu livro de aventuras. | nivel=2
+troca | A turma [tem] aula de música toda quarta-feira. | nivel=2
+troca | Os alunos [têm] cadernos organizados na mochila. | nivel=2
+troca | Vamos assistir à [sessão] de cinema às três horas. | nivel=2
+troca | Os livros infantis ficam na [seção] do fundo. | nivel=2
+troca | A [lâmpada] do corredor iluminou toda a entrada. | Antes de P usa-se M e há acento em LÂMPADA. | nivel=2 | erradas=lânpada/lampada
+troca | O [computador] da escola ajuda nas pesquisas diárias. | Antes de P usa-se M: computador. | nivel=2 | erradas=conputador/computadô
+troca | A [empada] de frango estava quentinha na cantina. | Antes de P usa-se M: empada. | nivel=2 | erradas=enpada/empadda
+troca | O [pente] azul desembaraçou o cabelo após o banho. | Antes de T usa-se N, nunca M. | nivel=2 | erradas=pemte/pênti
+troca | A [tinta] guache coloriu o cartaz da turma. | Antes de T usa-se N. | nivel=2 | erradas=timta/tînta
+troca | O [elefante] usou a tromba para beber água. | Antes de T usa-se N. | nivel=2 | erradas=elefamte/elefanti
+troca | A [ponte] de madeira ligava as duas margens. | Antes de T usa-se N. | nivel=2 | erradas=pomte/pônte
+troca | O [jardim] da praça ganhou novas mudas verdes. | Jardim se escreve com J e termina com M. | nivel=2 | erradas=jardin/gardim
+troca | A [viagem] de trem durou duas horas tranquilas. | O substantivo viagem se escreve com G e M. | nivel=2 | erradas=viajem/viagen
+troca | O [relógio] marcou exatamente nove horas da manhã. | Relógio se escreve com G e acento no Ó. | nivel=2 | erradas=relójio/relógeo
+troca | A [ferrugem] apareceu no portão antigo da garagem. | nivel=2
+troca | O [travesseiro] macio deixou a cama confortável. | nivel=2
+troca | A [bússola] apontou sempre para a direção norte. | nivel=2
+troca | O [professor] explicou a tarefa com muita paciência. | nivel=2
+troca | A [tartaruga] caminhou devagar pela areia da praia. | Tartaruga tem R fraco entre vogais. | nivel=2 | erradas=tartarruga/tataruga
+troca | A [garrafa] reutilizável manteve a água bem fresca. | Entre vogais, o som forte do R usa RR: garrafa. | nivel=2 | erradas=garafa/garrava
+troca | O [cachorro] dormiu tranquilo na almofada da sala. | nivel=2
+troca | A [xícara] branca estava cheia de chá morno. | nivel=2
+troca | O [xadrez] exige atenção antes de mover cada peça. | Xadrez começa com X e termina com Z. | nivel=2 | erradas=chadrez/xadres
+troca | A [mochila] pesada guardava livros e cadernos. | Mochila se escreve com CH. | nivel=2 | erradas=moxila/mochillha
+troca | O [chocalho] de sementes animou a roda musical. | nivel=2
+troca | A [borracha] apagou o risco errado sem rasgar. | nivel=2
+troca | O [carinho] da família acolheu o gatinho assustado. | nivel=2
+troca | A [colher] de pau misturou a massa do bolo. | Colher se escreve com LH e termina com R. | nivel=2 | erradas=colier/colhé
+troca | O [espelho] pequeno refletiu a luz da janela. | Espelho se escreve com E inicial e LH. | nivel=2 | erradas=espelio/ispelho
+troca | A [cozinha] cheirava a milho assado na tarde fria. | nivel=2
+troca | A [vizinha] trouxe um prato de biscoitos caseiros. | nivel=2
+troca | A [camisa] limpa estava pendurada no cabide azul. | Entre vogais, o S sozinho tem som de Z: camisa. | nivel=2 | erradas=camiza/camissa
+troca | A [paisagem] da serra tinha muitas árvores verdes. | nivel=2
+troca | O [balão] subiu alto no céu sem vento. | Balão termina com ÃO. | nivel=2 | erradas=balam/balau
+troca | O [coração] bateu mais forte depois da corrida. | nivel=2
+troca | A [fogueira] aqueceu a noite da festa junina. | nivel=2
+troca | A [preguiça] subiu devagar pelo galho da árvore. | nivel=2
+troca | Ele treinou bastante, [mas] o vento forte atrapalhou o chute. | nivel=3
+troca | Comemos [mais] frutas frescas desde que a horta cresceu. | nivel=3
+troca | A água ficou limpa [porque] passou por camadas de areia. | nivel=3
+troca | A professora perguntou [por que] o experimento mudou de cor. | nivel=3
+troca | Todos entenderam o [porquê] de separar o lixo reciclável. | nivel=3
+troca | O time jogou [mal] no primeiro tempo, depois melhorou. | nivel=3
+troca | O cheiro [mau] vinha da caixa de restos sem tampa. | nivel=3
+troca | Mostre no mapa [onde] fica o posto de saúde. | nivel=3
+troca | Ninguém sabia [aonde] a borboleta azul tinha voado. | nivel=3
+troca | [Há] três semanas a turma plantou mudas no pátio. | nivel=3
+troca | Chegaremos [à] estação de tratamento às nove horas. | nivel=3
+troca | Daqui [a] poucos dias faremos a apresentação do coral. | nivel=3
+troca | Cada grupo [tem] uma lupa para observar as folhas. | nivel=3
+troca | Os dois irmãos [têm] coleções parecidas de figurinhas. | nivel=3
+troca | O grupo reservou a última [sessão] do planetário municipal. | nivel=3
+troca | Encontrei o dicionário ilustrado na [seção] de pesquisa. | nivel=3
+troca | A [cessão] da quadra permitiu o ensaio da fanfarra. | nivel=3
+troca | O [termômetro] marcou vinte e seis graus na sombra. | Termômetro tem acento circunflexo no Ô. | nivel=3 | erradas=termometro/termômitro
+troca | A [experiência] do feijão provou a importância da luz. | Experiência se escreve com X e Ç/C. | nivel=3 | erradas=esperiência/experiênsia
+troca | A [exposição] de quadros atraiu muitas famílias no sábado. | Exposição se escreve com X e ÇÃO. | nivel=3 | erradas=esposição/exposissão
+troca | O [exercício] de leitura diária melhora a compreensão. | Exercício se escreve com X e C. | nivel=3 | erradas=ezercício/ecercício
+troca | A [excursão] ao parque estadual teve trilhas acessíveis. | Excursão se escreve com X e S. | nivel=3 | erradas=escursão/excurssão
+troca | O [desenho] técnico mostrava a sala vista de cima. | nivel=3
+troca | A [pesquisa] no dicionário tirou a dúvida da turma. | nivel=3
+troca | A [bússola] caseira girou até apontar para o norte. | nivel=3
+troca | A [composteira] transformou cascas em adubo escuro fértil. | Antes de P usa-se M. | nivel=3 | erradas=conposteira/composteia
+troca | A [temperatura] subiu bastante durante a segunda semana. | nivel=3
+troca | O [refrigerante] tem muito açúcar comparado ao suco natural. | Refrigerante se escreve com G. | nivel=3 | erradas=refrijerante/refrijeranti
+troca | A [gelatina] firmou depois de algumas horas no frio. | Antes de E, gelatina se escreve com G. | nivel=3 | erradas=jelatina/gelatinna
+troca | A [ferramenta] certa evitou estragar o parafuso da cadeira. | nivel=3
+troca | A [construção] da ponte em arco resistiu ao peso. | nivel=3
+troca | A [observação] das estrelas animou os alunos à noite. | nivel=3
+troca | A [organização] dos livros facilitou achar cada título. | nivel=3
+troca | A [imaginação] ajudou a criar fantasias sem gastar nada. | nivel=3
+troca | O [equilíbrio] na bicicleta veio depois de muito treino. | Equilíbrio começa com E e leva acento no Í. | nivel=3 | erradas=iquilíbrio/equilibrio
+troca | O [brinquedo] antigo voltou a funcionar após o conserto. | nivel=3
+troca | A [fogueira] de papel celofane simulou o som de fogo. | nivel=3
+troca | A [linguagem] clara ajuda todos a entenderem o recado. | Linguagem se escreve com GU e G. | nivel=3 | erradas=lingajem/lingagem
+troca | A [orquestra] tocou em perfeita sintonia na praça. | Antes de E usa-se QU: orquestra. | nivel=3 | erradas=orcestra/orquéstra
+troca | O [escorregador] do parque ficou seco logo após o sol. | Escorregador começa com E e tem RR. | nivel=3 | erradas=escoregador/iscorregador
+troca | A [borboleta] amarela saiu do casulo em uma manhã clara. | Borboleta se escreve com B e um T. | nivel=3 | erradas=borboletta/vorboleta
+troca | O [dinossauro] do museu tinha ossos enormes montados. | nivel=3
+troca | A [professora] elogiou a pesquisa feita em dupla. | nivel=3
+troca | A [engrenagem] do relógio precisava apenas de limpeza leve. | nivel=3
+troca | O [envelope] amarelo trouxe a carta da escola vizinha. | Antes de V usa-se N, e termina com E. | nivel=3 | erradas=envelopi/emvelope
+troca | A [hortaliça] fresca veio direto dos canteiros escolares. | Hortaliça começa com H e se escreve com Ç. | nivel=3 | erradas=ortaliça/hortalissa
+troca | O [campeonato] de leitura premiou quem leu três livros. | Antes de P usa-se M e tem E: campeonato. | nivel=3 | erradas=canpeonato/campionato
+troca | A [amizade] cresceu com a troca diária de receitas. | Amizade se escreve com Z e termina com E. | nivel=3 | erradas=amisade/amizadi
+troca | O [calendário] marcou os dias de regar os canteiros. | Calendário tem N antes de D e acento no Á. | nivel=3 | erradas=calendario/calemdário
+troca | A [natureza] recicla folhas secas quando há umidade. | nivel=3

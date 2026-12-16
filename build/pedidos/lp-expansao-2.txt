@@ -1,0 +1,152 @@
+# Lote 4B: 150 questões de Língua Portuguesa Nível 3 (multipla)
+
+inferencia | Leia: "Mariana guardou o casaco de lã e abriu as janelas para o sol entrar." O que mudou? | *O clima ficou quente. | A noite começou. | Choveu na rua. | Guardar o casaco e abrir a janela ao sol mostra que esquentou. | nivel=3
+inferencia | Leia: "Lucas colocou a coleira, pegou a sacolinha e foi até o portão." O que ele vai fazer? | Dar banho no gato. | *Passear com o cachorro. | Regar as flores. | Coleira e sacolinha na mão mostram que ele vai passear com o cão. | nivel=3
+inferencia | Leia: "A sala ficou em silêncio assim que as luzes se apagaram e a tela brilhou." Onde eles estão? | Na padaria. | No campo. | *No cinema. | Luzes apagadas e tela brilhando indicam uma sala de cinema. | nivel=3
+inferencia | Leia: "Bia olhou o relógio, pegou a mochila às pressas e correu para o ponto." Como ela estava? | *Atrasada. | Com sono. | Tranquila. | Olhar o relógio e correr às pressas mostra que estava atrasada. | nivel=3
+inferencia | Leia: "Pedro vestiu avental, separou farinha, ovos e ligou a batedeira." O que ele vai preparar? | Uma salada. | *Um bolo. | Um suco. | Farinha, ovos, avental e batedeira são usados para fazer bolo. | nivel=3
+inferencia | Leia: "O chão da varanda amanheceu cheio de poças e folhas caídas." O que aconteceu à noite? | Fez calor forte. | Varreu-se o pátio. | *Choveu e ventou. | Poças de água e folhas caídas indicam chuva e vento na madrugada. | nivel=3
+inferencia | Leia: "Sofia colocou o termômetro, tomou água morna e cobriu-se com manta." Como ela se sentia? | *Doente ou febril. | Animada para correr. | Com muito calor. | Usar termômetro e manta mostra cuidado por estar indisposta. | nivel=3
+inferencia | Leia: "Os jogadores suados abraçaram-se e levantaram a taça dourada." O que aconteceu? | Perderam a partida. | *Venceram o campeonato. | Começaram o treino. | Levantar a taça dourada mostra que ganharam a competição. | nivel=3
+inferencia | Leia: "Tiago riscou todas as tarefas da lista e fechou o caderno sorrindo." Como ele se sentiu? | Preocupado com a prova. | Cansado de escrever. | *Aliviado e satisfeito. | Riscar toda a lista e sorrir mostra dever cumprido. | nivel=3
+inferencia | Leia: "Dona Rosa desligou o forno e pôs luvas térmicas para segurar a forma." Por quê? | *A forma estava quente. | A forma estava suja. | Faltava energia. | Luvas térmicas protegem as mãos contra o calor do forno. | nivel=3
+inferencia | Leia: "As folhas secas cobriram o gramado e as tardes ficaram mais frescas." Qual estação chegou? | O verão. | *O outono. | A primavera. | Folhas secas caindo e tardes frescas caracterizam o outono. | nivel=3
+inferencia | Leia: "Gabriel limpou os óculos duas vezes, mas a névoa lá fora continuava." Por que não via longe? | Os óculos quebraram. | Era noite escura. | *Havia neblina na rua. | A névoa lá fora é neblina, não sujeira na lente. | nivel=3
+inferencia | Leia: "Helena escreveu o endereço no envelope e colou um selo no canto." O que ela vai fazer? | *Enviar uma carta. | Ler um livro. | Fazer um desenho. | Envelope com endereço e selo serve para enviar carta pelo correio. | nivel=3
+inferencia | Leia: "O padeiro tirou a assadeira e o cheiro doce encheu a calçada inteira." Por quê? | A loja fechou. | *Os pães assaram. | Choveu na rua. | Ao assar na padaria, o aroma espalha pela calçada. | nivel=3
+inferencia | Leia: "Caio encheu o regador, pois a terra do vaso estava clara e rachada." Como estava a planta? | Com excesso de chuva. | Cheia de flores. | *Precisando de água. | Terra clara e rachada indica falta de água. | nivel=3
+inferencia | Leia: "Laura treinou o texto em voz alta diante do espelho do quarto." Para que ela treinava? | *Para uma apresentação. | Para dormir cedo. | Para lavar o vidro. | Treinar em voz alta diante do espelho ajuda em apresentações. | nivel=3
+inferencia | Leia: "Davi juntou moedas no cofrinho por meses até completar o valor do jogo." O que ele praticou? | Pressa nas compras. | *Paciência e economia. | Troca de brinquedos. | Guardar moedas por meses mostra planejamento e paciência. | nivel=3
+inferencia | Leia: "Quando a ambulância ligou a sirene, todos os carros encostaram à direita." Por quê? | Para estacionar ali. | Para ouvir música. | *Para dar passagem. | Carros abrem caminho quando ouvem sirene de emergência. | nivel=3
+inferencia | Leia: "A turma apagou as luzes antes de sair para o recreio no pátio." O que praticaram? | *Economia de energia. | Medo do escuro. | Falta de atenção. | Apagar luzes de salas vazias evita desperdício de energia. | nivel=3
+inferencia | Leia: "O cachorrinho correu para trás do sofá assim que ouviu o trovão alto." O que ele sentiu? | Vontade de passear. | *Medo do barulho. | Fome de ração. | Esconder-se ao ouvir trovão mostra susto com o barulho. | nivel=3
+inferencia | Leia: "Ana trouxe guarda-sol, protetor e balde de plástico na sacola." Aonde ela vai? | Ao museu. | À biblioteca. | *À praia. | Guarda-sol, protetor e baldinho são itens típicos de praia. | nivel=3
+inferencia | Leia: "Pedro conferiu a validade do leite antes de colocar na geladeira." Por que ele fez isso? | *Para garantir alimento bom. | Para contar as letras. | Para beber mais rápido. | Conferir a validade evita consumir produtos estragados. | nivel=3
+inferencia | Leia: "O menino agradeceu e cedeu seu assento no ônibus à senhora de bengala." Qual atitude teve? | Pressa de descer. | *Educação e respeito. | Distração na janela. | Ceder lugar a idosos demonstra respeito e gentileza. | nivel=3
+inferencia | Leia: "As formigas carregavam folhas sem parar antes de o céu escurecer." O que pareciam prever? | O nascimento do sol. | O fim do verão. | *A chegada da chuva. | Céu escurecendo anuncia chuva, e formigas correm para o ninho. | nivel=3
+inferencia | Leia: "Júlia leu o manual antes de montar o jogo de peças pequenas." Por que fez isso? | *Para montar corretamente. | Para rasgar o papel. | Para guardar a caixa. | Ler o manual evita erros na montagem. | nivel=3
+inferencia | Leia: "O semáforo ficou vermelho e os pedestres aguardaram na calçada." O que eles respeitaram? | O horário da escola. | *As regras de trânsito. | O apito do guarda. | Esperar o sinal abrir na calçada segue a segurança do trânsito. | nivel=3
+inferencia | Leia: "Mateus separou garrafas limpas das cascas de frutas na cozinha." O que ele fazia? | Salada de frutas. | Lavagem de pratos. | *Coleta seletiva. | Separar recicláveis de orgânicos é coleta seletiva. | nivel=3
+inferencia | Leia: "Vovô colocou os óculos de leitura para conferir a bula do remédio." Por que usou os óculos? | *As letras eram pequenas. | Estava muito escuro. | Queria dormir cedo. | Bulas têm letras miúdas que exigem óculos para ler. | nivel=3
+inferencia | Leia: "A professora pediu silêncio e distribuiu as folhas viradas para baixo." O que vai começar? | A hora do recreio. | *Uma prova ou atividade. | A aula de canto. | Folhas viradas para baixo em silêncio indicam início de avaliação. | nivel=3
+inferencia | Leia: "O patinho seguiu a mãe em fila até a beira do lago calmo." Como ele aprendia? | Voando bem alto. | Nadando sozinho. | *Observando e imitando. | Filhotes seguem a mãe para aprender com segurança. | nivel=3
+inferencia | Leia: "Bruno usou capacete e joelheiras antes de subir no patinete." Com o que se preocupou? | *Com a própria segurança. | Com a cor da roupa. | Com a velocidade. | Equipamentos de proteção previnem machucados em quedas. | nivel=3
+inferencia | Leia: "Clara guardou o marcador entre as páginas antes de fechar o livro." Para quê? | Enfeitar a estante. | *Saber onde parou. | Devolver à loja. | O marcador indica a página exata para continuar depois. | nivel=3
+inferencia | Leia: "O vento forte balançou a placa e derrubou o boné de Lucas." Como estava o tempo? | Bem abafado. | Seco e parado. | *Ventando muito. | Placa balançando e boné voando mostram vento forte. | nivel=3
+inferencia | Leia: "A cozinheira provou o caldo com a colher antes de servir." Por que ela provou? | *Conferir o tempero. | Esfriar a panela. | Limpar a colher. | Provar o caldo garante que o sabor e o sal estejam certos. | nivel=3
+inferencia | Leia: "Os alunos formaram roda e ouviram o colega sem interromper." O que praticaram? | Corrida no pátio. | *Respeito ao outro. | Leitura em voz alta. | Ouvir sem interromper demonstra respeito na conversa. | nivel=3
+inferencia | Leia: "Tiago colocou a planta perto da janela onde bate luz de manhã." Por quê? | O vaso estava sujo. | Não cabia na mesa. | *Plantas precisam de sol. | A luz solar é essencial para a planta crescer. | nivel=3
+inferencia | Leia: "Na estante, os livros estavam organizados de A até Z." Qual critério usaram? | *Ordem alfabética. | Cor das capas. | Tamanho dos livros. | Organizar de A até Z segue a ordem alfabética. | nivel=3
+inferencia | Leia: "Quando o telefone tocou, a mãe baixou o som da televisão." Por quê? | Porque acabou o programa. | *Para ouvir melhor a chamada. | Porque ia sair de casa. | Baixar a TV evita barulho durante a conversa. | nivel=3
+inferencia | Leia: "Enzo deu meia volta ao ver a poça funda bloqueando a calçada." Por quê? | Para pular bem alto. | Porque esqueceu a chave. | *Para não molhar os pés. | Desviar da poça evita molhar os sapatos. | nivel=3
+inferencia | Leia: "A turma comemorou batendo palmas quando o teatro terminou." O que acharam da peça? | *Gostaram muito. | Acharam demorada. | Não entenderam nada. | Aplaudir no fim mostra aprovação e alegria. | nivel=3
+sinonimo | Qual palavra tem o mesmo sentido de "enorme"? | Pequeno | *Gigante | Estreito | "Enorme" e "gigante" indicam algo muito grande. | nivel=3
+sinonimo | Qual palavra tem o mesmo sentido de "auxiliar"? | Atrapalhar | Esconder | *Ajudar | "Auxiliar" significa "ajudar" alguém. | nivel=3
+sinonimo | Qual palavra tem o mesmo sentido de "tranquilo"? | *Calmo | Agitado | Ruidoso | "Tranquilo" é sinônimo de "calmo". | nivel=3
+sinonimo | Qual palavra tem o mesmo sentido de "início"? | Fim | *Começo | Meio | "Início" quer dizer "começo". | nivel=3
+sinonimo | Qual palavra tem o mesmo sentido de "distante"? | Perto | Junto | *Longe | "Distante" significa "longe". | nivel=3
+sinonimo | Qual palavra tem o mesmo sentido de "perfumado"? | *Cheiroso | Sem cheiro | Azado | "Perfumado" é sinônimo de "cheiroso". | nivel=3
+sinonimo | Qual palavra tem o mesmo sentido de "corajoso"? | Tímido | *Valente | Medroso | "Corajoso" tem o mesmo sentido de "valente". | nivel=3
+sinonimo | Qual palavra tem o mesmo sentido de "dialogar"? | Calar | Correr | *Conversar | "Dialogar" significa "conversar". | nivel=3
+sinonimo | Qual palavra tem o mesmo sentido de "observar"? | *Olhar | Ignorar | Dormir | "Observar" quer dizer "olhar" com atenção. | nivel=3
+sinonimo | Qual palavra tem o mesmo sentido de "moradia"? | Rua | *Casa | Praça | "Moradia" significa "casa" ou habitação. | nivel=3
+sinonimo | Qual palavra tem o mesmo sentido de "frágil"? | Forte | Duro | *Delicado | "Frágil" é sinônimo de "delicado". | nivel=3
+sinonimo | Qual palavra tem o mesmo sentido de "antigo"? | *Velho | Novo | Recente | "Antigo" tem o mesmo sentido de "velho". | nivel=3
+sinonimo | Qual palavra tem o mesmo sentido de "construir"? | Destruir | *Montar | Quebrar | "Construir" equivale a "montar" ou erguer. | nivel=3
+sinonimo | Qual palavra tem o mesmo sentido de "preservar"? | Estragar | Jogar | *Cuidar | "Preservar" significa "cuidar" e proteger. | nivel=3
+sinonimo | Qual palavra tem o mesmo sentido de "escuro"? | *Sombrio | Claro | Iluminado | "Escuro" e "sombrio" têm sentidos próximos. | nivel=3
+sinonimo | Qual palavra tem o mesmo sentido de "desejar"? | Recusar | *Querer | Esquecer | "Desejar" significa "querer". | nivel=3
+antonimo | Qual palavra é o contrário de "cheio"? | Largo | Pesado | *Vazio | "Vazio" é o antônimo de "cheio". | nivel=3
+antonimo | Qual palavra é o contrário de "macio"? | *Duro | Leve | Fofo | "Duro" é o contrário de "macio". | nivel=3
+antonimo | Qual palavra é o contrário de "claro"? | Branco | *Escuro | Brilhante | "Escuro" é o antônimo de "claro". | nivel=3
+antonimo | Qual palavra é o contrário de "quente"? | Morno | Seco | *Frio | "Frio" é o contrário de "quente". | nivel=3
+antonimo | Qual palavra é o contrário de "subir"? | *Descer | Pular | Correr | "Descer" é o antônimo de "subir". | nivel=3
+antonimo | Qual palavra é o contrário de "abrir"? | Soltar | *Fechar | Mover | "Fechar" é o contrário de "abrir". | nivel=3
+antonimo | Qual palavra é o contrário de "comprido"? | Alto | Grande | *Curto | "Curto" é o antônimo de "comprido". | nivel=3
+antonimo | Qual palavra é o contrário de "limpo"? | *Sujo | Novo | Seco | "Sujo" é o contrário de "limpo". | nivel=3
+antonimo | Qual palavra é o contrário de "silêncio"? | Calma | *Barulho | Paz | "Barulho" é o antônimo de "silêncio". | nivel=3
+antonimo | Qual palavra é o contrário de "ganhar"? | Achar | Juntar | *Perder | "Perder" é o contrário de "ganhar". | nivel=3
+antonimo | Qual palavra é o contrário de "verdade"? | *Mentira | História | Ideia | "Mentira" é o antônimo de "verdade". | nivel=3
+antonimo | Qual palavra é o contrário de "cedo"? | Logo | *Tarde | Agora | "Tarde" é o contrário de "cedo". | nivel=3
+antonimo | Qual palavra é o contrário de "leve"? | Fino | Baixo | *Pesado | "Pesado" é o antônimo de "leve". | nivel=3
+antonimo | Qual palavra é o contrário de "molhado"? | *Seco | Frio | Liso | "Seco" é o contrário de "molhado". | nivel=3
+antonimo | Qual palavra é o contrário de "amigo"? | Colega | *Inimigo | Vizinho | "Inimigo" é o antônimo de "amigo". | nivel=3
+antonimo | Qual palavra é o contrário de "sempre"? | Logo | Hoje | *Nunca | "Nunca" é o contrário de "sempre". | nivel=3
+antonimo | Qual palavra é o contrário de "dentro"? | *Fora | Perto | Aqui | "Fora" é o antônimo de "dentro". | nivel=3
+gramatica | Na frase "O gato branco dormiu", qual palavra é um adjetivo (característica)? | gato | *branco | dormiu | "Branco" dá uma característica ao substantivo "gato". | nivel=3
+gramatica | Na frase "A menina correu rápido", qual palavra indica a ação (verbo)? | menina | rápido | *correu | "Correu" é o verbo que mostra a ação. | nivel=3
+gramatica | Qual palavra é um substantivo (dá nome a algo)? | *caderno | bonito | cantar | "Caderno" nomeia um objeto, por isso é substantivo. | nivel=3
+gramatica | Qual palavra é um verbo (indica ação)? | lápis | *escrever | azul | "Escrever" indica uma ação, sendo um verbo. | nivel=3
+gramatica | Qual palavra é um adjetivo (qualidade)? | árvore | brincar | *alegre | "Alegre" indica uma característica ou estado. | nivel=3
+gramatica | Qual é o plural correto da palavra "cão"? | *cães | cãos | cãeses | O plural de "cão" é "cães". | nivel=3
+gramatica | Qual é o plural correto da palavra "balão"? | balãos | *balões | balães | O plural de "balão" é "balões". | nivel=3
+gramatica | Qual é o plural correto da palavra "jornal"? | jornals | jornales | *jornais | Palavras terminadas em AL fazem plural em AIS: jornais. | nivel=3
+gramatica | Qual é o plural correto da palavra "anel"? | *anéis | anels | anêis | O plural de "anel" é "anéis". | nivel=3
+gramatica | Qual é o plural correto da palavra "flor"? | flors | *flores | floris | O plural de "flor" é "flores". | nivel=3
+gramatica | Qual é o aumentativo da palavra "casa"? | casinha | casebre | *casarão | "Casarão" indica uma casa muito grande. | nivel=3
+gramatica | Qual é o diminutivo da palavra "livro"? | *livrinho | livrão | livraria | "Livrinho" indica um livro pequeno. | nivel=3
+gramatica | Qual é o feminino de "leão"? | leona | *leoa | leoina | O feminino de "leão" é "leoa". | nivel=3
+gramatica | Qual é o feminino de "ator"? | atora | atore | *atriz | O feminino de "ator" é "atriz". | nivel=3
+gramatica | Qual frase está com a concordância correta? | *As flores estão lindas. | As flores está linda. | A flores estão lindas. | No plural, artigo, substantivo e verbo combinam: "As flores estão lindas". | nivel=3
+gramatica | Na frase "Comprei três maçãs doces", qual palavra é o adjetivo? | maçãs | *doces | comprei | "Doces" caracteriza as maçãs. | nivel=3
+gramatica | Na frase "Pedro abriu a porta devagar", quem praticou a ação? | a porta | devagar | *Pedro | Pedro é o sujeito que praticou a ação de abrir. | nivel=3
+gramatica | Qual palavra está no tempo passado? | *brincou | brinca | brincará | "Brincou" indica algo que já aconteceu. | nivel=3
+gramatica | Qual palavra está no tempo futuro? | viajou | *viajará | viaja | "Viajará" indica algo que ainda vai acontecer. | nivel=3
+gramatica | Qual palavra está no tempo presente? | estudou | estudará | *estuda | "Estuda" mostra uma ação que acontece agora. | nivel=3
+gramatica | Qual palavra é um pronome que substitui o nome de uma menina? | *ela | dele | nosso | "Ela" substitui um nome feminino. | nivel=3
+gramatica | Na frase "Nossa escola é organizada", qual palavra indica qualidade? | escola | *organizada | nossa | "Organizada" é o adjetivo que qualifica a escola. | nivel=3
+gramatica | Qual conjunto tem apenas verbos? | casa, pular, azul | mesa, cadeira, sol | *pular, ler, dormir | "Pular, ler e dormir" são ações (verbos). | nivel=3
+gramatica | Qual conjunto tem apenas substantivos? | *livro, bola, flor | correr, livro, bom | feliz, alto, verde | "Livro, bola e flor" nomeiam seres e objetos. | nivel=3
+gramatica | Qual palavra tem o mesmo gênero de "a caneta"? | o caderno | *a borracha | o lápis | "A borracha" também é um substantivo feminino. | nivel=3
+gramatica | Qual é o coletivo de muitos peixes juntos? | enxame | rebanho | *cardume | Um grupo grande de peixes chama-se "cardume". | nivel=3
+gramatica | Qual é o coletivo de muitas abelhas juntas? | *enxame | alcateia | bando | Um grupo de abelhas chama-se "enxame". | nivel=3
+gramatica | Qual palavra é proparoxítona (sílaba forte na antepenúltima)? | janela | *árvore | café | Em ÁR-vo-re a sílaba forte é a antepenúltima; toda proparoxítona leva acento. | nivel=3
+gramatica | Qual frase tem um pronome pessoal? | O livro tem figuras. | A escola abriu cedo. | *Nós gostamos de ler. | "Nós" é um pronome pessoal. | nivel=3
+pontuacao | Qual sinal usamos no fim de uma pergunta direta? | *Ponto de interrogação (?) | Ponto final (.) | Vírgula (,) | Perguntas diretas terminam com ponto de interrogação (?). | nivel=3
+pontuacao | Qual sinal usamos para mostrar espanto, alegria ou susto? | Ponto final (.) | *Ponto de exclamação (!) | Dois-pontos (:) | O ponto de exclamação (!) expressa emoção ou surpresa. | nivel=3
+pontuacao | Qual sinal indica quem vai falar em um diálogo? | Ponto de interrogação (?) | Vírgula (,) | *Travessão (—) | O travessão (—) marca o início da fala de um personagem. | nivel=3
+pontuacao | Qual sinal anuncia que uma fala ou lista vai começar? | *Dois-pontos (:) | Ponto final (.) | Ponto de exclamação (!) | Os dois-pontos (:) anunciam falas, explicações ou listas. | nivel=3
+pontuacao | Qual sinal separa itens de uma lista, como "maçã, uva e pera"? | Travessão (—) | *Vírgula (,) | Ponto final (.) | A vírgula (,) separa elementos em uma enumeração. | nivel=3
+pontuacao | Qual sinal encerra uma frase comum afirmativa? | Ponto de interrogação (?) | Dois-pontos (:) | *Ponto final (.) | Frases declarativas terminam com ponto final (.). | nivel=3
+pontuacao | Qual frase está pontuada corretamente para uma pergunta? | *Que horas são agora? | Que horas são agora! | Que horas são agora. | Como é uma pergunta, precisa do ponto de interrogação (?). | nivel=3
+pontuacao | Qual frase expressa admiração com a pontuação certa? | Que lindo arco-íris? | *Que lindo arco-íris! | Que lindo arco-íris, | Frases de admiração usam ponto de exclamação (!). | nivel=3
+pontuacao | Qual opção usa a vírgula corretamente na lista? | Comprei pão queijo, e leite. | Comprei, pão queijo e leite. | *Comprei pão, queijo e leite. | A vírgula separa "pão" e "queijo" antes do "e". | nivel=3
+pontuacao | Na frase "Mamãe perguntou: — Você já lanchou?", o travessão mostra: | *a fala da mãe | uma pergunta sem voz | o fim da história | O travessão indica o começo da fala da personagem. | nivel=3
+pontuacao | Qual sinal usamos quando deixamos um pensamento inacabado ou em suspense? | Ponto final (.) | *Reticências (...) | Vírgula (,) | As reticências (...) mostram pausa, dúvida ou continuação. | nivel=3
+pontuacao | Qual frase está corretamente pontuada? | Bom dia professora? | Bom dia: professora. | *Bom dia, professora! | Usa-se vírgula antes do chamamento ("professora") e exclamação na saudação. | nivel=3
+pontuacao | Em "Comprei três itens: lápis, régua e cola.", os dois-pontos servem para: | *apresentar uma lista | fazer uma pergunta | encerrar o texto | Os dois-pontos introduzem a enumeração dos itens. | nivel=3
+pontuacao | Qual frase precisa de ponto de interrogação no fim? | Eu guardei o livro ali | *Onde você guardou o livro | Que livro interessante | "Onde você guardou o livro" é uma pergunta. | nivel=3
+pontuacao | Qual frase precisa de ponto final no fim? | Qual é o seu livro favorito | Que história incrível | *A biblioteca abre às oito horas | "A biblioteca abre às oito horas" é uma afirmação simples. | nivel=3
+pontuacao | Qual frase precisa de ponto de exclamação no fim? | *Parabéns pelo ótimo trabalho | A prova será amanhã | Você leu o capítulo todo | "Parabéns pelo ótimo trabalho" expressa entusiasmo. | nivel=3
+pontuacao | Qual opção separa corretamente a cidade e a data no cabeçalho? | Belém 16, de dezembro. | *Belém, 16 de dezembro. | Belém: 16 de dezembro? | Em cabeçalhos, coloca-se vírgula após o nome do lugar. | nivel=3
+pontuacao | Para que servem as aspas (" ") em um texto? | Separar sílabas no fim. | Indicar uma pergunta. | *Destacar citações ou falas. | Aspas destacam falas exatas, títulos ou palavras especiais. | nivel=3
+pontuacao | Qual frase usa corretamente o ponto final e a maiúscula? | *O sol nasceu. A manhã começou. | O sol nasceu, a manhã começou. | O sol nasceu, a manhã começou! | Após ponto final, a frase seguinte começa com letra maiúscula. | nivel=3
+pontuacao | Qual sinal indica pausa breve dentro da frase? | Ponto de exclamação (!) | *Vírgula (,) | Ponto final (.) | A vírgula marca pequenas pausas e separações na frase. | nivel=3
+pontuacao | Em "— Olá, amigo!", o primeiro sinal é: | uma vírgula | dois-pontos | *um travessão | O traço maior antes da fala chama-se travessão. | nivel=3
+pontuacao | Qual frase está pontuada como ordem ou pedido forte? | *Feche a porta, por favor! | Feche a porta por favor? | Feche a porta: por favor. | Pedidos enfáticos podem terminar com exclamação (!). | nivel=3
+pontuacao | Qual frase usa os dois-pontos corretamente antes da fala? | Pedro disse —: Vamos brincar! | *Pedro disse: — Vamos brincar! | Pedro disse? — Vamos brincar! | Colocam-se dois-pontos antes de iniciar a fala com travessão. | nivel=3
+pontuacao | Em "Sim, eu já terminei a lição.", a vírgula separa: | o verbo "terminei" | o final da frase | *a palavra inicial "Sim" | Usa-se vírgula depois de "Sim" ou "Não" no início da resposta. | nivel=3
+pontuacao | Qual sinal falta em "Quantos anos você tem___"? | *? | . | : | É uma pergunta, portanto falta o ponto de interrogação (?). | nivel=3
+grafia | borboleta | 🦋 | nivel=3 | erradas=borboletta/vorboleta
+grafia | passarinho | 🐦 | nivel=3
+grafia | chocolate | 🍫 | nivel=3 | erradas=xocolate/chocolati
+grafia | bicicleta | 🚲 | nivel=3 | erradas=bisicleta/bicicreta
+grafia | tartaruga | 🐢 | nivel=3 | erradas=tartarruga/tataruga
+grafia | elefante | 🐘 | nivel=3 | erradas=elefamte/ilifante
+grafia | girassol | 🌻 | nivel=3
+grafia | refrigerante | 🥤 | nivel=3 | erradas=refrijerante/refrigirante
+grafia | professora | 👩‍🏫 | nivel=3
+grafia | biblioteca | 📚 | nivel=3 | erradas=bibrioteca/bibliotéca
+grafia | escorregador | 🛝 | nivel=3 | erradas=escoregador/iscorregador
+grafia | computador | 💻 | nivel=3 | erradas=conputador/computadô
+grafia | brincadeira | 🎈 | nivel=3 | erradas=brincadera/brimcadeira
+grafia | felicidade | 😊 | nivel=3 | erradas=felissidade/felicidad
+grafia | experiência | 🔬 | nivel=3 | erradas=esperiência/experiênsia
+grafia | excursão | 🚌 | nivel=3 | erradas=escursão/excurssão
+grafia | travesseiro | 🛏️ | nivel=3
+grafia | chocalho | 🥁 | nivel=3
+grafia | enxurrada | 🌧️ | nivel=3
+grafia | caminhão | 🚚 | nivel=3
+sinonimo | Qual palavra tem o mesmo sentido de "cautela"? | *Cuidado | Pressa | Descuido | "Cautela" significa "cuidado" ou atenção. | nivel=3
+antonimo | Qual palavra é o contrário de "escasso"? | Raro | *Abundante | Pouco | "Abundante" indica grande quantidade, o contrário de "escasso". | nivel=3
+gramatica | Qual palavra é um advérbio de tempo? | ali | *ontem | bonito | "Ontem" indica quando algo aconteceu (tempo). | nivel=3

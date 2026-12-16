@@ -1,0 +1,211 @@
+# Lote 2: +204 palavras de Sílabas (100 Nível 1, 79 Nível 2, 25 Nível 3) -> total 400
+
+# --- NÍVEL 1 ---
+BA-Ú | 🧰 | Caixa antiga onde se guardam tesouros. | nivel=1
+BO-NÉ | 🧢 | Vai na cabeça para proteger do sol.
+CA-JU | 🌰 | Fruta macia com uma castanha na ponta.
+CO-PO | 🥤 | Usamos para beber água ou suco.
+DA-MA | ♟️ | Peça redonda de um jogo de tabuleiro.
+DE-DO | 👆 | Fica na ponta da mão ou do pé.
+DO-CE | 🍬 | Tem sabor de açúcar como bala ou pudim.
+FA-DA | 🧚 | Personagem mágica com asas pequenas.
+FI-TA | 🎀 | Usada para fazer laço no presente.
+FO-TO | 📷 | Imagem tirada com a câmera.
+FU-BÁ | 🌽 | Farinha amarela de milho usada no bolo.
+GA-LO | 🐓 | Ave da fazenda que canta bem cedo.
+GI-BI | 💬 | Revistinha cheia de histórias em quadrinhos.
+GO-MA | 🫧 | Massa macia usada para colar papéis.
+GO-TA | 💧 | Pingo pequeno de água ou chuva.
+GU-RI | 👦 | Jeito carinhoso de chamar um menino.
+JA-CA | 🍈 | Fruta bem grande e verde cheia de gomos.
+JA-TO | ✈️ | Avião muito veloz que cruza o céu.
+JI-PE | 🚙 | Carro forte que anda na estrada de terra.
+JO-GO | 🎮 | Brincadeira com regras para se divertir.
+LA-ÇO | 🎀 | Nó bonito feito com fita ou cadarço.
+LA-GO | 🏞️ | Grande espelho de água cercado por terra.
+LA-MA | 🟤 | Terra molhada que suja o sapato na chuva.
+LE-ÃO | 🦁 | Rei da selva com juba grande. | nivel=1
+LI-MA | 🍋 | Fruta cítrica parecida com o limão.
+LI-XO | 🗑️ | O que jogamos fora na lixeira certa.
+LO-JA | 🏪 | Lugar onde compramos roupas ou brinquedos.
+LO-TE | 🧱 | Pedaço de terreno vazio para construir.
+LU-PA | 🔍 | Lente que faz as letras parecerem maiores.
+MA-GO | 🧙 | Personagem de chapéu pontudo que faz mágicas.
+MA-IO | 📅 | Quinto mês do ano no calendário. | nivel=1
+MA-NO | 👦 | Apelido carinhoso para irmão ou amigo.
+MA-TO | 🌿 | Capim alto que cresce no terreno.
+ME-IA | 🧦 | Peça de pano vestida antes do tênis. | nivel=1
+MO-FO | 🍞 | Mancha verde que aparece no pão velho.
+MO-LA | 🌀 | Peça enrolada de metal que pula e estica.
+MU-DA | 🌱 | Plantinha pequena pronta para plantar no vaso.
+MU-RO | 🧱 | Parede alta que cerca o quintal da casa.
+NA-BO | 🥕 | Raiz branca e roxa usada na sopa.
+NA-TA | 🥛 | Camada cremosa que sobe no leite fervido.
+NE-VE | ❄️ | Água congelada que cai branca no frio.
+NO-ME | 🏷️ | Como cada pessoa ou coisa é chamada.
+NO-TA | 📝 | Recado curto escrito em papel pequeno.
+NU-CA | 👤 | Parte de trás do pescoço, abaixo do cabelo.
+PA-PA | 🥣 | Comida bem amassadinha para o bebê.
+PE-NA | 🪶 | Cobre o corpo dos passarinhos e ajuda a voar.
+PE-RA | 🍐 | Fruta doce, verde ou amarela, mais fina em cima.
+PE-SO | 🏋️ | Medida de quanto algo é leve ou pesado.
+PI-CO | ⛰️ | Ponta mais alta de uma montanha.
+PI-NO | 🎳 | Peça em pé que derrubamos no boliche.
+PO-ÇO | 🕳️ | Buraco fundo no chão de onde se tira água.
+PO-TE | 🫙 | Recipiente com tampa para guardar comida.
+PU-LO | 🦘 | Salto dado tirando os dois pés do chão.
+RA-BO | 🐕 | Cauda que o cachorro abana quando está feliz.
+RA-IO | ⚡ | Luz forte que corta o céu na tempestade. | nivel=1
+RE-MO | 🚣 | Pá comprida usada para empurrar o barco na água.
+RI-MA | 🎵 | Palavras com som parecido no fim do verso.
+RI-SO | 😄 | Expressão alegre quando achamos algo engraçado.
+RO-BÔ | 🤖 | Máquina que faz tarefas como um ajudante.
+RO-SA | 🌹 | Flor perfumada de várias cores no jardim.
+RO-TA | 🗺️ | Caminho marcado para ir de um lugar a outro.
+RU-A | 🛣️ | Caminho entre as casas onde passam carros. | nivel=1
+SA-CO | 🛍️ | Embalagem grande para carregar compras.
+SA-LA | 🛋️ | Cômodo da casa onde fica o sofá.
+SE-LO | 📮 | Quadradinho colado no envelope da carta.
+SI-RI | 🦀 | Bicho pequeno da praia que anda de lado.
+SO-LO | 🌍 | Terra onde pisamos e plantamos sementes.
+SO-MA | ➕ | Conta de juntar dois ou mais números.
+SO-NO | 😴 | Vontade de fechar os olhos e dormir.
+TA-ÇA | 🏆 | Prêmio dourado entregue ao campeão do jogo.
+TA-TU | 🦔 | Bicho com casco duro que cava buracos na terra.
+TE-LA | 🖼️ | Tecido esticado onde o pintor faz quadros.
+TE-MA | 📚 | Assunto principal de uma conversa ou livro.
+TI-ME | ⚽ | Grupo de jogadores que joga junto.
+TI-PO | 🏷️ | Jeito ou modelo de alguma coisa.
+TO-CA | 🕳️ | Casinha cavada na terra por coelhos ou formigas.
+TO-PO | 🏔️ | Lugar mais alto de um prédio ou morro.
+TU-DO | 🌍 | Conjunto inteiro sem deixar nada de fora.
+VA-GA | 🅿️ | Espaço livre para estacionar o carro.
+VA-LE | 🏞️ | Terreno baixo entre duas montanhas altas.
+VA-RA | 🎣 | Haste comprida usada para pescar peixes.
+VI-GA | 🏗️ | Peça forte que segura o teto da casa.
+ZO-NA | 🗺️ | Região ou parte marcada de uma cidade.
+CA-BO | 🔌 | Fio grosso que liga o aparelho à tomada.
+BE-CO | 🏘️ | Rua bem estreita entre duas casas.
+BI-CO | 🐦 | Ponta dura da boca dos passarinhos.
+BO-DE | 🐐 | Animal de barbicha que vive no sítio.
+BU-LE | 🫖 | Recipiente com bico usado para servir chá.
+CA-PA | 🦸 | Pano comprido usado nas costas por heróis.
+CE-RA | 🕯️ | Material macio de abelha usado em velas.
+CI-PÓ | 🌿 | Planta comprida que se enrola nas árvores.
+CU-BO | 🧊 | Bloco quadrado com seis faces iguais.
+DU-NA | 🏜️ | Morro de areia formado pelo vento na praia.
+FA-CA | 🔪 | Talher usado para cortar pão ou frutas.
+FI-GO | 🍈 | Fruta roxa e doce que cresce na figueira.
+KI-WI | 🥝 | Fruta marrom por fora e verde por dentro.
+LE-ME | ⛵ | Peça atrás do barco usada para guiar a direção.
+MO-DA | 👗 | Jeito de vestir roupas em cada época.
+MU-LA | 🐴 | Animal forte parecido com o cavalo.
+PE-RU | 🦃 | Ave grande de penas escuras da fazenda.
+
+# --- NÍVEL 2 ---
+CA-BA-NA | 🏕️ | Abrigo simples feito na mata ou praia.
+CA-CA-U | 🍫 | Fruto usado para fazer chocolate. | nivel=2
+CA-DE-A-DO | 🔒 | Tranca de metal que fecha com chave. | nivel=2
+CA-JU-EI-RO | 🌳 | Árvore que dá caju e castanha. | nivel=2
+CA-NE-LA | 🦵 | Parte da perna abaixo do joelho.
+CA-PA-CE-TE | 🪖 | Proteção dura usada na cabeça ao pedalar.
+CA-RA-ME-LO | 🍮 | Doce dourado feito com açúcar derretido.
+CA-SA-CO | 🧥 | Roupa quentinha usada nos dias frios.
+CA-VA-LE-TE | 🎨 | Apoio de madeira que segura a tela do pintor.
+CE-RE-JEI-RA | 🌸 | Árvore cheia de flores rosadas que dá cerejas. | nivel=2
+CI-DA-DE | 🏙️ | Lugar com muitas ruas, prédios e casas.
+CI-NE-MA | 🎬 | Sala escura com tela gigante para ver filmes.
+CO-CU-RU-TO | ⛰️ | O ponto mais alto de uma subida.
+CO-ME-TA | ☄️ | Astro com cauda brilhante que passa no espaço.
+CU-I-DA-DO | 🩹 | Atenção para não se machucar. | nivel=2
+DO-MI-NÓ | 🁣 | Jogo de peças pretas com pontinhos brancos.
+FE-RI-A-DO | 📅 | Dia de folga sem aula no calendário. | nivel=2
+FI-GU-RA | 🖼️ | Imagem desenhada ou colada no álbum.
+GE-LA-DEI-RA | 🧊 | Aparelho da cozinha que conserva alimentos frios. | nivel=2
+GO-I-A-BA | 🍈 | Fruta doce com casca verde e polpa rosa. | nivel=2
+JA-BU-TI | 🐢 | Parente da tartaruga que vive na terra.
+LE-GU-ME | 🥕 | Alimento saudável da horta como cenoura ou chuchu.
+LI-MO-NA-DA | 🍋 | Suco refrescante feito com limão e água.
+MA-DEI-RA | 🪵 | Material firme tirado do tronco das árvores. | nivel=2
+MA-MA-DEI-RA | 🍼 | Garrafinha com bico para o bebê tomar leite. | nivel=2
+MA-RI-PO-SA | 🦋 | Inseto parecido com a borboleta que voa à noite.
+ME-DI-DA | 📏 | Resultado ao usar régua ou balança.
+ME-LA-DO | 🍯 | Calda doce e grossa feita de cana.
+MI-NI-A-TU-RA | 🔎 | Versão bem pequenininha de um objeto. | nivel=2
+MU-SI-CA | 🎵 | Som bonito cantado ou tocado em instrumentos.
+NA-TU-RE-ZA | 🌳 | Conjunto de plantas, bichos, rios e montanhas.
+NO-VE-LO | 🧶 | Bola enrolada de linha para tricô ou crochê.
+O-LI-VEI-RA | 🫒 | Árvore que dá azeitonas verdes ou pretas. | nivel=2
+PA-DA-RI-A | 🥖 | Lugar onde se faz e vende pão quentinho. | nivel=2
+PA-PE-LÃO | 📦 | Papel grosso e firme usado em caixas. | nivel=2
+PA-RA-FU-SO | 🔩 | Peça com rosca usada para prender madeira ou metal.
+PA-TI-NE-TE | 🛴 | Brinquedo com duas rodas e guidão para empurrar com o pé.
+PE-DI-DO | 📝 | Solicitação feita com educação a alguém.
+PE-LI-CA-NO | 🐦 | Ave marinha com bolsa grande no bico.
+PE-RU-CA | 💇 | Cabelo postiço usado em fantasias de teatro.
+PI-CA-PAU | 🐦 | Ave que bate o bico rápido no tronco. | nivel=2
+PI-RA-MI-DE | 🔺 | Construção antiga com base larga e ponta no alto.
+RA-BA-NE-TE | 🥬 | Raiz vermelha por fora e branca por dentro.
+RE-CEI-TA | 📜 | Lista de passos para preparar um alimento. | nivel=2
+RE-LÓ-GIO | ⏰ | Aparelho que marca as horas e minutos. | nivel=2
+RO-DO-VI-A | 🛣️ | Estrada larga onde viajam carros e ônibus. | nivel=2
+SA-BO-NE-TE | 🧼 | Usado no banho para limpar e perfumar.
+SA-CA-DA | 🏠 | Varanda pequena no andar de cima da casa.
+SI-RE-NE | 🚨 | Som alto que avisa a chegada de ambulância.
+TA-BU-LEI-RO | ♟️ | Prancha quadriculada usada para jogar xadrez ou damas. | nivel=2
+TE-LE-FO-NE | 📞 | Aparelho usado para conversar com quem está longe.
+TO-MA-DA | 🔌 | Lugar na parede onde ligamos aparelhos elétricos.
+VE-LO-CI-DA-DE | 🏎️ | Rapidez com que algo se move na pista.
+VI-O-LÃO | 🎸 | Instrumento musical com seis cordas de madeira. | nivel=2
+VI-SI-TA | 👋 | Pessoa querida que chega para passear em casa.
+VI-TA-MI-NA | 🍊 | Nutriente das frutas que faz bem à saúde.
+XE-RI-FE | ⭐ | Personagem de chapéu que cuida da cidade nos filmes.
+A-BA-CA-TE | 🥑 | Fruta verde com caroço bem grande no meio.
+A-CA-DE-MI-A | 🏋️ | Lugar equipado para fazer exercícios físicos. | nivel=2
+A-MI-ZA-DE | 🤝 | Carinho verdadeiro entre dois grandes amigos.
+A-PE-LI-DO | 🏷️ | Nome carinhoso dado a um colega.
+A-RE-I-A | 🏖️ | Grãozinhos finos que cobrem a praia. | nivel=2
+A-VE-NI-DA | 🛣️ | Rua larga e movimentada da cidade.
+A-ZEI-TO-NA | 🫒 | Frutinho verde ou preto usado na pizza. | nivel=2
+BA-I-LA-RI-NA | 🩰 | Dançarina que usa sapatilha na ponta dos pés. | nivel=2
+BA-RA-TA | 🪳 | Inseto marrom rápido que foge da luz.
+BO-I-A | 🛟 | Objeto cheio de ar que flutua na piscina. | nivel=2
+BO-TA-NI-CA | 🌿 | Estudo das plantas, folhas e flores.
+CA-BE-ÇA | 👤 | Parte de cima do corpo onde fica o rosto.
+CA-DEI-RA | 🪑 | Móvel com encosto usado para sentar. | nivel=2
+CA-JU-A-DA | 🧃 | Suco refrescante feito com a fruta caju. | nivel=2
+CA-MA-RO-TE | 🛏️ | Quarto pequeno dentro de um navio.
+CA-MI-SE-TA | 👕 | Roupa leve de manga curta para o calor.
+CA-NE-LO-NE | 🍝 | Massa recheada enrolada em formato de tubo.
+CA-PI-BA-RA | 🐾 | Maior roedor do Brasil que vive perto de rios.
+CA-RA-MU-JO | 🐚 | Bicho molinho que carrega concha em espiral.
+CO-CO-RI-CÓ | 🐓 | Som alegre que o galo faz de manhã.
+CO-LE-GA | 🧑‍🤝‍🧑 | Pessoa que estuda junto na mesma sala.
+CO-TI-A | 🐾 | Bicho pequeno da mata parecido com o esquilo. | nivel=2
+
+# --- NÍVEL 3 ---
+BAS-QUE-TE | 🏀 | Esporte em que se joga a bola na cesta.
+CAM-PA-I-NHA | 🔔 | Botão na porta que toca quando alguém chega.
+CA-VA-LHEI-RO | 🎩 | Pessoa educada que trata todos com respeito.
+CHU-VEI-RO | 🚿 | Solta água quentinha na hora do banho.
+CI-CLIS-MO | 🚴 | Esporte praticado pedalando bicicleta.
+CO-BER-TOR | 🛏️ | Pano grosso que aquece na cama no frio.
+CON-CHA | 🐚 | Casinha dura achada na areia da praia.
+CRE-ME | 🧴 | Produto macio passado na pele ou no bolo.
+CRU-ZEI-RO | 🚢 | Viagem longa feita em um navio grande.
+DES-PER-TA-DOR | ⏰ | Relógio que toca na hora de acordar.
+DRA-GÃO | 🐉 | Bicho das lendas com asas que solta fogo.
+EN-VE-LO-PE | ✉️ | Papel dobrado onde guardamos a carta.
+ES-CA-DA | 🪜 | Tem degraus para subir a lugares altos.
+ES-TO-JO | ✏️ | Guarda lápis, borracha e apontador na mochila.
+FA-ZEN-DA | 🚜 | Propriedade rural com plantações e animais.
+FLAU-TA | 🪈 | Instrumento musical comprido em que se sopra.
+FO-GUEI-RA | 🔥 | Lenha acesa que aquece a festa junina.
+FRAN-GO | 🍗 | Ave criada em granja ou no sítio.
+GAR-FA-DA | 🍴 | Porção de comida pega com o garfo.
+GRAN-JA | 🥚 | Lugar onde são criadas muitas aves.
+GUAR-DA-CHU-VA | ☂️ | Protege da água nos dias de temporal.
+IN-VER-NO | ❄️ | Estação mais fria do ano.
+JOR-NAL | 📰 | Folha impressa com notícias do dia.
+LAN-TER-NA | 🔦 | Ilumina caminhos escuros usando pilhas.
+LI-XEI-RA | 🗑️ | Recipiente certo para jogar papéis e restos.

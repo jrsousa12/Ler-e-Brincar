@@ -94,11 +94,11 @@ ok(rodar(['onda', '--alvo', '200']).cod === 1, 'onda: não abre com uma rodada a
 const regA = JSON.parse(fs.readFileSync(env.AMPLIAR_REGISTRO, 'utf8'));
 regA.rodadas[1].gravados.EF02MA07 = 0;   // fecha a rodada 2 na cópia
 fs.writeFileSync(env.AMPLIAR_REGISTRO, JSON.stringify(regA));
-r = rodar(['onda', '--alvo', '200', '--por-rodada', '3', '--max', '30']);
-ok(r.cod === 0 && /onda 2: levar cada um dos \d+ temas até 200/.test(r.saida), 'onda 2 aberta: ' + r.saida.split('\n')[1]);
+r = rodar(['onda', '--alvo', '300', '--por-rodada', '3', '--max', '30']);
+ok(r.cod === 0 && /onda 2: levar cada um dos \d+ temas até 300/.test(r.saida), 'onda 2 aberta: ' + r.saida.split('\n')[1]);
 ok(/faltam \d+ questões em \d+ pedido\(s\), umas \d+ rodada\(s\) de 3/.test(r.saida), 'painel da onda prevê pedidos e rodadas');
 const regB = JSON.parse(fs.readFileSync(env.AMPLIAR_REGISTRO, 'utf8'));
-ok(regB.onda === 2 && regB.ondas.length === 1 && regB.ondas[0].rodadas === 2 && regB.alvo === 200, 'registro guarda a onda 1 e abre a 2');
+ok(regB.onda === 2 && regB.ondas.length === 1 && regB.ondas[0].rodadas === 2 && regB.alvo === 300, 'registro guarda a onda 1 e abre a 2');
 r = rodar(['pedir', '--temas', 'EF02MA06,EF35LP04']);
 const p3 = path.join(pedidos, 'ampliar-3'), tx3 = b => fs.readFileSync(path.join(p3, fs.readdirSync(p3).find(f => f.includes(b))), 'utf8');
 ok(r.cod === 0 && / 30 /.test(tx3('EF35LP04')) && tx3('EF35LP04').includes('umas 12 questões fáceis'), 'onda: pede até 30 e a mistura acompanha');

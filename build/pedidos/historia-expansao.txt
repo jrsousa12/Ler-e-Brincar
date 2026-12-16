@@ -1,0 +1,241 @@
+# Expansão de histórias: 30 histórias (10 nível 1, 10 nível 2, 10 nível 3)
+
+= O lanche no recreio | 🥪 | nivel=1
+Lucas abriu a lancheira na hora do recreio. Ele tirou um pão com queijo e uma maçã.
+Seu amigo Davi tinha esquecido o lanche em casa. Lucas dividiu o pão ao meio com ele.
+Os dois comeram sentados no banco do pátio. Depois, correram para brincar de pega-pega.
+? O que Lucas tirou da lancheira? | *Um pão e uma maçã | Um bolo e uma uva | Um suco e uma pera | O texto diz que ele tirou um pão com queijo e uma maçã.
+? Quem tinha esquecido o lanche em casa? | A professora da sala | *O amigo Davi | O irmão mais novo | O texto conta que Davi tinha esquecido o lanche em casa.
+! Como Lucas tratou o amigo Davi? | Com pressa de sair | *Com carinho e amizade | Sem prestar atenção | Lucas dividiu seu pão ao meio para Davi não ficar sem lanche.
+
+= A bota de chuva | 🥾 | nivel=1
+Caio ganhou uma bota amarela de presente. Na terça-feira, caiu uma chuva bem forte.
+Ele calçou a bota nova e foi para a varanda. De lá, viu várias poças no quintal.
+Caio pisou devagar na água e riu alto. Seu pé continuou sequinho lá dentro.
+? Qual era a cor da bota de Caio? | Azul | *Amarela | Vermelha | O texto diz que Caio ganhou uma bota amarela.
+? Onde Caio viu as poças de água? | Na rua da escola | Na sala de casa | *No quintal de casa | Ele foi para a varanda e viu várias poças no quintal.
+! Por que o pé de Caio ficou seco? | Porque ele não pisou na poça | *Porque a bota protegeu da água | Porque o sol secou o quintal | A bota de chuva impediu a água da poça de molhar seu pé.
+
+= O dente de leite | 🦷 | nivel=1
+Bia sentiu um dente da frente balançar. Ela mostrou o dente mole para a mamãe.
+Na hora do jantar, Bia mordeu uma banana madura. O dentinho caiu na sua mão.
+Bia lavou o dente e guardou numa caixinha. Ela sorriu feliz no espelho do banheiro.
+? Quem viu o dente mole primeiro? | O papai | *A mamãe | A tia | Bia mostrou o dente mole para a mamãe.
+? O que Bia mordeu quando o dente caiu? | *Uma banana madura | Uma maçã verde | Um pão duro | Na hora do jantar, ela mordeu uma banana madura.
+! Como Bia se sentiu com a queda do dente? | Ficou assustada com o espelho | *Ficou contente e sorriu feliz | Ficou brava com o jantar | O texto conta que ela guardou o dentinho e sorriu feliz no espelho.
+
+= A caixa de lápis | ✏️ | nivel=1
+Sofia ganhou uma caixa com doze lápis de cor. Ela abriu o estojo em cima da mesa.
+Primeiro, desenhou uma casa com telhado vermelho. Depois, pintou um céu bem azul.
+Quando acabou, Sofia guardou cada lápis no lugar. A mesa ficou limpa para o almoço.
+? Quantos lápis havia na caixa de Sofia? | Seis lápis | Dez lápis | *Doze lápis | O texto informa que a caixa tinha doze lápis de cor.
+? Qual foi a cor do telhado desenhado? | *Vermelho | Amarelo | Verde | Sofia desenhou uma casa com telhado vermelho.
+! Por que Sofia guardou os lápis no final? | Porque a caixa quebrou | *Para deixar a mesa livre | Porque acabou o papel | Ela arrumou tudo para a mesa ficar limpa na hora do almoço.
+
+= O banho do totó | 🛁 | nivel=1
+Totó rolou na terra fofa do jardim. Seu pelo branco ficou todo sujo de barro.
+Marina encheu uma bacia com água morna. Ela passou sabão cheiroso nas patas do cachorro.
+Depois da toalha, Totó correu pela sala. Ele parecia uma nuvem fofinha e limpa.
+? Onde Totó sujou o pelo branco? | Na rua de pedra | *Na terra do jardim | Na areia da praia | O texto diz que ele rolou na terra fofa do jardim.
+? O que Marina usou para lavar as patas? | Água fria da mangueira | Escova de dente velha | *Água morna e sabão | Marina encheu uma bacia com água morna e passou sabão.
+! Por que Totó parecia uma nuvem no final? | Porque ele dormiu no sofá | *Porque ficou branco e fofinho | Porque subiu em uma cadeira | Depois do banho e da toalha, seu pelo branco ficou bem limpo.
+
+= A pipa no vento | 🌬️ | nivel=1
+No domingo de tarde, ventava forte no campo. Leo levou sua pipa azul para empinar.
+O irmão mais velho segurou a pipa bem alto. Leo puxou a linha e correu pela grama.
+Logo a pipa subiu perto das nuvens brancas. Os dois irmãos bateram palmas de alegria.
+? Em que dia da semana Leo empinou pipa? | No sábado | *No domingo | Na sexta | O texto conta que foi no domingo de tarde.
+? Quem segurou a pipa bem alto? | O pai de Leo | Um amigo da rua | *O irmão mais velho | O irmão mais velho segurou a pipa enquanto Leo puxava a linha.
+! O que ajudou a pipa a subir alto? | O calor do sol forte | *O vento forte no campo | A grama alta do chão | O texto diz que ventava forte e Leo puxou a linha.
+
+= O ninho na janela | 🪺 | nivel=1
+Clara acordou com um pio bem baixinho. Ela olhou para o lado de fora da janela.
+Havia um ninho pequeno no vaso de planta. Uma rolinha cuidava de dois ovinhos brancos.
+Clara fechou a cortina bem devagarinho. Ela não queria assustar a mamãe passarinho.
+? Onde estava o ninho da rolinha? | No galho da goiabeira | *No vaso da janela | No telhado da cozinha | Havia um ninho pequeno no vaso de planta da janela.
+? Quantos ovinhos havia no ninho? | *Dois ovinhos | Três ovinhos | Quatro ovinhos | A rolinha cuidava de dois ovinhos brancos.
+! Por que Clara fechou a cortina devagar? | Porque estava com sono | Porque fazia muito frio | *Para não assustar a ave | Ela agiu com cuidado para não espantar a mamãe passarinho.
+
+= A sopa da vovó | 🥣 | nivel=1
+Estava uma noite bem fria lá fora. Vovó Luzia colocou uma panela grande no fogão.
+Ela cortou batata, cenoura e macarrão em pedaços. O cheiro bom encheu a casa inteira.
+Cada neto recebeu uma tigela bem quentinha. Todos dormiram aquecidos depois do jantar.
+? O que Vovó Luzia preparou para o jantar? | Arroz com feijão | *Sopa de legumes | Bolo de milho | Ela fez uma sopa com batata, cenoura e macarrão.
+? Como estava o tempo do lado de fora? | Muito quente | *Bem frio | Com vento seco | O texto começa dizendo que estava uma noite bem fria.
+! Por que todos dormiram aquecidos depois? | Porque ligaram o ventilador | Porque correram no quintal | *Porque tomaram sopa quente | A sopa bem quentinha ajudou os netos a espantar o frio.
+
+= O sapato trocado | 👟 | nivel=1
+Pedro acordou atrasado para ir à escola. Ele calçou os tênis sem olhar direito.
+No portão, sua mãe olhou para os pés dele. Um tênis era azul e o outro era preto.
+Pedro riu do próprio erro e voltou correndo. Em um minuto, colocou o par certinho.
+? Por que Pedro calçou os tênis sem olhar? | *Porque acordou atrasado | Porque estava escuro | Porque queria brincar | O texto diz que ele acordou atrasado para a escola.
+? Quem percebeu os sapatos trocados no portão? | A professora | O motorista | *Sua mãe | No portão, sua mãe olhou para os pés dele e viu.
+! O que Pedro fez quando voltou correndo? | Trocou a mochila de lugar | *Calçou os dois tênis iguais | Tomou o café da manhã | Ele voltou para colocar o par certinho de tênis.
+
+= A planta da sala | 🪴 | nivel=1
+A turma do primeiro ano ganhou uma mudinha verde. A professora colocou o vaso perto da janela.
+Cada dia, um aluno regava a terra devagar. Depois de duas semanas, nasceu uma folha nova.
+As crianças comemoraram batendo palmas em roda. A plantinha deixou a sala mais alegre.
+? Onde a professora colocou o vaso? | Em cima do armário | *Perto da janela | No meio do pátio | A professora colocou o vaso perto da janela da sala.
+? O que apareceu depois de duas semanas? | Uma flor amarela | Um fruto pequeno | *Uma folha nova | Depois de duas semanas, nasceu uma folha nova.
+! Por que o vaso ficou perto da janela? | *Para receber luz do sol | Para tomar chuva forte | Para ficar longe da porta | Plantas precisam de claridade do sol para crescer saudáveis.
+
+= O passeio de ônibus | 🚌 | nivel=2
+Tia Marta levou João para conhecer o museu da cidade. Eles subiram no ônibus bem cedo pela manhã.
+João sentou perto da janela e contou as árvores da avenida. Pelo caminho, viu praças, padarias e uma ponte comprida.
+Quando o ônibus parou, os dois desceram com cuidado. O prédio do museu era enorme e cheio de escadas.
+? Para onde Tia Marta levou João? | Para o parque de diversões | *Para o museu da cidade | Para a casa da vovó | O texto conta que Tia Marta levou João para o museu.
+? O que João contou pela janela do ônibus? | Os carros vermelhos | As placas das lojas | *As árvores da avenida | Sentado perto da janela, João contou as árvores da avenida.
+! Em que parte do dia eles fizeram o passeio? | *De manhã cedo | No fim da tarde | Durante a noite | O texto informa que eles subiram no ônibus bem cedo pela manhã.
+
+= A lanterna do acampamento | 🔦 | nivel=2
+Mateus e o pai armaram uma barraca no quintal de casa. Quando anoiteceu, o jardim ficou bem escuro.
+O pai ligou uma lanterna e fez sombras na lona. Mateus riu tentando adivinhar cada bicho formado pelas mãos.
+Teve sombra de coelho, de pato e até de jacaré. Antes de dormir, os dois olharam as estrelas no céu.
+? Onde Mateus e o pai armaram a barraca? | Na beira do rio | *No quintal de casa | Na varanda do prédio | O texto diz que eles armaram a barraca no quintal de casa.
+? O que eles usaram para fazer sombras na lona? | Uma vela acesa | A luz do poste | *Uma lanterna | O pai ligou uma lanterna para projetar sombras na lona.
+! Por que a brincadeira das sombras funcionou bem? | *Porque o quintal estava escuro | Porque choveu na barraca | Porque a lona era azul | As sombras aparecem melhor quando o ambiente está escuro e há uma luz.
+
+= O livro da biblioteca | 📚 | nivel=2
+Toda sexta-feira, a turma de Helena visita a biblioteca escolar. Helena adora escolher histórias sobre bichos do mar.
+Na última visita, ela pegou um livro azul sobre tartarugas marinhas. Leu duas páginas no tapete antes de voltar para a aula.
+Em casa, contou ao irmão tudo o que tinha aprendido. Na semana seguinte, devolveu o livro bem conservado.
+? Em que dia a turma visita a biblioteca? | Toda segunda-feira | Toda quarta-feira | *Toda sexta-feira | O texto informa que a visita acontece toda sexta-feira.
+? Sobre que bicho era o livro escolhido por Helena? | Sobre baleias azuis | *Sobre tartarugas marinhas | Sobre peixes dourados | Ela pegou um livro azul sobre tartarugas marinhas.
+! Como Helena cuidou do livro emprestado? | *Guardou com zelo e devolveu limpo | Esqueceu dentro da mochila | Emprestou para toda a rua | O texto diz que ela devolveu o livro bem conservado.
+
+= A chuva de granizo | 🧊 | nivel=2
+Naquela tarde, o céu ficou cinza bem rápido. De repente, começaram a cair pedrinhas de gelo no telhado.
+Lara correu para a janela da cozinha com a avó. As pedrinhas quicavam na calçada e derretiam logo depois.
+Quando a nuvem passou, o sol apareceu de novo. Elas voltaram a estender as roupas no varal.
+? O que caiu no telhado naquela tarde? | Folhas secas de árvore | *Pedrinhas de gelo | Gotas de tinta branca | Começaram a cair pedrinhas de gelo no telhado.
+? O que acontecia com as pedrinhas na calçada? | Ficavam presas no portão | *Quicavam e derretiam logo | Viravam poeira cinza | As pedrinhas quicavam na calçada e derretiam logo depois.
+! Por que elas só estenderam as roupas depois? | Porque o varal estava quebrado | *Porque antes estava chovendo | Porque a avó foi dormir | Não faz sentido estender roupa na chuva; elas esperaram o sol voltar.
+
+= O relógio da cozinha | ⏰ | nivel=2
+O relógio da parede da cozinha parou de fazer tique-taque. Papai olhou os ponteiros e viu que eram sempre três horas.
+Ele subiu num banquinho firme para alcançar o relógio. Abriu a tampa de trás e trocou a pilha gasta por uma nova.
+Na mesma hora, o ponteiro dos segundos voltou a andar. Agora ninguém mais se atrasa para o café da tarde.
+? Qual cômodo da casa tinha o relógio parado? | O quarto do papai | *A cozinha | A sala de jantar | O relógio ficava na parede da cozinha.
+? O que o papai trocou dentro do relógio? | O vidro da frente | Os ponteiros curtos | *A pilha gasta | Ele abriu a tampa de trás e trocou a pilha gasta por uma nova.
+! Por que o relógio marcava sempre três horas? | *Porque a pilha tinha acabado | Porque o vidro estava sujo | Porque faltou energia na rua | Sem energia da pilha, os ponteiros pararam de se mexer no mesmo horário.
+
+= A ponte de madeira | 🌉 | nivel=2
+No sítio do tio Beto passa um riacho de água clara. Para atravessar sem molhar os pés, há uma ponte de madeira.
+No sábado, Gabriel caminhou bem devagar por cima das tábuas. Olhou para baixo e viu três peixinhos nadando juntos.
+Do outro lado, colheu algumas goiabas maduras no pé. Voltou pela mesma ponte segurando o chapéu cheio de frutas.
+? O que passava por baixo da ponte de madeira? | Uma estrada de terra | *Um riacho de água clara | Um trilho de trem | O texto conta que no sítio passa um riacho de água clara.
+? O que Gabriel viu quando olhou para baixo? | *Três peixinhos nadando | Um sapo verde grande | Pedras coloridas brilhando | Ele olhou para baixo e viu três peixinhos nadando juntos.
+! O que Gabriel usou para carregar as goiabas? | Uma sacola de papel | Um balde de plástico | *O próprio chapéu | Ele voltou pela mesma ponte segurando o chapéu cheio de frutas.
+
+= O bolo de milho | 🌽 | nivel=2
+Dona Nair chamou os netos para ajudar na cozinha. Ela queria preparar um bolo de milho para a festa da escola.
+Guilherme debulhou as espigas enquanto Ana peneirava a farinha. Depois, todos ajudaram a bater a massa na tigela grande.
+Quando o bolo assou, a vizinha até bateu na porta. O aroma doce de milho havia perfumado o corredor inteiro.
+? Para que era o bolo que Dona Nair preparou? | Para um aniversário em casa | *Para a festa da escola | Para o lanche da viagem | Ela queria preparar um bolo de milho para a festa da escola.
+? O que Guilherme fez durante o preparo? | Peneirou a farinha fina | Untou a forma redonda | *Debulhou as espigas | Guilherme debulhou as espigas enquanto Ana peneirava a farinha.
+! Por que a vizinha bateu na porta? | Porque precisava de açúcar | *Porque sentiu o cheiro bom | Porque esqueceu a chave | O aroma doce perfumou o corredor e chamou a atenção da vizinha.
+
+= A troca de figurinhas | 🃏 | nivel=2
+Bruno coleciona figurinhas de animais do Brasil em um álbum. Ele já tinha três figurinhas repetidas da arara-azul.
+No intervalo da aula, encontrou a amiga Júlia no pátio. Júlia tinha duas onças repetidas e nenhuma arara no álbum.
+Os dois trocaram uma figurinha cada um com um aperto de mão. Ambos voltaram para a sala muito satisfeitos.
+? Qual animal Bruno tinha em figurinhas repetidas? | A onça-pintada | *A arara-azul | O mico-leão | Ele já tinha três figurinhas repetidas da arara-azul.
+? Onde Bruno e Júlia fizeram a troca? | *No pátio da escola | Na porta de casa | Dentro da biblioteca | Eles se encontraram no pátio durante o intervalo da aula.
+! Por que os dois voltaram satisfeitos para a sala? | Porque ganharam um prêmio | *Porque conseguiram figurinhas novas | Porque a aula terminou cedo | Cada um recebeu a figurinha que faltava no próprio álbum.
+
+= O guarda-chuva colorido | ☂️ | nivel=2
+Começou a chuviscar bem na saída da escola. Alice abriu seu guarda-chuva com listras de todas as cores.
+Perto do portão, ela viu o colega Igor sem capa nem sombrinha. Alice chegou mais perto e ofereceu um espaço embaixo do seu.
+Os dois caminharam juntos até o ponto de ônibus da esquina. Chegaram secos e ainda deram boas risadas no caminho.
+? Como era o guarda-chuva de Alice? | Todo azul escuro | Com bolinhas brancas | *Com listras coloridas | Alice abriu seu guarda-chuva com listras de todas as cores.
+? Até onde Alice e Igor caminharam juntos? | Até a padaria da rua | *Até o ponto de ônibus | Até a praça central | Eles caminharam juntos até o ponto de ônibus da esquina.
+! O que podemos dizer sobre a atitude de Alice? | *Foi gentil com o colega | Foi apressada para casa | Foi distraída no portão | Ela percebeu que Igor estava sem proteção e dividiu o guarda-chuva.
+
+= A trilha do parque | 🥾 | nivel=2
+No feriado, a família de Luana foi caminhar no parque ecológico. Cada pessoa levou uma garrafinha de água e um boné.
+Pelo caminho de terra, ouviram o canto de vários pássaros. Luana encontrou uma pena brilhante caída perto de uma raiz.
+Ela guardou a pena no bolso para mostrar aos colegas na aula. No fim da trilha, todos beberam água na sombra.
+? O que cada pessoa levou para a caminhada? | Lanterna e mochila | *Garrafinha e boné | Guardanapo e chapéu | Cada pessoa levou uma garrafinha de água e um boné.
+? Onde Luana encontrou a pena brilhante? | Em cima de um banco | Presa em um galho | *Perto de uma raiz | Ela encontrou a pena caída perto de uma raiz no caminho.
+! Por que todos beberam água na sombra no final? | *Para descansar do calor e da caminhada | Porque começou a chover forte | Porque a garrafa estava pesada | Caminhar ao ar livre dá sede e cansaço, por isso descansaram na sombra.
+
+= A feira de trocas | 🔄 | nivel=3
+A escola organizou uma feira de trocas de brinquedos usados no sábado. Cada aluno podia levar até dois itens limpos e inteiros.
+Rafael levou um carrinho de madeira e um jogo de memória. Em troca, escolheu um livro de charadas e uma lupa de aumento.
+No fim da manhã, todos perceberam que não gastaram nada. Os brinquedos ganharam novos donos e continuaram sendo usados com alegria.
+? Quantos itens cada aluno podia levar para a feira? | Apenas um item | *Até dois itens | Cinco itens inteiros | O texto informa que cada aluno podia levar até dois itens.
+? O que Rafael escolheu para levar para casa? | Um carrinho e um pião | *Um livro e uma lupa | Um jogo e um caderno | Em troca, Rafael escolheu um livro de charadas e uma lupa de aumento.
+! Qual foi a principal vantagem dessa feira de trocas? | Comprar brinquedos novos na loja | *Reaproveitar itens sem gastar dinheiro | Guardar os brinquedos no armário | As crianças renovaram seus brinquedos de graça e evitaram desperdício.
+
+= O mapa do bairro | 🗺️ | nivel=3
+Na aula de geografia, a turma desenhou um mapa das ruas perto da escola. A professora pediu para marcarem a padaria, a praça e o posto de saúde.
+Camila usou lápis verde para pintar os canteiros da praça. Ao lado, desenhou uma cruz vermelha para indicar o posto.
+Quando penduraram os cartazes no mural, cada aluno reconheceu o próprio caminho. O mapa ajudou a turma a explicar onde mora sem se perder.
+? Quais lugares a professora pediu para marcar no mapa? | Cinema, banco e mercado | *Padaria, praça e posto | Museu, praia e escola | Ela pediu para marcarem a padaria, a praça e o posto de saúde.
+? Que símbolo Camila desenhou para o posto de saúde? | Uma estrela amarela | Um círculo azul | *Uma cruz vermelha | Camila desenhou uma cruz vermelha para indicar o posto.
+! Para que serviu a legenda com cores e símbolos no mapa? | *Para identificar os lugares com facilidade | Para deixar a folha mais pesada | Para esconder o caminho da escola | Símbolos e cores permitem que qualquer pessoa leia e entenda o mapa rápido.
+
+= A receita sem desperdício | 🍌 | nivel=3
+Na fruteira da cozinha havia três bananas bem maduras com casca pintada. Em vez de jogar fora, o pai de Nina teve uma ideia.
+Eles amassaram as bananas com um garfo e misturaram com aveia. Depois, colocaram a massa em forminhas pequenas para assar no forno.
+Em vinte minutos, saíram bolinhos macios e doces sem precisar de açúcar. Nina aprendeu que frutas maduras podem virar lanches deliciosos.
+? Quantas bananas maduras havia na fruteira? | Duas bananas | *Três bananas | Quatro bananas | O texto diz que havia três bananas bem maduras na fruteira.
+? Com o que eles misturaram as bananas amassadas? | Com farinha de trigo | Com chocolate em pó | *Com aveia | Eles amassaram as bananas e misturaram com aveia.
+! Por que não precisaram colocar açúcar na receita? | *Porque a banana madura já é doce | Porque não havia açúcar em casa | Porque o forno tira o doce | Frutas bem maduras concentram doçura natural suficiente para adoçar o bolinho.
+
+= O bilhete na geladeira | 📝 | nivel=3
+Antes de sair para o trabalho, a mãe de Tiago deixou um bilhete na geladeira. O recado dizia para ele regar as samambaias e guardar o tênis.
+Tiago leu o bilhete assim que terminou o café da manhã. Pegou o regador azul, molhou os vasos e arrumou o calçado no armário.
+Depois, riscou cada tarefa feita com um lápis de cor. Quando a mãe voltou à noite, sorriu ao ver tudo organizado.
+? Onde a mãe deixou o bilhete para Tiago? | Em cima da cama | *Preso na geladeira | Dentro da mochila | A mãe deixou o bilhete na geladeira antes de sair.
+? Quando Tiago leu o recado da mãe? | Antes de dormir | Na hora do almoço | *Após o café da manhã | Tiago leu o bilhete assim que terminou o café da manhã.
+! Por que Tiago riscou cada tarefa no bilhete? | *Para conferir o que já tinha feito | Porque não gostou da letra | Para apagar o recado da mãe | Marcar tarefas concluídas ajuda a acompanhar o que já foi resolvido.
+
+= O experimento do feijão | 🫘 | nivel=3
+A turma do terceiro ano plantou grãos de feijão em copinhos com algodão. Metade dos copos ficou perto da janela clara, e o resto no armário escuro.
+Todos os dias, os alunos pingavam um pouco de água em cada copinho. Após cinco dias, os feijões da janela estavam verdes e altos.
+Já os do armário tinham crescido pálidos e bem tortos. A experiência mostrou como a luz do sol faz diferença para as plantas.
+? Onde foi colocada a segunda metade dos copinhos? | Embaixo da mesa | *Dentro do armário escuro | No banco do pátio | Metade ficou perto da janela clara e o resto no armário escuro.
+? Em quantos dias os feijões da janela ficaram verdes? | Em dois dias | *Em cinco dias | Em dez dias | Após cinco dias, os feijões da janela estavam verdes e altos.
+! O que a turma concluiu com essa experiência? | Que o algodão precisa de tinta | Que a água não ajuda o feijão | *Que a planta precisa de luz solar | Comparar os dois grupos provou que a falta de luz prejudica o crescimento.
+
+= A visita ao dentista | 🪥 | nivel=3
+Daniel foi ao consultório odontológico pela primeira vez no semestre. Ele sentou na cadeira que sobe e desce devagarinho.
+A dentista mostrou um espelho pequeno e explicou como escovar os dentes de trás. Ela contou que movimentos circulares limpam melhor os cantinhos difíceis.
+No final, a dentista deu um adesivo de estrela para Daniel. Ele voltou para casa animado para treinar a escovação nova.
+? O que a dentista usou para mostrar a boca de Daniel? | Uma lanterna grande | *Um espelho pequeno | Uma lupa quadrada | A dentista mostrou um espelho pequeno e explicou a escovação.
+? Que movimento limpa melhor os cantos difíceis? | Movimentos bem rápidos | *Movimentos circulares | Movimentos de lado | Ela contou que movimentos circulares limpam melhor os cantinhos.
+! Por que Daniel saiu animado do consultório? | *Porque aprendeu e ganhou um adesivo | Porque não precisou escovar mais | Porque a cadeira era muito alta | O atendimento acolhedor e o adesivo deixaram Daniel confiante para cuidar dos dentes.
+
+= O conserto da bicicleta | 🔧 | nivel=3
+A corrente da bicicleta de Artur escapou durante o passeio na praça. Ele desceu logo da bicicleta e encostou perto de um banco.
+Com a ajuda do irmão mais velho, virou a bicicleta de cabeça para baixo. Eles encaixaram a corrente nos dentes da roda com calma e cuidado.
+Depois, lavaram as mãos cheias de graxa na torneira do parque. Artur testou o pedal devagar e voltou a pedalar em segurança.
+? O que aconteceu com a bicicleta de Artur na praça? | O pneu furou na pedra | *A corrente escapou | O guidão entortou | A corrente da bicicleta escapou durante o passeio na praça.
+? Como eles colocaram a bicicleta para consertar? | Encostada no muro | Deitada na grama | *De cabeça para baixo | Eles viraram a bicicleta de cabeça para baixo para encaixar a corrente.
+! Por que as mãos deles ficaram sujas de graxa? | *Porque mexeram na corrente | Porque caíram no chão | Porque tocaram no banco | A corrente da bicicleta usa graxa para deslizar e suja quem a toca.
+
+= A coleta seletiva | ♻️ | nivel=3
+No condomínio onde mora Beatriz, instalaram quatro lixeiras coloridas no pátio. Cada cor indica um material diferente: papel, plástico, vidro ou metal.
+No domingo, Beatriz ajudou o pai a separar as embalagens da semana. Eles enxaguaram as garrafas de suco antes de colocar na lixeira vermelha.
+O zelador agradeceu porque o lixo limpo facilita o trabalho da reciclagem. Beatriz explicou a novidade para a avó durante o almoço.
+? Quantas lixeiras coloridas instalaram no pátio? | Duas lixeiras | Três lixeiras | *Quatro lixeiras | Instalaram quatro lixeiras coloridas no pátio do condomínio.
+? O que Beatriz e o pai fizeram antes de jogar as garrafas? | Amassaram o papelão | *Enxaguaram as garrafas | Pintaram as tampinhas | Eles enxaguaram as garrafas de suco antes de colocar na lixeira.
+! Por que o zelador agradeceu pela atitude deles? | Porque sobrou menos comida | *Porque embalagens limpas ajudam a reciclar | Porque eles limparam o pátio todo | O texto diz que o lixo limpo e separado facilita o trabalho da reciclagem.
+
+= O campeonato de leitura | 🏆 | nivel=3
+A professora propôs um desafio de leitura para o mês de agosto. Cada livro lido e comentado valia uma estrela colorida no mural.
+Vinícius gostava mais de gibis curtos, mas decidiu experimentar um livro de aventuras. Leu um capítulo por noite antes de dormir sem pular nenhum dia.
+No fim do mês, ele completou três livros e ganhou um marcador artesanal. O maior prêmio foi descobrir o prazer de viajar pelas histórias.
+? Em que mês aconteceu o desafio de leitura? | No mês de junho | *No mês de agosto | No mês de outubro | O desafio de leitura foi proposto para o mês de agosto.
+? Quantos livros Vinícius completou no fim do mês? | Dois livros | *Três livros | Cinco livros | No fim do mês, ele completou três livros e ganhou um marcador.
+! Como Vinícius conseguiu terminar os livros sem se cansar? | Lendo tudo em uma tarde | *Lendo um capítulo por noite | Pedindo ajuda aos colegas | Ler um pouco todo dia antes de dormir tornou o hábito leve e constante.
+
+= A ponte de palitos | 🌉 | nivel=3
+Na aula de ciências, os grupos precisavam construir uma ponte usando palitos de picolé. O desafio era suportar o peso de um estojo cheio sem dobrar.
+O grupo de Marina testou primeiro uma ponte reta, mas ela envergou no meio. Então eles colaram triângulos nas laterais para dar mais firmeza.
+Quando colocaram o estojo em cima, a ponte ficou firme e reta. Todos aplaudiram a solução simples que resolveu o problema.
+? Qual material os grupos usaram para construir a ponte? | Canudos de papel | *Palitos de picolé | Caixas de fósforo | Eles precisavam construir uma ponte usando palitos de picolé.
+? O que aconteceu com a primeira ponte reta do grupo? | *Ela envergou no meio | Ela quebrou na ponta | Ela ficou muito curta | A primeira ponte reta envergou no meio com o peso.
+! Por que os triângulos nas laterais deixaram a ponte firme? | Porque deixaram a ponte mais colorida | *Porque reforçaram a estrutura da ponte | Porque diminuíram o peso do estojo | Formas triangulares distribuem melhor o peso e dão estabilidade às construções.
