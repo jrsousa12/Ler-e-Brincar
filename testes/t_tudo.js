@@ -50,7 +50,7 @@ assert.deepStrictEqual(INTERNAS.tamanho(), []);
   fs.writeFileSync(ficha, JSON.stringify({ limite_linhas: 300, navegador: ['falha'], mapa: { 'README.md': ['passa'] },
     etapas: { tamanho: 'interno', passa: 'build/cobertura.js --arquivo js/nao-existe.js', falha: 'build/apagar-item.js', cobertura: 'build/cobertura.js --arquivo js/nao-existe.js' } }));
   const tudo = (...a) => spawnSync(process.execPath, [path.join(RAIZ, 'build/tudo.js'), ...a], { cwd: RAIZ, encoding: 'utf8',
-    env: { ...process.env, ETAPAS_FICHA: ficha, COBERTURA_DIR: process.env.COBERTURA_DIR || path.join(tmp, 'cob') } });
+    env: { ...process.env, ETAPAS_FICHA: ficha, TUDO_TEMPOS: path.join(tmp, 'tempos.json'), COBERTURA_DIR: process.env.COBERTURA_DIR || path.join(tmp, 'cob') } });
   let x = tudo('--lista');
   assert.ok(x.status === 0 && /Etapas: tamanho, passa, falha, cobertura/.test(x.stdout), 'lista: ' + x.stdout);
   x = tudo('--rapido', '--lista');
@@ -60,7 +60,7 @@ assert.deepStrictEqual(INTERNAS.tamanho(), []);
   // rodada completa fora de outra rodada medida: prepara a pasta da medição (aqui, a temporária)
   const cob = path.join(tmp, 'cob-nova');
   x = spawnSync(process.execPath, [path.join(RAIZ, 'build/tudo.js')], { cwd: RAIZ, encoding: 'utf8',
-    env: { ...process.env, ETAPAS_FICHA: ficha, COBERTURA_DIR: '', TUDO_COBERTURA_PASTA: cob } });
+    env: { ...process.env, ETAPAS_FICHA: ficha, TUDO_TEMPOS: path.join(tmp, 'tempos.json'), COBERTURA_DIR: '', TUDO_COBERTURA_PASTA: cob } });
   assert.ok(x.status === 1 && fs.existsSync(cob), 'rodada completa prepara a pasta da medição · ' + x.stdout);
   x = tudo();
   assert.ok(x.status === 1 && /✓ passa/.test(x.stdout) && /✗ falha/.test(x.stdout) && /FALHOU: falha/.test(x.stdout), 'rodada com falha: ' + x.stdout);
@@ -84,11 +84,45 @@ assert.deepStrictEqual(INTERNAS.tamanho(), []);
     etapas: { sintaxe: 'interno', tamanho: 'interno', mudo: path.join(RAIZ, 'build/cobertura-v8.js') } }));
   spawnSync('git', ['init', '-q'], { cwd: tmp });
   const x = spawnSync(process.execPath, [path.join(RAIZ, 'build/tudo.js'), '--mudados'], { cwd: tmp, encoding: 'utf8',
-    env: { ...process.env, PROJETO_RAIZ: tmp, ETAPAS_FICHA: ficha } });
+    env: { ...process.env, PROJETO_RAIZ: tmp, ETAPAS_FICHA: ficha, TUDO_TEMPOS: path.join(tmp, 'tempos.json') } });
   assert.ok(x.status === 1 && /Sem etapa ligada.*etapas\.json/.test(x.stdout), 'mudados acha os arquivos novos no git · ' + x.stdout);
   assert.ok(/✗ sintaxe .*1 problema\(s\)\n {4}erro de sintaxe: js\/ruim\.js/.test(x.stdout), 'erro de sintaxe apontado · ' + x.stdout);
   assert.ok(/✗ tamanho .*\n {4}js\/grande\.js: 5 linhas \(limite 3\)/.test(x.stdout), 'arquivo grande apontado · ' + x.stdout);
   assert.ok(/✓ mudo /.test(x.stdout), 'etapa que não escreve nada também passa');
+  fs.rmSync(tmp, { recursive: true, force: true });
+}
+
+// 7. Etapas ao mesmo tempo (build/tudo-fila.js): resultado na ordem da ficha, a cobertura só depois de todas,
+//    etapa que passa do tempo máximo é parada, saída de erro aparece, tempos guardados e --um-por-vez
+{
+  const os = require('os');
+  const { spawnSync } = require('child_process');
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 't_tudo-fila-'));
+  const marca = path.join(tmp, 'lenta-acabou');
+  const script = (n, codigo) => { fs.writeFileSync(path.join(tmp, n + '.js'), codigo); return path.join(tmp, n + '.js'); };
+  const etapas = {
+    lenta: script('lenta', `setTimeout(() => { require('fs').writeFileSync(${JSON.stringify(marca)}, '1'); console.log('lenta ok'); }, 800);`),
+    rapida: script('rapida', "console.log('rapida ok');"),
+    dorme: script('dorme', 'setTimeout(() => {}, 20000);'),
+    grita: script('grita', "console.error('saiu no erro'); process.exit(1);"),
+    cobertura: script('ultima', `const ok = require('fs').existsSync(${JSON.stringify(marca)}); console.log(ok ? 'depois de todas' : 'antes'); process.exit(ok ? 0 : 1);`),
+  };
+  const ficha = path.join(tmp, 'etapas.json'), tempos = path.join(tmp, 'tempos.json');
+  fs.writeFileSync(ficha, JSON.stringify({ limite_linhas: 300, navegador: ['rapida'], mapa: {}, etapas }));
+  const tudo = (...a) => spawnSync(process.execPath, [path.join(RAIZ, 'build/tudo.js'), ...a], { cwd: RAIZ, encoding: 'utf8',
+    env: { ...process.env, ETAPAS_FICHA: ficha, TUDO_TEMPOS: tempos, TUDO_PRAZO: '1500', TUDO_VAGAS: '4', COBERTURA_DIR: process.env.COBERTURA_DIR || path.join(tmp, 'cob') } });
+  let x = tudo();
+  const ordem = x.stdout.split('\n').filter((l) => /^[✓✗] /.test(l)).map((l) => l.slice(2).split(' ')[0]);
+  assert.deepStrictEqual(ordem, ['lenta', 'rapida', 'dorme', 'grita', 'cobertura'], 'resultado na ordem da ficha · ' + x.stdout);
+  assert.ok(x.status === 1 && /✓ lenta/.test(x.stdout) && /✓ cobertura .*depois de todas/.test(x.stdout), 'cobertura só depois de todas · ' + x.stdout);
+  assert.ok(/✗ dorme[\s\S]*parou: passou do tempo máximo/.test(x.stdout), 'etapa que passa do tempo é parada · ' + x.stdout);
+  assert.ok(/✗ grita[\s\S]*saiu no erro/.test(x.stdout), 'saída de erro aparece no detalhe · ' + x.stdout);
+  assert.ok(/4 etapa\(s\) ao mesmo tempo/.test(x.stdout) && /FALHOU: dorme, grita/.test(x.stdout), 'quatro de cada vez · ' + x.stdout);
+  const t = JSON.parse(fs.readFileSync(tempos, 'utf8'));
+  assert.ok(t.lenta >= 0.7 && t.dorme >= 1.4, 'tempos guardados para a próxima rodada · ' + JSON.stringify(t));
+  fs.unlinkSync(marca);
+  x = tudo('--um-por-vez');
+  assert.ok(/1 etapa\(s\) ao mesmo tempo/.test(x.stdout) && /✓ cobertura/.test(x.stdout), '--um-por-vez (com os tempos guardados) · ' + x.stdout);
   fs.rmSync(tmp, { recursive: true, force: true });
 }
 

@@ -4,11 +4,15 @@
 //      node build/tudo.js --rapido   -> pula as que abrem o navegador
 //      node build/tudo.js --mudados  -> só as etapas ligadas aos arquivos alterados (git)
 //      node build/tudo.js --lista    -> só mostra quais etapas rodariam
+//      node build/tudo.js --um-por-vez -> uma etapa de cada vez (para investigar; o padrão roda uma por núcleo)
 // Etapas, ordem e mapa "arquivo -> etapas": build/fichas/etapas.json (editar ali).
 'use strict';
 const fs = require('fs');
 const path = require('path');
-const { spawnSync } = require('child_process');
+const os = require('os');
+const vm = require('vm');
+const { spawn, spawnSync } = require('child_process');
+const { fila } = require('./tudo-fila');
 
 const RAIZ = process.env.PROJETO_RAIZ || path.join(__dirname, '..');   // PROJETO_RAIZ: teste numa pasta de mentira
 const FICHA = JSON.parse(fs.readFileSync(process.env.ETAPAS_FICHA || path.join(__dirname, 'fichas/etapas.json'), 'utf8'));   // ETAPAS_FICHA: teste
@@ -29,8 +33,11 @@ function arquivos(pasta, exts) {
 const INTERNAS = {
   sintaxe() {
     const lista = ['js', 'conteudo', 'build', 'testes', 'sw.js'].flatMap((p) => arquivos(p, ['.js']));
-    return lista.filter((f) => spawnSync(process.execPath, ['--check', path.join(RAIZ, f)]).status !== 0)
-      .map((f) => `erro de sintaxe: ${f}`);
+    // Igual ao "node --check" (o arquivo vira o corpo de uma função), sem abrir um Node por arquivo
+    const quebra = (f) => {
+      try { vm.compileFunction(fs.readFileSync(path.join(RAIZ, f), 'utf8').replace(/^#!.*/, ''), [], { filename: f }); return false; } catch (e) { return true; }
+    };
+    return lista.filter(quebra).map((f) => `erro de sintaxe: ${f}`);
   },
   tamanho() {
     const lim = FICHA.limite_linhas;
@@ -60,23 +67,39 @@ function alteradosNoGit() {
   return r.stdout.split('\n').filter(Boolean).map((l) => l.slice(3).split(' -> ').pop());
 }
 
-// Roda uma etapa; devolve { ok, resumo, detalhe }.
+// Roda uma etapa; devolve (promessa) { ok, resumo, detalhe }.
 function rodar(nome) {
   const cmd = FICHA.etapas[nome];
   if (cmd === 'interno') {
     const prob = INTERNAS[nome]();
-    return { ok: !prob.length, resumo: prob.length ? `${prob.length} problema(s)` : 'ok', detalhe: prob.slice(0, 8) };
+    return Promise.resolve({ ok: !prob.length, resumo: prob.length ? `${prob.length} problema(s)` : 'ok', detalhe: prob.slice(0, 8) });
   }
   const [arq, ...args] = cmd.split(' ');
   const env = { ...process.env };
   if (nome === 'cobertura') ['NODE_V8_COVERAGE', 'NODE_OPTIONS'].forEach((k) => delete env[k]); // a conferência não entra na conta
-  const r = spawnSync(process.execPath, [arq, ...args], { cwd: RAIZ, encoding: 'utf8', timeout: 180000, env });
-  const linhas = `${r.stdout || ''}${r.stderr || ''}`.trim().split('\n');
-  const avisos = linhas.find((l) => /aviso\(s\)/.test(l));
-  return { ok: r.status === 0, resumo: avisos || linhas[linhas.length - 1], detalhe: linhas.slice(-6) };
+  return new Promise((pronto) => {
+    const filho = spawn(process.execPath, [arq, ...args], { cwd: RAIZ, env });
+    let saida = '';
+    filho.stdout.on('data', (d) => { saida += d; });
+    filho.stderr.on('data', (d) => { saida += d; });
+    const prazo = setTimeout(() => { saida += '\nparou: passou do tempo máximo (5 minutos)'; filho.kill('SIGKILL'); }, Number(process.env.TUDO_PRAZO) || 300000);   // TUDO_PRAZO: teste
+    filho.on('close', (cod) => {
+      clearTimeout(prazo);
+      const linhas = saida.trim().split('\n');
+      const avisos = linhas.find((l) => /aviso\(s\)/.test(l));
+      pronto({ ok: cod === 0, resumo: avisos || linhas[linhas.length - 1], detalhe: linhas.slice(-6) });
+    });
+  });
 }
 
-function principal(argv) {
+// Tempos da última rodada (fora do git): as etapas mais demoradas começam primeiro.
+// Sem tempos guardados (ex.: robô do GitHub), as de navegador começam primeiro.
+const TEMPOS = process.env.TUDO_TEMPOS || path.join(RAIZ, 'build/previas/tudo-tempos.json');   // TUDO_TEMPOS: teste
+function lerTempos() {
+  try { return JSON.parse(fs.readFileSync(TEMPOS, 'utf8')); } catch (e) { return {}; }
+}
+
+async function principal(argv) {
   let { etapas, soltos } = { etapas: Object.keys(FICHA.etapas), soltos: [] };
   if (argv.includes('--mudados')) {
     const alt = alteradosNoGit();
@@ -101,15 +124,21 @@ function principal(argv) {
   }
 
   const falhas = [];
-  for (const nome of etapas) {
-    const t = Date.now();
-    const r = rodar(nome);
-    console.log(`${r.ok ? '✓' : '✗'} ${nome.padEnd(12)} ${((Date.now() - t) / 1000).toFixed(1)}s  ${r.resumo}`);
+  const vagas = argv.includes('--um-por-vez') ? 1 : Number(process.env.TUDO_VAGAS) || os.cpus().length;
+  const tempos = lerTempos();
+  const prioridade = (n) => tempos[n] || (FICHA.navegador.includes(n) ? 0.5 : 0);
+  const inicio = Date.now();
+  const res = await fila(etapas, rodar, { vagas, ultima: 'cobertura', prioridade, mostrar: (nome, r) => {
+    console.log(`${r.ok ? '✓' : '✗'} ${nome.padEnd(12)} ${r.segundos.toFixed(1)}s  ${r.resumo}`);
     if (!r.ok) { falhas.push(nome); r.detalhe.forEach((l) => console.log(`    ${l}`)); }
-  }
+  } });
+  etapas.forEach((n, i) => { tempos[n] = res[i].segundos; });
+  fs.mkdirSync(path.dirname(TEMPOS), { recursive: true });
+  fs.writeFileSync(TEMPOS, JSON.stringify(tempos));
+  console.log(`Tempo total: ${((Date.now() - inicio) / 1000).toFixed(0)}s (${vagas} etapa(s) ao mesmo tempo)`);
   console.log(falhas.length ? `FALHOU: ${falhas.join(', ')}` : `TUDO OK (${etapas.length} etapas)`);
   return falhas.length ? 1 : 0;
 }
 
-if (require.main === module) process.exit(principal(process.argv.slice(2)));
+if (require.main === module) principal(process.argv.slice(2)).then((c) => process.exit(c));
 module.exports = { escolher, INTERNAS, FICHA };

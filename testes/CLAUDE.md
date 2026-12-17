@@ -2,8 +2,8 @@
 
 - Um arquivo por assunto (`t_<assunto>.js`); antes de criar, ampliar o que já existe. Teste novo entra nas etapas e no mapa de `build/fichas/etapas.json`.
 - Ajudantes comuns: `_navegador.js` (abrir o app no navegador: `novaPagina`, `abrirApp`; `servir(trocar)` = servidor local que pode trocar ou tirar arquivos, para testar sem Vue/Dexie, service worker e versão nova) e `_gerador.js` (cópia do conteúdo para os geradores).
-- Motor que grava fora de `conteudo/` aceita pasta de teste pelo ambiente: `PREVIAS_PASTA`, `PROJETO_RAIZ`, `ICONES_PASTA`, `ETAPAS_FICHA`, `CAPTURAS_TAMANHOS`/`CAPTURAS_TELAS`, `TELAS_CERTAS_PASTA`, `VETORIZAR_SAIDA`/`VETORIZAR_IMAGENS`, `TUDO_COBERTURA_PASTA`. Teste nunca grava no projeto.
-- Rodar todos: `node build/tudo.js` (`--rapido` sem navegador).
+- Motor que grava fora de `conteudo/` aceita pasta de teste pelo ambiente: `PREVIAS_PASTA`, `PROJETO_RAIZ`, `ICONES_PASTA`, `ETAPAS_FICHA`, `CAPTURAS_TAMANHOS`/`CAPTURAS_TELAS`, `TELAS_CERTAS_PASTA`, `TUDO_TEMPOS`/`TUDO_PRAZO`/`TUDO_VAGAS`, `VETORIZAR_SAIDA`/`VETORIZAR_IMAGENS`, `TUDO_COBERTURA_PASTA`. Teste nunca grava no projeto.
+- Rodar todos: `node build/tudo.js` (`--rapido` sem navegador). As etapas rodam ao mesmo tempo (17/12): teste não pode depender de outro nem gravar em lugar comum; falha que some com `--um-por-vez` = dois testes brigando.
 - **Robô do GitHub** (16/12) roda `node build/tudo.js` completo a cada envio, com internet aberta e outro sorteio. Por isso: página de teste sempre com `semInternet(p ou contexto)` de `_navegador.js` (senão o Vue/Dexie do jsdelivr entra quando falta o `vendor/`); caminho que só aparece com um sorteio é testado de propósito (senão a trava de cobertura falha por azar). Falhou lá e passa aqui: baixar o log com `gh api repos/jrsousa12/Ler-e-Brincar/actions/jobs/<id>/logs`.
 
 ## Lista

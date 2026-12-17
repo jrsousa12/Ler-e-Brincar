@@ -19,9 +19,8 @@ Decisões: menu **por matéria**; estilo **o atual, mais caprichado**; expansão
 Regra: uma etapa por conversa, na ordem; cada brincadeira nasce pelo `build/nova-brincadeira.js` (kit de rodada, `niveis`, `LB.materiaDe`, teste próprio). Modelo: Sonnet, salvo onde diz Opus.
 - Todas as etapas feitas (ver `docs/HISTORICO.md`); nada pendente.
 
-### Fase 15 — Completar os testes automatizados (aprovado pelo dono em 16/12; PRÓXIMA TAREFA)
-Regra: um item por vez, na ordem; publicar cada um com `node build/tudo.js` OK. Modelo: Opus, salvo onde diz Sonnet.
-1. Conferência completa mais rápida: etapas ao mesmo tempo no `tudo.js` (hoje ~15 min; meta ~6).
+### Fase 15 — Completar os testes automatizados (aprovado pelo dono em 16/12)
+- Todos os itens feitos (17/12, ver `docs/HISTORICO.md`); nada pendente. Próxima fase: a definir com o dono.
 
 ### Depois (ideias, não aprovadas)
 - Ver se Pacotes de contas viram formato de LP após o teste em `NOTAS.md`.
