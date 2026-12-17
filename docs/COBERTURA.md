@@ -4,11 +4,11 @@ Linhas de código (sem comentários nem chaves soltas) que algum teste executa d
 
 | Pasta | Arquivos | Linhas de código | Linhas sem teste | Cobertura de linhas | Caminhos sem teste |
 |---|--:|--:|--:|--:|--:|
-| build (motores) | 64 | 3906 | 0 | 100% | 473 |
-| js | 69 | 3372 | 0 | 100% | 110 |
+| build (motores) | 64 | 3906 | 0 | 100% | 468 |
+| js | 69 | 3372 | 0 | 100% | 108 |
 | js/moldes | 41 | 1428 | 0 | 100% | 0 |
 | js/telas | 37 | 1072 | 0 | 100% | 72 |
-| **Total** | 211 | 9778 | 0 | **100%** | **655** |
+| **Total** | 211 | 9778 | 0 | **100%** | **648** |
 
 ## Arquivos com mais linhas e caminhos sem teste (até 40)
 
@@ -35,15 +35,14 @@ Linhas de código (sem comentários nem chaves soltas) que algum teste executa d
 | build/nova-brincadeira.js | 80 | 0 | 100% | 10 |
 | build/ajustar-historia.js | 68 | 0 | 100% | 9 |
 | js/avisoerro.js | 33 | 0 | 100% | 9 |
+| js/icones.js | 123 | 0 | 100% | 9 |
 | js/telas/colorir.js | 73 | 0 | 100% | 9 |
 | build/ajustar-mat.js | 74 | 0 | 100% | 8 |
 | build/biblioteca.js | 56 | 0 | 100% | 8 |
 | build/colorir.js | 81 | 0 | 100% | 8 |
 | build/gerar-silabas.js | 74 | 0 | 100% | 8 |
 | build/reformular.js | 70 | 0 | 100% | 8 |
-| build/tudo.js | 78 | 0 | 100% | 8 |
 | build/varrer.js | 69 | 0 | 100% | 8 |
-| js/icones.js | 123 | 0 | 100% | 8 |
 | build/ampliar-dados.js | 51 | 0 | 100% | 7 |
 | build/figuras-mat.js | 46 | 0 | 100% | 7 |
 | build/item.js | 90 | 0 | 100% | 7 |
@@ -54,5 +53,6 @@ Linhas de código (sem comentários nem chaves soltas) que algum teste executa d
 | build/pedido.js | 69 | 0 | 100% | 6 |
 | build/varrer-limpar.js | 57 | 0 | 100% | 6 |
 | js/resumosemana.js | 53 | 0 | 100% | 6 |
+| js/telas/dourado.js | 34 | 0 | 100% | 6 |
 
 Limite: um "se" sem "senão" que nos testes sempre deu verdadeiro não aparece (o V8 não marca esse lado). Ver as linhas e os caminhos de um arquivo: `node build/cobertura.js --arquivo js/x.js`.

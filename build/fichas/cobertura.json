@@ -284,7 +284,7 @@
   "build/tudo.js": {
    "linhas": 78,
    "sem": 0,
-   "caminhos": 8
+   "caminhos": 3
   },
   "build/validar.js": {
    "linhas": 72,
@@ -389,7 +389,7 @@
   "js/douradoregras.js": {
    "linhas": 60,
    "sem": 0,
-   "caminhos": 4
+   "caminhos": 3
   },
   "js/elogios.js": {
    "linhas": 24,
@@ -484,7 +484,7 @@
   "js/icones.js": {
    "linhas": 123,
    "sem": 0,
-   "caminhos": 8
+   "caminhos": 9
   },
   "js/impressao.js": {
    "linhas": 29,
@@ -509,7 +509,7 @@
   "js/mercadoregras.js": {
    "linhas": 61,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "js/metadedesenho.js": {
    "linhas": 56,
@@ -834,7 +834,7 @@
   "js/rolagem.js": {
    "linhas": 27,
    "sem": 0,
-   "caminhos": 2
+   "caminhos": 1
   },
   "js/sequencia.js": {
    "linhas": 27,
