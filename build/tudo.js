@@ -10,7 +10,7 @@ const fs = require('fs');
 const path = require('path');
 const { spawnSync } = require('child_process');
 
-const RAIZ = path.join(__dirname, '..');
+const RAIZ = process.env.PROJETO_RAIZ || path.join(__dirname, '..');   // PROJETO_RAIZ: teste numa pasta de mentira
 const FICHA = JSON.parse(fs.readFileSync(process.env.ETAPAS_FICHA || path.join(__dirname, 'fichas/etapas.json'), 'utf8'));   // ETAPAS_FICHA: teste
 
 // Lista os arquivos de uma pasta (com subpastas) que terminam com uma das extensões.

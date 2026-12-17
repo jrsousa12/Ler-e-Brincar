@@ -70,6 +70,28 @@ assert.deepStrictEqual(INTERNAS.tamanho(), []);
   fs.rmSync(tmp, { recursive: true, force: true });
 }
 
+// 6. Numa pasta de mentira (PROJETO_RAIZ): erro de sintaxe, arquivo grande, pastas que faltam e git com mudanças
+//    (no robô do GitHub o projeto chega limpo e sem erro: estes caminhos só rodam aqui)
+{
+  const os = require('os');
+  const { spawnSync } = require('child_process');
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 't_tudo-raiz-'));
+  fs.mkdirSync(path.join(tmp, 'js'));
+  fs.writeFileSync(path.join(tmp, 'js/ruim.js'), 'const = ;\n');
+  fs.writeFileSync(path.join(tmp, 'js/grande.js'), '1;\n'.repeat(5));
+  const ficha = path.join(tmp, 'etapas.json');
+  fs.writeFileSync(ficha, JSON.stringify({ limite_linhas: 3, navegador: [], mapa: { 'js/': ['sintaxe', 'tamanho', 'mudo'] },
+    etapas: { sintaxe: 'interno', tamanho: 'interno', mudo: path.join(RAIZ, 'build/cobertura-v8.js') } }));
+  spawnSync('git', ['init', '-q'], { cwd: tmp });
+  const x = spawnSync(process.execPath, [path.join(RAIZ, 'build/tudo.js'), '--mudados'], { cwd: tmp, encoding: 'utf8',
+    env: { ...process.env, PROJETO_RAIZ: tmp, ETAPAS_FICHA: ficha } });
+  assert.ok(x.status === 1 && /Sem etapa ligada.*etapas\.json/.test(x.stdout), 'mudados acha os arquivos novos no git · ' + x.stdout);
+  assert.ok(/✗ sintaxe .*1 problema\(s\)\n {4}erro de sintaxe: js\/ruim\.js/.test(x.stdout), 'erro de sintaxe apontado · ' + x.stdout);
+  assert.ok(/✗ tamanho .*\n {4}js\/grande\.js: 5 linhas \(limite 3\)/.test(x.stdout), 'arquivo grande apontado · ' + x.stdout);
+  assert.ok(/✓ mudo /.test(x.stdout), 'etapa que não escreve nada também passa');
+  fs.rmSync(tmp, { recursive: true, force: true });
+}
+
 // Robô do GitHub: a cada envio roda a conferência completa (com navegador e cobertura), depois das bibliotecas
 {
   const robo = fs.readFileSync(path.join(RAIZ, '.github/workflows/verificar.yml'), 'utf8');

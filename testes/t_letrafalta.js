@@ -12,6 +12,11 @@ const { novaPagina, abrirApp } = require('./_navegador');
   // REGRAS: 300 rodadas coerentes (5 palavras diferentes, 1 buraco, 3 letras com a certa)
   const defeitos = await p.evaluate(() => {
     const d = [];
+    // casos que o sorteio pode não trazer: palavra sem letra "difícil" (esconde qualquer uma) e letra sem parecidas (só alfabeto)
+    const ai = LB.letraFaltaRegras.desafio({ id: 'x', palavra: 'AI', emoji: '😮', nivel: 1 });
+    if (!['A', 'I'].includes(ai.certa) || ai.letras.filter(l => l === '_').length !== 1) d.push('palavra sem letra difícil: ' + JSON.stringify(ai));
+    const op = LB.letraFaltaRegras.opcoes('A');
+    if (op.length !== 3 || !op.includes('A') || new Set(op).size !== 3) d.push('letra sem parecidas: ' + op);
     for (let i = 0; i < 300; i++) {
       const r = LB.letraFaltaRegras.sortearRodada();
       if (r.length !== 5 || new Set(r.map(x => x.id)).size !== 5) d.push('rodada sem 5 palavras diferentes');
