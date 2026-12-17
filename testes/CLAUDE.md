@@ -58,7 +58,7 @@ Ordem em que `node build/tudo.js` roda (do mais barato ao mais caro; falha cedo 
 3. **Regras puras do app (Node, sem navegador)**: `t_sorteio`, `t_caderno`, `t_nivel`, `t_backup`, `t_banco`, `t_evolucao`, `t_voz`, `t_elogios`, `t_atividades`, `t_figuras`, `t_metajogo`, `t_rodada`. Base da lógica: se quebram, nada acima presta.
 4. **Motores de build (em cópia, nunca no projeto)**: `t_gerar_*`, `t_importar_*`, `t_ajustar*`, `t_pedir`, `t_ampliar`, `t_reformular`, `t_listas`, `t_importar_zip`, `t_exportar_clau`, `t_item`, `t_catalogo`, `t_conferir`, `t_tudo`, `t_cobertura`, `t_figuras_*`, `t_nova_brincadeira`.
 5. **Telas no navegador (Chromium)**: `t_app` (fluxo geral), uma por brincadeira (`t_silabas`, `t_mercado`, `t_trem`, `t_dourado`, `t_reta`, ...), `t_jornada`, `t_cuidar`, `t_album`, `t_celebracoes`, `t_resumosemana`, `t_rolagem`, `t_ondeparou`, `t_tema_padrao`, `t_colorir`, `t_materias`. Cada tela nova ganha o seu.
-6. **PWA, CSS e fotos**: `t_offline` (lista do `sw.js`, instalável, funciona sem internet), `t_estilos` (organização do CSS), `telas` (fotos certas das telas; mudou sem querer = falha).
+6. **PWA, CSS e fotos**: `t_offline` (lista do `sw.js`, também as imagens de `js/`/`css/`; instalável; funciona sem internet; internet caindo no meio do uso, voltando e caindo na 1ª instalação), `t_estilos` (organização do CSS), `telas` (fotos certas das telas; mudou sem querer = falha).
 7. **Cobertura (trava final, só na rodada completa)**: `cobertura` — mede o que os testes realmente executam e falha se surgir código sem teste.
 
 ### Alcance hoje (medido 16/12: `docs/COBERTURA.md`, gerado)

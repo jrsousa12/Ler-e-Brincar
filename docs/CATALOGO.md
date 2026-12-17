@@ -690,7 +690,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_metajogo.js` | 80 | Teste guardado: meta dos jogos (js/metajogo.js) — banco fechado e meta de 3 desafios por dia. |
 | `testes/t_nivel.js` | 70 | Teste guardado: nível que se ajusta sozinho por habilidade (js/nivel.js), ligado ao caderno e à missão. |
 | `testes/t_nova_brincadeira.js` | 71 | Teste guardado: motor build/nova-brincadeira.js. Trabalha numa cópia temporária do projeto (a pasta real não muda). |
-| `testes/t_offline.js` | 45 | Teste guardado: modo sem internet. Confere a lista do sw.js, o manifesto e abre o app offline. |
+| `testes/t_offline.js` | 108 | Teste guardado: modo sem internet (sw.js). Confere a lista do sw.js (também as imagens usadas em js/ e css/) |
 | `testes/t_ondeparou.js` | 95 | Teste guardado: continuar de onde parou (js/ondeparou.js). Abre uma história/atividade, recarrega |
 | `testes/t_ordem.js` | 68 | Teste guardado: brincadeira "Ordem dos Fatos" (js/ordemregras.js = contas; js/telas/ordem.js = tela). |
 | `testes/t_ortografia.js` | 57 | Teste guardado: brincadeira "Escrever certo" (js/ortografiaregras.js = contas; js/telas/ortografia.js = tela). |

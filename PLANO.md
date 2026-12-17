@@ -21,8 +21,7 @@ Regra: uma etapa por conversa, na ordem; cada brincadeira nasce pelo `build/nova
 
 ### Fase 15 — Completar os testes automatizados (aprovado pelo dono em 16/12; PRÓXIMA TAREFA)
 Regra: um item por vez, na ordem; publicar cada um com `node build/tudo.js` OK. Modelo: Opus, salvo onde diz Sonnet.
-1. Teste da internet caindo no meio do uso (`sw.js`). (Sonnet)
-2. Conferência completa mais rápida: etapas ao mesmo tempo no `tudo.js` (hoje ~15 min; meta ~6).
+1. Conferência completa mais rápida: etapas ao mesmo tempo no `tudo.js` (hoje ~15 min; meta ~6).
 
 ### Depois (ideias, não aprovadas)
 - Ver se Pacotes de contas viram formato de LP após o teste em `NOTAS.md`.
