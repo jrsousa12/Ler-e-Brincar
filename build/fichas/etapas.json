@@ -87,7 +87,9 @@
     "t_arquivo_unico": "testes/t_arquivo_unico.js",
     "t_apagar_item": "testes/t_apagar_item.js",
     "t_capturas": "testes/t_capturas.js",
+    "t_telas_certas": "testes/t_telas_certas.js",
     "t_vetorizar": "testes/t_vetorizar.js",
+    "telas": "build/telas-certas.js",
     "cobertura": "build/cobertura.js --conferir"
   },
   "navegador": [
@@ -134,7 +136,9 @@
     "t_carregar",
     "t_arquivo_unico",
     "t_capturas",
-    "t_vetorizar"
+    "t_vetorizar",
+    "telas",
+    "t_telas_certas"
   ],
   "limite_linhas": 300,
   "mapa": {
@@ -183,7 +187,8 @@
       "t_app",
       "t_silabas",
       "t_gerar_silabas",
-      "t_exportar_clau"
+      "t_exportar_clau",
+      "telas"
     ],
     "js/respostas.js": [
       "t_conteudo",
@@ -201,7 +206,8 @@
       "catalogo",
       "t_app",
       "t_offline",
-      "varredura"
+      "varredura",
+      "telas"
     ],
     "css/": [
       "tamanho",
@@ -209,7 +215,8 @@
       "t_offline",
       "t_celebracoes",
       "varredura",
-      "t_estilos"
+      "t_estilos",
+      "telas"
     ],
     "index.html": [
       "t_app",
@@ -217,7 +224,8 @@
       "t_nova_brincadeira",
       "t_offline",
       "varredura",
-      "t_arquivo_unico"
+      "t_arquivo_unico",
+      "telas"
     ],
     "sw.js": [
       "sintaxe",
@@ -744,7 +752,9 @@
     ],
     "build/capturas-telas.js": [
       "t_estilos",
-      "t_capturas"
+      "t_capturas",
+      "telas",
+      "t_telas_certas"
     ],
     "js/moldes/materias.js": [
       "t_materias",
@@ -1332,7 +1342,9 @@
       "t_capturas"
     ],
     "build/antes-depois-pagina.js": [
-      "t_capturas"
+      "t_capturas",
+      "telas",
+      "t_telas_certas"
     ],
     "testes/t_capturas.js": [
       "t_capturas"
@@ -1342,6 +1354,21 @@
     ],
     ".github/": [
       "t_tudo"
+    ],
+    "build/telas-certas.js": [
+      "telas",
+      "t_telas_certas"
+    ],
+    "build/fotos-rodada.js": [
+      "telas",
+      "t_telas_certas",
+      "t_capturas"
+    ],
+    "testes/t_telas_certas.js": [
+      "t_telas_certas"
+    ],
+    "testes/telas-certas/": [
+      "telas"
     ]
   }
 }

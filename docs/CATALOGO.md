@@ -579,7 +579,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `build/ampliar-repetidas.js` | 45 | Conferidor de repetidas do motor build/ampliar.js: tira da resposta da outra IA as questões iguais ou quase iguais |
 | `build/ampliar.js` | 201 ⚠ | Motor "ampliar os temas": 1ª onda somou 25 questões a cada tema (habilidade da BNCC); as ondas seguintes levam cada tema |
 | `build/antes-depois-pagina.js` | 62 | Peças do motor antes/depois (build/antes-depois.js) que rodam dentro da página ou no navegador. |
-| `build/antes-depois.js` | 164 | Motor antes/depois (Etapa A, 27/11): prova que uma mudança no CSS não mudou nada na tela. |
+| `build/antes-depois.js` | 100 | Motor antes/depois (Etapa A, 27/11): prova que uma mudança no CSS não mudou nada na tela. |
 | `build/apagar-item.js` | 15 | Apaga itens inteiros de um banco de conteúdo pelo id (sem imprimir o conteúdo). |
 | `build/aprender.js` | 83 | Motor que aprende as peças dos desenhos de colorir: lê os lotes aprovados do Gemini |
 | `build/arquivo-unico.js` | 45 | Motor: junta o app inteiro num só arquivo .html (abre com dois cliques, sem internet). |
@@ -603,6 +603,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `build/figuras-lp-regras.js` | 3 | Regras do motor de figuras da LP: as mesmas do app, em js/escritacerta.js (fonte única). |
 | `build/figuras-lp.js` | 55 | Motor de figuras da LP: põe `figura` (emoji) nas perguntas de "qual a escrita certa", |
 | `build/figuras-mat.js` | 66 | Motor de figuras da Matemática: põe apoioVisual (figuras) em contas que ainda não têm. |
+| `build/fotos-rodada.js` | 82 | Rodada de fotos de todas as telas (usada por build/antes-depois.js e build/telas-certas.js). |
 | `build/gerar-historia.js` | 91 | Motor gerador de histórias: de um pedido em texto simples, monta a história com 3 perguntas conferidas. |
 | `build/gerar-lp.js` | 153 | Motor gerador de Língua Portuguesa: de uma linha curta de pedido, monta a atividade completa |
 | `build/gerar-mat.js` | 129 | Motor gerador de Matemática: de uma linha curta de pedido, monta a atividade completa |
@@ -623,6 +624,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `build/pedir.js` | 126 | Motor "pedir a outra IA": monta o texto pronto para colar noutra IA, já preenchido, a partir dos roteiros. |
 | `build/reformular-regras.js` | 68 | Regras do motor reformular.js: monta o bloco de cada história no pedido, lê a resposta do Gemini |
 | `build/reformular.js` | 97 | Motor "reformular histórias" (Gemini): reescreve as histórias em parágrafos (3 ou mais), sem mudar as perguntas. |
+| `build/telas-certas.js` | 106 | Motor 18 (17/12): fotos certas das telas. Fotografa as telas de build/capturas-telas.js no celular |
 | `build/tudo.js` | 115 | (sem comentário no topo) |
 | `build/validar.js` | 96 | Validador do conteúdo. Uso: node build/validar.js |
 | `build/varrer-limpar.js` | 80 | Ajudante da varredura (Motor 9): apaga o miolo de textos e comentários de um código JS, |
@@ -707,6 +709,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_sequencia.js` | 64 | Teste guardado: Sequência de dias no Início (Fase 14, etapa 12). Regras em js/sequencia.js, tela js/telas/sequencia.js. |
 | `testes/t_silabas.js` | 60 | Teste guardado: brincadeira "Monte a Palavra" (js/telas/silabas.js) no navegador. |
 | `testes/t_sorteio.js` | 53 | Teste guardado: sorteio das opções (js/sorteio.js). Uso: node testes/t_sorteio.js |
+| `testes/t_telas_certas.js` | 66 | Teste guardado: fotos certas das telas (build/telas-certas.js), com 3 telas e só o celular |
 | `testes/t_tema_padrao.js` | 34 | Teste guardado: a cor Clau vira a padrão para todos (temaV 3, 12/12). |
 | `testes/t_trem.js` | 106 | Teste guardado: brincadeira "Trem dos números" (js/tremregras.js = contas; js/telas/trem.js = tela). |
 | `testes/t_tudo.js` | 108 | Teste do motor 6 (build/tudo.js): mapa de etapas, ficha coerente e etapas internas. |

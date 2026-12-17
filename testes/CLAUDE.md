@@ -2,7 +2,7 @@
 
 - Um arquivo por assunto (`t_<assunto>.js`); antes de criar, ampliar o que já existe. Teste novo entra nas etapas e no mapa de `build/fichas/etapas.json`.
 - Ajudantes comuns: `_navegador.js` (abrir o app no navegador: `novaPagina`, `abrirApp`; `servir(trocar)` = servidor local que pode trocar ou tirar arquivos, para testar sem Vue/Dexie, service worker e versão nova) e `_gerador.js` (cópia do conteúdo para os geradores).
-- Motor que grava fora de `conteudo/` aceita pasta de teste pelo ambiente: `PREVIAS_PASTA`, `PROJETO_RAIZ`, `ICONES_PASTA`, `ETAPAS_FICHA`, `CAPTURAS_TAMANHOS`/`CAPTURAS_TELAS`, `VETORIZAR_SAIDA`/`VETORIZAR_IMAGENS`, `TUDO_COBERTURA_PASTA`. Teste nunca grava no projeto.
+- Motor que grava fora de `conteudo/` aceita pasta de teste pelo ambiente: `PREVIAS_PASTA`, `PROJETO_RAIZ`, `ICONES_PASTA`, `ETAPAS_FICHA`, `CAPTURAS_TAMANHOS`/`CAPTURAS_TELAS`, `TELAS_CERTAS_PASTA`, `VETORIZAR_SAIDA`/`VETORIZAR_IMAGENS`, `TUDO_COBERTURA_PASTA`. Teste nunca grava no projeto.
 - Rodar todos: `node build/tudo.js` (`--rapido` sem navegador).
 - **Robô do GitHub** (16/12) roda `node build/tudo.js` completo a cada envio, com internet aberta e outro sorteio. Por isso: página de teste sempre com `semInternet(p ou contexto)` de `_navegador.js` (senão o Vue/Dexie do jsdelivr entra quando falta o `vendor/`); caminho que só aparece com um sorteio é testado de propósito (senão a trava de cobertura falha por azar). Falhou lá e passa aqui: baixar o log com `gh api repos/jrsousa12/Ler-e-Brincar/actions/jobs/<id>/logs`.
 
@@ -48,6 +48,7 @@
 - `node testes/t_arquivo_unico.js` (arquivo único abre no navegador; ícones em pasta temporária)
 - `node testes/t_apagar_item.js` (apagar item numa cópia)
 - `node testes/t_capturas.js` (capturas e antes/depois em pasta temporária: antes, depois igual, mudanças de estilo e foto; ~2 min)
+- `node testes/t_telas_certas.js` (motor das fotos certas das telas em pasta temporária: gravar, conferir, tela mudada/nova/sumida, avisos de outro navegador e do robô, `--fixar` de uma tela; `TELAS_CERTAS_PASTA`)
 - `node testes/t_vetorizar.js` (imagem → desenho de colorir, aprender peças e foto da biblioteca, tudo em pasta temporária)
 
 ## Estratégia de testes: camadas, ordem e alcance (16/12)
@@ -57,12 +58,12 @@ Ordem em que `node build/tudo.js` roda (do mais barato ao mais caro; falha cedo 
 3. **Regras puras do app (Node, sem navegador)**: `t_sorteio`, `t_caderno`, `t_nivel`, `t_backup`, `t_banco`, `t_evolucao`, `t_voz`, `t_elogios`, `t_atividades`, `t_figuras`, `t_metajogo`, `t_rodada`. Base da lógica: se quebram, nada acima presta.
 4. **Motores de build (em cópia, nunca no projeto)**: `t_gerar_*`, `t_importar_*`, `t_ajustar*`, `t_pedir`, `t_ampliar`, `t_reformular`, `t_listas`, `t_importar_zip`, `t_exportar_clau`, `t_item`, `t_catalogo`, `t_conferir`, `t_tudo`, `t_cobertura`, `t_figuras_*`, `t_nova_brincadeira`.
 5. **Telas no navegador (Chromium)**: `t_app` (fluxo geral), uma por brincadeira (`t_silabas`, `t_mercado`, `t_trem`, `t_dourado`, `t_reta`, ...), `t_jornada`, `t_cuidar`, `t_album`, `t_celebracoes`, `t_resumosemana`, `t_rolagem`, `t_ondeparou`, `t_tema_padrao`, `t_colorir`, `t_materias`. Cada tela nova ganha o seu.
-6. **PWA e CSS**: `t_offline` (lista do `sw.js`, instalável, funciona sem internet), `t_estilos` (organização do CSS).
+6. **PWA, CSS e fotos**: `t_offline` (lista do `sw.js`, instalável, funciona sem internet), `t_estilos` (organização do CSS), `telas` (fotos certas das telas; mudou sem querer = falha).
 7. **Cobertura (trava final, só na rodada completa)**: `cobertura` — mede o que os testes realmente executam e falha se surgir código sem teste.
 
 ### Alcance hoje (medido 16/12: `docs/COBERTURA.md`, gerado)
 - **100% das linhas de código** de `js/` e `build/` executadas por algum teste (9762 linhas; 88 etapas).
-- **Fora do alcance da medição**: `sw.js` (o service worker real roda à parte; `t_carregar` e `t_offline` testam o efeito), CSS/visual (`t_capturas` testa o motor antes/depois; olhar as fotos continua manual), `conteudo/` (dados: validador) e `vendor/`.
+- **Fora do alcance da medição**: `sw.js` (o service worker real roda à parte; `t_carregar` e `t_offline` testam o efeito), CSS/visual (a etapa `telas` compara as fotos com as certas guardadas; `t_capturas` e `t_telas_certas` testam os motores), `conteudo/` (dados: validador) e `vendor/`.
 - **Caminhos** (16/12): além das linhas, conta os trechos no meio de uma linha que nunca rodaram (o outro lado de um "se", um `|| padrão`, um `catch`). Hoje 648 sem teste (só pode baixar). Total e por arquivo em `docs/COBERTURA.md`. Limite: "se" sem "senão" que sempre deu verdadeiro não aparece (o V8 não marca).
 - Linha coberta = rodou ao menos uma vez; não garante que todo caso foi conferido. Ao achar erro sem teste que o pegasse, ampliar o teste do assunto.
 
