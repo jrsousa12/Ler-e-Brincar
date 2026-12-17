@@ -39,10 +39,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Instalar o navegador dos testes (Playwright + Chromium, só no robô)
+      - name: Instalar o navegador dos testes (Playwright + Chromium, só no robô, fora do projeto)
         run: |
-          npm install --no-save --no-package-lock --silent playwright@1.63.0
-          npx playwright install --with-deps chromium
+          npm install --prefix "$HOME/pw" --no-package-lock --silent playwright@1.63.0
+          "$HOME/pw/node_modules/.bin/playwright" install --with-deps chromium
+          echo "NODE_PATH=$HOME/pw/node_modules" >> "$GITHUB_ENV"   # testes que rodam numa cópia também acham
       - name: Conferência completa (node build/tudo.js)
         run: mkdir -p build/previas && node build/tudo.js 2>&1 | tee build/previas/tudo.log; exit ${PIPESTATUS[0]}
       - name: Guardar o relatório e as fotos (se falhar)

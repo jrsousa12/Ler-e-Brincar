@@ -9,6 +9,7 @@ const ok = (cond, msg) => { if (!cond) { falhas++; console.log('FALHA: ' + msg);
 (async () => {
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 390, height: 844 } });
+  await require('./_navegador.js').semInternet(p);
   await p.goto('file://' + path.join(__dirname, '..', 'index.html'));
   await p.waitForSelector('.card', { timeout: 5000 }).catch(() => {});
   ok(await p.locator('#aviso-erro').count() === 0, 'sem erro, sem aviso');

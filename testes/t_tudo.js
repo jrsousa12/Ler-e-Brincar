@@ -76,7 +76,8 @@ assert.deepStrictEqual(INTERNAS.tamanho(), []);
   assert.ok(/^on:\n {2}push:/m.test(robo), 'robô roda a cada envio');
   const testes = robo.split(/^ {2}testes:$/m)[1] || '';
   assert.ok(/needs: verificar/.test(testes), 'testes rodam depois de garantir o vendor/');
-  assert.ok(/playwright install --with-deps chromium/.test(testes), 'robô instala o navegador dos testes');
+  assert.ok(/playwright" install --with-deps chromium/.test(testes), 'robô instala o navegador dos testes');
+  assert.ok(/--prefix "\$HOME\/pw"/.test(testes) && /NODE_PATH=\$HOME\/pw\/node_modules/.test(testes), 'Playwright fora do projeto (testes em cópia também acham)');
   assert.ok(/run: .*node build\/tudo\.js 2>&1[^\n]*exit \$\{PIPESTATUS\[0\]\}/.test(testes) && !/tudo\.js --(rapido|mudados)/.test(testes),
     'robô roda a conferência completa e falha quando ela falha');
   assert.ok(/if: failure\(\)[\s\S]*upload-artifact[\s\S]*tudo\.log/.test(testes), 'robô guarda o relatório quando falha');

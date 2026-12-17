@@ -123,24 +123,33 @@ const navB = (t, ...partes) => {   // partes = trechos que NÃO rodaram
   fs.writeFileSync(path.join(dir, 'nav-b.json'), JSON.stringify({ 'js/b.js': rod }));
 };
 w('js/b.js', doisCam); navB(doisCam, ': 3', '|| 4');
+const umCam = 'const z = 1 ? 2 : 3;\n', iz = umCam.indexOf(': 3');   // motor (build/) com 1 caminho sem teste: aceito
+w('build/x.js', umCam); fs.writeFileSync(path.join(dir, 'nav-c.json'), JSON.stringify({ 'build/x.js': [[0, iz], [iz + 3, umCam.length]] }));
 s = cob('--conferir');
 ok(s.status === 1 && /js\/b.js: arquivo novo com 2 caminho\(s\) sem teste \(aceito até 1\): linha 1 «: 3»; linha 1 «\|\| 4»/.test(s.stdout), 'arquivo novo com caminhos sem teste falha · ' + s.stdout);
 cob('--fixar');
 ok(JSON.parse(fs.readFileSync(path.join(raiz, 'build/fichas/cobertura.json'), 'utf8')).arquivos['js/b.js'].caminhos === 2, 'base guarda os caminhos');
 s = cob('--conferir');
-ok(s.status === 0 && /2 caminho\(s\) ainda sem teste/.test(s.stdout), 'caminhos já na base passam · ' + s.stdout);
+ok(s.status === 0 && /3 caminho\(s\) ainda sem teste/.test(s.stdout), 'caminhos já na base passam · ' + s.stdout);
 ok(/2 caminho\(s\) sem teste\n {2}linha 1: : 3\n {2}linha 1: \|\| 4/.test(cob('--arquivo', 'js/b.js').stdout), '--arquivo mostra os caminhos');
-ok(/js\/b.js: 0 de 1 linhas sem teste \(100%\), 2 caminho\(s\) sem teste/.test(cob().stdout), 'resumo lista arquivo só com caminhos sem teste');
+s = cob();
+ok(/js\/b.js: 0 de 1 linhas sem teste \(100%\), 2 caminho\(s\) sem teste\n {2}build\/x.js: 0 de 1 linhas sem teste \(100%\), 1 caminho/.test(s.stdout)
+  && /\| build \(motores\) \| 1 \| 1 \| 0 \| 100% \| 1 \|/.test(s.stdout), 'resumo: mais caminhos primeiro, motor na pasta build · ' + s.stdout);
 cob('--relatorio');
-ok(/\| js\/b.js \| 1 \| 0 \| 100% \| 2 \|/.test(fs.readFileSync(path.join(raiz, 'docs/COBERTURA.md'), 'utf8')), 'relatório mostra os caminhos');
+ok(/\| js\/b.js \| 1 \| 0 \| 100% \| 2 \|\n\| build\/x.js \| 1 \| 0 \| 100% \| 1 \|/.test(fs.readFileSync(path.join(raiz, 'docs/COBERTURA.md'), 'utf8')), 'relatório mostra os caminhos');
 const quatro = 'const a = 1 ? 2 : 3, b = 1 || 4, c = 1 ? 5 : 6, d = 1 || 7;\n';
 w('js/b.js', quatro); navB(quatro, ': 3', '|| 4', ': 6', '|| 7');
 s = cob('--conferir');
 ok(s.status === 1 && /js\/b.js: \+2 caminho\(s\) sem teste \(eram 2, agora 4\)/.test(s.stdout), 'caminhos novos sem teste: falha · ' + s.stdout);
 const base = JSON.parse(fs.readFileSync(path.join(raiz, 'build/fichas/cobertura.json'), 'utf8'));
-delete base.arquivos['js/b.js'].caminhos;
+delete base.arquivos['js/b.js'].caminhos; delete base.tolerancia_linhas; delete base.tolerancia_caminhos;
+base.arquivos['js/sumiu.js'] = { linhas: 1, sem: 0, caminhos: 0 };
 fs.writeFileSync(path.join(raiz, 'build/fichas/cobertura.json'), JSON.stringify(base));
-ok(cob('--conferir').status === 0, 'base antiga sem caminhos: aceita o de hoje');
+s = cob('--conferir');
+ok(s.status === 0 && /saíram da base \(rode --fixar\): js\/sumiu.js/.test(s.stdout), 'base antiga sem caminhos nem folgas: aceita o de hoje e avisa o que saiu · ' + s.stdout);
+cob('--fixar');
+const nova = JSON.parse(fs.readFileSync(path.join(raiz, 'build/fichas/cobertura.json'), 'utf8'));
+ok(nova.tolerancia_linhas === 2 && nova.tolerancia_caminhos === 1 && !nova.arquivos['js/sumiu.js'], 'fixar põe as folgas e tira o que saiu');
 
 // poucos dados (rodada parcial) não vale como conferência
 fs.rmSync(path.join(dir, 'v8'), { recursive: true });

@@ -27,6 +27,7 @@ const srv = http.createServer((q, r) => {
   const url = 'http://localhost:' + srv.address().port + '/';
   const b = await chromium.launch();
   const ctx = await b.newContext();
+  await require('./_navegador.js').semInternet(ctx);
   const p = await ctx.newPage();
   await p.goto(url);
   await p.evaluate(() => navigator.serviceWorker.ready);

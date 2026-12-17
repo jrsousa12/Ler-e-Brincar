@@ -4,11 +4,11 @@ Linhas de código (sem comentários nem chaves soltas) que algum teste executa d
 
 | Pasta | Arquivos | Linhas de código | Linhas sem teste | Cobertura de linhas | Caminhos sem teste |
 |---|--:|--:|--:|--:|--:|
-| build (motores) | 64 | 3906 | 0 | 100% | 478 |
-| js | 69 | 3372 | 0 | 100% | 111 |
+| build (motores) | 64 | 3906 | 0 | 100% | 473 |
+| js | 69 | 3372 | 0 | 100% | 110 |
 | js/moldes | 41 | 1428 | 0 | 100% | 0 |
 | js/telas | 37 | 1072 | 0 | 100% | 72 |
-| **Total** | 211 | 9778 | 0 | **100%** | **661** |
+| **Total** | 211 | 9778 | 0 | **100%** | **655** |
 
 ## Arquivos com mais linhas e caminhos sem teste (até 40)
 

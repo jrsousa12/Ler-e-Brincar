@@ -4,7 +4,7 @@
 // Uso: node testes/t_carregar.js
 'use strict';
 const { chromium } = require('playwright');
-const { servir } = require('./_navegador');
+const { servir, semInternet } = require('./_navegador');
 
 (async () => {
   let falhas = 0;
@@ -17,7 +17,7 @@ const { servir } = require('./_navegador');
     return undefined;
   });
   const b = await chromium.launch();
-  const nova = async () => { const c = await b.newContext({ viewport: { width: 390, height: 844 } }); return c.newPage(); };
+  const nova = async () => { const c = await b.newContext({ viewport: { width: 390, height: 844 } }); await semInternet(c); return c.newPage(); };
 
   // 1) Sem o Vue
   semVue = true;
@@ -34,6 +34,8 @@ const { servir } = require('./_navegador');
   await p.goto(srv.url);
   await p.waitForSelector('.card');
   ok(await p.evaluate(() => !LB.banco.db), 'sem o Dexie: banco de reserva');
+  ok(await p.evaluate(() => fetch('https://cdn.jsdelivr.net/npm/dexie@4.0.10/dist/dexie.min.js').then(() => 'abriu', () => 'cortado')) === 'cortado',
+    'teste sem internet de fora: o Dexie do jsdelivr não entra (vale também no robô do GitHub)');
   await p.evaluate(async () => {
     LB.app.estrelas = 4;
     await LB.tentativas.registrar({ id: 'lp-001', acertou: true });

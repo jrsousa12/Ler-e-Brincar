@@ -8,9 +8,14 @@ const { chromium } = require('playwright');
 const INDEX = 'file://' + path.join(__dirname, '..', 'index.html');
 
 // altura: tela mais baixa para testar rolagem (padrão: celular comum, 390 × 844).
+// semInternet(página ou contexto): corta tudo que não é o próprio app (ex.: Vue/Dexie do jsdelivr quando falta o vendor/).
+// Assim o teste dá o mesmo resultado aqui (internet fechada) e no robô do GitHub (internet aberta).
+const semInternet = alvo => alvo.route(/^https?:\/\/(?!(127\.0\.0\.1|localhost)[:/])/, r => r.abort());
+
 async function novaPagina({ altura = 844 } = {}) {
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 390, height: altura } });
+  await semInternet(p);
   const erros = [];
   p.on('pageerror', e => erros.push(e.message));
   return { b, p, erros };
@@ -42,4 +47,4 @@ function servir(trocar = () => undefined) {
   return new Promise(ok => srv.listen(0, '127.0.0.1', () => ok({ url: `http://127.0.0.1:${srv.address().port}/`, fechar: () => srv.close() })));
 }
 
-module.exports = { INDEX, novaPagina, abrirApp, servir };
+module.exports = { INDEX, novaPagina, abrirApp, servir, semInternet };

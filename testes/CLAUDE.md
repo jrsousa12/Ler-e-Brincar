@@ -4,6 +4,7 @@
 - Ajudantes comuns: `_navegador.js` (abrir o app no navegador: `novaPagina`, `abrirApp`; `servir(trocar)` = servidor local que pode trocar ou tirar arquivos, para testar sem Vue/Dexie, service worker e versão nova) e `_gerador.js` (cópia do conteúdo para os geradores).
 - Motor que grava fora de `conteudo/` aceita pasta de teste pelo ambiente: `PREVIAS_PASTA`, `PROJETO_RAIZ`, `ICONES_PASTA`, `ETAPAS_FICHA`, `CAPTURAS_TAMANHOS`/`CAPTURAS_TELAS`, `VETORIZAR_SAIDA`/`VETORIZAR_IMAGENS`, `TUDO_COBERTURA_PASTA`. Teste nunca grava no projeto.
 - Rodar todos: `node build/tudo.js` (`--rapido` sem navegador).
+- **Robô do GitHub** (16/12) roda `node build/tudo.js` completo a cada envio, com internet aberta e outro sorteio. Por isso: página de teste sempre com `semInternet(p ou contexto)` de `_navegador.js` (senão o Vue/Dexie do jsdelivr entra quando falta o `vendor/`); caminho que só aparece com um sorteio é testado de propósito (senão a trava de cobertura falha por azar). Falhou lá e passa aqui: baixar o log com `gh api repos/jrsousa12/Ler-e-Brincar/actions/jobs/<id>/logs`.
 
 ## Lista
 - `node testes/t_conteudo.js` (regra de resposta certa + validador)
@@ -62,7 +63,7 @@ Ordem em que `node build/tudo.js` roda (do mais barato ao mais caro; falha cedo 
 ### Alcance hoje (medido 16/12: `docs/COBERTURA.md`, gerado)
 - **100% das linhas de código** de `js/` e `build/` executadas por algum teste (9762 linhas; 88 etapas).
 - **Fora do alcance da medição**: `sw.js` (o service worker real roda à parte; `t_carregar` e `t_offline` testam o efeito), CSS/visual (`t_capturas` testa o motor antes/depois; olhar as fotos continua manual), `conteudo/` (dados: validador) e `vendor/`.
-- **Caminhos** (16/12): além das linhas, conta os trechos no meio de uma linha que nunca rodaram (o outro lado de um "se", um `|| padrão`, um `catch`). Hoje 661 sem teste (só pode baixar). Total e por arquivo em `docs/COBERTURA.md`. Limite: "se" sem "senão" que sempre deu verdadeiro não aparece (o V8 não marca).
+- **Caminhos** (16/12): além das linhas, conta os trechos no meio de uma linha que nunca rodaram (o outro lado de um "se", um `|| padrão`, um `catch`). Hoje 655 sem teste (só pode baixar). Total e por arquivo em `docs/COBERTURA.md`. Limite: "se" sem "senão" que sempre deu verdadeiro não aparece (o V8 não marca).
 - Linha coberta = rodou ao menos uma vez; não garante que todo caso foi conferido. Ao achar erro sem teste que o pegasse, ampliar o teste do assunto.
 
 ### Trava de cobertura (regra de ouro antes de publicar)

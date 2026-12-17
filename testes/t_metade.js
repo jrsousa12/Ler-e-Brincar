@@ -40,6 +40,10 @@ const { novaPagina, abrirApp } = require('./_navegador');
     if ((svg.match(/<path d="M50 50 L/g) || []).length !== 3 || (svg.match(/fill="url\(#mt-pintada\)"/g) || []).length !== 1) d.push('pizza mal desenhada');
     const choc = LB.metadeDesenho.desenhar({ forma: 'chocolate', cortes: [0, 0.5, 1], pintada: -1 });
     if ((choc.match(/fill="url\(#mt-choc\)"/g) || []).length !== 2 || /fill="url\(#mt-pintada\)"/.test(choc)) d.push('chocolate mal desenhado');
+    // casos que o sorteio pode não trazer (o robô do GitHub sorteia diferente): fatia maior que a metade, chocolate pintado, sem figura
+    if (!/A41 41 0 1 1/.test(LB.metadeDesenho.desenhar({ forma: 'pizza', cortes: [0, 0.75, 1], pintada: 0 }))) d.push('fatia maior que a metade sem o arco grande');
+    if ((LB.metadeDesenho.desenhar({ forma: 'chocolate', cortes: [0, 0.5, 1], pintada: 1 }).match(/fill="url\(#mt-pintada\)"/g) || []).length !== 1) d.push('chocolate com pedaço pintado');
+    if (LB.metadeDesenho.desenhar(null) !== '') d.push('sem figura: nada');
     return [...new Set(d)];
   });
   ok(defeitos.length === 0, 'contas: ' + defeitos.join(' | '));
