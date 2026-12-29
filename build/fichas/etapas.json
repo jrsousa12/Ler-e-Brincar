@@ -1381,6 +1381,9 @@
     ],
     "build/pedidos/svg-ui/": [
       "t_svg_ui"
+    ],
+    "build/tracar-figura.py": [
+      "t_svg_ui"
     ]
   }
 }

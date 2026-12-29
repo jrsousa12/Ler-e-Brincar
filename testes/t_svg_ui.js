@@ -73,6 +73,22 @@ const motor = path.join(raiz, 'build', 'svg-ui.js');
     ok(mapa.includes("'icones/figuras/" + f + "'") && !mapa.includes("'figuras/" + f.slice(0, -4) + "'"), 'mapa usa o SVG: ' + f);
   }
 
+  // Motor 20 (build/tracar-figura.py): copia a imagem em manchas de cor; precisa de Python com numpy e PIL
+  const py = (() => { try { execFileSync('python3', ['-I', '-c', 'import numpy, PIL'], { stdio: 'ignore' }); return true; } catch (e) { return false; } })();
+  if (py) {
+    const tr = path.join(raiz, 'build', 'tracar-figura.py'), dst = path.join(tmp, 'tracada.svg');
+    const r = execFileSync('python3', ['-I', tr, path.join(raiz, 'testes', 'dados', 'amostra.webp'), dst]).toString();
+    const s = fs.existsSync(dst) ? fs.readFileSync(dst, 'utf8') : '';
+    ok(/tracada\.svg \d+ KB/.test(r), 'tracar resume: ' + r.trim());
+    ok(!conferir('tracada', s) && s.includes('scale(.1)'), 'traçado no quadro 64');
+    const cores = new Set((s.match(/fill="#[0-9a-f]{6}"/g) || []));
+    ok(cores.size >= 6 && cores.size <= 18, 'traçado com as cores da imagem: ' + cores.size);
+    ok(s.length < 120 * 1024, 'traçado leve: ' + Math.round(s.length / 1024) + ' KB');
+    const lote = path.join(tmp, 'lote'); fs.mkdirSync(lote);
+    execFileSync('python3', ['-I', tr, '--lote', 'maca'], { env: { ...process.env, TRACAR_SAIDA: lote } });
+    ok(fs.existsSync(path.join(lote, 'maca.svg')), 'lote lê o webp já apagado no histórico do git');
+  } else console.log('aviso: sem Python com numpy/PIL; motor tracar-figura não testado');
+
   fs.rmSync(tmp, { recursive: true, force: true });
   console.log(falhas ? `t_svg_ui: ${falhas} falha(s)` : 't_svg_ui: OK');
   process.exit(falhas ? 1 : 0);
