@@ -624,7 +624,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `build/pedir.js` | 126 | Motor "pedir a outra IA": monta o texto pronto para colar noutra IA, já preenchido, a partir dos roteiros. |
 | `build/reformular-regras.js` | 68 | Regras do motor reformular.js: monta o bloco de cada história no pedido, lê a resposta do Gemini |
 | `build/reformular.js` | 97 | Motor "reformular histórias" (Gemini): reescreve as histórias em parágrafos (3 ou mais), sem mudar as perguntas. |
-| `build/svg-ui.js` | 103 | Motor 19 (29/12): ícones de UI em SVG (pacote "39 SVGs V3") prontos para o app. |
+| `build/svg-ui.js` | 107 | Motor 19 (29/12): ícones de UI em SVG (pacote "39 SVGs V3") prontos para o app. |
 | `build/telas-certas.js` | 106 | Motor 18 (17/12): fotos certas das telas. Fotografa as telas de build/capturas-telas.js no celular |
 | `build/tudo-fila.js` | 27 | Fila do tudo.js (17/12): roda as etapas ao mesmo tempo (uma por vaga), as mais demoradas primeiro, |
 | `build/tudo.js` | 144 | (sem comentário no topo) |

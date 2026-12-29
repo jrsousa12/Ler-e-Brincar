@@ -16,7 +16,7 @@ fs.mkdirSync(origem); fs.mkdirSync(saida);
 const orig = path.join(raiz, 'build', 'pedidos', 'svg-ui');
 for (const f of ['_filtro.svg', 'estrela.svg', 'lua.svg', 'zen.svg']) fs.copyFileSync(path.join(orig, f), path.join(origem, f));
 // estrela: tem webp antigo (alvo medido nele); lua: alvo já na ficha; zen: sem webp nem ficha (alvo padrão)
-fs.copyFileSync(path.join(raiz, 'icones', 'figuras', 'maca.webp'), path.join(saida, 'estrela.webp'));
+fs.copyFileSync(path.join(raiz, 'testes', 'dados', 'amostra.webp'), path.join(saida, 'estrela.webp'));
 fs.writeFileSync(ficha, JSON.stringify({ alvos: { lua: 40 } }));
 const amb = { ...process.env, SVG_UI_ORIGEM: origem, SVG_UI_SAIDA: saida, SVG_UI_FICHA: ficha };
 const motor = path.join(raiz, 'build', 'svg-ui.js');

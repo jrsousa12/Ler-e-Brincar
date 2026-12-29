@@ -5,6 +5,7 @@
 //      node build/svg-ui.js --gravar   (grava icones/ui/<nome>.svg)
 // Ícone sem tamanho na ficha: se ainda houver icones/ui/<nome>.webp, o alvo sai dele (o desenho fica do
 // tamanho do ícone antigo, nunca menor que o original); senão, ALVO_PADRAO. O alvo novo fica na ficha.
+// --figuras: o mesmo para as figuras dos exercícios (build/pedidos/svg-figuras/ → icones/figuras/, ficha svg-figuras.json).
 // Pastas de teste pelo ambiente: SVG_UI_ORIGEM, SVG_UI_SAIDA, SVG_UI_FICHA.
 'use strict';
 const fs = require('fs');
@@ -12,15 +13,18 @@ const path = require('path');
 const { chromium } = require('playwright');
 
 const raiz = path.join(__dirname, '..');
-const ORIGEM = process.env.SVG_UI_ORIGEM || path.join(raiz, 'build', 'pedidos', 'svg-ui');
-const SAIDA = process.env.SVG_UI_SAIDA || path.join(raiz, 'icones', 'ui');
-const FICHA = process.env.SVG_UI_FICHA || path.join(raiz, 'build', 'fichas', 'svg-ui.json');
+const FIG = process.argv.includes('--figuras');
+const ORIGEM = process.env.SVG_UI_ORIGEM || path.join(raiz, 'build', 'pedidos', FIG ? 'svg-figuras' : 'svg-ui');
+const SAIDA = process.env.SVG_UI_SAIDA || path.join(raiz, 'icones', FIG ? 'figuras' : 'ui');
+const FICHA = process.env.SVG_UI_FICHA || path.join(raiz, 'build', 'fichas', FIG ? 'svg-figuras.json' : 'svg-ui.json');
+// O filtro da borda é um só: o da pasta de origem, se ela tiver, senão o dos ícones de UI
+const FILTRO = [path.join(ORIGEM, '_filtro.svg'), path.join(raiz, 'build', 'pedidos', 'svg-ui', '_filtro.svg')].find(f => fs.existsSync(f));
 const ALVO_MAX = 56;        // maior lado do desenho (quadro 64): sobra para a borda e a sombra
 const ALVO_PADRAO = 52;
 const BORDA = 1.6;          // espessura da borda branca (o pacote trazia 2.6, grossa demais)
 const CENTRO = [32, 31];    // um pouco acima do meio: a sombra fica embaixo
 
-const filtro = () => fs.readFileSync(path.join(ORIGEM, '_filtro.svg'), 'utf8')
+const filtro = () => fs.readFileSync(FILTRO, 'utf8')
   .match(/<filter[\s\S]*<\/filter>/)[0]
   .replace(/radius="[\d.]+"/, `radius="${BORDA}"`)
   .replace(/x="[-\d.%]+" y="[-\d.%]+" width="[\d.%]+" height="[\d.%]+"/, 'x="-12%" y="-12%" width="124%" height="128%"');
