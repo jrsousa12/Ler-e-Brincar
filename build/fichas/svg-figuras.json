@@ -1,0 +1,25 @@
+{
+  "_leia": "Motor build/svg-ui.js: maior lado de cada desenho no quadro 64 (calibrar = editar o número e rodar --gravar).",
+  "alvos": {
+    "abacaxi": 56,
+    "alface": 56,
+    "bala": 56,
+    "banana": 56,
+    "biscoito": 56,
+    "bolinho": 56,
+    "bolo": 56,
+    "cenoura": 56,
+    "cereja": 56,
+    "chocolate": 56,
+    "laranja": 56,
+    "maca": 56,
+    "melancia": 56,
+    "milho": 56,
+    "morango": 56,
+    "pao": 56,
+    "pao-baguete": 56,
+    "sorvete": 56,
+    "suco": 56,
+    "uva": 56
+  }
+}

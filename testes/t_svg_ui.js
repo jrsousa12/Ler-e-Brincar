@@ -60,6 +60,19 @@ const motor = path.join(raiz, 'build', 'svg-ui.js');
     ok(!fs.existsSync(arq.replace(/\.svg$/, '.webp')), 'webp antigo apagado: ' + f);
   }
 
+  // Figuras dos exercícios já convertidas (lotes): cada original vira SVG pronto, sem o webp antigo,
+  // e o mapa de js/icones.js aponta para o .svg
+  const mapa = fs.readFileSync(path.join(raiz, 'js', 'icones.js'), 'utf8');
+  const figs = fs.readdirSync(path.join(raiz, 'build', 'pedidos', 'svg-figuras')).filter(f => f.endsWith('.svg') && f[0] !== '_');
+  ok(figs.length >= 20, 'figuras convertidas guardadas: ' + figs.length);
+  for (const f of figs) {
+    const arq = path.join(raiz, 'icones', 'figuras', f);
+    const s = fs.existsSync(arq) ? fs.readFileSync(arq, 'utf8') : '';
+    ok(s && !conferir(f, s) && s.includes('lb-sticker-v3'), 'figura SVG pronta: ' + f);
+    ok(!fs.existsSync(arq.replace(/\.svg$/, '.webp')), 'webp antigo da figura apagado: ' + f);
+    ok(mapa.includes("'icones/figuras/" + f + "'") && !mapa.includes("'figuras/" + f.slice(0, -4) + "'"), 'mapa usa o SVG: ' + f);
+  }
+
   fs.rmSync(tmp, { recursive: true, force: true });
   console.log(falhas ? `t_svg_ui: ${falhas} falha(s)` : 't_svg_ui: OK');
   process.exit(falhas ? 1 : 0);
