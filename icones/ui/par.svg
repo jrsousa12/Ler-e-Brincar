@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true">
+<defs><filter id="lb-sticker-v3" x="-12%" y="-12%" width="124%" height="128%">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="1.6" result="dil"/>
+      <feGaussianBlur in="dil" stdDeviation=".55" result="soft"/>
+      <feColorMatrix in="soft" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 18 -4" result="round"/>
+      <feFlood flood-color="#FFFFFF" result="w"/>
+      <feComposite in="w" in2="round" operator="in" result="border"/>
+      <feGaussianBlur in="round" stdDeviation="1.5" result="shb"/>
+      <feOffset in="shb" dy="2" result="sho"/>
+      <feComponentTransfer in="sho" result="sh"><feFuncA type="linear" slope=".22"/></feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="sh"/>
+        <feMergeNode in="border"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter></defs>
+<g filter="url(#lb-sticker-v3)"><g transform="translate(32 31) scale(1) translate(-32 -32.5)">
+<defs>
+    <radialGradient id="pa-o" cx="34%" cy="28%" r="74%">
+      <stop offset="0%" stop-color="#FFE08A"/><stop offset="48%" stop-color="#FF9626"/><stop offset="86%" stop-color="#D95B0A"/><stop offset="100%" stop-color="#A83E04"/>
+    </radialGradient>
+    <radialGradient id="pa-b" cx="34%" cy="28%" r="74%">
+      <stop offset="0%" stop-color="#D4F2FF"/><stop offset="48%" stop-color="#56B5FA"/><stop offset="86%" stop-color="#2276CC"/><stop offset="100%" stop-color="#144D91"/>
+    </radialGradient>
+  </defs>
+  <g>
+    <circle cx="19.5" cy="34" r="14.5" fill="#9E3B04" opacity=".32"/>
+    <circle cx="44.5" cy="34" r="14.5" fill="#124585" opacity=".32"/>
+    <circle cx="19.5" cy="32" r="14.5" fill="url(#pa-o)" stroke="#8F3806" stroke-width="1.9"/>
+    <ellipse cx="14.5" cy="24.8" rx="4.2" ry="2.4" transform="rotate(-32 14.5 24.8)" fill="#FFF" opacity=".76"/>
+    <circle cx="11.2" cy="29.4" r="1.2" fill="#FFF" opacity=".55"/>
+    <circle cx="44.5" cy="32" r="14.5" fill="url(#pa-b)" stroke="#164E8A" stroke-width="1.9"/>
+    <ellipse cx="39.5" cy="24.8" rx="4.2" ry="2.4" transform="rotate(-32 39.5 24.8)" fill="#FFF" opacity=".78"/>
+    <circle cx="36.2" cy="29.4" r="1.2" fill="#FFF" opacity=".55"/>
+  </g>
+</g></g>
+</svg>

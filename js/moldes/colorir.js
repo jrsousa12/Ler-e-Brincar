@@ -37,13 +37,13 @@ LB.moldes.colorir = `
         <button class="btn-secundario btn-zoom" @click="mudarZoom(-0.5)" :disabled="zoomColorir <= 1" aria-label="Diminuir zoom">−</button>
         <button class="btn-secundario btn-zoom" @click="zoomColorir = 1" :disabled="zoomColorir === 1">{{ Math.round(zoomColorir * 100) }}%</button>
         <button class="btn-secundario btn-zoom" @click="mudarZoom(0.5)" :disabled="zoomColorir >= 2.5" aria-label="Aumentar zoom">+</button>
-        <button class="btn-secundario btn-zoom" @click="salvarPngColorir" aria-label="Salvar desenho em PNG"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/disquete.webp" width="20" height="20" alt="">Salvar PNG</span></button>
+        <button class="btn-secundario btn-zoom" @click="salvarPngColorir" aria-label="Salvar desenho em PNG"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/disquete.svg" width="20" height="20" alt="">Salvar PNG</span></button>
       </div>
       <div class="svg-colorir-janela" :class="{ ampliado: zoomColorir > 1 }">
         <div class="svg-colorir" ref="svgRef" :style="{ width: (zoomColorir * 100) + '%' }" @click="pintarForma"></div>
       </div>
       <div class="linha-botoes mt">
-        <button class="btn-secundario" @click="resetarDesenho"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/recomecar.webp" width="20" height="20" alt="">Recomeçar</span></button>
+        <button class="btn-secundario" @click="resetarDesenho"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/recomecar.svg" width="20" height="20" alt="">Recomeçar</span></button>
         <button class="btn-primario" @click="concluirColorir">✓ Pronto!</button>
       </div>
     </div>

@@ -73,7 +73,7 @@ LB.icones = (function () {
     '🪁': 'figuras/pipa', '🎈': 'figuras/balao', '🌸': 'figuras/flor-rosa', '🌷': 'figuras/tulipa',
     '🌹': 'figuras/rosa', '🌻': 'figuras/girassol', '🌼': 'figuras/margarida', '🐞': 'figuras/joaninha',
     '🐟': 'figuras/peixe', '🐰': 'figuras/coelho-bicho', '🐱': 'figuras/gato', '🐶': 'figuras/cachorro',
-    '🧒': 'figuras/crianca', '✏': 'ui/ditado', '📒': 'ui/caderno', '👑': 'ui/coroa', '🏅': 'ui/medalha',
+    '🧒': 'figuras/crianca', '✏': 'ui/ditado', '📒': 'ui/caderno', '👑': 'icones/ui/coroa.svg', '🏅': 'ui/medalha',
     '☁': 'figuras/nuvem', '⛰': 'figuras/montanha', '⛱': 'figuras/guarda-sol', '❄': 'figuras/floco',
     '🌲': 'figuras/pinheiro', '🌳': 'figuras/arvore', '🌴': 'figuras/palmeira', '🌽': 'figuras/milho',
     '🍄': 'figuras/cogumelo', '🏖': 'figuras/praia', '🏞': 'figuras/rio', '🐄': 'figuras/vaca',
@@ -84,11 +84,11 @@ LB.icones = (function () {
     '👏': 'figuras/palmas', '💯': 'figuras/cem', '🕵': 'figuras/detetive', '🥧': 'figuras/torta',
     '🦊': 'figuras/raposa', '🦙': 'figuras/lhama', '🪙': 'figuras/moeda', '〰': 'figuras/onda',
     '📢': 'figuras/megafone', '🌠': 'figuras/estrela-cadente',
-    '🌈': 'ui/arcoiris', '🎁': 'ui/presente', '⭐': 'ui/estrela', '🧩': 'ui/silabas',
+    '🌈': 'icones/ui/arcoiris.svg', '🎁': 'icones/ui/presente.svg', '⭐': 'icones/ui/estrela.svg', '🧩': 'ui/silabas',
     '📖': 'ui/historias', '📚': 'ui/historias', '📝': 'ui/questoes', '❗': 'ui/pontuacao',
-    '🔁': 'ui/caderno', '🎵': 'ui/rimas', '💡': 'ui/dica', '💬': 'ui/frase',
-    '🔤': 'ui/letrafalta', '🍕': 'ui/metade', '➕': 'ui/contas', '🛒': 'ui/mercado',
-    '🔍': 'ui/lupa', '🔈': 'ui/som', '📅': 'ui/calendario', '🧱': 'ui/dourado', '🧮': 'ui/matematica',
+    '🔁': 'ui/caderno', '🎵': 'ui/rimas', '💡': 'icones/ui/dica.svg', '💬': 'ui/frase',
+    '🔤': 'icones/ui/letrafalta.svg', '🍕': 'ui/metade', '➕': 'ui/contas', '🛒': 'ui/mercado',
+    '🔍': 'icones/ui/lupa.svg', '🔈': 'ui/som', '📅': 'icones/ui/calendario.svg', '🧱': 'ui/dourado', '🧮': 'ui/matematica',
     '☕': 'figuras/cafe', '♻': 'figuras/reciclagem', '⛅': 'figuras/nuvem-sol', '🌤': 'figuras/sol-nuvem',
     '🌧': 'figuras/chuva', '🌊': 'figuras/mar', '🌾': 'figuras/trigo', '🌿': 'figuras/folha',
     '🍀': 'figuras/trevo', '🪐': 'figuras/planeta', '🪴': 'figuras/vaso-planta', '🍊': 'figuras/laranja',
@@ -108,10 +108,10 @@ LB.icones = (function () {
     '🐼': 'figuras/panda', '🐿': 'figuras/esquilo', '🦁': 'figuras/leao', '🦒': 'figuras/girafa',
     '🦔': 'figuras/ourico', '🦢': 'figuras/cisne', '🦥': 'figuras/preguica', '🦩': 'figuras/flamingo',
     '🙈': 'figuras/macaco-olhos',
-    '☀': 'ui/sol', '🌙': 'ui/lua', '🚀': 'ui/foguete', '🛰': 'ui/satelite',
-    '🦉': 'ui/coruja', '✨': 'ui/brilho', '🌱': 'ui/broto',
+    '☀': 'icones/ui/sol.svg', '🌙': 'icones/ui/lua.svg', '🚀': 'icones/ui/foguete.svg', '🛰': 'icones/ui/satelite.svg',
+    '🦉': 'icones/ui/coruja.svg', '✨': 'icones/ui/brilho.svg', '🌱': 'icones/ui/broto.svg',
   };
-  const renderWebp = (arq, tam) => '<img class="ui-icone" src="icones/' + arq + '.webp" width="' + (tam || 28) + '" height="' + (tam || 28) + '" alt="">';
+  const renderWebp = (arq, tam) => '<img class="ui-icone" src="' + (/\.svg$/.test(arq) ? arq : 'icones/' + arq + '.webp') + '" width="' + (tam || 28) + '" height="' + (tam || 28) + '" alt="">';
 
   return {
     svg(nome, tam) {

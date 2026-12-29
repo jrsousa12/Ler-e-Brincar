@@ -13,14 +13,14 @@ LB.moldes.inicio = `
           <span v-for="(p, i) in passosMissao" :key="i" :class="{feito: p.feito}"><template v-if="p.feito">✓</template><img v-else class="ui-icone" :src="p.icone" width="24" height="24" alt=""></span>
         </div>
         <div class="meta-dia"><span>Meta do dia: <b>{{ passosFeitos }} de {{ passosMissao.length }}</b> passos</span>
-          <span class="contador-estrelas"><img class="ui-icone" src="icones/ui/estrela.webp" width="20" height="20" alt="estrelas"> {{ estrelas }}</span></div>
+          <span class="contador-estrelas"><img class="ui-icone" src="icones/ui/estrela.svg" width="20" height="20" alt="estrelas"> {{ estrelas }}</span></div>
         <div class="barra-meta" aria-hidden="true"><i :style="{ width: (passosMissao.length ? passosFeitos / passosMissao.length * 100 : 0) + '%' }"></i></div>
         <div class="btn-primario btn-comecar" v-if="!missaoCompleta">{{ passosFeitos ? '▶ Continuar' : '▶ Começar' }}</div>
       </div>
       <div class="card card-sequencia" role="button" tabindex="0" @click="sequencia.ouvir" @keydown.enter.prevent="sequencia.ouvir" @keydown.space.prevent="sequencia.ouvir" :aria-label="sequencia.titulo + '. ' + sequencia.frase">
         <div class="sequencia-topo">
           <span class="sequencia-titulo" :class="{acesa: sequencia.seguidos > 0}"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/fogo.webp" width="28" height="28" alt=""></span>{{ sequencia.titulo }}</span>
-          <span v-if="sequencia.recorde > 0" class="sequencia-recorde"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/nav-premios.webp" width="20" height="20" alt=""></span>Recorde: {{ sequencia.recorde }}</span>
+          <span v-if="sequencia.recorde > 0" class="sequencia-recorde"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/nav-premios.svg" width="20" height="20" alt=""></span>Recorde: {{ sequencia.recorde }}</span>
         </div>
         <div class="sequencia-dias" aria-hidden="true">
           <span v-for="d in sequencia.dias" :key="d.data" class="sequencia-dia" :class="{feito: d.feito, hoje: d.hoje}">

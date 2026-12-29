@@ -1,0 +1,64 @@
+// Teste guardado: motor dos ícones de UI em SVG (build/svg-ui.js), tudo em pasta temporária,
+// e os SVGs que estão no app (borda branca, quadro 64, sem código, um para cada original).
+'use strict';
+const fs = require('fs');
+const os = require('os');
+const path = require('path');
+const { execFileSync } = require('child_process');
+
+const raiz = path.join(__dirname, '..');
+let falhas = 0;
+const ok = (c, msg) => { if (!c) { falhas++; console.log('FALHA: ' + msg); } };
+
+const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'svg-ui-'));
+const origem = path.join(tmp, 'origem'), saida = path.join(tmp, 'saida'), ficha = path.join(tmp, 'ficha.json');
+fs.mkdirSync(origem); fs.mkdirSync(saida);
+const orig = path.join(raiz, 'build', 'pedidos', 'svg-ui');
+for (const f of ['_filtro.svg', 'estrela.svg', 'lua.svg', 'zen.svg']) fs.copyFileSync(path.join(orig, f), path.join(origem, f));
+// estrela: tem webp antigo (alvo medido nele); lua: alvo já na ficha; zen: sem webp nem ficha (alvo padrão)
+fs.copyFileSync(path.join(raiz, 'icones', 'ui', 'album.webp'), path.join(saida, 'estrela.webp'));
+fs.writeFileSync(ficha, JSON.stringify({ alvos: { lua: 40 } }));
+const amb = { ...process.env, SVG_UI_ORIGEM: origem, SVG_UI_SAIDA: saida, SVG_UI_FICHA: ficha };
+const motor = path.join(raiz, 'build', 'svg-ui.js');
+
+(async () => {
+  // Prévia: não grava nada
+  const previa = execFileSync('node', [motor], { env: amb }).toString();
+  ok(/3 ícones, 0 com erro/.test(previa) && /prévia/.test(previa), 'prévia resume: ' + previa.slice(-80));
+  ok(!fs.existsSync(path.join(saida, 'estrela.svg')), 'prévia não grava');
+
+  // Gravar: três SVGs, alvos na ficha
+  execFileSync('node', [motor, '--gravar'], { env: amb });
+  const alvos = JSON.parse(fs.readFileSync(ficha, 'utf8')).alvos;
+  ok(alvos.lua === 40, 'alvo da ficha é respeitado');
+  ok(alvos.zen === 52, 'sem webp nem ficha usa o alvo padrão: ' + alvos.zen);
+  ok(alvos.estrela >= 48 && alvos.estrela <= 56, 'alvo medido no webp antigo, nunca menor que o original, até 56: ' + alvos.estrela);
+  for (const n of ['estrela', 'lua', 'zen']) {
+    const s = fs.readFileSync(path.join(saida, n + '.svg'), 'utf8');
+    ok(s.includes('filter="url(#lb-sticker-v3)"') && s.includes('radius="1.6"'), n + ': borda branca fina');
+    ok(/scale\([\d.]+\)/.test(s), n + ': desenho aumentado e centralizado');
+  }
+
+  // Original com código: erro, nada gravado dele, saída com código 1
+  fs.writeFileSync(path.join(origem, 'ruim.svg'), '<svg viewBox="0 0 64 64"><script>alert(1)</script></svg>');
+  let caiu = false;
+  try { execFileSync('node', [motor], { env: amb, stdio: 'pipe' }); } catch (e) { caiu = e.status === 1 && /ERRO ruim/.test(e.stdout.toString()); }
+  ok(caiu, 'original com código é barrado');
+  const { conferir } = require(motor);
+  ok(/viewBox/.test(conferir('x', '<svg viewBox="0 0 24 24"></svg>')), 'quadro diferente de 64 é barrado');
+
+  // SVGs do app: um para cada original, todos com borda, quadro 64 e sem código
+  const nomes = fs.readdirSync(orig).filter(f => f.endsWith('.svg') && !f.startsWith('_'));
+  ok(nomes.length === 39, '39 originais guardados: ' + nomes.length);
+  for (const f of nomes) {
+    const arq = path.join(raiz, 'icones', 'ui', f);
+    if (!fs.existsSync(arq)) { ok(false, 'falta no app: ' + f); continue; }
+    const s = fs.readFileSync(arq, 'utf8');
+    ok(!conferir(f, s) && s.includes('lb-sticker-v3'), 'SVG do app pronto: ' + f);
+    ok(!fs.existsSync(arq.replace(/\.svg$/, '.webp')), 'webp antigo apagado: ' + f);
+  }
+
+  fs.rmSync(tmp, { recursive: true, force: true });
+  console.log(falhas ? `t_svg_ui: ${falhas} falha(s)` : 't_svg_ui: OK');
+  process.exit(falhas ? 1 : 0);
+})();

@@ -41,7 +41,7 @@ LB.moldes.mercado = `
                     @click="escolherMercado(o)">{{ reaisMercado(o) }}</button>
           </div>
         </template>
-        <p v-else class="total-feito"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/correto.webp" width="20" height="20" alt=""></span> Total da compra: <b>{{ reaisMercado(compraMercado.total) }}</b></p>
+        <p v-else class="total-feito"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/correto.svg" width="20" height="20" alt=""></span> Total da compra: <b>{{ reaisMercado(compraMercado.total) }}</b></p>
         <div v-if="etapaMercado >= 1" id="etapa-troco" class="etapa-troco">
           <p class="dica-texto">Você paga com uma nota de <b>R$ {{ compraMercado.pago }}</b>.</p>
           <div class="carteira"><span class="dinheiro" :class="classeDinheiro(compraMercado.pago)">R$ {{ compraMercado.pago }}</span></div>
@@ -58,7 +58,7 @@ LB.moldes.mercado = `
         <span>{{ mensagemMercado }}</span>
         <template v-if="estadoMercado === 'correto'">
           <button v-if="!ultimaDoMercado" type="button" class="btn-silaba-3d btn-proximo" @click="seguirMercado">Próxima →</button>
-          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirMercado">Concluir <img class="ui-icone" src="icones/ui/festa.webp" width="22" height="22" alt=""></button>
+          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirMercado">Concluir <img class="ui-icone" src="icones/ui/festa.svg" width="22" height="22" alt=""></button>
         </template>
       </div>
     </section>

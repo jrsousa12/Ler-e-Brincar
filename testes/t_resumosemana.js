@@ -51,6 +51,10 @@ const { novaPagina, abrirApp } = require('./_navegador');
   ok(await p.evaluate(() => document.querySelector('.card-semana') === document.querySelector('.card')), 'é o primeiro cartão');
   const txt = await p.textContent('.card-semana');
   ok(txt.includes('7 perguntas') && txt.includes('Rimas') && txt.includes('Somas e subtrações'), 'mostra o que praticou, acertos e trava');
+  // Botão mostra o ícone de verdade, não o código dele como texto (erro achado em 29/12)
+  const botao = await p.textContent('.card-semana button');
+  ok(botao.trim() === 'Copiar resumo' && !botao.includes('<'), 'botão copiar sem código aparecendo: ' + botao.slice(0, 40));
+  ok(await p.locator('.card-semana button img.ui-icone').count() === 1, 'botão copiar com o ícone');
   await p.context().grantPermissions(['clipboard-read', 'clipboard-write']).catch(() => {});
   await p.click('.card-semana button:has-text("Copiar resumo")');
   await p.waitForTimeout(200);

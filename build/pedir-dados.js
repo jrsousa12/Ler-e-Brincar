@@ -76,7 +76,7 @@ function brincadeiras() {
     else if (l.includes('<!-- MATEMÁTICA -->')) materia = 'mat';
     else if (l.includes('<!-- PRÊMIOS -->')) materia = '';
     if (l.includes('bloco-brincadeira')) brincadeira = /@click="abrir(?!Questoes)/.test(l);   // Histórias, Questões e Contas não são brincadeiras
-    const m = l.match(/aria-hidden="true"(?: v-html="icone\('([^']+)'[^"]*\)")?>(?:([^<]*)|<img[^>]*src="icones\/ui\/([^."]+)\.webp"[^>]*>)<\/span>([^<]+)</);
+    const m = l.match(/aria-hidden="true"(?: v-html="icone\('([^']+)'[^"]*\)")?>(?:([^<]*)|<img[^>]*src="icones\/ui\/([^."]+)\.(?:webp|svg)"[^>]*>)<\/span>([^<]+)</);
     if (m && materia && brincadeira) lista.push({ emoji: m[2] || m[3] || m[1], nome: m[4].trim(), materia });
   }
   const mat = lista.filter(b => b.materia === 'mat').length, lp = lista.filter(b => b.materia === 'lp').length;

@@ -26,6 +26,7 @@
     "t_voz": "testes/t_voz.js",
     "t_tudo": "testes/t_tudo.js",
     "t_offline": "testes/t_offline.js",
+    "t_svg_ui": "testes/t_svg_ui.js",
     "t_app": "testes/t_app.js",
     "t_tema_padrao": "testes/t_tema_padrao.js",
     "t_silabas": "testes/t_silabas.js",
@@ -138,7 +139,8 @@
     "t_capturas",
     "t_vetorizar",
     "telas",
-    "t_telas_certas"
+    "t_telas_certas",
+    "t_svg_ui"
   ],
   "limite_linhas": 300,
   "mapa": {
@@ -240,7 +242,8 @@
       "varredura"
     ],
     "icones/": [
-      "t_offline"
+      "t_offline",
+      "t_svg_ui"
     ],
     "build/carregar.js": [
       "validar",
@@ -1369,6 +1372,15 @@
     ],
     "testes/telas-certas/": [
       "telas"
+    ],
+    "build/svg-ui.js": [
+      "t_svg_ui"
+    ],
+    "testes/t_svg_ui.js": [
+      "t_svg_ui"
+    ],
+    "build/pedidos/svg-ui/": [
+      "t_svg_ui"
     ]
   }
 }

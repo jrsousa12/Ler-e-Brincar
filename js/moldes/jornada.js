@@ -10,8 +10,8 @@ LB.moldes.jornada = `
       <p class="texto-centro jornada-titulo"><span class="titulo-com-icone" v-html="figura(jornada.pos.paisagem.emoji, 22)"></span><strong>{{ jornada.pos.paisagem.nome }}</strong>
         · casinha {{ jornada.pos.casa + 1 }} de 10</p>
       <p class="texto-centro jornada-falta">
-        <template v-if="jornada.pos.casa === 9">Faltam <strong>{{ jornada.pos.faltamPresente }} <img class="ui-icone" src="icones/ui/estrela.webp" width="20" height="20" alt="estrelas"></strong> para o presente <img class="ui-icone" src="icones/ui/presente.webp" width="22" height="22" alt=""></template>
-        <template v-else>Faltam <strong>{{ jornada.pos.faltamCasa }} <img class="ui-icone" src="icones/ui/estrela.webp" width="20" height="20" alt="estrelas"></strong> para a próxima casinha</template>
+        <template v-if="jornada.pos.casa === 9">Faltam <strong>{{ jornada.pos.faltamPresente }} <img class="ui-icone" src="icones/ui/estrela.svg" width="20" height="20" alt="estrelas"></strong> para o presente <img class="ui-icone" src="icones/ui/presente.svg" width="22" height="22" alt=""></template>
+        <template v-else>Faltam <strong>{{ jornada.pos.faltamCasa }} <img class="ui-icone" src="icones/ui/estrela.svg" width="20" height="20" alt="estrelas"></strong> para a próxima casinha</template>
       </p>
       <div class="jornada-mapa" role="img"
            :aria-label="'Trilha da ' + jornada.pos.paisagem.nome + ': a capivara está na casinha ' + (jornada.pos.casa + 1)"
@@ -25,11 +25,11 @@ LB.moldes.jornada = `
               :style="{left: e.x + '%', top: e.y + '%'}" v-html="figura(e.emoji, 30)"></span>
         <span v-for="c in jornada.casas" :key="c.i" class="jornada-casa" aria-hidden="true"
               :class="['casa-' + c.estado, {presente: c.presente}]" :style="{left: c.x + '%', top: c.y + '%'}">
-          <img v-if="c.presente" class="ui-icone" src="icones/ui/presente.webp" width="30" height="30" alt=""><span v-else-if="c.estado === 'falta'">{{ c.i + 1 }}</span><img v-else class="ui-icone" src="icones/ui/nav-inicio.webp" width="22" height="22" alt="">
+          <img v-if="c.presente" class="ui-icone" src="icones/ui/presente.svg" width="30" height="30" alt=""><span v-else-if="c.estado === 'falta'">{{ c.i + 1 }}</span><img v-else class="ui-icone" src="icones/ui/nav-inicio.svg" width="22" height="22" alt="">
         </span>
         <span class="jornada-capivara" aria-hidden="true" v-html="mascote('normal')"
               :style="{left: jornada.capivaraEm.x + '%', top: jornada.capivaraEm.y + '%'}"></span>
       </div>
-      <p class="texto-centro texto-suave">Cada {{ jornada.POR_CASA }} <img class="ui-icone" src="icones/ui/estrela.webp" width="20" height="20" alt="estrelas"> que você ganha, a capivara anda uma casinha.</p>
+      <p class="texto-centro texto-suave">Cada {{ jornada.POR_CASA }} <img class="ui-icone" src="icones/ui/estrela.svg" width="20" height="20" alt="estrelas"> que você ganha, a capivara anda uma casinha.</p>
     </div>
 `;

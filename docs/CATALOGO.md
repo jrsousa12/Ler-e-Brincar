@@ -624,6 +624,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `build/pedir.js` | 126 | Motor "pedir a outra IA": monta o texto pronto para colar noutra IA, já preenchido, a partir dos roteiros. |
 | `build/reformular-regras.js` | 68 | Regras do motor reformular.js: monta o bloco de cada história no pedido, lê a resposta do Gemini |
 | `build/reformular.js` | 97 | Motor "reformular histórias" (Gemini): reescreve as histórias em parágrafos (3 ou mais), sem mudar as perguntas. |
+| `build/svg-ui.js` | 103 | Motor 19 (29/12): ícones de UI em SVG (pacote "39 SVGs V3") prontos para o app. |
 | `build/telas-certas.js` | 106 | Motor 18 (17/12): fotos certas das telas. Fotografa as telas de build/capturas-telas.js no celular |
 | `build/tudo-fila.js` | 27 | Fila do tudo.js (17/12): roda as etapas ao mesmo tempo (uma por vaga), as mais demoradas primeiro, |
 | `build/tudo.js` | 144 | (sem comentário no topo) |
@@ -702,7 +703,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_reformular.js` | 69 | Teste guardado: motor de reformular histórias (build/reformular.js + reformular-regras.js). |
 | `testes/t_regua.js` | 74 | Teste guardado: brincadeira "Régua" (js/reguaregras.js = contas; js/telas/regua.js = tela). |
 | `testes/t_relogio.js` | 74 | Teste guardado: brincadeira "Que horas são?" (js/relogioregras.js = contas; js/telas/relogio.js = tela). |
-| `testes/t_resumosemana.js` | 71 | Teste guardado: Resumo da semana do responsável (Fase 14, etapa 13). Contas em js/resumosemana.js. |
+| `testes/t_resumosemana.js` | 75 | Teste guardado: Resumo da semana do responsável (Fase 14, etapa 13). Contas em js/resumosemana.js. |
 | `testes/t_reta.js` | 78 | Teste guardado: brincadeira "Reta numérica" (js/retaregras.js = contas; js/telas/reta.js = tela). |
 | `testes/t_rimas.js` | 61 | Teste guardado: brincadeira "Caça-rimas" (js/rimasregras.js = contas; js/telas/rimas.js = tela). |
 | `testes/t_rodada.js` | 151 | Teste guardado: kit de rodada (js/rodada.js), sem navegador. Uso: node testes/t_rodada.js |
@@ -710,6 +711,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_sequencia.js` | 64 | Teste guardado: Sequência de dias no Início (Fase 14, etapa 12). Regras em js/sequencia.js, tela js/telas/sequencia.js. |
 | `testes/t_silabas.js` | 60 | Teste guardado: brincadeira "Monte a Palavra" (js/telas/silabas.js) no navegador. |
 | `testes/t_sorteio.js` | 53 | Teste guardado: sorteio das opções (js/sorteio.js). Uso: node testes/t_sorteio.js |
+| `testes/t_svg_ui.js` | 64 | Teste guardado: motor dos ícones de UI em SVG (build/svg-ui.js), tudo em pasta temporária, |
 | `testes/t_telas_certas.js` | 66 | Teste guardado: fotos certas das telas (build/telas-certas.js), com 3 telas e só o celular |
 | `testes/t_tema_padrao.js` | 34 | Teste guardado: a cor Clau vira a padrão para todos (temaV 3, 12/12). |
 | `testes/t_trem.js` | 106 | Teste guardado: brincadeira "Trem dos números" (js/tremregras.js = contas; js/telas/trem.js = tela). |

@@ -4,7 +4,7 @@ LB.moldes.selos = `
     <!-- RECOMPENSAS -->
     <div v-if="tela === 'recompensas'">
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="irPara('premios')">← Voltar</button></teleport>
-      <p class="texto-suave">Você tem <strong>{{ estrelas }} <img class="ui-icone" src="icones/ui/estrela.webp" width="20" height="20" alt="estrelas"></strong> e completou <strong>{{ totalConcluidos }}</strong> de {{ totalItens }} itens.</p>
+      <p class="texto-suave">Você tem <strong>{{ estrelas }} <img class="ui-icone" src="icones/ui/estrela.svg" width="20" height="20" alt="estrelas"></strong> e completou <strong>{{ totalConcluidos }}</strong> de {{ totalItens }} itens.</p>
       <div class="barra-progresso">
         <div class="barra-preenchida" :style="{width: progressoGeral + '%'}"></div>
       </div>

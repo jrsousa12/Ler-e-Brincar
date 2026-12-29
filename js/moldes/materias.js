@@ -24,16 +24,16 @@ LB.moldes.materias = `
           <span class="bloco-emoji" aria-hidden="true"><img class="ui-icone" src="icones/ui/ordem.webp" width="34" height="34" alt=""></span>Ordem dos Fatos<span v-if="concluidos['ordem']" class="selo-feito">✓</span><span class="prog-bloco"><span class="prog" aria-hidden="true"><i :style="{ width: progressoDe('ordem') + '%' }"></i></span><span class="prog-pct">{{ progressoDe('ordem') }}%</span></span>
         </button>
       </div>
-      <h3 class="titulo-grupo ler"><span class="titulo-com-icone" aria-hidden="true"><img class="ui-icone" src="icones/ui/letrafalta.webp" width="24" height="24" alt=""></span>Sons, letras e sílabas</h3>
+      <h3 class="titulo-grupo ler"><span class="titulo-com-icone" aria-hidden="true"><img class="ui-icone" src="icones/ui/letrafalta.svg" width="24" height="24" alt=""></span>Sons, letras e sílabas</h3>
       <div class="grade-brincadeiras grade-portugues">
         <button type="button" class="bloco-brincadeira ler" @click="abrirSilabas">
           <span class="bloco-emoji" aria-hidden="true"><img class="ui-icone" src="icones/ui/silabas.webp" width="34" height="34" alt=""></span>Monte a Palavra<span v-if="concluidos.silabas" class="selo-feito">✓</span><span class="prog-bloco"><span class="prog" aria-hidden="true"><i :style="{ width: progressoDe('silabas') + '%' }"></i></span><span class="prog-pct">{{ progressoDe('silabas') }}%</span></span>
         </button>
         <button type="button" class="bloco-brincadeira ler" @click="abrirSomFigura">
-          <span class="bloco-emoji" aria-hidden="true"><img class="ui-icone" src="icones/ui/som-figura.webp" width="34" height="34" alt=""></span>Som e Figura<span v-if="concluidos['som-figura']" class="selo-feito">✓</span><span class="prog-bloco"><span class="prog" aria-hidden="true"><i :style="{ width: progressoDe('som-figura') + '%' }"></i></span><span class="prog-pct">{{ progressoDe('som-figura') }}%</span></span>
+          <span class="bloco-emoji" aria-hidden="true"><img class="ui-icone" src="icones/ui/som-figura.svg" width="34" height="34" alt=""></span>Som e Figura<span v-if="concluidos['som-figura']" class="selo-feito">✓</span><span class="prog-bloco"><span class="prog" aria-hidden="true"><i :style="{ width: progressoDe('som-figura') + '%' }"></i></span><span class="prog-pct">{{ progressoDe('som-figura') }}%</span></span>
         </button>
         <button type="button" class="bloco-brincadeira ler" @click="abrirLetraFalta">
-          <span class="bloco-emoji" aria-hidden="true"><img class="ui-icone" src="icones/ui/letrafalta.webp" width="34" height="34" alt=""></span>Letra que falta<span v-if="concluidos['letrafalta']" class="selo-feito">✓</span><span class="prog-bloco"><span class="prog" aria-hidden="true"><i :style="{ width: progressoDe('letrafalta') + '%' }"></i></span><span class="prog-pct">{{ progressoDe('letrafalta') }}%</span></span>
+          <span class="bloco-emoji" aria-hidden="true"><img class="ui-icone" src="icones/ui/letrafalta.svg" width="34" height="34" alt=""></span>Letra que falta<span v-if="concluidos['letrafalta']" class="selo-feito">✓</span><span class="prog-bloco"><span class="prog" aria-hidden="true"><i :style="{ width: progressoDe('letrafalta') + '%' }"></i></span><span class="prog-pct">{{ progressoDe('letrafalta') }}%</span></span>
         </button>
         <button type="button" class="bloco-brincadeira ler" @click="abrirRimas">
           <span class="bloco-emoji" aria-hidden="true"><img class="ui-icone" src="icones/ui/rimas.webp" width="34" height="34" alt=""></span>Caça-rimas<span v-if="concluidos['rimas']" class="selo-feito">✓</span><span class="prog-bloco"><span class="prog" aria-hidden="true"><i :style="{ width: progressoDe('rimas') + '%' }"></i></span><span class="prog-pct">{{ progressoDe('rimas') }}%</span></span>
@@ -113,7 +113,7 @@ LB.moldes.materias = `
     <!-- PRÊMIOS -->
     <div v-if="tela === 'premios'">
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="irPara('home')">← Voltar</button></teleport>
-      <p class="texto-suave">Você tem <strong>{{ estrelas }} <img class="ui-icone" src="icones/ui/estrela.webp" width="20" height="20" alt="estrelas"></strong></p>
+      <p class="texto-suave">Você tem <strong>{{ estrelas }} <img class="ui-icone" src="icones/ui/estrela.svg" width="20" height="20" alt="estrelas"></strong></p>
       <div class="grade-brincadeiras grade-premios">
         <button type="button" class="bloco-brincadeira brincar" @click="irPara('recompensas')">
           <span class="bloco-emoji" aria-hidden="true"><img class="ui-icone" src="icones/ui/medalha.webp" width="34" height="34" alt=""></span>Meus selos

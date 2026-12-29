@@ -27,14 +27,14 @@ LB.moldes.parimpar = `
       <div v-if="prontoParimpar" class="opcoes-parimpar">
         <button v-for="o in perguntaParimpar.opcoes" :key="o" type="button" class="btn-silaba-3d bloco-silaba"
                 :class="{ acertou: estadoParimpar === 'correto' && escolhaParimpar === o, quase: estadoParimpar === 'tentar-novamente' && escolhaParimpar === o }"
-                @click="escolherParimpar(o)"><span class="titulo-com-icone"><img class="ui-icone" :src="o === 'par' ? 'icones/ui/par.webp' : 'icones/ui/impar.webp'" width="26" height="26" alt="">{{ o === 'par' ? 'Par' : 'Ímpar' }}</span></button>
+                @click="escolherParimpar(o)"><span class="titulo-com-icone"><img class="ui-icone" :src="o === 'par' ? 'icones/ui/par.svg' : 'icones/ui/impar.webp'" width="26" height="26" alt="">{{ o === 'par' ? 'Par' : 'Ímpar' }}</span></button>
       </div>
 
       <div v-if="mensagemParimpar" class="feedback-jogo" :class="estadoParimpar" role="status">
         <span>{{ mensagemParimpar }}</span>
         <template v-if="estadoParimpar === 'correto'">
           <button v-if="!ultimoParimpar" type="button" class="btn-silaba-3d btn-proximo" @click="seguirParimpar">Próximo →</button>
-          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirParimpar">Concluir <img class="ui-icone" src="icones/ui/festa.webp" width="22" height="22" alt=""></button>
+          <button v-else type="button" class="btn-silaba-3d btn-proximo" @click="concluirParimpar">Concluir <img class="ui-icone" src="icones/ui/festa.svg" width="22" height="22" alt=""></button>
         </template>
       </div>
     </section>

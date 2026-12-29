@@ -1,0 +1,19 @@
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <defs>
+    <filter id="lb-sticker-v3" x="-16%" y="-16%" width="132%" height="136%">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="2.6" result="dil"/>
+      <feGaussianBlur in="dil" stdDeviation=".55" result="soft"/>
+      <feColorMatrix in="soft" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 18 -4" result="round"/>
+      <feFlood flood-color="#FFFFFF" result="w"/>
+      <feComposite in="w" in2="round" operator="in" result="border"/>
+      <feGaussianBlur in="round" stdDeviation="1.5" result="shb"/>
+      <feOffset in="shb" dy="2" result="sho"/>
+      <feComponentTransfer in="sho" result="sh"><feFuncA type="linear" slope=".22"/></feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="sh"/>
+        <feMergeNode in="border"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+</svg>

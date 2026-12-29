@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true">
+  <defs>
+    <radialGradient id="tt-s" cx="35%" cy="28%" r="76%">
+      <stop offset="0%" stop-color="#B6F28D"/><stop offset="52%" stop-color="#60B84F"/><stop offset="100%" stop-color="#2D752A"/>
+    </radialGradient>
+    <radialGradient id="tt-b" cx="38%" cy="30%" r="74%">
+      <stop offset="0%" stop-color="#D4F5A6"/><stop offset="58%" stop-color="#87CC62"/><stop offset="100%" stop-color="#4B8E34"/>
+    </radialGradient>
+  </defs>
+  <g stroke="#285822" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Patas traseiras suaves (camada de trás) -->
+    <ellipse cx="24" cy="46.5" rx="3.8" ry="5.6" fill="#6AA849" stroke-width="1.6"/>
+    <ellipse cx="33.5" cy="46.5" rx="3.8" ry="5.6" fill="#6AA849" stroke-width="1.6"/>
+    <!-- Caudinha fofa -->
+    <path d="M13.5 39.2 Q7.5 39.2 8.2 41.8 Q11 43.2 14.5 41.5 Z" fill="url(#tt-b)" stroke-width="1.6"/>
+    <!-- Cabeça e pescoço contínuos e arredondados -->
+    <path d="M37.5 38.2 C40.5 33 43.5 26 50.5 26.8 C56.8 27.6 58.6 34.4 55 39.2 C51.8 43.2 44.5 42.6 38.5 41.4 Z" fill="url(#tt-b)" stroke-width="1.9"/>
+    <ellipse cx="47.5" cy="29.8" rx="3.2" ry="1.4" transform="rotate(-15 47.5 29.8)" fill="#EFFFCE" stroke="none" opacity=".68"/>
+    <circle cx="51.2" cy="33" r="2.2" fill="#1F3B1B" stroke="none"/>
+    <circle cx="50.4" cy="32.2" r=".8" fill="#FFF" stroke="none"/>
+    <ellipse cx="48.2" cy="36.4" rx="2.1" ry="1.15" fill="#F29EA0" stroke="none" opacity=".72"/>
+    <path d="M51.4 37.3 Q53.8 38.5 55.6 36.7" fill="none" stroke="#1F3B1B" stroke-width="1.4"/>
+    <!-- Casco abobadado 3D macio -->
+    <path d="M11.8 40 C12.5 22.8 43.2 22 44.8 40 C36.5 42.8 20.5 42.8 11.8 40 Z" fill="url(#tt-s)" stroke-width="2"/>
+    <!-- Borda inferior cremosa-esverdeada suave -->
+    <path d="M11.4 39.6 C18.8 42.8 37.5 42.8 45.2 39.6 C46.2 41.4 45.2 43.4 42.6 43.8 C34.8 45.4 20.8 45.4 13.8 43.8 C11.4 43.2 10.6 41.2 11.4 39.6 Z" fill="#D5EA96" stroke-width="1.6"/>
+    <!-- Gomos suaves arredondados -->
+    <path d="M23 30.8 Q28.2 27.6 33.4 30.8 Q34.8 34 32.8 37.2 Q28.2 39.4 23.6 37.2 Q21.6 34 23 30.8 Z" fill="none" stroke="#2D6628" stroke-width="1.35" opacity=".82"/>
+    <path d="M23 31.2 Q18.2 32.2 14.5 34.4 M33.4 31.2 Q38.2 32.2 42 34.4 M23.6 37.2 Q19.2 38.8 15 40 M32.8 37.2 Q37.2 38.8 41.2 40" stroke="#2D6628" stroke-width="1.25" opacity=".78"/>
+    <path d="M17.8 31.8 Q24.2 24.8 33.2 25.4" fill="none" stroke="#EEFFD2" stroke-width="2.2" opacity=".72"/>
+    <!-- Patas frontais fofas -->
+    <path d="M16.2 42.2 C15.2 48.2 17.5 52.6 21.8 52.4 C25.2 52.2 25.8 48.2 24.4 43.2 Z" fill="url(#tt-b)" stroke-width="1.85"/>
+    <path d="M34 43 C33.5 48.8 35.8 52.8 40 52.6 C43.2 52.4 43.8 48.4 42.2 42.8 Z" fill="url(#tt-b)" stroke-width="1.85"/>
+    <path d="M21.2 51.8 q1 0 1.4-.6 M39.6 52 q1 0 1.4-.6" stroke="#285822" stroke-width="1.2"/>
+  </g>
+</svg>
