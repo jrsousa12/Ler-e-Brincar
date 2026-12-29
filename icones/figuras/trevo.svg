@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true">
+<defs><filter id="lb-sticker-v3" x="-12%" y="-12%" width="124%" height="128%">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="1.6" result="dil"/>
+      <feGaussianBlur in="dil" stdDeviation=".55" result="soft"/>
+      <feColorMatrix in="soft" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 18 -4" result="round"/>
+      <feFlood flood-color="#FFFFFF" result="w"/>
+      <feComposite in="w" in2="round" operator="in" result="border"/>
+      <feGaussianBlur in="round" stdDeviation="1.5" result="shb"/>
+      <feOffset in="shb" dy="2" result="sho"/>
+      <feComponentTransfer in="sho" result="sh"><feFuncA type="linear" slope=".22"/></feComponentTransfer>
+      <feMerge>
+        <feMergeNode in="sh"/>
+        <feMergeNode in="border"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter></defs>
+<g filter="url(#lb-sticker-v3)"><g transform="translate(32 31) scale(1.09) translate(-32 -33.12)">
+<defs><radialGradient id="tv-v" cx="50%" cy="30%" r="85%"><stop offset="0%" stop-color="#C8F2A4"/><stop offset="52%" stop-color="#5EBE4A"/><stop offset="100%" stop-color="#2C8A30"/></radialGradient><linearGradient id="fl" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#C8F0A0"/><stop offset="50%" stop-color="#5DB84A"/><stop offset="100%" stop-color="#2E7D32"/></linearGradient></defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<path d="M32 33c2 9 5 17 9 24" fill="none" stroke="#245E22" stroke-width="3.4"/><path d="M32 33c2 9 5 17 9 24" fill="none" stroke="#5EB848" stroke-width="1.7"/><g transform="rotate(0 32 32)"><path d="M32 32c-3-3-13-8-13-16 0-4.5 3-7.5 6.5-7.5 3 0 5 2 6.5 4.5 1.5-2.5 3.5-4.5 6.5-4.5 3.5 0 6.5 3 6.5 7.5 0 8-10 13-13 16z" transform="translate(0 1.1)" fill="#1E5E22" stroke="#1E5E22" stroke-width="1.36" stroke-linejoin="round" opacity="0.35"/><path d="M32 32c-3-3-13-8-13-16 0-4.5 3-7.5 6.5-7.5 3 0 5 2 6.5 4.5 1.5-2.5 3.5-4.5 6.5-4.5 3.5 0 6.5 3 6.5 7.5 0 8-10 13-13 16z" fill="url(#tv-v)" stroke="#1E5E22" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M32 31V14" stroke="#2E7D32" stroke-width="1.1"/><path d="M32 27c-2-2-6-4-7-7.5M32 27c2-2 6-4 7-7.5" fill="none" stroke="#A6E07E" stroke-width="1.6" opacity=".85"/></g><g transform="rotate(90 32 32)"><path d="M32 32c-3-3-13-8-13-16 0-4.5 3-7.5 6.5-7.5 3 0 5 2 6.5 4.5 1.5-2.5 3.5-4.5 6.5-4.5 3.5 0 6.5 3 6.5 7.5 0 8-10 13-13 16z" transform="translate(0 1.1)" fill="#1E5E22" stroke="#1E5E22" stroke-width="1.36" stroke-linejoin="round" opacity="0.35"/><path d="M32 32c-3-3-13-8-13-16 0-4.5 3-7.5 6.5-7.5 3 0 5 2 6.5 4.5 1.5-2.5 3.5-4.5 6.5-4.5 3.5 0 6.5 3 6.5 7.5 0 8-10 13-13 16z" fill="url(#tv-v)" stroke="#1E5E22" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M32 31V14" stroke="#2E7D32" stroke-width="1.1"/><path d="M32 27c-2-2-6-4-7-7.5M32 27c2-2 6-4 7-7.5" fill="none" stroke="#A6E07E" stroke-width="1.6" opacity=".85"/></g><g transform="rotate(180 32 32)"><path d="M32 32c-3-3-13-8-13-16 0-4.5 3-7.5 6.5-7.5 3 0 5 2 6.5 4.5 1.5-2.5 3.5-4.5 6.5-4.5 3.5 0 6.5 3 6.5 7.5 0 8-10 13-13 16z" transform="translate(0 1.1)" fill="#1E5E22" stroke="#1E5E22" stroke-width="1.36" stroke-linejoin="round" opacity="0.35"/><path d="M32 32c-3-3-13-8-13-16 0-4.5 3-7.5 6.5-7.5 3 0 5 2 6.5 4.5 1.5-2.5 3.5-4.5 6.5-4.5 3.5 0 6.5 3 6.5 7.5 0 8-10 13-13 16z" fill="url(#tv-v)" stroke="#1E5E22" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M32 31V14" stroke="#2E7D32" stroke-width="1.1"/><path d="M32 27c-2-2-6-4-7-7.5M32 27c2-2 6-4 7-7.5" fill="none" stroke="#A6E07E" stroke-width="1.6" opacity=".85"/></g><g transform="rotate(270 32 32)"><path d="M32 32c-3-3-13-8-13-16 0-4.5 3-7.5 6.5-7.5 3 0 5 2 6.5 4.5 1.5-2.5 3.5-4.5 6.5-4.5 3.5 0 6.5 3 6.5 7.5 0 8-10 13-13 16z" transform="translate(0 1.1)" fill="#1E5E22" stroke="#1E5E22" stroke-width="1.36" stroke-linejoin="round" opacity="0.35"/><path d="M32 32c-3-3-13-8-13-16 0-4.5 3-7.5 6.5-7.5 3 0 5 2 6.5 4.5 1.5-2.5 3.5-4.5 6.5-4.5 3.5 0 6.5 3 6.5 7.5 0 8-10 13-13 16z" fill="url(#tv-v)" stroke="#1E5E22" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M32 31V14" stroke="#2E7D32" stroke-width="1.1"/><path d="M32 27c-2-2-6-4-7-7.5M32 27c2-2 6-4 7-7.5" fill="none" stroke="#A6E07E" stroke-width="1.6" opacity=".85"/></g><path d="M22 13c1-2 2.5-3 4-3.2" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" opacity="0.7"/>
+</g>
+</g></g>
+</svg>
