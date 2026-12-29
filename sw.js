@@ -1,7 +1,7 @@
 // Guarda o app no aparelho para funcionar sem internet.
 // Ao mudar qualquer arquivo da lista, aumente VERSAO (o teste testes/t_offline.js confere a lista).
 'use strict';
-const VERSAO = 'lb-v230';
+const VERSAO = 'lb-v231';
 const ARQUIVOS = [
   './', 'index.html', 'manifest.json',
   'css/fontes.css', 'css/base.css', 'css/pecas/cabecalho.css', 'css/pecas/botoes.css', 'css/pecas/cartao.css', 'css/pecas/opcao.css', 'css/pecas/etiquetas.css', 'css/pecas/janelas.css', 'css/pecas/mascote.css', 'css/pecas/progresso.css', 'css/telas/inicio.css', 'css/telas/missao.css', 'css/telas/historias.css', 'css/telas/listas.css', 'css/telas/colorir.css', 'css/telas/selos.css', 'css/telas/jornada.css', 'css/telas/album.css', 'css/telas/cuidar.css', 'css/telas/responsavel.css', 'css/telas/silabas.css', 'css/telas/memoria.css', 'css/telas/somfigura.css', 'css/telas/mercado.css', 'css/telas/trem.css', 'css/telas/ordem.css', 'css/telas/pacote.css', 'css/telas/relogio.css', 'css/telas/regua.css', 'css/telas/formas.css', 'css/telas/grafico.css', 'css/telas/ditado.css', 'css/telas/letrafalta.css', 'css/telas/ortografia.css', 'css/telas/frase.css', 'css/telas/rimas.css', 'css/telas/pontuacao.css', 'css/telas/dourado.css', 'css/telas/metade.css', 'css/telas/reta.css', 'css/telas/parimpar.css', 'css/tema-creme.css', 'css/tema-clau.css', 'css/escuro.css', 'css/impressao.css', 'css/tablet.css', 'css/movimento.css',
@@ -31,18 +31,18 @@ const ARQUIVOS = [
   'js/telas/selos.js', 'js/telas/selonovo.js', 'js/telas/ajustes.js', 'js/telas/confirmar.js', 'js/telas/backup.js', 'js/telas/aparelho.js', 'js/app.js',
   'js/moldes/cabecalho.js', 'js/moldes/inicio.js', 'js/moldes/materias.js', 'js/moldes/historias.js', 'js/moldes/atividades.js', 'js/moldes/colorir.js', 'js/moldes/selos.js', 'js/moldes/ajustes.js', 'js/moldes/portao.js',
   'js/moldes/navegacao.js', 'js/moldes/confirmar.js', 'js/moldes/selonovo.js', 'js/moldes/backup.js', 'js/moldes/versao.js',
-  'icones/ui/album.webp', 'icones/ui/alerta.svg', 'icones/ui/arcoiris.svg', 'icones/ui/brilho.svg', 'icones/ui/broto.svg', 'icones/ui/bussola.svg',
-  'icones/ui/cadeado.svg', 'icones/ui/caderno.webp', 'icones/ui/calendario.svg', 'icones/ui/celular.svg', 'icones/ui/claro-escuro.svg', 'icones/ui/coelho.svg',
-  'icones/ui/colorir.webp', 'icones/ui/contas.webp', 'icones/ui/coroa.svg', 'icones/ui/correto.svg', 'icones/ui/coruja.svg', 'icones/ui/creme.svg',
-  'icones/ui/cuidar.webp', 'icones/ui/dica.svg', 'icones/ui/disquete.svg', 'icones/ui/ditado.webp', 'icones/ui/dourado.webp', 'icones/ui/escada.svg',
-  'icones/ui/estrela.svg', 'icones/ui/festa.svg', 'icones/ui/fogo.webp', 'icones/ui/foguete.svg', 'icones/ui/formas.webp', 'icones/ui/frase.webp',
-  'icones/ui/grafico.webp', 'icones/ui/historias.webp', 'icones/ui/impar.webp', 'icones/ui/impressora.svg', 'icones/ui/jornada.webp', 'icones/ui/letrafalta.svg',
-  'icones/ui/lua.svg', 'icones/ui/lupa.svg', 'icones/ui/matematica.webp', 'icones/ui/medalha.webp', 'icones/ui/memoria.webp', 'icones/ui/mercado.webp',
-  'icones/ui/metade.webp', 'icones/ui/missao.webp', 'icones/ui/nav-ajustes.svg', 'icones/ui/nav-brincar.svg', 'icones/ui/nav-inicio.svg', 'icones/ui/nav-premios.svg',
-  'icones/ui/ordem.webp', 'icones/ui/ortografia.webp', 'icones/ui/pacote.webp', 'icones/ui/par.svg', 'icones/ui/parimpar.webp', 'icones/ui/pontuacao.webp',
-  'icones/ui/portugues.webp', 'icones/ui/premios.webp', 'icones/ui/presente.svg', 'icones/ui/questoes.webp', 'icones/ui/recomecar.svg', 'icones/ui/regua.webp',
-  'icones/ui/relogio.webp', 'icones/ui/reta.webp', 'icones/ui/rimas.webp', 'icones/ui/satelite.svg', 'icones/ui/silabas.webp', 'icones/ui/sol.svg',
-  'icones/ui/som-figura.svg', 'icones/ui/som.webp', 'icones/ui/tartaruga.svg', 'icones/ui/tela-cheia.svg', 'icones/ui/trem.webp', 'icones/ui/vassoura.svg',
+  'icones/ui/album.svg', 'icones/ui/alerta.svg', 'icones/ui/arcoiris.svg', 'icones/ui/brilho.svg', 'icones/ui/broto.svg', 'icones/ui/bussola.svg',
+  'icones/ui/cadeado.svg', 'icones/ui/caderno.svg', 'icones/ui/calendario.svg', 'icones/ui/celular.svg', 'icones/ui/claro-escuro.svg', 'icones/ui/coelho.svg',
+  'icones/ui/colorir.svg', 'icones/ui/contas.svg', 'icones/ui/coroa.svg', 'icones/ui/correto.svg', 'icones/ui/coruja.svg', 'icones/ui/creme.svg',
+  'icones/ui/cuidar.svg', 'icones/ui/dica.svg', 'icones/ui/disquete.svg', 'icones/ui/ditado.svg', 'icones/ui/dourado.svg', 'icones/ui/escada.svg',
+  'icones/ui/estrela.svg', 'icones/ui/festa.svg', 'icones/ui/fogo.svg', 'icones/ui/foguete.svg', 'icones/ui/formas.svg', 'icones/ui/frase.svg',
+  'icones/ui/grafico.svg', 'icones/ui/historias.svg', 'icones/ui/impar.svg', 'icones/ui/impressora.svg', 'icones/ui/jornada.svg', 'icones/ui/letrafalta.svg',
+  'icones/ui/lua.svg', 'icones/ui/lupa.svg', 'icones/ui/matematica.svg', 'icones/ui/medalha.svg', 'icones/ui/memoria.svg', 'icones/ui/mercado.svg',
+  'icones/ui/metade.svg', 'icones/ui/missao.svg', 'icones/ui/nav-ajustes.svg', 'icones/ui/nav-brincar.svg', 'icones/ui/nav-inicio.svg', 'icones/ui/nav-premios.svg',
+  'icones/ui/ordem.svg', 'icones/ui/ortografia.svg', 'icones/ui/pacote.svg', 'icones/ui/par.svg', 'icones/ui/parimpar.svg', 'icones/ui/pontuacao.svg',
+  'icones/ui/portugues.svg', 'icones/ui/premios.svg', 'icones/ui/presente.svg', 'icones/ui/questoes.svg', 'icones/ui/recomecar.svg', 'icones/ui/regua.svg',
+  'icones/ui/relogio.svg', 'icones/ui/reta.svg', 'icones/ui/rimas.svg', 'icones/ui/satelite.svg', 'icones/ui/silabas.svg', 'icones/ui/sol.svg',
+  'icones/ui/som-figura.svg', 'icones/ui/som.svg', 'icones/ui/tartaruga.svg', 'icones/ui/tela-cheia.svg', 'icones/ui/trem.svg', 'icones/ui/vassoura.svg',
   'icones/ui/vibrar.svg', 'icones/ui/zen.svg',
   'icones/figuras/abacaxi.webp', 'icones/figuras/abelha.webp', 'icones/figuras/aguia.webp', 'icones/figuras/alface.webp', 'icones/figuras/alvo.webp', 'icones/figuras/arvore.webp',
   'icones/figuras/bala.webp', 'icones/figuras/balanca.webp', 'icones/figuras/balao.webp', 'icones/figuras/baleia.webp', 'icones/figuras/banana.webp', 'icones/figuras/bandeira-pirata.webp',

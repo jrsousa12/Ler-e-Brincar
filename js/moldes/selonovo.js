@@ -8,7 +8,7 @@ LB.moldes.selonovo = `
       <h2 id="selo-titulo">{{ seloNovo.titulo }}</h2>
       <p class="selo-ganho-nome">{{ seloNovo.nome }}</p>
       <div class="linha-botoes">
-        <button class="btn-secundario" @click="ouvir(seloNovo.titulo + ' ' + seloNovo.nome)"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/som.webp" width="22" height="22" alt=""></span>Ouvir</button>
+        <button class="btn-secundario" @click="ouvir(seloNovo.titulo + ' ' + seloNovo.nome)"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/som.svg" width="22" height="22" alt=""></span>Ouvir</button>
         <button class="btn-primario" @click="fecharSeloNovo">Oba! <img class="ui-icone" src="icones/ui/festa.svg" width="22" height="22" alt=""></button>
       </div>
     </div>

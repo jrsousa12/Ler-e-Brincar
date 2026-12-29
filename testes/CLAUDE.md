@@ -49,7 +49,7 @@
 - `node testes/t_apagar_item.js` (apagar item numa cópia)
 - `node testes/t_capturas.js` (capturas e antes/depois em pasta temporária: antes, depois igual, mudanças de estilo e foto; ~2 min)
 - `node testes/t_telas_certas.js` (motor das fotos certas das telas em pasta temporária: gravar, conferir, tela mudada/nova/sumida, avisos de outro navegador e do robô, `--fixar` de uma tela; `TELAS_CERTAS_PASTA`)
-- `node testes/t_svg_ui.js` (motor dos ícones de UI em SVG em pasta temporária: alvo da ficha, do webp antigo ou padrão, borda fina, original com código barrado; os 39 SVGs do app prontos e sem webp sobrando)
+- `node testes/t_svg_ui.js` (motor dos ícones de UI em SVG em pasta temporária: alvo da ficha, do webp antigo ou padrão, borda fina, original com código barrado; os 74 SVGs do app prontos e nenhum webp em `icones/ui`)
 - `node testes/t_vetorizar.js` (imagem → desenho de colorir, aprender peças e foto da biblioteca, tudo em pasta temporária)
 
 ## Estratégia de testes: camadas, ordem e alcance (16/12)

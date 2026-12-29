@@ -10,7 +10,7 @@ LB.moldes.responsavel = `
         <template v-if="resumoSemana.dias">
           <p class="card-meta" v-if="resumoSemana.brincadeiras.length"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/nav-brincar.svg" width="18" height="18" alt="">Brincadeiras:</span> {{ resumoSemana.brincadeiras.join(', ') }}</p>
           <div class="semana-bloco">
-            <strong><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/historias.webp" width="18" height="18" alt="">O que praticou</span></strong>
+            <strong><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/historias.svg" width="18" height="18" alt="">O que praticou</span></strong>
             <div class="linha-resumo" v-for="h in resumoSemana.praticou" :key="'p' + h.habilidade">
               <span>{{ h.nome }}</span><span>{{ h.perguntas }} pergunta(s)</span></div>
           </div>
@@ -25,17 +25,17 @@ LB.moldes.responsavel = `
             <p class="card-meta" v-if="!resumoSemana.trava.length">Nenhuma habilidade abaixo de 60% esta semana. <img class="ui-icone" src="icones/ui/festa.svg" width="22" height="22" alt=""></p>
             <div class="linha-resumo" v-for="h in resumoSemana.trava" :key="'t' + h.habilidade">
               <span>{{ h.nome }}</span><span>{{ h.taxa }}% de {{ h.perguntas }}</span></div>
-            <p class="card-meta" v-if="resumoSemana.noCaderno"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/caderno.webp" width="18" height="18" alt=""></span> {{ resumoSemana.noCaderno }} pergunta(s) no caderno de revisão.</p>
+            <p class="card-meta" v-if="resumoSemana.noCaderno"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/caderno.svg" width="18" height="18" alt=""></span> {{ resumoSemana.noCaderno }} pergunta(s) no caderno de revisão.</p>
           </div>
         </template>
         <div class="linha-botoes">
-          <button class="btn-secundario btn-copiar-resumo" @click="copiarResumo"><template v-if="resumoCopiado">✓ Copiado!</template><span v-else class="titulo-com-icone"><img class="ui-icone" src="icones/ui/questoes.webp" width="18" height="18" alt="">Copiar resumo</span></button>
+          <button class="btn-secundario btn-copiar-resumo" @click="copiarResumo"><template v-if="resumoCopiado">✓ Copiado!</template><span v-else class="titulo-com-icone"><img class="ui-icone" src="icones/ui/questoes.svg" width="18" height="18" alt="">Copiar resumo</span></button>
         </div>
         <p class="card-meta">Conta só a 1ª tentativa de cada pergunta; habilidade com menos de {{ resumoSemana.MIN }} perguntas fica de fora do acerto.</p>
       </div>
 
       <div class="card sem-clique card-foco">
-        <div class="card-titulo"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/missao.webp" width="24" height="24" alt=""></span>Foco da missão</div>
+        <div class="card-titulo"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/missao.svg" width="24" height="24" alt=""></span>Foco da missão</div>
         <p class="card-meta">Escolha uma habilidade para treinar mais: a missão do dia traz sempre uma atividade dela e sorteia mais vezes.</p>
         <select class="campo-select campo-foco" v-model="foco" aria-label="Habilidade em foco">
           <option value="">Sem foco (o app escolhe pelas dificuldades)</option>
@@ -47,15 +47,15 @@ LB.moldes.responsavel = `
       </div>
 
       <div class="card sem-clique">
-        <div class="card-titulo"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/grafico.webp" width="24" height="24" alt=""></span>Progresso</div>
-        <p class="card-meta"><img class="ui-icone" src="icones/ui/estrela.svg" width="18" height="18" alt=""> {{ estrelas }} estrelas · <img class="ui-icone" src="icones/ui/foguete.svg" width="18" height="18" alt=""> {{ missoesFeitas }} missões · <img class="ui-icone" src="icones/ui/fogo.webp" width="18" height="18" alt=""> {{ diasSeguidos }} dias seguidos</p>
+        <div class="card-titulo"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/grafico.svg" width="24" height="24" alt=""></span>Progresso</div>
+        <p class="card-meta"><img class="ui-icone" src="icones/ui/estrela.svg" width="18" height="18" alt=""> {{ estrelas }} estrelas · <img class="ui-icone" src="icones/ui/foguete.svg" width="18" height="18" alt=""> {{ missoesFeitas }} missões · <img class="ui-icone" src="icones/ui/fogo.svg" width="18" height="18" alt=""> {{ diasSeguidos }} dias seguidos</p>
         <div class="linha-resumo" v-for="a in feitosPorArea" :key="a.nome">
           <span>{{ a.nome }}</span><span>{{ a.feitos }} de {{ a.total }}</span>
         </div>
       </div>
 
       <div class="card sem-clique">
-        <div class="card-titulo"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/medalha.webp" width="24" height="24" alt=""></span>Acerto na 1ª tentativa</div>
+        <div class="card-titulo"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/medalha.svg" width="24" height="24" alt=""></span>Acerto na 1ª tentativa</div>
         <div class="linha-resumo" v-for="m in porMateria" :key="m.materia">
           <span>{{ m.nome }}</span>
           <span>{{ m.taxa === null ? 'ainda sem respostas' : m.taxa + '% (' + m.respondidas + ' perguntas)' }}</span>
@@ -63,7 +63,7 @@ LB.moldes.responsavel = `
       </div>
 
       <div class="card sem-clique">
-        <div class="card-titulo"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/grafico.webp" width="22" height="22" alt="">Evolução</span></div>
+        <div class="card-titulo"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/grafico.svg" width="22" height="22" alt="">Evolução</span></div>
         <p class="card-meta">Acerto na 1ª tentativa, semana a semana (últimas 6). Esta semana ela usou o app em {{ evolucao.diasEstaSemana }} dia(s).</p>
         <div class="evo-bloco" v-for="l in evolucao.linhas" :key="l.nome">
           <div class="linha-resumo"><span>{{ l.nome }}</span>
@@ -94,7 +94,7 @@ LB.moldes.responsavel = `
           <div><strong>{{ g.habilidade }}</strong> · {{ g.materia }} — {{ g.erros }} erro(s)</div>
           <div class="card-meta">{{ g.exemplos }}</div>
         </div>
-        <p class="card-meta"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/caderno.webp" width="18" height="18" alt=""></span> No caderno de revisão: {{ noCaderno }} pergunta(s). Elas voltam na missão até ela acertar 2 vezes seguidas de primeira.</p>
+        <p class="card-meta"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/caderno.svg" width="18" height="18" alt=""></span> No caderno de revisão: {{ noCaderno }} pergunta(s). Elas voltam na missão até ela acertar 2 vezes seguidas de primeira.</p>
       </div>
 
       <div class="card sem-clique">
@@ -111,8 +111,8 @@ LB.moldes.responsavel = `
         <div class="card-titulo"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/impressora.svg" width="20" height="20" alt="">Imprimir</span></div>
         <p class="card-meta">Atividades: primeiro as que ela errou, depois as que ainda não fez.</p>
         <div class="linha-botoes">
-          <button class="btn-secundario" @click="imprimirAtividades('lingua-portuguesa')"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/portugues.webp" width="22" height="22" alt=""></span>Português</button>
-          <button class="btn-secundario" @click="imprimirAtividades('matematica')"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/matematica.webp" width="22" height="22" alt=""></span>Matemática</button>
+          <button class="btn-secundario" @click="imprimirAtividades('lingua-portuguesa')"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/portugues.svg" width="22" height="22" alt=""></span>Português</button>
+          <button class="btn-secundario" @click="imprimirAtividades('matematica')"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/matematica.svg" width="22" height="22" alt=""></span>Matemática</button>
         </div>
         <p class="card-meta mt">Desenho para colorir:</p>
         <div class="linha-botoes">

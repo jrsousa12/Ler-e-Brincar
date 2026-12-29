@@ -711,7 +711,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_sequencia.js` | 64 | Teste guardado: Sequência de dias no Início (Fase 14, etapa 12). Regras em js/sequencia.js, tela js/telas/sequencia.js. |
 | `testes/t_silabas.js` | 60 | Teste guardado: brincadeira "Monte a Palavra" (js/telas/silabas.js) no navegador. |
 | `testes/t_sorteio.js` | 53 | Teste guardado: sorteio das opções (js/sorteio.js). Uso: node testes/t_sorteio.js |
-| `testes/t_svg_ui.js` | 64 | Teste guardado: motor dos ícones de UI em SVG (build/svg-ui.js), tudo em pasta temporária, |
+| `testes/t_svg_ui.js` | 66 | Teste guardado: motor dos ícones de UI em SVG (build/svg-ui.js), tudo em pasta temporária, |
 | `testes/t_telas_certas.js` | 66 | Teste guardado: fotos certas das telas (build/telas-certas.js), com 3 telas e só o celular |
 | `testes/t_tema_padrao.js` | 34 | Teste guardado: a cor Clau vira a padrão para todos (temaV 3, 12/12). |
 | `testes/t_trem.js` | 106 | Teste guardado: brincadeira "Trem dos números" (js/tremregras.js = contas; js/telas/trem.js = tela). |

@@ -4,7 +4,7 @@ LB.moldes.ajustes = `
     <div v-if="tela === 'responsavel'">
       <h2 class="mt"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/nav-ajustes.svg" width="28" height="28" alt=""></span>Ajustes</h2>
       <div class="card sem-clique">
-        <div class="card-titulo"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/som.webp" width="24" height="24" alt=""></span>Voz</div>
+        <div class="card-titulo"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/som.svg" width="24" height="24" alt=""></span>Voz</div>
         <p class="card-meta" v-if="!vozDisponivel">Este aparelho não tem voz para leitura.</p>
         <div class="linha-resumo">
           <span>Ler as perguntas sozinho</span>
@@ -24,7 +24,7 @@ LB.moldes.ajustes = `
       </div>
       <div class="card sem-clique">
         <div class="linha-resumo">
-          <span class="card-titulo"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/rimas.webp" width="24" height="24" alt=""></span>Sons de festa</span>
+          <span class="card-titulo"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/rimas.svg" width="24" height="24" alt=""></span>Sons de festa</span>
           <button class="filtro" :class="{ativo: ajustes.som}" @click="alternar('som')">{{ ajustes.som ? '✓ Ligado' : 'Desligado' }}</button>
         </div>
       </div>
@@ -47,9 +47,9 @@ LB.moldes.ajustes = `
         <button class="filtro" :class="{ativo: ajustes.dislexia}" @click="alternar('dislexia')">{{ ajustes.dislexia ? '✓ Ativada' : 'Desativada' }}</button>
       </div>
       <div class="card sem-clique">
-        <div class="card-titulo"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/colorir.webp" width="24" height="24" alt=""></span>Cor do app</div>
+        <div class="card-titulo"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/colorir.svg" width="24" height="24" alt=""></span>Cor do app</div>
         <div class="filtros" style="margin-top:10px;margin-bottom:0">
-          <button class="filtro" :class="{ativo: ajustes.tema === 'azul'}" @click="ajustes.tema = 'azul'"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/impar.webp" width="18" height="18" alt="">Azul</span></button>
+          <button class="filtro" :class="{ativo: ajustes.tema === 'azul'}" @click="ajustes.tema = 'azul'"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/impar.svg" width="18" height="18" alt="">Azul</span></button>
           <button class="filtro" :class="{ativo: ajustes.tema === 'creme'}" @click="ajustes.tema = 'creme'"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/creme.svg" width="20" height="20" alt="">Creme</span></button>
           <button class="filtro" :class="{ativo: ajustes.tema === 'clau'}" @click="ajustes.tema = 'clau'"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/coruja.svg" width="20" height="20" alt="">Clau</span></button>
         </div>

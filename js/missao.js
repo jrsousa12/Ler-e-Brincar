@@ -7,10 +7,10 @@ LB.usarMissao = function (ctx) {
   const { computed } = Vue;
   const C = LB.CONTEUDO;
   const ROTULOS = {
-    historia: ['📖', 'Ler uma história', 'icones/ui/historias.webp'], lp: ['📝', 'Português', 'icones/ui/portugues.webp'],
-    mat: ['🧮', 'Matemática', 'icones/ui/matematica.webp'], colorir: ['🎨', 'Pintar um desenho', 'icones/ui/colorir.webp']
+    historia: ['📖', 'Ler uma história', 'icones/ui/historias.svg'], lp: ['📝', 'Português', 'icones/ui/portugues.svg'],
+    mat: ['🧮', 'Matemática', 'icones/ui/matematica.svg'], colorir: ['🎨', 'Pintar um desenho', 'icones/ui/colorir.svg']
   };
-  const REVISAO = { lp: ['🔁', 'Revisão de Português', 'icones/ui/caderno.webp'], mat: ['🔁', 'Revisão de Matemática', 'icones/ui/caderno.webp'] };
+  const REVISAO = { lp: ['🔁', 'Revisão de Português', 'icones/ui/caderno.svg'], mat: ['🔁', 'Revisão de Matemática', 'icones/ui/caderno.svg'] };
 
   const dataDe = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   const hoje = () => dataDe(new Date());

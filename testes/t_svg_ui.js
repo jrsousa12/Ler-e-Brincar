@@ -1,5 +1,5 @@
 // Teste guardado: motor dos ícones de UI em SVG (build/svg-ui.js), tudo em pasta temporária,
-// e os SVGs que estão no app (borda branca, quadro 64, sem código, um para cada original).
+// e os 74 SVGs que estão no app (borda branca, quadro 64, sem código, um para cada original, nenhum webp em icones/ui).
 'use strict';
 const fs = require('fs');
 const os = require('os');
@@ -16,7 +16,7 @@ fs.mkdirSync(origem); fs.mkdirSync(saida);
 const orig = path.join(raiz, 'build', 'pedidos', 'svg-ui');
 for (const f of ['_filtro.svg', 'estrela.svg', 'lua.svg', 'zen.svg']) fs.copyFileSync(path.join(orig, f), path.join(origem, f));
 // estrela: tem webp antigo (alvo medido nele); lua: alvo já na ficha; zen: sem webp nem ficha (alvo padrão)
-fs.copyFileSync(path.join(raiz, 'icones', 'ui', 'album.webp'), path.join(saida, 'estrela.webp'));
+fs.copyFileSync(path.join(raiz, 'icones', 'figuras', 'maca.webp'), path.join(saida, 'estrela.webp'));
 fs.writeFileSync(ficha, JSON.stringify({ alvos: { lua: 40 } }));
 const amb = { ...process.env, SVG_UI_ORIGEM: origem, SVG_UI_SAIDA: saida, SVG_UI_FICHA: ficha };
 const motor = path.join(raiz, 'build', 'svg-ui.js');
@@ -49,7 +49,9 @@ const motor = path.join(raiz, 'build', 'svg-ui.js');
 
   // SVGs do app: um para cada original, todos com borda, quadro 64 e sem código
   const nomes = fs.readdirSync(orig).filter(f => f.endsWith('.svg') && !f.startsWith('_'));
-  ok(nomes.length === 39, '39 originais guardados: ' + nomes.length);
+  ok(nomes.length === 74, '74 originais guardados: ' + nomes.length);
+  const webpUi = fs.readdirSync(path.join(raiz, 'icones', 'ui')).filter(f => f.endsWith('.webp'));
+  ok(!webpUi.length, 'nenhum ícone de UI em webp sobrando: ' + webpUi.join(' '));
   for (const f of nomes) {
     const arq = path.join(raiz, 'icones', 'ui', f);
     if (!fs.existsSync(arq)) { ok(false, 'falta no app: ' + f); continue; }
