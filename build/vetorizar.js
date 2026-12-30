@@ -13,12 +13,15 @@ const path = require('path');
 const { execFileSync } = require('child_process');
 const { chromium } = require('playwright');
 const { engordar, separar, contornos } = require('./vetorizar-tracar');
+const { repartir, linhaFina } = require('./vetorizar-afinar');
 const raiz = path.join(__dirname, '..');
 // Desenhos novos (número que ainda não existe): título e emoji vêm desta ficha
 const novos = JSON.parse(fs.readFileSync(path.join(__dirname, 'fichas/colorir-novos.json'), 'utf8'));
 const N = 600;            // tamanho do quadro de trabalho (pixels)
 const LIMIAR = 140;       // abaixo disto (0 a 255) é traço preto
-const MENOR = 70;         // espaço menor que isto (pixels) não vira parte
+const MENOR = 70;         // espaço menor que isto (pixels) não vira parte: pinta junto com a parte mais perto
+const FECHAR = +(process.env.VETORIZAR_FECHAR || 1); // fresta do traço até 2×FECHAR pixels fecha (2 apagava partes pequenas, 30/12) (a parte não vaza para a vizinha)
+const LARGURA = +(process.env.VETORIZAR_LARGURA || 3); // espessura máxima da linha (pixels do quadro de 600; 3 = 1,5 no desenho de 300)
 
 // Abre a imagem no navegador, recorta o desenho (sem a margem) e devolve a máscara do traço N×N
 async function lerTraco(b, arq) {
@@ -56,16 +59,35 @@ async function lerTraco(b, arq) {
   return Uint8Array.from(bits, ch => +ch);
 }
 
-// Máscara do traço → SVG: partes brancas por baixo (pintáveis) e o traço preto por cima (o toque passa)
+// Brilho do olho: espaço pequeno quase todo cercado por mancha preta cheia (fica branco, sem parte)
+function eBrilho(r, cheia) {
+  let cerca = 0, total = 0;
+  const dentro = new Set(r.pixels);
+  for (const i of r.pixels) for (const j of [i - 1, i + 1, i - N, i + N]) {
+    if (dentro.has(j)) continue;
+    total++; if (cheia[j]) cerca++;
+  }
+  return total > 0 && cerca / total > 0.6;
+}
+
+// Máscara do traço → SVG: partes por baixo (pintáveis) e a linha fina preta por cima (o toque passa).
+// Cada pixel fica com uma parte só (repartir): pintar não borra a vizinha nem deixa ponto branco sem pintar.
 function montarSvg(traco) {
-  const fechado = engordar(traco, N, 1);
-  const partes = separar(fechado, N).filter(r => r.area >= MENOR);
-  const caminhos = partes.map(r => {
-    const m = new Uint8Array(N * N);
-    for (const i of r.pixels) m[i] = 1;
-    return '<path d="' + contornos(engordar(m, N, 3), N) + '" fill="#FFFFFF"/>';
-  });
-  const linhas = '<path class="solto" d="' + contornos(traco, N, 0.6) + '" fill="black" fill-rule="evenodd"/>';
+  const fechado = engordar(traco, N, FECHAR);
+  const { linha, cheia } = linhaFina(fechado, N, LARGURA);
+  for (let i = 0; i < N * N; i++) linha[i] &= traco[i];   // nunca mais grossa que o traço da imagem (bigode fino continua fino)
+  const regioes = separar(fechado, N);
+  const partes = regioes.filter(r => r.area >= MENOR);
+  const brilho = new Uint8Array(N * N);
+  for (const r of regioes) if (r.area < MENOR && eBrilho(r, cheia)) for (const i of r.pixels) brilho[i] = 1;
+  const rot = new Int32Array(N * N).fill(-1);
+  partes.forEach((r, k) => { for (const i of r.pixels) rot[i] = k; });
+  repartir(rot, N, brilho);
+  const mascaras = partes.map(() => new Uint8Array(N * N));
+  for (let i = 0; i < N * N; i++) if (rot[i] >= 0) mascaras[rot[i]][i] = 1;
+  // engorda 1 pixel: a emenda entre duas partes fica escondida embaixo da linha
+  const caminhos = mascaras.map(m => '<path d="' + contornos(engordar(m, N, 1), N) + '" fill="#FFFFFF"/>');
+  const linhas = '<path class="solto" d="' + contornos(linha, N, 0.5) + '" fill="black" fill-rule="evenodd"/>';
   return { svg: '<svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">' + caminhos.join('') + linhas + '</svg>', partes: partes.length };
 }
 

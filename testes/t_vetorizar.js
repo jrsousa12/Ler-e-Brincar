@@ -28,10 +28,33 @@ ok(/PULADA sem-numero\.jpg/.test(s), 'imagem sem número é pulada');
 const pedido = require(saida);
 ok(pedido.length === 1 && pedido[0].id === 'colorir-03' && /<path class="solto"/.test(pedido[0].svg), 'pedido com o traço e as partes');
 ok(fs.existsSync(path.join(c.pasta, 'colorir.png')), 'prévia na pasta temporária');
+ok((pedido[0].svg.match(/<path class="solto"/g) || []).length === 1, 'uma linha só, por cima das partes');
+
+// Peças da linha fina e da partilha (30/12): figura pequena feita aqui
+const { distancia, esqueleto, repartir, linhaFina } = require(path.join(raiz, 'build/vetorizar-afinar.js'));
+const n = 60, m = new Uint8Array(n * n);
+const pinta = (x0, y0, x1, y1) => { for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) m[y * n + x] = 1; };
+pinta(5, 28, 54, 36);                                   // barra grossa (9 px) atravessando: divide em cima e embaixo
+for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) if ((x - 30) ** 2 + (y - 12) ** 2 <= 100) m[y * n + x] = 1;   // olho cheio (bem mais grosso que a linha)
+const esq = esqueleto(m, n);
+let naBarra = 0;
+for (let y = 28; y <= 36; y++) naBarra += esq[y * n + 30];
+ok(naBarra === 1, 'esqueleto deixa a barra com 1 pixel de altura: ' + naBarra);
+ok(Math.abs(distancia(Uint8Array.from([1, 0, 0, 0]), 2)[3] - 4 / 3) < 0.01, 'distância na diagonal');
+const { linha, cheia } = linhaFina(m, n, 3);
+let altura = 0;
+for (let y = 28; y <= 36; y++) altura += linha[y * n + 20];
+ok(altura >= 2 && altura <= 4, 'barra grossa afina para ~3 px: ' + altura);
+ok(cheia[12 * n + 30] && linha[12 * n + 30] && linha[12 * n + 25], 'olho continua cheio');
+const rot = new Int32Array(n * n).fill(-1);
+rot[0] = 0; rot[(n - 1) * n] = 1;
+const bloq = new Uint8Array(n * n); bloq[12 * n + 30] = 1;
+repartir(rot, n, bloq);
+ok(rot[12 * n + 30] === -1 && [...rot].filter(v => v < 0).length === 1, 'repartir: todo pixel com uma parte, menos o bloqueado');
+ok(rot[20 * n + 30] === 0 && rot[45 * n + 30] === 1, 'repartir: cada lado com a parte mais perto');
 // --gravar só na cópia do conteúdo
-const antes = c.ler('colorir.js');
-rodar(path.join(imagens, '03-coracao.jpg'), '--gravar');
-ok(c.ler('colorir.js') !== antes, '--gravar muda a cópia do conteúdo');
+const gr = rodar(path.join(imagens, '03-coracao.jpg'), '--gravar');
+ok(/Gravado: 1 desenho/.test(gr) && c.ler('colorir.js').includes(pedido[0].svg.slice(0, 200)), '--gravar grava na cópia do conteúdo');
 
 // Aprender as peças (já em dia: grava o mesmo) e a foto da biblioteca na pasta temporária
 const aprendidas = path.join(raiz, 'build/pecas/aprendidas.js'), pecasMd = path.join(raiz, 'build/pecas/PECAS.md');

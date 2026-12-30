@@ -773,6 +773,10 @@
       "t_colorir",
       "t_vetorizar"
     ],
+    "build/vetorizar-afinar.js": [
+      "t_colorir",
+      "t_vetorizar"
+    ],
     "testes/t_estilos.js": [
       "t_estilos"
     ],
