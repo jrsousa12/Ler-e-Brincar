@@ -85,6 +85,14 @@ const motor = path.join(raiz, 'build', 'svg-ui.js');
     const cores = new Set((s.match(/fill="#[0-9a-f]{6}"/g) || []));
     ok(cores.size >= 6 && cores.size <= 18, 'traçado com as cores da imagem: ' + cores.size);
     ok(s.length < 120 * 1024, 'traçado leve: ' + Math.round(s.length / 1024) + ' KB');
+    // enfeite claro e opaco fica; sombra quase transparente e pedaço cortado na beira saem (30/12)
+    const sint = path.join(tmp, 'sint.png'), sintS = path.join(tmp, 'sint.svg');
+    execFileSync('python3', ['-I', '-c', 'import sys\nfrom PIL import Image, ImageDraw\nim = Image.new("RGBA", (160, 160), (0, 0, 0, 0)); d = ImageDraw.Draw(im)\nd.ellipse((25, 35, 135, 145), fill=(255, 255, 255, 90)); d.ellipse((40, 50, 120, 130), fill=(220, 30, 30, 255))\nd.ellipse((122, 30, 140, 48), fill=(236, 236, 236, 255)); d.rectangle((60, 0, 90, 6), fill=(20, 60, 230, 255))\nim.save(sys.argv[1])', sint]);
+    execFileSync('python3', ['-I', tr, sint, sintS]);
+    const fs2 = (fs.readFileSync(sintS, 'utf8').match(/fill="#[0-9a-f]{6}"/g) || []).map(f => [1, 3, 5].map(i => parseInt(f.slice(6 + i, 8 + i), 16)));
+    ok(fs2.some(([r, g, b]) => r > 200 && g > 200 && b > 200), 'enfeite claro (brilho, fumaça) continua no traçado');
+    ok(!fs2.some(([r, g, b]) => b > r + 80), 'pedaço de figura vizinha cortado na beira sai');
+    ok(fs2.length <= 6, 'sombra quase transparente não vira mancha: ' + fs2.length + ' cores');
     const lote = path.join(tmp, 'lote'); fs.mkdirSync(lote);
     execFileSync('python3', ['-I', tr, '--lote', 'maca'], { env: { ...process.env, TRACAR_SAIDA: lote } });
     ok(fs.existsSync(path.join(lote, 'maca.svg')), 'lote lê o webp já apagado no histórico do git');

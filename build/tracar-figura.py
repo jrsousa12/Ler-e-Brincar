@@ -15,12 +15,13 @@ def tracar(ent, sai, K=18, ESC=4):
     W0 = im.size[0]
     im = im.resize((W0 * ESC, W0 * ESC), Image.LANCZOS)
     a = np.array(im)
-    opaco = a[:, :, 3] >= 128
-    # tira a borda branca e a sombra cinza da imagem: inunda de fora para dentro por pixels claros e sem cor
+    opaco = a[:, :, 3] >= 200
+    # a borda de adesivo e a sombra da imagem são quase transparentes: ficam fora pelo limite de opacidade (200);
+    # enfeites claros (fumaça, brilhos) são opacos e ficam (30/12)
     from collections import deque
     rgbf = a[:, :, :3].astype(int)
     lum = rgbf.mean(2); sat = rgbf.max(2) - rgbf.min(2)
-    fundo = (~opaco) | ((sat < 24) & (lum > 178))
+    fundo = ~opaco
     fora = np.zeros_like(opaco); H0, W0b = opaco.shape
     fila = deque((y, x) for y in range(H0) for x in (0, W0b - 1)); fila.extend((y, x) for x in range(W0b) for y in (0, H0 - 1))
     while fila:
@@ -32,7 +33,7 @@ def tracar(ent, sai, K=18, ESC=4):
         if x: fila.append((y, x - 1))
         if x < W0b - 1: fila.append((y, x + 1))
     opaco = opaco & ~fora
-    # tira pedacinhos soltos (menos de 2% do desenho)
+    # tira só sujeirinhas soltas (menos de 0,3% do desenho; brilhos pequenos ficam)
     rot = np.zeros(opaco.shape, int); n = 0; tam = {}
     for y0, x0 in zip(*np.nonzero(opaco)):
         if rot[y0, x0]: continue
@@ -44,7 +45,9 @@ def tracar(ent, sai, K=18, ESC=4):
                     rot[yy, xx] = n; pilha.append((yy, xx))
         tam[n] = c
     total = sum(tam.values())
-    opaco = opaco & np.isin(rot, [k for k, v in tam.items() if v >= .02 * total])
+    # pedaço de figura vizinha cortado na beira da imagem (menos de 5% do desenho) também sai
+    m = 3 * ESC; beira = set(np.unique(np.concatenate([rot[:m].ravel(), rot[-m:].ravel(), rot[:, :m].ravel(), rot[:, -m:].ravel()])))
+    opaco = opaco & np.isin(rot, [k for k, v in tam.items() if v >= .003 * total and not (k in beira and v < .05 * total)])
     rgb = Image.fromarray(a[:, :, :3])
     amostra = Image.fromarray(a[:, :, :3][opaco & ~fora][None, :, :]) if (opaco & ~fora).any() else rgb
     pq = amostra.quantize(colors=K, method=Image.Quantize.MAXCOVERAGE, kmeans=4, dither=Image.Dither.NONE)
