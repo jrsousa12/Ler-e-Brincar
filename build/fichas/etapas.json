@@ -97,7 +97,8 @@
     "cobertura": "build/cobertura.js --conferir",
     "t_telas_lista": "testes/t_telas_lista.js",
     "t_ajustar_enunciado": "testes/t_ajustar_enunciado.js",
-    "t_importar_lp": "testes/t_importar_lp.js"
+    "t_importar_lp": "testes/t_importar_lp.js",
+    "t_biblioteca": "testes/t_biblioteca.js"
   },
   "navegador": [
     "t_ajustes",
@@ -372,7 +373,8 @@
     ],
     "build/colorir-regras.js": [
       "pecas",
-      "t_colorir"
+      "t_colorir",
+      "t_biblioteca"
     ],
     "build/desenho.js": [
       "pecas",
@@ -385,7 +387,8 @@
     "build/biblioteca.js": [
       "pecas",
       "t_colorir",
-      "t_vetorizar"
+      "t_vetorizar",
+      "t_biblioteca"
     ],
     "build/aprender.js": [
       "pecas",
@@ -1491,6 +1494,12 @@
     ],
     "testes/t_importar_lp.js": [
       "t_importar_lp"
+    ],
+    "testes/_sem_playwright.js": [
+      "t_biblioteca"
+    ],
+    "testes/t_biblioteca.js": [
+      "t_biblioteca"
     ]
   }
 }

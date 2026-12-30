@@ -569,7 +569,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/moldes/versao.js` | 8 | Molde (HTML do Vue): aviso de versão nova do app (só na tela inicial e na área dos adultos). |
 | `build/ajustar-comum.js` | 45 | Peças comuns dos motores de ajuste (ajustar-lp, ajustar-mat, ajustar-historia, ajustar-enunciado). |
 | `build/ajustar-enunciado.js` | 119 | Motor de ajuste dos enunciados longos de Português (irmão do ajustar-lp.js): acha o enunciado acima do |
-| `build/ajustar-historia.js` | 95 | Motor de ajuste das Histórias (irmão do ajustar-lp.js): acha a resposta certa comprida demais nas |
+| `build/ajustar-historia.js` | 89 | Motor de ajuste das Histórias (irmão do ajustar-lp.js): acha a resposta certa comprida demais nas |
 | `build/ajustar-lp.js` | 108 | Motor de ajuste de Português: acha a resposta certa comprida demais (a criança acerta só pelo |
 | `build/ajustar-mat-regras.js` | 103 | Regras do motor de ajuste de Matemática (build/ajustar-mat.js), sem ler nem gravar arquivos. |
 | `build/ajustar-mat.js` | 105 | Motor de ajuste de Matemática: acha opções fracas (certa no meio à mesma distância das erradas, |
@@ -583,7 +583,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `build/apagar-item.js` | 15 | Apaga itens inteiros de um banco de conteúdo pelo id (sem imprimir o conteúdo). |
 | `build/aprender.js` | 83 | Motor que aprende as peças dos desenhos de colorir: lê os lotes aprovados do Gemini |
 | `build/arquivo-unico.js` | 45 | Motor: junta o app inteiro num só arquivo .html (abre com dois cliques, sem internet). |
-| `build/biblioteca.js` | 75 | Lista e prévia da biblioteca de peças (build/pecas/). Gerado: nunca editar PECAS.md à mão. |
+| `build/biblioteca.js` | 79 | Lista e prévia da biblioteca de peças (build/pecas/). Gerado: nunca editar PECAS.md à mão. |
 | `build/bncc-regras.js` | 39 | Regras da BNCC: diz qual habilidade combina com cada item (ficha build/fichas/bncc.json). |
 | `build/bncc.js` | 88 | Motor da BNCC: confere se o código de cada item combina com a atividade e corrige. |
 | `build/capturas-telas.js` | 72 | Lista única das telas e tamanhos fotografados (usada por build/capturas.js e build/antes-depois.js). |
@@ -640,9 +640,10 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/_casos_raros_telas2.js` | 116 | Parte do t_casos_raros_telas: cópia, colorir, jornada, responsável, aparelho, festa, rolagem e botão Voltar do aparelho. |
 | `testes/_gerador.js` | 25 | Ajudante comum dos testes de geradores: cópia do conteúdo, rodar o motor nela e o validador. |
 | `testes/_navegador.js` | 50 | Ajudante comum dos testes que abrem o app no navegador (Playwright, Chromium já instalado). |
-| `testes/t_ajustar.js` | 118 | Teste guardado: motor de ajuste de Português (build/ajustar-lp.js, regras em build/ajustar-regras.js, |
+| `testes/_sem_playwright.js` | 15 | Ajudante comum de teste: finge que o Playwright não está instalado (require('playwright') falha), |
+| `testes/t_ajustar.js` | 128 | Teste guardado: motor de ajuste de Português (build/ajustar-lp.js, regras em build/ajustar-regras.js, |
 | `testes/t_ajustar_enunciado.js` | 63 | Teste guardado: casos raros do motor dos enunciados longos (build/ajustar-enunciado.js), que o t_ajustar não passa: |
-| `testes/t_ajustar_mat.js` | 62 | Teste guardado: ajuste de Matemática (build/ajustar-mat.js e build/ajustar-mat-regras.js). |
+| `testes/t_ajustar_mat.js` | 86 | Teste guardado: ajuste de Matemática (build/ajustar-mat.js e build/ajustar-mat-regras.js). |
 | `testes/t_ajustes.js` | 112 | Teste guardado: área do responsável por dentro — portão dos adultos, Ajustes (voz, velocidade, zerar), |
 | `testes/t_album.js` | 81 | Teste guardado: Álbum de figurinhas (Fase 14, etapa 11). Regras em js/album.js, tela js/telas/album.js. |
 | `testes/t_ampliar.js` | 152 | Teste guardado: motor de ampliação dos temas em rodadas (build/ampliar.js + build/ampliar-dados.js). |
@@ -654,17 +655,18 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_avisoerro.js` | 41 | Teste guardado: aviso de erro com "Recomeçar" (js/avisoerro.js), no navegador. |
 | `testes/t_backup.js` | 46 | Teste guardado: cópia de segurança do progresso (js/backup.js). |
 | `testes/t_banco.js` | 23 | Teste guardado: pedido de guarda permanente dos dados (js/banco.js, pedirGuarda). |
+| `testes/t_biblioteca.js` | 37 | Teste guardado: biblioteca de peças (build/biblioteca.js) com peças e PECAS.md de mentira: peça fora das regras, |
 | `testes/t_bncc.js` | 61 | Teste guardado: motor da BNCC (build/bncc.js + build/bncc-regras.js + build/fichas/bncc.json). |
 | `testes/t_brincadeiras.js` | 82 | Teste guardado: brincadeiras "Memória" (js/telas/memoria.js) e "Som e Figura" (js/telas/somfigura.js). |
 | `testes/t_caderno.js` | 145 | Teste guardado: caderno de erros e pontos fracos (js/caderno.js) + escolha da missão (js/missao.js), com o nível por habilidade (js/nivel.js). |
-| `testes/t_capturas.js` | 60 | Teste guardado: motores de fotos das telas — capturas (build/capturas.js) e antes/depois (build/antes-depois.js), |
+| `testes/t_capturas.js` | 74 | Teste guardado: motores de fotos das telas — capturas (build/capturas.js) e antes/depois (build/antes-depois.js), |
 | `testes/t_carregar.js` | 79 | Teste guardado: o app carregando por um servidor (como no GitHub Pages). |
 | `testes/t_casos_raros.js` | 124 | Teste guardado: casos raros das regras do app (sem navegador). Uso: node testes/t_casos_raros.js |
 | `testes/t_casos_raros_telas.js` | 141 | Teste guardado: casos raros das telas (no navegador). Uso: node testes/t_casos_raros_telas.js |
 | `testes/t_catalogo.js` | 37 | Teste guardado: catálogo (build/catalogo.js). Uso: node testes/t_catalogo.js |
 | `testes/t_celebracoes.js` | 89 | Teste guardado: celebrações (Fase 7, etapa 5) — janela do selo novo e fim da missão animado. |
 | `testes/t_cobertura.js` | 170 | Motor de cobertura (build/cobertura.js): contas dos trechos, linhas de código e a trava "código novo sem teste", numa cópia. |
-| `testes/t_colorir.js` | 103 | Teste guardado: motor de desenhos de colorir (build/colorir.js + colorir-regras.js + kit desenho.js). |
+| `testes/t_colorir.js` | 115 | Teste guardado: motor de desenhos de colorir (build/colorir.js + colorir-regras.js + kit desenho.js). |
 | `testes/t_conferir.js` | 90 | Teste guardado: conferidor de qualidade (build/conferir.js). Uso: node testes/t_conferir.js |
 | `testes/t_conteudo.js` | 79 | Teste guardado: regra de resposta certa + validador. Uso: node testes/t_conteudo.js |
 | `testes/t_cuidar.js` | 86 | Teste guardado: Cuidar da capivara (Fase 14, etapa 10). Regras em js/cuidar.js, roupas em js/capivara-roupas.js. |
@@ -684,7 +686,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_gerar_lp.js` | 61 | Teste guardado: gerador de Português (build/gerar-lp.js). Uso: node testes/t_gerar_lp.js |
 | `testes/t_gerar_mat.js` | 64 | Teste guardado: gerador de Matemática (build/gerar-mat.js). Uso: node testes/t_gerar_mat.js |
 | `testes/t_gerar_ordem.js` | 32 | Teste guardado: gerador da Ordem dos Fatos (build/gerar-ordem.js). Uso: node testes/t_gerar_ordem.js |
-| `testes/t_gerar_silabas.js` | 49 | Teste guardado: gerador da brincadeira "Monte a Palavra" (build/gerar-silabas.js). Uso: node testes/t_gerar_silabas.js |
+| `testes/t_gerar_silabas.js` | 60 | Teste guardado: gerador da brincadeira "Monte a Palavra" (build/gerar-silabas.js). Uso: node testes/t_gerar_silabas.js |
 | `testes/t_grafico.js` | 83 | Teste guardado: brincadeira "Gráfico de barras" (js/graficoregras.js = contas; js/telas/grafico.js = tela). |
 | `testes/t_historias.js` | 52 | Teste guardado: tela da história (js/telas/historias.js): ouvir a história inteira e um parágrafo com a frase acesa, |
 | `testes/t_importar_lp.js` | 51 | Teste guardado: importador de Português (build/importar-lp.js): itens recusados na linha do pedido, |
@@ -699,7 +701,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_metade.js` | 94 | Teste guardado: brincadeira "Metade e terço" (js/metaderegras.js = contas; js/metadedesenho.js = SVG; js/telas/metade.js = tela). |
 | `testes/t_metajogo.js` | 80 | Teste guardado: meta dos jogos (js/metajogo.js) — banco fechado e meta de 3 desafios por dia. |
 | `testes/t_nivel.js` | 70 | Teste guardado: nível que se ajusta sozinho por habilidade (js/nivel.js), ligado ao caderno e à missão. |
-| `testes/t_nova_brincadeira.js` | 71 | Teste guardado: motor build/nova-brincadeira.js. Trabalha numa cópia temporária do projeto (a pasta real não muda). |
+| `testes/t_nova_brincadeira.js` | 84 | Teste guardado: motor build/nova-brincadeira.js. Trabalha numa cópia temporária do projeto (a pasta real não muda). |
 | `testes/t_offline.js` | 108 | Teste guardado: modo sem internet (sw.js). Confere a lista do sw.js (também as imagens usadas em js/ e css/) |
 | `testes/t_ondeparou.js` | 95 | Teste guardado: continuar de onde parou (js/ondeparou.js). Abre uma história/atividade, recarrega |
 | `testes/t_ordem.js` | 68 | Teste guardado: brincadeira "Ordem dos Fatos" (js/ordemregras.js = contas; js/telas/ordem.js = tela). |

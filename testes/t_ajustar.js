@@ -88,6 +88,16 @@ fs.writeFileSync(folhaH, 'historia-01#1 | *Vermelho vivo | Azul bem claro {troca
 ok(nodeH('build/ajustar-historia.js', ['--aplicar', folhaH, '--gravar']).includes('gravado'), 'histórias: aplica e grava');
 ok(nodeH('build/ajustar-historia.js', ['historia-01']).includes('Nenhuma') && /historia-01#1/.test(ch.ler('registro.jsonl')), 'histórias: a pergunta sai da lista e fica no registro');
 ok(ch.validar().cod === 0, 'histórias: validador aceita o conteúdo ajustado');
+// Histórias, casos raros: recusas da folha, explicação nova, pergunta que não é de escolha, certa só um pouco mais longa
+fs.writeFileSync(folhaH, ['historia-999#1 | *a | b {x} | c {y}', 'historia-01#9 | *a | b {x} | c {y}', 'historia-01#1 | a | b | c', 'historia-01#1 | *Vermelho vivo | Não {troca} | Verde escuro {inventado}'].join('\n') + '\n');
+const rh = nodeH('build/ajustar-historia.js', ['--aplicar', folhaH]);
+ok(rh.includes('RECUSADO historia-999#1: não existe') && rh.includes('RECUSADO historia-01#9: pergunta de escolha não encontrada') && rh.includes('RECUSADO historia-01#1: precisa de 3 opções') && (rh.match(/RECUSADO/g) || []).length === 4, 'histórias: recusas da folha · ' + rh.split('\n').filter(l => l.startsWith('RECUSADO')).length);
+fs.writeFileSync(folhaH, 'historia-01#1 | *Vermelho vivo | Azul bem claro {troca} | Verde escuro {inventado} | explicacao=O chapéu do gato era vermelho vivo.\n');
+ok(nodeH('build/ajustar-historia.js', ['--aplicar', folhaH, '--gravar']).includes('gravado') && ch.ler('historias.js').includes('O chapéu do gato era vermelho vivo.'), 'histórias: grava a explicação nova');
+nodeH('build/item.js', ['historia-02', 'perguntas.0.correta:="x"']);
+nodeH('build/item.js', ['historia-03', 'perguntas.0.opcoes:=["Sol","Um barco grande e azul","Lua"]', 'perguntas.0.correta:=1']);
+const fh = nodeH('build/ajustar-historia.js', ['historia-02', 'historia-03']);
+ok(/1 pergunta/.test(fh) && fs.readFileSync(folhaH, 'utf8').includes('certa comprida perto das erradas') && !fs.readFileSync(folhaH, 'utf8').includes('historia-02#1'), 'histórias: pula a que não é de escolha e acha a certa comprida · ' + fh.trim());
 ch.apagar();
 
 // 6. Enunciados longos (build/ajustar-enunciado.js): texto encurtado mantém a pista e as opções do texto

@@ -108,4 +108,4 @@ async function principal(args) {
 }
 
 if (require.main === module) principal(process.argv.slice(2)).then(c => process.exit(c));
-module.exports = { montar, gravar, paginaPrevia, principal };
+module.exports = { montar, gravar, paginaPrevia, principal, arquivo, pastaPrevia };

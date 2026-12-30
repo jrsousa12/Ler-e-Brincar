@@ -25,6 +25,20 @@ ok(fs.readdirSync(path.join(tmp, 'capturas', 'celular')).filter(f => f.endsWith(
 r = rodar('capturas.js', { CAPTURAS_TAMANHOS: 'celular', CAPTURAS_TELAS: '1' }, 'tablet');
 ok(r.cod === 0 && !/celular/.test(r.saida), 'capturas: filtro por tamanho (nenhum tablet na lista curta)');
 
+// 1b) Lista de mentira (CAPTURAS_LISTA): tela escura e deitada, tela que dá erro, que rola para o lado e erro solto da página
+const listaFalsa = path.join(tmp, 'lista.js');
+fs.writeFileSync(listaFalsa, `module.exports = { TAMANHOS: { escuro: { width: 390, height: 844, escuro: true }, deitado: { width: 844, height: 390 } }, TELAS: [
+  ['01-inicio', () => LB.app.irPara('home')],
+  ['02-erro', () => { throw new Error('tela quebrada'); }],
+  ['03-larga', () => { document.body.style.width = '3000px'; setTimeout(() => { throw new Error('erro solto'); }, 0); }]
+] };`);
+r = rodar('capturas.js', { CAPTURAS_LISTA: listaFalsa });
+ok(r.cod === 1 && /escuro \(390x844\)/.test(r.saida) && /deitado \(844x390\)/.test(r.saida), 'capturas: escuro e deitado, com problema sai com erro · ' + r.saida.split('\n')[0]);
+ok(/AVISO: rolagem para o lado em 03-larga/.test(r.saida) && /ERRO: 02-erro: .*tela quebrada/.test(r.saida) && /erro solto/.test(r.saida), 'capturas: avisa a rolagem e os erros');
+fs.writeFileSync(listaFalsa, 'module.exports = { TAMANHOS: {}, TELAS: [] };');
+const vazio = spawnSync(process.execPath, [path.join(raiz, 'build/capturas.js')], { encoding: 'utf8', env: { ...process.env, PREVIAS_PASTA: '', CAPTURAS_LISTA: listaFalsa } });
+ok(vazio.status === 0, 'capturas: sem tamanhos não fotografa nada (pasta padrão sem gravar)');
+
 // 2) Antes/depois: celular (com estados de toque) + impressão, 5 telas
 const env = { CAPTURAS_TAMANHOS: 'celular,impressao', CAPTURAS_TELAS: '5' };
 ok(rodar('antes-depois.js', env).cod === 2, 'antes/depois: sem modo mostra o uso');

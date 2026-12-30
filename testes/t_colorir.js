@@ -60,6 +60,18 @@ const depois = ler();
 ok(s3.includes('Gravado: 2'), 'grava o lote');
 ok(depois[1].svg === bom && depois[1].titulo === 'A estrela de Lia', 'troca só o svg do desenho existente');
 ok(depois.length === total + 1 && depois[total].id === 'colorir-' + (total + 1) && depois[total].emoji === '🧪', 'desenho novo ganha o próximo id');
+// Casos raros: sem pedido, desenho novo sem título, último desenho do banco, sem navegador, desenho sem nenhum aviso
+ok(rodar().includes('Uso:'), 'sem pedido mostra o uso');
+ok(rodar(pedido('semtitulo', [{ svg: bom }]), '--sem-previa').includes('novo precisa de titulo e emoji'), 'desenho novo sem título: recusa');
+const todosD = ler(), ultimo = todosD[todosD.length - 1];
+ok(rodar(pedido('ultimo', [{ id: ultimo.id, svg: bom }]), '--gravar', '--sem-previa').includes('Gravado: 1') && ler()[todosD.length - 1].svg === bom, 'troca o último desenho (linha sem vírgula no fim)');
+const semNav = (() => { try { return execFileSync('node', ['-r', path.join(__dirname, '_sem_playwright.js'), path.join(raiz, 'build/colorir.js'), pedido('semnav', [{ id: 'colorir-02', svg: bom }])], { env, encoding: 'utf8' }); } catch (e) { return e.stdout; } })();
+ok(semNav.includes('sem navegador para a foto'), 'sem navegador: prévia só em HTML');
+const Pc = require(path.join(raiz, 'build/pecas/index.js'));
+const limpo = { id: 'colorir-02', svg: k.svg(...['caudaGato', 'corpoGato', 'barrigaGato', 'coxaSentada', 'pata', 'pernaFrente', 'orelhaGato'].map(n => Pc[n]())) };
+ok(limpo && rodar(pedido('limpo', [{ id: limpo.id, svg: limpo.svg }]), '--sem-previa').startsWith('✓ '), 'desenho sem erro nem aviso: ✓');
+const C = require(path.join(raiz, 'build/colorir.js'));
+ok(C.arquivo() === path.join(process.env.CONTEUDO_RAIZ || path.join(raiz, 'conteudo'), 'colorir.js') && C.pastaPrevia() === (process.env.PREVIA_PASTA || path.join(raiz, 'build/previas')), 'sem pastas de teste: as do projeto');
 const v = execFileSync('node', [path.join(raiz, 'build/validar.js')], { env, encoding: 'utf8' });
 ok(v.includes('OK'), 'conteúdo gravado passa no validador');
 fs.rmSync(tmp, { recursive: true, force: true });

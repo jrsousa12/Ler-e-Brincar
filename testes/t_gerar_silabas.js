@@ -41,6 +41,17 @@ ok(/prévia/.test(rodar(pedido)) && fs.readFileSync(path.join(tmp, 'silabas.js')
 ok(/Gravado/.test(rodar(pedido, '--gravar')), 'grava');
 const val = (() => { try { return execFileSync('node', [path.join(raiz, 'build/validar.js')], { env, encoding: 'utf8' }); } catch (e) { return 'FALHOU ' + e.stdout; } })();
 ok(/OK: nenhum erro/.test(val), 'validador aceita o gravado: ' + val.split('\n').slice(-2).join(' '));
+// Casos raros: linha vazia, sem emoji ou dica, sem pedido, pedido vazio, --ver, banco vazio, conteúdo real só em prévia
+ok(/hífen/.test(erroDe('')) && /falta o emoji/.test(erroDe('BO-LA')) && /falta a dica/.test(erroDe('BO-LA | ⚽')), 'linha vazia, sem emoji e sem dica: erro');
+ok(/^Uso:/.test(rodar().replace(/^FALHOU /, '')), 'sem pedido mostra o uso');
+fs.writeFileSync(pedido, '# só comentário\n');
+ok(/0 palavra\(s\): - · /.test(rodar(pedido)), 'pedido vazio: nenhuma palavra');
+fs.writeFileSync(pedido, 'ZA-BUM-BA | 🥁 | Faz barulho na festa.\n');
+ok(/sil-\d+ 🥁 ZA-BUM-BA \+ /.test(rodar(pedido, '--ver')), '--ver mostra cada palavra');
+fs.writeFileSync(path.join(tmp, 'silabas.js'), 'LB.silabas = [\n];\n');
+ok(/Gravado/.test(rodar(pedido, '--gravar')) && /^LB\.silabas = \[\n\{/.test(fs.readFileSync(path.join(tmp, 'silabas.js'), 'utf8')), 'banco vazio: grava a primeira sem vírgula sobrando');
+const real = (() => { const e = { ...process.env }; delete e.CONTEUDO_RAIZ; try { return execFileSync('node', [path.join(raiz, 'build/gerar-silabas.js'), pedido], { env: e, encoding: 'utf8' }); } catch (x) { return 'FALHOU ' + x.stdout; } })();
+ok(/prévia/.test(real), 'sem CONTEUDO_RAIZ: lê o conteúdo real e só mostra a prévia');
 fs.rmSync(tmp, { recursive: true });
 
 ok(g.trocaVogal('PR') === null, 'sílaba sem vogal: não troca');

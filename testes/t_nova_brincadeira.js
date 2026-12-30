@@ -63,6 +63,19 @@ try {
   ok(t.cod === 0, 'teste da brincadeira criada: ' + t.saida.trim());
   const off = rodar('testes/t_offline.js');
   ok(off.cod === 0, 'app sem internet com a brincadeira nova: ' + off.saida.trim().split('\n').pop());
+
+  // Casos raros: pedido incompleto, nome com aspas, Português, encaixe que mudou, sw.js sem VERSAO, app.js que já usa a tela
+  ok(/faltou algo/.test(motor('outro').saida), 'pedido incompleto: mostra o uso');
+  const semProjeto = spawnSync('node', [path.join(raiz, 'build/nova-brincadeira.js')], { cwd: copia, encoding: 'utf8', env: { ...process.env, PROJETO_RAIZ: '' } });
+  ok(semProjeto.status === 1 && /faltou algo/.test(semProjeto.stdout), 'sem PROJETO_RAIZ: usa o projeto, mas recusa antes de gravar');
+  ok(/não pode ter aspas/.test(motor('outro', 'Nome "x"', '🕐', 'mat').saida), 'nome com aspas: recusa');
+  const lp = motor('palavrinha', 'Palavrinha', '🔤', 'lp');
+  ok(lp.cod === 0 && /id palavrinha, Português/.test(lp.saida), 'Português: prévia roda · ' + lp.saida.split('\n')[0]);
+  const trocar = (f, mudar, teste) => { const a = path.join(copia, f), antes = fs.readFileSync(a, 'utf8'); fs.writeFileSync(a, mudar(antes)); try { teste(); } finally { fs.writeFileSync(a, antes); } };
+  trocar('index.html', h => h.replace('<script src="js/moldes/selos.js"></script>', '$&\n<script src="js/moldes/selos.js"></script>'),
+    () => ok(/ponto de encaixe aparece 2 vez/.test(motor('outro', 'Outro', '🕐', 'mat').saida), 'encaixe repetido: recusa sem gravar'));
+  trocar('sw.js', s => s.replace(/const VERSAO = 'lb-v\d+';/, ''), () => ok(/não achei a VERSAO/.test(motor('outro', 'Outro', '🕐', 'mat').saida), 'sw.js sem VERSAO: recusa'));
+  trocar('js/app.js', s => s + '\n// LB.usarOutro(ctx)\n', () => ok(/já usa LB.usarOutro/.test(motor('outro', 'Outro', '🕐', 'mat').saida), 'app.js que já usa a tela: recusa'));
 } finally {
   fs.rmSync(copia, { recursive: true, force: true });
 }

@@ -1,8 +1,8 @@
 # Testes guardados (`testes/`)
 
 - Um arquivo por assunto (`t_<assunto>.js`); antes de criar, ampliar o que já existe. Teste novo entra nas etapas e no mapa de `build/fichas/etapas.json`.
-- Ajudantes comuns: `_navegador.js` (abrir o app no navegador: `novaPagina`, `abrirApp`; `servir(trocar)` = servidor local que pode trocar ou tirar arquivos, para testar sem Vue/Dexie, service worker e versão nova) e `_gerador.js` (cópia do conteúdo para os geradores).
-- Motor que grava fora de `conteudo/` aceita pasta de teste pelo ambiente: `PREVIAS_PASTA`, `PROJETO_RAIZ`, `ICONES_PASTA`, `ETAPAS_FICHA`, `CAPTURAS_TAMANHOS`/`CAPTURAS_TELAS`, `TELAS_CERTAS_PASTA`, `TUDO_TEMPOS`/`TUDO_PRAZO`/`TUDO_VAGAS`, `VETORIZAR_SAIDA`/`VETORIZAR_IMAGENS`, `TUDO_COBERTURA_PASTA`. Teste nunca grava no projeto.
+- Ajudantes comuns: `_navegador.js` (abrir o app no navegador: `novaPagina`, `abrirApp`; `servir(trocar)` = servidor local que pode trocar ou tirar arquivos, para testar sem Vue/Dexie, service worker e versão nova) `_gerador.js` (cópia do conteúdo para os geradores) e `_sem_playwright.js` (finge que o Playwright não está instalado: `ligar()`/`desligar()` ou `node -r testes/_sem_playwright.js motor.js`).
+- Motor que grava fora de `conteudo/` aceita pasta de teste pelo ambiente: `PREVIAS_PASTA`, `PROJETO_RAIZ`, `ICONES_PASTA`, `ETAPAS_FICHA`, `CAPTURAS_TAMANHOS`/`CAPTURAS_TELAS`, `TELAS_CERTAS_PASTA`, `TUDO_TEMPOS`/`TUDO_PRAZO`/`TUDO_VAGAS`, `VETORIZAR_SAIDA`/`VETORIZAR_IMAGENS`, `TUDO_COBERTURA_PASTA`, `CAPTURAS_LISTA` (lista de telas de mentira). Teste nunca grava no projeto.
 - Rodar todos: `node build/tudo.js` (`--rapido` sem navegador). As etapas rodam ao mesmo tempo (17/12): teste não pode depender de outro nem gravar em lugar comum; falha que some com `--um-por-vez` = dois testes brigando.
 - **Robô do GitHub** (16/12) roda `node build/tudo.js` completo a cada envio, com internet aberta e outro sorteio. Por isso: página de teste sempre com `semInternet(p ou contexto)` de `_navegador.js` (senão o Vue/Dexie do jsdelivr entra quando falta o `vendor/`); caminho que só aparece com um sorteio é testado de propósito (senão a trava de cobertura falha por azar). Falhou lá e passa aqui: baixar o log com `gh api repos/jrsousa12/Ler-e-Brincar/actions/jobs/<id>/logs`.
 
@@ -45,6 +45,7 @@
 - `node testes/t_telas_lista.js` (a lista única das telas fotografadas, `build/capturas-telas.js`, abre sem erro no navegador, inclusive as jogadas e janelas do antes/depois)
 - `node testes/t_ajustar_enunciado.js` (casos raros do motor dos enunciados longos: nível 1, sem "Leia:", explicação nova, cada recusa da folha, gravar com explicação; numa cópia)
 - `node testes/t_importar_lp.js` (importador de Português: itens recusados na linha do pedido, regras do roteiro de língua, item sem texto-base, linha de comando)
+- `node testes/t_biblioteca.js` (biblioteca de peças com peças e PECAS.md de mentira: peça fora das regras, lista desatualizada, gravar sem navegador)
 - `node testes/t_ajustes.js` (tela dos Ajustes: portão, voz, cópia de segurança baixar/abrir, zerar, imprimir, instalar, versão nova, tela cheia, cor automática)
 - `node testes/t_desenhos.js` (moldes de figuras, ícones, régua, gráfico e Colorir: salvar PNG e concluir)
 - `node testes/t_historias.js` (tela das Histórias: ouvir com voz de mentira, responder tudo, concluir e registros)
@@ -71,7 +72,7 @@ Ordem em que `node build/tudo.js` roda (do mais barato ao mais caro; falha cedo 
 ### Alcance hoje (medido 16/12: `docs/COBERTURA.md`, gerado)
 - **100% das linhas de código** de `js/` e `build/` executadas por algum teste (9762 linhas; 88 etapas).
 - **Fora do alcance da medição**: `sw.js` (o service worker real roda à parte; `t_carregar` e `t_offline` testam o efeito), CSS/visual (a etapa `telas` compara as fotos com as certas guardadas; `t_capturas` e `t_telas_certas` testam os motores), `conteudo/` (dados: validador) e `vendor/`.
-- **Caminhos** (16/12): além das linhas, conta os trechos no meio de uma linha que nunca rodaram (o outro lado de um "se", um `|| padrão`, um `catch`). Desde 30/12 o app (`js/`, telas e moldes) está com 0 caminho sem teste; os 240 que restam são dos motores de `build/` (só pode baixar). Total e por arquivo em `docs/COBERTURA.md`. Limite: "se" sem "senão" que sempre deu verdadeiro não aparece (o V8 não marca).
+- **Caminhos** (16/12): além das linhas, conta os trechos no meio de uma linha que nunca rodaram (o outro lado de um "se", um `|| padrão`, um `catch`). Desde 30/12 o app (`js/`, telas e moldes) está com 0 caminho sem teste; os 171 que restam são dos motores de `build/` (só pode baixar). Total e por arquivo em `docs/COBERTURA.md`. Limite: "se" sem "senão" que sempre deu verdadeiro não aparece (o V8 não marca).
 - Linha coberta = rodou ao menos uma vez; não garante que todo caso foi conferido. Ao achar erro sem teste que o pegasse, ampliar o teste do assunto.
 
 ### Trava de cobertura (regra de ouro antes de publicar)

@@ -12,9 +12,9 @@
    "caminhos": 2
   },
   "build/ajustar-historia.js": {
-   "linhas": 68,
+   "linhas": 63,
    "sem": 0,
-   "caminhos": 9
+   "caminhos": 0
   },
   "build/ajustar-lp.js": {
    "linhas": 76,
@@ -24,12 +24,12 @@
   "build/ajustar-mat-regras.js": {
    "linhas": 71,
    "sem": 0,
-   "caminhos": 9
+   "caminhos": 0
   },
   "build/ajustar-mat.js": {
    "linhas": 74,
    "sem": 0,
-   "caminhos": 8
+   "caminhos": 0
   },
   "build/ajustar-regras.js": {
    "linhas": 51,
@@ -64,7 +64,7 @@
   "build/antes-depois.js": {
    "linhas": 75,
    "sem": 0,
-   "caminhos": 4
+   "caminhos": 5
   },
   "build/apagar-item.js": {
    "linhas": 12,
@@ -82,9 +82,9 @@
    "caminhos": 4
   },
   "build/biblioteca.js": {
-   "linhas": 56,
+   "linhas": 57,
    "sem": 0,
-   "caminhos": 8
+   "caminhos": 0
   },
   "build/bncc-regras.js": {
    "linhas": 24,
@@ -104,7 +104,7 @@
   "build/capturas.js": {
    "linhas": 56,
    "sem": 0,
-   "caminhos": 10
+   "caminhos": 0
   },
   "build/carregar.js": {
    "linhas": 11,
@@ -144,7 +144,7 @@
   "build/colorir.js": {
    "linhas": 81,
    "sem": 0,
-   "caminhos": 8
+   "caminhos": 0
   },
   "build/conferir.js": {
    "linhas": 80,
@@ -209,7 +209,7 @@
   "build/gerar-silabas.js": {
    "linhas": 74,
    "sem": 0,
-   "caminhos": 8
+   "caminhos": 0
   },
   "build/icones.js": {
    "linhas": 25,
@@ -259,7 +259,7 @@
   "build/nova-brincadeira.js": {
    "linhas": 80,
    "sem": 0,
-   "caminhos": 10
+   "caminhos": 0
   },
   "build/pedido.js": {
    "linhas": 69,

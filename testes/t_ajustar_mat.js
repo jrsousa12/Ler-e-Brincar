@@ -33,6 +33,19 @@ ok(/mesmo tipo/.test(R.conferir(soma, nova(['9', '10', '11'], ['perto', 'perto']
 ok(/não serve/.test(R.conferir(soma, nova(['9', '10', '3'], ['trocou_ideia', 'um_a_mais'])).join()), 'na conta, só erros calculáveis ou perto');
 ok(R.conferir(esc, nova(['20', '2', '10'], ['trocou_ideia', 'dez_a_menos'])).length === 0, 'escolha: tipo livre e tipo calculado');
 
+// 2b. Casos raros das regras: conta sem conta na explicação, errada que não é número, certa de texto comprida, conferir recusando
+const semConta = { tipo: 'operacao', enunciado: 'Quanto é?', opcoes: [1, 2, 3], correta: 2, explicacao: 'Conte.' };
+ok(/não achei a conta/.test(R.motivos(semConta).join()), 'conta que a explicação não mostra: avisa');
+ok(/errada que não é número longe da certa 10/.test(R.motivos({ tipo: 'multipla', enunciado: 'Quanto?', opcoes: ['10', 'dez', '11'], correta: 0, explicacao: 'É 10.' }).join()), 'escolha: errada que não é número');
+const texto2 = { tipo: 'multipla', enunciado: 'Qual figura?', opcoes: ['Um triângulo com três lados bem iguais', 'Bola', 'Dado'], correta: 0, explicacao: 'Um triângulo com três lados bem iguais.' };
+ok(/certa comprida/.test(R.motivos(texto2).join()), 'certa de texto comprida: avisa');
+ok(R.sugerir(texto2).every(x => x.tipo === '?'), 'certa de texto: sugestão para completar');
+ok(/precisa de 3 opções/.test(R.conferir(soma, nova(['9', '10'], ['perto'])).join()), 'conferir: só 2 opções');
+ok(/opções repetidas/.test(R.conferir(soma, nova(['9', '10', '10'], ['perto', 'um_a_mais'])).join()), 'conferir: opções repetidas');
+ok(/todas as opções são números/.test(R.conferir(soma, nova(['9', 'dez', '3'], ['um_a_mais', 'perto'])).join()), 'conferir: conta com opção que não é número');
+ok(/não está perto/.test(R.conferir(soma, nova(['9', '30', '3'], ['perto', 'trocou_por_subtracao'])).join()), 'conferir: perto que está longe');
+ok(/explicação não diz a certa/.test(R.conferir({ ...texto2, explicacao: 'Veja.' }, nova(['Um triângulo com três lados bem iguais', 'Bola', 'Dado'], ['trocou_ideia', 'contrario'])).join()), 'conferir: explicação sem a certa');
+
 // 3. Gerador: nunca simétrico, sem zero, "vai um" só com dezena
 ok(!R.simetrica(9, g.erradas('+', 6, 3, 9)) && !g.erradas('+', 5, 5, 10).includes(0), 'gerar-mat: sem simétrica e sem zero');
 ok(g.erradas('+', 27, 15, 42).includes(32), 'gerar-mat: "esqueceu o vai um" continua na conta com dezena');
@@ -56,6 +69,17 @@ ok(/2 aceito\(s\), 0 recusado\(s\) · gravado/.test(s), 'grava: ' + s.trim());
 ok(cp.ler('registro.jsonl').split('\n').filter(l => l.includes('"ajuste":"mat"')).length === 2, 'anota no registro');
 ok(/Nenhum item/.test(node('build/ajustar-mat.js', ['mat-005', 'mat-026', '--folha', folha])), 'depois de gravar, nada mais a ajustar');
 ok(cp.validar().cod === 0, 'validador aceita o conteúdo ajustado');
+// Casos raros da linha de comando: faixa de ids, todo o banco, item sem 3 opções, que não existe, escolha com posição e explicação nova
+node('build/item.js', ['mat-027', 'tipo=multipla', 'enunciado=Qual figura tem 3 lados?', 'opcoes:=["Triângulo","Quadrado","Círculo"]', 'correta:=0', 'explicacao=Tem 3 lados.']);
+node('build/item.js', ['mat-028', 'opcoes:=[1,2]']);
+s = node('build/ajustar-mat.js', ['mat-027..mat-028', '--folha', folha]);
+ok(/1 item\(ns\)/.test(s) && cp.ler('folha.txt').includes('erros que dá para calcular: (nenhum)'), 'faixa: pula o item sem 3 opções; escolha sem erro calculável · ' + s.trim());
+ok(/item\(ns\)/.test(node('build/ajustar-mat.js', ['--folha', folha])), 'sem ids: confere toda a Matemática');
+require('fs').writeFileSync(folha, 'mat-99999 | *1 | 2 {perto} | 3 {perto}\n');
+ok(/RECUSADO mat-99999: não existe/.test(node('build/ajustar-mat.js', ['--aplicar', folha])), 'item que não existe: recusado');
+require('fs').writeFileSync(folha, 'mat-027 | *Triângulo | Quadrado {trocou_ideia} | Círculo {contrario} | explicacao=O triângulo tem 3 lados.\n');
+s = node('build/ajustar-mat.js', ['--aplicar', folha, '--gravar']);
+ok(/gravado/.test(s) && /O triângulo tem 3 lados/.test(node('build/item.js', ['mat-027'])), 'escolha com a certa pela posição: grava opções e explicação nova · ' + s.trim());
 cp.apagar();
 
 console.log(falhas ? falhas + ' falha(s) no ajuste de Matemática' : 't_ajustar_mat: OK');

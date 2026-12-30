@@ -12,19 +12,13 @@ const path = require('path');
 const { achar, todos } = require('./item');
 const R = require('./ajustar-regras');
 const { lerLinha } = require('./ajustar-lp');
-const L = require('./fichas/qualidade.json').limites; // mesmos limites do conferir.js
 
 const { lerFolha, regravar, anotar, fechar, principalAjuste } = require('./ajustar-comum');
 const escolha = p => Array.isArray(p.opcoes) && p.opcoes.length === 3 && typeof p.correta === 'number';
 // pergunta como item de escolha (nível vem da história)
 const comoItem = (h, p) => ({ enunciado: p.enunciado, opcoes: p.opcoes, correta: p.correta, nivel: h.nivel });
-// problemas: os do motor de Português + o aviso certa_mais_longa do conferir.js (limites da ficha de qualidade)
-function problemas(h, p) {
-  const q = comoItem(h, p), m = R.motivos(q), certa = String(p.opcoes[p.correta]);
-  const maior = Math.max(...p.opcoes.filter((_, i) => i !== p.correta).map(o => String(o).length));
-  if (!m.length && certa.length >= maior * L.certa_mais_longa_fator && certa.length - maior >= L.certa_mais_longa_letras) m.push('certa mais longa que as erradas (' + certa.length + ' × ' + maior + ')');
-  return m;
-}
+// problemas: os do motor de Português (inclui o aviso certa_mais_longa do conferir.js, mesma ficha de qualidade)
+const problemas = (h, p) => R.motivos(comoItem(h, p));
 const sep = id => { const [h, n] = id.split('#'); return [h, +n]; };
 
 function bloco(h, n, p, m) {

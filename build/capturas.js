@@ -12,7 +12,7 @@ const raiz = path.join(__dirname, '..');
 const saida = path.join(process.env.PREVIAS_PASTA || path.join(raiz, 'build', 'previas'), 'capturas');   // PREVIAS_PASTA: teste
 
 // Telas e tamanhos: lista única em build/capturas-telas.js
-const { TAMANHOS, TELAS } = require('./capturas-telas');
+const { TAMANHOS, TELAS } = require(process.env.CAPTURAS_LISTA || './capturas-telas');   // CAPTURAS_LISTA: lista de mentira (teste)
 
 async function fotografar(b, nome, tam) {
   const { escuro, ...viewport } = tam;
