@@ -61,6 +61,21 @@ ok(r.cod === 1 && /1 mudaram/.test(r.saida), 'só a tela não fixada continua mu
 rodar({}, '--fixar');
 ok(rodar({}).cod === 0 && fotos().join() === lista.join(), '--fixar de tudo volta ao normal');
 
+
+// 6) Lista de mentira (CAPTURAS_LISTA): tablet deitado escuro e calmo, com classe, tela que quebra e erro solto;
+//    --fixar com erro sai com falha; foto certa de outro tamanho e sem navegador.txt
+const certas2 = path.join(tmp, 'certas2'), falsa = path.join(tmp, 'lista.js');
+fs.writeFileSync(falsa, `module.exports = { TAMANHOS: { 'tablet-deitado': { width: 844, height: 390, escuro: true, calmo: true, classes: 'teste-a teste-b' } }, TELAS: [
+  ['01-inicio', () => { LB.app.irPara('home'); queueMicrotask(() => { throw new Error('erro solto'); }); }],
+  ['02-erro', () => { throw new Error('tela quebrada'); }]
+], TELAS_EXTRAS: [] };`);
+const env2 = { TELAS_CERTAS_PASTA: certas2, CAPTURAS_LISTA: falsa };
+r = rodar(env2, '--fixar');
+ok(r.cod === 1 && /ERRO: .*tablet-deitado\/02-erro: .*tela quebrada/.test(r.saida) && /erro solto/.test(r.saida) && /1 foto\(s\) certa/.test(r.saida), '--fixar com tela quebrada: grava e sai com falha · ' + r.saida.trim());
+fs.copyFileSync(path.join(cel, lista[0]), path.join(certas2, 'tablet-deitado', '01-inicio.png'));   // foto de celular: outro tamanho
+fs.unlinkSync(path.join(certas2, 'navegador.txt'));
+r = rodar(env2);
+ok(/tablet-deitado\/01-inicio: tamanho diferente/.test(r.saida) && /navegador \?, este é/.test(r.saida) && fs.existsSync(path.join(tmp, 'telas-certas-tablet-deitado.png')), 'tamanho diferente, sem navegador.txt e folha do tablet deitado · ' + r.saida.trim());
 fs.rmSync(tmp, { recursive: true, force: true });
 console.log(falhas ? `${falhas} falha(s)` : 'ok: fotos certas (gravar, conferir, mudou, nova, sumiu, avisos, fixar uma)');
 process.exit(falhas ? 1 : 0);

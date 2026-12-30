@@ -116,6 +116,29 @@ for (const [motor, linhas] of Object.entries(exemplos)) {
   ok(Dd.brincadeiras(tela).materia === 'mat', 'empate: sugere Matemática');
 }
 
+
+// Casos raros: um nível só, ideia de Matemática, desenhos todos com imagem, cena do desenho, roteiro sem INÍCIO/FIM, pasta padrão
+ok(rodar(['silabas', '--qtd', '1']).cod === 0 && /1 do tipo \d/.test(texto('silabas')) && !/ e 1 do/.test(texto('silabas')), 'sílabas com 1 palavra: um nível só, sem "e"');
+ok(rodar(['ideia', '--materia', 'mat']).cod === 0 && texto('ideia').includes('Matemática'), 'ideia de brincadeira de Matemática');
+ok(rodar(['desenho', '--qtd', '999']).cod === 0 && / \(uma nuvem fofa/.test(texto('desenho')), 'desenho com cena da ficha');
+const imgs = path.join(pedidos, 'imagens');
+fs.mkdirSync(imgs, { recursive: true });
+const jaHavia = new Set(fs.readdirSync(imgs));
+{ const LBc = {}; new Function('LB', fs.readFileSync(path.join(raiz, 'conteudo', 'colorir.js'), 'utf8'))(LBc); LBc.colorir.forEach(c => fs.writeFileSync(path.join(imgs, c.id.split('-')[1] + '-x.png'), '')); }
+ok(/todos os desenhos já têm imagem/.test(rodar(['desenho']).saida), 'todos os desenhos com imagem: erro');
+fs.readdirSync(imgs).filter(f => !jaHavia.has(f)).forEach(f => fs.unlinkSync(path.join(imgs, f)));
+{
+  const P = require(path.join(raiz, 'build/pedir.js')), Df = require(path.join(raiz, 'build/pedir-dados.js')).ficha;
+  const antes = Df.roteiros.lp;
+  Df.roteiros.lp = '../CLAUDE.md';
+  let erro = '';
+  try { P.trecho('lp'); } catch (e) { erro = e.message; }
+  Df.roteiros.lp = antes;
+  ok(/sem as linhas INÍCIO e FIM/.test(erro), 'roteiro sem INÍCIO/FIM: erro');
+  const pr = process.env.PREVIAS_RAIZ; delete process.env.PREVIAS_RAIZ;
+  ok(P.pastaPrevias() === path.join(raiz, 'build/previas'), 'sem PREVIAS_RAIZ: build/previas');
+  if (pr !== undefined) process.env.PREVIAS_RAIZ = pr;
+}
 fs.rmSync(tmp, { recursive: true });
 console.log(falhas ? falhas + ' falha(s)' : 'OK: pedidos para outra IA conferidos');
 process.exitCode = falhas ? 1 : 0;

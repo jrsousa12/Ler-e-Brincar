@@ -98,7 +98,8 @@
     "t_telas_lista": "testes/t_telas_lista.js",
     "t_ajustar_enunciado": "testes/t_ajustar_enunciado.js",
     "t_importar_lp": "testes/t_importar_lp.js",
-    "t_biblioteca": "testes/t_biblioteca.js"
+    "t_biblioteca": "testes/t_biblioteca.js",
+    "t_pedido": "testes/t_pedido.js"
   },
   "navegador": [
     "t_ajustes",
@@ -277,7 +278,8 @@
       "t_gerar_lp",
       "t_gerar_historia",
       "t_gerar_ordem",
-      "t_ajustar"
+      "t_ajustar",
+      "t_pedido"
     ],
     "build/validar.js": [
       "validar",
@@ -594,7 +596,8 @@
       "t_gerar_mat",
       "t_gerar_lp",
       "t_gerar_historia",
-      "t_gerar_ordem"
+      "t_gerar_ordem",
+      "t_pedido"
     ],
     "testes/_gerador.js": [
       "t_gerar_lp",
@@ -1500,6 +1503,9 @@
     ],
     "testes/t_biblioteca.js": [
       "t_biblioteca"
+    ],
+    "testes/t_pedido.js": [
+      "t_pedido"
     ]
   }
 }

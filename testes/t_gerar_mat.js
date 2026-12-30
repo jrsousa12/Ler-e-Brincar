@@ -60,5 +60,19 @@ const comPerto = ['+', '−', '×', '÷'].flatMap(op => [1, 2, 3].flatMap(a => [
   .find(l => l.some(x => x.tipo === 'perto'));
 ok(comPerto && comPerto.length === 2, 'conta pequena usa número perto');
 
+
+// Casos raros: erro da ficha que o motor não tem, figuras grandes demais, escolha sem enunciado e com nível, linha vazia
+{
+  const nome = Object.keys(g.ERROS)[0], guardado = g.ERROS[nome];
+  delete g.ERROS[nome];
+  let erro = '';
+  try { for (const op of ['+', '−', '×', '÷']) g.erradasComTipo(op, 12, 3, op === '+' ? 15 : op === '−' ? 9 : op === '×' ? 36 : 4); } catch (e) { erro = e.message; }
+  g.ERROS[nome] = guardado;
+  ok(erro.includes('"' + nome + '" da ficha não existe no motor'), 'erro da ficha que o motor não tem: avisa · ' + erro);
+}
+ok(g.apoio('×', 6, 6, '🍎') === null && g.apoio('÷', 25, 5, '🍎') === null, 'multiplicação e divisão grandes: sem figuras');
+const escVazia = g.montar('? | *5 | 6 | 7 | São 5. | bncc=EF02MA05 | nivel=3');
+ok(escVazia.enunciado === '' && escVazia.nivel === 3, 'escolha sem enunciado e com nível dado');
+ok(/conta não entendida: ""/.test((() => { try { g.montar(''); } catch (e) { return e.message; } })()), 'linha vazia: conta não entendida');
 console.log(falhas ? `t_gerar_mat: ${falhas} falha(s)` : 't_gerar_mat: OK');
 process.exit(falhas ? 1 : 0);

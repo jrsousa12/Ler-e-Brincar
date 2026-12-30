@@ -93,6 +93,25 @@ ok(/EF02MA06 \(mat, 20 questões\)/.test(r.saida), 'pedido com alvo e sem maxPed
 mexer(g => { fechar(g); g.alvo = 1; });
 ok(rodar([]).saida.includes('Todos os temas completos.'), 'painel: todos os temas completos');
 
+// Dados da ampliação no mesmo processo: conteúdo vazio, rodadas e registro antigos (sem "onda"), pastas padrão
+const D = require(path.join(raiz, 'build/ampliar-dados'));
+const vazio = path.join(c.pasta, 'vazio');
+fs.mkdirSync(vazio);
+for (const f of ['historias', 'lp', 'mat', 'colorir', 'silabas']) fs.writeFileSync(path.join(vazio, f + '.js'), 'LB.' + f + ' = [];');
+const antesRaiz = process.env.CONTEUDO_RAIZ;
+process.env.CONTEUDO_RAIZ = vazio;
+const regV = { meta: 25, porRodada: 6, inicio: { EF02MA06: 3 }, rodadas: [{ temas: ['EF02MA06'], gravados: { EF02MA06: 0 } }] };
+ok(D.temas(regV)[0].agora === 0, 'tema sem nenhuma questão no conteúdo: agora 0');
+ok(D.rodadasDaOnda(regV).length === 1, 'registro antigo sem "onda": a rodada é da onda 1');
+D.novaOnda(regV, 100, 7, 75);
+ok(regV.onda === 2 && regV.ondas[0].rodadas === 1 && regV.inicio.EF02MA06 === 0, 'nova onda a partir de registro antigo, com tema sem questões');
+if (antesRaiz === undefined) delete process.env.CONTEUDO_RAIZ; else process.env.CONTEUDO_RAIZ = antesRaiz;
+const antesP = process.env.PEDIDOS_RAIZ, antesR = process.env.AMPLIAR_REGISTRO;
+delete process.env.PEDIDOS_RAIZ; delete process.env.AMPLIAR_REGISTRO;
+ok(D.pastaRodada(1) === path.join(raiz, 'build/pedidos/ampliar-1') && Array.isArray(D.registro().rodadas), 'sem pastas de teste: pedidos e registro do projeto (só leitura)');
+if (antesP !== undefined) process.env.PEDIDOS_RAIZ = antesP;
+if (antesR !== undefined) process.env.AMPLIAR_REGISTRO = antesR;
+
 c.apagar();
 console.log(falhas ? falhas + ' falha(s) em t_ampliar_casos' : 'OK t_ampliar_casos: uso, painel, onda por soma, respostas recusadas e sw.js sem VERSAO');
 process.exit(falhas ? 1 : 0);

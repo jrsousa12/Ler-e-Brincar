@@ -6,7 +6,7 @@ const fs = require('fs');
 const os = require('os');
 const path = require('path');
 const { execFileSync } = require('child_process');
-const { importar, relatorio } = require('../build/importar-zip');
+const { importar, relatorio, raizProjeto } = require('../build/importar-zip');
 let falhas = 0;
 const ok = (cond, msg) => { if (!cond) { falhas++; console.log('FALHA: ' + msg); } };
 
@@ -72,6 +72,37 @@ ok(pv.cod === 0 && !fs.existsSync(path.join(app, 'cli.js')) && fs.existsSync(pat
 const gt = cli(sub, '--gravar', '--testar');
 ok(gt.cod === 1 && ler('cli.js') === 'do cli', 'grava (achando a subpasta do zip) e --testar acusa a falha');
 
+
+// Relatório com zips sem versão, nada novo nem mudado e mais de 5 arquivos só nos antigos; raiz padrão
+const rel = relatorio({ pastas: [{ zip: '/x/a.zip' }, { zip: '/x/b.zip' }], novo: { zip: '/x/a.zip' }, cmp: { novos: [], mudados: [], iguais: 3, antigos: [] }, faltam: ['1', '2', '3', '4', '5', '6'] }, false).resumo;
+ok(rel.includes('a.zip (versão ?)') && rel.includes('b.zip (?)') && /Novos: 0\n/.test(rel) && /Mudados: 0\n/.test(rel) && rel.includes('1, 2, 3, 4, 5...'), 'relatório: sem versão, nada novo e lista curta dos antigos');
+const pr = process.env.PROJETO_RAIZ; delete process.env.PROJETO_RAIZ;
+ok(raizProjeto() === path.join(__dirname, '..'), 'sem PROJETO_RAIZ: a raiz do projeto');
+if (pr !== undefined) process.env.PROJETO_RAIZ = pr;
+
+// Regras, casos raros: zip sem a raiz do app, sw.js sem VERSAO, pasta ignorada, app fora do git, resumo de várias pastas
+{
+  const Rz = require('../build/importar-zip-regras');
+  const solto = fs.mkdtempSync(path.join(require('os').tmpdir(), 'zip-solto-'));
+  fs.mkdirSync(path.join(solto, 'nada'));
+  fs.writeFileSync(path.join(solto, 'nada', 'a.txt'), 'a');
+  fs.mkdirSync(path.join(solto, 'node_modules'));
+  fs.writeFileSync(path.join(solto, 'node_modules', 'x.js'), 'x');
+  fs.writeFileSync(path.join(solto, 'sw.txt'), "const VERSAO = 'lb';");
+  const zs = path.join(solto, '..', path.basename(solto) + '.zip');
+  require('child_process').execFileSync('zip', ['-q', '-r', zs, '.'], { cwd: solto });
+  const ex = Rz.extrair(zs);
+  ok(ex.pasta === ex.temp && Rz.versao(ex.pasta) === 0, 'zip sem raiz do app: usa a pasta toda; sem sw.js, versão 0');
+  fs.writeFileSync(path.join(ex.pasta, 'sw.js'), "const VERSAO = 'lb';");
+  ok(Rz.versao(ex.pasta) === 0, 'sw.js sem número na VERSAO: 0');
+  ok(!Rz.listar(ex.pasta).some(f => f.startsWith('node_modules/')), 'pasta ignorada fica de fora');
+  const appSolto = fs.mkdtempSync(path.join(require('os').tmpdir(), 'app-solto-'));
+  fs.mkdirSync(path.join(appSolto, 'nada'));
+  fs.writeFileSync(path.join(appSolto, 'nada', 'a.txt'), 'outro');
+  ok(Rz.comparar(ex.pasta, appSolto).mudados.includes('nada/a.txt'), 'app fora do git: sem histórico, o diferente é mudado');
+  ok(Rz.porPasta(['js/a.js', 'css/b.css', 'css/c.css']) === 'css 2, js 1', 'resumo por pasta: a maior primeiro');
+  for (const d of [solto, ex.temp, appSolto, zs]) fs.rmSync(d, { recursive: true, force: true });
+}
 fs.rmSync(base, { recursive: true, force: true });
 console.log(falhas ? `t_importar_zip: ${falhas} falha(s)` : 't_importar_zip: OK');
 process.exit(falhas ? 1 : 0);

@@ -39,7 +39,7 @@
   "build/ampliar-dados.js": {
    "linhas": 51,
    "sem": 0,
-   "caminhos": 7
+   "caminhos": 0
   },
   "build/ampliar-pedido.js": {
    "linhas": 31,
@@ -74,7 +74,7 @@
   "build/aprender.js": {
    "linhas": 56,
    "sem": 0,
-   "caminhos": 5
+   "caminhos": 0
   },
   "build/arquivo-unico.js": {
    "linhas": 28,
@@ -179,12 +179,12 @@
   "build/figuras-mat.js": {
    "linhas": 46,
    "sem": 0,
-   "caminhos": 7
+   "caminhos": 1
   },
   "build/fotos-rodada.js": {
    "linhas": 60,
    "sem": 0,
-   "caminhos": 5
+   "caminhos": 0
   },
   "build/gerar-historia.js": {
    "linhas": 65,
@@ -199,7 +199,7 @@
   "build/gerar-mat.js": {
    "linhas": 91,
    "sem": 0,
-   "caminhos": 6
+   "caminhos": 0
   },
   "build/gerar-ordem.js": {
    "linhas": 27,
@@ -234,17 +234,17 @@
   "build/importar-zip-regras.js": {
    "linhas": 58,
    "sem": 0,
-   "caminhos": 5
+   "caminhos": 0
   },
   "build/importar-zip.js": {
-   "linhas": 44,
+   "linhas": 45,
    "sem": 0,
-   "caminhos": 6
+   "caminhos": 0
   },
   "build/item.js": {
    "linhas": 90,
    "sem": 0,
-   "caminhos": 7
+   "caminhos": 0
   },
   "build/listas-regras.js": {
    "linhas": 104,
@@ -264,7 +264,7 @@
   "build/pedido.js": {
    "linhas": 69,
    "sem": 0,
-   "caminhos": 5
+   "caminhos": 0
   },
   "build/pedir-dados.js": {
    "linhas": 69,
@@ -272,9 +272,9 @@
    "caminhos": 0
   },
   "build/pedir.js": {
-   "linhas": 94,
+   "linhas": 95,
    "sem": 0,
-   "caminhos": 7
+   "caminhos": 1
   },
   "build/reformular-regras.js": {
    "linhas": 45,
@@ -284,7 +284,7 @@
   "build/reformular.js": {
    "linhas": 70,
    "sem": 0,
-   "caminhos": 8
+   "caminhos": 0
   },
   "build/svg-ui.js": {
    "linhas": 75,
@@ -294,7 +294,7 @@
   "build/telas-certas.js": {
    "linhas": 78,
    "sem": 0,
-   "caminhos": 6
+   "caminhos": 0
   },
   "build/tudo-fila.js": {
    "linhas": 17,
@@ -314,7 +314,7 @@
   "build/varrer-limpar.js": {
    "linhas": 57,
    "sem": 0,
-   "caminhos": 6
+   "caminhos": 1
   },
   "build/varrer-regras.js": {
    "linhas": 94,
@@ -1019,7 +1019,7 @@
   "js/telas/reta.js": {
    "linhas": 17,
    "sem": 0,
-   "caminhos": 0
+   "caminhos": 1
   },
   "js/telas/rimas.js": {
    "linhas": 12,

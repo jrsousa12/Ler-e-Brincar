@@ -94,4 +94,4 @@ if (require.main === module) {
     else painel();
   } catch (e) { console.log('ERRO: ' + e.message); process.exitCode = 1; }
 }
-module.exports = { lotes, pedir, gravar };
+module.exports = { lotes, pedir, gravar, pasta, arqSw };

@@ -9,7 +9,7 @@
 const fs = require('fs');
 const path = require('path');
 const { chromium } = require('playwright');
-const { TAMANHOS } = require('./capturas-telas');
+const { TAMANHOS } = require(process.env.CAPTURAS_LISTA || './capturas-telas');   // CAPTURAS_LISTA: lista de mentira (teste)
 const { rodada, compararFotos } = require('./fotos-rodada');
 const raiz = path.join(__dirname, '..');
 const certas = process.env.TELAS_CERTAS_PASTA || path.join(raiz, 'testes', 'telas-certas');   // TELAS_CERTAS_PASTA: teste

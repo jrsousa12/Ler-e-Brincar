@@ -60,6 +60,19 @@ for (const n of nomes) ok(fs.readFileSync(path.join(pasta, n + '.js'), 'utf8') =
 // Ajuda: -h e sem nada mostram os comentários do motor
 ok(/Uso|node build\/item/.test(rodar('-h').saida) && rodar().cod === 0, '-h mostra a ajuda');
 
+
+// Casos raros: caminho que não existe, apagar de uma lista, último item do arquivo, --busca e -c sem valor, só ordens sem id
+ok(/Caminho não existe/.test(rodar('lp-001', 'nada.x=1').saida), 'caminho que não existe: erro');
+const op = (() => { const LB = {}; new Function('LB', fs.readFileSync(path.join(pasta, 'lp.js'), 'utf8'))(LB); return LB.lp.find(x => x.id === 'lp-003').opcoes; })();
+ok(rodar('lp-003', '-x', 'opcoes.' + (op.length - 1)).cod === 0 && linhaDe('lp', 'lp-003').split(JSON.stringify(op[op.length - 1]).slice(0, -1)).length < linhaDe('lp', 'lp-003').length, 'apaga um item de uma lista');
+const linhasOrd = fs.readFileSync(path.join(pasta, 'ordem.js'), 'utf8').split('\n').filter(l => l.startsWith('{id:'));
+const ultimoOrd = linhasOrd[linhasOrd.length - 1].match(/^\{id:'([^']+)'/)[1];
+fs.writeFileSync(path.join(pasta, 'ordem.js'), fs.readFileSync(path.join(pasta, 'ordem.js'), 'utf8').replace(/\},\n\];/, '}\n];'));   // último sem vírgula
+ok(rodar(ultimoOrd, 'titulo=Último da lista').cod === 0 && /^\{id:'[^']+'.*\}$/.test(linhaDe('ordem', ultimoOrd)) && linhaDe('ordem', ultimoOrd).includes('Último da lista'), 'altera o último item (linha sem vírgula)');
+ok(rodar('--busca').cod === 0 && rodar('lp-001', '-c').cod === 0, '--busca e -c sem valor não quebram');
+ok(/Falta o id/.test(rodar('titulo=x').saida), 'só ordens, sem id: erro');
+const semEnv = { ...process.env }; delete semEnv.CONTEUDO_RAIZ;
+ok(spawnSync('node', [path.join(raiz, 'build/item.js'), 'lp-001', '-c', 'id'], { env: semEnv, encoding: 'utf8' }).stdout.includes('lp-001'), 'sem CONTEUDO_RAIZ: lê o conteúdo do projeto (só mostra)');
 fs.rmSync(pasta, { recursive: true, force: true });
 console.log(falhas ? `t_item: ${falhas} falha(s)` : 't_item: OK');
 process.exit(falhas ? 1 : 0);

@@ -31,7 +31,7 @@ fs.writeFileSync(listaFalsa, `module.exports = { TAMANHOS: { escuro: { width: 39
   ['01-inicio', () => LB.app.irPara('home')],
   ['02-erro', () => { throw new Error('tela quebrada'); }],
   ['03-larga', () => { document.body.style.width = '3000px'; setTimeout(() => { throw new Error('erro solto'); }, 0); }]
-] };`);
+], TELAS_EXTRAS: [] };`);
 r = rodar('capturas.js', { CAPTURAS_LISTA: listaFalsa });
 ok(r.cod === 1 && /escuro \(390x844\)/.test(r.saida) && /deitado \(844x390\)/.test(r.saida), 'capturas: escuro e deitado, com problema sai com erro · ' + r.saida.split('\n')[0]);
 ok(/AVISO: rolagem para o lado em 03-larga/.test(r.saida) && /ERRO: 02-erro: .*tela quebrada/.test(r.saida) && /erro solto/.test(r.saida), 'capturas: avisa a rolagem e os erros');

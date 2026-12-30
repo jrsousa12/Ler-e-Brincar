@@ -19,6 +19,13 @@ const fonte = "const a = 'x == y'; // b == c\nconst r = /==/g; /* d == e */ cons
 ok(limpar(fonte).length === fonte.length, 'limpar mudou o tamanho');
 ok(!/[^=]==[^=]/.test(limpar(fonte)), 'limpar deixou == de texto/comentário/regex');
 ok(limpar(fonte, { textos: true }).includes("'x == y'") && !limpar(fonte, { textos: true }).includes('b == c'), 'opção textos');
+// Casos raros do limpar: quebra dentro do texto, comentário de linha no fim sem \n, bloco sem fechar, aspas sem fechar,
+// barra invertida, regex com classe e regex sem fechar (vira divisão)
+const raro = "const t = `a\nb`; const r = /[/]x/; const d = x / 2; const e = (/sem fim\n); const s = 'a\\'b'; const q = 'sem fim\nx; /* bloco\n sem fim";
+const lr = limpar(raro);
+ok(lr.length === raro.length && lr.split('\n').length === raro.split('\n').length, 'casos raros: mesmo tamanho e mesmas linhas');
+ok(limpar(raro, { comentarios: true }).endsWith('/* bloco\n sem fim') && limpar('a; // fim', { comentarios: true }) === 'a; // fim' && limpar('a; // fim') === 'a;       ', 'comentário de linha e de bloco sem fechar no fim');
+ok(limpar(raro, { textos: true }).includes('/[/]x/') && lr.includes('/    /'), 'regex com barra dentro da classe');
 
 // 2. Espaços.
 tem('js/a.js', 'const a = 1; \n', 'espaco_no_fim');

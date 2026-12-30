@@ -9,7 +9,7 @@ const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
 const pastaPedidos = path.join(__dirname, 'pedidos');
-const saida = path.join(__dirname, 'pecas/aprendidas.js');
+const saida = process.env.APRENDER_SAIDA || path.join(__dirname, 'pecas/aprendidas.js');   // APRENDER_SAIDA: teste
 
 function lotes() {
   return fs.readdirSync(pastaPedidos).map(a => a.match(/^colorir-gemini-(\d+)\.js$/)).filter(Boolean)

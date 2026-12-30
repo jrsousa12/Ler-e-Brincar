@@ -31,6 +31,16 @@ if (semFig) {
 if (comFig) ok(c.rodar([c.pedido(comFig.id + ' | 🍬')]).cod === 1, 'recusa item com figuras');
 ok(c.rodar([c.pedido('mat-99999 | 🍬')]).cod === 1, 'recusa id que não existe');
 ok(/ERRO/.test(c.rodar([c.pasta + '/nao-existe.txt']).saida), 'pedido que não existe dá ERRO');
+// Casos raros: sinal "x", sem pedido, item de Português, sem emoji, sem conta, figuras escritas à mão no último item do banco
+ok(automatico('Quanto é 2 x 3?', '🍓').operador === '2 × 3', 'sinal x vira ×');
+ok(/^Uso:/.test(c.rodar([]).saida), 'sem pedido mostra o uso');
+const semConta = LB().mat.find(a => !a.apoioVisual && !/(\d+)\s*([+−×x])\s*(\d+)/.test(a.enunciado) && !/dobro de \d+/i.test(a.enunciado));
+const s = c.rodar([c.pedido(['lp-001 | 🍬', semConta.id, semConta.id + ' | 🍬'].join('\n'))]).saida;
+ok(/não é de Matemática/.test(s) && /falta o emoji/.test(s) && /não achei a conta/.test(s), 'recusa Português, falta de emoji e enunciado sem conta · ' + s);
+const ultimo = LB().mat[LB().mat.length - 1];
+if (ultimo.apoioVisual) require('child_process').execFileSync('node', [path.join(__dirname, '../build/item.js'), ultimo.id, '-x', 'apoioVisual'], { env: { ...process.env, CONTEUDO_RAIZ: c.pasta } });
+ok(c.rodar([c.pedido(ultimo.id + ' | ⭐⭐ | +'), '--gravar']).cod === 0 && JSON.stringify(LB().mat[LB().mat.length - 1].apoioVisual) === '{"esquerda":"⭐⭐","operador":"+","direita":""}', 'figuras à mão no último item (sem vírgula no fim)');
+ok(c.validar().cod === 0, 'validador aprova o último item');
 c.apagar();
 
 console.log(falhas ? `t_figuras_mat: ${falhas} falha(s)` : 't_figuras_mat: tudo certo');

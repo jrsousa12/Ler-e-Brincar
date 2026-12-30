@@ -29,6 +29,8 @@ function trecho(tipo) {
   return m[1].trim();
 }
 
+// Pasta do texto do pedido (PREVIAS_RAIZ: pasta de teste)
+const pastaPrevias = () => process.env.PREVIAS_RAIZ || path.join(raiz, 'build/previas');
 const lista = nomes => nomes.join(', ');
 const juntar = partes => partes.length < 2 ? partes.join('') : partes.slice(0, -1).join(', ') + ' e ' + partes[partes.length - 1];
 
@@ -108,7 +110,7 @@ function principal(argv) {
     const arq = path.relative(raiz, path.join(D.pastaPedidos(), D.ficha.destino[tipo].replace('{lote}', lote)));
     const passos = D.ficha.depois[tipo].map(p => p.replace('{arq}', arq).replace('{txt}', arq.replace(/\.json$/, '.txt'))
       .replace('{nivel}', nivel).replace('{serie}', serie).replace(' --bncc {bncc}', bncc ? ' --bncc ' + bncc : ''));
-    const saida = path.join(process.env.PREVIAS_RAIZ || path.join(raiz, 'build/previas'), 'pedido-' + tipo + '.txt');
+    const saida = path.join(pastaPrevias(), 'pedido-' + tipo + '.txt');
     fs.mkdirSync(path.dirname(saida), { recursive: true });
     fs.writeFileSync(saida, texto + '\n');
     console.log('Pedido de ' + tipo + ': ' + op.qtd + ' itens; ' + resumo);
@@ -123,4 +125,4 @@ function principal(argv) {
 }
 
 if (require.main === module) process.exitCode = principal(process.argv.slice(2));
-module.exports = { principal, trocar, trecho, preencher };
+module.exports = { principal, trocar, trecho, preencher, pastaPrevias };

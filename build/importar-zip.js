@@ -24,6 +24,9 @@ function importar(zips, { raiz = path.join(__dirname, '..'), gravar = false } = 
   return { pastas, novo, cmp, faltam };
 }
 
+// Raiz do app que recebe os arquivos (PROJETO_RAIZ: app de mentira, nos testes)
+const raizProjeto = () => process.env.PROJETO_RAIZ || path.join(__dirname, '..');
+
 function relatorio(r, gravar) {
   const nome = (z) => path.basename(z);
   const linhas = [];
@@ -46,7 +49,7 @@ if (require.main === module) {
   if (!zips.length) { console.log('Uso: node build/importar-zip.js arquivo.zip [outro.zip ...] [--gravar] [--testar]'); process.exit(1); }
   const faltando = zips.filter((z) => !fs.existsSync(z));
   if (faltando.length) { console.log('Zip não encontrado: ' + faltando.join(', ')); process.exit(1); }
-  const raiz = process.env.PROJETO_RAIZ || path.join(__dirname, '..');
+  const raiz = raizProjeto();
   const { resumo, lista } = relatorio(importar(zips, { raiz, gravar }), gravar);
   fs.mkdirSync(path.join(raiz, 'build/previas'), { recursive: true });
   fs.writeFileSync(path.join(raiz, 'build/previas/importar-zip.txt'), resumo + '\n\n' + lista + '\n');
@@ -59,4 +62,4 @@ if (require.main === module) {
   }
 }
 
-module.exports = { importar, relatorio };
+module.exports = { importar, relatorio, raizProjeto };

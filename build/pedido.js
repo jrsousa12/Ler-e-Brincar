@@ -97,4 +97,4 @@ function concluir(cfg, args, problemas, novas, destino, texto, grupo) {
   return 0;
 }
 
-module.exports = { partir, escolha, linhas, abrir, ultimoNumero, novoId, gravar, rodar, concluir };
+module.exports = { partir, escolha, linhas, abrir, ultimoNumero, novoId, gravar, rodar, concluir, pastaConteudo };

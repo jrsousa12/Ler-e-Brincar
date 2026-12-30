@@ -97,6 +97,9 @@ ok(lotes.length >= 5 && lotes.every(d => avulsas(d.svg) === 0 && !conferir(d.svg
 ok(aprender().every(q => lotes.some(d => d.svg.includes(">" + p[q.nome].def.desenho() + "</g>"))), 'cada peça no lugar repete o traço do desenho aprovado');
 ok(avulsas(k.svg(p.guizo(), k.f('circle', 'r="3"'), k.solto('M0 0 L1 1'))) === 1, 'conta só a forma pintável fora da biblioteca');
 const ap = execFileSync('node', [path.join(raiz, 'build/aprender.js'), '--conferir'], { encoding: 'utf8' });
+ok(JSON.stringify(ancora('<rect width="10" height="4"/>')) === '[5,2]' && JSON.stringify(ancora('')) === '[150,150]', 'encaixe: retângulo sem x/y e peça sem números');
+const desat = (() => { try { return execFileSync('node', [path.join(raiz, 'build/aprender.js'), '--conferir'], { env: { ...process.env, APRENDER_SAIDA: path.join(os.tmpdir(), 'nao-existe-aprendidas.js') }, encoding: 'utf8' }); } catch (e) { return 'SAIU ' + e.status + ' ' + e.stdout; } })();
+ok(/^SAIU 1 Biblioteca desatualizada/.test(desat), 'biblioteca que falta: desatualizada e sai com falha');
 ok(ap.includes('em dia'), 'biblioteca aprendida em dia com os lotes');
 const b = execFileSync('node', [path.join(raiz, 'build/biblioteca.js'), '--conferir'], { encoding: 'utf8' });
 ok(b.includes('em dia'), 'PECAS.md em dia e peças sem erro');

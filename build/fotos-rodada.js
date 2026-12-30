@@ -6,7 +6,7 @@
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
-const { TELAS, TELAS_EXTRAS } = require('./capturas-telas');
+const { TELAS, TELAS_EXTRAS } = require(process.env.CAPTURAS_LISTA || './capturas-telas');   // CAPTURAS_LISTA: lista de mentira (teste)
 const pg = require('./antes-depois-pagina');
 const raiz = path.join(__dirname, '..');
 const COM_ESTADOS = ['celular', 'celular-escuro', 'celular-creme'];   // também com dedo em cima, apertando e foco

@@ -63,6 +63,27 @@ fs.writeFileSync(respTxt, fs.readFileSync(respTxt, 'utf8').split('= historia-02'
 require('child_process').execFileSync('node', [path.join(__dirname, '../build/item.js'), 'historia-02', 'texto:=' + JSON.stringify(['Um. Dois.', 'Tres. Quatro.', 'Cinco. Seis.'])], { env: { ...process.env, CONTEUDO_RAIZ: c.pasta } });
 const r2 = rodar(['gravar']);
 ok(!fs.existsSync(path.join(ped, 'lote-01-conferencia.txt')), 'resposta corrigida apaga a folha de conferência · ' + r2);
+// Casos raros: resposta sem as histórias do lote e com uma de fora; lote apagado pedido de novo; painel sem lotes; erro
+fs.writeFileSync(path.join(ped, 'lote-02-resposta.txt'), '= historia-99\nUm. Dois.\n\nTrês. Quatro.\n\nCinco. Seis.\n');
+const r3 = rodar(['gravar']);
+const conf2 = fs.readFileSync(path.join(ped, 'lote-02-conferencia.txt'), 'utf8');
+ok(conf2.includes('historia-03: não veio na resposta') && conf2.includes('historia-99: não pertence a este lote'), 'resposta sem as do lote e com uma de fora · ' + r3.trim());
+fs.unlinkSync(path.join(ped, 'lote-03.txt'));
+ok(/lote-\d+\.txt: historia-05, historia-06/.test(rodar(['pedir', '--qtd', '2'])), 'lote apagado: pede de novo com o próximo número');
+fs.rmSync(ped, { recursive: true });
+ok(rodar([]).includes('Próximo passo: node build/reformular.js pedir'), 'painel sem lotes: diz o próximo passo');
+const { execFileSync: ex } = require('child_process');
+const so = path.join(c.pasta, 'so-uma');
+fs.mkdirSync(so);
+for (const f of fs.readdirSync(c.pasta).filter(f => f.endsWith('.js') && f !== 'sw.js')) fs.writeFileSync(path.join(so, f), f === 'historias.js' ? 'LB.historias = [\n' + JSON.stringify({ id: 'historia-01', titulo: 'T', nivel: 1, texto: bom, perguntas: [] }) + '\n];\n' : fs.readFileSync(path.join(c.pasta, f)));
+const pronta = ex('node', [path.join(__dirname, '../build/reformular.js')], { env: { ...process.env, CONTEUDO_RAIZ: so } }).toString();
+ok(pronta.includes('Todas prontas.'), 'painel com todas reformuladas · ' + pronta.trim());
+let erro = '';
+try { ex('node', [path.join(__dirname, '../build/reformular.js'), 'pedir'], { env: { ...process.env, CONTEUDO_RAIZ: path.join(c.pasta, 'nao-existe') } }); } catch (e) { erro = e.stdout.toString(); }
+ok(erro.startsWith('ERRO: '), 'erro no motor: mostra ERRO e sai com falha · ' + erro.trim());
+const semEnv = { ...process.env }; delete semEnv.REFORMULAR_PASTA; delete semEnv.SW_ARQ;
+const padrao = ex('node', ['-e', "const m = require(process.argv[1]); console.log(m.pasta() + '|' + m.arqSw())", path.join(__dirname, '../build/reformular.js')], { env: semEnv }).toString().trim();
+ok(padrao === path.join(__dirname, '..', 'build/pedidos/reformular') + '|' + path.join(__dirname, '..', 'sw.js'), 'sem pastas de teste: as do projeto · ' + padrao);
 c.apagar();
 
 console.log(falhas ? falhas + ' falha(s)' : 'OK: reformular histórias');
