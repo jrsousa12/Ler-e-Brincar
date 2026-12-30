@@ -6,7 +6,7 @@ LB.moldes.atividades = `
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="irPara(filtroMateria === 'matematica' ? 'matematica' : 'portugues')">← Voltar</button></teleport>
       <div class="grade-cartoes">
         <div class="card cartao-atividade" :class="g.materia" v-for="g in gruposAtividades" :key="g.chave" role="button" tabindex="0" @click="abrirGrupo(g)" @keydown.enter.prevent="abrirGrupo(g)" @keydown.space.prevent="abrirGrupo(g)">
-          <div class="cartao-emoji" aria-hidden="true"><img class="ui-icone" :src="g.materia === 'matematica' ? 'icones/ui/matematica.svg' : 'icones/ui/portugues.svg'" width="38" height="38" alt=""></div>
+          <div class="cartao-emoji" aria-hidden="true"><img class="ui-icone" :src="g.icone" width="38" height="38" alt=""></div>
           <div class="card-titulo">{{ g.titulo }}</div>
           <div class="prog-bloco cartao"><span class="prog" aria-hidden="true"><i :style="{ width: g.pct + '%' }"></i></span><span class="prog-pct">{{ g.pct }}%</span></div>
           <div class="selo-feito" v-if="g.feitos === g.itens.length">✓</div>

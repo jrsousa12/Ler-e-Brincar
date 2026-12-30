@@ -35,5 +35,22 @@ const tela = fs.readFileSync(path.join(raiz, 'js', 'telas', 'atividades.js'), 'u
 ok(/TAMANHO_RODADA = 10/.test(tela), 'rodada deve ter 10 perguntas');
 ok(/vistos\.has\(a\.enunciado\)/.test(tela), 'rodada deve evitar enunciados repetidos');
 
+// Ícone de cada habilidade (30/12): a criança acha o cartão pela figura. Cada habilidade tem o seu,
+// sem repetir dentro da matéria, e o arquivo existe; código sem ícone usa o da matéria.
+const LB = {};
+new Function('LB', fs.readFileSync(path.join(raiz, 'js', 'nomeshab.js'), 'utf8'))(LB);
+for (const [arq, materia] of [['lp.js', 'lingua-portuguesa'], ['mat.js', 'matematica']]) {
+  const icones = Object.keys(contar(arq)).map(h => [h, LB.iconeHabilidade(h, materia)]);
+  const padrao = LB.iconeHabilidade('SEM-CODIGO', materia);
+  for (const [h, ic] of icones) {
+    ok(ic !== padrao, arq + ': habilidade ' + h + ' sem ícone próprio');
+    ok(fs.existsSync(path.join(raiz, ic)), arq + ': ícone de ' + h + ' não existe: ' + ic);
+  }
+  ok(new Set(icones.map(x => x[1])).size === icones.length, arq + ': duas habilidades com o mesmo ícone');
+}
+ok(LB.iconeHabilidade('X', 'matematica') === 'icones/ui/matematica.svg' && LB.iconeHabilidade('X') === 'icones/ui/portugues.svg', 'sem ícone: o da matéria');
+ok(molde.includes(':src="g.icone"'), 'cartão deve usar o ícone da habilidade');
+ok(/LB\.iconeHabilidade\(item\.habilidadeBNCC/.test(fs.readFileSync(path.join(raiz, 'js', 'missao.js'), 'utf8')), 'passos de Português/Matemática da missão usam o ícone da habilidade');
+
 console.log(falhas ? `t_atividades: ${falhas} falha(s)` : 't_atividades: OK');
 process.exit(falhas ? 1 : 0);

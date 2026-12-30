@@ -461,9 +461,9 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/metadedesenho.js` | 71 | Desenho em camadas da brincadeira "Metade e terço": pizza (círculo em fatias) ou chocolate (barra em pedaços), em SVG. |
 | `js/metaderegras.js` | 93 | Regras da brincadeira "Metade e terço" (EF03MA09): partes iguais, metade, terça e quarta parte. Sem tela: testado em testes/t_metade.js. |
 | `js/metajogo.js` | 89 | Meta de cada jogo (barra de % e ✓ dos cartões). Dois tipos: |
-| `js/missao.js` | 153 | Missão do dia: 1 história + 3 de Português + 3 de Matemática + 1 desenho, em sequência. |
+| `js/missao.js` | 155 | Missão do dia: 1 história + 3 de Português + 3 de Matemática + 1 desenho, em sequência. |
 | `js/nivel.js` | 74 | Nível que se ajusta sozinho (Fase 13): um nível por habilidade da BNCC. |
-| `js/nomeshab.js` | 21 | Nome curto de cada habilidade da BNCC, para a criança e para o adulto (texto oficial em build/fichas/bncc.json). |
+| `js/nomeshab.js` | 42 | Nome curto de cada habilidade da BNCC, para a criança e para o adulto (texto oficial em build/fichas/bncc.json). |
 | `js/ondeparou.js` | 57 | Continuar de onde parou: guarda a história (e a pergunta) ou a atividade aberta e, ao reabrir o app, |
 | `js/ordemregras.js` | 29 | Regras da brincadeira "Ordem dos Fatos": sorteia as sequências e monta as perguntas. Sem tela (testado em testes/t_ordem.js). |
 | `js/ortografiaregras.js` | 42 | Regras da brincadeira "Escrever certo" (EF03LP01): figura + palavra com um buraco; escolher a grafia certa |
@@ -532,7 +532,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `js/moldes/atividades.js` | 38 | Molde (HTML do Vue): Telas "Atividades" (lista de Questões ou Contas, conforme filtroMateria) e "Atividade" (resolver). |
 | `js/moldes/backup.js` | 25 | Molde (HTML do Vue): Cópia de segurança e instalação (embaixo dos Ajustes, na Área do responsável). |
 | `js/moldes/cabecalho.js` | 10 | Molde (HTML do Vue): Cabeçalho do topo — "← Voltar" (levado para cá pelas telas) + título da tela (estrelas na Missão; Ajustes na barra de baixo). |
-| `js/moldes/colorir.js` | 50 | Molde (HTML do Vue): Telas "Colorir" (lista) e desenho para pintar. |
+| `js/moldes/colorir.js` | 48 | Molde (HTML do Vue): Telas "Colorir" (lista) e desenho para pintar. |
 | `js/moldes/confirmar.js` | 14 | Molde (HTML do Vue): caixa de confirmação própria (js/telas/confirmar.js). |
 | `js/moldes/cuidar.js` | 29 | Molde (HTML do Vue): Tela "Cuidar da capivara" (js/telas/cuidar.js). |
 | `js/moldes/ditado.js` | 36 | Molde (HTML do Vue): Brincadeira "Ditado" (ouvir a palavra e montar com letras). |
@@ -647,7 +647,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_apagar_item.js` | 27 | Teste guardado: build/apagar-item.js apaga itens inteiros pelo id, sem deixar vírgula sobrando no último. Numa cópia. |
 | `testes/t_app.js` | 225 ⚠ | Teste guardado: abre o app no navegador (Playwright) e confere as telas principais. |
 | `testes/t_arquivo_unico.js` | 45 | Teste guardado: motores de entrega — arquivo único (build/arquivo-unico.js) e ícones do app (build/icones.js). |
-| `testes/t_atividades.js` | 39 | Teste guardado: Questões e Contas por habilidade (js/telas/atividades.js), sem navegador. |
+| `testes/t_atividades.js` | 56 | Teste guardado: Questões e Contas por habilidade (js/telas/atividades.js), sem navegador. |
 | `testes/t_avisoerro.js` | 41 | Teste guardado: aviso de erro com "Recomeçar" (js/avisoerro.js), no navegador. |
 | `testes/t_backup.js` | 46 | Teste guardado: cópia de segurança do progresso (js/backup.js). |
 | `testes/t_banco.js` | 23 | Teste guardado: pedido de guarda permanente dos dados (js/banco.js, pedirGuarda). |

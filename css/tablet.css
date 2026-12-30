@@ -30,18 +30,22 @@
   /* Com revisão dos erros: ela vai embaixo dos botões, ao lado da sequência (cabe sem rolar) */
   .tela-inicio .card-caderno{grid-column:2;grid-row:3;margin:0}
   .tela-inicio .card-caderno ~ .grade-menu{grid-row:2}
-  .tela-inicio .grade-menu{align-content:stretch}
+  .tela-inicio .grade-menu{align-content:stretch;margin-bottom:0}
 
   /* História: figura mais baixa, para o texto aparecer logo */
   .historia-capa{font-size:4em;padding:16px}
 
   /* Colorir: cores e botões numa coluna à esquerda, desenho à direita cabendo na altura */
-  .tela-colorir{display:grid;grid-template-columns:240px 1fr;column-gap:24px;align-items:start}
+  .tela-colorir{display:grid;grid-template-columns:280px 1fr;column-gap:24px;align-items:start}
   .tela-colorir > *:not(.svg-colorir-janela){grid-column:1}
   .tela-colorir > .svg-colorir-janela{grid-column:2;grid-row:1 / span 6}
   .tela-colorir .btn-voltar{justify-self:start}
-  .tela-colorir .paleta{justify-content:flex-start}
-  .tela-colorir .linha-botoes{flex-direction:column}
+  /* na coluna da esquerda as cores ficam em grade (sem rolar), 6 por linha */
+  .tela-colorir .paleta{grid-auto-flow:row;grid-template-rows:none;grid-template-columns:repeat(6,40px);overflow:visible;gap:4px 6px;margin:6px 0 10px}
+  .tela-colorir .paleta .cor{width:36px;height:36px}
+  .tela-colorir .linha-ferramentas{flex-wrap:wrap}
+  .tela-colorir .linha-ferramentas .btn-passo{flex-basis:40%}
+  .tela-colorir .linha-ferramentas .btn-zoom{flex-basis:28%}
   .svg-colorir svg{max-height:calc(100vh - 240px);width:auto}
 }
 
@@ -72,8 +76,17 @@
   .tela-colorir > .svg-colorir-janela{grid-column:2;grid-row:1 / span 6}
   .tela-colorir .btn-voltar{justify-self:start}
   .tela-colorir .paleta{justify-content:flex-start}
-  .tela-colorir .linha-botoes{flex-direction:column}
+  .tela-colorir .linha-ferramentas{flex-wrap:wrap}
+  .tela-colorir .linha-ferramentas .btn-passo{flex-basis:40%}
+  .tela-colorir .linha-ferramentas .btn-zoom{flex-basis:28%}
   .svg-colorir svg{max-height:calc(100vh - 40px);width:auto}
+
+  /* 30/12: menos altura gasta em capivara e figuras, para os botões principais caberem sem cortar */
+  .mascote-saudacao{margin-bottom:6px}
+  .mascote-botao{width:84px;height:80px}
+  .tela-inicio .mini-trilha{margin:6px 0}
+  .passo-destaque .passo-emoji img{width:48px;height:48px}
+  .passo-destaque .passo-emoji{margin-bottom:0}
 }
 
 /* PC e notebook com tela bem larga */

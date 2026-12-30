@@ -38,7 +38,7 @@ LB.moldes.responsavel = `
         <div class="card-titulo"><span class="titulo-com-icone" ><img class="ui-icone" src="icones/ui/missao.svg" width="24" height="24" alt=""></span>Foco da missão</div>
         <p class="card-meta">Escolha uma habilidade para treinar mais: a missão do dia traz sempre uma atividade dela e sorteia mais vezes.</p>
         <select class="campo-select campo-foco" v-model="foco" aria-label="Habilidade em foco">
-          <option value="">Sem foco (o app escolhe pelas dificuldades)</option>
+          <option value="">Sem foco (o app escolhe)</option>
           <optgroup v-for="g in opcoesFoco" :key="g.nome" :label="g.nome">
             <option v-for="o in g.habs" :key="o.h" :value="o.h">{{ o.nome }}</option>
           </optgroup>

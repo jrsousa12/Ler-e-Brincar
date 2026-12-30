@@ -10,13 +10,13 @@
 .album-pagina{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px;margin-bottom:12px}
 .figurinha{
   position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;min-height:132px;
-  padding:18px 6px 8px;border-radius:12px;border:2px dashed var(--cor-borda);
+  padding:18px 6px 8px;border-radius:12px;border:2px dashed var(--cor-borda-forte);
   background:var(--cor-card);color:inherit;cursor:pointer;font:inherit
 }
-.figurinha-numero{position:absolute;top:4px;left:8px;font-size:.8em;font-weight:800;opacity:.6}
-.figurinha-desenho{display:flex;align-items:center;justify-content:center;min-height:46px;font-size:2em;line-height:1;opacity:.35;font-weight:800}
-.figurinha-nome{font-size:.82em;font-weight:700;text-align:center;line-height:1.2}
-.figurinha-nivel{font-size:.72em;opacity:.7}
+.figurinha-numero{position:absolute;top:4px;left:8px;font-size:.8em;font-weight:800;color:var(--cor-texto-suave)}
+.figurinha-desenho{display:flex;align-items:center;justify-content:center;min-height:46px;font-size:2em;line-height:1;opacity:.5;font-weight:800}
+.figurinha-nome{font-size:.88em;font-weight:700;text-align:center;line-height:1.2}
+.figurinha-nivel{font-size:.8em;font-weight:600;color:var(--cor-texto-suave)}   /* 30/12: maior e sem transparência, para ler */
 .figurinha.colada{border-style:solid;border-color:var(--cor-primaria);background:var(--cor-sucesso-bg);box-shadow:0 2px 0 var(--cor-borda)}
 .figurinha.colada .figurinha-desenho{opacity:1}
 

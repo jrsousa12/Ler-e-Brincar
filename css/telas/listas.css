@@ -9,7 +9,9 @@
 .grade-cartoes .card-titulo{font-size:1em;margin-bottom:2px}
 
 /* Cartão de atividade: emoji grande + título + "3 de 14" + ✓ */
-.cartao-atividade{justify-content:center;min-height:150px}
+.cartao-atividade{justify-content:flex-start;min-height:150px}
+/* Título sempre com altura de 2 linhas: barras e ícones dos vizinhos ficam alinhados (30/12) */
+.cartao-atividade .card-titulo{min-height:2.5em;display:flex;align-items:center;justify-content:center;line-height:1.25}
 .cartao-emoji{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:2em;margin-bottom:8px}
 .cartao-atividade.lingua-portuguesa .cartao-emoji{background:var(--cor-ler-suave)}
 .cartao-atividade.matematica .cartao-emoji{background:var(--cor-brincar-suave)}

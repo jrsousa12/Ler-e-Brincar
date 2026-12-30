@@ -99,7 +99,9 @@ LB.usarMissao = function (ctx) {
     if (!m) return [];
     return m.passos.map((p, i) => {
       const [emoji, rotulo, icone] = (p.revisao && REVISAO[p.tipo]) || ROTULOS[p.tipo];
-      return { ...p, item: buscar(p), feito: m.feitos[i], emoji, rotulo, icone };
+      const item = buscar(p);
+      const proprio = !p.revisao && item && item.habilidadeBNCC ? LB.iconeHabilidade(item.habilidadeBNCC, item.materia) : icone;   // Português/Matemática: o ícone da habilidade
+      return { ...p, item, feito: m.feitos[i], emoji, rotulo, icone: proprio };
     });
   });
   const passosFeitos = computed(() => passosMissao.value.filter(p => p.feito).length);

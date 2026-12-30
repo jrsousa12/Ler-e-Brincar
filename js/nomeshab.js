@@ -19,3 +19,24 @@
   };
   LB.nomeHabilidade = (h, padrao) => NOMES[h] || padrao || h;
 })();
+
+// Ícone de cada habilidade (cartões de Questões/Contas e passos da missão), para a criança achar pela figura.
+// LB.iconeHabilidade('EF03LP05') → 'icones/figuras/palmas.svg'; sem ícone: o da matéria.
+(function () {
+  'use strict';
+  const U = n => 'icones/ui/' + n + '.svg', F = n => 'icones/figuras/' + n + '.svg';
+  const ICONES = {
+    EF01LP08: U('som'), EF01LP10: U('letrafalta'), EF02LP02: U('silabas'), EF02LP03: U('lupa'),
+    EF02LP04: U('ditado'), EF02LP05: F('onda'), EF02LP08: F('tesoura'), EF02LP09: U('pontuacao'),
+    EF02LP10: F('balanca'), EF02LP26: U('historias'), EF03LP01: U('ortografia'), EF03LP03: U('caderno'),
+    EF03LP04: F('cartola'), EF03LP05: F('palmas'), EF03LP06: F('megafone'), EF03LP08: F('corredor'),
+    EF03LP09: U('brilho'), EF12LP07: U('rimas'), EF15LP03: F('detetive'), EF35LP03: U('dica'),
+    EF35LP04: U('coruja'), EF35LP07: U('frase'), EF35LP13: U('questoes'),
+    EF02MA01: F('balanca'), EF02MA04: U('dourado'), EF02MA05: U('contas'), EF02MA06: F('cesta'),
+    EF02MA07: F('multiplicacao'), EF02MA08: U('par'), EF02MA09: U('escada'), EF02MA14: U('formas'),
+    EF02MA17: F('leite'), EF02MA18: U('calendario'), EF02MA20: F('moeda'), EF03MA01: F('cem'),
+    EF03MA03: U('coruja'), EF03MA06: U('questoes'), EF03MA07: F('dado'), EF03MA08: F('divisao'),
+    EF03MA09: U('metade'), EF03MA24: U('mercado')
+  };
+  LB.iconeHabilidade = (h, materia) => ICONES[h] || U(materia === 'matematica' ? 'matematica' : 'portugues');
+})();

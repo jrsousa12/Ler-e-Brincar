@@ -194,14 +194,14 @@ const pasta = process.env.CAPTURAS || '';   // se definido, salva capturas de te
   await p.evaluate(() => LB.app.abrirColorir(LB.CONTEUDO.colorir[0]));
   await p.waitForTimeout(200);
   ok(await p.evaluate(() => document.querySelector('.svg-colorir svg').getBoundingClientRect().bottom < innerHeight - 60), 'tablet deitado: desenho de colorir cabe na tela');
-  // Colorir: zoom (+ e −) muda a largura do desenho e o botão Salvar PNG existe
+  // Colorir: zoom (+ e −) muda a largura do desenho e o botão Guardar existe
   // Uma festa pendente (nível ou prêmio das etapas anteriores) abre sozinha depois de ~1 s e cobre a tela: espera e fecha
   await p.waitForTimeout(1200);
   for (let i = 0; i < 5 && await p.locator('.caixa-fundo').count(); i++) {
     await p.evaluate(() => document.querySelector('.caixa-fundo').click());
     await p.waitForTimeout(500);
   }
-  ok(await p.locator('button[aria-label="Salvar desenho em PNG"]').isVisible(), 'Colorir: botão Salvar PNG aparece');
+  ok(await p.locator('button[aria-label="Guardar o desenho"]').isVisible(), 'Colorir: botão Guardar aparece');
   await p.click('button[aria-label="Aumentar zoom"]');
   ok(await p.evaluate(() => document.querySelector('.svg-colorir').style.width === '150%'), 'Colorir: zoom + deixa o desenho em 150%');
   await p.click('button[aria-label="Diminuir zoom"]');

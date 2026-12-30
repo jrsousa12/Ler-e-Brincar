@@ -1,5 +1,12 @@
 /* Tela Colorir: paleta de cores e moldura do desenho. Tocar dentro da forma também pinta. */
-.paleta{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:var(--space) 0}
+.tela-colorir h2{margin-bottom:2px}
+.tela-colorir .texto-suave{margin:0 0 8px}
+/* Cores embaixo do desenho, numa faixa de 2 linhas que rola para o lado (30/12: o desenho aparece sem rolar a tela) */
+.paleta{
+  display:grid;grid-auto-flow:column;grid-template-rows:repeat(2,44px);grid-auto-columns:44px;gap:6px 4px;   /* meia cor aparece na beira: dá para ver que rola */
+  overflow-x:auto;padding:6px 4px;margin:10px 0 8px;scrollbar-width:thin;-webkit-overflow-scrolling:touch;
+}
+.paleta .cor{width:40px;height:40px;margin:2px}
 .cor{
   width:40px;height:40px;border-radius:50%;border:3px solid transparent;
   cursor:pointer;padding:0;min-height:auto;box-shadow:0 2px 6px rgba(0,0,0,.15);
@@ -14,14 +21,18 @@
 .svg-colorir svg *{cursor:crosshair;pointer-events:visible}
 .svg-colorir svg .solto{pointer-events:none} /* enfeites (sorriso, bigode): o toque passa para a forma de baixo */
 /* Voltar e Avançar um passo da pintura (comparar as cores) */
-.linha-passos{display:flex;gap:8px;margin:0 0 var(--space)}
-.linha-passos .btn-passo{flex:1}
-.btn-passo:disabled{opacity:.4;cursor:default}
+/* Voltar/Avançar um passo e o zoom numa linha só; apagado = ainda não dá para usar, mas não parece quebrado */
+.linha-ferramentas{display:flex;gap:6px;margin:0 0 10px}
+.linha-ferramentas .btn-secundario{flex:1 1 0;min-width:0;padding:6px 4px;font-size:.88rem;min-height:44px;white-space:nowrap}
+.linha-ferramentas .btn-passo{flex-grow:2}
+.linha-ferramentas .btn-secundario:disabled{opacity:.55;cursor:default}
+.linha-fim{flex-wrap:wrap}
+.linha-fim .btn-secundario{flex:1 1 0;min-width:0;padding-left:8px;padding-right:8px}
+.linha-fim .btn-primario{flex:1 1 100%}
+/* Celular em pé: o desenho cabe na tela junto com as cores */
+.svg-colorir svg{max-height:44vh;width:auto}
 .paleta .cor:not(.selecionada)[style*="rgb(255, 255, 255)"]{border-color:var(--cor-borda)}
 
-.linha-zoom{display:flex;gap:6px;margin:0 0 10px;flex-wrap:wrap}
-.btn-zoom{flex:1;min-width:68px;padding:6px 8px;font-size:.88rem;min-height:38px}
-.btn-zoom:disabled{opacity:.45;cursor:default}
 .svg-colorir-janela{overflow:hidden;border-radius:22px}
 .svg-colorir-janela.ampliado{overflow:auto;max-height:70vh;-webkit-overflow-scrolling:touch;border:2px dashed var(--cor-primaria)}
 .svg-colorir{box-sizing:border-box;transition:width .18s ease}

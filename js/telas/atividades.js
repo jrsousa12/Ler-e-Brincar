@@ -20,7 +20,7 @@ LB.usarAtividades = function (ctx) {
     const grupos = new Map();
     for (const a of atividadesFiltradas.value) {
       const chave = a.materia + '|' + a.habilidadeBNCC;
-      if (!grupos.has(chave)) grupos.set(chave, { chave, titulo: LB.nomeHabilidade(a.habilidadeBNCC, a.titulo), materia: a.materia, itens: [] });
+      if (!grupos.has(chave)) grupos.set(chave, { chave, titulo: LB.nomeHabilidade(a.habilidadeBNCC, a.titulo), icone: LB.iconeHabilidade(a.habilidadeBNCC, a.materia), materia: a.materia, itens: [] });
       grupos.get(chave).itens.push(a);
     }
     return [...grupos.values()].map(g => {

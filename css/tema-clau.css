@@ -36,12 +36,13 @@ html.tema-clau:not(.escuro) .cabecalho-app h1{text-shadow:none}
 html.tema-clau:not(.escuro) .card{border:0;border-left:8px solid var(--cor-primaria);box-shadow:var(--sombra-1)}
 html.tema-clau:not(.escuro) .card:active,html.tema-clau:not(.escuro) .card.sem-clique:active{box-shadow:var(--sombra-1)}
 html.tema-clau:not(.escuro) .card-missao{background:#fff;border-left-color:var(--cor-selos)}
-/* Etapa 1 do layout Clau (09/12): blocos compactos e chapados, emoji pequeno ao lado do texto, sem círculo branco e sem degradê */
-html.tema-clau:not(.escuro) .grade-brincadeiras{grid-template-columns:repeat(2,1fr);gap:10px}
-html.tema-clau:not(.escuro) .bloco-menu,html.tema-clau:not(.escuro) .bloco-brincadeira{
+/* Etapa 1 do layout Clau (09/12): blocos compactos e chapados, emoji pequeno ao lado do texto, sem círculo branco e sem degradê.
+   O jeito de montar vale também no escuro (30/12: a criança vê as mesmas telas nos dois modos); só as cores mudam. */
+html.tema-clau .grade-brincadeiras{grid-template-columns:repeat(2,1fr);gap:10px}
+html.tema-clau .bloco-menu,html.tema-clau .bloco-brincadeira{
   display:block;padding:20px 10px;border-radius:14px;font-size:1.05em;line-height:1.25;text-align:center;
 }
-html.tema-clau:not(.escuro) .bloco-menu span,html.tema-clau:not(.escuro) .bloco-emoji{
+html.tema-clau .bloco-menu span,html.tema-clau .bloco-emoji{
   display:inline;width:auto;height:auto;border-radius:0;background:none;box-shadow:none;font-size:1.25em;margin-right:6px;
 }
 html.tema-clau:not(.escuro) .bloco-menu.ler,html.tema-clau:not(.escuro) .bloco-brincadeira.ler{background:var(--cor-ler);box-shadow:0 4px 0 var(--cor-ler-3d)}

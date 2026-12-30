@@ -6,11 +6,14 @@
 .selo{
   background:var(--cor-card);border:2px dashed var(--cor-borda-forte);
   border-radius:var(--radius);padding:18px 14px;text-align:center;
-  opacity:.45;filter:grayscale(1);transition:all .3s ease;
+  transition:all .3s ease;
 }
+/* Ainda não ganho (30/12): só o desenho fica cinza e clarinho; o nome continua fácil de ler */
+.selo:not(.desbloqueado) .emoji{filter:grayscale(1);opacity:.6}
+.selo:not(.desbloqueado) .nome{color:var(--cor-texto-suave)}
 .selo.desbloqueado .emoji{background:var(--cor-selos-suave);box-shadow:inset 0 0 0 2px var(--cor-selos)}
 .selo.desbloqueado{
-  opacity:1;filter:none;background:var(--cor-sucesso-bg);
+  background:var(--cor-sucesso-bg);
   border:2px solid var(--cor-sucesso);
   box-shadow:0 12px 26px -18px var(--cor-sucesso);
   transform:translateY(-2px);

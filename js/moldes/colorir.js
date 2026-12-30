@@ -18,7 +18,10 @@ LB.moldes.colorir = `
       <teleport to="#slot-voltar"><button class="btn-voltar" @click="voltar('colorir')">← Voltar</button></teleport>
       <h2>{{ colorirAtual.titulo }}</h2>
       <p class="texto-suave">Toque nas formas para pintar</p>
-      <div class="paleta">
+      <div class="svg-colorir-janela" :class="{ ampliado: zoomColorir > 1 }">
+        <div class="svg-colorir" ref="svgRef" :style="{ width: (zoomColorir * 100) + '%' }" @click="pintarForma"></div>
+      </div>
+      <div class="paleta" aria-label="Cores">
         <button
           v-for="cor in paletaCores"
           :key="cor"
@@ -29,21 +32,16 @@ LB.moldes.colorir = `
           :title="cor"
         ></button>
       </div>
-      <div class="linha-passos">
-        <button class="btn-secundario btn-passo" @click="desfazer" :disabled="posicao === 0" aria-label="Voltar um passo">↶ Voltar passo</button>
-        <button class="btn-secundario btn-passo" @click="refazer" :disabled="posicao >= totalPassos - 1" aria-label="Avançar um passo">Avançar passo ↷</button>
-      </div>
-      <div class="linha-zoom">
+      <div class="linha-ferramentas">
+        <button class="btn-secundario btn-passo" @click="desfazer" :disabled="posicao === 0" aria-label="Voltar um passo">↶ Voltar</button>
+        <button class="btn-secundario btn-passo" @click="refazer" :disabled="posicao >= totalPassos - 1" aria-label="Avançar um passo">Avançar ↷</button>
         <button class="btn-secundario btn-zoom" @click="mudarZoom(-0.5)" :disabled="zoomColorir <= 1" aria-label="Diminuir zoom">−</button>
-        <button class="btn-secundario btn-zoom" @click="zoomColorir = 1" :disabled="zoomColorir === 1">{{ Math.round(zoomColorir * 100) }}%</button>
+        <button class="btn-secundario btn-zoom" @click="zoomColorir = 1" :disabled="zoomColorir === 1" aria-label="Tamanho normal">{{ Math.round(zoomColorir * 100) }}%</button>
         <button class="btn-secundario btn-zoom" @click="mudarZoom(0.5)" :disabled="zoomColorir >= 2.5" aria-label="Aumentar zoom">+</button>
-        <button class="btn-secundario btn-zoom" @click="salvarPngColorir" aria-label="Salvar desenho em PNG"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/disquete.svg" width="20" height="20" alt="">Salvar PNG</span></button>
       </div>
-      <div class="svg-colorir-janela" :class="{ ampliado: zoomColorir > 1 }">
-        <div class="svg-colorir" ref="svgRef" :style="{ width: (zoomColorir * 100) + '%' }" @click="pintarForma"></div>
-      </div>
-      <div class="linha-botoes mt">
+      <div class="linha-botoes linha-fim">
         <button class="btn-secundario" @click="resetarDesenho"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/recomecar.svg" width="20" height="20" alt="">Recomeçar</span></button>
+        <button class="btn-secundario" @click="salvarPngColorir" aria-label="Guardar o desenho"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/disquete.svg" width="20" height="20" alt="">Guardar</span></button>
         <button class="btn-primario" @click="concluirColorir">✓ Pronto!</button>
       </div>
     </div>
