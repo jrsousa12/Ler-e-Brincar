@@ -18,7 +18,7 @@ LB.moldes.backup = `
         <div class="card-titulo"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/celular.svg" width="22" height="22" alt="">No tablet</span></div>
         <div class="linha-botoes">
           <button class="btn-secundario" v-if="podeInstalar" @click="instalar"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/celular.svg" width="20" height="20" alt="">Instalar o app</span></button>
-          <button class="btn-secundario" v-if="telaCheiaDisponivel" @click="alternarTelaCheia">{{ emTelaCheia ? '↙️ Sair da tela cheia' : 'Tela cheia' }}</button>
+          <button class="btn-secundario" v-if="telaCheiaDisponivel" @click="alternarTelaCheia"><span class="titulo-com-icone"><img class="ui-icone" src="icones/ui/tela-cheia.svg" width="20" height="20" alt="">{{ emTelaCheia ? 'Sair da tela cheia' : 'Tela cheia' }}</span></button>
         </div>
       </div>
     </div>

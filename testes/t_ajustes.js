@@ -91,6 +91,8 @@ const { novaPagina, abrirApp } = require('./_navegador');
   await ev(() => LB.app.alternarTelaCheia());
   await ev(() => { document.requestFullscreen = undefined; document.documentElement.requestFullscreen = () => { throw new Error('não'); }; LB.app.alternarTelaCheia(); });
   ok(await ev(() => typeof LB.app.emTelaCheia === 'boolean'), 'tela cheia liga e desliga sem quebrar');
+  ok(await ev(() => { const bt = [...document.querySelectorAll('.btn-secundario')].find(x => /tela cheia/i.test(x.textContent));
+    return !LB.app.telaCheiaDisponivel || !!(bt && bt.querySelector('img[src="icones/ui/tela-cheia.svg"]')); }), 'botão Tela cheia mostra o ícone');
 
   // 8) Modo de cor automático acompanha o aparelho
   await p.emulateMedia({ colorScheme: 'dark' });
