@@ -64,7 +64,8 @@ const motor = path.join(raiz, 'build', 'svg-ui.js');
   // e o mapa de js/icones.js aponta para o .svg
   const mapa = fs.readFileSync(path.join(raiz, 'js', 'icones.js'), 'utf8');
   const figs = fs.readdirSync(path.join(raiz, 'build', 'pedidos', 'svg-figuras')).filter(f => f.endsWith('.svg') && f[0] !== '_');
-  ok(figs.length >= 20, 'figuras convertidas guardadas: ' + figs.length);
+  ok(figs.length === 152, 'as 152 figuras convertidas: ' + figs.length);
+  ok(!fs.readdirSync(path.join(raiz, 'icones', 'figuras')).some(f => f.endsWith('.webp')), 'nenhum webp em icones/figuras');
   for (const f of figs) {
     const arq = path.join(raiz, 'icones', 'figuras', f);
     const s = fs.existsSync(arq) ? fs.readFileSync(arq, 'utf8') : '';
