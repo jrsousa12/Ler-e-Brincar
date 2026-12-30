@@ -13,7 +13,7 @@ const TESTE = path.basename(process.argv[1] || 'desconhecido', '.js');
 let n = 0;
 
 // Motores que mandam uma função para rodar na página (page.evaluate(fn)): o Chromium vê um script sem nome.
-// Acha o texto da função num arquivo de build/ e credita lá (só funções com 40+ letras, para não confundir).
+// Acha o texto da função num arquivo de build/ e credita lá (função curta, de menos de 40 letras, só se o texto for único).
 let motores = null;
 function textosMotores() {
   if (!motores) {
@@ -28,7 +28,9 @@ function semNome(e, arqs) {
   for (const fn of (e.functions || []).slice(1)) {   // a 1ª é o script inteiro, não uma função
     const [r] = fn.ranges;
     const texto = e.source.slice(r.startOffset, r.endOffset);
-    if (texto.length < 40) continue;
+    if (texto.length < 12) continue;
+    // curta (menos de 40 letras): só credita se o texto aparece uma vez só em todos os motores
+    if (texto.length < 40 && textosMotores().reduce((n, [, t]) => n + t.split(texto).length - 1, 0) !== 1) continue;
     for (const [rel, t] of textosMotores()) {
       const i = t.indexOf(texto);
       if (i < 0) continue;

@@ -44,6 +44,15 @@ ok(JSON.stringify(j) === '{"js/x.js":[[0,30]]}', 'recarregar: junta as duas medi
   ok(r && r[0][0] === m.index, 'função no início do script: credita no arquivo · ' + JSON.stringify(r));
 }
 
+// 1b2c. Função curta (menos de 40 letras): credita só se o texto é único entre os motores
+{
+  const curta = texto => juntar([{ url: '', source: texto, functions: [{ functionName: '', ranges: [{ startOffset: 0, endOffset: texto.length, count: 1 }] },
+    { functionName: '', ranges: [{ startOffset: 0, endOffset: texto.length, count: 1 }] }] }]);
+  ok(curta("() => LB.app.irPara('missao')")['build/capturas-telas.js'], 'função curta e única: credita no arquivo');
+  ok(!Object.keys(curta('process.exitCode')).length, 'texto curto repetido em vários motores: não credita');
+  ok(!Object.keys(curta('() => 1')).length, 'texto curtíssimo: não credita');
+}
+
 // 1b3. Servidor local dos testes (servir) conta como o arquivo; script grande sem endereço (do Playwright) é ignorado
 {
   const loc = juntar([{ url: 'http://127.0.0.1:4321/js/y.js?v=1', source: 'x'.repeat(30), functions: fn(10, 20) },

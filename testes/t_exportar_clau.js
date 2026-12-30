@@ -52,6 +52,31 @@ const g = cli('--gravar', '--clau', path.join(tmp, 'clau'));
 ok(g.status === 0 && /Gravado em/.test(g.stdout) && /Validador de lá: (\d+× muitas questões|sem erros)/.test(g.stdout) && /^OK: /m.test(g.stdout), 'CLI grava e confere com o validador de lá: ' + g.stdout + g.stderr);
 ok(fs.existsSync(path.join(tmp, 'exportar-clau.txt')) && fs.readdirSync(path.join(tmp, 'exportar-clau')).length >= 2, 'relatório e pastas por matéria');
 ok(cli('--clau', path.join(tmp, 'nada')).status === 1, 'pasta da Clau errada dá erro');
+ok(cli('--clau').status === 1, '--clau sem pasta dá erro');
+const clauDe = (nome, corpo) => { const d = path.join(tmp, nome, 'ferramentas/lib'); fs.mkdirSync(d, { recursive: true });
+  fs.writeFileSync(path.join(d, 'package.json'), '{"type":"module"}'); fs.writeFileSync(path.join(d, 'regras.js'), 'export const validarAssunto = ' + corpo); return path.join(tmp, nome); };
+const v2 = cli('--clau', clauDe('clau2', "a => [a.id + ': tipo A', a.id + ': tipo A', a.id + '-q01: tipo B'];")).stdout;
+ok(/Validador de lá: \d+× tipo A \| \d+× tipo B/.test(v2), 'validador de lá: tipos contados, o mais comum primeiro · ' + v2.split('\n')[0]);
+ok(/Validador de lá: sem erros/.test(cli('--clau', clauDe('clau3', 'a => [];')).stdout), 'validador de lá sem mensagens: sem erros');
+ok(E.pastaPrevias() === (process.env.PREVIAS_PASTA || path.join(__dirname, '..', 'build/previas')), 'sem PREVIAS_PASTA, as prévias vão para build/previas');
+
+// Questões fora do formato de lá: cada regra acusa; assunto pequeno, sem nome de habilidade e matéria desconhecida
+const ruim = E.converterQuestao({ id: 'x-1', habilidadeBNCC: 'EF00XX00', nivel: 9, tipo: 'outro', enunciado: 'E?', opcoes: ['a'], correta: 5, explicacao: ' ' }, 'lb-x', 1, () => 5);
+ok(ruim.tipo === 'outro', 'tipo sem par lá fica como está');
+const er = E.conferirQuestao(ruim);
+for (const m of ['tipo outro sem par lá', 'nível fora de 1 a 3', 'sem explicação', 'precisa de 3 ou 4 alternativas', 'certa fora das opções']) ok(er.includes(m), 'conferir acusa: ' + m);
+const peq = E.montarAssuntos({ lp: [{ id: 'x-1', habilidadeBNCC: 'EF00XX00', materia: 'artes', nivel: 9, tipo: 'outro', enunciado: 'E?', opcoes: ['a', 'b'], correta: 0, explicacao: '' }], mat: [], respostas: LB.respostas });
+ok(peq.length === 1 && peq[0].id === 'lb-ef00xx00' && peq[0].titulo === 'EF00XX00' && peq[0].materia === 'artes', 'assunto de uma parte, sem nome da habilidade e matéria desconhecida');
+const rp = E.relatorio(peq);
+ok(rp.erros.length >= 3 && rp.texto.includes('## Erros de formato') && rp.texto.includes('menos de 10 questões: lb-ef00xx00'), 'relatório lista os erros e os assuntos pequenos');
+
+// Linha de comando com conteúdo fora do formato: FALHOU e sai com erro
+const falsa = path.join(tmp, 'conteudo');
+fs.mkdirSync(falsa);
+for (const f of ['historias', 'colorir', 'silabas', 'mat']) fs.writeFileSync(path.join(falsa, f + '.js'), 'LB.' + f + ' = [];');
+fs.writeFileSync(path.join(falsa, 'lp.js'), 'LB.lp = ' + JSON.stringify([{ id: 'lp-001', habilidadeBNCC: 'EF35LP04', materia: 'lingua-portuguesa', nivel: 9, tipo: 'multipla', enunciado: 'E?', opcoes: ['a', 'b', 'c'], correta: 0, explicacao: 'a' }]) + ';');
+const ff = spawnSync('node', [path.join(__dirname, '..', 'build/exportar-clau.js')], { env: { ...process.env, PREVIAS_PASTA: tmp, CONTEUDO_RAIZ: falsa }, encoding: 'utf8' });
+ok(ff.status === 1 && /^FALHOU: 1 assuntos, 1 questões, 1 erro/m.test(ff.stdout), 'conteúdo fora do formato: FALHOU · ' + ff.stdout.trim());
 fs.rmSync(tmp, { recursive: true, force: true });
 
 if (falhas) { console.log('t_exportar_clau: ' + falhas + ' falha(s)'); process.exit(1); }

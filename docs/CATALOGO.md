@@ -591,7 +591,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `build/carregar.js` | 17 | Carrega o conteúdo (conteudo/*.js) e a regra de resposta certa, para os motores de build/. |
 | `build/catalogo.js` | 85 | Catálogo (motor 5): gera docs/CATALOGO.md com o que já existe (conteúdo e código), para achar sem abrir arquivos. |
 | `build/cobertura-cli.js` | 115 | Telas do motor de cobertura (resumo, trava, base e relatório). Dados e contas: build/cobertura.js |
-| `build/cobertura-gancho.js` | 117 | Gancho da cobertura (carregado por NODE_OPTIONS=-r só durante `node build/tudo.js` completo). |
+| `build/cobertura-gancho.js` | 119 | Gancho da cobertura (carregado por NODE_OPTIONS=-r só durante `node build/tudo.js` completo). |
 | `build/cobertura-v8.js` | 34 | Peça comum da cobertura: transforma os intervalos do V8 em trechos de texto que rodaram. |
 | `build/cobertura.js` | 103 | (sem comentário no topo) |
 | `build/colorir-regras.js` | 35 | Regras do estilo dos desenhos de colorir (usadas por build/colorir.js). Só lê o texto do SVG; não abre navegador. |
@@ -599,7 +599,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `build/conferir.js` | 111 | Conferidor de qualidade (motor 3). Uso: node build/conferir.js [--tipo codigo] [--todos] [--estrito] |
 | `build/desenho.js` | 57 | Kit base dos desenhos de colorir (viewBox 300x300): traços e formas simples. As peças prontas (orelha, tronco, torre...) |
 | `build/escrever.js` | 10 | Escreve um item no estilo de conteudo/*.js: {chave:'texto',...} numa linha só (usado por gerar-mat e item) |
-| `build/exportar-clau.js` | 119 | Motor 13 (09/12): exporta as questões de Português e Matemática para o formato do app irmão |
+| `build/exportar-clau.js` | 122 | Motor 13 (09/12): exporta as questões de Português e Matemática para o formato do app irmão |
 | `build/figuras-lp-regras.js` | 3 | Regras do motor de figuras da LP: as mesmas do app, em js/escritacerta.js (fonte única). |
 | `build/figuras-lp.js` | 55 | Motor de figuras da LP: põe `figura` (emoji) nas perguntas de "qual a escrita certa", |
 | `build/figuras-mat.js` | 66 | Motor de figuras da Matemática: põe apoioVisual (figuras) em contas que ainda não têm. |
@@ -641,6 +641,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/_gerador.js` | 25 | Ajudante comum dos testes de geradores: cópia do conteúdo, rodar o motor nela e o validador. |
 | `testes/_navegador.js` | 50 | Ajudante comum dos testes que abrem o app no navegador (Playwright, Chromium já instalado). |
 | `testes/t_ajustar.js` | 108 | Teste guardado: motor de ajuste de Português (build/ajustar-lp.js, regras em build/ajustar-regras.js, |
+| `testes/t_ajustar_enunciado.js` | 63 | Teste guardado: casos raros do motor dos enunciados longos (build/ajustar-enunciado.js), que o t_ajustar não passa: |
 | `testes/t_ajustar_mat.js` | 62 | Teste guardado: ajuste de Matemática (build/ajustar-mat.js e build/ajustar-mat-regras.js). |
 | `testes/t_ajustes.js` | 112 | Teste guardado: área do responsável por dentro — portão dos adultos, Ajustes (voz, velocidade, zerar), |
 | `testes/t_album.js` | 81 | Teste guardado: Álbum de figurinhas (Fase 14, etapa 11). Regras em js/album.js, tela js/telas/album.js. |
@@ -662,7 +663,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_casos_raros_telas.js` | 141 | Teste guardado: casos raros das telas (no navegador). Uso: node testes/t_casos_raros_telas.js |
 | `testes/t_catalogo.js` | 37 | Teste guardado: catálogo (build/catalogo.js). Uso: node testes/t_catalogo.js |
 | `testes/t_celebracoes.js` | 89 | Teste guardado: celebrações (Fase 7, etapa 5) — janela do selo novo e fim da missão animado. |
-| `testes/t_cobertura.js` | 161 | Motor de cobertura (build/cobertura.js): contas dos trechos, linhas de código e a trava "código novo sem teste", numa cópia. |
+| `testes/t_cobertura.js` | 170 | Motor de cobertura (build/cobertura.js): contas dos trechos, linhas de código e a trava "código novo sem teste", numa cópia. |
 | `testes/t_colorir.js` | 103 | Teste guardado: motor de desenhos de colorir (build/colorir.js + colorir-regras.js + kit desenho.js). |
 | `testes/t_conferir.js` | 68 | Teste guardado: conferidor de qualidade (build/conferir.js). Uso: node testes/t_conferir.js |
 | `testes/t_conteudo.js` | 79 | Teste guardado: regra de resposta certa + validador. Uso: node testes/t_conteudo.js |
@@ -673,7 +674,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_elogios.js` | 25 | Teste guardado: elogios variados do acerto (js/elogios.js). Uso: node testes/t_elogios.js |
 | `testes/t_estilos.js` | 62 | Teste guardado: organização do CSS (Etapa A, 27/11). Uso: node testes/t_estilos.js |
 | `testes/t_evolucao.js` | 47 | Teste guardado: contas da Evolução no tempo (js/evolucao.js). |
-| `testes/t_exportar_clau.js` | 58 | Teste guardado: exportador para o app "Estude com a Clau" (build/exportar-clau.js, Motor 13). |
+| `testes/t_exportar_clau.js` | 83 | Teste guardado: exportador para o app "Estude com a Clau" (build/exportar-clau.js, Motor 13). |
 | `testes/t_figuras.js` | 84 | Teste guardado: figuras em camadas, defs centralizados, impressão e cobertura 100% do conteúdo. |
 | `testes/t_figuras_lp.js` | 63 | Teste guardado: figuras nas perguntas de escrita certa da LP (build/figuras-lp.js + regras + tela). |
 | `testes/t_figuras_mat.js` | 37 | Teste guardado: motor de figuras da Matemática (build/figuras-mat.js). Uso: node testes/t_figuras_mat.js |
@@ -719,6 +720,7 @@ colorir-01 🐱 O gato Tobias · colorir-02 ⭐ A estrela de Lia · colorir-03 �
 | `testes/t_sorteio.js` | 53 | Teste guardado: sorteio das opções (js/sorteio.js). Uso: node testes/t_sorteio.js |
 | `testes/t_svg_ui.js` | 104 | Teste guardado: motor dos ícones de UI em SVG (build/svg-ui.js), tudo em pasta temporária, |
 | `testes/t_telas_certas.js` | 66 | Teste guardado: fotos certas das telas (build/telas-certas.js), com 3 telas e só o celular |
+| `testes/t_telas_lista.js` | 28 | Teste guardado: a lista única das telas fotografadas (build/capturas-telas.js) abre sem erro no navegador, |
 | `testes/t_tema_padrao.js` | 34 | Teste guardado: a cor Clau vira a padrão para todos (temaV 3, 12/12). |
 | `testes/t_trem.js` | 106 | Teste guardado: brincadeira "Trem dos números" (js/tremregras.js = contas; js/telas/trem.js = tela). |
 | `testes/t_tudo.js` | 142 | Teste do motor 6 (build/tudo.js): mapa de etapas, ficha coerente e etapas internas. |

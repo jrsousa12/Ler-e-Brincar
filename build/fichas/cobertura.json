@@ -9,7 +9,7 @@
   "build/ajustar-enunciado.js": {
    "linhas": 85,
    "sem": 0,
-   "caminhos": 21
+   "caminhos": 2
   },
   "build/ajustar-historia.js": {
    "linhas": 68,
@@ -64,7 +64,7 @@
   "build/antes-depois.js": {
    "linhas": 75,
    "sem": 0,
-   "caminhos": 4
+   "caminhos": 5
   },
   "build/apagar-item.js": {
    "linhas": 12,
@@ -99,12 +99,12 @@
   "build/capturas-telas.js": {
    "linhas": 55,
    "sem": 0,
-   "caminhos": 24
+   "caminhos": 4
   },
   "build/capturas.js": {
    "linhas": 56,
    "sem": 0,
-   "caminhos": 11
+   "caminhos": 10
   },
   "build/carregar.js": {
    "linhas": 11,
@@ -122,7 +122,7 @@
    "caminhos": 0
   },
   "build/cobertura-gancho.js": {
-   "linhas": 80,
+   "linhas": 81,
    "sem": 0,
    "caminhos": 3
   },
@@ -162,9 +162,9 @@
    "caminhos": 0
   },
   "build/exportar-clau.js": {
-   "linhas": 87,
+   "linhas": 88,
    "sem": 0,
-   "caminhos": 19
+   "caminhos": 0
   },
   "build/figuras-lp-regras.js": {
    "linhas": 1,
@@ -294,7 +294,7 @@
   "build/telas-certas.js": {
    "linhas": 78,
    "sem": 0,
-   "caminhos": 7
+   "caminhos": 6
   },
   "build/tudo-fila.js": {
    "linhas": 17,

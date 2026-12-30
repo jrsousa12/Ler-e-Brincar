@@ -30,7 +30,7 @@ function conferirQuestao(q) {
   if (!['multipla', 'lacuna'].includes(q.tipo)) e.push('tipo ' + q.tipo + ' sem par lá');
   if (![1, 2, 3].includes(q.nivel)) e.push('nível fora de 1 a 3');
   if (!q.explicacao || !String(q.explicacao).trim()) e.push('sem explicação');
-  const a = q.alternativas || [];
+  const a = (q.alternativas || []).map(x => (x == null ? '' : String(x)));   // certa que não existe vem vazia
   if (a.length < 3 || a.length > 4) e.push('precisa de 3 ou 4 alternativas');
   if (new Set(a.map(x => x.trim().toLowerCase())).size !== a.length) e.push('alternativas repetidas');
   if (a.some(x => x === 'undefined' || !x.trim())) e.push('certa fora das opções');
@@ -89,12 +89,15 @@ function relatorio(assuntos) {
   return { texto: linhas.join('\n') + '\n', erros, total: qs.length };
 }
 
+// Pasta das prévias (PREVIAS_PASTA: pasta de teste)
+const pastaPrevias = () => process.env.PREVIAS_PASTA || path.join(raiz, 'build/previas');
+
 async function principal(args) {
   global.LB = require('./carregar')();
   require(path.join(raiz, 'js/nomeshab.js'));
   const assuntos = montarAssuntos(LB);
   const r = relatorio(assuntos);
-  const previas = process.env.PREVIAS_PASTA || path.join(raiz, 'build/previas');
+  const previas = pastaPrevias();
   fs.mkdirSync(previas, { recursive: true });
   fs.writeFileSync(path.join(previas, 'exportar-clau.txt'), r.texto);
   if (args.includes('--gravar')) {
@@ -116,4 +119,4 @@ async function principal(args) {
 }
 
 if (require.main === module) principal(process.argv.slice(2)).catch(e => { console.error(e.message); process.exit(1); });
-module.exports = { converterQuestao, conferirQuestao, montarAssuntos, relatorio };
+module.exports = { converterQuestao, conferirQuestao, montarAssuntos, relatorio, pastaPrevias };

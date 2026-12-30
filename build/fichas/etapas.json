@@ -94,7 +94,9 @@
     "t_telas_certas": "testes/t_telas_certas.js",
     "t_vetorizar": "testes/t_vetorizar.js",
     "telas": "build/telas-certas.js",
-    "cobertura": "build/cobertura.js --conferir"
+    "cobertura": "build/cobertura.js --conferir",
+    "t_telas_lista": "testes/t_telas_lista.js",
+    "t_ajustar_enunciado": "testes/t_ajustar_enunciado.js"
   },
   "navegador": [
     "t_ajustes",
@@ -144,7 +146,8 @@
     "telas",
     "t_telas_certas",
     "t_svg_ui",
-    "t_casos_raros_telas"
+    "t_casos_raros_telas",
+    "t_telas_lista"
   ],
   "limite_linhas": 300,
   "mapa": {
@@ -644,7 +647,8 @@
       "t_ajustar"
     ],
     "build/ajustar-enunciado.js": [
-      "t_ajustar"
+      "t_ajustar",
+      "t_ajustar_enunciado"
     ],
     "build/importar-lp.js": [
       "t_ajustar",
@@ -785,7 +789,8 @@
       "t_estilos",
       "t_capturas",
       "telas",
-      "t_telas_certas"
+      "t_telas_certas",
+      "t_telas_lista"
     ],
     "js/moldes/materias.js": [
       "t_materias",
@@ -1468,6 +1473,15 @@
     ],
     "testes/t_ampliar_casos.js": [
       "t_ampliar_casos"
+    ],
+    "testes/t_telas_lista.js": [
+      "t_telas_lista"
+    ],
+    "build/ajustar-comum.js": [
+      "t_ajustar_enunciado"
+    ],
+    "testes/t_ajustar_enunciado.js": [
+      "t_ajustar_enunciado"
     ]
   }
 }

@@ -42,6 +42,8 @@
 - `node testes/t_sequencia.js` (Sequência de dias no Início: últimos 7 dias até hoje, recorde que nunca se perde, frases sem castigo; regras em `js/sequencia.js`)
 - `node testes/t_importar_zip.js` (motor importar-zip: escolhe o zip de maior VERSAO, copia novos e mudados, protege arquivo igual a versão antiga do git, nunca apaga, prévia não muda nada; app de mentira com git)
 - `node testes/t_resumosemana.js` (Resumo da semana do responsável: últimos 7 dias, só a 1ª tentativa, acertou mais ≥70% e trava <60% com 3 perguntas ou mais, brincadeiras, missões, texto para copiar; contas em `js/resumosemana.js`)
+- `node testes/t_telas_lista.js` (a lista única das telas fotografadas, `build/capturas-telas.js`, abre sem erro no navegador, inclusive as jogadas e janelas do antes/depois)
+- `node testes/t_ajustar_enunciado.js` (casos raros do motor dos enunciados longos: nível 1, sem "Leia:", explicação nova, cada recusa da folha, gravar com explicação; numa cópia)
 - `node testes/t_ajustes.js` (tela dos Ajustes: portão, voz, cópia de segurança baixar/abrir, zerar, imprimir, instalar, versão nova, tela cheia, cor automática)
 - `node testes/t_desenhos.js` (moldes de figuras, ícones, régua, gráfico e Colorir: salvar PNG e concluir)
 - `node testes/t_historias.js` (tela das Histórias: ouvir com voz de mentira, responder tudo, concluir e registros)
@@ -68,7 +70,7 @@ Ordem em que `node build/tudo.js` roda (do mais barato ao mais caro; falha cedo 
 ### Alcance hoje (medido 16/12: `docs/COBERTURA.md`, gerado)
 - **100% das linhas de código** de `js/` e `build/` executadas por algum teste (9762 linhas; 88 etapas).
 - **Fora do alcance da medição**: `sw.js` (o service worker real roda à parte; `t_carregar` e `t_offline` testam o efeito), CSS/visual (a etapa `telas` compara as fotos com as certas guardadas; `t_capturas` e `t_telas_certas` testam os motores), `conteudo/` (dados: validador) e `vendor/`.
-- **Caminhos** (16/12): além das linhas, conta os trechos no meio de uma linha que nunca rodaram (o outro lado de um "se", um `|| padrão`, um `catch`). Desde 30/12 o app (`js/`, telas e moldes) está com 0 caminho sem teste; os 412 que restam são dos motores de `build/` (só pode baixar). Total e por arquivo em `docs/COBERTURA.md`. Limite: "se" sem "senão" que sempre deu verdadeiro não aparece (o V8 não marca).
+- **Caminhos** (16/12): além das linhas, conta os trechos no meio de uma linha que nunca rodaram (o outro lado de um "se", um `|| padrão`, um `catch`). Desde 30/12 o app (`js/`, telas e moldes) está com 0 caminho sem teste; os 353 que restam são dos motores de `build/` (só pode baixar). Total e por arquivo em `docs/COBERTURA.md`. Limite: "se" sem "senão" que sempre deu verdadeiro não aparece (o V8 não marca).
 - Linha coberta = rodou ao menos uma vez; não garante que todo caso foi conferido. Ao achar erro sem teste que o pegasse, ampliar o teste do assunto.
 
 ### Trava de cobertura (regra de ouro antes de publicar)
