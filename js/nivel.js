@@ -57,7 +57,7 @@
     return [f[Math.max(0, i - 1)], n, n, n, f[Math.min(f.length - 1, i + 1)]];
   }
 
-  const nome = h => jogos[h] ? jogos[h].nome : (LB.nomeHabilidade ? LB.nomeHabilidade(h) : h);
+  const nome = h => jogos[h] ? jogos[h].nome : LB.nomeHabilidade(h);
   const subiu = (antes, depois, h) => (de(depois, h) || 0) > (de(antes, h) || 0);
 
   // Linhas do painel do adulto: só as habilidades já respondidas.

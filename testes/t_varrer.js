@@ -103,5 +103,25 @@ const projeto = [
 const achou = sobras(projeto, ['<p class="do-conteudo">']).map((a) => `${a.codigo}:${a.nome}`).sort().join(' ');
 ok(achou === 'animacao_sem_uso:parada classe_sem_uso:dentro classe_sem_uso:esquecida funcao_sem_uso:sobrou variavel_sem_uso:largada variavel_sem_uso:z', 'sobras: ' + achou);
 
+// 7. Relatório: resumo com grave e código sem nome; o motor inteiro numa pasta de teste (sobras, --corrigir, --estrito, arquivos escolhidos)
+const { resumir, varrerSobras } = require('../build/varrer');
+const fichaR = { graves: ['quebrou'], nomes: {}, aceitos: {} };
+const linhasR = resumir([{ codigo: 'quebrou', rel: 'a', linha: 1 }, { codigo: 'outro', rel: 'b', linha: 2 }], fichaR);
+ok(linhasR.some((l) => /quebrou \[GRAVE\]: quebrou/.test(l)) && linhasR.some((l) => /outro: outro/.test(l)), 'resumo: grave marcado, código sem nome');
+const mini = fs.mkdtempSync(path.join(os.tmpdir(), 'varrer-'));
+fs.mkdirSync(path.join(mini, 'js')); fs.mkdirSync(path.join(mini, 'css'));
+fs.writeFileSync(path.join(mini, 'js/a.js'), 'function sobrou() {}   \n');
+fs.writeFileSync(path.join(mini, 'css/b.css'), '.esquecida{a:b}\n');
+ok(varrerSobras(['js/a.js', 'css/b.css'], { raiz: mini }).length === 2, 'sobras numa pasta de teste');
+const { spawnSync } = require('child_process');
+const rodarMotor = (...args) => spawnSync(process.execPath, [path.join(__dirname, '../build/varrer.js'), ...args],
+  { env: { ...process.env, PROJETO_RAIZ: mini, PREVIAS_PASTA: mini }, encoding: 'utf8' });
+const m1 = rodarMotor('--corrigir', '--estrito');
+const relat = fs.readFileSync(path.join(mini, 'varredura.txt'), 'utf8');
+ok(m1.status === 1 && /Espaços arrumados em 1/.test(m1.stdout) && /\(sobrou\)/.test(relat), 'motor: corrige espaços, lista a sobra com o nome, --estrito falha');
+const m2 = rodarMotor('js/a.js');
+ok(m2.status === 0 && /1 arquivo\(s\)/.test(m2.stdout), 'motor: só os arquivos escolhidos, sem sobras');
+fs.rmSync(mini, { recursive: true, force: true });
+
 console.log(falhas ? `${falhas} falha(s)` : 'OK: varredura (espaços, sintaxe, erros, segurança, aceitos, corrigir, sobras)');
 process.exit(falhas ? 1 : 0);

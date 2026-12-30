@@ -45,10 +45,6 @@ LB.svgDefs = (function () {
       + '<feMorphology in="SourceAlpha" operator="dilate" radius=".85" result="d"/>'
       + '<feFlood flood-color="#7A4632" flood-opacity=".42"/><feComposite in2="d" operator="in"/>'
       + '<feGaussianBlur stdDeviation=".35" result="c"/><feMerge><feMergeNode in="c"/><feMergeNode in="SourceGraphic"/></feMerge></filter>',
-    'lb-contorno-24': '<filter id="lb-contorno-24" x="-10%" y="-10%" width="120%" height="120%">'
-      + '<feMorphology in="SourceAlpha" operator="dilate" radius=".35" result="d"/>'
-      + '<feFlood flood-color="#7A4632" flood-opacity=".35"/><feComposite in2="d" operator="in"/>'
-      + '<feGaussianBlur stdDeviation=".18" result="c"/><feMerge><feMergeNode in="c"/><feMergeNode in="SourceGraphic"/></feMerge></filter>',
         'rl-vidro': '<radialGradient id="rl-vidro" cx="35%" cy="28%" r="72%"><stop offset="0%" stop-color="#FFF" stop-opacity=".38"/><stop offset="60%" stop-color="#FFF" stop-opacity="0"/><stop offset="100%" stop-color="#1E2D3D" stop-opacity=".12"/></radialGradient>',
     'rl-sombra': '<filter id="rl-sombra" x="-15%" y="-15%" width="130%" height="135%"><feGaussianBlur in="SourceAlpha" stdDeviation="1.4"/><feOffset dy="1.8" result="o"/><feComponentTransfer><feFuncA type="linear" slope=".22"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>',
     'fd-luz': '<radialGradient id="fd-luz" cx="32%" cy="26%" r="72%"><stop offset="0%" stop-color="#FFF" stop-opacity=".42"/><stop offset="55%" stop-color="#FFF" stop-opacity="0"/><stop offset="100%" stop-color="#1E2D3D" stop-opacity=".24"/></radialGradient>',

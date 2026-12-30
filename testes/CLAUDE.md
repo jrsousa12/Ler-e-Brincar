@@ -49,6 +49,8 @@
 - `node testes/t_apagar_item.js` (apagar item numa cópia)
 - `node testes/t_capturas.js` (capturas e antes/depois em pasta temporária: antes, depois igual, mudanças de estilo e foto; ~2 min)
 - `node testes/t_telas_certas.js` (motor das fotos certas das telas em pasta temporária: gravar, conferir, tela mudada/nova/sumida, avisos de outro navegador e do robô, `--fixar` de uma tela; `TELAS_CERTAS_PASTA`)
+- `node testes/t_casos_raros.js` (casos raros das regras, sem navegador: empates, listas vazias, valor que falta, aparelho sem guardar dados, sem leitor de voz, aviso de erro; parte em `_casos_raros_aviso.js`)
+- `node testes/t_casos_raros_telas.js` (casos raros das telas no navegador: toque depois do acerto, casas cheias, dados que faltam, tela cheia e instalar que o aparelho recusa, Voltar do aparelho com o portão aberto; parte em `_casos_raros_telas2.js`)
 - `node testes/t_svg_ui.js` (motor dos ícones de UI em SVG em pasta temporária: alvo da ficha, do webp antigo ou padrão, borda fina, original com código barrado; os 74 SVGs do app prontos e nenhum webp em `icones/ui`)
 - `node testes/t_vetorizar.js` (imagem → desenho de colorir, aprender peças e foto da biblioteca, tudo em pasta temporária)
 
@@ -65,7 +67,7 @@ Ordem em que `node build/tudo.js` roda (do mais barato ao mais caro; falha cedo 
 ### Alcance hoje (medido 16/12: `docs/COBERTURA.md`, gerado)
 - **100% das linhas de código** de `js/` e `build/` executadas por algum teste (9762 linhas; 88 etapas).
 - **Fora do alcance da medição**: `sw.js` (o service worker real roda à parte; `t_carregar` e `t_offline` testam o efeito), CSS/visual (a etapa `telas` compara as fotos com as certas guardadas; `t_capturas` e `t_telas_certas` testam os motores), `conteudo/` (dados: validador) e `vendor/`.
-- **Caminhos** (16/12): além das linhas, conta os trechos no meio de uma linha que nunca rodaram (o outro lado de um "se", um `|| padrão`, um `catch`). Hoje 648 sem teste (só pode baixar). Total e por arquivo em `docs/COBERTURA.md`. Limite: "se" sem "senão" que sempre deu verdadeiro não aparece (o V8 não marca).
+- **Caminhos** (16/12): além das linhas, conta os trechos no meio de uma linha que nunca rodaram (o outro lado de um "se", um `|| padrão`, um `catch`). Desde 30/12 o app (`js/`, telas e moldes) está com 0 caminho sem teste; os 463 que restam são dos motores de `build/` (só pode baixar). Total e por arquivo em `docs/COBERTURA.md`. Limite: "se" sem "senão" que sempre deu verdadeiro não aparece (o V8 não marca).
 - Linha coberta = rodou ao menos uma vez; não garante que todo caso foi conferido. Ao achar erro sem teste que o pegasse, ampliar o teste do assunto.
 
 ### Trava de cobertura (regra de ouro antes de publicar)

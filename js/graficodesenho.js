@@ -2,13 +2,7 @@
 // Cada figura da barra vale 1; as barras ficam alinhadas por baixo, com uma régua de números ao lado.
 LB.graficoDesenho = (function () {
   'use strict';
-  const svg = (e, tam) => {
-    if (LB.icones && LB.icones.figura) return LB.icones.figura(e, tam);
-    if (LB.figuras && LB.figuras.tem(e)) {
-      return LB.figuras.svg(e, tam).replace('class="lb-icone"', 'class="gr-svg"');
-    }
-    return e;
-  };
+  const svg = (e, tam) => LB.icones.figura(e, tam);
 
   return function (g) {
     const topo = Math.max(8, ...g.barras.map(b => b.valor));

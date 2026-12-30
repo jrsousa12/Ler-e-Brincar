@@ -15,8 +15,8 @@
 
   function atividades(lista, materia) {
     const itens = lista.map((a, i) => {
-      const figTxt = t => (LB.figuras && LB.figuras.texto ? LB.figuras.texto(t, 22) : esc(t));
-      const fig = a.figura ? '<p>' + (LB.figuras ? LB.figuras.svg(a.figura, 38) : esc(a.figura)) + '</p>' : '';
+      const figTxt = t => LB.figuras.texto(t, 22);
+      const fig = a.figura ? '<p>' + LB.figuras.svg(a.figura, 38) + '</p>' : '';
       const apoio = a.apoioVisual
         ? '<p>' + figTxt(a.apoioVisual.esquerda) + ' <b>' + esc(a.apoioVisual.operador) + '</b> ' + figTxt(a.apoioVisual.direita) + '</p>' : '';
       const opcoes = a.opcoes.map(o => '<span class="print-opcao">( ) ' + esc(o) + '</span>').join(' ');

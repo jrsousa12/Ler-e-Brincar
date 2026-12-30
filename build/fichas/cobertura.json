@@ -62,9 +62,9 @@
    "caminhos": 3
   },
   "build/antes-depois.js": {
-   "linhas": 127,
+   "linhas": 75,
    "sem": 0,
-   "caminhos": 11
+   "caminhos": 4
   },
   "build/apagar-item.js": {
    "linhas": 12,
@@ -99,7 +99,7 @@
   "build/capturas-telas.js": {
    "linhas": 55,
    "sem": 0,
-   "caminhos": 30
+   "caminhos": 24
   },
   "build/capturas.js": {
    "linhas": 56,
@@ -180,6 +180,11 @@
    "linhas": 46,
    "sem": 0,
    "caminhos": 7
+  },
+  "build/fotos-rodada.js": {
+   "linhas": 60,
+   "sem": 0,
+   "caminhos": 5
   },
   "build/gerar-historia.js": {
    "linhas": 65,
@@ -281,8 +286,23 @@
    "sem": 0,
    "caminhos": 8
   },
-  "build/tudo.js": {
+  "build/svg-ui.js": {
+   "linhas": 75,
+   "sem": 0,
+   "caminhos": 3
+  },
+  "build/telas-certas.js": {
    "linhas": 78,
+   "sem": 0,
+   "caminhos": 6
+  },
+  "build/tudo-fila.js": {
+   "linhas": 17,
+   "sem": 0,
+   "caminhos": 1
+  },
+  "build/tudo.js": {
+   "linhas": 98,
    "sem": 0,
    "caminhos": 3
   },
@@ -309,7 +329,7 @@
   "build/varrer.js": {
    "linhas": 69,
    "sem": 0,
-   "caminhos": 8
+   "caminhos": 1
   },
   "build/vetorizar-tracar.js": {
    "linhas": 79,
@@ -324,22 +344,22 @@
   "js/album.js": {
    "linhas": 28,
    "sem": 0,
-   "caminhos": 2
+   "caminhos": 0
   },
   "js/app.js": {
-   "linhas": 149,
+   "linhas": 148,
    "sem": 0,
-   "caminhos": 2
+   "caminhos": 0
   },
   "js/avisoerro.js": {
    "linhas": 33,
    "sem": 0,
-   "caminhos": 9
+   "caminhos": 0
   },
   "js/backup.js": {
    "linhas": 41,
    "sem": 0,
-   "caminhos": 2
+   "caminhos": 0
   },
   "js/banco.js": {
    "linhas": 34,
@@ -349,7 +369,7 @@
   "js/caderno.js": {
    "linhas": 37,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "js/capivara-patas.js": {
    "linhas": 47,
@@ -379,7 +399,7 @@
   "js/cuidar.js": {
    "linhas": 35,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "js/ditadoregras.js": {
    "linhas": 20,
@@ -389,7 +409,7 @@
   "js/douradoregras.js": {
    "linhas": 60,
    "sem": 0,
-   "caminhos": 3
+   "caminhos": 0
   },
   "js/elogios.js": {
    "linhas": 24,
@@ -397,9 +417,9 @@
    "caminhos": 0
   },
   "js/equilibrio.js": {
-   "linhas": 28,
+   "linhas": 27,
    "sem": 0,
-   "caminhos": 3
+   "caminhos": 0
   },
   "js/escritacerta.js": {
    "linhas": 31,
@@ -409,12 +429,12 @@
   "js/evolucao.js": {
    "linhas": 56,
    "sem": 0,
-   "caminhos": 5
+   "caminhos": 0
   },
   "js/festa.js": {
    "linhas": 75,
    "sem": 0,
-   "caminhos": 4
+   "caminhos": 0
   },
   "js/figuras-animais.js": {
    "linhas": 90,
@@ -454,12 +474,12 @@
   "js/figuras.js": {
    "linhas": 23,
    "sem": 0,
-   "caminhos": 3
+   "caminhos": 0
   },
   "js/formasdesenho.js": {
    "linhas": 40,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "js/formasregras.js": {
    "linhas": 43,
@@ -472,7 +492,7 @@
    "caminhos": 0
   },
   "js/graficodesenho.js": {
-   "linhas": 18,
+   "linhas": 14,
    "sem": 0,
    "caminhos": 0
   },
@@ -482,14 +502,14 @@
    "caminhos": 0
   },
   "js/icones.js": {
-   "linhas": 123,
+   "linhas": 64,
    "sem": 0,
-   "caminhos": 9
+   "caminhos": 0
   },
   "js/impressao.js": {
    "linhas": 29,
    "sem": 0,
-   "caminhos": 2
+   "caminhos": 0
   },
   "js/jornada.js": {
    "linhas": 33,
@@ -524,12 +544,12 @@
   "js/metajogo.js": {
    "linhas": 54,
    "sem": 0,
-   "caminhos": 3
+   "caminhos": 0
   },
   "js/missao.js": {
    "linhas": 111,
    "sem": 0,
-   "caminhos": 14
+   "caminhos": 0
   },
   "js/moldes/abas.js": {
    "linhas": 10,
@@ -739,7 +759,7 @@
   "js/nivel.js": {
    "linhas": 44,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "js/nomeshab.js": {
    "linhas": 17,
@@ -764,17 +784,17 @@
   "js/pacoteregras.js": {
    "linhas": 57,
    "sem": 0,
-   "caminhos": 7
+   "caminhos": 0
   },
   "js/parimparregras.js": {
    "linhas": 39,
    "sem": 0,
-   "caminhos": 3
+   "caminhos": 0
   },
   "js/pergunta.js": {
    "linhas": 33,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "js/pontuacaoregras.js": {
    "linhas": 20,
@@ -782,14 +802,14 @@
    "caminhos": 0
   },
   "js/registrar-sw.js": {
-   "linhas": 16,
+   "linhas": 15,
    "sem": 0,
-   "caminhos": 3
+   "caminhos": 0
   },
   "js/reguadesenho.js": {
    "linhas": 85,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "js/reguaregras.js": {
    "linhas": 45,
@@ -814,12 +834,12 @@
   "js/resumosemana.js": {
    "linhas": 53,
    "sem": 0,
-   "caminhos": 6
+   "caminhos": 0
   },
   "js/retaregras.js": {
    "linhas": 48,
    "sem": 0,
-   "caminhos": 4
+   "caminhos": 0
   },
   "js/rimasregras.js": {
    "linhas": 27,
@@ -829,12 +849,12 @@
   "js/rodada.js": {
    "linhas": 98,
    "sem": 0,
-   "caminhos": 4
+   "caminhos": 0
   },
   "js/rolagem.js": {
    "linhas": 27,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "js/sequencia.js": {
    "linhas": 27,
@@ -844,10 +864,10 @@
   "js/sorteio.js": {
    "linhas": 19,
    "sem": 0,
-   "caminhos": 2
+   "caminhos": 0
   },
   "js/svg-defs.js": {
-   "linhas": 86,
+   "linhas": 82,
    "sem": 0,
    "caminhos": 0
   },
@@ -864,42 +884,42 @@
   "js/telas/aparelho.js": {
    "linhas": 39,
    "sem": 0,
-   "caminhos": 5
+   "caminhos": 0
   },
   "js/telas/atividades.js": {
    "linhas": 55,
    "sem": 0,
-   "caminhos": 3
+   "caminhos": 0
   },
   "js/telas/backup.js": {
    "linhas": 35,
    "sem": 0,
-   "caminhos": 3
+   "caminhos": 0
   },
   "js/telas/colorir.js": {
    "linhas": 73,
    "sem": 0,
-   "caminhos": 9
+   "caminhos": 0
   },
   "js/telas/confirmar.js": {
    "linhas": 15,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "js/telas/cuidar.js": {
    "linhas": 28,
    "sem": 0,
-   "caminhos": 2
+   "caminhos": 0
   },
   "js/telas/ditado.js": {
    "linhas": 35,
    "sem": 0,
-   "caminhos": 3
+   "caminhos": 0
   },
   "js/telas/dourado.js": {
    "linhas": 34,
    "sem": 0,
-   "caminhos": 6
+   "caminhos": 0
   },
   "js/telas/formas.js": {
    "linhas": 9,
@@ -909,7 +929,7 @@
   "js/telas/frase.js": {
    "linhas": 36,
    "sem": 0,
-   "caminhos": 2
+   "caminhos": 0
   },
   "js/telas/grafico.js": {
    "linhas": 9,
@@ -919,12 +939,12 @@
   "js/telas/historias.js": {
    "linhas": 63,
    "sem": 0,
-   "caminhos": 5
+   "caminhos": 0
   },
   "js/telas/jornada.js": {
    "linhas": 32,
    "sem": 0,
-   "caminhos": 2
+   "caminhos": 0
   },
   "js/telas/letrafalta.js": {
    "linhas": 10,
@@ -934,22 +954,22 @@
   "js/telas/materias.js": {
    "linhas": 32,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "js/telas/memoria.js": {
    "linhas": 41,
    "sem": 0,
-   "caminhos": 2
+   "caminhos": 0
   },
   "js/telas/mercado.js": {
    "linhas": 60,
    "sem": 0,
-   "caminhos": 5
+   "caminhos": 0
   },
   "js/telas/metade.js": {
    "linhas": 14,
    "sem": 0,
-   "caminhos": 2
+   "caminhos": 0
   },
   "js/telas/ordem.js": {
    "linhas": 18,
@@ -964,12 +984,12 @@
   "js/telas/pacote.js": {
    "linhas": 18,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "js/telas/parimpar.js": {
    "linhas": 29,
    "sem": 0,
-   "caminhos": 3
+   "caminhos": 0
   },
   "js/telas/pontuacao.js": {
    "linhas": 11,
@@ -984,12 +1004,12 @@
   "js/telas/relogio.js": {
    "linhas": 9,
    "sem": 0,
-   "caminhos": 2
+   "caminhos": 0
   },
   "js/telas/responsavel.js": {
    "linhas": 67,
    "sem": 0,
-   "caminhos": 5
+   "caminhos": 0
   },
   "js/telas/reta.js": {
    "linhas": 17,
@@ -999,32 +1019,32 @@
   "js/telas/rimas.js": {
    "linhas": 12,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "js/telas/selonovo.js": {
    "linhas": 36,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "js/telas/selos.js": {
-   "linhas": 29,
+   "linhas": 28,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "js/telas/sequencia.js": {
    "linhas": 11,
    "sem": 0,
-   "caminhos": 2
+   "caminhos": 0
   },
   "js/telas/silabas.js": {
    "linhas": 38,
    "sem": 0,
-   "caminhos": 4
+   "caminhos": 0
   },
   "js/telas/somfigura.js": {
    "linhas": 23,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "js/telas/topo.js": {
    "linhas": 12,
@@ -1039,22 +1059,22 @@
   "js/tentativas.js": {
    "linhas": 34,
    "sem": 0,
-   "caminhos": 5
+   "caminhos": 0
   },
   "js/tremregras.js": {
    "linhas": 29,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "js/voltar.js": {
    "linhas": 27,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "js/voz.js": {
    "linhas": 64,
    "sem": 0,
-   "caminhos": 4
+   "caminhos": 0
   }
  },
  "_leia": "Base da trava de cobertura (build/cobertura.js). sem = linhas de código que nenhum teste executa; caminhos = trechos no meio de uma linha que nunca rodaram (o outro lado de um \"se\", um \"|| padrão\", um catch). Só podem baixar: subir faz o tudo.js falhar. tolerancia_caminhos = folga por arquivo (ruído). novo_max_pct_sem = quanto de um arquivo novo pode ficar sem teste. tolerancia_linhas = folga por arquivo para linhas que rodam conforme o tempo do teste (ruído). Atualizar só com --fixar, depois de conferir.",

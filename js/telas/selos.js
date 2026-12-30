@@ -32,7 +32,6 @@ LB.usarSelos = function (ctx) {
     { id: 'explorador', nome: 'Explorador', emoji: '🧭', icone: 'icones/ui/bussola.svg', desbloqueado: totalConcluidos.value >= 10 },
     { id: 'campeao', nome: 'Campeão', emoji: '🏆', icone: 'icones/ui/premios.svg', desbloqueado: progressoGeral.value >= 50 }
   ]);
-  const selosDesbloqueados = computed(() => selos.value.filter(s => s.desbloqueado).length);
 
-  return { totalItens, totalConcluidos, progressoGeral, selos, selosDesbloqueados, missoesFeitas };
+  return { totalItens, totalConcluidos, progressoGeral, selos, missoesFeitas };
 };

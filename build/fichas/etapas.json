@@ -11,6 +11,8 @@
     "t_conteudo": "testes/t_conteudo.js",
     "t_sorteio": "testes/t_sorteio.js",
     "t_caderno": "testes/t_caderno.js",
+    "t_casos_raros": "testes/t_casos_raros.js",
+    "t_casos_raros_telas": "testes/t_casos_raros_telas.js",
     "t_nivel": "testes/t_nivel.js",
     "t_backup": "testes/t_backup.js",
     "t_banco": "testes/t_banco.js",
@@ -140,7 +142,8 @@
     "t_vetorizar",
     "telas",
     "t_telas_certas",
-    "t_svg_ui"
+    "t_svg_ui",
+    "t_casos_raros_telas"
   ],
   "limite_linhas": 300,
   "mapa": {
@@ -148,7 +151,8 @@
       "t_voz",
       "t_app",
       "t_tema_padrao",
-      "t_rolagem"
+      "t_rolagem",
+      "t_casos_raros"
     ],
     "js/ondeparou.js": [
       "t_ondeparou"
@@ -157,10 +161,12 @@
       "t_ondeparou"
     ],
     "js/rolagem.js": [
-      "t_rolagem"
+      "t_rolagem",
+      "t_casos_raros_telas"
     ],
     "js/voltar.js": [
-      "t_rolagem"
+      "t_rolagem",
+      "t_casos_raros_telas"
     ],
     "testes/t_rolagem.js": [
       "t_rolagem"
@@ -168,11 +174,13 @@
     "js/caderno.js": [
       "t_caderno",
       "t_app",
-      "t_nivel"
+      "t_nivel",
+      "t_casos_raros"
     ],
     "js/evolucao.js": [
       "t_evolucao",
-      "t_app"
+      "t_app",
+      "t_casos_raros"
     ],
     "js/missao.js": [
       "t_caderno",
@@ -196,11 +204,13 @@
       "t_conteudo",
       "t_app",
       "t_ajustar_mat",
-      "t_exportar_clau"
+      "t_exportar_clau",
+      "t_casos_raros"
     ],
     "js/sorteio.js": [
       "t_sorteio",
-      "t_app"
+      "t_app",
+      "t_casos_raros"
     ],
     "js/": [
       "sintaxe",
@@ -326,7 +336,8 @@
     ],
     "js/avisoerro.js": [
       "t_avisoerro",
-      "t_offline"
+      "t_offline",
+      "t_casos_raros"
     ],
     "testes/t_avisoerro.js": [
       "t_avisoerro"
@@ -342,12 +353,14 @@
       "t_app",
       "t_cuidar",
       "t_materias",
-      "t_atividades"
+      "t_atividades",
+      "t_casos_raros"
     ],
     "js/telas/backup.js": [
       "t_backup",
       "t_app",
-      "t_ajustes"
+      "t_ajustes",
+      "t_casos_raros_telas"
     ],
     "build/colorir.js": [
       "t_colorir"
@@ -379,7 +392,8 @@
       "t_colorir"
     ],
     "js/telas/silabas.js": [
-      "t_silabas"
+      "t_silabas",
+      "t_casos_raros_telas"
     ],
     "js/moldes/silabas.js": [
       "t_silabas"
@@ -401,10 +415,12 @@
       "t_gerar_silabas"
     ],
     "js/telas/memoria.js": [
-      "t_brincadeiras"
+      "t_brincadeiras",
+      "t_casos_raros_telas"
     ],
     "js/telas/somfigura.js": [
-      "t_brincadeiras"
+      "t_brincadeiras",
+      "t_casos_raros_telas"
     ],
     "js/moldes/memoria.js": [
       "t_brincadeiras"
@@ -449,7 +465,8 @@
     "js/telas/selonovo.js": [
       "t_celebracoes",
       "t_jornada",
-      "t_album"
+      "t_album",
+      "t_casos_raros_telas"
     ],
     "js/moldes/selonovo.js": [
       "t_celebracoes"
@@ -469,19 +486,22 @@
       "t_album",
       "t_sequencia",
       "t_figuras_lp",
-      "t_carregar"
+      "t_carregar",
+      "t_casos_raros_telas"
     ],
     "testes/t_celebracoes.js": [
       "t_celebracoes"
     ],
     "js/telas/mercado.js": [
-      "t_mercado"
+      "t_mercado",
+      "t_casos_raros_telas"
     ],
     "js/moldes/mercado.js": [
       "t_mercado"
     ],
     "js/mercadoregras.js": [
-      "t_mercado"
+      "t_mercado",
+      "t_casos_raros"
     ],
     "conteudo/mercado.js": [
       "t_mercado"
@@ -499,7 +519,8 @@
       "t_trem"
     ],
     "js/tremregras.js": [
-      "t_trem"
+      "t_trem",
+      "t_casos_raros"
     ],
     "css/telas/trem.css": [
       "t_trem"
@@ -707,10 +728,12 @@
       "t_pedir"
     ],
     "js/pacoteregras.js": [
-      "t_pacote"
+      "t_pacote",
+      "t_casos_raros"
     ],
     "js/telas/pacote.js": [
-      "t_pacote"
+      "t_pacote",
+      "t_casos_raros_telas"
     ],
     "js/moldes/pacote.js": [
       "t_pacote"
@@ -811,7 +834,8 @@
     "js/telas/atividades.js": [
       "t_materias",
       "t_figuras_lp",
-      "t_atividades"
+      "t_atividades",
+      "t_casos_raros_telas"
     ],
     "js/relogioregras.js": [
       "t_relogio"
@@ -820,7 +844,8 @@
       "t_relogio"
     ],
     "js/telas/relogio.js": [
-      "t_relogio"
+      "t_relogio",
+      "t_casos_raros_telas"
     ],
     "js/moldes/relogio.js": [
       "t_relogio"
@@ -836,7 +861,8 @@
     ],
     "js/reguadesenho.js": [
       "t_regua",
-      "t_desenhos"
+      "t_desenhos",
+      "t_casos_raros"
     ],
     "js/telas/regua.js": [
       "t_regua"
@@ -854,7 +880,8 @@
       "t_formas"
     ],
     "js/formasdesenho.js": [
-      "t_formas"
+      "t_formas",
+      "t_casos_raros"
     ],
     "js/telas/formas.js": [
       "t_formas"
@@ -898,7 +925,8 @@
       "t_ditado"
     ],
     "js/telas/ditado.js": [
-      "t_ditado"
+      "t_ditado",
+      "t_casos_raros_telas"
     ],
     "js/moldes/ditado.js": [
       "t_ditado"
@@ -929,7 +957,8 @@
       "t_caderno",
       "t_pacote",
       "t_app",
-      "t_album"
+      "t_album",
+      "t_casos_raros"
     ],
     "js/nomeshab.js": [
       "t_nivel",
@@ -937,7 +966,8 @@
       "t_ampliar",
       "t_exportar_clau",
       "t_album",
-      "t_resumosemana"
+      "t_resumosemana",
+      "t_casos_raros"
     ],
     "testes/t_nivel.js": [
       "t_nivel"
@@ -976,7 +1006,8 @@
       "t_frase"
     ],
     "js/telas/frase.js": [
-      "t_frase"
+      "t_frase",
+      "t_casos_raros_telas"
     ],
     "js/moldes/frase.js": [
       "t_frase"
@@ -991,7 +1022,8 @@
       "t_rimas"
     ],
     "js/telas/rimas.js": [
-      "t_rimas"
+      "t_rimas",
+      "t_casos_raros_telas"
     ],
     "js/moldes/rimas.js": [
       "t_rimas"
@@ -1018,10 +1050,12 @@
       "t_pontuacao"
     ],
     "js/douradoregras.js": [
-      "t_dourado"
+      "t_dourado",
+      "t_casos_raros"
     ],
     "js/telas/dourado.js": [
-      "t_dourado"
+      "t_dourado",
+      "t_casos_raros_telas"
     ],
     "js/moldes/dourado.js": [
       "t_dourado"
@@ -1039,7 +1073,8 @@
       "t_metade"
     ],
     "js/telas/metade.js": [
-      "t_metade"
+      "t_metade",
+      "t_casos_raros_telas"
     ],
     "js/moldes/metade.js": [
       "t_metade"
@@ -1051,7 +1086,8 @@
       "t_metade"
     ],
     "js/retaregras.js": [
-      "t_reta"
+      "t_reta",
+      "t_casos_raros"
     ],
     "js/telas/reta.js": [
       "t_reta"
@@ -1066,10 +1102,12 @@
       "t_reta"
     ],
     "js/parimparregras.js": [
-      "t_parimpar"
+      "t_parimpar",
+      "t_casos_raros"
     ],
     "js/telas/parimpar.js": [
-      "t_parimpar"
+      "t_parimpar",
+      "t_casos_raros_telas"
     ],
     "js/moldes/parimpar.js": [
       "t_parimpar"
@@ -1084,7 +1122,8 @@
       "t_jornada"
     ],
     "js/telas/jornada.js": [
-      "t_jornada"
+      "t_jornada",
+      "t_casos_raros_telas"
     ],
     "js/moldes/jornada.js": [
       "t_jornada"
@@ -1102,7 +1141,8 @@
       "t_cuidar"
     ],
     "js/telas/cuidar.js": [
-      "t_cuidar"
+      "t_cuidar",
+      "t_casos_raros_telas"
     ],
     "js/moldes/cuidar.js": [
       "t_cuidar"
@@ -1117,7 +1157,8 @@
       "t_cuidar"
     ],
     "js/album.js": [
-      "t_album"
+      "t_album",
+      "t_casos_raros"
     ],
     "js/telas/album.js": [
       "t_album"
@@ -1135,7 +1176,8 @@
       "t_sequencia"
     ],
     "js/telas/sequencia.js": [
-      "t_sequencia"
+      "t_sequencia",
+      "t_casos_raros_telas"
     ],
     "testes/t_sequencia.js": [
       "t_sequencia"
@@ -1144,14 +1186,16 @@
       "t_sequencia"
     ],
     "js/resumosemana.js": [
-      "t_resumosemana"
+      "t_resumosemana",
+      "t_casos_raros"
     ],
     "testes/t_resumosemana.js": [
       "t_resumosemana"
     ],
     "js/telas/responsavel.js": [
       "t_resumosemana",
-      "t_ajustes"
+      "t_ajustes",
+      "t_casos_raros_telas"
     ],
     "js/moldes/responsavel.js": [
       "t_resumosemana"
@@ -1161,7 +1205,8 @@
     ],
     "js/tentativas.js": [
       "t_resumosemana",
-      "t_carregar"
+      "t_carregar",
+      "t_casos_raros"
     ],
     "build/reformular.js": [
       "t_reformular"
@@ -1220,7 +1265,8 @@
       "t_elogios"
     ],
     "js/festa.js": [
-      "t_elogios"
+      "t_elogios",
+      "t_casos_raros_telas"
     ],
     "js/escritacerta.js": [
       "t_figuras_lp"
@@ -1229,7 +1275,8 @@
       "t_metajogo",
       "t_rodada",
       "t_app",
-      "t_materias"
+      "t_materias",
+      "t_casos_raros"
     ],
     "testes/t_metajogo.js": [
       "t_metajogo"
@@ -1237,7 +1284,8 @@
     "js/equilibrio.js": [
       "t_sorteio",
       "t_rodada",
-      "t_app"
+      "t_app",
+      "t_casos_raros"
     ],
     "css/pecas/progresso.css": [
       "t_app",
@@ -1245,15 +1293,18 @@
       "t_estilos"
     ],
     "js/figuras.js": [
-      "t_figuras"
+      "t_figuras",
+      "t_casos_raros"
     ],
     "js/svg-defs.js": [
       "t_figuras",
-      "t_desenhos"
+      "t_desenhos",
+      "t_casos_raros"
     ],
     "js/icones.js": [
       "t_figuras",
-      "t_desenhos"
+      "t_desenhos",
+      "t_casos_raros"
     ],
     "js/figuras-moldes.js": [
       "t_figuras",
@@ -1291,22 +1342,26 @@
       "t_importar_zip"
     ],
     "js/telas/ajustes.js": [
-      "t_ajustes"
+      "t_ajustes",
+      "t_casos_raros_telas"
     ],
     "js/telas/aparelho.js": [
-      "t_ajustes"
+      "t_ajustes",
+      "t_casos_raros_telas"
     ],
     "testes/t_ajustes.js": [
       "t_ajustes"
     ],
     "js/telas/colorir.js": [
-      "t_desenhos"
+      "t_desenhos",
+      "t_casos_raros_telas"
     ],
     "testes/t_desenhos.js": [
       "t_desenhos"
     ],
     "js/telas/historias.js": [
-      "t_historias"
+      "t_historias",
+      "t_casos_raros_telas"
     ],
     "testes/t_historias.js": [
       "t_historias"
@@ -1318,7 +1373,8 @@
       "t_cobertura"
     ],
     "js/registrar-sw.js": [
-      "t_carregar"
+      "t_carregar",
+      "t_casos_raros_telas"
     ],
     "testes/t_carregar.js": [
       "t_carregar"
@@ -1384,6 +1440,24 @@
     ],
     "build/tracar-figura.py": [
       "t_svg_ui"
+    ],
+    "testes/t_casos_raros.js": [
+      "t_casos_raros"
+    ],
+    "testes/_casos_raros_aviso.js": [
+      "t_casos_raros"
+    ],
+    "js/telas/confirmar.js": [
+      "t_casos_raros_telas"
+    ],
+    "js/pergunta.js": [
+      "t_casos_raros_telas"
+    ],
+    "testes/t_casos_raros_telas.js": [
+      "t_casos_raros_telas"
+    ],
+    "testes/_casos_raros_telas2.js": [
+      "t_casos_raros_telas"
     ]
   }
 }

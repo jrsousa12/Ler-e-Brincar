@@ -10,7 +10,7 @@
   const dataDe = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
   const rotulo = d => d.getDate() + '/' + (d.getMonth() + 1);
   const pct = (c, t) => t ? Math.round(c / t * 100) : null;
-  const nome = h => (LB.nomeHabilidade ? LB.nomeHabilidade(h) : h);
+  const nome = h => LB.nomeHabilidade(h);
 
   // registros: respostas guardadas; diasMissao: datas com missão completa; noCaderno: total no caderno
   function calcular(registros, hoje, diasMissao, noCaderno) {

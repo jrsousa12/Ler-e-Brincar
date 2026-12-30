@@ -17,10 +17,9 @@ const { novaPagina, abrirApp } = require('./_navegador');
   ok(/<circle/.test(pessoa) && pessoa.includes('id="cab"') && pessoa.includes('id="boca"'), 'molde de pessoa: rosto, cabelo e boca');
   ok(await ev(() => LB.figurasMoldes.bichoRedondo({ orelhas: 'tipo-que-nao-existe', cor: '#F00' })).then(s => typeof s === 'string'), 'orelha de tipo desconhecido não quebra o bicho');
 
-  // 2) Ícones: nome desconhecido usa o da missão; definições de SVG por desenho quando não há página
-  const icone = await ev(() => [LB.icones.svg('nao-existe', 30), LB.icones.svg('missao', 30)]);
-  ok(icone[0] === icone[1] && /width="30"/.test(icone[0]), 'ícone desconhecido vira o da missão, no tamanho pedido');
-  ok(/width="28"/.test(await ev(() => LB.icones.svg('missao'))), 'ícone sem tamanho usa 28');
+  // 2) Ícones: emoji sem arquivo nem desenho fica como veio; definições de SVG por desenho quando não há página
+  const icone = await ev(() => [LB.icones.figura('🫥', 30), LB.icones.figura('🍎', 30)]);
+  ok(icone[0] === '🫥' && /maca\.svg/.test(icone[1]) && /width="30"/.test(icone[1]), 'emoji sem figura fica; com arquivo vira o SVG no tamanho pedido');
   const defs = await ev(() => {
     Object.defineProperty(document, 'body', { get: () => null, configurable: true });   // como fora da página (folha de imprimir)
     const r = [LB.svgDefs.para('<rect fill="url(#lb-luz)"/><rect fill="url(#lb-luz)"/>'), LB.svgDefs.para('<rect fill="red"/>'), LB.svgDefs.para('<rect fill="url(#lb-nao-existe)"/>')];
@@ -30,15 +29,9 @@ const { novaPagina, abrirApp } = require('./_navegador');
   ok(/^<defs>.*<\/defs>$/.test(defs[0]) && (defs[0].match(/id="lb-luz"/g) || []).length === 1, 'sem página: leva só as definições usadas, sem repetir');
   ok(defs[1] === '' && defs[2] === '', 'sem definição usada (ou desconhecida): nada');
 
-  // 3) Gráfico: sem os ícones, usa as figuras; sem figura, o próprio emoji
-  const graf = await ev(() => {
-    const ic = LB.icones; LB.icones = null;
-    const fig = LB.figuras; LB.figuras = { tem: e => e === '🍎', svg: () => '<svg class="lb-icone"></svg>' };
-    const s = LB.graficoDesenho({ titulo: 'Frutas', barras: [{ e: '🍎', nome: 'maçã', valor: 2, cor: '#F00' }, { e: '★', nome: 'estrela', valor: 1, cor: '#0F0' }] });
-    LB.icones = ic; LB.figuras = fig;
-    return s;
-  });
-  ok(graf.includes('class="gr-svg"') && graf.includes('★'), 'gráfico: figura vetorial ou o próprio emoji');
+  // 3) Gráfico: figura com arquivo SVG ou o próprio emoji
+  const graf = await ev(() => LB.graficoDesenho({ titulo: 'Frutas', barras: [{ e: '🍎', nome: 'maçã', valor: 2, cor: '#F00' }, { e: '★', nome: 'estrela', valor: 1, cor: '#0F0' }] }));
+  ok(/maca\.svg/.test(graf) && graf.includes('★'), 'gráfico: figura SVG ou o próprio emoji');
 
   // 4) Régua: cada objeto tem o seu desenho (lápis, borracha, clipe, canetinha, palito, giz, folha); desconhecido vira uma barra
   const nomes = ['lapis', 'borracha', 'clipe', 'canetinha', 'palito', 'giz', 'folha', 'objeto-sem-desenho'];

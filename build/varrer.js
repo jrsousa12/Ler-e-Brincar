@@ -14,9 +14,9 @@ const path = require('path');
 const { analisar, corrigirEspacos } = require('./varrer-regras');
 const { sobras } = require('./varrer-sobras');
 
-const RAIZ = path.join(__dirname, '..');
+const RAIZ = process.env.PROJETO_RAIZ || path.join(__dirname, '..');   // pasta de teste pelo ambiente (testes/t_varrer.js)
 const FICHA = JSON.parse(fs.readFileSync(path.join(__dirname, 'fichas/varrer.json'), 'utf8'));
-const RELATORIO = path.join(RAIZ, 'build/previas/varredura.txt');
+const RELATORIO = path.join(process.env.PREVIAS_PASTA || path.join(RAIZ, 'build/previas'), 'varredura.txt');
 const ESPACOS = ['espaco_no_fim', 'tabulacao', 'linhas_em_branco', 'sem_quebra_final', 'quebra_windows'];
 
 const posix = (p) => p.split(path.sep).join('/');

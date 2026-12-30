@@ -107,5 +107,39 @@ ok(ctxT.missao.value.foco === focoHab, 'foco novo refaz a missão não começada
 mt.marcarPasso(0); ctxT.ajustes.value.foco = ''; mt.garantir();
 ok(ctxT.missao.value.foco === focoHab && ctxT.missao.value.feitos[0], 'missão já começada não muda com o foco');
 
+// Casos raros da missão: tudo já feito, muitas revisões, itens sem nível e habilidade sem faixa, botões da tela.
+{
+  const feitos = {}; [...LB.historias, ...LB.lp, ...LB.mat, ...LB.colorir].forEach(x => { feitos[x.id] = true; });
+  const ctxR = { concluidos: ref(feitos), caderno: ref(K.vazio()), missao: ref(null), diasMissao: ref([]), ajustes: ref({}) };
+  LB.usarMissao(ctxR).garantir();
+  ok(ctxR.missao.value.passos.filter(Boolean).length === 8, 'tudo já feito: a missão sorteia entre todos');
+  let c4 = K.vazio(); LB.lp.slice(0, 4).forEach(x => { c4 = K.anotar(c4, x, false, 'd'); });
+  const ctx4 = { concluidos: ref({}), caderno: ref(c4), missao: ref(null), diasMissao: ref([]) };
+  LB.usarMissao(ctx4).garantir();
+  ok(ctx4.missao.value.passos.filter(p => p.revisao && p.tipo === 'lp').length === 2, '4 no caderno: 2 revisões');
+  const real = LB.CONTEUDO;
+  const lpz = [1, 2, 3].map(i => ({ id: 'zl' + i, materia: 'lingua-portuguesa', habilidadeBNCC: 'ZZ' }));
+  const matz = [{ id: 'zm0', materia: 'matematica', habilidadeBNCC: 'ZZ', nivel: 1 }, ...[1, 2, 3].map(i => ({ id: 'zm' + i, materia: 'matematica', habilidadeBNCC: 'ZZ', nivel: 5 }))];
+  LB.CONTEUDO = { stories: real.stories, colorir: real.colorir, activities: [...lpz, ...matz] };
+  const ctxZ = { concluidos: ref({ zl1: true, zl2: true, zl3: true }), caderno: ref(K.vazio()), missao: ref(null), diasMissao: ref([]),
+    irPara: t => { ctxZ.tela = t; }, falarSozinho: f => { ctxZ.fala = f; }, passoAtivo: ref(-1), estrelas: ref(0), ajustes: ref({ som: false }),
+    abrir: { historia: () => { ctxZ.aberto = 'historia'; }, colorir: () => { ctxZ.aberto = 'colorir'; }, atividade: () => { ctxZ.aberto = 'atividade'; } } };
+  const mz = LB.usarMissao(ctxZ); mz.garantir();
+  const ps = ctxZ.missao.value.passos;
+  ok(ps.filter(p => p.tipo === 'lp').length === 3, 'itens sem nível já feitos: entram assim mesmo');
+  ok(ps.filter(p => p.tipo === 'mat').length === 3, 'nível longe demais: entra quando não sobra outro');
+  const pub = mz.publico;
+  pub.fazerPasso(0); ok(ctxZ.aberto === 'historia', 'passo da história abre a história');
+  pub.fazerPasso(7); ok(ctxZ.aberto === 'colorir', 'passo do desenho abre o desenho');
+  ctxZ.aberto = ''; pub.fazerPasso(99); ok(ctxZ.aberto === '', 'passo que não existe não abre nada');
+  const st = globalThis.setTimeout; let festa = null;
+  LB.festa = { grande: som => { festa = som; } }; globalThis.setTimeout = f => f();
+  ps.forEach((x, i) => mz.marcarPasso(i));
+  globalThis.setTimeout = st;
+  ok(festa === false && ctxZ.estrelas.value === 3, 'missão completa: festa (sem som) e 3 estrelas');
+  pub.abrirMissao(); ok(ctxZ.tela === 'missao' && /completa/.test(ctxZ.fala), 'missão completa: o mascote diz para voltar amanhã');
+  LB.CONTEUDO = real;
+}
+
 console.log(falhas ? `t_caderno: ${falhas} falha(s)` : `t_caderno: OK (fraca na missão: ${comPeso} × ${semPeso} sem peso; nível subido: ${noNivel} × ${semNivel})`);
 process.exit(falhas ? 1 : 0);

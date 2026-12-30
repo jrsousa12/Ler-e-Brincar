@@ -15,7 +15,7 @@ LB.figuras = (function () {
     const item = D[norm(emoji)];
     if (!item) return emoji;
     const s = tam || 28;
-    const defs = LB.svgDefs ? LB.svgDefs.para(item.c) : '';
+    const defs = LB.svgDefs.para(item.c);
     return '<svg class="lb-icone" viewBox="' + item.vb + '" width="' + s + '" height="' + s + '" aria-hidden="true">' + defs + item.c + '</svg>';
   }
 

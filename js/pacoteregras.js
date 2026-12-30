@@ -12,7 +12,7 @@ LB.pacoteRegras = (function () {
   const REVISAO_POR_PACOTE = 2;
   const OPCAO_LONGA = 8;   // letras: acima disso, os botões ficam um embaixo do outro
 
-  const nomeDe = h => LB.nomeHabilidade ? LB.nomeHabilidade(h, 'Desafios') : 'Desafios'; // js/nomeshab.js
+  const nomeDe = h => LB.nomeHabilidade(h, 'Desafios'); // js/nomeshab.js
   const nivelDe = i => i.nivel || 1;
 
   function embaralhar(lista, rnd) {

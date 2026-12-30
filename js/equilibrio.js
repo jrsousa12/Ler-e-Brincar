@@ -22,7 +22,6 @@ LB.equilibrio = (function () {
     const cont = usos[n] || (usos[n] = Array(n).fill(0));
     const menor = Math.min(...cont);
     let candidatos = cont.map((c, i) => i).filter(i => cont[i] === menor && (n < 3 || i !== ultimo[n]));
-    if (!candidatos.length) candidatos = cont.map((c, i) => i).filter(i => cont[i] === menor);
     const escolhido = candidatos[Math.floor(aleatorio() * candidatos.length)];
     cont[escolhido] += 1;
     ultimo[n] = escolhido;

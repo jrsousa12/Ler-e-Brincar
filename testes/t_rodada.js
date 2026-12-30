@@ -147,5 +147,16 @@ let mexeu = 0;
 for (let i = 0; i < fixas.length; i++) { if (rf.pergunta.value.opcoes[0] !== 'par') mexeu++; rf.escolher('par'); if (i < fixas.length - 1) rf.seguir(); }
 ok(mexeu === 0, 'opcoesFixas: os botões ficam onde estão');
 
+// Jogo de banco sem título e fora das matérias: registra pelo id, avisa o banco todo e volta ao Início
+const regs = [];
+caixa.LB.tentativas = { registrar: t => regs.push(t) };
+const rb = caixa.LB.rodada(ctx, { id: 'solto', habilidade: 'EF02MA01', banco: () => 1, chave: d => d.nome,
+  sortear: () => [{ nome: 'x', certa: 1 }], textos: { erro: () => 'n', acerto: () => ['s', ''] } });
+ok(rb.pergunta.value === null, 'antes de abrir: sem pergunta');
+rb.abrir(); rb.escolher(1);
+ok(regs[0].titulo === 'solto' && /todo o banco/.test(rb.mensagem.value), 'banco acertado todo: aviso; título é o id');
+ctx.terminou = null; rb.concluir();
+ok(ctx.terminou === 'home', 'brincadeira sem matéria volta ao Início');
+
 console.log(falhas ? `t_rodada: ${falhas} falha(s)` : 't_rodada: OK');
 process.exit(falhas ? 1 : 0);
