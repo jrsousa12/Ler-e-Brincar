@@ -75,7 +75,6 @@ function confereFiguras(a) {
 
 const vistos = new Map();
 function repetido(codigo, chave, id) {
-  if (!chave) return;
   const k = codigo + '|' + chave;
   if (vistos.has(k)) avisa(id, codigo, `igual a ${vistos.get(k)}: ${chave}`);
   else vistos.set(k, id);

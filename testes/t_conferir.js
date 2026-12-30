@@ -63,6 +63,28 @@ const s2 = spawnSync('node', [path.join(raiz, 'build/conferir.js')],
   { env: Object.assign({}, process.env, { CONTEUDO_RAIZ: pasta, FICHA_QUALIDADE: fichaTeste }), encoding: 'utf8' }).stdout;
 ok(!/falta_figura/.test(s2), 'ignorar na ficha esconde o aviso');
 
+ok(/OK: nenhum aviso/.test(roda('--tipo', 'nao_existe').stdout), 'tipo sem avisos: OK');
+
+// Casos raros: ficha sem limite por nível nem nome do aviso; questão sem enunciado, opções ou explicação; figura sem um lado
+const f3 = JSON.parse(JSON.stringify(ficha));
+f3.ignorar = {}; delete f3.limites.enunciado_nivel2; delete f3.limites.enunciado_nivel3; delete f3.nomes.texto_longo;
+const ficha3 = path.join(pasta, 'ficha3.json');
+fs.writeFileSync(ficha3, JSON.stringify(f3));
+const longo = 'x'.repeat(f3.limites.enunciado + 1);
+const pasta3 = path.join(pasta, 'raros');
+fs.mkdirSync(pasta3);
+const raros = {
+  historias: [], colorir: [], silabas: [],
+  lp: [lp('lp-010', p(['a', 'b', 'c'], 0, longo)), lp('lp-011', { ...p(['a', 'b', 'c'], 0, longo), nivel: 3 }), lp('lp-012', { ...p(['a', 'b', 'c'], 0, longo), nivel: undefined }),
+       lp('lp-013', { tipo: 'multipla', correta: 0, explicacao: 'x'.repeat(f3.limites.explicacao + 1) })],
+  mat: [mat('mat-010', 2, 'Tinha 3 e ganhou 2.', [4, 5, 6], 5, undefined, { esquerda: '🍎🍎🍎', operador: '+' })]
+};
+for (const [nome, lista] of Object.entries(raros)) fs.writeFileSync(path.join(pasta3, nome + '.js'), `LB.${nome} = ${JSON.stringify(lista)};`);
+const s3 = spawnSync('node', [path.join(raiz, 'build/conferir.js'), '--todos'], { env: Object.assign({}, process.env, { CONTEUDO_RAIZ: pasta3, FICHA_QUALIDADE: ficha3 }), encoding: 'utf8' }).stdout;
+for (const id of ['lp-010', 'lp-011', 'lp-012']) ok(new RegExp(id + ': enunciado com \\d+ letras \\(até ' + f3.limites.enunciado + '\\)').test(s3), id + ': sem limite do nível, usa o geral');
+ok(/lp-013: explicação com/.test(s3) && /- texto_longo \(\d+\): \n/.test(s3), 'explicação longa e aviso sem nome na ficha · ' + s3.split('\n').find(l => l.startsWith('- texto_longo')));
+ok(/mat-010: certa 5/.test(s3), 'conta sem explicação: avisa que falta a resposta');
+
 fs.rmSync(pasta, { recursive: true });
 console.log(falhas ? `t_conferir: ${falhas} falha(s)` : 't_conferir: OK');
 process.exit(falhas ? 1 : 0);

@@ -88,6 +88,34 @@ for (const [motor, linhas] of Object.entries(exemplos)) {
   c.apagar();
 }
 
+// Casos raros dos dados: tema sem questões, série sem tema, níveis vazios, histórias sem nível, tela com mais Matemática
+{
+  const Dd = require('../build/pedir-dados');
+  ok(Dd.pastaPedidos() === (process.env.PEDIDOS_RAIZ || path.join(__dirname, '..', 'build/pedidos')), 'sem PEDIDOS_RAIZ: pasta build/pedidos');
+  const antes = process.env.CONTEUDO_RAIZ;
+  process.env.CONTEUDO_RAIZ = tmp;   // pasta sem ordem.js
+  ok(Dd.ordem().length === 0, 'sem ordem.js: lista vazia');
+  if (antes === undefined) delete process.env.CONTEUDO_RAIZ; else process.env.CONTEUDO_RAIZ = antes;
+  const semItens = Dd.ficha.temas.mat.find(x => !require('../build/carregar')().mat.some(q => q.habilidadeBNCC === x.bncc));
+  if (semItens) ok(Dd.tema('mat', { bncc: semItens.bncc }).tem === 0, 'tema sem questões: tem 0');
+  ok(/nenhum tema de mat da série 9/.test((() => { try { Dd.tema('mat', { serie: 9 }); } catch (e) { return e.message; } })()), 'série sem tema: erro explicado');
+  ok(Dd.repartir(10, {}).reduce((a, x) => a + x.qtd, 0) === 10, 'repartir sem itens em nenhum nível');
+  ok(Dd.historias({ nivel: 1 }).serie === 2, 'histórias do nível 1: 2º ano');
+  const ch = copia('build/pedir.js');
+  fs.writeFileSync(path.join(ch.pasta, 'historias.js'), 'LB.historias = [];\n');
+  const rh = (() => { try { return execFileSync('node', [path.join(raiz, 'build/pedir.js'), 'historia'], { env: { ...env, CONTEUDO_RAIZ: ch.pasta } }).toString(); } catch (e) { return 'SAIU ' + e.stdout; } })();
+  ok(/0 histórias já existem; pedido: nível 3 /.test(rh), 'sem nenhuma história: pede o nível 3 primeiro · ' + rh.split('\n')[0]);
+  ch.apagar();
+  const tela = path.join(tmp, 'materias.js');
+  fs.writeFileSync(tela, ['<!-- PORTUGUÊS -->', '<button class="bloco-brincadeira" @click="abrirSilabas"><span aria-hidden="true">🧩</span>Monte a Palavra</button>',
+    '<!-- MATEMÁTICA -->', '<button class="bloco-brincadeira" @click="abrirTrem"><span aria-hidden="true">🚂</span>Trem</button>',
+    '<button class="bloco-brincadeira" @click="abrirMercado"><span aria-hidden="true">🛒</span>Mercado</button>'].join('\n'));
+  const br = Dd.brincadeiras(tela);
+  ok(br.existem.length === 3 && br.materia === 'lp', 'tela com mais Matemática: sugere Português');
+  fs.writeFileSync(tela, fs.readFileSync(tela, 'utf8').split('\n').slice(0, 4).join('\n'));
+  ok(Dd.brincadeiras(tela).materia === 'mat', 'empate: sugere Matemática');
+}
+
 fs.rmSync(tmp, { recursive: true });
 console.log(falhas ? falhas + ' falha(s)' : 'OK: pedidos para outra IA conferidos');
 process.exitCode = falhas ? 1 : 0;

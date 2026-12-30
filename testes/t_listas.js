@@ -48,6 +48,13 @@ ok(/não termina em ÃO/.test(erro('rimas', 'ÃO | MÃO ✋ | GATO 🐱')), 'rim
 ok(/um só sinal/.test(erro('pontuacao', 'Que susto! Corra! | 😱')), 'dois sinais na frase é recusado');
 ok(/de 2 a 7 palavras/.test(erro('frases', 'Sol. | ☀️')), 'frase de 1 palavra é recusada no Monte a frase');
 ok(/emoji/.test(erro('frases', 'O sapo pula. | sapo')), 'emoji com letras é recusado');
+const recusas = [['pontuacao', 'Só a frase.', 'precisa de 2 campos'], ['rimas', 'ÃO', 'precisa de 2 a 30 campos'], ['frases', 'o sapo pula. | 🐸', 'letra maiúscula'],
+  ['ortografia', 'PA[SS] | 🐾 | s', 'SS só entre duas vogais'], ['ortografia', 'CA[N]A | 🛶 | m', 'só no fim da sílaba'], ['ortografia', '[GU]ATO | 🐱 | g', 'GU antes de E e I'],
+  ['rimas', 'ao | MÃO ✋ | PÃO 🍞', 'o 1º campo é o final'], ['rimas', 'ÃO | MÃO | PÃO 🍞', 'cada palavra'], ['rimas', 'ÃO |  | PÃO 🍞', 'cada palavra'],
+  ['ortografia', 'CARRO | 🚗 | r', 'entre colchetes'], ['ortografia', 'CA[RR]O | 🚗 | x', 'regra deve ser'], ['ortografia', 'CA[S]A | 🏠 | r', 'o que falta é R ou RR'],
+  ['ortografia', 'CA[RR]O | carro | r', 'falta um emoji']];
+for (const [nome, linha, msg] of recusas) ok(erro(nome, linha).includes(msg), nome + ' recusa "' + linha + '": ' + msg + ' · ' + erro(nome, linha));
+ok(/lista desconhecida: nada/.test((() => { try { R.lista('nada'); } catch (e) { return e.message; } })()), 'lista desconhecida dá erro');
 
 // Gravar: junta no grupo que já existe, cria grupo novo, tira repetidas, recusa linha ruim
 const resp = path.join(tmp, 'rimas.txt');
@@ -73,6 +80,25 @@ const jo = RL.lista('ortografia').juntar([['CA[RR]O', '🚗', 'r', 1]], [['CA[RR
 ok(jo.somados === 1 && jo.repetidos === 1, 'ortografia: junta sem repetir');
 const jr = RL.lista('rimas').juntar([], [['ÃO', 'MÃO ✋']]);
 ok(jr.somados === 0 && jr.repetidos === 1, 'rima de uma palavra só não vira grupo');
+
+// Casos raros da linha de comando, noutra pasta: listas vazias, sw.js sem VERSAO, arquivo que falta, nada novo
+const tmp2 = fs.mkdtempSync(path.join(os.tmpdir(), 'listas2-'));
+const env2 = { ...process.env, LISTAS_ARQ: path.join(tmp2, 'listas.js'), SW_ARQ: path.join(tmp2, 'sw.js'), LISTAS_PEDIDOS: path.join(tmp2, 'pedidos') };
+fs.writeFileSync(env2.LISTAS_ARQ, 'LB.listas = { rimas: [], pontuacao: [], frases: [], ortografia: [] };\n');
+fs.writeFileSync(env2.SW_ARQ, '// sem VERSAO\n');
+const rodar2 = (...a) => { try { return execFileSync(process.execPath, [path.join(raiz, 'build/listas.js'), ...a], { env: env2, encoding: 'utf8' }); } catch (e) { return e.stdout + 'SAIU ' + e.status; } };
+ok(/^pontuacao: 0 frases$/m.test(rodar2()), 'painel com lista vazia: sem contagem por nível');
+ok(/mais \d+ frases/.test(rodar2('pedir', 'frases')), 'pedir sem --qtd usa a quantidade da ficha');
+ok(/Arquivo não encontrado: .*SAIU 1/s.test(rodar2('gravar', 'frases', path.join(tmp2, 'nada.txt'))), 'gravar sem a resposta: arquivo não encontrado');
+const resp2 = path.join(tmp2, 'frases.txt');
+fs.writeFileSync(resp2, 'O gato pula alto. | 🐱\n');
+ok(!/SAIU/.test(rodar2('gravar', 'frases', resp2)), 'prévia sem problema termina bem');
+ok(/VERSAO $/m.test(rodar2('gravar', 'frases', resp2, '--gravar')), 'sw.js sem VERSAO: grava e não inventa versão');
+ok(/Nada novo para gravar.*SAIU 1/s.test(rodar2('gravar', 'frases', resp2, '--gravar')), 'gravar de novo: nada novo');
+ok(/ERRO: lista desconhecida.*SAIU 1/s.test(rodar2('ver', 'nada')), 'lista desconhecida: erro explicado');
+const cam = require(path.join(raiz, 'build/listas.js')).caminhos();
+ok(cam.listas === path.join(raiz, 'conteudo/listas.js') && cam.sw === path.join(raiz, 'sw.js') && cam.pedidos === path.join(raiz, 'build/pedidos/listas'), 'sem pastas de teste: usa as do projeto');
+fs.rmSync(tmp2, { recursive: true, force: true });
 
 fs.rmSync(tmp, { recursive: true, force: true });
 console.log(falhas ? falhas + ' falha(s) em t_listas' : 't_listas: OK');

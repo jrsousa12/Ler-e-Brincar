@@ -32,6 +32,19 @@ ok(i.correta === 1 && i.habilidadeBNCC === 'EF35LP04' && i.titulo === 'Inferênc
 ok(g.montar('sinonimo | Igual a "alegre"? | *Contente | Triste | Bravo | Contente é alegre. | nivel=3 | titulo=Sinônimo fácil').nivel === 3, 'chave=valor muda o nível');
 for (const ruim of ['xyz | a | b', 'troca | sem lacuna', 'grafia | tampa', 'inferencia | E? | A | B | C | x', 'inferencia | E? | *A | B | C', 'silabas | cavalo']) ok(recusa(ruim), 'deveria recusar: ' + ruim);
 
+// 1b. Casos raros dos moldes
+ok(g.montar('grafia | casa | erradas=caza/kasa').opcoes.includes('kasa'), 'grafia: erradas= dadas à mão');
+const recusas = { 'troca': 'marque a resposta', 'grafia': 'falta a palavra', 'palavra | O gato dormiu.': 'use: palavra | texto',
+  'palavra | A fei-ra abriu. | Qual palavra? | fei-ra': 'com sílabas separadas', 'palavra | O ninho e o gato. | Qual tem "nh"? | gato | tem=nh | erradas=ninho/o': 'não tem "nh"',
+  'silabas': 'separe as sílabas', 'alfabetica': 'dê 3 palavras', 'inferencia |  | *A | B | C | Explica.': 'falta o enunciado',
+  'inferencia | E? | *Casa | casa | Bola | Explica.': 'opções repetidas' };
+for (const [linha, msg] of Object.entries(recusas)) ok(recusa(linha).includes(msg), 'recusa "' + linha + '": ' + msg + ' · ' + recusa(linha));
+const pal = g.montar('palavra | A menina comprou uma boneca nova na feira. | O que ela comprou? | boneca');
+ok(pal.explicacao === '"boneca" é a palavra do texto que responde à pergunta.' && pal.opcoes.length === 3, 'palavra sem tem=: erradas do texto e explicação padrão');
+ok(g.montar('silabas | sol').explicacao === 'SOL: 1 sílaba.', 'silabas: palavra de uma sílaba');
+const longa = g.montar('inferencia | ' + 'A menina olhou o céu escuro e pegou o guarda-chuva antes de sair. '.repeat(4) + 'O que ela pensou? | *Que ia chover | Que ia nevar | Que fazia sol | O céu escuro indica chuva.');
+ok(longa._avisos.some(x => /enunciado com \d+ letras/.test(x)), 'enunciado longo vira aviso');
+
 // 2. Gravar numa cópia e passar no validador
 const c = copia('build/gerar-lp.js');
 const ped = c.pedido('# teste\ntroca | Ele comeu [mais] pão.\ngrafia | cachorro | 🐶\nsilabas | ja-ne-la | 🪟\ninferencia | A rua estava molhada de manhã. O que aconteceu? | *Choveu | Nevou | Fez sol | Rua molhada indica chuva.\n');

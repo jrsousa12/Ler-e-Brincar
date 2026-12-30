@@ -65,6 +65,16 @@ ok(JSON.parse(cp.ler('registro.jsonl').trim()).tipos.join() === 'contrario,parci
 ok(cp.validar().cod === 0, 'validador aceita o conteúdo ajustado');
 fs.writeFileSync(folha, id + ' | *Lavou as laranjas e coou o suco. | Não. {contrario} | Só lavou as laranjas, sem coar. {parcial}\n');
 ok(node('build/ajustar-lp.js', ['--aplicar', folha, '--gravar']).includes('nada gravado'), 'com recusa, nada é gravado');
+// Casos raros: item que não existe, sem *, errada sem {tipo}; explicação nova; faixa de ids, todo o Português, item sem texto e de outro tipo
+fs.writeFileSync(folha, ['lp-99999 | *a | b {x} | c {y}', id + ' | a | b | c', id + ' | *Lavou as laranjas e coou o suco. | Espremeu as laranjas sem lavar. | Só lavou as laranjas, sem coar. {parcial}'].join('\n') + '\n');
+const rar = node('build/ajustar-lp.js', ['--aplicar', folha]);
+ok(rar.includes('RECUSADO lp-99999: não existe') && rar.includes('RECUSADO ' + id + ': precisa de 3 opções') && (rar.match(/RECUSADO/g) || []).length === 3, 'recusa item que não existe, linha sem * e errada sem {tipo}');
+fs.writeFileSync(folha, id + ' | *Lavou as laranjas e coou o suco. | Espremeu as laranjas sem lavar. {contrario} | Só lavou as laranjas, sem coar. {parcial} | explicacao=Lavar e coar mostram o cuidado de Pedro.\n');
+ok(node('build/ajustar-lp.js', ['--aplicar', folha, '--gravar']).includes('gravado') && cp.ler('lp.js').includes('Lavar e coar mostram o cuidado de Pedro.'), 'grava a explicação nova');
+node('build/item.js', ['lp-001', 'tipo=multipla', 'enunciado=Qual pista mostra o cuidado dele?', 'opcoes:=["Ele lavou as laranjas e coou o suco com muito cuidado na cozinha.","Não.","Sim."]', 'correta:=0']);
+node('build/item.js', ['lp-002', 'tipo=completar']);
+ok(node('build/ajustar-lp.js', ['lp-001..lp-002']).includes('1 item') && fs.readFileSync(folha, 'utf8').includes('# texto: (sem texto)'), 'faixa de ids: pula o que não é de escolha e mostra item sem texto');
+ok(/\d+ item\(ns\) precisam/.test(node('build/ajustar-lp.js', [])), 'sem ids: confere todo o Português');
 cp.apagar();
 
 // 5. Histórias (build/ajustar-historia.js): pergunta com certa comprida entra na folha, é reescrita e gravada

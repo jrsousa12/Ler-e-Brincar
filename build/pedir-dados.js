@@ -67,8 +67,8 @@ function historias(op) {
 }
 
 // Brincadeiras que já existem (lidas dos botões das telas Português e Matemática) e a matéria com menos
-function brincadeiras() {
-  const linhas = fs.readFileSync(path.join(raiz, 'js/moldes/materias.js'), 'utf8').split('\n');
+function brincadeiras(arq = path.join(raiz, 'js/moldes/materias.js')) {   // arq: tela de mentira, nos testes
+  const linhas = fs.readFileSync(arq, 'utf8').split('\n');
   const lista = [];
   let materia = '', brincadeira = false;
   for (const l of linhas) {
@@ -76,8 +76,8 @@ function brincadeiras() {
     else if (l.includes('<!-- MATEMÁTICA -->')) materia = 'mat';
     else if (l.includes('<!-- PRÊMIOS -->')) materia = '';
     if (l.includes('bloco-brincadeira')) brincadeira = /@click="abrir(?!Questoes)/.test(l);   // Histórias, Questões e Contas não são brincadeiras
-    const m = l.match(/aria-hidden="true"(?: v-html="icone\('([^']+)'[^"]*\)")?>(?:([^<]*)|<img[^>]*src="icones\/ui\/([^."]+)\.(?:webp|svg)"[^>]*>)<\/span>([^<]+)</);
-    if (m && materia && brincadeira) lista.push({ emoji: m[2] || m[3] || m[1], nome: m[4].trim(), materia });
+    const m = l.match(/aria-hidden="true">(?:([^<]*)|<img[^>]*src="icones\/ui\/([^."]+)\.(?:webp|svg)"[^>]*>)<\/span>([^<]+)</);
+    if (m && materia && brincadeira) lista.push({ emoji: m[1] || m[2], nome: m[3].trim(), materia });
   }
   const mat = lista.filter(b => b.materia === 'mat').length, lp = lista.filter(b => b.materia === 'lp').length;
   return { existem: lista, materia: mat <= lp ? 'mat' : 'lp' };

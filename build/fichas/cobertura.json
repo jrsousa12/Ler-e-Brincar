@@ -19,12 +19,12 @@
   "build/ajustar-lp.js": {
    "linhas": 76,
    "sem": 0,
-   "caminhos": 10
+   "caminhos": 0
   },
   "build/ajustar-mat-regras.js": {
    "linhas": 71,
    "sem": 0,
-   "caminhos": 10
+   "caminhos": 9
   },
   "build/ajustar-mat.js": {
    "linhas": 74,
@@ -64,7 +64,7 @@
   "build/antes-depois.js": {
    "linhas": 75,
    "sem": 0,
-   "caminhos": 5
+   "caminhos": 4
   },
   "build/apagar-item.js": {
    "linhas": 12,
@@ -147,9 +147,9 @@
    "caminhos": 8
   },
   "build/conferir.js": {
-   "linhas": 81,
+   "linhas": 80,
    "sem": 0,
-   "caminhos": 12
+   "caminhos": 0
   },
   "build/desenho.js": {
    "linhas": 42,
@@ -189,12 +189,12 @@
   "build/gerar-historia.js": {
    "linhas": 65,
    "sem": 0,
-   "caminhos": 14
+   "caminhos": 0
   },
   "build/gerar-lp.js": {
    "linhas": 110,
    "sem": 0,
-   "caminhos": 15
+   "caminhos": 1
   },
   "build/gerar-mat.js": {
    "linhas": 91,
@@ -224,12 +224,12 @@
   "build/importar-lp.js": {
    "linhas": 55,
    "sem": 0,
-   "caminhos": 14
+   "caminhos": 0
   },
   "build/importar-mat.js": {
    "linhas": 90,
    "sem": 0,
-   "caminhos": 12
+   "caminhos": 1
   },
   "build/importar-zip-regras.js": {
    "linhas": 58,
@@ -249,12 +249,12 @@
   "build/listas-regras.js": {
    "linhas": 104,
    "sem": 0,
-   "caminhos": 14
+   "caminhos": 0
   },
   "build/listas.js": {
    "linhas": 75,
    "sem": 0,
-   "caminhos": 10
+   "caminhos": 0
   },
   "build/nova-brincadeira.js": {
    "linhas": 80,
@@ -264,12 +264,12 @@
   "build/pedido.js": {
    "linhas": 69,
    "sem": 0,
-   "caminhos": 6
+   "caminhos": 5
   },
   "build/pedir-dados.js": {
    "linhas": 69,
    "sem": 0,
-   "caminhos": 11
+   "caminhos": 0
   },
   "build/pedir.js": {
    "linhas": 94,

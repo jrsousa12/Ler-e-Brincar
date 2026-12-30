@@ -33,6 +33,27 @@ ok(r.cod === 0 && r.saida.includes('1 atividade(s)'), 'grava 1 história: ' + r.
 ok(c.validar().saida.includes('OK'), 'validador aceita o que foi gravado');
 ok(c.rodar([ped, '--gravar']).cod === 1, 'gravar de novo recusa (título repetido)');
 ok(c.rodar([c.pedido('texto solto\n= Título | 📖\n')]).cod === 1, 'linha antes da primeira história dá erro');
+ok(c.rodar([]).saida.startsWith('Uso:'), 'sem pedido mostra o uso');
+
+// Casos raros: cabeçalho e perguntas incompletos; avisos (frase longa, sem inferência, título curto); padrões de ano e BNCC
+const corpo = linhas.slice(1, 4);
+ok(recusa(['= Sem emoji', ...linhas.slice(1)]).includes('cabeçalho'), 'cabeçalho sem emoji: recusa');
+ok(recusa([linhas[0], ...corpo, '? | *A | B | C | Explica.', ...linhas.slice(5)]).includes('sem enunciado'), 'pergunta sem enunciado: recusa');
+ok(recusa([linhas[0], ...corpo, '? Quem? | *A | B | C', ...linhas.slice(5)]).includes('sem explicação'), 'pergunta sem explicação: recusa');
+const longa = 'Pedro ' + 'e Ana '.repeat(12) + 'foram à feira.';
+const h2 = g.montar(['= Bolo | 🍰 | ano=3 | bncc=EF35LP04', longa, ...corpo.slice(1), linhas[4], linhas[5], linhas[6].replace(/^!/, '?')]);
+ok(h2._avisos.some(a => a.startsWith('frase longa')) && h2._avisos.includes('nenhuma pergunta de inferência (!)') && h2._avisos.includes('título com 1 palavras'), 'avisos: frase longa, sem inferência e título curto · ' + h2._avisos.join(' | '));
+ok(h2.anoEscolar === 3 && h2.habilidadesBNCC.join() === 'EF35LP04', 'ano= e bncc= do cabeçalho');
+const h3 = g.montar(['= O bolo da tia | 🍰 | nivel=1', ...linhas.slice(1)]);
+ok(h3.anoEscolar === 2, 'nível baixo sem ano=: 2º ano');
+
+// Linha de comando: avisos e emoji repetido; banco de histórias vazio
+const ped2 = c.pedido('= Bolo | 🍰\n' + [longa, ...corpo.slice(1), ...linhas.slice(4)].join('\n') + '\n= O pão da tia | 🍰\n' + linhas.slice(1).join('\n') + '\n');
+const r2 = c.rodar([ped2]);
+ok(/linha 1: aviso, frase longa/.test(r2.saida) && /aviso, mesmo emoji da anterior \(🍰\)/.test(r2.saida), 'CLI mostra os avisos e o emoji repetido');
+require('fs').writeFileSync(path.join(c.pasta, 'historias.js'), 'LB.historias = [\n];\n');
+const r3 = c.rodar([c.pedido(HIST + '\n')]);
+ok(r3.cod === 0 && /1 atividade\(s\): historia-01/.test(r3.saida), 'banco vazio: a primeira história é historia-01 · ' + r3.saida.trim().split('\n').pop());
 c.apagar();
 
 console.log(falhas ? `t_gerar_historia: ${falhas} falha(s)` : 't_gerar_historia: OK');

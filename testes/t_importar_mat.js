@@ -64,6 +64,22 @@ r = rodar(bom);
 const pedido = fs.readFileSync(path.join(tmp, 'mat-bom.txt'), 'utf8').split('\n').filter(l => l && !l.startsWith('#'));
 ok(r.cod === 0 && pedido.length === 2, 'lote bom vira pedido com 2 linhas');
 
+// Casos raros: campos que faltam, série sem limite próprio, conta não entendida, números grandes, sem lote
+const recusaLinha = item => { try { im.linhaDe(item, {}); return ''; } catch (e) { return e.message; } };
+ok(recusaLinha(com(conta, { emoji: undefined })).includes('falta o emoji'), 'conta sem emoji: recusa');
+ok(recusaLinha(com(escolha, { opcoes: undefined })).includes('precisa de enunciado e 3 opções'), 'escolha sem opções: recusa');
+ok(recusaLinha(com(escolha, { explicacao: '' })).includes('falta a explicação'), 'escolha sem explicação: recusa');
+ok(tem(com(conta, { enunciado: '' }), 'falta o "enunciado"'), 'sem enunciado: avisa');
+ok(tem(com(conta, { enunciado: 'No aquário havia 11 peixes. ' + 'Vovô olhou os peixes nadando. '.repeat(8) + 'Vovô levou 4. Quantos ficaram?' }), 'o máximo é'), 'enunciado longo: avisa');
+ok(im.conferirItem(com(conta, { conta: 'onze menos quatro' }), 2).length === 0, 'conta não entendida: a linha é quem recusa');
+ok(tem(com(escolha, { opcoes: ['50', '50 ', '59'] }), 'há opções repetidas'), 'opções repetidas: avisa');
+const grande = { conta: '150 + 3', resposta: 153, emoji: '🍎', enunciado: 'Havia 150 maçãs e chegaram 3. Quantas são?', fraseFinal: 'São 153 maçãs.' };
+ok(tem(grande, 'passa de 100 (limite do 2º ano)'), 'número grande para o 2º ano: avisa');
+ok(!tem(grande, 'passa de', 4), 'série sem limite próprio usa o do 3º ano (até 1000)');
+let semLote = '';
+try { execFileSync('node', [path.join(raiz, 'build/importar-mat.js')]); } catch (e) { semLote = e.stdout.toString(); }
+ok(semLote.startsWith('Uso:'), 'sem lote mostra o uso');
+
 fs.rmSync(tmp, { recursive: true, force: true });
 console.log(falhas ? falhas + ' falha(s) no importador de Matemática' : 'Importador de Matemática: tudo certo');
 process.exit(falhas ? 1 : 0);

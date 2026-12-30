@@ -4,29 +4,20 @@ Linhas de código (sem comentários nem chaves soltas) que algum teste executa d
 
 | Pasta | Arquivos | Linhas de código | Linhas sem teste | Cobertura de linhas | Caminhos sem teste |
 |---|--:|--:|--:|--:|--:|
-| build (motores) | 69 | 4193 | 0 | 100% | 353 |
+| build (motores) | 69 | 4192 | 0 | 100% | 240 |
 | js | 69 | 3320 | 0 | 100% | 0 |
 | js/moldes | 41 | 1426 | 0 | 100% | 0 |
 | js/telas | 37 | 1071 | 0 | 100% | 0 |
-| **Total** | 216 | 10010 | 0 | **100%** | **353** |
+| **Total** | 216 | 10009 | 0 | **100%** | **240** |
 
 ## Arquivos com mais linhas e caminhos sem teste (até 40)
 
 | Arquivo | Linhas | Linhas sem teste | Cobertura de linhas | Caminhos sem teste |
 |---|--:|--:|--:|--:|
-| build/gerar-lp.js | 110 | 0 | 100% | 15 |
-| build/gerar-historia.js | 65 | 0 | 100% | 14 |
-| build/importar-lp.js | 55 | 0 | 100% | 14 |
-| build/listas-regras.js | 104 | 0 | 100% | 14 |
-| build/conferir.js | 81 | 0 | 100% | 12 |
-| build/importar-mat.js | 90 | 0 | 100% | 12 |
-| build/pedir-dados.js | 69 | 0 | 100% | 11 |
-| build/ajustar-lp.js | 76 | 0 | 100% | 10 |
-| build/ajustar-mat-regras.js | 71 | 0 | 100% | 10 |
 | build/capturas.js | 56 | 0 | 100% | 10 |
-| build/listas.js | 75 | 0 | 100% | 10 |
 | build/nova-brincadeira.js | 80 | 0 | 100% | 10 |
 | build/ajustar-historia.js | 68 | 0 | 100% | 9 |
+| build/ajustar-mat-regras.js | 71 | 0 | 100% | 9 |
 | build/ajustar-mat.js | 74 | 0 | 100% | 8 |
 | build/biblioteca.js | 56 | 0 | 100% | 8 |
 | build/colorir.js | 81 | 0 | 100% | 8 |
@@ -39,20 +30,29 @@ Linhas de código (sem comentários nem chaves soltas) que algum teste executa d
 | build/pedir.js | 94 | 0 | 100% | 7 |
 | build/gerar-mat.js | 91 | 0 | 100% | 6 |
 | build/importar-zip.js | 44 | 0 | 100% | 6 |
-| build/pedido.js | 69 | 0 | 100% | 6 |
 | build/telas-certas.js | 78 | 0 | 100% | 6 |
 | build/varrer-limpar.js | 57 | 0 | 100% | 6 |
-| build/antes-depois.js | 75 | 0 | 100% | 5 |
 | build/aprender.js | 56 | 0 | 100% | 5 |
 | build/fotos-rodada.js | 60 | 0 | 100% | 5 |
 | build/importar-zip-regras.js | 58 | 0 | 100% | 5 |
+| build/pedido.js | 69 | 0 | 100% | 5 |
 | build/ajustar-comum.js | 24 | 0 | 100% | 4 |
 | build/ajustar-regras.js | 51 | 0 | 100% | 4 |
+| build/antes-depois.js | 75 | 0 | 100% | 4 |
 | build/arquivo-unico.js | 28 | 0 | 100% | 4 |
 | build/capturas-telas.js | 55 | 0 | 100% | 4 |
 | build/catalogo.js | 64 | 0 | 100% | 4 |
 | build/cobertura.js | 67 | 0 | 100% | 4 |
 | build/reformular-regras.js | 45 | 0 | 100% | 4 |
 | build/varrer-regras.js | 94 | 0 | 100% | 4 |
+| build/vetorizar.js | 90 | 0 | 100% | 4 |
+| build/antes-depois-pagina.js | 41 | 0 | 100% | 3 |
+| build/cobertura-gancho.js | 81 | 0 | 100% | 3 |
+| build/desenho.js | 42 | 0 | 100% | 3 |
+| build/figuras-lp.js | 38 | 0 | 100% | 3 |
+| build/importar-comum.js | 25 | 0 | 100% | 3 |
+| build/svg-ui.js | 75 | 0 | 100% | 3 |
+| build/tudo.js | 98 | 0 | 100% | 3 |
+| build/ajustar-enunciado.js | 85 | 0 | 100% | 2 |
 
 Limite: um "se" sem "senão" que nos testes sempre deu verdadeiro não aparece (o V8 não marca esse lado). Ver as linhas e os caminhos de um arquivo: `node build/cobertura.js --arquivo js/x.js`.

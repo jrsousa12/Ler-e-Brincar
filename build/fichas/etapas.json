@@ -96,7 +96,8 @@
     "telas": "build/telas-certas.js",
     "cobertura": "build/cobertura.js --conferir",
     "t_telas_lista": "testes/t_telas_lista.js",
-    "t_ajustar_enunciado": "testes/t_ajustar_enunciado.js"
+    "t_ajustar_enunciado": "testes/t_ajustar_enunciado.js",
+    "t_importar_lp": "testes/t_importar_lp.js"
   },
   "navegador": [
     "t_ajustes",
@@ -641,7 +642,8 @@
     ],
     "build/ajustar-regras.js": [
       "t_ajustar",
-      "t_ajustar_mat"
+      "t_ajustar_mat",
+      "t_importar_lp"
     ],
     "build/ajustar-historia.js": [
       "t_ajustar"
@@ -652,7 +654,8 @@
     ],
     "build/importar-lp.js": [
       "t_ajustar",
-      "t_ampliar"
+      "t_ampliar",
+      "t_importar_lp"
     ],
     "build/fichas/ajustar.json": [
       "t_ajustar"
@@ -1482,6 +1485,12 @@
     ],
     "testes/t_ajustar_enunciado.js": [
       "t_ajustar_enunciado"
+    ],
+    "build/importar-comum.js": [
+      "t_importar_lp"
+    ],
+    "testes/t_importar_lp.js": [
+      "t_importar_lp"
     ]
   }
 }

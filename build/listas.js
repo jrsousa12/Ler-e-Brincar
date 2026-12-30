@@ -104,5 +104,5 @@ function principal(argv) {
   return 1;
 }
 
-module.exports = { ler, escrever, principal };
+module.exports = { ler, escrever, principal, caminhos: () => ({ listas: arqListas(), sw: arqSw(), pedidos: pastaPedidos() }) };
 if (require.main === module) process.exit(principal(process.argv.slice(2)));
