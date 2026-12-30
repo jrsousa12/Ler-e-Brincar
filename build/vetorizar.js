@@ -91,12 +91,15 @@ function montarSvg(traco) {
   return { svg: '<svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">' + caminhos.join('') + linhas + '</svg>', partes: partes.length };
 }
 
-(async () => {
-  const args = process.argv.slice(2);
+// Pasta das imagens e arquivo do pedido (VETORIZAR_IMAGENS / VETORIZAR_SAIDA: teste)
+const pastaImagens = () => process.env.VETORIZAR_IMAGENS || path.join(raiz, 'build/pedidos/imagens');
+const arquivoSaida = () => process.env.VETORIZAR_SAIDA || path.join(raiz, 'build/pedidos/colorir-imagens.js');
+
+async function principal(args) {
   const gravar = args.includes('--gravar');
   let arqs = args.filter(a => !a.startsWith('--'));
   if (!arqs.length) {
-    const pasta = process.env.VETORIZAR_IMAGENS || path.join(raiz, 'build/pedidos/imagens');
+    const pasta = pastaImagens();
     arqs = fs.readdirSync(pasta).filter(f => /\.(png|jpe?g)$/i.test(f)).sort().map(f => path.join(pasta, f));
   }
   const b = await chromium.launch();
@@ -110,8 +113,11 @@ function montarSvg(traco) {
     console.log(id + ' ← ' + path.basename(arq) + ': ' + partes + ' partes para pintar, ' + Math.round(svg.length / 1024) + ' KB');
   }
   await b.close();
-  const saida = process.env.VETORIZAR_SAIDA || path.join(raiz, 'build/pedidos/colorir-imagens.js');
+  const saida = arquivoSaida();
   fs.writeFileSync(saida, '// Gerado por build/vetorizar.js: não editar à mão.\nmodule.exports = ' + JSON.stringify(pedido) + ';\n');
   const r = execFileSync('node', [path.join(__dirname, 'colorir.js'), saida, ...(gravar ? ['--gravar'] : [])], { encoding: 'utf8' });
   console.log(r.trim().split('\n').slice(-4).join('\n'));
-})();
+}
+
+if (require.main === module) principal(process.argv.slice(2));
+module.exports = { montarSvg, pastaImagens, arquivoSaida };

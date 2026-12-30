@@ -51,7 +51,7 @@ function sobras(arquivos, extras = []) {
     for (const n of nomesCriados(codigo)) {
       // Cada nome conta duas vezes (código limpo + texto original); 2 = só a própria criação.
       // Variável: conta só no arquivo (nomes como "ok" se repetem em outros). Função: no projeto todo.
-      const vezes = (n.tipo === 'variavel_sem_uso' ? doArquivo : palavras).get(n.nome) || 0;
+      const vezes = (n.tipo === 'variavel_sem_uso' ? doArquivo : palavras).get(n.nome);   // o nome está sempre no próprio código
       if (vezes <= 2 && !n.nome.startsWith('_')) {
         avisos.push({ rel: a.rel, linha: linhaDe(a.texto, n.pos), codigo: n.tipo, nome: n.nome });
       }

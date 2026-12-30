@@ -91,7 +91,7 @@ function principal(argv) {
   const { avisos, corrigidos } = varrer(arquivos, { corrigir });
   if (!escolhidos.length) avisos.push(...varrerSobras(arquivos));
   fs.mkdirSync(path.dirname(RELATORIO), { recursive: true });
-  fs.writeFileSync(RELATORIO, avisos.map((a) => `${a.rel}:${a.linha}  ${a.codigo}  ${FICHA.nomes[a.codigo] || ''}${a.nome ? ' (' + a.nome + ')' : ''}`).join('\n') + '\n');
+  fs.writeFileSync(RELATORIO, avisos.map((a) => `${a.rel}:${a.linha}  ${a.codigo}  ${FICHA.nomes[a.codigo]}${a.nome ? ' (' + a.nome + ')' : ''}`).join('\n') + '\n');
 
   if (corrigidos) console.log(`Espaços arrumados em ${corrigidos} arquivo(s).`);
   resumir(avisos).forEach((l) => console.log(l));

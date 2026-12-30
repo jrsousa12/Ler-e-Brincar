@@ -124,5 +124,27 @@ ce.apagar();
 const comprida = (c, e) => R.motivos({ tipo: 'multipla', enunciado: 'Qual?', opcoes: [c, ...e], correta: 0 }).some(m => m.startsWith('certa comprida'));
 ok(comprida('Café com leite', ['Suco', 'Chá']), 'certa de 14 letras contra erradas de 3 e 4 é comprida');
 ok(!comprida('Ela guardou comida', ['Ela viajou para o sul', 'Ela passou muita fome']), 'certa parecida com as erradas não é comprida');
+// Peças comuns e regras, casos raros: enunciado que falta, sem certa, opções repetidas, registro vazio,
+// --aplicar sem folha, linha sem vírgula no fim e a pasta padrão da revisão
+ok(R.textoDe(undefined) === '' && R.ehPista(undefined) === false, 'enunciado que falta: sem texto e sem pista');
+ok(R.conferir({ nivel: 1, enunciado: 'x' }, { certa: '', erradas: [] })[0] === 'precisa de 1 certa e 2 erradas', 'sem certa: recusa');
+ok(R.conferir({ nivel: 3, enunciado: 'Leia: "Gato bebe leite." Ele bebe o quê?' }, { certa: 'Leite', erradas: [{ texto: 'leite', tipo: 'x' }, { texto: 'Água', tipo: 'y' }] }).includes('opções repetidas'), 'opções repetidas: recusa');
+{
+  const AC = require(path.join(__dirname, '../build/ajustar-comum.js'));
+  const pr = process.env.REVISAO_RAIZ;
+  delete process.env.REVISAO_RAIZ;
+  ok(AC.pastaRev() === path.join(__dirname, '../build/revisao'), 'sem REVISAO_RAIZ: build/revisao');
+  AC.anotar([]);   // nada para anotar: não cria nada
+  if (pr !== undefined) process.env.REVISAO_RAIZ = pr;
+  const log = console.log, ditas = []; console.log = m => ditas.push(m);
+  const cod = AC.principalAjuste(['--aplicar'], { folha: 'x.txt', aplicar: () => 0, montarFolha: () => 0 });
+  console.log = log;
+  ok(cod === 1 && ditas[0] === 'Diga a folha: --aplicar <folha.txt>', '--aplicar sem folha: pede a folha');
+  const tmpR = fs.mkdtempSync(path.join(require('os').tmpdir(), 'regravar-'));
+  const arqR = path.join(tmpR, 'x.js');
+  AC.regravar({ linhas: ['LB.x = [', "{id:'x-1'}", '];'], i: 1, item: { id: 'x-1', nome: 'novo' }, arquivo: arqR });
+  ok(fs.readFileSync(arqR, 'utf8').split('\n')[1].endsWith('}') && fs.readFileSync(arqR, 'utf8').includes('novo'), 'regravar linha sem vírgula: continua sem vírgula');
+  fs.rmSync(tmpR, { recursive: true, force: true });
+}
 console.log(falhas ? 't_ajustar: ' + falhas + ' FALHA(S)' : 't_ajustar: OK');
 process.exit(falhas ? 1 : 0);

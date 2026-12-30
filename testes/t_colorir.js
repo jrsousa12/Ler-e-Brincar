@@ -18,6 +18,7 @@ ok(!r1.erros.length && !r1.avisos.length && r1.partes === 8, 'desenho do kit com
 ok(conferir(bom.replace('class="solto" ', '')).erros.some(e => e.includes('fill="none"')), 'traço aberto sem solto() é erro');
 ok(conferir(bom.replace('</svg>', '<line x1="0" y1="0" x2="9" y2="9"/></svg>')).erros.some(e => e.includes('<line>')), '<line> é erro');
 ok(conferir(bom.replace('</svg>', '<text>oi</text></svg>')).erros.length > 0, 'texto é erro');
+ok(conferir(null).erros[0] === 'não é um SVG' && conferir(bom.replace('</svg>', '<image href="x.png"/></svg>')).erros.some(e => e.startsWith('tem script, imagem')), 'não SVG e imagem dentro: erro');
 ok(conferir(bom.replace('0 0 300 300', '0 0 100 100')).erros.length > 0, 'viewBox errado é erro');
 ok(conferir('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300"><circle r="9" fill="white" stroke="black"/></svg>').avisos.length === 2,
   'poucas partes e canto duro são avisos');
@@ -113,6 +114,16 @@ ok(reg.filter(r => !r.borda).length === 2, 'risco divide o quadrado em 2 partes 
 const d = tr.contornos(m, n);
 const nums = d.match(/[\d.]+/g).map(Number);
 ok((d.match(/M/g) || []).length === 3 && Math.min(...nums) < 35 && Math.max(...nums) > 265, 'contorno do traço não encolhe (borda de fora + 2 furos)');
+// pixels que só se tocam na ponta (diagonal) também fecham o contorno; enxugar caminho que volta ao começo
+const md = new Uint8Array(144);
+for (let y = 2; y < 8; y++) for (let x = 2; x < 8; x++) if ((x < 5) === (y < 5)) md[y * 12 + x] = 1;   // dois blocos que se tocam só na ponta
+ok(/^M[^M]*Z$/.test(tr.contornos(md, 12)), 'blocos na diagonal: um contorno fechado');
+ok(tr.enxugar([[0, 0], [5, 5], [9, 1], [0, 0]], 1).length > 2, 'enxugar: caminho que volta ao ponto de partida mantém a forma');
 
+// Kit de desenho com os valores padrão (sem tamanho do olho, da nuvem e da colina)
+{
+  const K = require(path.join(raiz, 'build/desenho.js'));
+  ok(/r="5"/.test(K.olho(10, 10)) && /nuvem/.test(K.nuvem(50, 50)) && /L0 268 Q75 248 150 270/.test(K.colina()), 'kit de desenho: valores padrão');
+}
 console.log(falhas ? `t_colorir: ${falhas} FALHA(S)` : 't_colorir: OK');
 process.exit(falhas ? 1 : 0);

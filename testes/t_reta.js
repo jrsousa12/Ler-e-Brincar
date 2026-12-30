@@ -60,6 +60,8 @@ const { novaPagina, abrirApp } = require('./_navegador');
   await tocar(await certa());
   ok(await p.locator('.feedback-jogo.correto').count() === 1 && await estrelas() === e0 + 1, 'acerto: 1 estrela');
   ok(await p.locator('.arco-reta').count() === await p.evaluate(() => LB.app.atualReta.pulos), 'um arco por pulo');
+  // pulo para trás de propósito (o sorteio pode dar só para frente): o arco vai da direita para a esquerda
+  ok(await p.evaluate(() => { const a = LB.app.arcosReta({ marcas: [0, 1, 2, 3], inicio: 3, certa: 1, pulos: 2, passo: 1 }); return a.length === 2 && a[0].de > a[0].ate && a[1].ate < a[1].de; }), 'pulo para trás: arcos da direita para a esquerda');
   for (let i = 0; i < 4; i++) { await p.click('.btn-proximo:has-text("Próximo")'); await tocar(await certa()); }
   await p.click('.btn-proximo:has-text("Concluir")');
   ok(await p.evaluate(() => LB.app.tela === 'matematica'), 'rodada com erro: volta para a matéria (o desafio com erro não conta na meta)');

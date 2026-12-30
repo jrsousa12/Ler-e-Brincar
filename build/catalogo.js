@@ -45,10 +45,11 @@ const silabas = () => [1, 2, 3].map(n => `- **Nível ${n}**: ` + LB.silabas.filt
 function codigo() {
   const pastas = ['js', 'js/telas', 'js/moldes', 'build', 'testes'];
   const l = ['| Arquivo | Linhas | O que faz |', '|---|---|---|'];
-  const arquivos = ['sw.js', ...pastas.flatMap(p => fs.readdirSync(path.join(raiz, p))
+  const rc = process.env.CATALOGO_CODIGO || raiz;   // CATALOGO_CODIGO: pasta de código de mentira (teste)
+  const arquivos = ['sw.js', ...pastas.flatMap(p => fs.readdirSync(path.join(rc, p))
     .filter(f => f.endsWith('.js')).sort().map(f => p + '/' + f))];
   for (const f of arquivos) {
-    const texto = fs.readFileSync(path.join(raiz, f), 'utf8');
+    const texto = fs.readFileSync(path.join(rc, f), 'utf8');
     const linhas = texto.split('\n').length - (texto.endsWith('\n') ? 1 : 0);
     const frase = (texto.split('\n')[0].match(/^\/\/\s*(.*)/) || [, '(sem comentário no topo)'])[1].replace(/\|/g, '/');
     const marca = linhas > 300 ? ' ✖' : linhas > 200 ? ' ⚠' : '';

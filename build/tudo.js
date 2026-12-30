@@ -99,6 +99,9 @@ function lerTempos() {
   try { return JSON.parse(fs.readFileSync(TEMPOS, 'utf8')); } catch (e) { return {}; }
 }
 
+// Pasta da medição da rodada completa (TUDO_COBERTURA_PASTA: teste)
+const pastaCobertura = () => process.env.TUDO_COBERTURA_PASTA || path.join(RAIZ, 'build/previas/cobertura');
+
 async function principal(argv) {
   let { etapas, soltos } = { etapas: Object.keys(FICHA.etapas), soltos: [] };
   if (argv.includes('--mudados')) {
@@ -115,7 +118,7 @@ async function principal(argv) {
   // Rodada completa: mede a cobertura (build/cobertura.js)
   // (já dentro de uma rodada medida, ex. no t_tudo: continua medindo na mesma pasta, sem apagar)
   if (completa && !process.env.COBERTURA_DIR) {
-    const dir = process.env.TUDO_COBERTURA_PASTA || path.join(RAIZ, 'build/previas/cobertura');
+    const dir = pastaCobertura();
     fs.rmSync(dir, { recursive: true, force: true });
     fs.mkdirSync(dir, { recursive: true });
     process.env.COBERTURA_DIR = dir;
@@ -141,4 +144,4 @@ async function principal(argv) {
 }
 
 if (require.main === module) principal(process.argv.slice(2)).then((c) => process.exit(c));
-module.exports = { escolher, INTERNAS, FICHA };
+module.exports = { escolher, INTERNAS, FICHA, pastaCobertura };

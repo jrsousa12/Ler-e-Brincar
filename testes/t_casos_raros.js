@@ -61,6 +61,7 @@ ok(/width="28"/.test(LB.figuras.svg('🧪')) && /lb-icone/.test(LB.figuras.texto
 const I = LB.icones;
 ok(/width="28"/.test(I.figura('🍎')) && /lb-icone/.test(I.figura('🧪')), 'ícone de arquivo e figura desenhada no tamanho padrão');
 ok(I.figura(undefined) === undefined && I.texto(undefined) === '', 'ícone de emoji vazio');
+ok(/maca\.svg/.test(I.texto('🍎')) && !I.texto('🍎').includes('🍎'), 'texto que é só uma figura de arquivo');
 ok(/maca\.svg/.test(I.texto('🍎x')) && I.texto('🍎x').endsWith('x'), 'texto com figura e letra');
 ok(/scale\(1\)/.test(LB.formasDesenho({ forma: 'círculo', cor: '#f00' })), 'forma sem tamanho fica em tamanho 1');
 

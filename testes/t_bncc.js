@@ -54,8 +54,31 @@ ok(/Gravado: 2 itens/.test(g.stdout), '--gravar aplica');
 ok(fs.readFileSync(path.join(pasta, 'mat.js'), 'utf8') === original, 'mat.js voltou igual ao original');
 ok(/tudo certo/.test(rodar('build/bncc.js').stdout), 'depois de gravar: nada a trocar');
 ok(/EF\d\d(LP|MA)\d\d \(\d+\) \S/.test(rodar('build/bncc.js', '--codigos').stdout), '--codigos lista os códigos com o texto');
+rodar('build/item.js', 'mat-022', 'habilidadeBNCC=EF02MA99');
+ok(/EF02MA99 \(1\) !! código fora da BNCC/.test(rodar('build/bncc.js', '--codigos').stdout), '--codigos aponta código fora da BNCC');
+{ // gravar item na última linha do arquivo (sem vírgula no fim): continua sem vírgula
+  const arqU = path.join(pasta, 'ultimo.js');
+  const n = require(path.join(raiz, 'build/bncc.js')).gravar([{ r: { nome: 'mat', arquivo: arqU, linhas: ["{id:'mat-x'}"], i: 0 }, item: { id: 'mat-x' }, para: 'EF02MA01' }]);
+  ok(n === 1 && /EF02MA01/.test(fs.readFileSync(arqU, 'utf8')) && !/,\s*$/.test(fs.readFileSync(arqU, 'utf8')), 'última linha gravada sem vírgula');
+}
 if (antes === null) fs.rmSync(revisao, { force: true }); else fs.writeFileSync(revisao, antes);
 fs.rmSync(pasta, { recursive: true, force: true });
 
+// Regras, casos raros: item sem título, lista que falta
+{
+  const RB = require(path.join(__dirname, '../build/bncc-regras.js'));
+  ok(Array.isArray(RB.trocarLista(undefined)) && RB.trocarLista(undefined).length === 0, 'lista que falta: vazia');
+  RB.propor({ materia: 'portugues', tipo: 'multipla', enunciado: 'Qual?' }); RB.propor({ materia: 'matematica', tipo: 'operacao', enunciado: '2 + 2' });
+  ok(true, 'item sem título não quebra as regras');
+}
+// Repetidas da ampliação: texto vazio não é parecido com nada; lote que não é lista
+{
+  const AR = require(path.join(__dirname, '../build/ampliar-repetidas.js'));
+  ok(!AR.repete(AR.chave({ enunciado: 'O gato dorme.', opcoes: ['x', 'y'], correta: 0 }), AR.chave({ enunciado: '', opcoes: ['x', 'y'], correta: 0 })), 'texto vazio: não repete');
+  const arqR = path.join(require('os').tmpdir(), 'rep-' + process.pid + '.json');
+  fs.writeFileSync(arqR, '{"nao":"lista"}');
+  ok(AR.filtrar(arqR, []) === 0, 'lote que não é lista: nada tirado');
+  fs.unlinkSync(arqR);
+}
 console.log(falhas ? `t_bncc: ${falhas} falha(s)` : 't_bncc: OK');
 process.exit(falhas ? 1 : 0);

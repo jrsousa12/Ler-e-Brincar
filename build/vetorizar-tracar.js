@@ -66,9 +66,8 @@ function voltas(m, n) {
       let [nx, ny] = l0.pop();
       while (!(nx === pts[0][0] && ny === pts[0][1])) {
         pts.push([nx, ny]);
-        const l = saidas.get(chave(nx, ny));
-        if (!l || !l.length) break;
-        [nx, ny] = l.pop();
+        // borda de pixels: cada ponto tem tantas saídas quanto entradas, então o caminho sempre fecha
+        [nx, ny] = saidas.get(chave(nx, ny)).pop();
       }
       if (pts.length > 3) lista.push(pts);
     }
@@ -111,4 +110,4 @@ function contornos(m, n, e = 1) {
   }).join('');
 }
 
-module.exports = { engordar, separar, contornos };
+module.exports = { engordar, separar, contornos, enxugar };

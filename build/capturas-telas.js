@@ -43,6 +43,7 @@ const TELAS = [
 ];
 
 // Telas a mais do antes/depois: respostas, brincadeiras de matemática e janelas
+// (as jogadas do Trem e do Pacote tocam numa opção errada: a dica aparece e nenhuma estrela libera selo antes das janelas)
 // (clicar() é posto na página pelo motor; o 3º valor é a tela de onde partir)
 const TELAS_EXTRAS = [
   ['15-atividade-respondida', () => { clicar('.opcao', 0); setTimeout(() => clicar('.opcao', 1), 60); }, '07-atividade'],
@@ -52,11 +53,11 @@ const TELAS_EXTRAS = [
   ['19-mercado', () => LB.app.abrirMercado()],
   ['20-mercado-jogada', () => clicar('.dinheiro', 0), '19-mercado'],
   ['21-trem', () => LB.app.abrirTrem()],
-  ['22-trem-jogada', () => clicar('.opcoes-trem .bloco-silaba', 0), '21-trem'],
+  ['22-trem-jogada', () => clicar('.opcoes-trem .bloco-silaba', 1), '21-trem'],
   ['23-ordem', () => LB.app.abrirOrdem()],
   ['24-ordem-jogada', () => clicar('.btn-frase-ordem', 0), '23-ordem'],
   ['25-pacote', () => LB.app.abrirPacote()],
-  ['26-pacote-jogada', () => clicar('.opcoes-pacote .bloco-silaba', 0), '25-pacote'],
+  ['26-pacote-jogada', () => clicar('.opcoes-pacote .bloco-silaba', 1), '25-pacote'],
   ['27-confirmar', () => { LB.app.irPara('home'); LB.app.confirmacao = { titulo: 'Tem certeza?', texto: 'Apagar tudo?', sim: 'Sim', nao: 'Cancelar' }; }],
   ['28-selo-novo', () => { LB.app.confirmacao = null; LB.app.seloNovo = LB.app.selos[0]; }],
   ['29-portao', () => { LB.app.seloNovo = null; LB.app.abrirPortao(); }],
@@ -67,6 +68,8 @@ const soTam = process.env.CAPTURAS_TAMANHOS ? process.env.CAPTURAS_TAMANHOS.spli
 const filtrar = o => (soTam ? Object.fromEntries(Object.entries(o).filter(([k]) => soTam.includes(k))) : o);
 const n = Number(process.env.CAPTURAS_TELAS) || Infinity;
 const telas = TELAS.slice(0, n), nomes = new Set(telas.map(t => t[0]));
-const extras = TELAS_EXTRAS.filter(t => !t[2] || nomes.has(t[2])).slice(0, n);
+// extra que parte de outra tela (3º valor) só entra se essa tela entrou (principal ou extra anterior)
+const extras = [];
+for (const t of TELAS_EXTRAS) if (extras.length < n && (!t[2] || nomes.has(t[2]))) { extras.push(t); nomes.add(t[0]); }
 
 module.exports = { TAMANHOS: filtrar(TAMANHOS), EXTRAS: filtrar(EXTRAS), TELAS: telas, TELAS_EXTRAS: extras };

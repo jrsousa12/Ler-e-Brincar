@@ -57,5 +57,6 @@ ok(c.validar().saida.includes('OK'), 'validador aceita o que foi gravado');
 ok(c.rodar([ped, '--gravar']).cod === 1, 'gravar de novo recusa (já existe)');
 c.apagar();
 
+ok(/opções repetidas: gato, Gato, rato/.test((() => { try { require(path.join(__dirname, '../build/gerar-lp.js')).montar('troca | Eu vi um [gato] | erradas=Gato/rato'); } catch (e) { return e.message; } })()), 'erradas dadas que repetem a certa: erro');
 console.log(falhas ? `t_gerar_lp: ${falhas} falha(s)` : 't_gerar_lp: OK');
 process.exit(falhas ? 1 : 0);

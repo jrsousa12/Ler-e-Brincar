@@ -23,6 +23,11 @@ ok(R.conferir(h, [bom[0] + ' Um dois três quatro cinco seis sete oito nove dez 
 ok(R.reformulada({ texto: bom }) && !R.reformulada(h), 'reconhece formato novo');
 
 // Motor de ponta a ponta numa cópia
+// Regras, casos raros: nível que a ficha não tem (usa o 2), pergunta sem explicação, parágrafo com "|"
+const hx = { id: 'historia-x', titulo: 'X', nivel: 9, texto: ['a.'], perguntas: [{ enunciado: 'Quem?', opcoes: ['Tobias', 'Beto', 'Lia'], correta: 0 }] };
+const bx = R.bloco(hx);
+ok(bx.includes('(nível 9: ') && bx.includes('Certa: Tobias. Erradas: Beto; Lia.') && !bx.includes('Explicação'), 'nível sem regra usa o 2; pergunta sem explicação');
+ok(R.conferir(hx, ['Tobias tinha | um chapéu. Era vermelho.', 'b. c.', 'd. e.']).some(e => e.includes('com "|"')), 'parágrafo com "|": recusa');
 const c = copia('build/reformular.js');
 const ped = path.join(c.pasta, 'pedidos'), sw = path.join(c.pasta, 'sw.js');
 fs.writeFileSync(sw, "const VERSAO = 'lb-v7';\n");

@@ -10,7 +10,7 @@ const ehApp = (rel) => rel.startsWith('js/') || rel === 'sw.js'; // código que 
 // Procura um padrão no texto todo e devolve uma marcação por ocorrência.
 function procurar(texto, re, codigo) {
   const lista = [];
-  for (const m of texto.matchAll(new RegExp(re.source, re.flags.includes('g') ? re.flags : re.flags + 'g'))) {
+  for (const m of texto.matchAll(new RegExp(re.source, re.flags.replace('g', '') + 'g'))) {
     lista.push({ linha: linhaDe(texto, m.index + (m[0].length - m[0].trimStart().length)), codigo });
   }
   return lista;

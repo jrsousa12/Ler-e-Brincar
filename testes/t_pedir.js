@@ -135,6 +135,7 @@ fs.readdirSync(imgs).filter(f => !jaHavia.has(f)).forEach(f => fs.unlinkSync(pat
   try { P.trecho('lp'); } catch (e) { erro = e.message; }
   Df.roteiros.lp = antes;
   ok(/sem as linhas INÍCIO e FIM/.test(erro), 'roteiro sem INÍCIO/FIM: erro');
+  ok(/colchete sem valor no roteiro: \[SOBRA\]/.test((() => { try { P.trocar('Texto [SOBRA] aqui', {}); } catch (e) { return e.message; } })()), 'colchete sem valor: erro');
   const pr = process.env.PREVIAS_RAIZ; delete process.env.PREVIAS_RAIZ;
   ok(P.pastaPrevias() === path.join(raiz, 'build/previas'), 'sem PREVIAS_RAIZ: build/previas');
   if (pr !== undefined) process.env.PREVIAS_RAIZ = pr;

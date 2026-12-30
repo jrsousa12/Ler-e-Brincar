@@ -4,12 +4,12 @@
   "build/ajustar-comum.js": {
    "linhas": 24,
    "sem": 0,
-   "caminhos": 4
+   "caminhos": 0
   },
   "build/ajustar-enunciado.js": {
    "linhas": 85,
    "sem": 0,
-   "caminhos": 2
+   "caminhos": 0
   },
   "build/ajustar-historia.js": {
    "linhas": 63,
@@ -34,7 +34,7 @@
   "build/ajustar-regras.js": {
    "linhas": 51,
    "sem": 0,
-   "caminhos": 4
+   "caminhos": 0
   },
   "build/ampliar-dados.js": {
    "linhas": 51,
@@ -44,27 +44,27 @@
   "build/ampliar-pedido.js": {
    "linhas": 31,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "build/ampliar-repetidas.js": {
    "linhas": 31,
    "sem": 0,
-   "caminhos": 2
+   "caminhos": 0
   },
   "build/ampliar.js": {
    "linhas": 151,
    "sem": 0,
-   "caminhos": 7
+   "caminhos": 0
   },
   "build/antes-depois-pagina.js": {
    "linhas": 41,
    "sem": 0,
-   "caminhos": 3
+   "caminhos": 0
   },
   "build/antes-depois.js": {
-   "linhas": 75,
+   "linhas": 76,
    "sem": 0,
-   "caminhos": 5
+   "caminhos": 0
   },
   "build/apagar-item.js": {
    "linhas": 12,
@@ -77,9 +77,9 @@
    "caminhos": 0
   },
   "build/arquivo-unico.js": {
-   "linhas": 28,
+   "linhas": 31,
    "sem": 0,
-   "caminhos": 4
+   "caminhos": 0
   },
   "build/biblioteca.js": {
    "linhas": 57,
@@ -89,17 +89,17 @@
   "build/bncc-regras.js": {
    "linhas": 24,
    "sem": 0,
-   "caminhos": 2
+   "caminhos": 0
   },
   "build/bncc.js": {
    "linhas": 62,
    "sem": 0,
-   "caminhos": 2
+   "caminhos": 0
   },
   "build/capturas-telas.js": {
-   "linhas": 55,
+   "linhas": 56,
    "sem": 0,
-   "caminhos": 4
+   "caminhos": 0
   },
   "build/capturas.js": {
    "linhas": 56,
@@ -112,9 +112,9 @@
    "caminhos": 0
   },
   "build/catalogo.js": {
-   "linhas": 64,
+   "linhas": 65,
    "sem": 0,
-   "caminhos": 4
+   "caminhos": 0
   },
   "build/cobertura-cli.js": {
    "linhas": 86,
@@ -124,7 +124,7 @@
   "build/cobertura-gancho.js": {
    "linhas": 81,
    "sem": 0,
-   "caminhos": 3
+   "caminhos": 0
   },
   "build/cobertura-v8.js": {
    "linhas": 21,
@@ -134,12 +134,12 @@
   "build/cobertura.js": {
    "linhas": 67,
    "sem": 0,
-   "caminhos": 4
+   "caminhos": 0
   },
   "build/colorir-regras.js": {
    "linhas": 25,
    "sem": 0,
-   "caminhos": 2
+   "caminhos": 0
   },
   "build/colorir.js": {
    "linhas": 81,
@@ -154,7 +154,7 @@
   "build/desenho.js": {
    "linhas": 42,
    "sem": 0,
-   "caminhos": 3
+   "caminhos": 0
   },
   "build/escrever.js": {
    "linhas": 7,
@@ -174,12 +174,12 @@
   "build/figuras-lp.js": {
    "linhas": 38,
    "sem": 0,
-   "caminhos": 3
+   "caminhos": 0
   },
   "build/figuras-mat.js": {
    "linhas": 46,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "build/fotos-rodada.js": {
    "linhas": 60,
@@ -194,7 +194,7 @@
   "build/gerar-lp.js": {
    "linhas": 110,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "build/gerar-mat.js": {
    "linhas": 91,
@@ -204,7 +204,7 @@
   "build/gerar-ordem.js": {
    "linhas": 27,
    "sem": 0,
-   "caminhos": 2
+   "caminhos": 0
   },
   "build/gerar-silabas.js": {
    "linhas": 74,
@@ -212,14 +212,14 @@
    "caminhos": 0
   },
   "build/icones.js": {
-   "linhas": 25,
+   "linhas": 27,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "build/importar-comum.js": {
    "linhas": 25,
    "sem": 0,
-   "caminhos": 3
+   "caminhos": 0
   },
   "build/importar-lp.js": {
    "linhas": 55,
@@ -229,7 +229,7 @@
   "build/importar-mat.js": {
    "linhas": 90,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "build/importar-zip-regras.js": {
    "linhas": 58,
@@ -274,12 +274,12 @@
   "build/pedir.js": {
    "linhas": 95,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "build/reformular-regras.js": {
    "linhas": 45,
    "sem": 0,
-   "caminhos": 4
+   "caminhos": 0
   },
   "build/reformular.js": {
    "linhas": 70,
@@ -287,9 +287,9 @@
    "caminhos": 0
   },
   "build/svg-ui.js": {
-   "linhas": 75,
+   "linhas": 77,
    "sem": 0,
-   "caminhos": 3
+   "caminhos": 0
   },
   "build/telas-certas.js": {
    "linhas": 78,
@@ -299,12 +299,12 @@
   "build/tudo-fila.js": {
    "linhas": 17,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "build/tudo.js": {
-   "linhas": 98,
+   "linhas": 99,
    "sem": 0,
-   "caminhos": 3
+   "caminhos": 0
   },
   "build/validar.js": {
    "linhas": 72,
@@ -312,39 +312,39 @@
    "caminhos": 0
   },
   "build/varrer-limpar.js": {
-   "linhas": 57,
+   "linhas": 56,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "build/varrer-regras.js": {
    "linhas": 94,
    "sem": 0,
-   "caminhos": 4
+   "caminhos": 0
   },
   "build/varrer-sobras.js": {
    "linhas": 57,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "build/varrer.js": {
    "linhas": 69,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "build/vetorizar-afinar.js": {
    "linhas": 70,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "build/vetorizar-tracar.js": {
-   "linhas": 79,
+   "linhas": 77,
    "sem": 0,
-   "caminhos": 2
+   "caminhos": 0
   },
   "build/vetorizar.js": {
-   "linhas": 90,
+   "linhas": 92,
    "sem": 0,
-   "caminhos": 4
+   "caminhos": 0
   },
   "js/album.js": {
    "linhas": 28,
@@ -1019,7 +1019,7 @@
   "js/telas/reta.js": {
    "linhas": 17,
    "sem": 0,
-   "caminhos": 1
+   "caminhos": 0
   },
   "js/telas/rimas.js": {
    "linhas": 12,

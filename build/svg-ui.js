@@ -14,9 +14,13 @@ const { chromium } = require('playwright');
 
 const raiz = path.join(__dirname, '..');
 const FIG = process.argv.includes('--figuras');
-const ORIGEM = process.env.SVG_UI_ORIGEM || path.join(raiz, 'build', 'pedidos', FIG ? 'svg-figuras' : 'svg-ui');
-const SAIDA = process.env.SVG_UI_SAIDA || path.join(raiz, 'icones', FIG ? 'figuras' : 'ui');
-const FICHA = process.env.SVG_UI_FICHA || path.join(raiz, 'build', 'fichas', FIG ? 'svg-figuras.json' : 'svg-ui.json');
+// Pastas de origem, saída e ficha (fig: as figuras dos exercícios; env: pastas de teste)
+const pastas = (fig, env = process.env) => ({
+  origem: env.SVG_UI_ORIGEM || path.join(raiz, 'build', 'pedidos', fig ? 'svg-figuras' : 'svg-ui'),
+  saida: env.SVG_UI_SAIDA || path.join(raiz, 'icones', fig ? 'figuras' : 'ui'),
+  ficha: env.SVG_UI_FICHA || path.join(raiz, 'build', 'fichas', fig ? 'svg-figuras.json' : 'svg-ui.json')
+});
+const { origem: ORIGEM, saida: SAIDA, ficha: FICHA } = pastas(FIG);
 // O filtro da borda é um só: o da pasta de origem, se ela tiver, senão o dos ícones de UI
 const FILTRO = [path.join(ORIGEM, '_filtro.svg'), path.join(raiz, 'build', 'pedidos', 'svg-ui', '_filtro.svg')].find(f => fs.existsSync(f));
 const ALVO_MAX = 56;        // maior lado do desenho (quadro 64): sobra para a borda e a sombra
@@ -104,4 +108,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { rodar, montar, conferir };
+module.exports = { rodar, montar, conferir, pastas };

@@ -35,6 +35,16 @@ const q = (enunciado, opcoes, correta = 0) => ({ tipo: 'multipla', enunciado, op
   item(alvo, '-x', 'figura');
   const g = c.rodar(['--gravar']);
   ok(g.cod === 0 && /1 ganham figura/.test(g.saida) && /Gravado: figura em 1/.test(g.saida) && c.ler('lp.js') === antes, '--gravar devolve a figura: ' + g.saida.split('\n').pop());
+  // o último item do banco (linha sem vírgula) vira escrita certa sem figura; outra pergunta com palavra fora da ficha
+  const fsx = require('fs'), arqLp = path.join(c.pasta, 'lp.js');
+  fsx.writeFileSync(arqLp, fsx.readFileSync(arqLp, 'utf8').replace(/\},\s*\n\];/, '}\n];'));
+  const ultimoLp = fsx.readFileSync(arqLp, 'utf8').split('\n').filter(l => l.startsWith('{id:')).pop().match(/^\{id:'([^']+)'/)[1];
+  const base = JSON.parse(item(alvo, '-c', 'enunciado,opcoes,correta,tipo').replace(/^[^{]*/, '').replace(/[^}]*$/, '') || '{}');
+  ok(base.enunciado, 'lê o item de escrita certa · ' + JSON.stringify(base).slice(0, 80));
+  item(ultimoLp, 'enunciado=' + base.enunciado, 'opcoes:=' + JSON.stringify(base.opcoes), 'correta:=' + JSON.stringify(base.correta), 'tipo=' + base.tipo);
+  item(alvo, 'opcoes:=["zumbazinho","zumbassinho","zunbazinho"]', 'correta:=' + JSON.stringify(typeof base.correta === 'number' ? 0 : 'zumbazinho'));
+  const g2 = c.rodar(['--gravar']);
+  ok(g2.cod === 0 && /Faltam na ficha \(1\): zumbazinho/.test(g2.saida) && /Gravado: figura em 1/.test(g2.saida) && /\}\n\];/.test(fsx.readFileSync(arqLp, 'utf8')), 'palavra fora da ficha e figura no último item · ' + g2.saida);
   require('fs').rmSync(path.join(c.pasta, 'lp.js'));
   const e = c.rodar([]);
   ok(e.cod === 1 && /ERRO/.test(e.saida), 'sem o lp.js: ERRO');

@@ -60,7 +60,7 @@ assert.deepStrictEqual(INTERNAS.tamanho(), []);
   // rodada completa fora de outra rodada medida: prepara a pasta da medição (aqui, a temporária)
   const cob = path.join(tmp, 'cob-nova');
   x = spawnSync(process.execPath, [path.join(RAIZ, 'build/tudo.js')], { cwd: RAIZ, encoding: 'utf8',
-    env: { ...process.env, ETAPAS_FICHA: ficha, TUDO_TEMPOS: path.join(tmp, 'tempos.json'), COBERTURA_DIR: '', TUDO_COBERTURA_PASTA: cob } });
+    env: { ...process.env, ETAPAS_FICHA: ficha, TUDO_TEMPOS: path.join(tmp, 'tempos.json'), COBERTURA_DIR: '', TUDO_COBERTURA_PASTA: cob, NODE_OPTIONS: '' } });
   assert.ok(x.status === 1 && fs.existsSync(cob), 'rodada completa prepara a pasta da medição · ' + x.stdout);
   x = tudo();
   assert.ok(x.status === 1 && /✓ passa/.test(x.stdout) && /✗ falha/.test(x.stdout) && /FALHOU: falha/.test(x.stdout), 'rodada com falha: ' + x.stdout);
@@ -90,6 +90,15 @@ assert.deepStrictEqual(INTERNAS.tamanho(), []);
   assert.ok(/✗ tamanho .*\n {4}js\/grande\.js: 5 linhas \(limite 3\)/.test(x.stdout), 'arquivo grande apontado · ' + x.stdout);
   assert.ok(/✓ mudo /.test(x.stdout), 'etapa que não escreve nada também passa');
   fs.rmSync(tmp, { recursive: true, force: true });
+  // git sem nada alterado: nada a conferir; pasta padrão da medição
+  const limpo = fs.mkdtempSync(path.join(os.tmpdir(), 't_tudo-limpo-'));
+  spawnSync('git', ['init', '-q'], { cwd: limpo });
+  const xl = spawnSync(process.execPath, [path.join(RAIZ, 'build/tudo.js'), '--mudados'], { cwd: limpo, encoding: 'utf8', env: { ...process.env, PROJETO_RAIZ: limpo } });
+  assert.ok(xl.status === 0 && /Nenhum arquivo alterado/.test(xl.stdout), 'git sem mudança: nada a conferir · ' + xl.stdout);
+  fs.rmSync(limpo, { recursive: true, force: true });
+  const tpc = process.env.TUDO_COBERTURA_PASTA; delete process.env.TUDO_COBERTURA_PASTA;
+  assert.ok(require(path.join(RAIZ, 'build/tudo.js')).pastaCobertura() === path.join(RAIZ, 'build/previas/cobertura'), 'sem TUDO_COBERTURA_PASTA: build/previas/cobertura');
+  if (tpc !== undefined) process.env.TUDO_COBERTURA_PASTA = tpc;
 }
 
 // 7. Etapas ao mesmo tempo (build/tudo-fila.js): resultado na ordem da ficha, a cobertura só depois de todas,
@@ -139,4 +148,6 @@ assert.deepStrictEqual(INTERNAS.tamanho(), []);
   assert.ok(/if: failure\(\)[\s\S]*upload-artifact[\s\S]*tudo\.log/.test(testes), 'robô guarda o relatório quando falha');
 }
 
+// fila sem prioridade nem mostrar: só a ordem
+require(path.join(RAIZ, 'build/tudo-fila.js')).fila(['a', 'b'], async (n) => ({ ok: n }), { vagas: 2 }).then((r) => assert.deepStrictEqual(r.map((x) => x.ok), ['a', 'b'], 'fila sem prioridade: ordem da lista'));
 console.log('t_tudo: OK');

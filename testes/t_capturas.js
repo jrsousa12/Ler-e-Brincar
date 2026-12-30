@@ -69,6 +69,27 @@ ok(r.cod === 1 && /Detalhes:/.test(r.saida), 'comparar com mudança: falha e man
 ok(rel.includes('ESTILO ' + chave) && rel.includes('valor-de-antes') && rel.includes('(sumiu)') && rel.includes('(apareceu)'), 'relatório: estilo mudado, sumiu e apareceu');
 ok(rel.includes(`FOTO celular/${fotos[0]}:`) && rel.includes(`FOTO celular/${fotos[2]}: tamanho diferente`) && rel.includes(`FOTO celular/${fotos[3]}: não existe no depois`), 'relatório: foto diferente, de outro tamanho e que sumiu');
 
+
+// 4) Antes/depois com lista de mentira: tablet deitado (folha larga), tela que quebra e um pontinho que muda de cor (ruído)
+const listaAD = cor => `module.exports = { TAMANHOS: { 'tablet-deitado': { width: 844, height: 390 } }, EXTRAS: {}, TELAS: [
+  ['01-ponto', () => { LB.app.irPara('home'); const d = document.createElement('div'); d.style.cssText = 'position:fixed;left:200px;top:200px;width:5px;height:5px;z-index:2147483647;background:${cor}'; document.body.appendChild(d); }],
+  ['02-erro', () => { throw new Error('tela quebrada'); }]
+], TELAS_EXTRAS: [] };`;
+const envAD = { CAPTURAS_LISTA: listaFalsa };
+fs.writeFileSync(listaFalsa, listaAD('red'));
+r = rodar('antes-depois.js', envAD, 'antes');
+ok(/ERRO: .*02-erro: .*tela quebrada/.test(r.saida), 'antes: avisa a tela que quebra · ' + r.saida.trim());
+fs.writeFileSync(listaFalsa, listaAD('blue'));
+r = rodar('antes-depois.js', envAD, 'depois');
+ok(/1 com ruído/.test(r.saida) && /folha: .*antes-depois-tablet-deitado\.png/.test(r.saida) && /ruído tablet-deitado\/01-ponto\.png: \d+/.test(fs.readFileSync(path.join(tmp, 'antes-depois.txt'), 'utf8')), 'depois: pontinho vira ruído e folha do tablet deitado · ' + r.saida.trim());
+ok(rodar('antes-depois.js', { PREVIAS_PASTA: '' }).cod === 2, 'sem PREVIAS_PASTA e sem modo: só o uso (pasta padrão sem gravar)');
+// Diferenças de estilo com dados feitos aqui: elemento igual não conta; mudou, sumiu, apareceu; <head> fica de fora
+{
+  const { diferencas } = require(path.join(__dirname, '../build/antes-depois.js'));
+  const A = { dic: { h1: 'color:red', h2: 'margin:0', h3: 'x:1' }, telas: { t: [['html>body', 'h2'], ['html>body>p', 'h1'], ['html>body>i', 'h2'], ['html>head>t', 'h3']] } };
+  const B = { dic: { h2: 'margin:0', h4: 'color:blue' }, telas: { t: [['html>body', 'h2'], ['html>body>p', 'h4'], ['html>body>b', 'h2']] } };
+  ok(JSON.stringify(diferencas(A, B, 't')) === JSON.stringify(['html>body>p  color: red → blue', 'html>body>i  (sumiu)', 'html>body>b  (apareceu)']), 'diferenças de estilo: só o que mudou · ' + JSON.stringify(diferencas(A, B, 't')));
+}
 fs.rmSync(tmp, { recursive: true, force: true });
 console.log(falhas ? `t_capturas: ${falhas} falha(s)` : 't_capturas: OK');
 process.exit(falhas ? 1 : 0);

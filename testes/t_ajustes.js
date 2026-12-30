@@ -38,11 +38,13 @@ const { novaPagina, abrirApp } = require('./_navegador');
 
   // 3) Cópia de segurança: baixar gera o arquivo e lembra a data; importar o arquivo pede confirmação
   await ev(() => { LB.app.estrelas = 5; });
+  await ev(() => { window.__soltos = 0; const o = URL.revokeObjectURL.bind(URL); URL.revokeObjectURL = (u) => { window.__soltos++; o(u); }; });
   const [baixado] = await Promise.all([p.waitForEvent('download'), ev(() => LB.app.baixarCopia())]);
   const arq = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 't_ajustes-')), 'copia.json');
   await baixado.saveAs(arq);
   ok(/^ler-e-brincar.*\.json$/.test(baixado.suggestedFilename()) && JSON.parse(fs.readFileSync(arq, 'utf8')), 'baixar cópia: arquivo JSON com nome certo · ' + baixado.suggestedFilename());
   ok(await ev(() => !!LB.app.ajustes.ultimaCopia && /Cópia baixada/.test(LB.app.avisoCopia)), 'baixar cópia: guarda a data e avisa');
+  ok(await p.waitForFunction(() => window.__soltos > 0, null, { timeout: 3000 }).then(() => true, () => false), 'baixar cópia: o endereço temporário do arquivo é solto depois');
   await ev(() => { LB.app.estrelas = 99; });
   await p.setInputFiles('.esconder-arquivo', arq);
   await p.waitForSelector('.caixa-confirmar');

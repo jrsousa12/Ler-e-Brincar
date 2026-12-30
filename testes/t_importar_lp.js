@@ -47,5 +47,17 @@ ok(r.status === 0 && fs.existsSync(path.join(tmp, 'lote.txt')) && /^interpretaca
   'sem --nivel nem --molde: confere como 2º/3º ano e usa o molde de interpretação · ' + r.stdout.trim().split('\n').pop());
 fs.rmSync(tmp, { recursive: true, force: true });
 
+// Peças comuns da importação: opção sem valor; erro na linha com --aceitar não grava
+{
+  const IC = require(path.join(__dirname, '../build/importar-comum.js'));
+  ok(IC.opcao(['--nivel'], 'nivel') === '', 'opção sem valor: vazio');
+  const tmpI = fs.mkdtempSync(path.join(require('os').tmpdir(), 'imp-comum-'));
+  const ent = path.join(tmpI, 'lote.json'); fs.writeFileSync(ent, JSON.stringify([{ id: 7 }, {}]));
+  const log = console.log, ditas = []; console.log = m => ditas.push(m);
+  const cod = IC.importarLote({ motor: 'x.js', entrada: ent, saida: path.join(tmpI, 'lote.txt'), aceitar: true, linhaDe: () => { throw new Error('sem enunciado'); }, conferir: () => [] });
+  console.log = log;
+  ok(cod === 1 && ditas.includes('ERRO Questão 7: sem enunciado') && ditas.includes('ERRO Questão 2: sem enunciado') && !fs.existsSync(path.join(tmpI, 'lote.txt')), 'erro na linha, mesmo com --aceitar: nada gravado');
+  fs.rmSync(tmpI, { recursive: true, force: true });
+}
 console.log(falhas ? falhas + ' falha(s) em t_importar_lp' : 'OK t_importar_lp: recusas da linha, regras de língua e linha de comando');
 process.exit(falhas ? 1 : 0);

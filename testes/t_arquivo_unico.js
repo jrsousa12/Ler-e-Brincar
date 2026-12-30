@@ -39,6 +39,15 @@ const raiz = path.join(__dirname, '..');
   ok(tam('icone-192.png') === '192x192' && tam('icone-512.png') === '512x512' && tam('icone-mascara-512.png') === '512x512', 'ícones PNG nos tamanhos 192 e 512');
   ok(!fs.readdirSync(path.join(raiz, 'icones')).some(f => fs.statSync(path.join(raiz, 'icones', f)).mtimeMs > Date.now() - 60000 && /^icone-/.test(f)), 'os ícones do projeto não foram tocados');
 
+  // Embutir url(...) do CSS: data: e https: ficam, arquivo que falta fica, tipo desconhecido vira octet-stream; saída padrão
+  const AU = require(path.join(raiz, 'build/arquivo-unico.js'));
+  const css = AU.embutirUrls("a{b:url(data:x)} c{b:url('https://x.y/z.png')} d{b:url(nao-existe.png)} e{b:url(../index.html)}", 'css');
+  ok(css.includes('url(data:x)') && css.includes("url('https://x.y/z.png')") && css.includes('url(nao-existe.png)') && css.includes('url(data:application/octet-stream;base64,'), 'embutir: data/https ficam, que falta fica, tipo desconhecido');
+  ok(AU.saidaDe() === path.join(raiz, 'build/previas/ler-e-brincar.html'), 'sem saída: build/previas/ler-e-brincar.html');
+  const ip = process.env.ICONES_PASTA; delete process.env.ICONES_PASTA;
+  ok(require(path.join(raiz, 'build/icones.js')).pastaIcones() === path.join(raiz, 'icones'), 'sem ICONES_PASTA: a pasta icones do projeto');
+  if (ip !== undefined) process.env.ICONES_PASTA = ip;
+
   fs.rmSync(tmp, { recursive: true, force: true });
   console.log(falhas ? `t_arquivo_unico: ${falhas} falha(s)` : 't_arquivo_unico: OK');
   process.exit(falhas ? 1 : 0);

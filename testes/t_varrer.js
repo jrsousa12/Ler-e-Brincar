@@ -17,8 +17,15 @@ const nao = (rel, texto, cod, existe) => ok(!codigos(rel, texto, existe).include
 // 1. Limpador: apaga textos, comentários e regex, mantendo o tamanho.
 const fonte = "const a = 'x == y'; // b == c\nconst r = /==/g; /* d == e */ const z = a === 1;\n";
 ok(limpar(fonte).length === fonte.length, 'limpar mudou o tamanho');
+ok(((s) => s.length === 19 && s.split('\n').length === 2 && !/um|dois/.test(s))(limpar('a; /* um\ndois */ b;')), 'comentário de várias linhas: vira espaço e mantém a quebra · ' + JSON.stringify(limpar('a; /* um\ndois */ b;')));
 ok(!/[^=]==[^=]/.test(limpar(fonte)), 'limpar deixou == de texto/comentário/regex');
 ok(limpar(fonte, { textos: true }).includes("'x == y'") && !limpar(fonte, { textos: true }).includes('b == c'), 'opção textos');
+// Regras, casos raros: arquivo só de linhas em branco vira vazio, JSON cortado (erro sem posição), sem a função "existe"
+const VR = require('../build/varrer-regras');
+ok(VR.corrigirEspacos('\n\n  \n') === '', 'arquivo só com linhas em branco fica vazio');
+ok(VR.analisar('x.json', '{').some(a => a.codigo === 'json_invalido' && a.linha === 1), 'JSON cortado: inválido na linha 1');
+ok(!VR.analisar('x.js', "require('./outro.js');\n").some(a => a.codigo === 'arquivo_inexistente'), 'analisar sem a função "existe": todo arquivo citado conta como existente');
+ok(VR.analisar('x.json', '').some(a => a.codigo === 'json_invalido' && a.linha === 1), 'JSON vazio (erro sem posição): linha 1');
 // Casos raros do limpar: quebra dentro do texto, comentário de linha no fim sem \n, bloco sem fechar, aspas sem fechar,
 // barra invertida, regex com classe e regex sem fechar (vira divisão)
 const raro = "const t = `a\nb`; const r = /[/]x/; const d = x / 2; const e = (/sem fim\n); const s = 'a\\'b'; const q = 'sem fim\nx; /* bloco\n sem fim";

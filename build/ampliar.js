@@ -28,7 +28,7 @@ const arqSw = () => process.env.SW_ARQ || path.join(D.raiz, 'sw.js');
 
 // Roda um motor de build/ e devolve o código e as linhas da saída
 function motor(arq, args) {
-  const r = spawnSync(process.execPath, [path.join(__dirname, arq), ...args], { env: process.env, encoding: 'utf8' });
+  const r = spawnSync(process.execPath, [path.join(process.env.AMPLIAR_MOTORES || __dirname, arq), ...args], { env: process.env, encoding: 'utf8' });   // AMPLIAR_MOTORES: motores de mentira (teste)
   return { cod: r.status, linhas: (r.stdout + r.stderr).trim().split('\n').filter(Boolean) };
 }
 
@@ -198,4 +198,4 @@ function principal(argv) {
 }
 
 if (require.main === module) process.exitCode = principal(process.argv.slice(2));
-module.exports = { principal };
+module.exports = { principal, gravarTema, niveisDe, arqSw };

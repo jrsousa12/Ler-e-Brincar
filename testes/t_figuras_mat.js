@@ -38,6 +38,7 @@ const semConta = LB().mat.find(a => !a.apoioVisual && !/(\d+)\s*([+−×x])\s*(\
 const s = c.rodar([c.pedido(['lp-001 | 🍬', semConta.id, semConta.id + ' | 🍬'].join('\n'))]).saida;
 ok(/não é de Matemática/.test(s) && /falta o emoji/.test(s) && /não achei a conta/.test(s), 'recusa Português, falta de emoji e enunciado sem conta · ' + s);
 const ultimo = LB().mat[LB().mat.length - 1];
+{ const am = path.join(c.pasta, 'mat.js'); require('fs').writeFileSync(am, c.ler('mat.js').replace(/\},\s*\n\];/, '}\n];')); }
 if (ultimo.apoioVisual) require('child_process').execFileSync('node', [path.join(__dirname, '../build/item.js'), ultimo.id, '-x', 'apoioVisual'], { env: { ...process.env, CONTEUDO_RAIZ: c.pasta } });
 ok(c.rodar([c.pedido(ultimo.id + ' | ⭐⭐ | +'), '--gravar']).cod === 0 && JSON.stringify(LB().mat[LB().mat.length - 1].apoioVisual) === '{"esquerda":"⭐⭐","operador":"+","direita":""}', 'figuras à mão no último item (sem vírgula no fim)');
 ok(c.validar().cod === 0, 'validador aprova o último item');

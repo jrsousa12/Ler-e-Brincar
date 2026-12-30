@@ -28,5 +28,10 @@ ok(c.validar().saida.includes('OK'), 'validador aceita o que foi gravado');
 ok(c.rodar([ped, '--gravar']).cod === 1, 'gravar de novo recusa (título repetido)');
 c.apagar();
 
+// Casos raros: sem título; título curto demais ou longo demais vira aviso
+ok(/falta o título/.test((() => { try { g.montar(' | a | b | c'); } catch (e) { return e.message; } })()), 'sem título: erro');
+const avisoTit = t => (g.montar(t + ' | Acordei cedo. | Escovei os dentes. | Tomei café.')._avisos || []).join();
+ok(/título com \d+ palavras/.test(avisoTit('Manhã') + avisoTit('Uma manhã muito longa e cheia de coisas para fazer bem cedo hoje')), 'título fora do tamanho: aviso');
+
 console.log(falhas ? `t_gerar_ordem: ${falhas} falha(s)` : 't_gerar_ordem: OK');
 process.exit(falhas ? 1 : 0);

@@ -33,5 +33,26 @@ fs.appendFileSync(saida, 'mexido à mão\n');
 ok(roda('--conferir').status === 1, '--conferir deveria acusar catálogo mexido');
 ok(/já estava em dia/.test((fs.writeFileSync(saida, md), roda()).stdout), 'deveria dizer "já estava em dia"');
 
+// Casos raros, numa cópia: história sem emoji e sem perguntas; código de mentira com arquivo grande (✖ e ⚠),
+// sem quebra de linha no fim e sem comentário no topo
+{
+  const copia = require('./_gerador');
+  const c = copia('build/catalogo.js');
+  const item = (...a) => spawnSync('node', [path.join(raiz, 'build/item.js'), ...a], { env: { ...process.env, CONTEUDO_RAIZ: c.pasta } });
+  item('historia-01', '-x', 'emoji'); item('historia-01', '-x', 'perguntas'); item('colorir-01', '-x', 'emoji');
+  const cod = path.join(c.pasta, 'codigo');
+  for (const d of ['js', 'js/telas', 'js/moldes', 'build', 'testes']) fs.mkdirSync(path.join(cod, d), { recursive: true });
+  fs.writeFileSync(path.join(cod, 'sw.js'), '// service worker\n');
+  fs.writeFileSync(path.join(cod, 'js/grande.js'), '// grande\n' + 'x;\n'.repeat(301));
+  fs.writeFileSync(path.join(cod, 'js/medio.js'), '// médio\n' + 'x;\n'.repeat(201));
+  fs.writeFileSync(path.join(cod, 'build/sem.js'), 'x;');
+  const s2 = path.join(c.pasta, 'CAT.md');
+  const r2 = spawnSync('node', [path.join(raiz, 'build/catalogo.js')], { encoding: 'utf8', env: { ...process.env, CATALOGO_SAIDA: s2, CONTEUDO_RAIZ: c.pasta, CATALOGO_CODIGO: cod } });
+  const md2 = r2.status === 0 ? fs.readFileSync(s2, 'utf8') : r2.stdout + r2.stderr;
+  ok(/- historia-01 +\S.* — nível \d, 0 perguntas/.test(md2), 'história sem emoji e sem perguntas · ' + (md2.split('\n').find(l => l.startsWith('- historia-01')) || md2.slice(0, 300)));
+  ok(md2.includes('| `js/grande.js` | 302 ✖ |') && md2.includes('| `js/medio.js` | 202 ⚠ |') && md2.includes('| `build/sem.js` | 1 | (sem comentário no topo) |'), 'código: grande, médio, sem quebra no fim e sem comentário');
+  c.apagar();
+}
+
 console.log(falhas ? `t_catalogo: ${falhas} FALHA(S)` : 't_catalogo: PASS');
 process.exit(falhas ? 1 : 0);

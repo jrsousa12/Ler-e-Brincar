@@ -4,52 +4,16 @@ Linhas de código (sem comentários nem chaves soltas) que algum teste executa d
 
 | Pasta | Arquivos | Linhas de código | Linhas sem teste | Cobertura de linhas | Caminhos sem teste |
 |---|--:|--:|--:|--:|--:|
-| build (motores) | 69 | 4190 | 0 | 100% | 94 |
+| build (motores) | 69 | 4200 | 0 | 100% | 0 |
 | js | 69 | 3320 | 0 | 100% | 0 |
 | js/moldes | 41 | 1426 | 0 | 100% | 0 |
-| js/telas | 37 | 1071 | 0 | 100% | 1 |
-| **Total** | 216 | 10007 | 0 | **100%** | **95** |
+| js/telas | 37 | 1071 | 0 | 100% | 0 |
+| **Total** | 216 | 10017 | 0 | **100%** | **0** |
 
 ## Arquivos com mais linhas e caminhos sem teste (até 40)
 
 | Arquivo | Linhas | Linhas sem teste | Cobertura de linhas | Caminhos sem teste |
 |---|--:|--:|--:|--:|
-| build/ampliar.js | 151 | 0 | 100% | 7 |
-| build/antes-depois.js | 75 | 0 | 100% | 5 |
-| build/ajustar-comum.js | 24 | 0 | 100% | 4 |
-| build/ajustar-regras.js | 51 | 0 | 100% | 4 |
-| build/arquivo-unico.js | 28 | 0 | 100% | 4 |
-| build/capturas-telas.js | 55 | 0 | 100% | 4 |
-| build/catalogo.js | 64 | 0 | 100% | 4 |
-| build/cobertura.js | 67 | 0 | 100% | 4 |
-| build/reformular-regras.js | 45 | 0 | 100% | 4 |
-| build/varrer-regras.js | 94 | 0 | 100% | 4 |
-| build/vetorizar.js | 90 | 0 | 100% | 4 |
-| build/antes-depois-pagina.js | 41 | 0 | 100% | 3 |
-| build/cobertura-gancho.js | 81 | 0 | 100% | 3 |
-| build/desenho.js | 42 | 0 | 100% | 3 |
-| build/figuras-lp.js | 38 | 0 | 100% | 3 |
-| build/importar-comum.js | 25 | 0 | 100% | 3 |
-| build/svg-ui.js | 75 | 0 | 100% | 3 |
-| build/tudo.js | 98 | 0 | 100% | 3 |
-| build/ajustar-enunciado.js | 85 | 0 | 100% | 2 |
-| build/ampliar-repetidas.js | 31 | 0 | 100% | 2 |
-| build/bncc-regras.js | 24 | 0 | 100% | 2 |
-| build/bncc.js | 62 | 0 | 100% | 2 |
-| build/colorir-regras.js | 25 | 0 | 100% | 2 |
-| build/gerar-ordem.js | 27 | 0 | 100% | 2 |
-| build/vetorizar-tracar.js | 79 | 0 | 100% | 2 |
-| build/ampliar-pedido.js | 31 | 0 | 100% | 1 |
-| build/figuras-mat.js | 46 | 0 | 100% | 1 |
-| build/gerar-lp.js | 110 | 0 | 100% | 1 |
-| build/icones.js | 25 | 0 | 100% | 1 |
-| build/importar-mat.js | 90 | 0 | 100% | 1 |
-| build/pedir.js | 95 | 0 | 100% | 1 |
-| build/tudo-fila.js | 17 | 0 | 100% | 1 |
-| build/varrer-limpar.js | 57 | 0 | 100% | 1 |
-| build/varrer-sobras.js | 57 | 0 | 100% | 1 |
-| build/varrer.js | 69 | 0 | 100% | 1 |
-| build/vetorizar-afinar.js | 70 | 0 | 100% | 1 |
-| js/telas/reta.js | 17 | 0 | 100% | 1 |
+
 
 Limite: um "se" sem "senão" que nos testes sempre deu verdadeiro não aparece (o V8 não marca esse lado). Ver as linhas e os caminhos de um arquivo: `node build/cobertura.js --arquivo js/x.js`.

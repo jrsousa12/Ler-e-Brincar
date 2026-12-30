@@ -46,6 +46,7 @@ let altura = 0;
 for (let y = 28; y <= 36; y++) altura += linha[y * n + 20];
 ok(altura >= 2 && altura <= 4, 'barra grossa afina para ~3 px: ' + altura);
 ok(cheia[12 * n + 30] && linha[12 * n + 30] && linha[12 * n + 25], 'olho continua cheio');
+ok(linhaFina(new Uint8Array(16), 4, 3).linha.every(v => !v), 'imagem sem traço: linha vazia');
 const rot = new Int32Array(n * n).fill(-1);
 rot[0] = 0; rot[(n - 1) * n] = 1;
 const bloq = new Uint8Array(n * n); bloq[12 * n + 30] = 1;
@@ -56,6 +57,21 @@ ok(rot[20 * n + 30] === 0 && rot[45 * n + 30] === 1, 'repartir: cada lado com a 
 const gr = rodar(path.join(imagens, '03-coracao.jpg'), '--gravar');
 ok(/Gravado: 1 desenho/.test(gr) && c.ler('colorir.js').includes(pedido[0].svg.slice(0, 200)), '--gravar grava na cópia do conteúdo');
 
+// Imagem PNG feita aqui (anel + olho preto pequeno com brilho branco): lê PNG e o brilho (menor que uma parte) dentro do olho fica branco
+(async () => {
+  const pw = require('playwright'), b2 = await pw.chromium.launch(), p2 = await b2.newPage({ viewport: { width: 600, height: 600 } });
+  await p2.setContent('<body style="margin:0;background:#fff"><svg width="600" height="600"><circle cx="300" cy="300" r="220" fill="none" stroke="#000" stroke-width="10"/>' +
+    '<circle cx="300" cy="300" r="25" fill="#000"/><circle cx="296" cy="296" r="3" fill="#fff"/></svg></body>');
+  const png = path.join(c.pasta, '05-olho.png');
+  await p2.screenshot({ path: png }); await b2.close();
+  const so = rodar(png);
+  ok(/colorir-05 ← 05-olho\.png: \d+ partes/.test(so), 'imagem PNG vira desenho · ' + so.split('\n')[0]);
+  const V = require(path.join(raiz, 'build/vetorizar.js'));
+  const guarda = { VETORIZAR_IMAGENS: process.env.VETORIZAR_IMAGENS, VETORIZAR_SAIDA: process.env.VETORIZAR_SAIDA };
+  delete process.env.VETORIZAR_IMAGENS; delete process.env.VETORIZAR_SAIDA;
+  ok(V.pastaImagens() === path.join(raiz, 'build/pedidos/imagens') && V.arquivoSaida() === path.join(raiz, 'build/pedidos/colorir-imagens.js'), 'sem pastas de teste: as do projeto');
+  Object.assign(process.env, guarda);
+})().then(() => {
 // Aprender as peças (já em dia: grava o mesmo) e a foto da biblioteca na pasta temporária
 const aprendidas = path.join(raiz, 'build/pecas/aprendidas.js'), pecasMd = path.join(raiz, 'build/pecas/PECAS.md');
 const [a0, m0] = [aprendidas, pecasMd].map(f => fs.readFileSync(f, 'utf8'));
@@ -67,3 +83,4 @@ ok(fs.readFileSync(aprendidas, 'utf8') === a0 && fs.readFileSync(pecasMd, 'utf8'
 c.apagar();
 console.log(falhas ? `t_vetorizar: ${falhas} falha(s)` : 't_vetorizar: OK');
 process.exit(falhas ? 1 : 0);
+});

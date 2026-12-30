@@ -7,8 +7,6 @@
 const ANTES_DE_REGEX = new Set(['', '(', ',', '=', ':', '[', '!', '&', '|', '?', '{', '}', ';', '+', '-', '*', '%', '<', '>', '~', '^']);
 const PALAVRAS_ANTES_DE_REGEX = /(?:^|[^\w$])(return|typeof|case|do|else|in|of|void|yield|await)$/;
 
-const vazio = (c) => (c === '\n' ? '\n' : ' ');
-
 // comentarios=true: mantém os comentários. textos=true: mantém o miolo dos textos e das regex
 // (útil para achar coisas escritas dentro de um molde HTML, mas fora dos comentários).
 function limpar(texto, { comentarios = false, textos = false } = {}) {
@@ -42,7 +40,7 @@ function limpar(texto, { comentarios = false, textos = false } = {}) {
         j++;
       }
       const miolo = texto.slice(i + 1, j);
-      saida += c + (textos ? miolo : miolo.replace(/[^\n]/g, vazio)) + (texto[j] === c ? c : '');
+      saida += c + (textos ? miolo : miolo.replace(/[^\n]/g, ' ')) + (texto[j] === c ? c : '');
       i = texto[j] === c ? j + 1 : j;
       ultimo = c;
       continue;

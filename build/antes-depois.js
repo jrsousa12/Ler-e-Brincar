@@ -10,7 +10,7 @@
 const fs = require('fs');
 const path = require('path');
 const { chromium } = require('playwright');
-const { TAMANHOS, EXTRAS, TELAS, TELAS_EXTRAS } = require('./capturas-telas');
+const { TAMANHOS, EXTRAS, TELAS, TELAS_EXTRAS } = require(process.env.CAPTURAS_LISTA || './capturas-telas');   // CAPTURAS_LISTA: lista de mentira (teste)
 const { rodada, compararFotos } = require('./fotos-rodada');
 const raiz = path.join(__dirname, '..');
 const previas = process.env.PREVIAS_PASTA || path.join(raiz, 'build', 'previas');   // PREVIAS_PASTA: teste
@@ -79,7 +79,7 @@ async function folha(b, tam) {
   return path.relative(raiz, png);
 }
 
-(async () => {
+if (require.main === module) (async () => {
   const modo = process.argv[2];
   if (!['antes', 'depois', 'comparar'].includes(modo)) { console.log('Uso: node build/antes-depois.js antes|depois|comparar'); process.exit(2); }
   const b = await chromium.launch();
@@ -98,3 +98,4 @@ async function folha(b, tam) {
   await b.close();
   process.exit(ok ? 0 : 1);
 })();
+module.exports = { diferencas };

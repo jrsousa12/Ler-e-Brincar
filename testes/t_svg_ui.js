@@ -26,6 +26,10 @@ const motor = path.join(raiz, 'build', 'svg-ui.js');
   const previa = execFileSync('node', [motor], { env: amb }).toString();
   ok(/3 ícones, 0 com erro/.test(previa) && /prévia/.test(previa), 'prévia resume: ' + previa.slice(-80));
   ok(!fs.existsSync(path.join(saida, 'estrela.svg')), 'prévia não grava');
+  ok(/3 ícones, 0 com erro/.test(execFileSync('node', [motor, '--figuras'], { env: amb }).toString()), '--figuras com as pastas de teste: mesma prévia');
+  const pf = require(motor).pastas(true, {}), pu = require(motor).pastas(false, {});
+  ok(pf.origem.endsWith(path.join('pedidos', 'svg-figuras')) && pf.saida.endsWith(path.join('icones', 'figuras')) && pf.ficha.endsWith('svg-figuras.json') &&
+    pu.saida.endsWith(path.join('icones', 'ui')) && pu.ficha.endsWith('svg-ui.json'), 'pastas padrão das figuras e dos ícones de UI');
 
   // Gravar: três SVGs, alvos na ficha
   execFileSync('node', [motor, '--gravar'], { env: amb });

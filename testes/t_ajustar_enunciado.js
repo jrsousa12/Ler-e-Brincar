@@ -57,6 +57,10 @@ ok(saida.includes('gravado') && item(['lp-254']).includes('para não esquecer ne
 ok(/"id":"lp-254".*"explicacao":"Elas leram/.test(c.ler('registro.jsonl')), 'registro guarda a explicação nova');
 fs.writeFileSync(folha, 'lp-253 | texto=' + curto + '\n');
 ok(rodar(['--aplicar', folha]).includes('ok lp-253:'), 'texto= sem pergunta, em item sem "Leia:": usa só o texto');
+fs.writeFileSync(folha, 'lp-002 | texto=O menino comeu uma maçã.\n');
+ok(/ok lp-002: \d+ letras/.test(rodar(['--aplicar', folha])), 'texto= sem pergunta, em item com "Leia:": mantém a pergunta antiga');
+item(['lp-255', '-x', 'enunciado']);
+ok(rodar(['lp-255']).includes('Nenhum enunciado precisa de ajuste.'), 'item sem enunciado: nada a ajustar');
 
 c.apagar();
 console.log(falhas ? falhas + ' falha(s) em t_ajustar_enunciado' : 'OK t_ajustar_enunciado: nível 1, sem "Leia:", explicação nova, recusas e gravar');

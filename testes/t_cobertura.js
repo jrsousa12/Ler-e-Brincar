@@ -165,6 +165,26 @@ fs.rmSync(path.join(dir, 'v8'), { recursive: true });
 s = cob('--conferir');
 ok(s.status === 1 && /sem dados suficientes/.test(s.stdout), 'rodada parcial não confere');
 
+
+// Gancho num script sem nome de arquivo (node -e): página fechada por fora (sem o close do gancho) não quebra ao navegar nem ao fechar o navegador
+{
+  const dirG = fs.mkdtempSync(path.join(require('os').tmpdir(), 'cob-gancho-'));
+  const roteiro = "(async () => { const { chromium } = require('playwright'); const b = await chromium.launch(); const p = await (await b.newContext()).newPage();" +
+    " await p.setContent('<p>oi</p>'); await Object.getPrototypeOf(p).close.call(p); await p.goto('about:blank').catch(() => {});" +
+    " await b.close(); console.log('fim'); })()";
+  const sg = require('child_process').spawnSync(process.execPath, ['-r', path.join(__dirname, '../build/cobertura-gancho.js'), '-e', roteiro],
+    { env: { ...process.env, COBERTURA_DIR: dirG }, encoding: 'utf8', cwd: path.join(__dirname, '..') });
+  ok(sg.status === 0 && sg.stdout.includes('fim') && fs.readdirSync(dirG).every(f => f.includes('-desconhecido-') || !f.startsWith('nav-')), 'gancho em node -e: nome "desconhecido" e medida parada sem quebrar · ' + sg.stdout + sg.stderr.slice(0, 300));
+  fs.rmSync(dirG, { recursive: true, force: true });
+}
+// Projeto vazio e sem COBERTURA_DIR: pasta padrão que não existe (sem dados), pastas de código que faltam, arquivo sem linhas
+{
+  const vazioP = fs.mkdtempSync(path.join(require('os').tmpdir(), 'cob-vazio-'));
+  const env0 = { ...process.env, CONTEUDO_RAIZ: vazioP }; delete env0.COBERTURA_DIR;
+  const s = require('child_process').execFileSync(process.execPath, ['-e', "const c = require(process.argv[1]); const d = c.lerDados(); console.log(JSON.stringify([c.medidos().length, Object.keys(d.por).length, d.vistos.nav, c.pct({ linhas: 0, sem: 0 })]))", path.join(__dirname, '../build/cobertura.js')], { env: env0, encoding: 'utf8' }).trim();
+  ok(s === '[0,0,0,100]', 'projeto vazio: nada medido, sem dados, arquivo sem linhas = 100% · ' + s);
+  fs.rmSync(vazioP, { recursive: true, force: true });
+}
 fs.rmSync(raiz, { recursive: true, force: true });
 console.log(falhas ? `${falhas} falha(s) em t_cobertura` : 'OK t_cobertura: trechos, linhas, caminhos e a trava de código sem teste');
 process.exit(falhas ? 1 : 0);

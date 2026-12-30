@@ -112,6 +112,36 @@ ok(D.pastaRodada(1) === path.join(raiz, 'build/pedidos/ampliar-1') && Array.isAr
 if (antesP !== undefined) process.env.PEDIDOS_RAIZ = antesP;
 if (antesR !== undefined) process.env.AMPLIAR_REGISTRO = antesR;
 
+// Gravar um tema com motores de mentira (AMPLIAR_MOTORES): o gerador falha depois do importador aceitar,
+// ou responde sem número e sem contagem por tema; item sem nível conta como nível 1; sw.js padrão
+{
+  const A = require(path.join(raiz, 'build/ampliar'));
+  const mot = path.join(c.pasta, 'motores');
+  fs.mkdirSync(mot);
+  fs.writeFileSync(path.join(mot, 'importar-lp.js'), "console.log('importado');");
+  const guarda = { CONTEUDO_RAIZ: process.env.CONTEUDO_RAIZ, AMPLIAR_MOTORES: process.env.AMPLIAR_MOTORES, SW_ARQ: process.env.SW_ARQ };
+  Object.assign(process.env, { CONTEUDO_RAIZ: c.pasta, AMPLIAR_MOTORES: mot });
+  const json = path.join(c.pasta, 'tema.json');
+  fs.writeFileSync(json, '[]');
+  const tema = { tipo: 'lp', bncc: 'EF99LP99', nivel: 2, nome: 'Tema de mentira' };
+  fs.writeFileSync(path.join(mot, 'gerar-lp.js'), "console.log('linha 1: erro de teste'); console.log('linha 2: outro'); process.exit(1);");
+  const r1 = A.gravarTema(tema, json, false, { gravados: {} });
+  ok(r1 === 'não gravado · 2 problema(s): linha 1: erro de teste', 'gerador falha depois do importador: não grava · ' + r1);
+  fs.writeFileSync(path.join(mot, 'gerar-lp.js'), 'process.exit(1);');
+  ok(A.gravarTema(tema, json, false, { gravados: {} }) === 'não gravado · 0 problema(s): ', 'gerador falha sem dizer nada: não grava');
+  fs.writeFileSync(path.join(mot, 'gerar-lp.js'), "console.log('muitas atividade(s): a · sem contagem');");
+  const reg = { gravados: {} };
+  const r2 = A.gravarTema(tema, json, false, reg);
+  ok(r2.startsWith('0 gravadas · a') && reg.gravados.EF99LP99 === 0, 'resposta sem número nem contagem por tema · ' + r2);
+  require('child_process').execFileSync('node', [path.join(raiz, 'build/item.js'), 'lp-001', '-x', 'nivel'], { env: { ...process.env, CONTEUDO_RAIZ: c.pasta } });
+  const lp1 = require(path.join(raiz, 'build/carregar'))().lp.find(q => q.id === 'lp-001');
+  ok(A.niveisDe({ tipo: 'lp', bncc: lp1.habilidadeBNCC })[1] >= 1, 'item sem nível conta como nível 1');
+  delete process.env.SW_ARQ;
+  ok(A.arqSw() === path.join(raiz, 'sw.js'), 'sem SW_ARQ: o sw.js do projeto');
+  const AP = require(path.join(raiz, 'build/ampliar-pedido'));
+  ok(AP.soEscolha('Pedido sem a linha da conta.', { bncc: 'EF02MA99' }).startsWith('Pedido sem a linha da conta.\n- Neste lote use SOMENTE'), 'pedido sem a linha da conta: o aviso vai no fim');
+  for (const [k, v] of Object.entries(guarda)) { if (v === undefined) delete process.env[k]; else process.env[k] = v; }
+}
 c.apagar();
 console.log(falhas ? falhas + ' falha(s) em t_ampliar_casos' : 'OK t_ampliar_casos: uso, painel, onda por soma, respostas recusadas e sw.js sem VERSAO');
 process.exit(falhas ? 1 : 0);

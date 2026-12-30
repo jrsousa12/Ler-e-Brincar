@@ -81,5 +81,6 @@ try { execFileSync('node', [path.join(raiz, 'build/importar-mat.js')]); } catch 
 ok(semLote.startsWith('Uso:'), 'sem lote mostra o uso');
 
 fs.rmSync(tmp, { recursive: true, force: true });
+ok(tem(com(escolha, { opcoes: ['2000', '2005', '1995'], correta: 0, explicacao: 'São 2000.' }), 'passa de'), 'escolha com número acima do limite da série: avisa');
 console.log(falhas ? falhas + ' falha(s) no importador de Matemática' : 'Importador de Matemática: tudo certo');
 process.exit(falhas ? 1 : 0);

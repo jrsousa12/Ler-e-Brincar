@@ -99,7 +99,8 @@
     "t_ajustar_enunciado": "testes/t_ajustar_enunciado.js",
     "t_importar_lp": "testes/t_importar_lp.js",
     "t_biblioteca": "testes/t_biblioteca.js",
-    "t_pedido": "testes/t_pedido.js"
+    "t_pedido": "testes/t_pedido.js",
+    "t_fotos_pagina": "testes/t_fotos_pagina.js"
   },
   "navegador": [
     "t_ajustes",
@@ -150,7 +151,9 @@
     "t_telas_certas",
     "t_svg_ui",
     "t_casos_raros_telas",
-    "t_telas_lista"
+    "t_telas_lista",
+    "t_fotos_pagina",
+    "t_cobertura"
   ],
   "limite_linhas": 300,
   "mapa": {
@@ -1424,7 +1427,8 @@
     "build/antes-depois-pagina.js": [
       "t_capturas",
       "telas",
-      "t_telas_certas"
+      "t_telas_certas",
+      "t_fotos_pagina"
     ],
     "testes/t_capturas.js": [
       "t_capturas"
@@ -1506,6 +1510,9 @@
     ],
     "testes/t_pedido.js": [
       "t_pedido"
+    ],
+    "testes/t_fotos_pagina.js": [
+      "t_fotos_pagina"
     ]
   }
 }
