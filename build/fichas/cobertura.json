@@ -54,7 +54,7 @@
   "build/ampliar.js": {
    "linhas": 151,
    "sem": 0,
-   "caminhos": 31
+   "caminhos": 7
   },
   "build/antes-depois-pagina.js": {
    "linhas": 41,
@@ -89,7 +89,7 @@
   "build/bncc-regras.js": {
    "linhas": 24,
    "sem": 0,
-   "caminhos": 3
+   "caminhos": 2
   },
   "build/bncc.js": {
    "linhas": 62,
@@ -229,7 +229,7 @@
   "build/importar-mat.js": {
    "linhas": 90,
    "sem": 0,
-   "caminhos": 13
+   "caminhos": 12
   },
   "build/importar-zip-regras.js": {
    "linhas": 58,
@@ -294,7 +294,7 @@
   "build/telas-certas.js": {
    "linhas": 78,
    "sem": 0,
-   "caminhos": 6
+   "caminhos": 7
   },
   "build/tudo-fila.js": {
    "linhas": 17,
@@ -309,7 +309,7 @@
   "build/validar.js": {
    "linhas": 72,
    "sem": 0,
-   "caminhos": 28
+   "caminhos": 0
   },
   "build/varrer-limpar.js": {
    "linhas": 57,
@@ -331,15 +331,20 @@
    "sem": 0,
    "caminhos": 1
   },
+  "build/vetorizar-afinar.js": {
+   "linhas": 70,
+   "sem": 0,
+   "caminhos": 1
+  },
   "build/vetorizar-tracar.js": {
    "linhas": 79,
    "sem": 0,
    "caminhos": 2
   },
   "build/vetorizar.js": {
-   "linhas": 73,
+   "linhas": 90,
    "sem": 0,
-   "caminhos": 3
+   "caminhos": 4
   },
   "js/album.js": {
    "linhas": 28,
@@ -547,7 +552,7 @@
    "caminhos": 0
   },
   "js/missao.js": {
-   "linhas": 111,
+   "linhas": 113,
    "sem": 0,
    "caminhos": 0
   },
@@ -582,7 +587,7 @@
    "caminhos": 0
   },
   "js/moldes/colorir.js": {
-   "linhas": 48,
+   "linhas": 46,
    "sem": 0,
    "caminhos": 0
   },
@@ -762,7 +767,7 @@
    "caminhos": 0
   },
   "js/nomeshab.js": {
-   "linhas": 17,
+   "linhas": 33,
    "sem": 0,
    "caminhos": 0
   },

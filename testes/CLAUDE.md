@@ -7,7 +7,7 @@
 - **Robô do GitHub** (16/12) roda `node build/tudo.js` completo a cada envio, com internet aberta e outro sorteio. Por isso: página de teste sempre com `semInternet(p ou contexto)` de `_navegador.js` (senão o Vue/Dexie do jsdelivr entra quando falta o `vendor/`); caminho que só aparece com um sorteio é testado de propósito (senão a trava de cobertura falha por azar). Falhou lá e passa aqui: baixar o log com `gh api repos/jrsousa12/Ler-e-Brincar/actions/jobs/<id>/logs`.
 
 ## Lista
-- `node testes/t_conteudo.js` (regra de resposta certa + validador)
+- `node testes/t_conteudo.js` (regra de resposta certa + validador; cada regra do validador acusa o seu erro em pastas de conteúdo de mentira)
 - `node testes/t_app.js` (abre o app no navegador; `CAPTURAS=pasta` salva fotos; teste de navegador novo usa `testes/_navegador.js`: `novaPagina`, `abrirApp`)
 - `node testes/t_tema_padrao.js` (cor Clau padrão para todos: versão antiga volta para Clau uma vez, escolha da versão nova é mantida)
 - `node testes/t_sorteio.js` (sorteio da ordem das opções)
@@ -21,6 +21,7 @@
 - `node testes/t_ordem.js` (Ordem dos Fatos: pôr 3 fatos em ordem; sequências em `conteudo/ordem.js`)
 - `node testes/t_pacote.js` (Pacotes de contas: questões do banco de Matemática em pacotes de 4 por habilidade BNCC, ligadas ao caderno de erros; regras em `js/pacoteregras.js`)
 - `node testes/t_ampliar.js` (motor de ampliação dos temas: painel, pedir, gravar, VERSAO e registro, tudo numa cópia)
+- `node testes/t_ampliar_casos.js` (casos raros do ampliar: erros de uso, painel sem nada a pedir, onda por soma, resposta recusada, só repetidas ou em outro tema, `sw.js` sem VERSAO)
 - `node testes/t_listas.js` (motor das listas das brincadeiras: o banco passa nas regras, pedir, regras de rima/sinal/ortografia, gravar junta sem repetir e sobe a VERSAO, tudo numa cópia)
 - `node testes/t_reformular.js` (motor de reformular histórias: regras de parágrafo/frase/palavra, resposta certa que some, pedir em lotes sem repetir, gravar só o que passa, VERSAO, tudo numa cópia)
 - `node testes/t_exportar_clau.js` (exportador para o app "Estude com a Clau": conversão dos tipos, certa em 1º, assuntos por habilidade de 10 a 60, sem erro de formato)
@@ -67,7 +68,7 @@ Ordem em que `node build/tudo.js` roda (do mais barato ao mais caro; falha cedo 
 ### Alcance hoje (medido 16/12: `docs/COBERTURA.md`, gerado)
 - **100% das linhas de código** de `js/` e `build/` executadas por algum teste (9762 linhas; 88 etapas).
 - **Fora do alcance da medição**: `sw.js` (o service worker real roda à parte; `t_carregar` e `t_offline` testam o efeito), CSS/visual (a etapa `telas` compara as fotos com as certas guardadas; `t_capturas` e `t_telas_certas` testam os motores), `conteudo/` (dados: validador) e `vendor/`.
-- **Caminhos** (16/12): além das linhas, conta os trechos no meio de uma linha que nunca rodaram (o outro lado de um "se", um `|| padrão`, um `catch`). Desde 30/12 o app (`js/`, telas e moldes) está com 0 caminho sem teste; os 463 que restam são dos motores de `build/` (só pode baixar). Total e por arquivo em `docs/COBERTURA.md`. Limite: "se" sem "senão" que sempre deu verdadeiro não aparece (o V8 não marca).
+- **Caminhos** (16/12): além das linhas, conta os trechos no meio de uma linha que nunca rodaram (o outro lado de um "se", um `|| padrão`, um `catch`). Desde 30/12 o app (`js/`, telas e moldes) está com 0 caminho sem teste; os 412 que restam são dos motores de `build/` (só pode baixar). Total e por arquivo em `docs/COBERTURA.md`. Limite: "se" sem "senão" que sempre deu verdadeiro não aparece (o V8 não marca).
 - Linha coberta = rodou ao menos uma vez; não garante que todo caso foi conferido. Ao achar erro sem teste que o pegasse, ampliar o teste do assunto.
 
 ### Trava de cobertura (regra de ouro antes de publicar)
